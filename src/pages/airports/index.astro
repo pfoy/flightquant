@@ -1,0 +1,140 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import faaData from '../../data/faa_status.json';
+import metarData from '../../data/metars.json';
+
+const fltCatBadge = (cat: string) => {
+  if (cat === 'LIFR' || cat === 'IFR') return 'badge-red';
+  if (cat === 'MVFR') return 'badge-amber';
+  return 'badge-green';
+};
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'FAA National Airspace System Status & 15-Hub NOAA Aviation METARs',
+  description: 'Live US airport ground stops, ground delay programs, arrival/departure delays, and NOAA Aviation Weather Center METAR flight categories.',
+  creator: { '@type': 'Organization', name: 'Federal Aviation Administration & NOAA AWC' },
+  dateModified: faaData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Live FAA Airport Delays & 15-Hub Aviation METARs"
+  description="Real-time FAA National Airspace System airport ground delays, closures, and NOAA Aviation Weather Center METAR flight conditions across 15 major US hubs."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live FAA NAS + NOAA Aviation Weather Center</p>
+    <h1>US Airport Delays &amp; Hub METAR Board</h1>
+    <p class="lead">
+      Monitoring live FAA National Airspace System traffic advisories ({faaData.faaUpdateTime || faaData.fetchedAt}) paired with official NOAA METAR flight categories across 15 major US commercial hubs.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Active FAA Advisories</div>
+      <div class="kpi-value" style="color:var(--amber);">{faaData.activeCount}</div>
+      <div class="kpi-sub">Ground stops, delays &amp; closures</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Hubs in VFR Conditions</div>
+      <div class="kpi-value" style="color:var(--green);">{metarData.hubCount - metarData.nonVfrCount} / {metarData.hubCount}</div>
+      <div class="kpi-sub">{metarData.nonVfrCount} hub(s) in MVFR / IFR</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Windiest Monitored Hub</div>
+      <div class="kpi-value">{metarData.windiestHub.iata}</div>
+      <div class="kpi-sub">{metarData.windiestHub.windKt} kt sustained{metarData.windiestHub.gustKt ? ` (gust ${metarData.windiestHub.gustKt} kt)` : ''}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Delay Compensation</div>
+      <div class="kpi-value" style="font-size:1.15rem;"><a href="/calculators/flight-delay-compensation/">Check Rules &rarr;</a></div>
+      <div class="kpi-sub">EU261 &amp; US DOT automatic refunds</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Active FAA NAS Advisories &amp; Delays</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Airport</th>
+          <th>Advisory Type</th>
+          <th>Primary Cause</th>
+          <th>Delay / Status</th>
+          <th>Max / Reopen</th>
+          <th>Trend</th>
+        </tr>
+      </thead>
+      <tbody>
+        {faaData.events.map((e) => (
+          <tr>
+            <td><span class="iata-pill">{e.airport}</span></td>
+            <td>
+              <span class:list={['badge', e.type.includes('Stop') || e.type.includes('Closure') ? 'badge-red' : 'badge-amber']}>
+                {e.type}
+              </span>
+            </td>
+            <td style="font-weight:600;">{e.reason}</td>
+            <td class="mono">{e.minDelay}</td>
+            <td class="mono" style="color:var(--ink-secondary);">{e.maxDelay || 'N/A'}</td>
+            <td><span class="badge badge-navy">{e.trend}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>15-Hub Live NOAA Aviation METARs</h2>
+  </div>
+  <div class="filter-bar">
+    <input id="hub-search" type="search" placeholder="Filter by IATA code (JFK, ORD, DFW, ATL, SEA) or city..." />
+  </div>
+  <div class="table-wrap">
+    <table id="metar-table">
+      <thead>
+        <tr>
+          <th>Hub</th>
+          <th>Airport</th>
+          <th>Flight Cat</th>
+          <th class="num">Temp</th>
+          <th class="num">Wind</th>
+          <th class="num">Visibility</th>
+          <th class="num">Altimeter</th>
+        </tr>
+      </thead>
+      <tbody>
+        {metarData.hubs.map((h) => (
+          <tr data-text={`${h.iata} ${h.icao} ${h.name} ${h.state} ${h.flightCategory}`.toLowerCase()}>
+            <td><span class="iata-pill">{h.iata}</span></td>
+            <td>
+              <div style="font-weight:700;">{h.name}</div>
+              <div class="mono" style="font-size:11px;color:var(--ink-muted);margin-top:2px;">{h.rawMetar.slice(0, 74)}</div>
+            </td>
+            <td><span class:list={['badge', fltCatBadge(h.flightCategory)]}>{h.flightCategory}</span></td>
+            <td class="num">{h.tempF !== null ? `${h.tempF.toFixed(0)}°F` : 'N/A'}</td>
+            <td class="num">{h.windKt} kt{h.gustKt ? ` G${h.gustKt}` : ''}</td>
+            <td class="num">{h.visibilitySm} SM</td>
+            <td class="num">{h.altimeterHpa.toFixed(1)} hPa</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const inp = document.getElementById('hub-search');
+    const rows = Array.from(document.querySelectorAll('#metar-table tbody tr'));
+    inp.addEventListener('input', () => {
+      const q = (inp.value || '').trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      }
+    });
+  </script>
+</BaseLayout>

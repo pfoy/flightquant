@@ -1,0 +1,133 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Flight Time, Great-Circle Distance & Jet Stream Calculator"
+  description="Compute Great-Circle nautical and statute miles between major global hubs, airborne time, gate-to-gate block time, and jet stream headwind or tailwind impact."
+>
+  <div class="page-header">
+    <p class="eyebrow">Flight Operations Calculator</p>
+    <h1>Flight Time, Great-Circle Distance &amp; Jet Stream</h1>
+    <p class="lead">
+      Select any two major hub airports to compute Haversine Great-Circle distance, true airspeed vs. groundspeed under jet stream winds, airborne duration, and estimated gate-to-gate block time.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Route &amp; Wind Parameters</h3>
+      <div class="field">
+        <label for="orig">Origin Hub</label>
+        <select id="orig">
+          <option value="40.6413,-73.7781" selected>JFK - New York JFK</option>
+          <option value="33.9416,-118.4085">LAX - Los Angeles</option>
+          <option value="41.9742,-87.9073">ORD - Chicago O'Hare</option>
+          <option value="33.6407,-84.4277">ATL - Atlanta</option>
+          <option value="32.8998,-97.0403">DFW - Dallas/Fort Worth</option>
+          <option value="37.6213,-122.3790">SFO - San Francisco</option>
+          <option value="47.4502,-122.3088">SEA - Seattle-Tacoma</option>
+          <option value="51.4700,-0.4543">LHR - London Heathrow</option>
+          <option value="49.0097,2.5479">CDG - Paris Charles de Gaulle</option>
+          <option value="35.5494,139.7798">HND - Tokyo Haneda</option>
+          <option value="25.2532,55.3657">DXB - Dubai International</option>
+          <option value="1.3644,103.9915">SIN - Singapore Changi</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="dest">Destination Hub</label>
+        <select id="dest">
+          <option value="51.4700,-0.4543" selected>LHR - London Heathrow</option>
+          <option value="40.6413,-73.7781">JFK - New York JFK</option>
+          <option value="33.9416,-118.4085">LAX - Los Angeles</option>
+          <option value="41.9742,-87.9073">ORD - Chicago O'Hare</option>
+          <option value="33.6407,-84.4277">ATL - Atlanta</option>
+          <option value="32.8998,-97.0403">DFW - Dallas/Fort Worth</option>
+          <option value="37.6213,-122.3790">SFO - San Francisco</option>
+          <option value="47.4502,-122.3088">SEA - Seattle-Tacoma</option>
+          <option value="49.0097,2.5479">CDG - Paris Charles de Gaulle</option>
+          <option value="35.5494,139.7798">HND - Tokyo Haneda</option>
+          <option value="25.2532,55.3657">DXB - Dubai International</option>
+          <option value="1.3644,103.9915">SIN - Singapore Changi</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tas">Cruise True Airspeed (knots, typical jet: 465 to 495 kt)</label>
+        <input id="tas" type="number" value="480" min="150" max="600" step="5" />
+      </div>
+      <div class="field">
+        <label for="wind">Jet Stream Component (knots, + tailwind / - headwind)</label>
+        <input id="wind" type="number" value="55" min="-150" max="150" step="5" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Estimated Gate-to-Gate Block Time</div>
+      <div class="result-big" id="out-block">6h 28m</div>
+      <div class="result-row">
+        <span>Great-Circle Distance</span>
+        <span id="out-dist">3,451 mi (5,554 km)</span>
+      </div>
+      <div class="result-row">
+        <span>Nautical Miles</span>
+        <span id="out-nm">2,999 NM</span>
+      </div>
+      <div class="result-row">
+        <span>Effective Groundspeed</span>
+        <span id="out-gs">535 kt (616 mph)</span>
+      </div>
+      <div class="result-row">
+        <span>Airborne Time (Climb/Cruise/Descent)</span>
+        <span id="out-air">5h 58m</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const origEl = document.getElementById('orig');
+    const destEl = document.getElementById('dest');
+    const tasEl = document.getElementById('tas');
+    const windEl = document.getElementById('wind');
+
+    function haversineKm(lat1, lon1, lat2, lon2) {
+      const R = 6371;
+      const toRad = (d) => (d * Math.PI) / 180;
+      const dLat = toRad(lat2 - lat1);
+      const dLon = toRad(lon2 - lon1);
+      const a =
+        Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+        Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) * Math.sin(dLon / 2);
+      return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+
+    function fmtHm(mins) {
+      const h = Math.floor(mins / 60);
+      const m = Math.round(mins % 60);
+      return `${h}h ${m < 10 ? '0' : ''}${m}m`;
+    }
+
+    function calcFlight() {
+      const [la1, lo1] = origEl.value.split(',').map(Number);
+      const [la2, lo2] = destEl.value.split(',').map(Number);
+      const tas = Math.max(120, parseFloat(tasEl.value) || 480);
+      const wind = parseFloat(windEl.value) || 0;
+
+      const km = haversineKm(la1, lo1, la2, lo2);
+      const sm = km * 0.621371;
+      const nm = km * 0.539957;
+      const gs = Math.max(100, tas + wind);
+      // Add ~22 min for climb/descent routing overhead + 30 min taxi/gate block
+      const airMins = nm > 0 ? (nm / gs) * 60 + 22 : 0;
+      const blockMins = nm > 0 ? airMins + 30 : 0;
+
+      document.getElementById('out-block').textContent = nm > 0 ? fmtHm(blockMins) : '0h 00m';
+      document.getElementById('out-dist').textContent = `${Math.round(sm).toLocaleString()} mi (${Math.round(km).toLocaleString()} km)`;
+      document.getElementById('out-nm').textContent = `${Math.round(nm).toLocaleString()} NM`;
+      document.getElementById('out-gs').textContent = `${Math.round(gs)} kt (${Math.round(gs * 1.15078)} mph)`;
+      document.getElementById('out-air').textContent = nm > 0 ? fmtHm(airMins) : '0h 00m';
+    }
+
+    [origEl, destEl, tasEl, windEl].forEach((el) => el.addEventListener('input', calcFlight));
+    calcFlight();
+  </script>
+</BaseLayout>

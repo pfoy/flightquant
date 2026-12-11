@@ -1,0 +1,176 @@
+---
+import '../styles/global.css';
+import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
+import faaData from '../data/faa_status.json';
+import metarData from '../data/metars.json';
+import tsaData from '../data/tsa_volumes.json';
+import companiesData from '../data/companies.json';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonicalPath?: string;
+  ogImage?: string;
+  ogType?: 'website' | 'article';
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+}
+
+const {
+  title,
+  description = SITE_DESCRIPTION,
+  canonicalPath = Astro.url.pathname,
+  ogImage = '/images/commercial-jet.jpg',
+  ogType = 'website',
+  jsonLd,
+} = Astro.props;
+
+const fullTitle = title === SITE_NAME ? `${SITE_NAME} | Live FAA Delays, TSA Throughput & Airline Economics` : `${title} | ${SITE_NAME}`;
+const canonicalUrl = `${SITE_URL}${canonicalPath.endsWith('/') ? canonicalPath : canonicalPath + '/'}`;
+const fullOgImage = ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`;
+const currentPath = Astro.url.pathname;
+
+const orgSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsMediaOrganization',
+  name: SITE_NAME,
+  url: SITE_URL,
+  description: SITE_DESCRIPTION,
+  logo: `${SITE_URL}/favicon.svg`,
+};
+
+const schemas = [orgSchema, ...(Array.isArray(jsonLd) ? jsonLd : jsonLd ? [jsonLd] : [])];
+const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2) + 'M' : '2.48M';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS Feed`} href="/rss.xml" />
+
+    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={fullOgImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={fullOgImage} />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    {schemas.map((s) => (
+      <script type="application/ld+json" set:html={JSON.stringify(s)} />
+    ))}
+  </head>
+  <body>
+    <div class="board-strip" aria-label="Live US aviation telemetry board">
+      <div class="container board-inner">
+        <a href="/airports/" class="board-item">
+          <span class="board-tag">FAA NAS</span>
+          <span class="board-val">{faaData.activeCount} Active Advisories</span>
+        </a>
+        <a href="/airports/" class="board-item">
+          <span class="board-tag">AWC METAR</span>
+          <span class="board-val">{metarData.hubCount - metarData.nonVfrCount}/{metarData.hubCount} Hubs VFR (Peak {metarData.windiestHub.iata} {metarData.windiestHub.windKt}kt)</span>
+        </a>
+        <a href="/tsa/" class="board-item">
+          <span class="board-tag">TSA DAILY</span>
+          <span class="board-val">{latestTsaM} Screened ({tsaData.latest?.date})</span>
+        </a>
+        <a href="/airlines/" class="board-item">
+          <span class="board-tag">SEC 10-K</span>
+          <span class="board-val">${companiesData.combinedRevenueB}B Travel Sector Rev</span>
+        </a>
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand">
+          <span class="brand-mark">FQ</span>
+          <span>Flight<span class="brand-quant">Quant</span></span>
+        </a>
+        <nav class="nav-links" aria-label="Primary navigation">
+          {NAV_LINKS.map((item) => (
+            <a
+              href={item.href}
+              class:list={['nav-link', { active: currentPath === item.href || (item.href !== '/' && currentPath.startsWith(item.href)) }]}
+            >
+              {item.label}
+            </a>
+          ))}
+          <a href="/search/" class="nav-search">Search</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="container">
+        <slot />
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand">FlightQuant</div>
+            <p style="margin:0;font-size:14px;line-height:1.65;">
+              Quantitative aviation and travel intelligence built directly on live FAA NAS airport status feeds, NOAA Aviation Weather Center METARs, TSA checkpoint throughput, and SEC EDGAR 10-K filings.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Live Aviation Boards</h4>
+            <ul>
+              <li><a href="/airports/">FAA Delays &amp; Hub METARs</a></li>
+              <li><a href="/airlines/">SEC 10-K Airlines &amp; Travel</a></li>
+              <li><a href="/tsa/">TSA Passenger Throughput</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Aviation Calculators</h4>
+            <ul>
+              <li><a href="/calculators/flight-time-distance/">Flight Time &amp; Distance</a></li>
+              <li><a href="/calculators/flight-delay-compensation/">EU261 &amp; DOT Refunds</a></li>
+              <li><a href="/calculators/points-cpm/">Points Value (CPP)</a></li>
+              <li><a href="/calculators/airline-unit-economics/">RASM / CASM Unit Model</a></li>
+              <li><a href="/calculators/jet-lag-recovery/">Jet Lag Recovery</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Editorial &amp; Feeds</h4>
+            <ul>
+              <li><a href="/news/">Aviation News</a></li>
+              <li><a href="/guides/">Travel Economics Guides</a></li>
+              <li><a href="/methodology/">Data Methodology</a></li>
+              <li><a href="/editorial-policy/">Editorial Policy</a></li>
+              <li><a href="/about/">About</a> &middot; <a href="/contact/">Contact</a></li>
+              <li><a href="/rss.xml">RSS Feed</a> &middot; <a href="/sitemap-index.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div>&copy; 2026 FlightQuant. Informational aviation data only; confirm flight status directly with your operating carrier and FAA NOTAMs.</div>
+          <div>
+            <a href="/privacy/" style="color:inherit;">Privacy</a> &middot;
+            <a href="/terms/" style="color:inherit;">Terms</a> &middot;
+            <a href="/news-sitemap.xml" style="color:inherit;">News Sitemap</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

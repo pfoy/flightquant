@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllNews, formatShortDate } from '../../lib/content';
+
+const articles = getAllNews();
+---
+
+<BaseLayout
+  title="Aviation, Airline & Airport Delay News"
+  description="Data-driven aviation reporting grounded in live FAA NAS delay bulletins, NOAA METAR hub telemetry, TSA checkpoint counts, and SEC 10-K airline filings."
+>
+  <div class="page-header">
+    <p class="eyebrow">FlightQuant Newsroom</p>
+    <h1>Aviation, Airport &amp; Airline Economics News</h1>
+    <p class="lead">
+      Quantitative coverage of FAA traffic advisories, TSA passenger surges, airline unit margins, cruise line earnings, and global route economics.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {articles.map((a) => (
+      <article class="news-card">
+        <a href={`/news/${a.slug}/`}>
+          <img src={a.image} alt={a.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-amber">{a.category}</span>
+            <span>{formatShortDate(a.publishedAt)}</span>
+            <span>&middot;</span>
+            <span>{a.readTime}</span>
+          </div>
+          <h3><a href={`/news/${a.slug}/`}>{a.title}</a></h3>
+          <p class="news-excerpt">{a.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

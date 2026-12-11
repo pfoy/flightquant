@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="EU261 & US DOT Flight Delay Compensation Calculator"
+  description="Determine statutory EU261 cash compensation (EUR 250, 400, or 600) and US DOT automatic refund eligibility for delayed or canceled flights."
+>
+  <div class="page-header">
+    <p class="eyebrow">Passenger Rights Calculator</p>
+    <h1>EU261 &amp; US DOT Flight Delay Compensation</h1>
+    <p class="lead">
+      Evaluate statutory passenger cash claims under European Regulation EC 261/2004 (and UK261) alongside US Department of Transportation automatic refund rules for significant delays.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Disruption Details</h3>
+      <div class="field">
+        <label for="jurisdiction">Itinerary Jurisdiction</label>
+        <select id="jurisdiction">
+          <option value="eu">Departing EU/UK (Any Carrier) or Arriving EU/UK on EU/UK Carrier</option>
+          <option value="us">US Domestic or US-Bound Non-EU Carrier</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="distKm">Flight Distance (km)</label>
+        <input id="distKm" type="number" value="5550" min="100" max="18000" step="100" />
+      </div>
+      <div class="field">
+        <label for="delayHrs">Arrival Delay at Final Destination (Hours)</label>
+        <input id="delayHrs" type="number" value="4.5" min="0" max="48" step="0.5" />
+      </div>
+      <div class="field">
+        <label for="cause">Primary Cause of Delay</label>
+        <select id="cause">
+          <option value="carrier">Airline Controllable (Crew, Maintenance, Operations)</option>
+          <option value="weather">Extraordinary Circumstances (Severe Weather, ATC Strike)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Statutory Cash Compensation</div>
+      <div class="result-big" id="out-cash">EUR 600</div>
+      <div class="result-row">
+        <span>Applicable Rule</span>
+        <span id="out-rule">EC 261/2004 Long-Haul</span>
+      </div>
+      <div class="result-row">
+        <span>Refund Right (If You Cancel)</span>
+        <span id="out-refund">Eligible (Delay >= 5h EU / 3h+ US)</span>
+      </div>
+      <div class="result-row">
+        <span>Duty of Care (Meals / Hotel)</span>
+        <span id="out-care">Required Regardless of Cause</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const jurEl = document.getElementById('jurisdiction');
+    const distEl = document.getElementById('distKm');
+    const delayEl = document.getElementById('delayHrs');
+    const causeEl = document.getElementById('cause');
+
+    function calcComp() {
+      const jur = jurEl.value;
+      const km = Math.max(0, parseFloat(distEl.value) || 0);
+      const hrs = Math.max(0, parseFloat(delayEl.value) || 0);
+      const cause = causeEl.value;
+
+      let cash = '$0';
+      let rule = 'No Statutory Cash Penalty';
+      let refund = 'Standard Fare Rules';
+      let care = 'Carrier Policy Only';
+
+      if (jur === 'eu') {
+        care = hrs >= 2 ? 'Meals, Comms & Hotel (If Overnight)' : 'Below 2h Threshold';
+        refund = hrs >= 5 ? 'Full Cash Refund Eligible' : 'Only If Canceled';
+        if (cause === 'weather') {
+          cash = 'EUR 0 (Exempt)';
+          rule = 'Extraordinary Circumstance Exemption';
+        } else if (hrs < 3) {
+          cash = 'EUR 0';
+          rule = 'Under 3-Hour EU261 Arrival Threshold';
+        } else if (km <= 1500) {
+          cash = 'EUR 250';
+          rule = 'EC 261/2004 Short-Haul (<= 1,500 km)';
+        } else if (km <= 3500) {
+          cash = 'EUR 400';
+          rule = 'EC 261/2004 Medium-Haul (1,500 to 3,500 km)';
+        } else {
+          cash = hrs >= 4 ? 'EUR 600' : 'EUR 300 (50% Tier)';
+          rule = 'EC 261/2004 Long-Haul (> 3,500 km)';
+        }
+      } else {
+        const isIntl = km > 4500;
+        const dotThresh = isIntl ? 6 : 3;
+        cash = '$0 Cash Penalty';
+        rule = 'US DOT Automatic Cash Refund Rule';
+        refund = hrs >= dotThresh ? `Automatic Cash Refund Eligible (>= ${dotThresh}h)` : `Under ${dotThresh}h US DOT Threshold`;
+        care = cause === 'carrier' && hrs >= 3 ? 'Meals / Rebooking (DOT Dashboard Commitment)' : 'Weather Exempt from Vouchers';
+      }
+
+      document.getElementById('out-cash').textContent = cash;
+      document.getElementById('out-rule').textContent = rule;
+      document.getElementById('out-refund').textContent = refund;
+      document.getElementById('out-care').textContent = care;
+    }
+
+    [jurEl, distEl, delayEl, causeEl].forEach((el) => el.addEventListener('input', calcComp));
+    calcComp();
+  </script>
+</BaseLayout>

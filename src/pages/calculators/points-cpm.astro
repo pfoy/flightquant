@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Frequent Flyer Miles & Points Value Calculator (Cents Per Point)"
+  description="Calculate exact Cents Per Point (CPP) value of airline miles or credit card points net of award taxes and carrier surcharges."
+>
+  <div class="page-header">
+    <p class="eyebrow">Loyalty Economics Calculator</p>
+    <h1>Frequent Flyer Miles &amp; Points Value (CPP)</h1>
+    <p class="lead">
+      Compare an airline cash fare against an award redemption after subtracting taxes, fees, and foregone earned miles to see your exact net Cents Per Point (CPP).
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Ticket &amp; Award Inputs</h3>
+      <div class="field">
+        <label for="cashFare">Equivalent Cash Ticket Price ($)</label>
+        <input id="cashFare" type="number" value="1450" min="20" step="10" />
+      </div>
+      <div class="field">
+        <label for="ptsReq">Points / Miles Required</label>
+        <input id="ptsReq" type="number" value="65000" min="1000" step="1000" />
+      </div>
+      <div class="field">
+        <label for="awardTax">Award Taxes &amp; Carrier Surcharges ($)</label>
+        <input id="awardTax" type="number" value="185" min="0" step="5" />
+      </div>
+      <div class="field">
+        <label for="bench">Target Baseline Value (Cents Per Point)</label>
+        <input id="bench" type="number" value="1.5" min="0.5" max="5" step="0.1" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Net Redemption Yield</div>
+      <div class="result-big" id="out-cpp">1.95&cent; / pt</div>
+      <div class="result-row">
+        <span>Net Cash Saved</span>
+        <span id="out-saved">$1,265.00</span>
+      </div>
+      <div class="result-row">
+        <span>Spread vs. Baseline</span>
+        <span id="out-spread">+0.45&cent; / pt</span>
+      </div>
+      <div class="result-row">
+        <span>Implied Point Bundle Value</span>
+        <span id="out-bundle">$975.00 at baseline</span>
+      </div>
+      <div class="result-row">
+        <span>Recommendation</span>
+        <span id="out-rec">Redeem Points (Above Target)</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const cashEl = document.getElementById('cashFare');
+    const ptsEl = document.getElementById('ptsReq');
+    const taxEl = document.getElementById('awardTax');
+    const benchEl = document.getElementById('bench');
+
+    function calcCpp() {
+      const cash = Math.max(0, parseFloat(cashEl.value) || 0);
+      const pts = Math.max(1, parseFloat(ptsEl.value) || 1);
+      const tax = Math.max(0, parseFloat(taxEl.value) || 0);
+      const bench = Math.max(0.1, parseFloat(benchEl.value) || 1.5);
+
+      const saved = Math.max(0, cash - tax);
+      const cpp = (saved / pts) * 100;
+      const spread = cpp - bench;
+      const baseBundle = (pts * bench) / 100;
+
+      let rec = 'Pay Cash (Save Points)';
+      if (cpp >= bench + 0.5) rec = 'Strong Redemption (High Yield)';
+      else if (cpp >= bench) rec = 'Redeem Points (Above Target)';
+
+      document.getElementById('out-cpp').textContent = cpp.toFixed(2) + '¢ / pt';
+      document.getElementById('out-saved').textContent = '$' + saved.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      document.getElementById('out-spread').textContent = (spread >= 0 ? '+' : '') + spread.toFixed(2) + '¢ / pt';
+      document.getElementById('out-bundle').textContent = '$' + Math.round(baseBundle).toLocaleString() + ' at baseline';
+      document.getElementById('out-rec').textContent = rec;
+    }
+
+    [cashEl, ptsEl, taxEl, benchEl].forEach((el) => el.addEventListener('input', calcCpp));
+    calcCpp();
+  </script>
+</BaseLayout>

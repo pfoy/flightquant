@@ -1,0 +1,101 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="Airline Unit Economics Calculator (ASM, RASM, CASM & Breakeven Load Factor)"
+  description="Model commercial airline flight economics: Available Seat Miles (ASM), Revenue Passenger Miles (RPM), RASM, CASM, breakeven load factor, and flight operating profit."
+>
+  <div class="page-header">
+    <p class="eyebrow">Airline Finance Model</p>
+    <h1>Airline Unit Economics (RASM / CASM) Calculator</h1>
+    <p class="lead">
+      Commercial carriers live and die on the spread between Revenue per Available Seat Mile (RASM) and Cost per Available Seat Mile (CASM). Stress-test any route below.
+    </p>
+  </div>
+
+  <div class="calc-grid">
+    <div class="card">
+      <h3 style="margin-bottom:14px;">Flight &amp; Cost Assumptions</h3>
+      <div class="field">
+        <label for="seats">Aircraft Seat Capacity</label>
+        <input id="seats" type="number" value="180" min="30" max="550" step="5" />
+      </div>
+      <div class="field">
+        <label for="stage">Stage Length (Statute Miles)</label>
+        <input id="stage" type="number" value="1200" min="100" max="9500" step="50" />
+      </div>
+      <div class="field">
+        <label for="lf">Passenger Load Factor (%)</label>
+        <input id="lf" type="number" value="84" min="20" max="100" step="1" />
+      </div>
+      <div class="field">
+        <label for="fare">Average All-In Fare + Ancillaries per Pax ($)</label>
+        <input id="fare" type="number" value="235" min="30" max="3000" step="5" />
+      </div>
+      <div class="field">
+        <label for="casm">Total Operating CASM (Cents per ASM)</label>
+        <input id="casm" type="number" value="14.8" min="5" max="35" step="0.2" />
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Flight Operating Profit / (Loss)</div>
+      <div class="result-big" id="out-profit">$3,562</div>
+      <div class="result-row">
+        <span>Available Seat Miles (ASM)</span>
+        <span id="out-asm">216,000 ASM</span>
+      </div>
+      <div class="result-row">
+        <span>RASM vs. CASM Spread</span>
+        <span id="out-spread">16.45¢ vs. 14.80¢ (+1.65¢)</span>
+      </div>
+      <div class="result-row">
+        <span>Total Flight Revenue / Cost</span>
+        <span id="out-revcost">$35,532 / $31,968</span>
+      </div>
+      <div class="result-row">
+        <span>Breakeven Load Factor</span>
+        <span id="out-belf">75.6% (136 pax)</span>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    const seatsEl = document.getElementById('seats');
+    const stageEl = document.getElementById('stage');
+    const lfEl = document.getElementById('lf');
+    const fareEl = document.getElementById('fare');
+    const casmEl = document.getElementById('casm');
+
+    function calcAirline() {
+      const seats = Math.max(1, parseFloat(seatsEl.value) || 180);
+      const stage = Math.max(1, parseFloat(stageEl.value) || 1200);
+      const lf = Math.min(100, Math.max(1, parseFloat(lfEl.value) || 84)) / 100;
+      const fare = Math.max(1, parseFloat(fareEl.value) || 235);
+      const casmCents = Math.max(1, parseFloat(casmEl.value) || 14.8);
+
+      const asm = seats * stage;
+      const pax = seats * lf;
+      const rev = pax * fare;
+      const cost = (asm * casmCents) / 100;
+      const profit = rev - cost;
+      const rasmCents = (rev / asm) * 100;
+      const spread = rasmCents - casmCents;
+      const bePax = cost / fare;
+      const beLf = (bePax / seats) * 100;
+
+      document.getElementById('out-profit').textContent =
+        (profit < 0 ? '-$' : '$') + Math.round(Math.abs(profit)).toLocaleString();
+      document.getElementById('out-asm').textContent = Math.round(asm).toLocaleString() + ' ASM';
+      document.getElementById('out-spread').textContent =
+        `${rasmCents.toFixed(2)}¢ vs. ${casmCents.toFixed(2)}¢ (${spread >= 0 ? '+' : ''}${spread.toFixed(2)}¢)`;
+      document.getElementById('out-revcost').textContent =
+        `$${Math.round(rev).toLocaleString()} / $${Math.round(cost).toLocaleString()}`;
+      document.getElementById('out-belf').textContent = `${beLf.toFixed(1)}% (${Math.ceil(bePax)} pax)`;
+    }
+
+    [seatsEl, stageEl, lfEl, fareEl, casmEl].forEach((el) => el.addEventListener('input', calcAirline));
+    calcAirline();
+  </script>
+</BaseLayout>

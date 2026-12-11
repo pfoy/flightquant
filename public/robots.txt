@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flightquant.com/sitemap-index.xml
+Sitemap: https://flightquant.com/news-sitemap.xml

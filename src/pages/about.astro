@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="About FlightQuant" description="About FlightQuant's quantitative aviation, airport delay, TSA volume, and airline economics platform.">
+  <div class="article-wrap">
+    <p class="eyebrow">About</p>
+    <h1>About FlightQuant</h1>
+    <div class="prose">
+      <p>
+        FlightQuant is a quantitative aviation and travel economics publication built directly on official public federal feeds: the FAA National Airspace System status API, NOAA Aviation Weather Center hub METARs, daily TSA checkpoint passenger volumes, and audited SEC EDGAR Form 10-K airline and hospitality filings.
+      </p>
+      <p>
+        Whether you are tracking real-time wind delays at LaGuardia, analyzing Delta vs. American profit margins, checking EU261 cash compensation eligibility, or valuing frequent flyer point transfers, FlightQuant turns raw aviation data into clear numbers.
+      </p>
+      <p>
+        Contact our aviation desk at <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

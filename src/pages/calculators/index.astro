@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CALCULATORS } from '../../config';
+---
+
+<BaseLayout
+  title="Aviation, Airline Economics & Flight Calculators"
+  description="Five interactive aviation calculators for Great-Circle flight time and distance, EU261 and US DOT delay compensation, points CPP value, airline RASM/CASM unit economics, and jet lag recovery."
+>
+  <div class="page-header">
+    <p class="eyebrow">FlightQuant Engineering &amp; Passenger Tools</p>
+    <h1>Aviation &amp; Travel Economics Calculators</h1>
+    <p class="lead">
+      Instant browser-native calculators covering Great-Circle navigation, statutory passenger delay claims, frequent flyer redemption yields, airline seat-mile unit economics, and circadian jet lag math.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {CALCULATORS.map((c) => (
+      <div class="card" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;">
+        <div>
+          <span class="badge badge-navy" style="margin-bottom:10px;">{c.category}</span>
+          <h3><a href={`/calculators/${c.slug}/`} style="color:var(--ink);">{c.title}</a></h3>
+          <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0 0;">{c.description}</p>
+        </div>
+        <a href={`/calculators/${c.slug}/`} class="section-link">Launch Calculator &rarr;</a>
+      </div>
+    ))}
+  </div>
+</BaseLayout>

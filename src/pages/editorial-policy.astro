@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { EDITORIAL_EMAIL } from '../config';
+---
+
+<BaseLayout title="Editorial Policy" description="FlightQuant editorial standards, source verification, and correction guidelines.">
+  <div class="article-wrap">
+    <p class="eyebrow">Editorial Standards</p>
+    <h1>Editorial Policy &amp; Corrections</h1>
+    <div class="prose">
+      <p>
+        Every article and scoreboard on FlightQuant cites official FAA, NOAA, TSA, DOT, or SEC primary-source filings. We distinguish clearly between verified operational telemetry, audited financial statements, and model-based calculator estimates.
+      </p>
+      <p>
+        FlightQuant is an informational publication and is not an official air traffic control, flight-planning, or legal advisory service. Pilots must obtain official FAA preflight briefings, and passengers should confirm schedules directly with their operating airline.
+      </p>
+      <p>
+        Report data issues or factual corrections to <a href={`mailto:${EDITORIAL_EMAIL}`}>{EDITORIAL_EMAIL}</a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

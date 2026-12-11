@@ -1,0 +1,33 @@
+import type { APIRoute } from 'astro';
+import { CALCULATORS } from '../config';
+import { getAllNews, getAllGuides } from '../lib/content';
+
+export const GET: APIRoute = () => {
+  const items = [
+    { type: 'Tracker', title: 'Live FAA Airport Delays & 15-Hub METARs', url: '/airports/', excerpt: 'Real-time FAA NAS ground stops, delays, and NOAA Aviation Weather Center hub METARs.' },
+    { type: 'Tracker', title: 'Airlines, Cruises & Travel SEC 10-K Financials', url: '/airlines/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 public travel giants.' },
+    { type: 'Tracker', title: 'TSA Daily Checkpoint Passenger Volumes', url: '/tsa/', excerpt: 'Official daily US TSA airport screening counts, 7-day average, and 2026 peak travel days.' },
+    ...CALCULATORS.map((c) => ({
+      type: 'Calculator',
+      title: c.title,
+      url: `/calculators/${c.slug}/`,
+      excerpt: c.description,
+    })),
+    ...getAllNews().map((n) => ({
+      type: 'News',
+      title: n.title,
+      url: `/news/${n.slug}/`,
+      excerpt: n.excerpt,
+    })),
+    ...getAllGuides().map((g) => ({
+      type: 'Guide',
+      title: g.title,
+      url: `/guides/${g.slug}/`,
+      excerpt: g.excerpt,
+    })),
+  ];
+
+  return new Response(JSON.stringify(items), {
+    headers: { 'Content-Type': 'application/json; charset=utf-8' },
+  });
+};

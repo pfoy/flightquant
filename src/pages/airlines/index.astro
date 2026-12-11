@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import companiesData from '../../data/companies.json';
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'SEC EDGAR 10-K Financial Scoreboard: Airlines, Cruises & Travel Giants',
+  description: 'Verified SEC Form 10-K annual revenue, net income, net margin, operating cash flow, and cash holdings across 12 public airlines, cruise lines, and travel platforms.',
+  creator: { '@type': 'Organization', name: 'U.S. Securities and Exchange Commission (EDGAR)' },
+  dateModified: companiesData.fetchedAt,
+};
+---
+
+<BaseLayout
+  title="Airlines, Cruises & Travel Giants SEC 10-K Financials"
+  description="Compare SEC Form 10-K annual revenue, net income, profit margins, and cash flow across Delta, United, American, Southwest, Royal Caribbean, Carnival, Marriott, Hilton, Airbnb, and Booking."
+  jsonLd={datasetSchema}
+>
+  <div class="page-header">
+    <p class="eyebrow">Live SEC EDGAR XBRL 10-K Scoreboard</p>
+    <h1>Airlines, Cruises &amp; Global Travel Financials</h1>
+    <p class="lead">
+      Verified annual Form 10-K financials across {companiesData.companyCount} publicly traded airlines, cruise operators, hotel chains, and online travel marketplaces totaling ${companiesData.combinedRevenueB} billion in combined revenue.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Combined 12-Co Revenue</div>
+      <div class="kpi-value">${companiesData.combinedRevenueB}B</div>
+      <div class="kpi-sub">Audited SEC Form 10-K filings</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">US Airlines Revenue</div>
+      <div class="kpi-value">${companiesData.usAirlinesRevenueB}B</div>
+      <div class="kpi-sub">DAL, UAL, AAL, LUV, ALK, JBLU</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Combined Net Income</div>
+      <div class="kpi-value" style="color:var(--green);">${companiesData.combinedNetIncomeB}B</div>
+      <div class="kpi-sub">Across 12 tracked issuers</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Profit Margin</div>
+      <div class="kpi-value" style="color:var(--navy);">RCL 23.8%</div>
+      <div class="kpi-sub">Royal Caribbean ($4.27B NI)</div>
+    </div>
+  </div>
+
+  <div class="filter-bar">
+    <input id="co-search" type="search" placeholder="Filter by ticker (DAL, UAL, RCL, ABNB) or sector (Airline, Cruise, Hospitality)..." />
+  </div>
+
+  <div class="table-wrap">
+    <table id="co-table">
+      <thead>
+        <tr>
+          <th>Ticker</th>
+          <th>Company</th>
+          <th>Segment</th>
+          <th class="num">Revenue</th>
+          <th class="num">Net Income</th>
+          <th class="num">Net Margin</th>
+          <th class="num">Op Cash Flow</th>
+          <th class="num">FY End</th>
+        </tr>
+      </thead>
+      <tbody>
+        {companiesData.companies.map((c) => (
+          <tr data-text={`${c.ticker} ${c.name} ${c.sector}`.toLowerCase()}>
+            <td><span class="iata-pill">{c.ticker}</span></td>
+            <td style="font-weight:700;">{c.name}</td>
+            <td><span class="badge badge-navy">{c.sector}</span></td>
+            <td class="num" style="font-weight:700;">${c.revenueB.toFixed(2)}B</td>
+            <td class="num" style={c.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--green);font-weight:700;'}>
+              {c.netIncomeB < 0 ? `-$${Math.abs(c.netIncomeB).toFixed(2)}B` : `$${c.netIncomeB.toFixed(2)}B`}
+            </td>
+            <td class="num">{c.netMarginPct !== null ? `${c.netMarginPct.toFixed(1)}%` : 'N/A'}</td>
+            <td class="num">${c.operatingCashFlowB.toFixed(2)}B</td>
+            <td class="num" style="color:var(--ink-muted);">{c.fiscalYearEnd}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('co-search');
+    const rows = Array.from(document.querySelectorAll('#co-table tbody tr'));
+    qEl.addEventListener('input', () => {
+      const q = (qEl.value || '').trim().toLowerCase();
+      for (const r of rows) {
+        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+      }
+    });
+  </script>
+</BaseLayout>

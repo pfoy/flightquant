@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Page Not Found (404)" description="The requested FlightQuant route could not be found.">
+  <div class="article-wrap" style="text-align:center;padding:48px 0;">
+    <p class="eyebrow">HTTP 404</p>
+    <h1>Flight Route Not Found</h1>
+    <p class="lead" style="margin:0 auto 24px;">
+      The page you requested has moved or does not exist. Jump back to our live FAA, TSA, and airline boards below.
+    </p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+      <a href="/" class="btn">Homepage</a>
+      <a href="/airports/" class="btn" style="background:#b45309;">Live Airport Delays</a>
+      <a href="/airlines/" class="btn" style="background:#101724;">SEC Airlines Board</a>
+    </div>
+  </div>
+</BaseLayout>

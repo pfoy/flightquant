@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "how-to-read-airport-metar-flight-categories-vfr-mvfr-ifr-lifr",
+    "title": "How to Read Airport METARs: VFR, MVFR, IFR, and LIFR Explained",
+    "category": "Aviation Weather",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/airport-tower.jpg",
+    "imageAlt": "Control tower monitoring runway visibility and wind conditions",
+    "excerpt": "Decode standard NOAA Aviation Weather Center METAR strings and learn why IFR ceilings slash major hub arrival acceptance rates.",
+    "keyFacts": [
+      { "label": "VFR Threshold", "value": "> 3,000 ft & > 5 SM" },
+      { "label": "IFR Threshold", "value": "< 1,000 ft or < 3 SM" },
+      { "label": "Update Cadence", "value": "Hourly + SPECI" }
+    ],
+    "sections": [
+      {
+        "heading": "The Four FAA Flight Categories",
+        "paragraphs": [
+          "Every commercial airport broadcasts standardized hourly Meteorological Aerodrome Reports (METARs) summarizing surface wind, horizontal visibility in statute miles (SM), cloud ceiling height above ground level, temperature/dewpoint, and altimeter setting. Pilots and dispatchers group these readings into four color-coded flight categories.",
+          "VFR (Visual Flight Rules) requires ceilings above 3,000 feet and visibility above 5 miles. MVFR (Marginal VFR) spans 1,000 to 3,000 feet or 3 to 5 miles visibility. IFR (Instrument Flight Rules) triggers below 1,000 feet or 3 miles, and LIFR (Low IFR) marks severe fog or low stratus below 500 feet or 1 mile visibility."
+        ]
+      },
+      {
+        "heading": "Why Ceilings Trigger FAA Ground Delay Programs",
+        "paragraphs": [
+          "Even though every modern airliner can fly blind on Instrument Landing Systems (ILS), low ceilings eliminate closely spaced parallel visual approaches at hubs like San Francisco (SFO), Newark (EWR), and LaGuardia (LGA). Dropping from dual visual landings to single-stream instrument spacing can cut hourly airport arrival capacity by 35% to 50%, instantly triggering FAA Ground Delay Programs."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "faa-ground-stop-vs-ground-delay-program-explained",
+    "title": "FAA Ground Stop vs. Ground Delay Program (GDP): How Airspace Bottlenecks Work",
+    "category": "Air Traffic Control",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/cockpit-instruments.jpg",
+    "imageAlt": "Flight deck instrumentation used during instrument traffic management",
+    "excerpt": "The operational difference between an FAA Ground Stop, an EDCT Ground Delay Program, and local runway wind delays.",
+    "keyFacts": [
+      { "label": "Ground Stop", "value": "Zero Departures Allowed" },
+      { "label": "GDP Tool", "value": "EDCT Slot Control" },
+      { "label": "Managing Body", "value": "FAA ATCSCC" }
+    ],
+    "sections": [
+      {
+        "heading": "Ground Stop vs. Ground Delay Program",
+        "paragraphs": [
+          "When thunderstorms, snowplows, or sudden runway closures slash capacity at a hub airport, the FAA Air Traffic Control System Command Center (ATCSCC) prevents dangerous airborne holding stacks by holding flights on the ground at their origin airports.",
+          "A Ground Stop is the bluntest tool: zero aircraft bound for the affected hub may take off until a specified update time. A Ground Delay Program (GDP) is more surgical, assigning each inbound flight an Expect Departure Clearance Time (EDCT) that meters arrivals smoothly to match the hub's reduced hourly landing rate."
+        ]
+      },
+      {
+        "heading": "Why Delays Cascade Across Clear-Sky Cities",
+        "paragraphs": [
+          "Because US hub-and-spoke airlines reuse each narrowbody jet on 4 to 6 daily legs, a 90-minute afternoon GDP in Newark or Chicago ripples downline into clear-weather cities hours later as aircraft and flight crews miss scheduled turnaround windows."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "airline-rasm-casm-and-breakeven-load-factor-guide",
+    "title": "Airline Economics 101: ASM, RASM, CASM, and Breakeven Load Factor",
+    "category": "Airline Finance",
+    "updatedAt": "2026-12-11",
+    "readTime": "6 min read",
+    "image": "/images/commercial-jet.jpg",
+    "imageAlt": "Commercial jetliner departing a hub airport runway",
+    "excerpt": "How institutional analysts measure commercial airline unit revenue, unit cost ex-fuel, and why a 2-cent spread determines billion-dollar profits.",
+    "keyFacts": [
+      { "label": "Capacity Unit", "value": "ASM (Seats x Miles)" },
+      { "label": "Unit Revenue", "value": "RASM (Cents / ASM)" },
+      { "label": "Unit Cost", "value": "CASM (Cents / ASM)" }
+    ],
+    "sections": [
+      {
+        "heading": "Core Seat-Mile Building Blocks",
+        "paragraphs": [
+          "An airline's factory output is measured in Available Seat Miles (ASM): the number of seats on an aircraft multiplied by the distance flown in statute miles. Revenue Passenger Miles (RPM) count only occupied seats multiplied by distance. Dividing RPM by ASM produces the passenger Load Factor.",
+          "Dividing total operating revenue by ASM yields RASM (Revenue per Available Seat Mile), typically 14 to 20 cents at US network carriers. Dividing total operating expenses by ASM yields CASM (Cost per Available Seat Mile)."
+        ]
+      },
+      {
+        "heading": "The Razor-Thin Margin Math",
+        "paragraphs": [
+          "Operating profit per seat mile equals RASM minus CASM. Analysts also track CASM-ex (unit cost excluding volatile jet fuel and profit sharing) to judge management's underlying labor, maintenance, and airport fee discipline. At a 180-seat jet flying 1,200 miles (216,000 ASMs), a 1.65-cent positive spread generates roughly $3,560 in flight-level operating profit."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "frequent-flyer-points-cents-per-point-valuation-guide",
+    "title": "Frequent Flyer Points Math: How to Calculate True Cents Per Point (CPP)",
+    "category": "Loyalty Economics",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/airport-terminal.jpg",
+    "imageAlt": "Airport departure concourse with travelers boarding flights",
+    "excerpt": "Why headline award charts mislead travelers unless you deduct carrier fuel surcharges and compare against realistic cash fares.",
+    "keyFacts": [
+      { "label": "Formula", "value": "(Cash - Tax) / Points" },
+      { "label": "Economy Benchmark", "value": "1.1 to 1.5 cents/pt" },
+      { "label": "Business Sweet Spot", "value": "2.5 to 5.0+ cents/pt" }
+    ],
+    "sections": [
+      {
+        "heading": "The Exact Net CPP Formula",
+        "paragraphs": [
+          "To value any mileage redemption honestly, take the lowest realistic cash fare you would actually pay for an equivalent itinerary, subtract the award taxes and carrier-imposed surcharges (YQ/YR fees), and divide by total points required.",
+          "For example, if a transatlantic cash fare is $1,450 and an award costs 65,000 miles plus $185 in taxes, your net cash saved is $1,265, producing a yield of 1.95 cents per point."
+        ]
+      },
+      {
+        "heading": "Avoiding High-Surcharge Traps",
+        "paragraphs": [
+          "Several European and Asian loyalty programs attach $400 to $900 in carrier surcharges to long-haul awards. Always verify net CPP after surcharges: paying 60,000 miles plus $700 on a $950 economy ticket yields just 0.42 cents per point, far worse than paying cash."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "eu261-and-us-dot-passenger-rights-complete-reference",
+    "title": "EU261 vs. US DOT Flight Delay & Refund Rights: Complete Quantitative Reference",
+    "category": "Passenger Rights",
+    "updatedAt": "2026-12-11",
+    "readTime": "5 min read",
+    "image": "/images/wing-clouds.jpg",
+    "imageAlt": "View from passenger window looking over aircraft wing during flight",
+    "excerpt": "Exact distance tiers, arrival delay clocks, extraordinary-circumstance exemptions, and automatic US DOT refund rules every frequent flyer should know.",
+    "keyFacts": [
+      { "label": "EU Short / Med / Long", "value": "EUR 250 / 400 / 600" },
+      { "label": "US Domestic Refund", "value": ">= 3 Hours Delay" },
+      { "label": "US Intl Refund", "value": ">= 6 Hours Delay" }
+    ],
+    "sections": [
+      {
+        "heading": "How the EU261 Arrival Clock Works",
+        "paragraphs": [
+          "Under European Court of Justice precedent, delay duration is measured when at least one cabin door opens at the final ticketed destination, not when the wheels touch the runway. If an airline-controllable delay hits 3 hours on routes under 1,500 km, statutory compensation is EUR 250; between 1,500 and 3,500 km it is EUR 400; over 3,500 km it reaches EUR 600 at 4+ hours (EUR 300 between 3 and 4 hours)."
+        ]
+      },
+      {
+        "heading": "US DOT Automatic Refund Rules",
+        "paragraphs": [
+          "In the United States, carriers are legally bound to issue automatic cash refunds (not expiring flight credits) when a flight is canceled or significantly changed (3+ hours domestic, 6+ hours international) and the traveler chooses not to accept alternative transportation."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "great-circle-navigation-and-jet-stream-routing-explained",
+    "title": "Great-Circle Routes & Jet Stream Tracks: Why Planes Curve Near the Poles",
+    "category": "Flight Operations",
+    "updatedAt": "2026-12-11",
+    "readTime": "4 min read",
+    "image": "/images/cruise-ship.jpg",
+    "imageAlt": "Global maritime and oceanic transit corridor beneath open sky",
+    "excerpt": "Why flat Mercator map lines distort flight distance and how dispatchers trade extra Great-Circle miles for 100-knot tailwinds.",
+    "keyFacts": [
+      { "label": "Earth Radius", "value": "6,371 km (3,440 NM)" },
+      { "label": "Typical Cruise TAS", "value": "465 to 495 knots" },
+      { "label": "Jet Core Altitude", "value": "FL340 to FL390" }
+    ],
+    "sections": [
+      {
+        "heading": "Shortest Path on a Sphere",
+        "paragraphs": [
+          "On a spherical Earth, the shortest distance between any two airports is a Great-Circle arc, computed using the Haversine formula. When projected onto a flat Mercator map, northern hemisphere Great-Circle paths appear to curve dramatically northward over Greenland, Iceland, or the Arctic Circle."
+        ]
+      },
+      {
+        "heading": "Minimum-Time Tracks vs. Minimum-Distance Tracks",
+        "paragraphs": [
+          "Airlines rarely fly the pure geometric Great-Circle line over oceans. Instead, flight-planning software computes a Minimum-Time Track (MTT) that bends southward to ride an eastbound jet streak or climbs north to dodge a 120-knot westbound headwind, saving both fuel and gate-to-gate block time."
+        ]
+      }
+    ]
+  }
+]

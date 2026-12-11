@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getAllGuides } from '../../lib/content';
+
+const guides = getAllGuides();
+---
+
+<BaseLayout
+  title="Aviation Operations & Travel Economics Guides"
+  description="Evergreen quantitative reference guides on reading airport METARs, FAA ground delay programs, EU261 compensation, airline RASM/CASM metrics, and frequent flyer points valuations."
+>
+  <div class="page-header">
+    <p class="eyebrow">FlightQuant Reference Library</p>
+    <h1>Aviation &amp; Travel Economics Guides</h1>
+    <p class="lead">
+      Quantitative explainers on airspace control, aviation weather codes, airline unit profitability, passenger compensation statutes, and loyalty math.
+    </p>
+  </div>
+
+  <div class="grid-3">
+    {guides.map((g) => (
+      <article class="news-card">
+        <a href={`/guides/${g.slug}/`}>
+          <img src={g.image} alt={g.imageAlt} width="1200" height="675" loading="lazy" />
+        </a>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span class="badge badge-navy">{g.category}</span>
+            <span>{g.readTime}</span>
+          </div>
+          <h3><a href={`/guides/${g.slug}/`}>{g.title}</a></h3>
+          <p class="news-excerpt">{g.excerpt}</p>
+        </div>
+      </article>
+    ))}
+  </div>
+</BaseLayout>

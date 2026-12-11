@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Data Methodology" description="How FlightQuant ingests FAA NAS advisories, NOAA METAR telemetry, TSA checkpoint counts, and SEC Form 10-K financials.">
+  <div class="article-wrap">
+    <p class="eyebrow">Methodology</p>
+    <h1>Aviation Data &amp; Financial Methodology</h1>
+    <div class="prose">
+      <h2>Primary Telemetry Sources</h2>
+      <ul>
+        <li><strong>FAA National Airspace System (NAS):</strong> Pulled directly from <code>nasstatus.faa.gov/api/airport-status-information</code> covering active Ground Stops, Ground Delay Programs, Arrival/Departure Delays, and Airport Closures.</li>
+        <li><strong>NOAA Aviation Weather Center METARs:</strong> Pulled via <code>aviationweather.gov/api/data/metar</code> across 15 major US commercial hub ICAO stations with flight categories (VFR, MVFR, IFR, LIFR), surface wind knots, gusts, and altimeter pressure.</li>
+        <li><strong>TSA Checkpoint Volumes:</strong> Parsed from official Transportation Security Administration daily passenger screening records published on <code>tsa.gov</code>.</li>
+        <li><strong>SEC EDGAR XBRL Filings:</strong> Extracted directly from <code>data.sec.gov/api/xbrl/companyfacts</code> annual Form 10-K disclosures for US airlines, cruise operators, global hotels, and online travel marketplaces.</li>
+      </ul>
+    </div>
+  </div>
+</BaseLayout>

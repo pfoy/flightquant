@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt",
+    "title": "FAA Logs Increasing Departure Delays at LaGuardia and San Diego as Hub Winds Gust to 27 Knots",
+    "category": "Airport Operations",
+    "publishedAt": "2026-12-11T22:35:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airspace Desk",
+    "image": "/images/airport-tower.jpg",
+    "imageAlt": "Airport air traffic control tower overlooking commercial runways",
+    "excerpt": "Live FAA NAS advisories show 16 to 30 minute increasing departure delays at LGA and SAN alongside 20 to 27 knot crosswind gusts across New York and Dallas hubs.",
+    "keyTakeaways": [
+      "FAA NAS status lists 10 active airport advisories as of 22:32 UTC on December 11, led by increasing 16 to 30 minute departure delays at LaGuardia (LGA) and San Diego (SAN).",
+      "NOAA Aviation Weather Center METARs show Dallas/Fort Worth (DFW) as the windiest major hub at 22 knots gusting 27 knots, while Newark (23 kt), LaGuardia (21 kt), and JFK (20 kt) battle brisk gusts.",
+      "Seattle-Tacoma (SEA) is the sole major hub reporting MVFR ceilings among the 15 tracked US airports."
+    ],
+    "body": [
+      "Evening push operations across the US National Airspace System are running under localized wind and traffic compression constraints on December 11, with live FAA NAS telemetry reporting 10 active airport advisories nationwide. Both New York LaGuardia (LGA) and San Diego International (SAN) are experiencing increasing departure delays averaging 16 to 30 minutes.",
+      "At LaGuardia, FAA air traffic managers cited wind-driven runway configuration limits (WX:WIND RY CONFIG) as gusty surface flow forced departures onto tighter spacing patterns. Live NOAA Aviation Weather Center METAR telemetry confirms gusting conditions across the entire New York metro airspace: Newark Liberty (EWR) reported gusts to 23 knots, LaGuardia gusted to 21 knots, and JFK clocked 20-knot gusts despite clear VFR visibility.",
+      "Further south, Dallas/Fort Worth International (DFW) registered the strongest sustained surface winds of all 15 tracked US commercial hubs at 22 knots with peak gusts reaching 27 knots under warm 70 F clear skies. On the West Coast, San Diego's single-runway layout triggered 16 to 30 minute departure queues driven by compacted demand volume, while Seattle-Tacoma (SEA) posted Marginal VFR (MVFR) conditions at 44 F.",
+      "Separately, FAA NAS closure bulletins flagged active Prior Permission Required (PPR) restrictions on non-scheduled transient general aviation traffic at Fort Lauderdale (FLL), Newark (EWR), Los Angeles (LAX), Las Vegas (LAS), and San Diego (SAN), alongside overnight curfew windows at John Wayne Airport (SNA).",
+      "Travelers facing evening delays can check real-time hub METAR flight categories on FlightQuant's Live Airport Board and verify statutory cash refund thresholds with our EU261 & US DOT Delay Compensation Calculator."
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
+    ]
+  },
+  {
+    "slug": "tsa-screens-248-million-travelers-ahead-of-peak-december-holiday-rush",
+    "title": "TSA Screens 2.48 Million Travelers on Thursday as US Air Travel Holds Above 2.19M Weekly Pace",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-11T21:10:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Demand Desk",
+    "image": "/images/airport-terminal.jpg",
+    "imageAlt": "Passengers waiting at airport departure gates with overhead flight displays",
+    "excerpt": "Official TSA checkpoint logs record 2,482,798 screened flyers on December 10, keeping the rolling 7-day average at 2,198,847 following November's 3.04M peak day.",
+    "keyTakeaways": [
+      "TSA screened 2,482,798 passengers across US airport checkpoints on Thursday, December 10, 2026.",
+      "Rolling 7-day throughput stands at 2,198,847 passengers per day, anchored by strong Thursday, Friday, and Sunday leisure-business overlap.",
+      "The 2026 year-to-date single-day record sits at 3,043,874 passengers screened on Thanksgiving Sunday, November 29."
+    ],
+    "body": [
+      "US commercial air travel demand is entering the mid-December holiday ramp at brisk capacity, with official Transportation Security Administration logs showing 2,482,798 passengers screened nationwide on Thursday, December 10. That single-day volume sits nearly 284,000 travelers above the rolling 7-day average of 2,198,847.",
+      "Recent daily checkpoint tallies highlight the persistent Thursday-through-Monday peaking structure reshaping post-2024 airline scheduling. Across the past seven recorded days, throughput touched 2.39 million on Sunday, December 6, and 2.35 million on Friday, December 4, before dipping below 1.91 million on midweek shoulder days (Saturday and Tuesday).",
+      "With 344 days of 2026 TSA data logged, the year's high-water mark remains Sunday, November 29, when checkpoints cleared 3,043,874 travelers in a single 24-hour span. Airline revenue management desks typically expect December 18 through January 4 to rival Thanksgiving Sunday peaks as international outbound traffic stacks atop domestic family travel.",
+      "High checkpoint utilization directly supports carrier load factors above 84% on trunk routes, reducing the number of empty seats available for rebooking whenever winter weather triggers FAA Ground Delay Programs.",
+      "Track daily screening logs on FlightQuant's live TSA Throughput Monitor and model how load factors shift route profitability in our Airline RASM/CASM Calculator."
+    ],
+    "sources": [
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ]
+  },
+  {
+    "slug": "us-airlines-top-228-billion-in-sec-10k-revenue-as-delta-and-united-capture-profit-share",
+    "title": "US Airlines Top $228.4B in SEC 10-K Revenue as Delta and United Capture the Lion's Share of Profits",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-11T19:45:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Finance Desk",
+    "image": "/images/commercial-jet.jpg",
+    "imageAlt": "Widebody Boeing 787 Dreamliner accelerating down an international airport runway",
+    "excerpt": "Audited SEC Form 10-K filings across six major US carriers show stark profitability divergence: Delta ($5.00B) and United ($3.35B) dominate while JetBlue posts a $600M net loss.",
+    "keyTakeaways": [
+      "Six major US airlines (DAL, UAL, AAL, LUV, ALK, JBLU) generated $228.4 billion in combined annual Form 10-K revenue.",
+      "Delta Air Lines ($63.36B rev, $5.00B net income) and United Airlines ($59.07B rev, $3.35B net income) produced nearly all of the sector's bottom-line earnings.",
+      "American Airlines ($54.63B rev, $0.11B net income), Southwest ($28.06B rev, $0.44B NI), and JetBlue ($9.06B rev, -$0.60B loss) highlight sharp margin compression on domestic-heavy networks."
+    ],
+    "body": [
+      "Audited SEC EDGAR Form 10-K filings across six publicly traded US carriers reveal an increasingly bifurcated aviation industry. While combined annual revenue across Delta, United, American, Southwest, Alaska Air Group, and JetBlue climbed to $228.4 billion, net profitability concentrated overwhelmingly at the top two premium international network carriers.",
+      "Delta Air Lines led the sector with $63.36 billion in annual revenue and $5.00 billion in net income (a 7.9% net margin), supported by high-margin co-branded credit card remuneration and transatlantic premium cabins. United Airlines followed closely with $59.07 billion in revenue and $3.35 billion in net income (5.7% margin), leveraging widebody Pacific and European hub dominance.",
+      "By contrast, domestic-heavy and higher-leverage peers faced far tighter unit spreads. American Airlines posted $54.63 billion in revenue but converted just $0.11 billion to net income (0.2% margin). Southwest Airlines generated $28.06 billion in revenue and $0.44 billion in net income (1.6% margin), Alaska Air Group reported $14.24 billion in revenue and $0.10 billion in net income, and JetBlue recorded a -$0.60 billion net loss on $9.06 billion in revenue.",
+      "For airline investors and industry analysts, the gap underscores why RASM-to-CASM spreads of even 1.5 cents per available seat mile separate multi-billion-dollar cash generators from breakeven operators.",
+      "Compare full audited revenue, net margins, and operating cash flow across all 12 airlines, cruise lines, and hospitality leaders on FlightQuant's SEC Airlines & Travel Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard",
+    "title": "Royal Caribbean (23.8%) and Airbnb (20.5%) Lap Airlines on Profit Margins Across $350.4B Travel Sector",
+    "category": "Travel Economics",
+    "publishedAt": "2026-12-11T18:05:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Finance Desk",
+    "image": "/images/cruise-ship.jpg",
+    "imageAlt": "Large ocean cruise ships docked side by side at a deep-water port terminal",
+    "excerpt": "Across 12 public travel giants totaling $350.4B in SEC 10-K revenue, asset-light platforms and cruise operators convert revenue into net income at triple the rate of US airlines.",
+    "keyTakeaways": [
+      "Twelve tracked public airlines, cruise lines, hotels, and travel platforms generated $350.4 billion in combined Form 10-K revenue.",
+      "Royal Caribbean Group led all 12 companies with a 23.8% net profit margin ($4.27B net income on $17.93B revenue), followed by Airbnb at 20.5% ($2.51B on $12.24B).",
+      "Booking Holdings ($26.92B rev, $2.55B NI), Carnival ($26.62B rev, $2.76B NI), Marriott ($26.19B rev, $2.60B NI), and Hilton ($12.04B rev, $1.46B NI) all posted double-digit or near-double-digit margins."
+    ],
+    "body": [
+      "Airlines move the passengers, yet cruise operators, franchise hoteliers, and digital booking marketplaces capture dramatically higher profit margins per dollar of travel spend. That structural reality stands out clearly in FlightQuant's 12-company SEC EDGAR Form 10-K travel scoreboard, which aggregates $350.4 billion in annual revenue.",
+      "Royal Caribbean Group posted the highest net profit margin in the entire cohort at 23.8%, earning $4.27 billion in net income on $17.93 billion in revenue as onboard spend and private-island pricing surged. Rival Carnival Corporation generated $26.62 billion in revenue and $2.76 billion in net income (10.4% net margin), proving cruise pricing power remained durable across both mass-market and premium fleets.",
+      "Asset-light digital intermediaries and fee-based hotel franchises delivered similarly robust capital efficiency. Airbnb converted $12.24 billion in revenue into $2.51 billion of net income (20.5% margin). Hilton Worldwide achieved a 12.1% net margin ($1.46B on $12.04B), Marriott International posted 9.9% ($2.60B on $26.19B), and Booking Holdings logged 9.5% ($2.55B on $26.92B).",
+      "Unlike commercial airlines exposed to volatile jet fuel cracks, unionized cockpit labor escalators, and FAA air traffic bottlenecks, cruise lines and hospitality franchises retain greater operating leverage once ships and software platforms clear fixed overhead."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR Form 10-K Filings (RCL, CCL, MAR, HLT, ABNB, BKNG)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ]
+  },
+  {
+    "slug": "winter-north-atlantic-jet-stream-turns-eastbound-flights-into-tailwind-express-lanes",
+    "title": "Winter North Atlantic Jet Stream Physics: How 100-Knot Tailwinds Reshape Block Times and Fuel Burn",
+    "category": "Flight Operations",
+    "publishedAt": "2026-12-11T16:15:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airspace Desk",
+    "image": "/images/wing-clouds.jpg",
+    "imageAlt": "Commercial aircraft wing slicing above winter cloud decks at cruise altitude",
+    "excerpt": "Steep December equator-to-pole temperature contrasts accelerate North Atlantic jet streaks, shaving up to an hour off New York to London flights while stretching westbound returns.",
+    "keyTakeaways": [
+      "Great-Circle distance from JFK to LHR is 3,451 statute miles (2,999 nautical miles), yet seasonal jet stream winds create 60 to 90 minute directional block-time swings.",
+      "A 55-knot tailwind raises a 480-knot jet's groundspeed to 535 knots (616 mph), trimming airborne duration to roughly 6 hours.",
+      "Westbound flights facing equal headwinds burn significantly more fuel and require stricter dispatch alternate reserves."
+    ],
+    "body": [
+      "As December cold pools deepen over Canada and the North Atlantic, steeper latitudinal thermal gradients accelerate the polar jet stream at flight levels 340 to 390 (34,000 to 39,000 feet). For commercial dispatchers running the daily North Atlantic Organized Track System (NAT OTS), those upper-level wind cores dictate both schedule reliability and fuel economics.",
+      "On paper, New York JFK to London Heathrow spans 3,451 statute miles (2,999 nautical miles) along a Great-Circle arc. At a typical widebody cruise true airspeed of 480 knots, zero wind produces an airborne time of roughly 6 hours and 37 minutes. Add a modest winter 55-knot tailwind and effective groundspeed climbs to 535 knots (616 mph), cutting airborne time under 6 hours.",
+      "The symmetry cuts sharply in the reverse direction. Westbound Europe-to-US flights that cannot route north or south of a 90-knot jet core drop below 400 knots groundspeed, adding over an hour of block time, stressing crew duty limits, and pushing fuel burn up by thousands of pounds per widebody sector.",
+      "Test exact Great-Circle distances, groundspeeds, and tailwind vs. headwind block times across 12 major global hubs with FlightQuant's interactive Flight Time & Jet Stream Calculator."
+    ],
+    "sources": [
+      { "label": "NOAA Aviation Weather Center Upper-Air Wind Charts", "url": "https://aviationweather.gov/" },
+      { "label": "FAA North Atlantic Operations Reference", "url": "https://www.faa.gov/" }
+    ]
+  },
+  {
+    "slug": "eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions",
+    "title": "EU261 vs. US DOT Refund Rules: Exact Thresholds Passengers Can Claim During Winter Delays",
+    "category": "Passenger Rights",
+    "publishedAt": "2026-12-11T13:30:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Consumer Desk",
+    "image": "/images/cockpit-instruments.jpg",
+    "imageAlt": "Commercial aircraft cockpit instrument panel and flight deck controls",
+    "excerpt": "Knowing the legal boundary between carrier-controllable delays and weather exemptions determines whether a 4-hour disruption pays EUR 600 in cash or an automatic DOT ticket refund.",
+    "keyTakeaways": [
+      "Under EC 261/2004 (and UK261), airline-controllable arrival delays of 3+ hours trigger statutory cash compensation of EUR 250, EUR 400, or EUR 600 based on route distance.",
+      "Under US Department of Transportation rules, significant delays (3+ hours domestic, 6+ hours international) guarantee an automatic cash refund if the passenger opts not to travel.",
+      "Severe weather and FAA air traffic control restrictions generally exempt airlines from EU261 cash penalties, though EU duty-of-care meal and hotel rules still apply."
+    ],
+    "body": [
+      "When winter winds trigger runway delays or crew timeouts stack up across hub banks, millions of holiday flyers misunderstand what airlines legally owe them. Passenger rights diverge sharply depending on whether an itinerary touches European/UK statutory protections or falls solely under US Department of Transportation rules.",
+      "For flights departing the EU or UK on any carrier, or arriving in the EU/UK on an EU/UK-licensed airline, Regulation EC 261/2004 mandates fixed cash payouts whenever an airline-controllable issue (such as aircraft maintenance or crew scheduling) causes an arrival delay of three hours or more: EUR 250 for routes up to 1,500 km, EUR 400 for 1,500 to 3,500 km, and EUR 600 for long-haul flights over 3,500 km.",
+      "Crucially, US federal law does not mandate cash delay penalties. Instead, US DOT rules require automatic cash refunds (not travel vouchers) to the original form of payment whenever a flight is canceled or significantly delayed (3 hours domestic, 6 hours international) and the traveler declines rebooking.",
+      "Weather and FAA ATC restrictions remain the critical dividing line: carriers do not owe EU261 cash penalties for genuine severe weather, though EU carriers must still provide meals and overnight hotel accommodations during extended weather strandings. Check any scenario instantly in FlightQuant's EU261 & US DOT Compensation Calculator."
+    ],
+    "sources": [
+      { "label": "US Department of Transportation Airline Cancellation & Delay Dashboard", "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard" },
+      { "label": "European Union Air Passenger Rights (EC 261/2004)", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+    ]
+  }
+]

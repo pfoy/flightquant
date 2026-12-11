@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Search FlightQuant" description="Search FlightQuant aviation news, airport trackers, airline financials, guides, and calculators.">
+  <div class="page-header">
+    <p class="eyebrow">Site Search</p>
+    <h1>Search FlightQuant</h1>
+    <p class="lead">Filter live FAA airport boards, SEC airline financials, TSA volume monitors, news, guides, and calculators.</p>
+  </div>
+
+  <div class="filter-bar">
+    <input id="site-search-input" type="search" placeholder="Search FAA, TSA, Delta, EU261, METAR, RASM, points, jet lag..." autofocus />
+  </div>
+  <div id="site-search-results" class="grid-2"></div>
+
+  <script is:inline>
+    const input = document.getElementById('site-search-input');
+    const resultsEl = document.getElementById('site-search-results');
+    let docs = [];
+
+    fetch('/search-index.json')
+      .then((r) => r.json())
+      .then((data) => {
+        docs = data;
+        render('');
+      });
+
+    function render(q) {
+      const term = (q || '').trim().toLowerCase();
+      const matches = !term
+        ? docs.slice(0, 12)
+        : docs.filter((d) => (d.title + ' ' + d.excerpt + ' ' + d.type).toLowerCase().includes(term));
+
+      if (!matches.length) {
+        resultsEl.innerHTML = '<div class="card"><p style="margin:0;">No matching pages found. Try another aviation keyword.</p></div>';
+        return;
+      }
+      resultsEl.innerHTML = matches
+        .map(
+          (m) =>
+            `<div class="card"><span class="badge badge-navy" style="margin-bottom:8px;">${m.type}</span><h3><a href="${m.url}" style="color:var(--ink);">${m.title}</a></h3><p style="font-size:14px;color:var(--ink-secondary);margin:6px 0 0;">${m.excerpt}</p></div>`
+        )
+        .join('');
+    }
+
+    input.addEventListener('input', (e) => render(e.target.value));
+  </script>
+</BaseLayout>
