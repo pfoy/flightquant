@@ -1,16 +1,69 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+
+const cppBenchmarks = [
+  { cabin: 'Domestic Economy (Dynamic Award)', typicalCpp: '1.1 to 1.4 cents/pt', surchargeRisk: 'Low ($5.60 US TSA 9/11 fee/segment)', verdict: 'Compare closely vs. cash' },
+  { cabin: 'Domestic Peak / Last-Minute Economy', typicalCpp: '1.6 to 2.4 cents/pt', surchargeRisk: 'Low ($5.60 US TSA 9/11 fee/segment)', verdict: 'Strong value when cash spikes' },
+  { cabin: 'Transatlantic Economy (High-YQ Carrier)', typicalCpp: '0.4 to 0.9 cents/pt', surchargeRisk: 'High ($350 to $650+ YQ surcharges)', verdict: 'Usually poor; pay cash instead' },
+  { cabin: 'Transatlantic / Transpacific Business (Partner Saver)', typicalCpp: '2.5 to 5.5+ cents/pt', surchargeRisk: 'Moderate ($60 to $450 depending on program)', verdict: 'Highest mathematical yield' },
+  { cabin: 'Flexible Bank Points Portal Cash-Out', typicalCpp: '1.0 to 1.5 cents/pt', surchargeRisk: 'None (earns airline miles on booking)', verdict: 'Hard floor benchmark' },
+];
+
+const faqs = [
+  {
+    question: 'Why must you subtract award taxes and carrier surcharges before dividing by points?',
+    answer: 'Because you still pay award taxes and carrier-imposed surcharges (YQ/YR) out of pocket in cash. Dividing the gross ticket price by points overstates your true savings whenever an airline attaches $200 to $900 in fuel surcharges.',
+  },
+  {
+    question: 'What is a good Cents Per Point (CPP) target before redeeming miles?',
+    answer: 'For fixed-value or cash-back flexible card points, 1.0 to 1.25 cents per point is the baseline floor. For transferable bank points and major US airline miles, targeting at least 1.5 cents per point on economy or 2.5+ cents per point on international business class prevents burning points below replacement value.',
+  },
+  {
+    question: 'Should you count foregone miles you would have earned by paying cash?',
+    answer: 'Yes for precision. If paying $1,000 cash on a credit card plus airline loyalty program would earn 8,000 points worth $120 at 1.5 cents each, your effective cash cost is $880 rather than $1,000, lowering the true net CPP of an award booking.',
+  },
+  {
+    question: 'Why can international business-class CPP numbers look artificially inflated?',
+    answer: 'Published one-way business-class cash fares often cost $4,000 to $8,000 even when round-trip discount fares sell for $2,800. Always benchmark against the lowest realistic cash fare you would actually be willing to pay, not an inflated full-fare J-class list price.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${SITE_URL}/calculators/` },
+    { '@type': 'ListItem', position: 3, name: 'Points Value (CPP)', item: `${SITE_URL}/calculators/points-cpm/` },
+  ],
+};
 ---
 
 <BaseLayout
   title="Frequent Flyer Miles & Points Value Calculator (Cents Per Point)"
-  description="Calculate exact Cents Per Point (CPP) value of airline miles or credit card points net of award taxes and carrier surcharges."
+  description="Calculate exact Cents Per Point (CPP) value of airline miles or credit card points net of award taxes, YQ carrier surcharges, and realistic baseline value."
+  jsonLd={[breadcrumbSchema, faqSchema]}
 >
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/calculators/">Calculators</a> / <span>Points Value (CPP)</span>
+  </nav>
+
   <div class="page-header">
-    <p class="eyebrow">Loyalty Economics Calculator</p>
+    <p class="eyebrow">Loyalty Economics Calculator &middot; Net Cents Per Point (CPP)</p>
     <h1>Frequent Flyer Miles &amp; Points Value (CPP)</h1>
     <p class="lead">
-      Compare an airline cash fare against an award redemption after subtracting taxes, fees, and foregone earned miles to see your exact net Cents Per Point (CPP).
+      Compare an airline cash fare against an award redemption after subtracting taxes and carrier-imposed surcharges (YQ/YR) to compute exact net Cents Per Point (CPP) and avoid low-yield redemptions.
     </p>
   </div>
 
@@ -48,13 +101,113 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </div>
       <div class="result-row">
         <span>Implied Point Bundle Value</span>
-        <span id="out-bundle">$975.00 at baseline</span>
+        <span id="out-bundle">$975 at baseline</span>
       </div>
       <div class="result-row">
         <span>Recommendation</span>
         <span id="out-rec">Redeem Points (Above Target)</span>
       </div>
     </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Typical CPP Yield Ranges by Cabin &amp; Surcharge Exposure</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:26px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Redemption Archetype</th>
+          <th>Typical Net CPP Range</th>
+          <th>Tax / YQ Surcharge Exposure</th>
+          <th>Quantitative Verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        {cppBenchmarks.map((b) => (
+          <tr>
+            <td style="font-weight:700;">{b.cabin}</td>
+            <td class="mono">{b.typicalCpp}</td>
+            <td>{b.surchargeRisk}</td>
+            <td>{b.verdict}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Worked CPP Redemption Examples</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:26px;">
+    <div class="card">
+      <div class="eyebrow">Example 1: Strong Transatlantic Award</div>
+      <h3>65,000 Miles + $185 vs. $1,450 Cash</h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0;">
+        Net cash saved = $1,450 - $185 = <strong>$1,265</strong>. Dividing by 65,000 miles and multiplying by 100 yields <strong>1.95 cents/pt</strong>.
+      </p>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+        <strong>Decision:</strong> At a 1.50 cents/pt baseline, 65,000 points are valued at $975. Redeeming generates <strong>+$290</strong> in surplus value over baseline.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Example 2: High-YQ Surcharge Trap</div>
+      <h3>60,000 Miles + $700 vs. $950 Economy Fare</h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0;">
+        Net cash saved = $950 - $700 = <strong>$250</strong>. Dividing $250 by 60,000 miles produces just <strong>0.42 cents/pt</strong>.
+      </p>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+        <strong>Decision:</strong> Pay cash. Burning 60,000 points (worth $900 at 1.5 cents/pt) to save only $250 destroys roughly <strong>$650</strong> in loyalty value.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Example 3: Opportunity-Cost Adjustment</div>
+      <h3>Accounting for Foregone Earned Miles</h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0;">
+        On a $600 domestic cash ticket, a mid-tier elite paying with a 3x travel card earns roughly <strong>4,800 miles</strong> (worth $72 at 1.5 cents/pt).
+      </p>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+        <strong>Adjusted Math:</strong> Effective cash cost drops to $528. Against a 38,000-mile + $11.20 award, adjusted net CPP falls from 1.55 cents/pt to <strong>1.36 cents/pt</strong>, flipping the decision toward paying cash.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Why Airline Loyalty Programs Matter in SEC 10-K Filings</h2>
+  </div>
+  <div class="card" style="margin-bottom:26px;">
+    <p style="margin:0 0 10px;font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+      Loyalty miles are a multi-billion-dollar financial asset for US carriers. Airlines sell miles to co-brand credit card issuers (American Express, Chase, Citigroup, Barclays, and Bank of America) at negotiated per-mile rates and recognize revenue as points are redeemed or expire (breakage). When carriers switch from fixed award charts to dynamic pricing tied directly to cash fares, economy redemption yields converge near 1.1 to 1.4 cents per point, while international partner saver awards remain the primary outlier above 2.5 cents per point.
+    </p>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+      Explore how co-brand loyalty economics drive profit margins on our <a href="/airlines/dal/">Delta Air Lines (DAL)</a>, <a href="/airlines/ual/">United Airlines (UAL)</a>, and <a href="/airlines/aal/">American Airlines (AAL)</a> SEC 10-K profiles, or read our full <a href="/guides/frequent-flyer-points-cents-per-point-valuation-guide/">Points Valuation Guide</a>.
+    </p>
+  </div>
+
+  <div class="section-head">
+    <h2>Transferable Bank Points vs. Airline Miles: Avoiding Devaluation</h2>
+  </div>
+  <div class="card" style="margin-bottom:26px;">
+    <p style="margin:0 0 10px;font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+      Not all points carry the same risk profile. Holding large balances inside a single frequent flyer program exposes you to unilateral award-chart devaluations, where an airline raises saver business-class pricing overnight without notice. Transferable bank currencies (Chase Ultimate Rewards, American Express Membership Rewards, Capital One Miles, Citi ThankYou, and Bilt Rewards) preserve optionality across 10 to 15 airline partners, letting you transfer points instantaneously only after confirming live saver award seat inventory and verifying net CPP above your target threshold.
+    </p>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Always check award cancellation and redeposit fees before transferring: once bank points move to an airline partner, the transfer is irreversible. Pair this tool with our <a href="/calculators/flight-delay-compensation/">EU261 &amp; US DOT Compensation Calculator</a> because award tickets carry the exact same statutory delay and refund protections as cash tickets.
+    </p>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
   </div>
 
   <script is:inline>

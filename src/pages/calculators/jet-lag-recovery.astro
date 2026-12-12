@@ -1,16 +1,70 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { JET_LAG_FACTS } from '../../data/facts';
+
+const shiftTable = [
+  { zones: '3 hours (US Transcon: LAX to JFK)', eastDays: '3.0 days', westDays: '2.0 days', eastLight: 'Morning local light', westLight: 'Late afternoon light' },
+  { zones: '5 hours (US East to UK: JFK to LHR)', eastDays: '5.0 days', westDays: '3.3 days', eastLight: 'Mid-morning local light', westLight: 'Evening local light' },
+  { zones: '6 hours (US East to Central Europe: JFK to CDG)', eastDays: '6.0 days', westDays: '4.0 days', eastLight: 'Late morning local light (avoid pre-dawn)', westLight: 'Late afternoon / evening light' },
+  { zones: '8 hours (US West to UK: SFO to LHR)', eastDays: '8.0 days', westDays: '5.3 days', eastLight: 'Midday local light (avoid early morning)', westLight: 'Evening local light' },
+  { zones: '9 hours (US West to Europe: LAX to FRA)', eastDays: '9.0 days', westDays: '6.0 days', eastLight: 'Early afternoon light on Day 1', westLight: 'Evening local light' },
+];
+
+const faqs = [
+  {
+    question: 'Why does flying east cause worse jet lag than flying west?',
+    answer: `The human endogenous circadian clock runs slightly longer than 24 hours, making it biologically easier to lengthen a day (phase delay, westbound at ~${JET_LAG_FACTS.westboundHoursPerDay} hours/day) than to shorten a day (phase advance, eastbound at ~${JET_LAG_FACTS.eastboundHoursPerDay.toFixed(1)} hour/day), per CDC Yellow Book travel medicine guidance.`,
+  },
+  {
+    question: 'Why can early-morning sunlight actually worsen jet lag after an eastbound flight?',
+    answer: 'After crossing 6 to 9 time zones eastbound, local dawn arrives before your biological temperature minimum (core body nadir). Bright light before your temperature minimum triggers a phase delay in the wrong direction, pushing your clock backward instead of forward.',
+  },
+  {
+    question: 'Does crossing north-south (such as New York to Buenos Aires) cause jet lag?',
+    answer: 'Minimal or none. Long-haul north-south flights cause travel fatigue from cabin altitude, dehydration, and disrupted sleep, but because they cross 0 to 2 time zones, they do not trigger true circadian desynchronosis.',
+  },
+  {
+    question: 'When should you start shifting your sleep schedule before a major trip?',
+    answer: 'For trips crossing 5+ time zones eastbound, shifting bedtime and wake time 30 to 60 minutes earlier per night for 2 to 3 days before departure reduces the remaining phase advance required upon landing.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${SITE_URL}/calculators/` },
+    { '@type': 'ListItem', position: 3, name: 'Jet Lag Recovery', item: `${SITE_URL}/calculators/jet-lag-recovery/` },
+  ],
+};
 ---
 
 <BaseLayout
   title="Jet Lag Recovery & Circadian Shift Calculator"
-  description="Estimate circadian adjustment days for eastbound and westbound long-haul flights based on time zones crossed and directional biological clock shift rates."
+  description="Estimate circadian adjustment days for eastbound and westbound long-haul flights using CDC Yellow Book directional adaptation rates and light-exposure timing."
+  jsonLd={[breadcrumbSchema, faqSchema]}
 >
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/calculators/">Calculators</a> / <span>Jet Lag Recovery</span>
+  </nav>
+
   <div class="page-header">
-    <p class="eyebrow">Long-Haul Physiology Calculator</p>
+    <p class="eyebrow">Long-Haul Physiology Calculator &middot; CDC Yellow Book Circadian Model</p>
     <h1>Jet Lag Recovery &amp; Circadian Shift Calculator</h1>
     <p class="lead">
-      Because the human endogenous circadian clock runs slightly longer than 24 hours, westbound travel adapts roughly 50% faster (~1.5 hours/day) than eastbound phase advances (~1.0 hour/day).
+      Because the human endogenous circadian clock runs slightly longer than 24 hours, westbound travel adapts roughly 50% faster (~{JET_LAG_FACTS.westboundHoursPerDay} hours/day) than eastbound phase advances (~{JET_LAG_FACTS.eastboundHoursPerDay.toFixed(1)} hour/day).
     </p>
   </div>
 
@@ -43,9 +97,101 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </div>
       <div class="result-row">
         <span>Optimal Bright Light Window</span>
-        <span id="out-light">Late Morning Local Time</span>
+        <span id="out-light">Mid-to-Late Morning Local Time</span>
       </div>
     </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Directional Adaptation Benchmarks by Route Corridor</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:26px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Corridor &amp; Time Shift</th>
+          <th class="num">Eastbound Recovery</th>
+          <th class="num">Westbound Recovery</th>
+          <th>Eastbound Light Target</th>
+          <th>Westbound Light Target</th>
+        </tr>
+      </thead>
+      <tbody>
+        {shiftTable.map((row) => (
+          <tr>
+            <td style="font-weight:700;">{row.zones}</td>
+            <td class="num" style="color:var(--amber);font-weight:600;">{row.eastDays}</td>
+            <td class="num" style="color:var(--green);font-weight:600;">{row.westDays}</td>
+            <td>{row.eastLight}</td>
+            <td>{row.westLight}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Worked Circadian Shift Examples &amp; Light Protocol</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <h3>Worked Example: Eastbound Overnight (<a href="/airports/jfk/">JFK</a> to Paris CDG, +6h)</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.65;margin:8px 0;">
+        At the CDC Yellow Book eastbound rate of <strong>{JET_LAG_FACTS.eastboundHoursPerDay.toFixed(1)} hour/day</strong>, a 6-hour phase advance requires <strong>6 / 1.0 = 6.0 days</strong> for complete natural resynchronization without strategic light timing.
+      </p>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:6px;"><strong>Arrival Morning (07:00-10:00 Paris time):</strong> This equals 01:00-04:00 Eastern Time (before your home temperature minimum). Wear sunglasses during transit to avoid accidentally delaying your clock.</li>
+        <li><strong>Late Morning / Midday (10:30-14:00 Paris time):</strong> Seek bright outdoor daylight immediately after your biological nadir to pull your circadian clock forward rapidly.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Worked Example: Westbound Daytime (London LHR to <a href="/airports/sfo/">SFO</a>, -8h)</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.65;margin:8px 0;">
+        At the westbound adaptation rate of <strong>{JET_LAG_FACTS.westboundHoursPerDay} hours/day</strong>, an 8-hour phase delay requires <strong>8 / 1.5 = 5.3 days</strong> (versus 8.0 days for the eastbound return).
+      </p>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:6px;"><strong>Afternoon / Early Evening Light:</strong> Stay awake until at least 21:30 local Pacific Time with late-afternoon outdoor light exposure to anchor the phase delay.</li>
+        <li><strong>Primary Medical Reference:</strong> {JET_LAG_FACTS.source.label} ({JET_LAG_FACTS.source.citation}). <a href={JET_LAG_FACTS.source.url} target="_blank" rel="noopener noreferrer">Official CDC Yellow Book &rarr;</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="takeaway-box" style="margin-bottom:26px;">
+    <h3 style="margin-bottom:6px;">Planning Long-Haul Block Times &amp; Connections</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Pair your circadian recovery plan with exact airborne and block-time estimates on our <a href="/calculators/flight-time-distance/">Flight Time &amp; Great-Circle Distance Calculator</a>, and monitor live arrival weather at major US gateways including <a href="/airports/jfk/">JFK</a>, <a href="/airports/lax/">LAX</a>, and <a href="/airports/sfo/">SFO</a>.
+    </p>
+  </div>
+
+  <div class="section-head">
+    <h2>Cabin Physiology, Melatonin Timing &amp; Pre-Flight Shifting</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <h3>Why Cabin Altitude Amplifies Travel Fatigue</h3>
+      <p style="margin:8px 0 0;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+        Commercial airliners pressurize passenger cabins to an equivalent altitude of roughly 6,000 to 8,000 feet (newer composite widebodies such as the Boeing 787 and Airbus A350 pressurize closer to 6,000 feet, whereas older aluminum airframes operate near 7,500 to 8,000 feet). Lower barometric pressure and 10% to 20% cabin humidity cause mild hypobaric dehydration and fragmented REM sleep. Separating cabin fatigue from true circadian misalignment helps you avoid over-caffeinating on Day 1, which blocks adenosine and delays sleep onset at your destination.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Pre-Departure Shift &amp; Anchor Meal Strategy</h3>
+      <p style="margin:8px 0 0;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+        Peripheral circadian clocks in the liver and digestive tract respond strongly to meal timing in addition to retinal light cues. For eastbound crossings of 5 to 8 time zones, shifting dinner 60 minutes earlier for two evenings before departure and eating your first substantial destination meal at local breakfast time helps synchronize peripheral clocks with the suprachiasmatic nucleus. On short business trips of 48 hours or less across 6+ time zones, many frequent flyers intentionally remain closer to home-base sleep hours rather than attempting a full phase shift.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
   </div>
 
   <script is:inline>

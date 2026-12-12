@@ -1,16 +1,70 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { getAllLiveCompanies, getCompaniesUpdatedAt } from '../../lib/companies';
+import { PRIMARY_SOURCES } from '../../data/facts';
+
+const usAirlines = getAllLiveCompanies().filter(
+  (c) => c.sector.toLowerCase().includes('airline') || c.sector.toLowerCase().includes('carrier')
+);
+const syncedAt = getCompaniesUpdatedAt().slice(0, 10);
+
+const formatB = (val: number) => (val < 0 ? `-$${Math.abs(val).toFixed(2)}B` : `$${val.toFixed(2)}B`);
+
+const faqs = [
+  {
+    question: 'What is the difference between CASM and CASM-ex?',
+    answer: 'CASM (Cost per Available Seat Mile) divides total operating expenses by ASMs, including jet fuel. CASM-ex strips out volatile fuel costs (and typically profit sharing or third-party refinery costs) so investors can isolate management control over labor, maintenance, depreciation, and airport fees.',
+  },
+  {
+    question: 'Why does longer stage length usually lower an airline CASM?',
+    answer: 'Takeoff, climb, landing fees, gate staffing, and baggage handling are fixed per departure regardless of flight distance. Spreading those fixed station costs over a 2,500-mile flight produces much lower cost per seat mile than spreading them over a 400-mile regional hop.',
+  },
+  {
+    question: 'What happens if an airline load factor exceeds 85% while still losing money?',
+    answer: 'Full planes do not guarantee profitability if average ticket yield is too low to cover unit costs. If RASM is 13.5 cents and CASM is 14.2 cents, the breakeven load factor mathematically exceeds 100% at current fares, meaning every flight operates at a loss until fares rise or costs drop.',
+  },
+  {
+    question: 'How does aircraft upgauging improve airline unit economics?',
+    answer: 'Replacing a 76-seat regional jet with a 180-seat Airbus A321neo or Boeing 737 MAX spreads cockpit crew, landing slot, and ATC costs across more than double the seats, lowering CASM-ex while preserving slot capacity at constrained hubs like JFK, LGA, and EWR.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${SITE_URL}/calculators/` },
+    { '@type': 'ListItem', position: 3, name: 'Airline Unit Economics', item: `${SITE_URL}/calculators/airline-unit-economics/` },
+  ],
+};
 ---
 
 <BaseLayout
   title="Airline Unit Economics Calculator (ASM, RASM, CASM & Breakeven Load Factor)"
   description="Model commercial airline flight economics: Available Seat Miles (ASM), Revenue Passenger Miles (RPM), RASM, CASM, breakeven load factor, and flight operating profit."
+  jsonLd={[breadcrumbSchema, faqSchema]}
 >
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/calculators/">Calculators</a> / <span>Airline Unit Economics</span>
+  </nav>
+
   <div class="page-header">
-    <p class="eyebrow">Airline Finance Model</p>
+    <p class="eyebrow">Airline Finance Model &middot; ASM, RASM, CASM &amp; Breakeven Load Factor</p>
     <h1>Airline Unit Economics (RASM / CASM) Calculator</h1>
     <p class="lead">
-      Commercial carriers live and die on the spread between Revenue per Available Seat Mile (RASM) and Cost per Available Seat Mile (CASM). Stress-test any route below.
+      Commercial carriers live and die on the spread between Revenue per Available Seat Mile (RASM) and Cost per Available Seat Mile (CASM). Stress-test any narrowbody or widebody route below and benchmark against live SEC Form 10-K US airline margins.
     </p>
   </div>
 
@@ -41,14 +95,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
     <div class="result-panel">
       <div class="kpi-label">Flight Operating Profit / (Loss)</div>
-      <div class="result-big" id="out-profit">$3,562</div>
+      <div class="result-big" id="out-profit">$3,564</div>
       <div class="result-row">
         <span>Available Seat Miles (ASM)</span>
         <span id="out-asm">216,000 ASM</span>
       </div>
       <div class="result-row">
         <span>RASM vs. CASM Spread</span>
-        <span id="out-spread">16.45¢ vs. 14.80¢ (+1.65¢)</span>
+        <span id="out-spread">16.45&cent; vs. 14.80&cent; (+1.65&cent;)</span>
       </div>
       <div class="result-row">
         <span>Total Flight Revenue / Cost</span>
@@ -56,9 +110,104 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       </div>
       <div class="result-row">
         <span>Breakeven Load Factor</span>
-        <span id="out-belf">75.6% (136 pax)</span>
+        <span id="out-belf">75.6% (137 pax)</span>
       </div>
     </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Live SEC Form 10-K US Airline Financial Benchmarks (Synced {syncedAt})</h2>
+    <a href="/airlines/" class="section-link">Full 12-Issuer Scoreboard &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:26px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Ticker</th>
+          <th>Airline</th>
+          <th>Segment</th>
+          <th class="num">10-K Revenue</th>
+          <th class="num">Net Income</th>
+          <th class="num">Net Margin</th>
+          <th class="num">Op Cash Flow</th>
+        </tr>
+      </thead>
+      <tbody>
+        {usAirlines.map((a) => (
+          <tr>
+            <td><a href={`/airlines/${a.ticker.toLowerCase()}/`} class="iata-pill">{a.ticker}</a></td>
+            <td style="font-weight:700;"><a href={`/airlines/${a.ticker.toLowerCase()}/`}>{a.name}</a></td>
+            <td><span class="badge badge-navy">{a.sector}</span></td>
+            <td class="num" style="font-weight:700;">{formatB(a.revenueB)}</td>
+            <td class="num" style={a.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--green);font-weight:700;'}>
+              {formatB(a.netIncomeB)}
+            </td>
+            <td class="num">{a.netMarginPct !== null ? `${a.netMarginPct.toFixed(1)}%` : 'N/A'}</td>
+            <td class="num">{formatB(a.operatingCashFlowB)}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Core Formulas &amp; Worked Route Economics</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <h3>Worked Example 1: 180-Seat Narrowbody (1,200 mi)</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.65;margin:8px 0;">
+        Consider a single-aisle jet flying 1,200 statute miles (similar to <a href="/airports/ord/">ORD</a> to <a href="/airports/mia/">MIA</a>) at <strong>84% load factor</strong> (151.2 passengers), $235 average fare + ancillaries, and <strong>14.80 cents CASM</strong>:
+      </p>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:6px;"><strong>ASM:</strong> 180 seats x 1,200 miles = <strong>216,000 ASMs</strong>.</li>
+        <li style="margin-bottom:6px;"><strong>Flight Revenue:</strong> 151.2 pax x $235 = <strong>$35,532</strong> (RASM = <strong>16.45 cents</strong>).</li>
+        <li style="margin-bottom:6px;"><strong>Flight Cost:</strong> 216,000 ASMs x $0.148 = <strong>$31,968</strong>.</li>
+        <li><strong>Profit &amp; Breakeven:</strong> Operating profit = <strong>+$3,564</strong> (+1.65 cents/ASM spread). Breakeven passengers = $31,968 / $235 = <strong>136.0 pax (75.6% load factor)</strong>.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Worked Example 2: 290-Seat Transatlantic Widebody (3,450 mi)</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.65;margin:8px 0;">
+        On a long-haul <a href="/airports/jfk/">JFK</a> to London crossing (1,000,500 ASMs), fixed gate and climb costs dilute across 3,450 miles, lowering CASM to roughly <strong>13.20 cents</strong> ($132,066 total flight cost):
+      </p>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:6px;"><strong>Premium Mix Impact:</strong> With 82% load factor (237.8 pax) and an all-in cabin average of $610 (blending economy, premium economy, and lie-flat business), revenue hits <strong>$145,058</strong> (RASM = 14.50 cents).</li>
+        <li style="margin-bottom:6px;"><strong>Margin Sensitivity:</strong> Just a 1.0-cent drop in RASM (-$10,005 per departure) wipes out 77% of the flight's $12,992 operating profit.</li>
+        <li><strong>Primary Data Source:</strong> {PRIMARY_SOURCES.secEdgar.citation}. Read our <a href="/guides/airline-rasm-casm-and-breakeven-load-factor-guide/">Airline RASM &amp; CASM Reference Guide</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Fuel Sensitivity, Stage-Length Curve &amp; Fleet Strategy</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <h3>Jet Fuel Sensitivity &amp; CASM-ex Discipline</h3>
+      <p style="margin:8px 0 0;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+        Jet fuel typically represents 20% to 28% of a commercial airline's total operating expenses. Because fuel is a global commodity outside management's direct control, equity analysts separate total CASM into fuel CASM and <strong>CASM-ex</strong> (non-fuel unit cost). On a 180-seat narrowbody burning roughly 800 gallons per block hour over a 2.8-hour flight (2,240 gallons), a $0.50 per gallon jump in jet fuel adds <strong>$1,120</strong> per departure, or <strong>+0.52 cents/ASM</strong>, pushing the breakeven load factor up by nearly 2.7 percentage points unless the airline passes the cost through via higher fares or capacity cuts.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Why Stage-Length Adjustment Matters</h3>
+      <p style="margin:8px 0 0;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+        Comparing raw CASM between a short-haul carrier (average stage length 750 miles) and a long-haul widebody network carrier (average stage length 1,500+ miles) distorts cost efficiency. Institutional analysts apply a stage-length adjustment (often normalizing to a 1,000-mile benchmark) to compare true structural labor, maintenance, and distribution costs fairly across <a href="/airlines/dal/">Delta (DAL)</a>, <a href="/airlines/ual/">United (UAL)</a>, <a href="/airlines/aal/">American (AAL)</a>, <a href="/airlines/luv/">Southwest (LUV)</a>, <a href="/airlines/alk/">Alaska (ALK)</a>, and <a href="/airlines/jblu/">JetBlue (JBLU)</a>.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
   </div>
 
   <script is:inline>

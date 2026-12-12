@@ -1,16 +1,62 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { EU261_FACTS, UK261_FACTS, US_DOT_REFUND_FACTS } from '../../data/facts';
+
+const faqs = [
+  {
+    question: 'Does a US domestic flight delay qualify for EU261 cash compensation?',
+    answer: `No. US domestic flights and non-EU/UK carriers flying into the United States are governed by US Department of Transportation rules (14 CFR Part 260), which mandate automatic cash refunds when a flight is canceled or significantly delayed (${US_DOT_REFUND_FACTS.domesticSignificantDelayHours}+ hours domestic, ${US_DOT_REFUND_FACTS.internationalSignificantDelayHours}+ hours international) and the traveler declines rebooking, rather than fixed EU-style cash penalties.`,
+  },
+  {
+    question: 'How is the 3-hour arrival delay measured under EC 261/2004 and UK261?',
+    answer: 'European Court of Justice case law establishes that arrival time is recorded when at least one passenger cabin door opens at the final ticketed destination, not when the main landing gear touches the runway. If a 25-minute taxi pushes door-open time past 3 hours, the threshold is met.',
+  },
+  {
+    question: 'What is the refund deadline under the US DOT 14 CFR Part 260 automatic refund rule?',
+    answer: `Under 14 CFR Part 260, airlines must issue automatic refunds to the original form of payment within ${US_DOT_REFUND_FACTS.creditCardRefundBusinessDays} business days for credit card purchases and within ${US_DOT_REFUND_FACTS.otherPaymentRefundCalendarDays} calendar days for debit cards, cash, checks, or other payment methods.`,
+  },
+  {
+    question: 'Do extraordinary circumstances cancel the airline duty of care under EU261?',
+    answer: 'No. Even when severe weather, air traffic control restrictions, or security emergencies exempt an airline from paying EUR 250-600 cash compensation, Article 9 still requires the carrier to provide meals, refreshments, two communications, and overnight hotel accommodation plus airport transfers.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${SITE_URL}/calculators/` },
+    { '@type': 'ListItem', position: 3, name: 'EU261 & US DOT Compensation', item: `${SITE_URL}/calculators/flight-delay-compensation/` },
+  ],
+};
 ---
 
 <BaseLayout
-  title="EU261 & US DOT Flight Delay Compensation Calculator"
-  description="Determine statutory EU261 cash compensation (EUR 250, 400, or 600) and US DOT automatic refund eligibility for delayed or canceled flights."
+  title="EU261, UK261 & US DOT Flight Delay Compensation Calculator"
+  description="Determine statutory EU261 (EUR 250, 400, 600), UK261 (GBP 220, 350, 520) cash compensation, and US DOT 14 CFR Part 260 automatic cash refund eligibility."
+  jsonLd={[breadcrumbSchema, faqSchema]}
 >
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/calculators/">Calculators</a> / <span>Flight Delay Compensation</span>
+  </nav>
+
   <div class="page-header">
-    <p class="eyebrow">Passenger Rights Calculator</p>
-    <h1>EU261 &amp; US DOT Flight Delay Compensation</h1>
+    <p class="eyebrow">Passenger Rights Calculator &middot; EC 261/2004, UK261 &amp; 14 CFR Part 260</p>
+    <h1>EU261, UK261 &amp; US DOT Flight Delay Compensation</h1>
     <p class="lead">
-      Evaluate statutory passenger cash claims under European Regulation EC 261/2004 (and UK261) alongside US Department of Transportation automatic refund rules for significant delays.
+      Evaluate statutory passenger cash claims under European Regulation (EC) No 261/2004 and UK261 alongside U.S. Department of Transportation automatic refund rules (14 CFR Part 260) for canceled or significantly delayed flights.
     </p>
   </div>
 
@@ -20,12 +66,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       <div class="field">
         <label for="jurisdiction">Itinerary Jurisdiction</label>
         <select id="jurisdiction">
-          <option value="eu">Departing EU/UK (Any Carrier) or Arriving EU/UK on EU/UK Carrier</option>
-          <option value="us">US Domestic or US-Bound Non-EU Carrier</option>
+          <option value="eu">EU261: Departing EU (Any Carrier) or Arriving EU on EU Carrier</option>
+          <option value="uk">UK261: Departing UK (Any Carrier) or Arriving UK on UK/EU Carrier</option>
+          <option value="us-dom">US Domestic Flight (14 CFR Part 260)</option>
+          <option value="us-intl">US International Flight (Non-EU/UK Trigger, 14 CFR Part 260)</option>
         </select>
       </div>
       <div class="field">
-        <label for="distKm">Flight Distance (km)</label>
+        <label for="distKm">Great-Circle Flight Distance (km)</label>
         <input id="distKm" type="number" value="5550" min="100" max="18000" step="100" />
       </div>
       <div class="field">
@@ -36,7 +84,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <label for="cause">Primary Cause of Delay</label>
         <select id="cause">
           <option value="carrier">Airline Controllable (Crew, Maintenance, Operations)</option>
-          <option value="weather">Extraordinary Circumstances (Severe Weather, ATC Strike)</option>
+          <option value="weather">Extraordinary Circumstances (Severe Weather, ATC Strike, Security)</option>
         </select>
       </div>
     </div>
@@ -49,14 +97,162 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span id="out-rule">EC 261/2004 Long-Haul</span>
       </div>
       <div class="result-row">
-        <span>Refund Right (If You Cancel)</span>
-        <span id="out-refund">Eligible (Delay >= 5h EU / 3h+ US)</span>
+        <span>Refund Right (If You Do Not Travel)</span>
+        <span id="out-refund">Eligible (Delay &gt;= 5h EU)</span>
       </div>
       <div class="result-row">
         <span>Duty of Care (Meals / Hotel)</span>
         <span id="out-care">Required Regardless of Cause</span>
       </div>
+      <div class="result-row">
+        <span>Statutory Payout Timeline</span>
+        <span id="out-timeline">Cash / Bank Transfer (No Forced Vouchers)</span>
+      </div>
     </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Statutory Compensation &amp; Refund Thresholds (Primary-Source Reference)</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:26px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Regime</th>
+          <th>Route Tier / Scope</th>
+          <th>Delay Trigger</th>
+          <th>Statutory Cash Payout</th>
+          <th>Refund Deadline / Right</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>EU261</strong><br /><span class="mono" style="font-size:11px;color:var(--ink-muted);">EC 261/2004 Art. 7</span></td>
+          <td>Short-haul (&le; {EU261_FACTS.shortHaulMaxKm.toLocaleString()} km)</td>
+          <td class="mono">&ge; {EU261_FACTS.arrivalDelayTriggerHours}h arrival</td>
+          <td class="mono" style="font-weight:700;">EUR {EU261_FACTS.compensationEur.shortHaul}</td>
+          <td>Full refund if departure delay &ge; {EU261_FACTS.refundDelayTriggerHours}h</td>
+        </tr>
+        <tr>
+          <td><strong>EU261</strong><br /><span class="mono" style="font-size:11px;color:var(--ink-muted);">EC 261/2004 Art. 7</span></td>
+          <td>Medium-haul ({EU261_FACTS.shortHaulMaxKm.toLocaleString()} to {EU261_FACTS.mediumHaulMaxKm.toLocaleString()} km, or intra-EU &gt; 1,500 km)</td>
+          <td class="mono">&ge; {EU261_FACTS.arrivalDelayTriggerHours}h arrival</td>
+          <td class="mono" style="font-weight:700;">EUR {EU261_FACTS.compensationEur.mediumHaul}</td>
+          <td>Full refund if departure delay &ge; {EU261_FACTS.refundDelayTriggerHours}h</td>
+        </tr>
+        <tr>
+          <td><strong>EU261</strong><br /><span class="mono" style="font-size:11px;color:var(--ink-muted);">EC 261/2004 Art. 7</span></td>
+          <td>Long-haul (&gt; {EU261_FACTS.mediumHaulMaxKm.toLocaleString()} km non-intra-EU)</td>
+          <td class="mono">3h to &lt;4h / &ge;{EU261_FACTS.longHaulFullDelayHours}h</td>
+          <td class="mono" style="font-weight:700;">EUR {EU261_FACTS.compensationEur.longHaulReduced50Pct} / EUR {EU261_FACTS.compensationEur.longHaulFull}</td>
+          <td>Full refund if departure delay &ge; {EU261_FACTS.refundDelayTriggerHours}h</td>
+        </tr>
+        <tr>
+          <td><strong>UK261</strong><br /><span class="mono" style="font-size:11px;color:var(--ink-muted);">UK CAA Retained</span></td>
+          <td>Short / Medium / Long-haul tiers</td>
+          <td class="mono">&ge; 3h (4h full long-haul)</td>
+          <td class="mono" style="font-weight:700;">GBP {UK261_FACTS.compensationGbp.shortHaul} / {UK261_FACTS.compensationGbp.mediumHaul} / {UK261_FACTS.compensationGbp.longHaulFull}</td>
+          <td>GBP {UK261_FACTS.compensationGbp.longHaulReduced50Pct} if long-haul 3h to &lt;4h</td>
+        </tr>
+        <tr>
+          <td><strong>US DOT</strong><br /><span class="mono" style="font-size:11px;color:var(--ink-muted);">14 CFR Part 260</span></td>
+          <td>US Domestic itineraries</td>
+          <td class="mono">&ge; {US_DOT_REFUND_FACTS.domesticSignificantDelayHours}h significant change</td>
+          <td class="mono">$0 statutory penalty</td>
+          <td>Auto refund: {US_DOT_REFUND_FACTS.creditCardRefundBusinessDays} bus. days (card) / {US_DOT_REFUND_FACTS.otherPaymentRefundCalendarDays} cal. days (other)</td>
+        </tr>
+        <tr>
+          <td><strong>US DOT</strong><br /><span class="mono" style="font-size:11px;color:var(--ink-muted);">14 CFR Part 260</span></td>
+          <td>US International itineraries</td>
+          <td class="mono">&ge; {US_DOT_REFUND_FACTS.internationalSignificantDelayHours}h significant change</td>
+          <td class="mono">$0 statutory penalty</td>
+          <td>Auto refund: {US_DOT_REFUND_FACTS.creditCardRefundBusinessDays} bus. days (card) / {US_DOT_REFUND_FACTS.otherPaymentRefundCalendarDays} cal. days (other)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Worked Compensation &amp; Refund Examples</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:26px;">
+    <div class="card">
+      <div class="eyebrow">Example 1: Transatlantic EU Departure</div>
+      <h3>Paris (CDG) to New York (JFK) on Any Carrier</h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0;">
+        Great-Circle distance is <strong>5,837 km</strong> (&gt; 3,500 km). A crew scheduling failure delays arrival at <a href="/airports/jfk/">JFK</a> by <strong>4 hours 15 minutes</strong>.
+      </p>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+        <strong>Result:</strong> Because the flight departed an EU airport, EC 261/2004 applies even on a US carrier (Delta, United, or American). Controllable delay &ge; 4 hours on a &gt; 3,500 km flight triggers <strong>EUR 600</strong> cash per ticketed passenger plus Article 9 meal vouchers.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Example 2: Inbound EU Carrier Nuance</div>
+      <h3>New York (JFK) to London (LHR): BA vs. Delta</h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0;">
+        Distance is <strong>5,554 km</strong>. A mechanical delay causes a <strong>3 hour 30 minute</strong> arrival delay at Heathrow.
+      </p>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+        <strong>Result:</strong> On British Airways (UK carrier), UK261 applies and pays the 50% long-haul tier (<strong>GBP 260</strong> for 3h to &lt;4h). On a US carrier departing JFK for LHR, neither UK261 nor EU261 applies; only US DOT 14 CFR Part 260 refund rights apply if the delay hits 6+ hours and you cancel.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">Example 3: US Domestic Hub Disruption</div>
+      <h3>Chicago (ORD) to Atlanta (ATL) Mechanical Delay</h3>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:8px 0;">
+        A domestic flight from <a href="/airports/ord/">ORD</a> to <a href="/airports/atl/">ATL</a> is delayed <strong>3 hours 40 minutes</strong> due to an aircraft maintenance swap.
+      </p>
+      <p style="font-size:14px;color:var(--ink-secondary);margin:0;">
+        <strong>Result:</strong> US law does not mandate fixed cash delay penalties. However, because the delay exceeds the <strong>3-hour domestic threshold</strong> under 14 CFR Part 260, if you reject the delayed flight and cancel your trip, the airline must issue an automatic cash refund to your credit card within <strong>7 business days</strong>.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>How to Document &amp; File a Claim</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <h3>Critical Evidence to Capture at the Gate</h3>
+      <ul style="margin:10px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:8px;"><strong>Exact door-open time:</strong> Screenshot your airline app or flight-tracking log showing arrival gate door-open time, because EU261/UK261 clocks stop when doors open rather than touchdown.</li>
+        <li style="margin-bottom:8px;"><strong>Written cause of delay:</strong> Request the delay reason code or screenshot airline SMS alerts. Check live <a href="/airports/">FAA NAS &amp; NOAA METAR conditions</a> to verify whether weather was genuinely active at the hub.</li>
+        <li style="margin-bottom:8px;"><strong>Itemized duty-of-care receipts:</strong> Keep meal, hotel, and ground-transfer receipts if the carrier fails to issue vouchers during an overnight disruption.</li>
+        <li><strong>Reject forced vouchers:</strong> Under both EC 261/2004 Article 7(3) and US DOT 14 CFR Part 260, you are entitled to cash or original-form-of-payment refunds unless you explicitly sign away that right for travel credit.</li>
+      </ul>
+    </div>
+
+    <div class="takeaway-box" style="margin:0;">
+      <h3 style="margin-bottom:8px;">Primary Legal &amp; Regulatory Sources</h3>
+      <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:8px;">
+          <strong>{EU261_FACTS.source.label}:</strong> {EU261_FACTS.source.citation}. <a href={EU261_FACTS.source.url} target="_blank" rel="noopener noreferrer">Official EUR-Lex Text &rarr;</a>
+        </li>
+        <li style="margin-bottom:8px;">
+          <strong>{UK261_FACTS.source.label}:</strong> {UK261_FACTS.source.citation}. <a href={UK261_FACTS.source.url} target="_blank" rel="noopener noreferrer">Official UK CAA Guidance &rarr;</a>
+        </li>
+        <li style="margin-bottom:8px;">
+          <strong>{US_DOT_REFUND_FACTS.source.label}:</strong> {US_DOT_REFUND_FACTS.source.citation}. <a href={US_DOT_REFUND_FACTS.source.url} target="_blank" rel="noopener noreferrer">Official eCFR Text &rarr;</a>
+        </li>
+        <li>
+          Need the exact Great-Circle distance in kilometers for your route? Use the <a href="/calculators/flight-time-distance/">Flight Time &amp; Great-Circle Distance Calculator</a> or read our <a href="/guides/eu261-and-us-dot-passenger-rights-complete-reference/">Passenger Rights Guide</a>.
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
   </div>
 
   <script is:inline>
@@ -75,39 +271,58 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       let rule = 'No Statutory Cash Penalty';
       let refund = 'Standard Fare Rules';
       let care = 'Carrier Policy Only';
+      let timeline = 'Original Form of Payment';
 
-      if (jur === 'eu') {
-        care = hrs >= 2 ? 'Meals, Comms & Hotel (If Overnight)' : 'Below 2h Threshold';
-        refund = hrs >= 5 ? 'Full Cash Refund Eligible' : 'Only If Canceled';
+      if (jur === 'eu' || jur === 'uk') {
+        const isUk = jur === 'uk';
+        const cur = isUk ? 'GBP' : 'EUR';
+        const t1 = isUk ? 220 : 250;
+        const t2 = isUk ? 350 : 400;
+        const t3 = isUk ? 520 : 600;
+        const t3Half = isUk ? 260 : 300;
+        const regName = isUk ? 'UK261 (CAA Retained)' : 'EC 261/2004';
+
+        care = hrs >= 2 ? 'Meals, Comms & Hotel (If Overnight)' : 'Below 2h Duty-of-Care Threshold';
+        refund = hrs >= 5 ? 'Full Cash Refund Eligible (>= 5h Delay)' : 'Refund Only If Flight Canceled';
+        timeline = 'Cash / Bank Transfer (No Forced Vouchers)';
+
         if (cause === 'weather') {
-          cash = 'EUR 0 (Exempt)';
-          rule = 'Extraordinary Circumstance Exemption';
+          cash = `${cur} 0 (Exempt)`;
+          rule = `${regName}: Extraordinary Circumstance Exemption`;
         } else if (hrs < 3) {
-          cash = 'EUR 0';
-          rule = 'Under 3-Hour EU261 Arrival Threshold';
+          cash = `${cur} 0`;
+          rule = `Under 3-Hour ${regName} Arrival Threshold`;
         } else if (km <= 1500) {
-          cash = 'EUR 250';
-          rule = 'EC 261/2004 Short-Haul (<= 1,500 km)';
+          cash = `${cur} ${t1}`;
+          rule = `${regName} Short-Haul (<= 1,500 km)`;
         } else if (km <= 3500) {
-          cash = 'EUR 400';
-          rule = 'EC 261/2004 Medium-Haul (1,500 to 3,500 km)';
+          cash = `${cur} ${t2}`;
+          rule = `${regName} Medium-Haul (1,500 to 3,500 km)`;
         } else {
-          cash = hrs >= 4 ? 'EUR 600' : 'EUR 300 (50% Tier)';
-          rule = 'EC 261/2004 Long-Haul (> 3,500 km)';
+          cash = hrs >= 4 ? `${cur} ${t3}` : `${cur} ${t3Half} (50% Tier)`;
+          rule = `${regName} Long-Haul (> 3,500 km)`;
         }
       } else {
-        const isIntl = km > 4500;
+        const isIntl = jur === 'us-intl';
         const dotThresh = isIntl ? 6 : 3;
         cash = '$0 Cash Penalty';
-        rule = 'US DOT Automatic Cash Refund Rule';
-        refund = hrs >= dotThresh ? `Automatic Cash Refund Eligible (>= ${dotThresh}h)` : `Under ${dotThresh}h US DOT Threshold`;
-        care = cause === 'carrier' && hrs >= 3 ? 'Meals / Rebooking (DOT Dashboard Commitment)' : 'Weather Exempt from Vouchers';
+        rule = `US DOT 14 CFR Part 260 (${isIntl ? 'International' : 'Domestic'})`;
+        refund =
+          hrs >= dotThresh
+            ? `Automatic Cash Refund Eligible (>= ${dotThresh}h)`
+            : `Under ${dotThresh}h US DOT Significant-Delay Threshold`;
+        care =
+          cause === 'carrier' && hrs >= 3
+            ? 'Meals / Rebooking (US DOT Airline Dashboard)'
+            : 'Weather / ATC Exempt from Meal Vouchers';
+        timeline = '7 Business Days (Credit Card) / 20 Calendar Days (Other)';
       }
 
       document.getElementById('out-cash').textContent = cash;
       document.getElementById('out-rule').textContent = rule;
       document.getElementById('out-refund').textContent = refund;
       document.getElementById('out-care').textContent = care;
+      document.getElementById('out-timeline').textContent = timeline;
     }
 
     [jurEl, distEl, delayEl, causeEl].forEach((el) => el.addEventListener('input', calcComp));

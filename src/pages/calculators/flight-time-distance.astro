@@ -1,16 +1,71 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import { AVIATION_NAVIGATION_FACTS } from '../../data/facts';
+
+const benchmarkRoutes = [
+  { pair: 'JFK to LHR', distSm: '3,451 mi', distNm: '2,999 NM', eastBlock: '~6h 45m', westBlock: '~7h 55m', spread: '+70 min westbound' },
+  { pair: 'LAX to JFK', distSm: '2,475 mi', distNm: '2,151 NM', eastBlock: '~5h 25m', westBlock: '~6h 25m', spread: '+60 min westbound' },
+  { pair: 'SFO to HND', distSm: '5,147 mi', distNm: '4,473 NM', eastBlock: '~9h 25m', westBlock: '~11h 15m', spread: '+110 min westbound' },
+  { pair: 'ORD to LHR', distSm: '3,953 mi', distNm: '3,435 NM', eastBlock: '~7h 45m', westBlock: '~8h 55m', spread: '+70 min westbound' },
+  { pair: 'ATL to LAX', distSm: '1,946 mi', distNm: '1,691 NM', eastBlock: '~4h 20m', westBlock: '~5h 05m', spread: '+45 min westbound' },
+  { pair: 'JFK to DXB', distSm: '6,849 mi', distNm: '5,952 NM', eastBlock: '~12h 40m', westBlock: '~14h 10m', spread: '+90 min westbound' },
+];
+
+const faqs = [
+  {
+    question: 'Why are eastbound flights from the US to Europe much faster than westbound returns?',
+    answer: 'Mid-latitude polar and subtropical jet streams blow predominantly from west to east at cruise altitudes (34,000 to 39,000 feet). Eastbound jets ride 50 to 130+ knot tailwinds that lift groundspeed past 600 mph, while westbound jets fight headwinds or deviate north onto longer Minimum-Time Tracks.',
+  },
+  {
+    question: 'What is the difference between airborne time and gate-to-gate block time?',
+    answer: 'Airborne time measures wheels-off to wheels-on flight duration. Gate-to-gate block time adds taxi-out, departure queuing, arrival vectors, and taxi-in (typically 25 to 45 minutes total, or longer at slot-constrained hubs like JFK, EWR, and ORD).',
+  },
+  {
+    question: 'Why does aviation use nautical miles and knots instead of statute miles?',
+    answer: `Under ICAO Annex 5, 1 nautical mile equals exactly ${AVIATION_NAVIGATION_FACTS.metersPerNauticalMile.toLocaleString()} meters (1.150779 statute miles), corresponding closely to one arc-minute of latitude on Earth. That alignment simplifies spherical navigation and chart distance measurement.`,
+  },
+  {
+    question: 'Does a real airliner fly the exact geometric Great-Circle line?',
+    answer: 'Rarely on oceanic routes. Dispatchers calculate a Minimum-Time Track (MTT) using upper-air wind forecasts (such as the North Atlantic Tracks), intentionally adding 2% to 6% extra distance if doing so captures a stronger tailwind or avoids a severe headwind core.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Calculators', item: `${SITE_URL}/calculators/` },
+    { '@type': 'ListItem', position: 3, name: 'Flight Time & Distance', item: `${SITE_URL}/calculators/flight-time-distance/` },
+  ],
+};
 ---
 
 <BaseLayout
   title="Flight Time, Great-Circle Distance & Jet Stream Calculator"
   description="Compute Great-Circle nautical and statute miles between major global hubs, airborne time, gate-to-gate block time, and jet stream headwind or tailwind impact."
+  jsonLd={[breadcrumbSchema, faqSchema]}
 >
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/calculators/">Calculators</a> / <span>Flight Time &amp; Distance</span>
+  </nav>
+
   <div class="page-header">
-    <p class="eyebrow">Flight Operations Calculator</p>
+    <p class="eyebrow">Flight Operations Calculator &middot; Haversine Great-Circle &amp; Jet Stream Model</p>
     <h1>Flight Time, Great-Circle Distance &amp; Jet Stream</h1>
     <p class="lead">
-      Select any two major hub airports to compute Haversine Great-Circle distance, true airspeed vs. groundspeed under jet stream winds, airborne duration, and estimated gate-to-gate block time.
+      Select any two major hub airports to compute Haversine Great-Circle distance, true airspeed versus groundspeed under upper-air winds, airborne duration, and estimated gate-to-gate block time.
     </p>
   </div>
 
@@ -52,7 +107,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </select>
       </div>
       <div class="field">
-        <label for="tas">Cruise True Airspeed (knots, typical jet: 465 to 495 kt)</label>
+        <label for="tas">Cruise True Airspeed (knots, typical jet: {AVIATION_NAVIGATION_FACTS.typicalJetCruiseTasMinKt} to {AVIATION_NAVIGATION_FACTS.typicalJetCruiseTasMaxKt} kt)</label>
         <input id="tas" type="number" value="480" min="150" max="600" step="5" />
       </div>
       <div class="field">
@@ -81,6 +136,86 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <span id="out-air">5h 58m</span>
       </div>
     </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Major Hub Route Benchmarks: Eastbound vs. Westbound Block Times</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:26px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Route Pair</th>
+          <th class="num">Statute Miles</th>
+          <th class="num">Nautical Miles</th>
+          <th class="num">Typical Eastbound</th>
+          <th class="num">Typical Westbound</th>
+          <th>Jet Stream Spread</th>
+        </tr>
+      </thead>
+      <tbody>
+        {benchmarkRoutes.map((r) => (
+          <tr>
+            <td style="font-weight:700;">{r.pair}</td>
+            <td class="num">{r.distSm}</td>
+            <td class="num">{r.distNm}</td>
+            <td class="num" style="color:var(--green);font-weight:600;">{r.eastBlock}</td>
+            <td class="num" style="color:var(--amber);font-weight:600;">{r.westBlock}</td>
+            <td class="mono" style="font-size:12.5px;">{r.spread}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Worked Flight-Time Math &amp; Haversine Formula</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    <div class="card">
+      <h3>Worked Example: JFK to LHR (Winter Jet Stream)</h3>
+      <p style="font-size:14.5px;color:var(--ink-secondary);line-height:1.65;margin:8px 0;">
+        Using mean Earth radius <strong>R = {AVIATION_NAVIGATION_FACTS.meanEarthRadiusKm.toLocaleString()} km</strong>, the Haversine Great-Circle arc between <a href="/airports/jfk/">JFK</a> (40.6413 N, 73.7781 W) and London Heathrow (51.4700 N, 0.4543 W) equals <strong>5,554 km</strong>, or <strong>2,999 NM</strong> (3,451 statute miles).
+      </p>
+      <ul style="margin:8px 0 0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:6px;"><strong>Eastbound (+55 kt tailwind):</strong> Groundspeed = 480 + 55 = <strong>535 kt</strong>. Cruise leg = (2,999 / 535) x 60 = 336 min. Adding 22 min climb/descent overhead yields <strong>5h 58m airborne</strong> and <strong>6h 28m block</strong> (+30 min taxi).</li>
+        <li><strong>Westbound (-55 kt headwind):</strong> Groundspeed = 480 - 55 = <strong>425 kt</strong>. Cruise leg = (2,999 / 425) x 60 = 423 min. Adding 22 min climb/descent yields <strong>7h 25m airborne</strong> and <strong>7h 55m block</strong>, an 87-minute directional swing on the exact same aircraft.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Dispatch Factors Beyond Pure Geometry</h3>
+      <ul style="margin:10px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+        <li style="margin-bottom:8px;"><strong>Cost Index (CI) Cruise Speed:</strong> Airlines vary Mach number (typically Mach 0.78 on narrowbodies to Mach 0.85 on Boeing 787 / Airbus A350 widebodies) to balance jet fuel burn against crew and delay costs.</li>
+        <li style="margin-bottom:8px;"><strong>Schedule Padding at Congested Hubs:</strong> Carriers build extra taxi buffer into published schedules at <a href="/airports/ewr/">EWR</a>, <a href="/airports/jfk/">JFK</a>, <a href="/airports/lga/">LGA</a>, and <a href="/airports/ord/">ORD</a> to protect DOT on-time arrival statistics.</li>
+        <li style="margin-bottom:8px;"><strong>EU261 Distance Tiers:</strong> Under <a href="/calculators/flight-delay-compensation/">EC 261/2004</a>, statutory compensation tiers (1,500 km and 3,500 km) are always legally measured by Great-Circle distance between origin and final destination, never by actual wind-routed track miles.</li>
+        <li><strong>Primary Standard:</strong> {AVIATION_NAVIGATION_FACTS.source.citation}. See our <a href="/guides/great-circle-navigation-and-jet-stream-routing-explained/">Great-Circle Navigation Guide</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Airspace Routing, ETOPS &amp; North Atlantic Track Systems</h2>
+  </div>
+  <div class="card" style="margin-bottom:26px;">
+    <p style="margin:0 0 10px;font-size:14.5px;color:var(--ink-secondary);line-height:1.7;">
+      Over the North Atlantic and North Pacific oceans, where ground-based radar coverage ends, air traffic control publishes daily Organized Track Systems (NAT Tracks and PACOTS) twice per 24-hour cycle. Eastbound night tracks are positioned along the core of the polar jet stream to maximize groundspeed and reduce fuel burn, while westbound daytime tracks are shifted northward or southward to minimize headwind drag. Twin-engine widebodies operating these crossings fly under <strong>ETOPS</strong> (Extended-range Twin-engine Operational Performance Standards, commonly ETOPS-180 or ETOPS-330), certifying that the aircraft can safely reach a suitable diversion airport on a single engine within 180 to 330 minutes.
+    </p>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Before departing from congested US gateways, pair your block-time estimate with live surface winds and ceiling categories on our <a href="/airports/">15-Hub FAA NAS &amp; NOAA METAR Board</a>, including <a href="/airports/jfk/">JFK</a>, <a href="/airports/ewr/">EWR</a>, <a href="/airports/ord/">ORD</a>, <a href="/airports/lax/">LAX</a>, and <a href="/airports/sfo/">SFO</a>.
+    </p>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
   </div>
 
   <script is:inline>
@@ -116,7 +251,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       const sm = km * 0.621371;
       const nm = km * 0.539957;
       const gs = Math.max(100, tas + wind);
-      // Add ~22 min for climb/descent routing overhead + 30 min taxi/gate block
       const airMins = nm > 0 ? (nm / gs) * 60 + 22 : 0;
       const blockMins = nm > 0 ? airMins + 30 : 0;
 
