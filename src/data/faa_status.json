@@ -1,25 +1,9 @@
 {
-  "fetchedAt": "2026-12-11T22:32:46Z",
-  "faaUpdateTime": "Fri Dec 11 22:32:40 2026 GMT",
+  "fetchedAt": "2026-12-12T11:43:14Z",
+  "faaUpdateTime": "Sat Dec 12 11:42:59 2026 GMT",
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 10,
+  "activeCount": 8,
   "events": [
-    {
-      "airport": "LGA",
-      "type": "Departure Delay",
-      "reason": "WX:WIND RY CONFIG",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing"
-    },
-    {
-      "airport": "SAN",
-      "type": "Departure Delay",
-      "reason": "VOL:Compacted Demand",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing"
-    },
     {
       "airport": "SNA",
       "type": "Airport Closure",

@@ -1,5 +1,115 @@
 [
   {
+    "slug": "airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86",
+    "title": "Airbus Hits 709 Deliveries Through November as Boeing Leads Orders at 86",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-12T11:55:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/airbus-boeing-factory.jpg",
+    "imageAlt": "Newly assembled commercial airliners lined up on a sunny factory flightline ramp awaiting airline delivery",
+    "excerpt": "Airbus logged 88 November handovers to reach 709 year-to-date while Boeing delivered 45 jets (569 YTD) and topped monthly gross orders with 86 commitments.",
+    "keyTakeaways": [
+      "Airbus delivered 88 commercial aircraft in November 2026, bringing its 11-month cumulative total to 709 jets across 96 customers.",
+      "To reach its roughly 870-aircraft full-year delivery goal, Airbus must hand over about 161 jets in December, well above its all-time monthly record of 138 set in December 2019.",
+      "Boeing delivered 45 aircraft in November (32 narrowbody 737s and 13 widebodies) for 569 year-to-date, while outpacing Airbus in monthly gross sales with 86 orders versus 23."
+    ],
+    "body": [
+      "The year-end commercial aircraft delivery race between Airbus and Boeing has narrowed to a steep December sprint. Official November 2026 tallies show Airbus delivered 88 commercial jets during the month, lifting its 11-month cumulative total to 709 aircraft across 96 airline and lessor customers.",
+      "That leaves Airbus needing roughly 161 handovers in December to hit its full-year target of around 870 deliveries. Meeting that mark would shatter the European planemaker's single-month delivery record of 138 aircraft set in December 2019, even as engine supply constraints and A330 quality checks tighten final assembly schedules.",
+      "Boeing, meanwhile, saw November handovers ease to 45 jets, composed of 32 single-aisle 737 aircraft and 13 widebodies, bringing its 2026 year-to-date tally to 569 deliveries. Despite trailing Airbus by 140 deliveries over the first 11 months, Boeing won the monthly commercial sales battle in November with 86 gross orders, including 52 commitments for the 737 MAX family, compared with 23 gross orders at Airbus.",
+      "Fleet planners at major US carriers are watching both assembly lines closely heading into 2027 capacity schedules. Southwest Airlines continues preparing for initial 737 MAX 7 certification milestones, while widebody replacement campaigns remain active across legacy carriers managing long-haul growth.",
+      "Compare how fleet utilization and aircraft ownership costs feed into carrier unit economics in FlightQuant's Airline RASM/CASM Calculator."
+    ],
+    "sources": [
+      { "label": "Airbus Commercial Orders and Deliveries", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/market/orders-and-deliveries" },
+      { "label": "Boeing Commercial Orders and Deliveries", "url": "https://www.boeing.com/commercial#orders-deliveries" }
+    ]
+  },
+  {
+    "slug": "us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr",
+    "title": "US Hubs Clear of Ground Stops Dec 12 as JFK Gusts 21kt and SEA Drops MVFR",
+    "category": "Airport Operations",
+    "publishedAt": "2026-12-12T11:50:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airspace Desk",
+    "image": "/images/jfk-winter-runway.jpg",
+    "imageAlt": "Commercial passenger jet climbing out over a crisp winter morning US international airport runway under clear blue skies",
+    "excerpt": "Live FAA NAS telemetry at 11:43 UTC shows zero commercial ground stops nationwide, while NOAA METARs flag 21-knot gusts at JFK, MVFR ceilings at SEA, and freezing ramps at DEN and CLT.",
+    "keyTakeaways": [
+      "FAA NAS status lists zero active commercial Ground Stops or Ground Delay Programs as of 11:43 UTC on Saturday, December 12, 2026, with 8 active closure and PPR bulletins.",
+      "New York JFK is the windiest of 15 tracked US hubs at 15 knots gusting 21 knots (320 degrees), followed by Las Vegas (LAS) at 16 knots sustained and LaGuardia (LGA) at 14 knots.",
+      "Seattle-Tacoma (SEA) is the sole major hub in Marginal VFR (MVFR) with broken 1,000-foot ceilings at 37 F, while Denver (26.1 F) and Charlotte (30.9 F) sit below freezing."
+    ],
+    "body": [
+      "Morning departure banks across the US National Airspace System opened cleanly on Saturday, December 12, with live FAA NAS telemetry reporting zero commercial Ground Stops or Ground Delay Programs nationwide as of 11:43 UTC. The 8 active FAA bulletins consist of scheduled curfew and non-commercial traffic notices rather than airline flow restrictions.",
+      "According to FAA NOTAM feeds, John Wayne Airport (SNA) remains under its scheduled daily curfew window until 14:15 UTC, while Prior Permission Required (PPR) restrictions apply to non-scheduled transient general aviation aircraft at Fort Lauderdale (FLL, 48-hour PPR through December 15), Newark (EWR, 24-hour PPR through December 14), Los Angeles (LAX), Las Vegas (LAS), and San Diego (SAN). Honolulu (HNL) also maintains active closure notices for V-22 and F-35 VTOL operations.",
+      "Across the 15 major US commercial hubs tracked via NOAA Aviation Weather Center METARs, 14 airports are operating in clear Visual Flight Rules (VFR) with 10+ statute miles of visibility. New York JFK leads the country in surface gusts at 15 knots gusting 21 knots from the northwest at 42.1 F, while Las Vegas Harry Reid (LAS) reports 16 knots sustained and LaGuardia (LGA) holds at 14 knots.",
+      "The lone non-VFR major hub is Seattle-Tacoma (SEA), where a 11:12 UTC special observation (SPECI) logged Marginal VFR conditions with broken cloud layers at 1,000 feet and 4,000 feet at 37.0 F. Meanwhile, sub-freezing morning temperatures at Denver International (DEN, 26.1 F) and Charlotte Douglas (CLT, 30.9 F) keep ramp de-icing crews active for early departures.",
+      "Monitor live runway ceilings, wind vectors, and FAA NAS advisories throughout the day on FlightQuant's Live Airport Board."
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
+    ]
+  },
+  {
+    "slug": "eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds",
+    "title": "EU Publishes Regulation 2026/2704 Mandating 14-Day OTA Fee Refunds",
+    "category": "Passenger Rights",
+    "publishedAt": "2026-12-12T11:45:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Consumer Desk",
+    "image": "/images/eu-airport-boarding.jpg",
+    "imageAlt": "Passengers walking with carry-on luggage through a bright modern European airport concourse overlooking commercial jets at gates",
+    "excerpt": "Published in the EU Official Journal on December 10, Regulation (EU) 2026/2704 forces booking platforms to refund intermediation fees within 14 days alongside EC 261 reforms taking effect October 23, 2027.",
+    "keyTakeaways": [
+      "Regulation (EU) 2026/2704 was published in the Official Journal of the European Union on December 10, 2026 (CELEX 32026R2704), with full enforcement starting October 23, 2027.",
+      "When a flight is canceled, online travel agencies (OTAs) and booking intermediaries must refund both the ticket fare and intermediation fees within 14 days.",
+      "Companion Regulation (EU) 2026/2202 keeps core EUR 250, EUR 400, and EUR 600 delay payouts intact while banning no-show return-leg cancellations and guaranteeing free adjacent seating for children under 14."
+    ],
+    "body": [
+      "The European Union formally closed one of the biggest refund loopholes in commercial aviation on December 10, 2026, publishing Regulation (EU) 2026/2704 in the Official Journal. Adopted on November 25 and scheduled to enter application on October 23, 2027, the law strengthens passenger-rights enforcement across air, rail, bus, and maritime travel.",
+      "For air travelers who book through online travel agencies (OTAs) and third-party platforms, the centerpiece mandate is straightforward: whenever a flight is canceled, the intermediary must reimburse both the full ticket price and any booking or intermediation fees within a maximum of 14 days. National enforcement bodies (NEBs) also receive expanded investigative authority to compel carrier records and levy dissuasive penalties.",
+      "Regulation (EU) 2026/2704 also standardizes protections for passengers with reduced mobility, stipulating that if an airline requires an accompanying person without supplying its own assistance, that companion must travel free of charge.",
+      "The enforcement act pairs directly with Regulation (EU) 2026/2202, published on October 2, 2026 and also taking effect on October 23, 2027. That companion overhaul preserves existing EC 261/2004 fixed delay compensation tiers (EUR 250, EUR 400, and EUR 600 for 3+ hour arrival delays) while abolishing airline no-show clauses that cancel return legs, guaranteeing free adjacent seating for children under 14, and establishing a public European Commission list of extraordinary circumstances.",
+      "Check current EU261 and US DOT delay refund thresholds for your route using FlightQuant's EU261 & US DOT Compensation Calculator."
+    ],
+    "sources": [
+      { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2704", "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj" },
+      { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2202", "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj" },
+      { "label": "European Union Air Passenger Rights Portal", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+    ]
+  },
+  {
+    "slug": "united-and-american-launch-iah-ctg-and-ont-ord-nonstops-dec-17",
+    "title": "United and American Launch IAH-CTG and ONT-ORD Nonstops on Dec 17",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-12T11:40:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Network Desk",
+    "image": "/images/holiday-jet-departure.jpg",
+    "imageAlt": "Twin-engine commercial narrowbody passenger jet taxiing past US hub terminal gates in crisp winter morning light",
+    "excerpt": "Both US legacy carriers deploy Boeing 737 aircraft on December 17 as United opens year-round Houston to Cartagena flights and American adds daily Ontario to Chicago O'Hare service.",
+    "keyTakeaways": [
+      "United Airlines inaugurates 4-times-weekly, year-round Boeing 737 nonstop service from Houston (IAH) to Cartagena, Colombia (CTG) on December 17, 2026.",
+      "American Airlines launches daily Boeing 737 nonstop flights linking Ontario, California (ONT) to Chicago O'Hare (ORD) on the same day.",
+      "The targeted winter launches arrive as TSA daily checkpoint volumes average 2.20 million flyers over the past seven days ahead of the peak December 18 to January 4 holiday surge."
+    ],
+    "body": [
+      "Major US network carriers are rolling out targeted Boeing 737 route additions on Thursday, December 17, 2026, capturing high-yield holiday leisure and secondary-gateway demand just ahead of the peak Christmas travel week.",
+      "United Airlines is expanding its Latin America hub bank out of Houston George Bush Intercontinental (IAH) with new four-times-weekly, year-round nonstop service to Cartagena, Colombia (CTG). The route adds a high-demand Caribbean-coast destination to United's Houston international complex alongside seasonal holiday frequencies linking Washington Dulles (IAD) to Liberia, Costa Rica (LIR) and Houston (IAH) to Santo Domingo (SDQ).",
+      "On the domestic network front, American Airlines begins new daily Boeing 737 nonstop service on December 17 between Ontario International Airport (ONT) in Southern California's Inland Empire and its Midwest connecting hub at Chicago O'Hare (ORD). The link gives Inland Empire flyers one-stop access to American's East Coast and transatlantic banks without driving into Los Angeles International (LAX).",
+      "Both launches reflect disciplined winter fleet allocation as US airlines focus narrowbody hours on proven hub-to-leisure and underserved metro pairs. Official TSA checkpoint logs show US passenger screening holding at a 2,198,847 rolling seven-day average, including 2,482,798 travelers on December 10, setting up elevated load factors through early January.",
+      "Check Great-Circle distances and winter jet-stream flight times across US and Latin American gateways in FlightQuant's Flight Time & Distance Calculator."
+    ],
+    "sources": [
+      { "label": "United Airlines Newsroom", "url": "https://www.united.com/en/us/newsroom" },
+      { "label": "Ontario International Airport Press Room", "url": "https://www.flyontario.com/press-room" },
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ]
+  },
+  {
     "slug": "faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt",
     "title": "FAA Logs Increasing Departure Delays at LaGuardia and San Diego as Hub Winds Gust to 27 Knots",
     "category": "Airport Operations",
