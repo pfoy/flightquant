@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T11:55:04Z",
-  "faaUpdateTime": "Sat Dec 12 11:54:41 2026 GMT",
+  "fetchedAt": "2026-12-12T12:06:09Z",
+  "faaUpdateTime": "Sat Dec 12 12:05:29 2026 GMT",
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
   "activeCount": 8,
   "events": [

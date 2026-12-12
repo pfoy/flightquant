@@ -1,5 +1,118 @@
 [
   {
+    "slug": "delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop",
+    "title": "Delta Returns to Singapore With Daily 8,000-Mile SEA-SIN A350 Nonstop",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-12T12:15:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Network Desk",
+    "image": "/images/delta-sea-sin-a350.jpg",
+    "imageAlt": "Twin-engine widebody passenger jet climbing above Pacific coastal clouds at golden hour with a distant snow-capped mountain silhouette",
+    "excerpt": "Delta Air Lines will launch daily Airbus A350-900 nonstops from Seattle-Tacoma (SEA) to Singapore Changi (SIN) in Q4 2027, ending an eight-year absence and challenging United's Pacific lead.",
+    "keyTakeaways": [
+      "Delta Air Lines will launch daily nonstop flights between Seattle-Tacoma (SEA) and Singapore Changi (SIN) in Q4 2027, spanning roughly 8,000 miles and 14 to 17 hours of block time.",
+      "The route will deploy a premium-heavy Airbus A350-900 with roughly one-third of its floorplan dedicated to Delta One suites and Delta Premium Select.",
+      "The expansion marks Delta's return to Singapore after exiting its Tokyo-Narita link in 2019, escalating its transpacific contest against United Airlines ($59.07B FY2025 revenue vs. Delta's $63.36B)."
+    ],
+    "body": [
+      "Delta Air Lines is making its boldest Southeast Asia network move in nearly a decade, announcing daily nonstop service between Seattle-Tacoma International Airport (SEA) and Singapore Changi Airport (SIN) beginning in the fourth quarter of 2027.",
+      "Covering roughly 8,000 statute miles, SEA to SIN will immediately become one of the longest flights in Delta's global network, requiring 14 to 17 hours airborne depending on seasonal North Pacific jet stream winds. Delta plans to operate the sector with a premium-heavy Airbus A350-900 configuration in which approximately one-third of cabin capacity consists of lie-flat Delta One suites and Delta Premium Select recliners.",
+      "The launch marks Delta's return to Singapore after an eight-year hiatus. Delta previously served Changi via a fifth-freedom tag from Tokyo-Narita (NRT) before discontinuing the link in 2019 as it shifted Tokyo operations to Haneda (HND) and retired older widebodies. By flying nonstop from its Pacific Northwest hub at Seattle, Delta captures high-yield corporate technology traffic linking Puget Sound enterprises with Singapore's financial and regional headquarters hub.",
+      "Strategically, the announcement intensifies a long-running transpacific battle with United Airlines, which has long held the largest US carrier footprint across Asia-Pacific from San Francisco (SFO) and Los Angeles (LAX), including its own twice-daily SFO-SIN Boeing 787-9 flights. Audited SEC Form 10-K filings tracked on FlightQuant's Airlines Scoreboard underscore why both carriers prioritize ultra-long-haul premium routes: Delta led all US airlines with $63.36 billion in FY2025 revenue and $5.00 billion in net income (7.9% net margin), while United generated $59.07 billion in revenue and $3.35 billion in net income (5.7% margin).",
+      "Operating an 8,000-mile daily schedule also tests widebody aircraft utilization and winter wind reserves. Westbound flights facing winter North Pacific headwinds routinely require strict payload management and fuel-burn optimization, making the A350-900's carbon-fiber airframe and Rolls-Royce Trent XWB efficiency central to route profitability.",
+      "Test exact Great-Circle distances and jet-stream flight times across Pacific gateways in FlightQuant's Flight Time & Distance Calculator."
+    ],
+    "sources": [
+      { "label": "Delta Air Lines News Hub", "url": "https://news.delta.com/" },
+      { "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904" },
+      { "label": "SEC EDGAR Form 10-K Filings: United Airlines Holdings (CIK 0000100517)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000100517" }
+    ]
+  },
+  {
+    "slug": "wa-governor-urges-11-us-airlines-to-halt-jetway-ice-raids-after-sea-clash",
+    "title": "WA Governor Urges 11 US Airlines to Halt Jetway ICE Raids After SEA Clash",
+    "category": "Airport Operations",
+    "publishedAt": "2026-12-12T12:12:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airspace Desk",
+    "image": "/images/sea-airport-jetway.jpg",
+    "imageAlt": "Modern Pacific Northwest airport concourse and glass jetway bridge overlooking commercial airliners on a rainy morning tarmac",
+    "excerpt": "Washington Gov. Bob Ferguson wrote to CEOs of 11 US airlines on December 7 urging them to petition federal officials to end ICE enforcement inside terminals and jetways after a November 21 SEA boarding disruption.",
+    "keyTakeaways": [
+      "On December 7, 2026, Washington Gov. Bob Ferguson sent a formal letter to leadership at 11 US carriers, including Alaska, Delta, United, American, Southwest, and JetBlue.",
+      "The directive follows a November 21, 2026 incident at Seattle-Tacoma (SEA) in which plainclothes ICE agents detained two Washington residents in the jetway of Alaska Airlines Flight 1306 to LAX.",
+      "Multiple Alaska Airlines crew members declined to operate the flight out of distress, spotlighting operational crew-readiness and gate-turnaround risks during peak holiday travel."
+    ],
+    "body": [
+      "A high-profile immigration enforcement action inside a Seattle-Tacoma International Airport (SEA) jetway has escalated into a multi-carrier operational and policy flashpoint ahead of the winter holiday travel peak.",
+      "On December 7, 2026, Washington Governor Bob Ferguson sent an official letter to executives at 11 domestic airlines operating in the state, urging them to join together and formally request that federal authorities halt civil immigration enforcement actions inside airport terminals and boarding bridges. The letter went to Alaska Airlines, American Airlines, Delta Air Lines, Southwest Airlines, United Airlines, JetBlue Airways, Frontier Airlines, Hawaiian Airlines, Allegiant Air, SkyWest Airlines, and Sun Country Airlines.",
+      "Ferguson's intervention followed a November 21, 2026 incident at SEA in which plainclothes, masked US Immigration and Customs Enforcement (ICE) agents detained two Washington residents, a father and daughter, as they boarded the jetway for Alaska Airlines Flight 1306 bound for Los Angeles (LAX). Widely circulated video of the detention drew national attention and triggered an immediate operational disruption after multiple members of the scheduled Alaska Airlines flight crew declined to fly due to distress over the encounter.",
+      "In his letter, Ferguson acknowledged that state governments lack the legal authority to bar federal enforcement officers from federalized airport spaces, arguing instead that the collective commercial and operational weight of the 11 carriers carries substantial influence with federal leadership.",
+      "For airline operations managers and crew unions, the episode underscores a sensitive operational vulnerability at major hubs like SEA, where both Alaska Air Group and Delta Air Lines run dense connecting banks. Unplanned crew removals during boarding require rapid reserve-crew callouts and can cascade into multi-hour gate delays, missed connections, and crew duty-time timeouts across downstream sectors.",
+      "Track live flight categories, runway delays, and operational status at Seattle-Tacoma (SEA) and 14 other major US hubs on FlightQuant's Live Airport Board."
+    ],
+    "sources": [
+      { "label": "Office of the Governor of Washington State", "url": "https://governor.wa.gov/" },
+      { "label": "Port of Seattle: Seattle-Tacoma International Airport (SEA)", "url": "https://www.portseattle.org/sea-tac" }
+    ]
+  },
+  {
+    "slug": "air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse",
+    "title": "Air India Receives India's First Airbus A350-1000 VT-JRP From Toulouse",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-12T12:10:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/air-india-a350-1000.jpg",
+    "imageAlt": "Long-body widebody twin-engine jetliner touching down on a sunlit international airport runway with subtle tire smoke",
+    "excerpt": "Registered VT-JRP, Air India's first Airbus A350-1000 arrived in New Delhi on December 9 after an 8.5-hour Toulouse ferry flight, becoming India's first operator of the largest A350 variant.",
+    "keyTakeaways": [
+      "Air India took delivery of its first Airbus A350-1000 (registration VT-JRP) at New Delhi (DEL) on December 9, 2026 after an 8.5-hour nonstop ferry from Toulouse (TLS).",
+      "The delivery flight briefly ranked as the most-tracked aircraft worldwide on Flightradar24, marking India's first commercial operator of the flagship A350-1000 variant.",
+      "VT-JRP is Air India's seventh A350 overall (joining six A350-900s) under its 50-aircraft A350 order book and contributes to Airbus's steep December year-end delivery push."
+    ],
+    "body": [
+      "Air India crossed a major widebody fleet milestone on December 9, 2026, taking delivery of its first Airbus A350-1000 at Indira Gandhi International Airport in New Delhi (DEL). Registered VT-JRP, the flagship twin-aisle jet completed an 8.5-hour nonstop ferry flight from the Airbus Delivery Centre in Toulouse, France (TLS), briefly climbing to the top of Flightradar24's global tracking leaderboard during its transit.",
+      "The arrival makes Air India the first carrier in India to operate the stretched A350-1000, the largest member of Airbus's flagship widebody family. VT-JRP is the seventh A350 to join Air India's fleet overall, building on six smaller A350-900s already flying commercial sectors, and forms the spearhead of the airline's broader 50-aircraft A350 order aimed at overhauling its long-haul international network to Europe and North America.",
+      "Painted in Air India's modernized red, gold, and purple livery, the jet will undergo final domestic regulatory clearances and ground readiness checks before entering scheduled passenger service. Higher-capacity A350-1000 aircraft allow Air India to deploy dense premium cabins alongside strong belly-cargo payloads on trunk routes linking Delhi (DEL) and Mumbai (BOM) with London, New York, and San Francisco.",
+      "For Airbus, getting VT-JRP across the line in early December carries added significance. After delivering 88 commercial aircraft in November to reach 709 handovers across the first 11 months of 2026, the European planemaker faces a steep December sprint to approach its full-year target of roughly 870 deliveries.",
+      "Explore how widebody range and Great-Circle routing shape nonstops between North America, Europe, and South Asia in FlightQuant's Flight Time & Distance Calculator."
+    ],
+    "sources": [
+      { "label": "Air India Official Press Room", "url": "https://www.airindia.com/in/en/newsroom.html" },
+      { "label": "Airbus A350-1000 Commercial Aircraft Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000" }
+    ]
+  },
+  {
+    "slug": "jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield",
+    "title": "JetBlue and Frontier Add Premium Cabins as Budget Airlines Chase Yield",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-12T12:08:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Finance Desk",
+    "image": "/images/budget-airline-first-class.jpg",
+    "imageAlt": "Modern commercial airliner domestic first-class cabin with wide leather recliner seats, warm LED lighting, and oval windows above daylight clouds",
+    "excerpt": "Deep analysis: Facing steep SEC 10-K margin pressure and legacy basic-economy competition, JetBlue and Frontier are retrofitting domestic first-class cabins while Alaska-Hawaiian and Allegiant-Sun Country reshape mid-tier scale.",
+    "keyTakeaways": [
+      "JetBlue Airways posted a -$0.60 billion net loss and -$0.09 billion operating cash flow on $9.06 billion in FY2025 SEC 10-K revenue (-6.6% net margin), driving its push into domestic first-class seating alongside Mint.",
+      "Frontier Airlines is rolling out first-class-style front-cabin seats to capture comfort-focused leisure travelers as legacy basic-economy fares squeeze ultra-low-cost yields.",
+      "Mid-tier consolidation is accelerating: Alaska Air Group ($14.24B rev, 0.7% margin) is integrating Hawaiian Airlines with 737 interisland support ahead of a 2028 Boeing 717 exit, following Allegiant's acquisition of Sun Country."
+    ],
+    "body": [
+      "The traditional boundary between US legacy airlines and low-cost carriers is rapidly disappearing in late 2026. Squeezed by higher cockpit and cabin labor costs alongside aggressive basic-economy pricing from Delta, United, and American, non-legacy carriers including JetBlue Airways and Frontier Airlines are reconfiguring their cabins to chase higher-yielding premium passengers.",
+      "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard lay bare the financial pressure behind the cabin overhaul. Across FY2025, JetBlue Airways generated $9.06 billion in revenue but posted a -$0.60 billion net loss (a -6.6% net margin) and -$0.09 billion in operating cash flow. Following the court-blocked Spirit Airlines buyout and the termination of its Northeast Alliance with American Airlines, JetBlue has faced ongoing investor scrutiny over balance-sheet leverage and scale, prompting management to pursue domestic first-class seating to complement its transcontinental and transatlantic Mint suites.",
+      "Ultra-low-cost rival Frontier Airlines is executing a parallel pivot upmarket, rolling out first-class-style seating options modeled on higher-yield front-cabin products to capture flyers willing to pay extra for space without defecting to legacy carriers. While a mid-December pullback in crude oil and jet fuel prices offered a welcome tailwind to low-cost airline equities, fuel relief alone has not solved structural domestic yield compression.",
+      "Elsewhere in the budget tier, Spirit Airlines continues navigating heavy debt maturities and route retrenchment after the blocked JetBlue merger, underscoring how difficult standalone ultra-low-cost growth has become in major hub markets.",
+      "Meanwhile, scale consolidation is reshaping the middle of the US airline map. Alaska Air Group, which generated $14.24 billion in FY2025 revenue and $0.10 billion in net income (0.7% net margin), is deep into integrating Hawaiian Airlines, aligning loyalty structures and deploying Alaska-branded Boeing 737 aircraft to bolster interisland frequency ahead of a planned Boeing 717 fleet replacement closer to 2028. Combined with Allegiant's acquisition of Sun Country earlier in 2026, the sector enters 2027 with fewer pure-play discount seats and a heavier industry-wide bet on segmented premium cabins.",
+      "Compare full SEC 10-K revenue, cash reserves, and net margins for JetBlue (JBLU), Alaska Air Group (ALK), Southwest (LUV), and the Big Three on FlightQuant's Airlines Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)", "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463" },
+      { "label": "SEC EDGAR Form 10-K Filings: Alaska Air Group (CIK 0000766421)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000766421" },
+      { "label": "US Department of Transportation Air Travel Consumer Reports", "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/air-travel-consumer-reports" }
+    ]
+  },
+  {
     "slug": "southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit",
     "title": "Southwest Nears First 737 MAX 7 Delivery as Paid Seats Add $2B Profit",
     "category": "Airline Finance",
