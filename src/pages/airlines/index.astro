@@ -69,8 +69,12 @@ const datasetSchema = {
       <tbody>
         {companiesData.companies.map((c) => (
           <tr data-text={`${c.ticker} ${c.name} ${c.sector}`.toLowerCase()}>
-            <td><span class="iata-pill">{c.ticker}</span></td>
-            <td style="font-weight:700;">{c.name}</td>
+            <td>
+              <a href={`/airlines/${c.ticker.toLowerCase()}/`} class="iata-pill">{c.ticker}</a>
+            </td>
+            <td style="font-weight:700;">
+              <a href={`/airlines/${c.ticker.toLowerCase()}/`}>{c.name}</a>
+            </td>
             <td><span class="badge badge-navy">{c.sector}</span></td>
             <td class="num" style="font-weight:700;">${c.revenueB.toFixed(2)}B</td>
             <td class="num" style={c.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--green);font-weight:700;'}>

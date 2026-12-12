@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { SITE_URL, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
 import { getAllAirports } from '../lib/airports';
+import { getAllCompanyProfiles } from '../lib/companies';
 
 export const GET: APIRoute = () => {
   const today = new Date().toISOString().slice(0, 10);
@@ -25,6 +26,7 @@ export const GET: APIRoute = () => {
   const entries = [
     ...staticUrls.map((p) => ({ path: p, lastmod: today })),
     ...getAllAirports().map((a) => ({ path: `/airports/${a.slug}/`, lastmod: today })),
+    ...getAllCompanyProfiles().map((c) => ({ path: `/airlines/${c.slug}/`, lastmod: today })),
     ...CALCULATORS.map((c) => ({ path: `/calculators/${c.slug}/`, lastmod: today })),
     ...getAllNews().map((n) => ({ path: `/news/${n.slug}/`, lastmod: n.publishedAt.slice(0, 10) })),
     ...getAllGuides().map((g) => ({ path: `/guides/${g.slug}/`, lastmod: g.updatedAt.slice(0, 10) })),

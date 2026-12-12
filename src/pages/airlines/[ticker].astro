@@ -1,0 +1,338 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE_URL } from '../../config';
+import {
+  getAllCompanyProfiles,
+  getLiveCompanyFinancials,
+  getAllLiveCompanies,
+  getCompaniesUpdatedAt,
+  getSectorBenchmarks,
+  type CompanyProfile,
+} from '../../lib/companies';
+import { getAllAirports } from '../../lib/airports';
+
+export function getStaticPaths() {
+  return getAllCompanyProfiles().map((profile) => ({
+    params: { ticker: profile.slug },
+    props: { profile },
+  }));
+}
+
+interface Props {
+  profile: CompanyProfile;
+}
+
+const { profile } = Astro.props;
+const fin = getLiveCompanyFinancials(profile.ticker);
+const allLive = getAllLiveCompanies();
+const allProfiles = getAllCompanyProfiles();
+const updatedAt = getCompaniesUpdatedAt();
+const benchmarks = getSectorBenchmarks();
+const airportMap = new Map(getAllAirports().map((a) => [a.iata, a]));
+
+if (!fin) {
+  throw new Error(`Missing live financials for ticker ${profile.ticker}`);
+}
+
+const sortedByRev = [...allLive].sort((a, b) => b.revenueB - a.revenueB);
+const sortedByMargin = [...allLive].sort((a, b) => (b.netMarginPct ?? -999) - (a.netMarginPct ?? -999));
+const revRank = sortedByRev.findIndex((c) => c.ticker === profile.ticker) + 1;
+const marginRank = sortedByMargin.findIndex((c) => c.ticker === profile.ticker) + 1;
+const ocfMarginPct = fin.revenueB > 0 ? (fin.operatingCashFlowB / fin.revenueB) * 100 : 0;
+const sectorSharePct = benchmarks.combinedRevenueB > 0 ? (fin.revenueB / benchmarks.combinedRevenueB) * 100 : 0;
+
+const formatB = (val: number) => (val < 0 ? `-$${Math.abs(val).toFixed(2)}B` : `$${val.toFixed(2)}B`);
+
+const canonicalPath = `/airlines/${profile.slug}/`;
+const pageTitle = `${profile.name} (${profile.ticker}) SEC 10-K Financials, Margin & Cash Flow`;
+const pageDesc = `Audited SEC Form 10-K financials for ${profile.name} (${profile.exchange}: ${profile.ticker}): ${formatB(fin.revenueB)} annual revenue, ${formatB(fin.netIncomeB)} net income (${fin.netMarginPct !== null ? `${fin.netMarginPct.toFixed(1)}%` : 'N/A'} net margin), ${formatB(fin.operatingCashFlowB)} operating cash flow, and peer ranking.`;
+
+const corpSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Corporation',
+  name: profile.name,
+  tickerSymbol: `${profile.exchange}:${profile.ticker}`,
+  url: `${SITE_URL}${canonicalPath}`,
+  foundingDate: String(profile.founded),
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: profile.hq,
+    addressCountry: 'US',
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Airlines & Travel Financials', item: `${SITE_URL}/airlines/` },
+    { '@type': 'ListItem', position: 3, name: `${profile.ticker} (${profile.name})`, item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: profile.faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: f.answer,
+    },
+  })),
+};
+
+const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toLowerCase().includes('carrier');
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[corpSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/airlines/">Airlines &amp; Travel</a> / <span>{profile.ticker}</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">SEC EDGAR Form 10-K Profile &middot; {profile.exchange}: {profile.ticker} &middot; CIK {fin.cik}</p>
+    <h1>{profile.name} ({profile.ticker}) Financials &amp; Economics</h1>
+    <p class="lead">
+      Audited annual SEC Form 10-K revenue, net income, profit margin, operating cash flow, and balance-sheet cash for {profile.name} (FY ended {fin.fiscalYearEnd}), ranked against {benchmarks.companyCount} global airlines, cruise lines, and travel platforms.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Annual Revenue (10-K)</div>
+      <div class="kpi-value">{formatB(fin.revenueB)}</div>
+      <div class="kpi-sub">Rank #{revRank} of {benchmarks.companyCount} &middot; {sectorSharePct.toFixed(1)}% of tracked sector</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-label">Net Income &amp; Margin</div>
+      <div class="kpi-value" style={fin.netIncomeB < 0 ? 'color:var(--red);' : 'color:var(--green);'}>
+        {formatB(fin.netIncomeB)}
+      </div>
+      <div class="kpi-sub">
+        {fin.netMarginPct !== null ? `${fin.netMarginPct.toFixed(1)}% net margin` : 'N/A'} (Rank #{marginRank} of {benchmarks.companyCount})
+      </div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-label">Operating Cash Flow</div>
+      <div class="kpi-value" style={fin.operatingCashFlowB < 0 ? 'color:var(--red);' : 'color:var(--navy);'}>
+        {formatB(fin.operatingCashFlowB)}
+      </div>
+      <div class="kpi-sub">{ocfMarginPct.toFixed(1)}% OCF-to-revenue conversion</div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-label">Cash &amp; Equivalents</div>
+      <div class="kpi-value">{formatB(fin.cashB)}</div>
+      <div class="kpi-sub">FY ended {fin.fiscalYearEnd} &middot; SEC XBRL</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Business Profile &amp; SEC EDGAR Reference</h2>
+    <a
+      href={`https://www.sec.gov/edgar/browse/?CIK=${fin.cik}`}
+      target="_blank"
+      rel="noopener noreferrer"
+      class="section-link"
+    >
+      Verify on SEC EDGAR &rarr;
+    </a>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:28px;">
+    <div class="table-wrap">
+      <table>
+        <tbody>
+          <tr>
+            <th style="width:38%;">Ticker / Exchange</th>
+            <td class="mono" style="font-weight:700;">{profile.exchange}: {profile.ticker}</td>
+          </tr>
+          <tr>
+            <th>SEC CIK Number</th>
+            <td class="mono">{fin.cik}</td>
+          </tr>
+          <tr>
+            <th>Sector Classification</th>
+            <td><span class="badge badge-navy">{fin.sector}</span></td>
+          </tr>
+          <tr>
+            <th>Headquarters / Founded</th>
+            <td>{profile.hq} &middot; Est. {profile.founded}</td>
+          </tr>
+          <tr>
+            <th>Latest Audited FY End</th>
+            <td class="mono">{fin.fiscalYearEnd} (synced {updatedAt.slice(0, 10)})</td>
+          </tr>
+          <tr>
+            <th>Business Model</th>
+            <td>{profile.businessModel}</td>
+          </tr>
+          <tr>
+            <th>Fleet / Operating Scale</th>
+            <td>{profile.fleetOrScale}</td>
+          </tr>
+          <tr>
+            <th>Loyalty Ecosystem</th>
+            <td>{profile.loyaltyProgram}</td>
+          </tr>
+          {profile.hubAirports.length > 0 && (
+            <tr>
+              <th>Key Monitored Hub Airports</th>
+              <td>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;">
+                  {profile.hubAirports.map((code) => {
+                    const ap = airportMap.get(code);
+                    return ap ? (
+                      <a href={`/airports/${ap.slug}/`} class="iata-pill" title={ap.fullName}>{ap.iata}</a>
+                    ) : (
+                      <span class="badge badge-navy">{code}</span>
+                    );
+                  })}
+                </div>
+              </td>
+            </tr>
+          )}
+        </tbody>
+      </table>
+    </div>
+
+    <div style="display:flex;flex-direction:column;gap:18px;">
+      <div class="takeaway-box" style="margin:0;">
+        <h3 style="margin-bottom:6px;">Quantitative Margin Assessment</h3>
+        <p style="margin:0;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+          {profile.unitEconomicsNote}
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Core Revenue &amp; Margin Drivers</h3>
+        <ul style="margin:10px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-secondary);">
+          {profile.revenueDrivers.map((d) => (
+            <li style="margin-bottom:8px;">{d}</li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Key Financial &amp; Operational Risks</h3>
+        <ul style="margin:10px 0 0;padding-left:18px;font-size:14.5px;color:var(--ink-secondary);">
+          {profile.riskFactors.map((r) => (
+            <li style="margin-bottom:8px;">{r}</li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>12-Company Travel Sector Benchmark Comparison</h2>
+    <a href="/airlines/" class="section-link">Full Interactive Scoreboard &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Ticker</th>
+          <th>Company</th>
+          <th>Segment</th>
+          <th class="num">Revenue</th>
+          <th class="num">Net Income</th>
+          <th class="num">Net Margin</th>
+          <th class="num">Op Cash Flow</th>
+        </tr>
+      </thead>
+      <tbody>
+        {sortedByRev.map((c) => {
+          const isCurrent = c.ticker === profile.ticker;
+          return (
+            <tr style={isCurrent ? 'background:var(--navy-soft);' : undefined}>
+              <td>
+                <a href={`/airlines/${c.ticker.toLowerCase()}/`} class="iata-pill">{c.ticker}</a>
+              </td>
+              <td style="font-weight:700;">
+                <a href={`/airlines/${c.ticker.toLowerCase()}/`}>{c.name}</a>
+                {isCurrent && <span class="badge badge-amber" style="margin-left:8px;">Current</span>}
+              </td>
+              <td><span class="badge badge-navy">{c.sector}</span></td>
+              <td class="num" style="font-weight:700;">{formatB(c.revenueB)}</td>
+              <td class="num" style={c.netIncomeB < 0 ? 'color:var(--red);font-weight:700;' : 'color:var(--green);font-weight:700;'}>
+                {formatB(c.netIncomeB)}
+              </td>
+              <td class="num">{c.netMarginPct !== null ? `${c.netMarginPct.toFixed(1)}%` : 'N/A'}</td>
+              <td class="num">{formatB(c.operatingCashFlowB)}</td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Related Quantitative Tools &amp; Trackers</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    <div class="card">
+      <div class="eyebrow">Unit Economics</div>
+      <h3><a href="/calculators/airline-unit-economics/">RASM, CASM &amp; Breakeven Model</a></h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        Simulate Available Seat Miles (ASM), unit cost spread, and breakeven load factor for {isAirline ? profile.name : 'commercial airline'} routes.
+      </p>
+    </div>
+    <div class="card">
+      <div class="eyebrow">Loyalty Economics</div>
+      <h3><a href="/calculators/points-cpm/">Points &amp; Miles Valuation (CPP)</a></h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        Compute exact Cents Per Point (CPP) redemption value after taxes and surcharges across airline and hotel loyalty programs.
+      </p>
+    </div>
+    <div class="card">
+      <div class="eyebrow">Live Operations</div>
+      <h3><a href="/airports/">Live FAA Delays &amp; 15-Hub METARs</a></h3>
+      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
+        Monitor real-time FAA NAS ground stops, delays, and NOAA weather across the 15 busiest US commercial hubs.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>{profile.ticker} Financial Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    {profile.faqs.map((faq) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{faq.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">
+          {faq.answer}
+        </p>
+      </div>
+    ))}
+  </div>
+
+  <div class="section-head">
+    <h2>Explore All Tracked Travel Issuers</h2>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;">
+    {allProfiles
+      .filter((p) => p.ticker !== profile.ticker)
+      .map((p) => (
+        <a
+          href={`/airlines/${p.slug}/`}
+          class="card"
+          style="padding:10px 14px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;"
+        >
+          <span class="iata-pill">{p.ticker}</span>
+          <span style="font-size:13.5px;font-weight:600;color:var(--ink);">{p.name}</span>
+        </a>
+      ))}
+  </div>
+</BaseLayout>
