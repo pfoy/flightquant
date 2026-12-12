@@ -3,11 +3,11 @@
     "slug": "how-to-read-airport-metar-flight-categories-vfr-mvfr-ifr-lifr",
     "title": "How to Read Airport METARs: VFR, MVFR, IFR, and LIFR Explained",
     "category": "Aviation Weather",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/airport-tower.jpg",
     "imageAlt": "Control tower monitoring runway visibility and wind conditions",
-    "excerpt": "Decode standard NOAA Aviation Weather Center METAR strings and learn why IFR ceilings slash major hub arrival acceptance rates.",
+    "excerpt": "Decode standard NOAA Aviation Weather Center METAR strings token by token and learn why IFR ceilings slash major hub arrival acceptance rates.",
     "keyFacts": [
       { "label": "VFR Threshold", "value": "> 3,000 ft & > 5 SM" },
       { "label": "IFR Threshold", "value": "< 1,000 ft or < 3 SM" },
@@ -15,29 +15,91 @@
     ],
     "sections": [
       {
-        "heading": "The Four FAA Flight Categories",
+        "heading": "The Four FAA Flight Categories (AIM 7-1-7)",
         "paragraphs": [
-          "Every commercial airport broadcasts standardized hourly Meteorological Aerodrome Reports (METARs) summarizing surface wind, horizontal visibility in statute miles (SM), cloud ceiling height above ground level, temperature/dewpoint, and altimeter setting. Pilots and dispatchers group these readings into four color-coded flight categories.",
-          "VFR (Visual Flight Rules) requires ceilings above 3,000 feet and visibility above 5 miles. MVFR (Marginal VFR) spans 1,000 to 3,000 feet or 3 to 5 miles visibility. IFR (Instrument Flight Rules) triggers below 1,000 feet or 3 miles, and LIFR (Low IFR) marks severe fog or low stratus below 500 feet or 1 mile visibility."
+          "Every commercial airport in the National Airspace System broadcasts standardized hourly Meteorological Aerodrome Reports (METARs) summarizing surface wind direction and speed, horizontal visibility in statute miles (SM), cloud layer heights in hundreds of feet above ground level (AGL), ambient temperature and dewpoint in Celsius, and barometric altimeter setting. When weather crosses operational thresholds between hourly observations, automated stations issue unscheduled Special reports prefixed with SPECI.",
+          "Under FAA Aeronautical Information Manual (AIM 7-1-7) and NOAA Aviation Weather Center conventions, meteorologists and dispatchers classify every METAR into four color-coded flight categories: VFR (green), MVFR (blue), IFR (red), and LIFR (magenta). Crucially, the more restrictive of the two measurements (ceiling or visibility) always governs the airport's category. A ceiling is defined strictly as the lowest Broken (BKN, 5/8 to 7/8 sky coverage) or Overcast (OVC, 8/8 coverage) cloud layer, or vertical visibility (VV) in fog or heavy snow. Few (FEW) and Scattered (SCT) cloud layers do not constitute a ceiling."
+        ],
+        "bullets": [
+          "VFR (Visual Flight Rules): Ceiling greater than 3,000 feet AGL AND visibility greater than 5 statute miles.",
+          "MVFR (Marginal VFR): Ceiling 1,000 to 3,000 feet AGL (inclusive) OR visibility 3 to 5 statute miles (inclusive).",
+          "IFR (Instrument Flight Rules): Ceiling 500 to less than 1,000 feet AGL OR visibility 1 to less than 3 statute miles.",
+          "LIFR (Low IFR): Ceiling below 500 feet AGL OR visibility below 1 statute mile."
         ]
       },
       {
-        "heading": "Why Ceilings Trigger FAA Ground Delay Programs",
+        "heading": "Worked Example: Decoding a Live Hub METAR Token by Token",
         "paragraphs": [
-          "Even though every modern airliner can fly blind on Instrument Landing Systems (ILS), low ceilings eliminate closely spaced parallel visual approaches at hubs like San Francisco (SFO), Newark (EWR), and LaGuardia (LGA). Dropping from dual visual landings to single-stream instrument spacing can cut hourly airport arrival capacity by 35% to 50%, instantly triggering FAA Ground Delay Programs."
+          "Consider an actual NOAA Aviation Weather Center observation from New York JFK: METAR KJFK 121051Z 32015G21KT 10SM FEW250 06/M03 A3011 RMK AO2 SLP194. Reading left to right gives a complete operational snapshot in under ten seconds.",
+          "KJFK identifies the four-letter ICAO station code for John F. Kennedy International Airport. 121051Z means the report was recorded on the 12th day of the month at 10:51 UTC (Zulu time). 32015G21KT reports surface wind blowing from 320 degrees true (northwest) at 15 knots sustained with gusts to 21 knots. 10SM indicates horizontal visibility of 10 statute miles or greater. FEW250 means few clouds at 25,000 feet AGL (250 multiplied by 100 feet), so there is no low ceiling. 06/M03 gives temperature 6 degrees Celsius (42.8 degrees Fahrenheit) and dewpoint minus 3 degrees Celsius (M denotes minus). A3011 indicates an altimeter setting of 30.11 inches of mercury (1019.4 hPa via SLP194). Because there is no BKN/OVC ceiling and visibility exceeds 5 SM, KJFK is solidly VFR, though a 21-knot northwest crosswind can still alter active runway configurations."
+        ]
+      },
+      {
+        "heading": "Why Low Ceilings Slash Arrival Capacity at Major US Hubs",
+        "paragraphs": [
+          "Passengers frequently ask why modern airliners equipped with precision Instrument Landing Systems (ILS) and autoland avionics still suffer multi-hour delays when ceilings dip to 1,200 feet. The answer is runway geometry rather than aircraft capability. To land two aircraft side by side simultaneously without radar monitoring separation, the FAA requires parallel runway centerlines to be spaced at least 4,300 feet apart (or 3,000 to 3,600 feet with specialized Precision Runway Monitor radar). When skies are clear (VFR), pilots maintain visual separation on closely spaced parallel runways.",
+          "At San Francisco International Airport (SFO), primary arrival runways 28L and 28R sit just 750 feet apart. The moment coastal marine stratus drops below roughly 3,000 feet, simultaneous visual approaches end and SFO drops from approximately 60 arrivals per hour down to 30 arrivals per hour. Newark Liberty (EWR, 950-foot parallel separation) and LaGuardia (LGA, two intersecting 7,000-foot runways) experience similar capacity cliffs during MVFR and IFR conditions. Whenever scheduled airline demand exceeds the reduced Airport Acceptance Rate (AAR), the FAA issues a Ground Delay Program."
+        ]
+      },
+      {
+        "heading": "How Travelers Use METARs Before Heading to the Airport",
+        "paragraphs": [
+          "Checking the destination airport's live METAR 3 to 4 hours before departure gives an early warning before airline apps post rolling 30-minute delays. Watch three specific signals: a temperature-dewpoint spread of 2 degrees Celsius or less (signaling imminent fog formation), a BKN or OVC layer below 2,500 feet at closely spaced hubs like SFO, EWR, or SEA, and sustained winds above 20 knots or gusts above 25 knots that force crosswind runway swaps at JFK, BOS, or LAS."
         ]
       }
+    ],
+    "table": {
+      "caption": "FAA / NOAA Aviation Weather Center Flight Category Thresholds (AIM 7-1-7)",
+      "headers": ["Category", "Map Color", "Ceiling (AGL)", "Visibility (SM)", "Typical Hub Impact"],
+      "rows": [
+        ["VFR", "Green", "> 3,000 ft (or none)", "> 5 SM", "Full dual/triple visual arrival capacity"],
+        ["MVFR", "Blue", "1,000 to 3,000 ft", "3 to 5 SM", "Visual approaches restricted at SFO (750 ft spacing) and EWR"],
+        ["IFR", "Red", "500 to < 1,000 ft", "1 to < 3 SM", "Instrument spacing cuts AAR 30% to 50%; FAA GDPs common"],
+        ["LIFR", "Magenta", "< 500 ft", "< 1 SM", "CAT II/III autoland minimums; ground stops and diversions"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "If visibility is 10 miles but clouds are overcast at 800 feet, what is the flight category?",
+        "answer": "IFR. Under FAA AIM 7-1-7 rules, the more restrictive of ceiling or visibility always determines the overall category. An 800-foot overcast ceiling falls in the 500 to < 1,000 ft IFR band regardless of 10-mile surface visibility."
+      },
+      {
+        "question": "What does SPECI mean at the beginning of a weather report?",
+        "answer": "SPECI indicates an unscheduled Special METAR issued between regular hourly observations because wind gusts, visibility, ceiling height, or thunderstorm activity crossed an operational aviation threshold."
+      },
+      {
+        "question": "Why does temperature-dewpoint spread matter in a METAR?",
+        "answer": "When surface temperature cools to within 2 degrees Celsius of the dewpoint (for example, 03/02), air nears 100% relative humidity and radiation fog or low stratus can rapidly drop an airport from VFR to LIFR."
+      }
+    ],
+    "sources": [
+      {
+        "label": "NOAA Aviation Weather Center METAR Data",
+        "citation": "Official US METAR/SPECI feed and flight category definitions",
+        "url": "https://aviationweather.gov/data/metar/"
+      },
+      {
+        "label": "FAA Aeronautical Information Manual (AIM 7-1-7)",
+        "citation": "Official FAA meteorology and flight category ceiling/visibility thresholds",
+        "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/"
+      }
+    ],
+    "relatedLinks": [
+      { "label": "Live 15-Hub METAR & FAA Board", "href": "/airports/" },
+      { "label": "SFO Live METAR & Delays", "href": "/airports/sfo/" },
+      { "label": "JFK Live METAR & Delays", "href": "/airports/jfk/" },
+      { "label": "FAA Ground Stop vs. GDP Guide", "href": "/guides/faa-ground-stop-vs-ground-delay-program-explained/" }
     ]
   },
   {
     "slug": "faa-ground-stop-vs-ground-delay-program-explained",
     "title": "FAA Ground Stop vs. Ground Delay Program (GDP): How Airspace Bottlenecks Work",
     "category": "Air Traffic Control",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/cockpit-instruments.jpg",
     "imageAlt": "Flight deck instrumentation used during instrument traffic management",
-    "excerpt": "The operational difference between an FAA Ground Stop, an EDCT Ground Delay Program, and local runway wind delays.",
+    "excerpt": "The operational difference between an FAA Ground Stop, an EDCT Ground Delay Program, and local runway wind delays across the US National Airspace System.",
     "keyFacts": [
       { "label": "Ground Stop", "value": "Zero Departures Allowed" },
       { "label": "GDP Tool", "value": "EDCT Slot Control" },
@@ -45,26 +107,88 @@
     ],
     "sections": [
       {
-        "heading": "Ground Stop vs. Ground Delay Program",
+        "heading": "Why the FAA Holds Planes on the Ground Instead of in the Sky",
         "paragraphs": [
-          "When thunderstorms, snowplows, or sudden runway closures slash capacity at a hub airport, the FAA Air Traffic Control System Command Center (ATCSCC) prevents dangerous airborne holding stacks by holding flights on the ground at their origin airports.",
-          "A Ground Stop is the bluntest tool: zero aircraft bound for the affected hub may take off until a specified update time. A Ground Delay Program (GDP) is more surgical, assigning each inbound flight an Expect Departure Clearance Time (EDCT) that meters arrivals smoothly to match the hub's reduced hourly landing rate."
+          "Managing commercial air traffic across the United States is fundamentally a queuing problem overseen by the FAA Air Traffic Control System Command Center (ATCSCC) in Warrenton, Virginia. Whenever thunderstorms, winter snowplows, wind shear, or low IFR ceilings reduce the number of aircraft a destination hub can safely land per hour (its Airport Acceptance Rate, or AAR), the FAA must match inbound traffic volume to available runway capacity.",
+          "Holding dozens of jetliners in airborne racetrack patterns burns thousands of gallons of jet fuel, increases controller workload, and risks low-fuel diversions. Instead, Traffic Management Initiatives (TMIs) absorb delays safely on the ground at origin airports before engines ever start. The two primary ground-holding tools are the Ground Stop (GS) and the Ground Delay Program (GDP)."
         ]
       },
       {
-        "heading": "Why Delays Cascade Across Clear-Sky Cities",
+        "heading": "Ground Stop vs. Ground Delay Program: Exact Operational Mechanics",
         "paragraphs": [
-          "Because US hub-and-spoke airlines reuse each narrowbody jet on 4 to 6 daily legs, a 90-minute afternoon GDP in Newark or Chicago ripples downline into clear-weather cities hours later as aircraft and flight crews miss scheduled turnaround windows."
+          "A Ground Stop is an emergency brake used for sudden, unforecasted, or severe capacity collapses: a lightning cell sitting directly over Atlanta (ATL) runways, a disabled aircraft blocking an intersecting runway at LaGuardia (LGA), or an ATC radar/staffing disruption. Under a Ground Stop, zero flights within the designated geographic scope (typically neighboring ARTCC air route centers) may depart for the affected airport until a published update time, usually 30 to 60 minutes ahead.",
+          "A Ground Delay Program is a structured, multi-hour metering plan used when reduced capacity is predictable and prolonged, such as marine layer fog at San Francisco (SFO) or a winter nor-easter across Newark (EWR), JFK, and Boston (BOS). Under a GDP, the FAA calculates the reduced hourly arrival rate and assigns every non-exempt inbound flight a specific Expect Departure Clearance Time (EDCT). Airlines can swap EDCT slots among their own flights through Collaborative Decision Making (CDM), prioritizing widebody international connections over frequent regional shuttles."
+        ],
+        "bullets": [
+          "Ground Stop (GS): Tactical, short-duration, zero-departure halt for acute hazards (thunderstorms, runway incidents, sudden snow).",
+          "Ground Delay Program (GDP): Strategic, multi-hour EDCT arrival metering when demand exceeds reduced AAR.",
+          "Airspace Flow Program (AFP): En-route metering across a congested weather boundary (such as Florida ZJX or Midwest convective lines) rather than a single airport.",
+          "Departure Delay Advisory: Local taxi-out queue backups at the origin hub due to runway volume or de-icing pads."
+        ]
+      },
+      {
+        "heading": "Worked Example: How a 50% Capacity Drop Creates 90-Minute Delays",
+        "paragraphs": [
+          "Suppose Newark Liberty (EWR) has 56 scheduled arrivals per hour between 15:00 and 19:00 ET (224 inbound aircraft over 4 hours). Low IFR ceilings drop EWR's acceptance rate from 56 down to 36 aircraft per hour, leaving a deficit of 20 aircraft every hour.",
+          "After just 1 hour, 20 flights are pushed into the next hour's slots. After 3 hours, the cumulative backlog hits 60 flights. At a landing rate of 36 aircraft per hour (one every 1.67 minutes), the 60th flight in line faces an EDCT delay of 60 / 36 = 1.67 hours (100 minutes). Even if weather clears at 19:00 ET, it takes another 2 to 3 hours of full-rate operations to drain the backlog, explaining why evening flights depart late under completely clear skies."
+        ]
+      },
+      {
+        "heading": "Why Long-Haul Flights Are Often Exempt from GDPs",
+        "paragraphs": [
+          "When the FAA launches a GDP for San Francisco or New York, it defines a mileage or center-tier scope (for example, first-tier and second-tier ARTCCs within 1,200 miles). Transpacific, transatlantic, and transcontinental flights that are already airborne or originating outside the scope are exempted because holding a flight 6 hours out creates massive schedule inaccuracy if weather clears early. Consequently, short-haul West Coast shuttles (LAX-SFO, SAN-SFO) and Northeast Corridor hops (BOS-EWR, DCA-LGA) absorb the heaviest EDCT holds."
         ]
       }
+    ],
+    "table": {
+      "caption": "FAA Traffic Management Initiatives (TMIs) Compared",
+      "headers": ["FAA Advisory", "Trigger Condition", "Departure Control", "Typical Duration", "Passenger Impact"],
+      "rows": [
+        ["Ground Stop (GS)", "Severe storms, runway closure, acute ATC event", "Complete halt within scope", "30 to 90 min (updated hourly)", "High cancellation risk if extended twice"],
+        ["Ground Delay Program (GDP)", "IFR ceilings, high winds, sustained volume", "Individual EDCT takeoff slots", "2 to 8 hours", "Average 45 to 120+ min delays on short-haul legs"],
+        ["Airspace Flow Program (AFP)", "En-route convective weather line", "EDCTs through constrained sector", "2 to 6 hours", "Affects multiple airports in one region"],
+        ["Local Departure Delay", "De-icing queues, taxiway congestion", "Origin tower sequencing", "15 to 60 min", "Longer tarmac taxi times before takeoff"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why is my flight delayed for weather when both my origin and destination skies are sunny?",
+        "answer": "Two common causes: either an Airspace Flow Program is metering traffic around thunderstorms along your en-route corridor, or your inbound aircraft and flight crew were delayed earlier in the day by a Ground Delay Program at a hub like EWR, ORD, or DFW."
+      },
+      {
+        "question": "Can an airline swap my EDCT slot during an FAA Ground Delay Program?",
+        "answer": "Yes. Through FAA Collaborative Decision Making (CDM), airlines own their arrival slot pool and routinely cancel one short-haul shuttle to move its earlier EDCT slot onto a fuller mainline flight carrying connecting international passengers."
+      },
+      {
+        "question": "Do FAA Ground Stops or GDPs qualify for EU261 or US DOT cash refunds?",
+        "answer": "Air traffic control and weather delays are generally classified as extraordinary circumstances exempt from EU261 cash penalties, though EU duty of care (meals/hotel) still applies. Under US DOT 14 CFR Part 260, if any delay reaches 3+ hours domestic or 6+ hours international and you choose not to travel, you are entitled to an automatic cash refund regardless of weather."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAA National Airspace System Status",
+        "citation": "Live FAA ATCSCC Ground Stops, Ground Delay Programs, and Airport Closures",
+        "url": "https://nasstatus.faa.gov/"
+      },
+      {
+        "label": "US DOT Automatic Refund Rule (14 CFR Part 260)",
+        "citation": "Statutory refund rights for significantly delayed flights regardless of cause",
+        "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+      }
+    ],
+    "relatedLinks": [
+      { "label": "Live FAA NAS Delay Board", "href": "/airports/" },
+      { "label": "EWR Live Delays & METAR", "href": "/airports/ewr/" },
+      { "label": "ORD Live Delays & METAR", "href": "/airports/ord/" },
+      { "label": "EU261 & US DOT Refund Calculator", "href": "/calculators/flight-delay-compensation/" }
     ]
   },
   {
     "slug": "airline-rasm-casm-and-breakeven-load-factor-guide",
     "title": "Airline Economics 101: ASM, RASM, CASM, and Breakeven Load Factor",
     "category": "Airline Finance",
-    "updatedAt": "2026-12-11",
-    "readTime": "6 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "8 min read",
     "image": "/images/commercial-jet.jpg",
     "imageAlt": "Commercial jetliner departing a hub airport runway",
     "excerpt": "How institutional analysts measure commercial airline unit revenue, unit cost ex-fuel, and why a 2-cent spread determines billion-dollar profits.",
@@ -75,106 +199,340 @@
     ],
     "sections": [
       {
-        "heading": "Core Seat-Mile Building Blocks",
+        "heading": "Core Seat-Mile Building Blocks (ASM, RPM, Load Factor)",
         "paragraphs": [
-          "An airline's factory output is measured in Available Seat Miles (ASM): the number of seats on an aircraft multiplied by the distance flown in statute miles. Revenue Passenger Miles (RPM) count only occupied seats multiplied by distance. Dividing RPM by ASM produces the passenger Load Factor.",
-          "Dividing total operating revenue by ASM yields RASM (Revenue per Available Seat Mile), typically 14 to 20 cents at US network carriers. Dividing total operating expenses by ASM yields CASM (Cost per Available Seat Mile)."
+          "Commercial aviation is a perishable-inventory manufacturing business: the moment an aircraft cabin door closes, every empty seat represents permanently lost inventory. To standardize output across airlines flying different aircraft sizes and route lengths, SEC Form 10-K filings and institutional analysts measure capacity in Available Seat Miles (ASM), computed by multiplying total seats on an aircraft by the statute miles flown.",
+          "Demand is measured in Revenue Passenger Miles (RPM), which multiplies paying passengers by statute miles flown. Dividing RPM by ASM produces the Passenger Load Factor (typically 81% to 87% across profitable US carriers). Dividing passenger revenue by RPM produces Passenger Yield (cents earned per occupied seat-mile), while dividing total operating revenue (fares, bag fees, seat selection, cargo, and loyalty co-brand remuneration) by ASM yields RASM (Revenue per Available Seat Mile), also known as TRASM."
+        ],
+        "bullets": [
+          "ASM = Total Seats x Statute Miles Flown (total capacity produced).",
+          "RPM = Paying Passengers x Statute Miles Flown (capacity sold).",
+          "Load Factor = RPM / ASM (percentage of capacity filled).",
+          "RASM = Total Operating Revenue / ASM (unit revenue in cents).",
+          "CASM = Total Operating Expenses / ASM (unit cost in cents)."
         ]
       },
       {
-        "heading": "The Razor-Thin Margin Math",
+        "heading": "Worked Flight-Level P&L Math: Why 1.65 Cents Matters",
         "paragraphs": [
-          "Operating profit per seat mile equals RASM minus CASM. Analysts also track CASM-ex (unit cost excluding volatile jet fuel and profit sharing) to judge management's underlying labor, maintenance, and airport fee discipline. At a 180-seat jet flying 1,200 miles (216,000 ASMs), a 1.65-cent positive spread generates roughly $3,560 in flight-level operating profit."
+          "Consider a 180-seat Airbus A321neo flying a 1,200-mile domestic leg (such as Chicago O'Hare to Miami), generating 180 x 1,200 = 216,000 ASMs. Suppose the airline fills 84% of seats (151.2 passengers) at an all-in average fare plus ancillary revenue of $235 per passenger, and carries a total operating CASM of 14.80 cents.",
+          "Total flight revenue equals 151.2 x $235 = $35,532, giving a RASM of ($35,532 / 216,000) x 100 = 16.45 cents per ASM. Total flight operating cost equals 216,000 x $0.148 = $31,968. The flight generates an operating profit of $3,564, representing a +1.65-cent spread between RASM and CASM (10.0% operating margin). To find the Breakeven Load Factor (BELF), divide flight cost by average fare ($31,968 / $235 = 136.04 passengers) and divide by 180 seats: the airline must fill 75.6% of the cabin just to cover operating expenses before earning a single dollar of profit."
+        ]
+      },
+      {
+        "heading": "CASM-ex, Stage-Length Distortion, and Premium Revenue",
+        "paragraphs": [
+          "Because jet fuel represents 20% to 28% of airline costs and fluctuates with global crude oil crack spreads, Wall Street tracks CASM-ex (operating cost per ASM excluding fuel, profit sharing, and third-party refinery sales) to evaluate underlying labor, maintenance, and airport fee inflation. When comparing carriers, analysts also adjust for average stage length: takeoff, climb, and station ground-handling costs are fixed per departure, so a 2,500-mile transcontinental route naturally carries lower CASM than a 500-mile regional flight.",
+          "In audited SEC Form 10-K filings tracked on FlightQuant, Delta Air Lines (DAL) and United Airlines (UAL) capture the vast majority of US airline net income despite carrying higher CASM-ex than low-cost carriers. Their advantage sits on the RASM side of the equation: fortress hubs (ATL, EWR, ORD, DEN), high-yield lie-flat business cabins, and multi-billion-dollar credit card loyalty partnerships push unit revenue well above unit cost."
         ]
       }
+    ],
+    "table": {
+      "caption": "Airline Unit Economics Formulas & Margin Sensitivity Benchmarks",
+      "headers": ["Metric", "Formula", "Typical US Legacy Range", "What Moves It Most"],
+      "rows": [
+        ["ASM", "Seats x Stage Length (mi)", "50B to 290B / year", "Fleet deliveries, aircraft gauge, utilization"],
+        ["Load Factor", "RPM / ASM", "81% to 87%", "Seasonal demand, capacity discipline"],
+        ["RASM (TRASM)", "Operating Revenue / ASM", "16.0 to 21.5 cents", "Premium cabin mix, fortress hubs, co-brand cards"],
+        ["CASM", "Operating Expense / ASM", "14.5 to 19.5 cents", "Jet fuel prices, pilot/crew contracts, airport fees"],
+        ["CASM-ex", "(OpEx - Fuel) / ASM", "11.0 to 15.0 cents", "Labor productivity, aircraft upgauging, GTF/MAX groundings"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can an airline lose money with an 88% passenger load factor?",
+        "answer": "Yes. Load factor measures seat occupancy, not pricing power. If ticket yields are depressed by fare wars while fuel or labor costs push CASM above RASM, an airline loses money even on nearly full airplanes."
+      },
+      {
+        "question": "Why do US legacy airlines upgauge from 50-seat regional jets to 180-seat narrowbodies?",
+        "answer": "Larger aircraft spread fixed cockpit crew, gate rent, landing fee, and airspace slot expenses over more than triple the seats, structurally lowering CASM-ex at slot-constrained hubs like JFK, LGA, and EWR."
+      },
+      {
+        "question": "Where can I check real SEC 10-K airline profit margins?",
+        "answer": "FlightQuant tracks audited SEC EDGAR Form 10-K annual revenue, net income, net profit margins, and operating cash flow across Delta (DAL), United (UAL), American (AAL), Southwest (LUV), Alaska (ALK), and JetBlue (JBLU) on our Airlines Scoreboard."
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR CompanyFacts Form 10-K Filings",
+        "citation": "Audited annual airline financial statements (DAL, UAL, AAL, LUV, ALK, JBLU)",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      },
+      {
+        "label": "U.S. Bureau of Transportation Statistics (BTS)",
+        "citation": "Form 41 Air Carrier Financial & Traffic Statistics (ASM, RPM, Load Factor)",
+        "url": "https://www.transtats.bts.gov/"
+      }
+    ],
+    "relatedLinks": [
+      { "label": "RASM / CASM Interactive Calculator", "href": "/calculators/airline-unit-economics/" },
+      { "label": "SEC 10-K Airlines Scoreboard", "href": "/airlines/" },
+      { "label": "Delta Air Lines (DAL) 10-K Profile", "href": "/airlines/dal/" },
+      { "label": "United Airlines (UAL) 10-K Profile", "href": "/airlines/ual/" }
     ]
   },
   {
     "slug": "frequent-flyer-points-cents-per-point-valuation-guide",
     "title": "Frequent Flyer Points Math: How to Calculate True Cents Per Point (CPP)",
     "category": "Loyalty Economics",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/airport-terminal.jpg",
     "imageAlt": "Airport departure concourse with travelers boarding flights",
-    "excerpt": "Why headline award charts mislead travelers unless you deduct carrier fuel surcharges and compare against realistic cash fares.",
+    "excerpt": "Why headline award charts mislead travelers unless you deduct carrier fuel surcharges, account for foregone earned miles, and benchmark against realistic cash fares.",
     "keyFacts": [
-      { "label": "Formula", "value": "(Cash - Tax) / Points" },
+      { "label": "Net Formula", "value": "(Cash - Tax) / Points" },
       { "label": "Economy Benchmark", "value": "1.1 to 1.5 cents/pt" },
       { "label": "Business Sweet Spot", "value": "2.5 to 5.0+ cents/pt" }
     ],
     "sections": [
       {
-        "heading": "The Exact Net CPP Formula",
+        "heading": "The Exact Net Cents Per Point (CPP) Formula",
         "paragraphs": [
-          "To value any mileage redemption honestly, take the lowest realistic cash fare you would actually pay for an equivalent itinerary, subtract the award taxes and carrier-imposed surcharges (YQ/YR fees), and divide by total points required.",
-          "For example, if a transatlantic cash fare is $1,450 and an award costs 65,000 miles plus $185 in taxes, your net cash saved is $1,265, producing a yield of 1.95 cents per point."
+          "Frequent flyer blogs frequently quote inflated redemption valuations by dividing full-fare business-class list prices by mileage requirements while ignoring taxes and surcharges. To make an economically sound cash-versus-points decision, use the Net CPP formula: subtract the award's cash taxes and carrier-imposed surcharges (YQ/YR fees) from the lowest realistic cash ticket you would actually purchase, divide by total points required, and multiply by 100.",
+          "For example, suppose a transatlantic cash fare is $1,450 and an equivalent award ticket costs 65,000 miles plus $185 in government taxes and fees. Your net cash saved is $1,450 minus $185 = $1,265. Dividing $1,265 by 65,000 points and multiplying by 100 produces a net yield of 1.95 cents per point. Against a 1.50 cents/pt baseline (valuing 65,000 points at $975), redeeming miles captures $290 in net surplus value."
+        ],
+        "bullets": [
+          "Step 1: Find the lowest equivalent cash fare you would genuinely pay (including competing nonstop carriers).",
+          "Step 2: Subtract award taxes and carrier-imposed surcharges (YQ/YR) from that cash fare.",
+          "Step 3 (Optional precision): Subtract the dollar value of miles and elite credits you forfeit by not paying cash.",
+          "Step 4: Divide adjusted net savings by total points required and multiply by 100 to get Net CPP."
         ]
       },
       {
-        "heading": "Avoiding High-Surcharge Traps",
+        "heading": "Worked Example: Spotting High-YQ Surcharge Traps",
         "paragraphs": [
-          "Several European and Asian loyalty programs attach $400 to $900 in carrier surcharges to long-haul awards. Always verify net CPP after surcharges: paying 60,000 miles plus $700 on a $950 economy ticket yields just 0.42 cents per point, far worse than paying cash."
+          "Several European and Asian loyalty programs pass through $400 to $900+ in carrier-imposed fuel surcharges (coded as YQ or YR on fare breakdowns) on long-haul award tickets, particularly on flights touching London Heathrow where UK Air Passenger Duty also applies. Consider an economy round-trip ticket selling for $950 cash versus an award costing 60,000 miles plus $700 in taxes and YQ surcharges.",
+          "Net cash saved is just $950 minus $700 = $250. Dividing $250 by 60,000 miles yields only 0.42 cents per point. Even if you value your miles conservatively at 1.25 cents each ($750 total), burning 60,000 miles here destroys $500 of value compared with buying the cash ticket and earning miles on the flight."
+        ]
+      },
+      {
+        "heading": "Dynamic Pricing vs. Partner Saver Arbitrage",
+        "paragraphs": [
+          "Major US airlines (Delta SkyMiles, United MileagePlus, American AAdvantage, Southwest Rapid Rewards) increasingly tie domestic economy award pricing directly to cash ticket prices, pinning typical yields between 1.1 and 1.4 cents per point. The highest mathematical CPP outliers occur when a fixed or semi-fixed partner award chart prices a lie-flat international business-class seat at 60,000 to 85,000 miles (with modest $50 to $250 fees) on a route where realistic round-trip business fares average $3,200 to $4,500, producing 2.8 to 4.5+ cents per point.",
+          "Always verify that you hold flexible transferable bank points (rather than trapping balances inside one airline program) until live partner saver inventory is confirmed, because airline loyalty programs regularly devalue award charts without advance notice."
         ]
       }
+    ],
+    "table": {
+      "caption": "Net CPP Decision Matrix by Redemption Type",
+      "headers": ["Scenario", "Cash Fare", "Points + Cash Fees", "Net CPP", "Recommended Action"],
+      "rows": [
+        ["Domestic Off-Peak Economy", "$220", "16,500 pts + $11.20", "1.27 cents/pt", "Borderline; compare against 1.5c target"],
+        ["Peak Holiday Domestic", "$580", "25,000 pts + $11.20", "2.28 cents/pt", "Redeem points (strong yield)"],
+        ["Transatlantic High-YQ Economy", "$950", "60,000 pts + $700", "0.42 cents/pt", "Pay cash (severe surcharge trap)"],
+        ["Transatlantic Partner Business", "$3,200 (half RT)", "70,000 pts + $185", "4.31 cents/pt", "Redeem points (sweet spot)"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do award tickets booked with miles qualify for EU261 and US DOT refund protections?",
+        "answer": "Yes. Both EC 261/2004 and US DOT 14 CFR Part 260 explicitly cover frequent flyer award tickets. If an award flight is canceled or significantly delayed, the carrier must redeposit your miles and refund taxes or pay statutory EU261 cash compensation."
+      },
+      {
+        "question": "Why should I compare business-class awards against half a round-trip fare instead of a one-way fare?",
+        "answer": "International airlines often price one-way business tickets higher than round-trip tickets ($6,000 one-way vs. $3,400 round-trip). Benchmarking against half a realistic round-trip fare ($1,700) keeps your CPP math honest."
+      },
+      {
+        "question": "How do airlines make money from frequent flyer miles?",
+        "answer": "Airlines sell miles in bulk to co-brand credit card banks (such as American Express and Chase) at high profit margins, generating billions in recurring cash flow disclosed in SEC Form 10-K filings."
+      }
+    ],
+    "sources": [
+      {
+        "label": "US DOT Aviation Consumer Protection (14 CFR Part 260)",
+        "citation": "Confirmation that award and cash tickets share automatic refund protections",
+        "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+      },
+      {
+        "label": "SEC EDGAR Airline Form 10-K Loyalty Disclosures",
+        "citation": "Deferred loyalty revenue and co-brand remuneration reporting (DAL, UAL, AAL)",
+        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
+      }
+    ],
+    "relatedLinks": [
+      { "label": "Points Value (CPP) Calculator", "href": "/calculators/points-cpm/" },
+      { "label": "Delta Air Lines (DAL) 10-K Profile", "href": "/airlines/dal/" },
+      { "label": "EU261 & US DOT Rights Calculator", "href": "/calculators/flight-delay-compensation/" }
     ]
   },
   {
     "slug": "eu261-and-us-dot-passenger-rights-complete-reference",
-    "title": "EU261 vs. US DOT Flight Delay & Refund Rights: Complete Quantitative Reference",
+    "title": "EU261, UK261 & US DOT Flight Delay & Refund Rights: Complete Reference",
     "category": "Passenger Rights",
-    "updatedAt": "2026-12-11",
-    "readTime": "5 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "8 min read",
     "image": "/images/wing-clouds.jpg",
     "imageAlt": "View from passenger window looking over aircraft wing during flight",
-    "excerpt": "Exact distance tiers, arrival delay clocks, extraordinary-circumstance exemptions, and automatic US DOT refund rules every frequent flyer should know.",
+    "excerpt": "Verified statutory distance tiers, arrival delay clocks, extraordinary-circumstance exemptions, and US DOT 14 CFR Part 260 automatic cash refund rules.",
     "keyFacts": [
-      { "label": "EU Short / Med / Long", "value": "EUR 250 / 400 / 600" },
-      { "label": "US Domestic Refund", "value": ">= 3 Hours Delay" },
-      { "label": "US Intl Refund", "value": ">= 6 Hours Delay" }
+      { "label": "EU261 Cash Tiers", "value": "EUR 250 / 400 / 600" },
+      { "label": "UK261 Cash Tiers", "value": "GBP 220 / 350 / 520" },
+      { "label": "US DOT Refunds", "value": ">= 3h Dom / >= 6h Intl" }
     ],
     "sections": [
       {
-        "heading": "How the EU261 Arrival Clock Works",
+        "heading": "Jurisdiction Rules: When EU261, UK261, or US DOT Applies",
         "paragraphs": [
-          "Under European Court of Justice precedent, delay duration is measured when at least one cabin door opens at the final ticketed destination, not when the wheels touch the runway. If an airline-controllable delay hits 3 hours on routes under 1,500 km, statutory compensation is EUR 250; between 1,500 and 3,500 km it is EUR 400; over 3,500 km it reaches EUR 600 at 4+ hours (EUR 300 between 3 and 4 hours)."
+          "Air passenger rights depend on two legal coordinates: the departure/arrival airports and the operating carrier's nationality. Under European Regulation (EC) No 261/2004, statutory cash compensation and duty of care apply to every flight departing an EU member state (plus Iceland, Norway, and Switzerland) on ANY airline, including US carriers like Delta, United, and American, AND to flights arriving into the EU when operated by an EU-licensed carrier. Following Brexit, the United Kingdom retained equivalent rules under UK261 (administered by the UK Civil Aviation Authority) with sterling-denominated payouts for flights departing the UK on any carrier or arriving in the UK on a UK/EU carrier.",
+          "Flights wholly within the United States, or flights departing the US to Europe on a US carrier, are governed by U.S. Department of Transportation rules. While US federal law does not mandate fixed cash delay penalties like Europe, the US DOT Final Rule codified at 14 CFR Part 260 (effective October 28, 2024) established strict, automatic cash refund rights for canceled or significantly changed flights."
         ]
       },
       {
-        "heading": "US DOT Automatic Refund Rules",
+        "heading": "How the EU261 / UK261 Arrival Delay Clock & Distance Tiers Work",
         "paragraphs": [
-          "In the United States, carriers are legally bound to issue automatic cash refunds (not expiring flight credits) when a flight is canceled or significantly changed (3+ hours domestic, 6+ hours international) and the traveler chooses not to accept alternative transportation."
+          "Under European Court of Justice precedent (Sturgeon and Germanwings rulings), arrival delay is measured when at least one cabin door opens at the passenger's final ticketed destination, not at runway touchdown. Distances are measured strictly along the Great-Circle arc from origin to final destination on a single reservation.",
+          "When an airline-controllable disruption (crew scheduling, routine mechanical maintenance, operational turnaround failures) causes an arrival delay of 3 hours or more, Article 7 mandates flat cash payouts per passenger: EUR 250 (UK261: GBP 220) for flights of 1,500 km or less; EUR 400 (UK261: GBP 350) for flights between 1,500 and 3,500 km (and all intra-EU flights over 1,500 km); and EUR 600 (UK261: GBP 520) for non-intra-EU flights exceeding 3,500 km when the delay reaches 4 hours or more (reduced by 50% to EUR 300 / GBP 260 if arrival delay falls between 3 and 4 hours). If departure is delayed 5 hours or more and the passenger opts not to travel, Article 8 requires a full cash refund."
+        ]
+      },
+      {
+        "heading": "US DOT 14 CFR Part 260 Automatic Cash Refund Rules",
+        "paragraphs": [
+          "Under 14 CFR Part 260, airlines operating to, from, or within the United States must issue prompt, automatic refunds back to the original form of payment (never forced expiring vouchers) whenever a flight is canceled or significantly changed and the traveler declines alternative transportation. The rule defines a significant schedule change explicitly as 3 hours or more for domestic itineraries and 6 hours or more for international itineraries, as well as changes to departure/arrival airports, added connections, or cabin downgrades.",
+          "Refund deadlines are legally binding: carriers must transmit refunds within 7 business days for credit card purchases and within 20 calendar days for debit cards, cash, checks, or other payment methods. Crucially, unlike EU261 cash compensation, US DOT refund rights apply even when severe weather or FAA air traffic control causes the cancellation or significant delay."
+        ]
+      },
+      {
+        "heading": "Worked Claim Scenarios & Extraordinary Circumstances",
+        "paragraphs": [
+          "Scenario A (London LHR to New York JFK, 5,554 km, 4h 20m mechanical delay on Delta): Because the flight departs the UK, UK261 covers the US airline and pays GBP 520 per passenger plus Article 9 meals/hotel. Scenario B (New York JFK to London LHR, 4h 20m mechanical delay on Delta): Because a US carrier departed a US airport, UK261 does not apply, and the delay is under the 6-hour US DOT international refund threshold; passenger protections rely on Delta's DOT Customer Service Dashboard commitments. Scenario C (Chicago ORD to Atlanta ATL, 3h 30m thunderstorm delay): Weather exempts airlines from meal vouchers, but because 3.5 hours exceeds the 3-hour domestic threshold under 14 CFR Part 260, a passenger who cancels the trip is legally entitled to an automatic cash refund within 7 business days."
         ]
       }
+    ],
+    "table": {
+      "caption": "Verified Statutory Passenger Rights: EU261 vs. UK261 vs. US DOT 14 CFR Part 260",
+      "headers": ["Regime", "Primary Citation", "Delay Threshold", "Cash Compensation", "Refund & Duty of Care"],
+      "rows": [
+        ["EU261 Short (<= 1,500 km)", "EC 261/2004 Art. 7", ">= 3h arrival", "EUR 250", "Meals >= 2h; refund >= 5h"],
+        ["EU261 Med (1,500-3,500 km)", "EC 261/2004 Art. 7", ">= 3h arrival", "EUR 400", "Meals/hotel regardless of cause"],
+        ["EU261 Long (> 3,500 km)", "EC 261/2004 Art. 7", "3-4h / >= 4h arrival", "EUR 300 / EUR 600", "Meals/hotel regardless of cause"],
+        ["UK261 (Short / Med / Long)", "UK CAA Retained 261", ">= 3h (4h full long)", "GBP 220 / 350 / 520", "GBP 260 for long-haul 3h to <4h"],
+        ["US DOT Domestic", "14 CFR Part 260", ">= 3h significant change", "$0 statutory penalty", "Auto refund: 7 bus. days card / 20 cal. days other"],
+        ["US DOT International", "14 CFR Part 260", ">= 6h significant change", "$0 statutory penalty", "Auto refund: 7 bus. days card / 20 cal. days other"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Does a routine mechanical breakdown count as an extraordinary circumstance under EU261?",
+        "answer": "No. European courts have repeatedly ruled that technical defects discovered during routine maintenance or normal aircraft operations are inherent to running an airline and do NOT exempt carriers from paying EUR 250-600 compensation."
+      },
+      {
+        "question": "If I accept a travel voucher during a US cancellation, do I forfeit my 14 CFR Part 260 cash refund?",
+        "answer": "Yes if you affirmatively opt into the voucher after clear disclosure. Never click accept on an automatic travel credit if you want cash back; explicitly request a refund to your original payment method."
+      },
+      {
+        "question": "What if a 45-minute delay on leg 1 causes me to miss a connection and arrive 4 hours late on a single ticket?",
+        "answer": "Under EU261 and UK261, compensation is calculated on total delay reaching your final ticketed destination on a single reservation, even if the first segment was delayed less than 3 hours."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EUR-Lex Regulation (EC) No 261/2004",
+        "citation": "Official European Union air passenger rights statute (Articles 6, 7, 8 & 9)",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261"
+      },
+      {
+        "label": "UK Civil Aviation Authority (UK261)",
+        "citation": "Official UK statutory delay compensation tiers (GBP 220 / 350 / 520)",
+        "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/"
+      },
+      {
+        "label": "US DOT Automatic Refund Final Rule (14 CFR Part 260)",
+        "citation": "Official eCFR text defining 3h domestic / 6h international refunds and 7/20-day deadlines",
+        "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
+      }
+    ],
+    "relatedLinks": [
+      { "label": "EU261, UK261 & US DOT Calculator", "href": "/calculators/flight-delay-compensation/" },
+      { "label": "Flight Distance Calculator (km)", "href": "/calculators/flight-time-distance/" },
+      { "label": "Live FAA Airport Delays", "href": "/airports/" }
     ]
   },
   {
     "slug": "great-circle-navigation-and-jet-stream-routing-explained",
     "title": "Great-Circle Routes & Jet Stream Tracks: Why Planes Curve Near the Poles",
     "category": "Flight Operations",
-    "updatedAt": "2026-12-11",
-    "readTime": "4 min read",
+    "updatedAt": "2026-12-12",
+    "readTime": "7 min read",
     "image": "/images/cruise-ship.jpg",
     "imageAlt": "Global maritime and oceanic transit corridor beneath open sky",
-    "excerpt": "Why flat Mercator map lines distort flight distance and how dispatchers trade extra Great-Circle miles for 100-knot tailwinds.",
+    "excerpt": "Why flat Mercator map lines distort flight distance, how the Haversine formula computes exact nautical miles, and how dispatchers trade extra miles for 100-knot jet stream tailwinds.",
     "keyFacts": [
       { "label": "Earth Radius", "value": "6,371 km (3,440 NM)" },
-      { "label": "Typical Cruise TAS", "value": "465 to 495 knots" },
+      { "label": "1 Nautical Mile", "value": "1,852 meters (exact)" },
       { "label": "Jet Core Altitude", "value": "FL340 to FL390" }
     ],
     "sections": [
       {
-        "heading": "Shortest Path on a Sphere",
+        "heading": "Why Shortest Paths Curve Toward the Poles on Flat Maps",
         "paragraphs": [
-          "On a spherical Earth, the shortest distance between any two airports is a Great-Circle arc, computed using the Haversine formula. When projected onto a flat Mercator map, northern hemisphere Great-Circle paths appear to curve dramatically northward over Greenland, Iceland, or the Arctic Circle."
+          "On a three-dimensional sphere, the shortest distance between any two airports is a Great-Circle arc: the intersection of the sphere's surface with a plane passing directly through the center of the Earth. Because standard Mercator world maps stretch east-west longitude lines dramatically as you approach the poles, a straight geometric Great-Circle flight between New York (40.6 N) and London (51.5 N) or San Francisco (37.6 N) and Tokyo (35.5 N) appears as a sweeping northern arc passing near Newfoundland, Greenland, or the Aleutian Islands.",
+          "Under ICAO Annex 5 international aviation standards, navigation distances are measured in Nautical Miles (1 NM = 1,852 meters exactly, or 1.150779 statute miles), and speeds are measured in knots (1 knot = 1 NM per hour). Using mean Earth radius R = 6,371 km (3,440.065 NM), flight calculators compute spherical Great-Circle distance via the Haversine formula, which remains numerically accurate for both short regional hops and antipodal ultra-long-haul routes."
         ]
       },
       {
-        "heading": "Minimum-Time Tracks vs. Minimum-Distance Tracks",
+        "heading": "Minimum-Time Tracks (MTT) vs. Pure Great-Circle Distance",
         "paragraphs": [
-          "Airlines rarely fly the pure geometric Great-Circle line over oceans. Instead, flight-planning software computes a Minimum-Time Track (MTT) that bends southward to ride an eastbound jet streak or climbs north to dodge a 120-knot westbound headwind, saving both fuel and gate-to-gate block time."
+          "While Great-Circle distance is the geometric minimum, commercial flight dispatchers rarely fly the pure geometric line across the North Atlantic or North Pacific. At cruise altitudes between Flight Level 340 and 390 (34,000 to 39,000 feet), narrow ribbons of high-velocity upper-air winds known as the polar and subtropical jet streams blow predominantly from west to east at 60 to 160+ knots, peaking during Northern Hemisphere winter.",
+          "Dispatch software computes a Minimum-Time Track (MTT) by optimizing total fuel burn and block time across forecasted wind grids. On an eastbound JFK-to-LHR crossing, bending 120 nautical miles south of the Great-Circle arc to ride a 110-knot jet core can lift groundspeed above 590 knots (679 mph) and cut 40 minutes off airborne time. On the westbound return, dispatchers climb northward over Greenland to dodge the jet core entirely, accepting extra track miles to avoid a 100-knot headwind."
+        ]
+      },
+      {
+        "heading": "Worked Wind-Spread Math: Transatlantic & Transpacific Asymmetry",
+        "paragraphs": [
+          "Take the San Francisco (SFO) to Tokyo Haneda (HND) corridor: Great-Circle distance is 4,473 NM (5,147 statute miles). At a widebody cruise true airspeed (TAS) of 485 knots, a calm-air cruise leg takes 4,473 / 485 = 9.22 hours (9h 13m) plus climb/descent and taxi overhead.",
+          "In winter, an eastbound HND-to-SFO flight averaging a +65 knot tailwind cruises at 550 knots groundspeed, finishing the cruise leg in just 8h 08m (roughly 9h 10m gate-to-gate). The westbound SFO-to-HND leg averaging a -55 knot headwind drops to 430 knots groundspeed, stretching cruise to 10h 24m (roughly 11h 25m gate-to-gate). That 2-hour-plus directional spread directly impacts fuel uplift, pilot crew-duty limits, and airline block-hour scheduling."
+        ]
+      },
+      {
+        "heading": "Organized Track Systems (NAT Tracks) & ETOPS Diversion Rings",
+        "paragraphs": [
+          "Because ground radar does not cover mid-ocean airspace, Shanwick (Prestwick/Shannon) and Gander Oceanic control centers publish daily North Atlantic Organized Track Systems (NAT Tracks) twice per day: eastbound tracks for evening departures from North America and westbound tracks for daytime departures from Europe. Modern twin-engine widebodies (Boeing 787, 777, Airbus A350, A330neo) fly these tracks under ETOPS certification (commonly ETOPS-180 or ETOPS-330), guaranteeing that the aircraft stays within 180 to 330 minutes of a suitable diversion airport on single-engine cruise speed."
         ]
       }
+    ],
+    "table": {
+      "caption": "Great-Circle Distances & Seasonal Jet Stream Spread on Major Global Corridors",
+      "headers": ["Route", "Statute Miles", "Nautical Miles", "Typical Eastbound", "Typical Westbound", "Wind Asymmetry"],
+      "rows": [
+        ["LAX to JFK", "2,475 mi", "2,151 NM", "~5h 25m", "~6h 25m", "+60 min westbound"],
+        ["JFK to LHR", "3,451 mi", "2,999 NM", "~6h 45m", "~7h 55m", "+70 min westbound"],
+        ["ORD to LHR", "3,953 mi", "3,435 NM", "~7h 45m", "~8h 55m", "+70 min westbound"],
+        ["SFO to HND", "5,147 mi", "4,473 NM", "~9h 25m", "~11h 15m", "+110 min westbound"],
+        ["JFK to DXB", "6,849 mi", "5,952 NM", "~12h 40m", "~14h 10m", "+90 min westbound"]
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Why does a flight from San Francisco to London fly near Hudson Bay and Greenland?",
+        "answer": "Because Earth is spherical, the shortest Great-Circle arc between mid-latitude cities in the Northern Hemisphere curves sharply northward toward the Arctic Circle rather than following a constant line of latitude."
+      },
+      {
+        "question": "Does a 700 mph groundspeed in the jet stream mean an airliner broke the sound barrier?",
+        "answer": "No. Speed of sound is measured relative to the surrounding air mass (true airspeed / Mach number, typically Mach 0.80 to 0.85). If the air mass itself is moving east at 150 mph, groundspeed reaches 700 mph while the aircraft remains comfortably subsonic."
+      },
+      {
+        "question": "How is flight distance measured for EU261 compensation tiers?",
+        "answer": "EU261 and UK261 legally measure distance using the pure Great-Circle arc between origin and final ticketed destination, regardless of wind-routed Minimum-Time Track miles flown."
+      }
+    ],
+    "sources": [
+      {
+        "label": "ICAO Annex 5 Units of Measurement",
+        "citation": "International aviation definition of 1 Nautical Mile = 1,852 meters exact and knot speed units",
+        "url": "https://www.icao.int/"
+      },
+      {
+        "label": "NOAA Aviation Weather Center Upper-Air Wind Charts",
+        "citation": "Official jet stream wind and turbulence forecasts for FL300 to FL450",
+        "url": "https://aviationweather.gov/"
+      }
+    ],
+    "relatedLinks": [
+      { "label": "Flight Time & Jet Stream Calculator", "href": "/calculators/flight-time-distance/" },
+      { "label": "Jet Lag Circadian Shift Calculator", "href": "/calculators/jet-lag-recovery/" },
+      { "label": "JFK Live METAR & Delays", "href": "/airports/jfk/" },
+      { "label": "SFO Live METAR & Delays", "href": "/airports/sfo/" }
     ]
   }
 ]

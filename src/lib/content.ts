@@ -26,7 +26,15 @@ export interface GuideArticle {
   imageAlt: string;
   excerpt: string;
   keyFacts: { label: string; value: string }[];
-  sections: { heading: string; paragraphs: string[] }[];
+  sections: { heading: string; paragraphs: string[]; bullets?: string[] }[];
+  table?: {
+    caption: string;
+    headers: string[];
+    rows: string[][];
+  };
+  faqs?: { question: string; answer: string }[];
+  sources?: { label: string; citation: string; url: string }[];
+  relatedLinks?: { label: string; href: string }[];
 }
 
 export function getAllNews(): NewsArticle[] {

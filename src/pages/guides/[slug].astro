@@ -15,6 +15,8 @@ interface Props {
 }
 
 const { guide } = Astro.props;
+const canonicalPath = `/guides/${guide.slug}/`;
+
 const guideSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -25,14 +27,39 @@ const guideSchema = {
   image: [`${SITE_URL}${guide.image}`],
   publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
 };
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/guides/` },
+    { '@type': 'ListItem', position: 3, name: guide.title, item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const schemas: Record<string, unknown>[] = [guideSchema, breadcrumbSchema];
+
+if (guide.faqs && guide.faqs.length > 0) {
+  schemas.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: guide.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  });
+}
 ---
 
 <BaseLayout
   title={guide.title}
   description={guide.excerpt}
+  canonicalPath={canonicalPath}
   ogImage={guide.image}
   ogType="article"
-  jsonLd={guideSchema}
+  jsonLd={schemas}
 >
   <article class="article-wrap">
     <p class="eyebrow"><a href="/guides/">Guides</a> / {guide.category}</p>
@@ -61,8 +88,84 @@ const guideSchema = {
           {sec.paragraphs.map((p) => (
             <p>{p}</p>
           ))}
+          {sec.bullets && sec.bullets.length > 0 && (
+            <ul>
+              {sec.bullets.map((b) => (
+                <li>{b}</li>
+              ))}
+            </ul>
+          )}
         </>
       ))}
     </div>
+
+    {guide.table && (
+      <section style="margin:28px 0;">
+        <h2 style="font-size:1.35rem;margin-bottom:12px;">{guide.table.caption}</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                {guide.table.headers.map((h) => (
+                  <th>{h}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {guide.table.rows.map((row) => (
+                <tr>
+                  {row.map((cell, idx) => (
+                    <td style={idx === 0 ? 'font-weight:700;' : undefined}>{cell}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
+
+    {guide.faqs && guide.faqs.length > 0 && (
+      <section style="margin:28px 0;">
+        <h2 style="font-size:1.35rem;margin-bottom:14px;">Frequently Asked Questions</h2>
+        <div style="display:flex;flex-direction:column;gap:14px;">
+          {guide.faqs.map((faq) => (
+            <div class="card">
+              <h3 style="font-size:1.02rem;margin-bottom:6px;">{faq.question}</h3>
+              <p style="margin:0;font-size:14.5px;color:var(--ink-secondary);line-height:1.65;">
+                {faq.answer}
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+    )}
+
+    {guide.sources && guide.sources.length > 0 && (
+      <div class="takeaway-box" style="margin:26px 0;">
+        <h3 style="margin-bottom:8px;">Verified Primary Sources</h3>
+        <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+          {guide.sources.map((s) => (
+            <li style="margin-bottom:6px;">
+              <strong>{s.label}:</strong> {s.citation}.{' '}
+              <a href={s.url} target="_blank" rel="noopener noreferrer">Official Reference &rarr;</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    )}
+
+    {guide.relatedLinks && guide.relatedLinks.length > 0 && (
+      <section style="margin-top:26px;padding-top:18px;border-top:1px solid var(--border);">
+        <h3 style="margin-bottom:10px;">Related FlightQuant Tools &amp; Live Boards</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          {guide.relatedLinks.map((link) => (
+            <a href={link.href} class="btn" style="background:var(--navy-soft);color:var(--navy);font-size:13.5px;">
+              {link.label} &rarr;
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
   </article>
 </BaseLayout>
