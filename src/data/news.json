@@ -1,5 +1,126 @@
 [
   {
+    "slug": "southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit",
+    "title": "Southwest Nears First 737 MAX 7 Delivery as Paid Seats Add $2B Profit",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-12T12:05:00Z",
+    "readTime": "6 min read",
+    "author": "FlightQuant Finance Desk",
+    "image": "/images/southwest-max7-gate.jpg",
+    "imageAlt": "Modern narrowbody commercial airliner parked at a sunlit US airport gate with jet bridge connected and baggage loaders on the tarmac",
+    "excerpt": "Deep analysis: CEO Bob Jordan confirms imminent handover of Southwest's first Boeing 737 MAX 7 from a 27-jet stored backlog as assigned seating and bag fees unlock $2 billion in annual operating profit.",
+    "keyTakeaways": [
+      "Southwest CEO Bob Jordan confirmed the carrier expects its first Boeing 737 MAX 7 delivery imminently, opening a backlog of roughly 27 stored airframes ahead of spring 2027 revenue service.",
+      "Assigned seating (launched January 27, 2026) and checked bag fees ($45 first bag, $55 second bag on basic fares) are generating over $2 billion in incremental annual operating profit, with ancillary attach rates jumping from under 20% to roughly 60%.",
+      "SEC Form 10-K filings show Southwest generated $28.06 billion in FY2025 revenue and just $0.44 billion in net income (1.6% net margin), making the 2026 commercial and fleet inflection pivotal for closing the margin gap with Delta (7.9%) and United (5.7%)."
+    ],
+    "body": [
+      "Southwest Airlines is reaching a rare double inflection point in mid-December 2026, pairing the imminent arrival of its long-delayed Boeing 737 MAX 7 fleet with the full financial payoff from dismantling its half-century-old open seating and free-baggage playbook.",
+      "Speaking at an industry conference this week, Southwest CEO Bob Jordan confirmed the carrier is poised to take delivery of its first Boeing 737 MAX 7 imminently following FAA certification in August 2026. The handover marks a milestone for both Southwest and Boeing after years of engine anti-ice redesigns and regulatory reviews that stranded roughly 27 completed MAX 7 airframes in storage. Southwest expects to put the smaller, longer-range narrowbody into scheduled passenger service in spring 2027, giving network planners a right-sized replacement for aging 737-700s on thinner business routes and high-altitude airports such as Denver (DEN) and Las Vegas (LAS).",
+      "For airline equity analysts, however, the bigger earnings catalyst is already running through Southwest's revenue management engine. After formally ending open seating for flights beginning January 27, 2026, and implementing checked bag fees on lower-tier fares (standardized at $45 for the first mainland checked bag and $55 for the second following an April 2026 adjustment), Southwest executives report that assigned seating, extra-legroom cabins, and bag fees are delivering more than $2 billion in incremental annual operating profit.",
+      "The behavioral shift inside Southwest's cabin has been dramatic. Historically, fewer than 20% of Southwest passengers paid for ancillary add-ons such as EarlyBird Check-In. Under the new fare-bundle architecture, roughly 60% of travelers now purchase seat assignments, extra-legroom upgrades, or bundled flexibility, aligning Southwest's ancillary yield profile much closer to legacy rivals Delta Air Lines and United Airlines.",
+      "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard illustrate why that $2 billion profit lever was essential. In fiscal year 2025, prior to the full rollout of assigned seating, Southwest posted $28.06 billion in revenue and $1.84 billion in operating cash flow, yet converted only $0.44 billion to net income, a razor-thin 1.6% net margin. By comparison, Delta Air Lines converted $63.36 billion in revenue into $5.00 billion of net income (7.9% margin), while United Airlines earned $3.35 billion on $59.07 billion in revenue (5.7% margin).",
+      "Even with ancillary revenue surging, Southwest has maintained strict capacity discipline heading into winter 2027, trimming earlier expansion targets to protect unit revenue (RASM) against elevated pilot and flight attendant labor contracts. Bringing the 737 MAX 7 online allows Southwest to retire older, higher-CASM 737-700 jets without flooding domestic markets with excess seats.",
+      "Key risks to watch in early 2027 include Boeing's delivery cadence as it works through the 27 stored MAX 7 airframes, potential customer churn among price-sensitive leisure flyers comparing basic fares at Southwest against legacy basic economy, and whether Southwest can sustain a 60% ancillary attach rate outside peak holiday travel windows.",
+      "Model how seat-revenue uplift and newer narrowbody fuel burn shift carrier profitability using FlightQuant's Airline RASM/CASM Calculator and compare full 10-K balance sheets on our SEC Airlines Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR Form 10-K Filings: Southwest Airlines (CIK 0000092380)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000092380" },
+      { "label": "Southwest Airlines Investor Relations & Newsroom", "url": "https://www.southwestairlinesinvestorrelations.com/" },
+      { "label": "Boeing 737 MAX Program Overview", "url": "https://www.boeing.com/commercial/737max" }
+    ]
+  },
+  {
+    "slug": "american-airlines-weighs-65-jet-widebody-split-with-first-airbus-a350s",
+    "title": "American Airlines Weighs 65-Jet Widebody Split With First Airbus A350s",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-12T12:00:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/american-widebody-tarmac.jpg",
+    "imageAlt": "Two widebody long-haul commercial jetliners parked wing to wing on an international airport tarmac in crisp morning light",
+    "excerpt": "American Airlines is evaluating a split order of up to 65 widebody jets between the Boeing 787 and Airbus A350 starting around 2030, potentially ending Boeing's long-haul exclusivity at the carrier.",
+    "keyTakeaways": [
+      "American Airlines is running a widebody RFP for up to 65 long-haul aircraft delivering from roughly 2030 to replace aging Boeing 777-200ER jets.",
+      "Industry reports indicate American is weighing a split commitment between the Boeing 787 Dreamliner and the Airbus A350, which would mark the carrier's first direct A350 order.",
+      "While CFO Devon May previously targeted a year-end 2026 decision, active negotiations between both airframers could push a formal announcement into early 2027."
+    ],
+    "body": [
+      "American Airlines is weighing a landmark shift in its long-haul fleet strategy, actively evaluating an order for the Airbus A350 alongside the Boeing 787 Dreamliner as part of a widebody campaign covering up to 65 aircraft for delivery starting around 2030.",
+      "A commitment to the A350 would end Boeing's exclusive hold on American's widebody fleet, which currently consists solely of Boeing 777 and 787 aircraft. American previously inherited an order for 22 Airbus A350-900s through its 2013 merger with US Airways, but executives repeatedly deferred and ultimately canceled those slots in 2018 to standardize on Boeing widebodies.",
+      "Eight years later, persistent widebody production bottlenecks and long delivery lead times across both manufacturers have reshaped airline procurement math. Splitting a 65-aircraft campaign between the Boeing 787 and Airbus A350 would give American supply-chain diversification as it prepares to retire its aging Boeing 777-200ER subfleet, while preserving pricing leverage over both Toulouse and Charleston.",
+      "The strategic urgency shows up clearly in audited SEC Form 10-K financials. Across FY2025 filings tracked by FlightQuant, American Airlines generated $54.63 billion in revenue but posted just $0.11 billion in net income (a 0.2% net margin), trailing both Delta Air Lines (7.9% net margin on $63.36 billion revenue) and United Airlines (5.7% net margin on $59.07 billion revenue). Both Delta and United have leaned heavily on widebody transatlantic and transpacific premium cabins, with Delta operating a large Airbus A350 and A330neo fleet and United expanding its 787 widebody order book.",
+      "American's narrowbody fleet is already heavily weighted toward Airbus A320-family jets alongside Boeing 737 MAX aircraft, meaning the carrier maintains deep institutional relationships with Airbus engineering and support teams. Adding the A350 would introduce a new widebody pilot type rating and Rolls-Royce Trent XWB engine maintenance line, a fixed-cost hurdle that typically requires a sizable subfleet of 25 to 35 aircraft to justify.",
+      "Although American CFO Devon May previously indicated management aimed to conclude the widebody RFP before the end of 2026, industry observers note that pricing, delivery slot guarantees, and engine-support negotiations are intense and could carry an official announcement into early 2027.",
+      "Track how widebody capacity and international yields shape carrier margins on FlightQuant's SEC Airlines & Travel Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR Form 10-K Filings: American Airlines Group (CIK 0000006201)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000006201" },
+      { "label": "American Airlines Newsroom", "url": "https://news.aa.com/" },
+      { "label": "Airbus A350 Family Commercial Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family" }
+    ]
+  },
+  {
+    "slug": "american-airlines-plans-130000-flights-for-124m-holiday-flyers-dec-17",
+    "title": "American Airlines Plans 130,000 Flights for 12.4M Holiday Flyers Dec 17",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-12T11:58:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Demand Desk",
+    "image": "/images/holiday-terminal-rush.jpg",
+    "imageAlt": "Winter travelers pulling suitcases through a bustling US airport terminal at dawn overlooking commercial jets lined up at gates",
+    "excerpt": "American Airlines projects 12.4 million passengers across 130,000 flights from December 17 to January 5, peaking December 18 at 6,850 departures as TSA volumes hold near 2.20 million per day.",
+    "keyTakeaways": [
+      "American Airlines expects to carry nearly 12.4 million passengers across roughly 130,000 flights between December 17, 2026 and January 5, 2027.",
+      "Friday, December 18 is projected to be American's busiest single operating day of the winter period, with nearly 6,850 scheduled departures.",
+      "Live TSA checkpoint telemetry shows US throughput averaging 2,198,847 passengers over the past seven days (2,482,798 on December 10), setting up tight rebooking capacity during winter weather."
+    ],
+    "body": [
+      "US commercial aviation is bracing for its heaviest winter operational push of the year, led by American Airlines' forecast of nearly 12.4 million passengers across approximately 130,000 flights between Thursday, December 17, 2026, and Tuesday, January 5, 2027.",
+      "According to American Airlines' winter operational briefing, peak departure volume will hit on Friday, December 18, when the carrier plans to operate nearly 6,850 mainline and regional flights across its Dallas/Fort Worth (DFW), Charlotte (CLT), Miami (MIA), Chicago O'Hare (ORD), and Phoenix (PHX) hub network. The schedule ramp coincides with American's new daily Boeing 737 nonstop launch between Ontario, California (ONT) and Chicago O'Hare (ORD) on December 17.",
+      "Systemwide demand data from the Transportation Security Administration confirms that US airport checkpoints are already running at high utilization ahead of the school-break surge. Official TSA logs tracked by FlightQuant recorded 2,482,798 screened travelers on Thursday, December 10, keeping the rolling seven-day national average at 2,198,847 passengers per day. The 2026 single-day record stands at 3,043,874 passengers screened on Thanksgiving Sunday, November 29, a benchmark that late-December outbound and return peaks could threaten.",
+      "For operations control centers, the operational margin for error remains thin. Major US airlines are still tallying the financial tail from autumn airspace disruptions and FAA telecommunications outages that triggered cascading delays across hub banks. In response to lingering administrative backlogs from those ground stops, the US Department of Transportation's Office of Aviation Consumer Protection (OACP) issued an Enforcement Notice temporarily modifying lengthy tarmac delay reporting mechanics, while keeping strict enforcement intact for passenger care rules including food, water, and working lavatories.",
+      "With load factors projected above 85% across trunk holiday routes, travelers booked between December 18 and January 4 face limited same-day rebooking inventory if winter storms trigger FAA Ground Delay Programs. Early morning departures typically carry the lowest cumulative delay risk before afternoon hub banks stack up.",
+      "Track daily nationwide screening logs on FlightQuant's Live TSA Throughput Monitor and check real-time hub weather ceilings on our Live Airport Board."
+    ],
+    "sources": [
+      { "label": "American Airlines Holiday Travel Operations Release", "url": "https://news.aa.com/" },
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "US DOT Office of Aviation Consumer Protection", "url": "https://www.transportation.gov/airconsumer" }
+    ]
+  },
+  {
+    "slug": "carnival-suspends-platinum-perks-on-full-ships-after-rewards-overhaul",
+    "title": "Carnival Suspends Platinum Perks on Full Ships After Rewards Overhaul",
+    "category": "Loyalty & Cruise",
+    "publishedAt": "2026-12-12T11:56:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Consumer Desk",
+    "image": "/images/carnival-cruise-pier.jpg",
+    "imageAlt": "Large ocean cruise ship moored at a sunny deep-water port pier with passengers walking along boarding gangways",
+    "excerpt": "Heavy elite crowding on Carnival Legend and Carnival Venezia forced Carnival to pause priority boarding and luggage perks just months after replacing VIFP Club with spend-based Carnival Rewards.",
+    "keyTakeaways": [
+      "Carnival Cruise Line temporarily suspended Platinum priority boarding, disembarkation, early stateroom access, and luggage perks on packed late-2026 sailings including Carnival Legend and Carnival Venezia.",
+      "The operational crunch follows the September 1, 2026 launch of Carnival Rewards, which replaced day-counted VIFP Club status with spend-based Status Qualifying Stars (3 stars per $1 spent; Platinum at 50,000 stars).",
+      "Rival Royal Caribbean Group (23.8% SEC 10-K net margin vs. Carnival's 10.4%) kept nights-sailed qualification while launching cross-brand Points Choice across Royal Caribbean, Celebrity, and Silversea."
+    ],
+    "body": [
+      "Elite loyalty congestion is no longer just an airport lounge problem. Carnival Cruise Line notified passengers booked on heavily subscribed late-2026 voyages, including sailings aboard Carnival Legend and Carnival Venezia, that core Platinum priority perks are temporarily suspended due to an unusually high concentration of top-tier members onboard.",
+      "On affected sailings, Platinum cruisers lose priority embarkation, priority port and final disembarkation, early stateroom drop-and-go luggage access, and dedicated Guest Services priority lines. Carnival confirmed that non-operational onboard benefits, such as complimentary beverages where applicable and free wash-and-fold laundry service, remain intact.",
+      "The logistical bottleneck lands just months after Carnival's sweeping loyalty reset. On September 1, 2026, the cruise line retired its longtime lifetime VIFP Club and launched Carnival Rewards, shifting elite qualification from nights sailed to a rolling two-year spend model. Guests now earn 3 Status Qualifying Stars and 3 redeemable Carnival Rewards Points per $1 spent on eligible cruise fares and onboard purchases, plus 1 Star per casino point. Tier thresholds require 10,000 Stars for Gold, 50,000 Stars for Platinum, and 100,000 Stars for Diamond, with the initial qualification window running through December 31, 2028.",
+      "Because legacy VIFP members transitioned into the new system with elevated tier counts before the two-year spend requalification filter takes full effect, longer specialty itineraries and peak holiday sailings have routinely exceeded the crew and pier-lane capacity required to deliver meaningful priority boarding.",
+      "The friction highlights a sharp strategic divergence between the two largest publicly traded cruise operators. While Carnival pivoted toward airline-style spend-based status, Royal Caribbean Group kept nights-sailed qualification across its Crown & Anchor Society, Celebrity Cruises Captain's Club, and Silversea Venetian Society. On January 30, 2026, Royal Caribbean Group also introduced Points Choice, giving passengers a 14-day post-cruise window to credit earned points to whichever sister brand they prefer alongside one-for-one status matching.",
+      "Audited SEC Form 10-K filings tracked on FlightQuant's Travel Scoreboard show both operators enjoying strong post-recovery profitability, though Royal Caribbean holds a decisive margin lead. Royal Caribbean Group generated $17.93 billion in revenue and $4.27 billion in net income (a 23.8% net margin), while Carnival Corporation posted $26.62 billion in revenue and $2.76 billion in net income (10.4% net margin). How effectively Carnival manages elite frustration during its two-year Carnival Rewards transition will be a key indicator for 2027 wave-season repeat bookings.",
+      "Compare audited revenue, operating cash flow, and net margins across Carnival (CCL), Royal Caribbean (RCL), and major US airlines on FlightQuant's SEC Travel Scoreboard."
+    ],
+    "sources": [
+      { "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097" },
+      { "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887" },
+      { "label": "Carnival Rewards Loyalty Program", "url": "https://www.carnival.com/loyalty" },
+      { "label": "Royal Caribbean Crown & Anchor Society", "url": "https://www.royalcaribbean.com/crown-anchor-society" }
+    ]
+  },
+  {
     "slug": "airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86",
     "title": "Airbus Hits 709 Deliveries Through November as Boeing Leads Orders at 86",
     "category": "Fleet & Orders",
