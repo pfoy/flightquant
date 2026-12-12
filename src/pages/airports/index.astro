@@ -2,6 +2,9 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import faaData from '../../data/faa_status.json';
 import metarData from '../../data/metars.json';
+import { getAllAirports } from '../../lib/airports';
+
+const hubCodeSet = new Set(getAllAirports().map((a) => a.iata));
 
 const fltCatBadge = (cat: string) => {
   if (cat === 'LIFR' || cat === 'IFR') return 'badge-red';
@@ -73,7 +76,13 @@ const datasetSchema = {
       <tbody>
         {faaData.events.map((e) => (
           <tr>
-            <td><span class="iata-pill">{e.airport}</span></td>
+            <td>
+              {hubCodeSet.has(e.airport) ? (
+                <a href={`/airports/${e.airport.toLowerCase()}/`} class="iata-pill">{e.airport}</a>
+              ) : (
+                <span class="iata-pill">{e.airport}</span>
+              )}
+            </td>
             <td>
               <span class:list={['badge', e.type.includes('Stop') || e.type.includes('Closure') ? 'badge-red' : 'badge-amber']}>
                 {e.type}
@@ -111,9 +120,13 @@ const datasetSchema = {
       <tbody>
         {metarData.hubs.map((h) => (
           <tr data-text={`${h.iata} ${h.icao} ${h.name} ${h.state} ${h.flightCategory}`.toLowerCase()}>
-            <td><span class="iata-pill">{h.iata}</span></td>
             <td>
-              <div style="font-weight:700;">{h.name}</div>
+              <a href={`/airports/${h.iata.toLowerCase()}/`} class="iata-pill">{h.iata}</a>
+            </td>
+            <td>
+              <div style="font-weight:700;">
+                <a href={`/airports/${h.iata.toLowerCase()}/`}>{h.name}</a>
+              </div>
               <div class="mono" style="font-size:11px;color:var(--ink-muted);margin-top:2px;">{h.rawMetar.slice(0, 74)}</div>
             </td>
             <td><span class:list={['badge', fltCatBadge(h.flightCategory)]}>{h.flightCategory}</span></td>

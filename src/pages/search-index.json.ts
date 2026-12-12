@@ -1,12 +1,19 @@
 import type { APIRoute } from 'astro';
 import { CALCULATORS } from '../config';
 import { getAllNews, getAllGuides } from '../lib/content';
+import { getAllAirports } from '../lib/airports';
 
 export const GET: APIRoute = () => {
   const items = [
     { type: 'Tracker', title: 'Live FAA Airport Delays & 15-Hub METARs', url: '/airports/', excerpt: 'Real-time FAA NAS ground stops, delays, and NOAA Aviation Weather Center hub METARs.' },
     { type: 'Tracker', title: 'Airlines, Cruises & Travel SEC 10-K Financials', url: '/airlines/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 public travel giants.' },
     { type: 'Tracker', title: 'TSA Daily Checkpoint Passenger Volumes', url: '/tsa/', excerpt: 'Official daily US TSA airport screening counts, 7-day average, and 2026 peak travel days.' },
+    ...getAllAirports().map((a) => ({
+      type: 'Airport',
+      title: `${a.iata} (${a.shortName}) Delays, METAR & Operations`,
+      url: `/airports/${a.slug}/`,
+      excerpt: `${a.fullName} (${a.icao}) live FAA NAS status, NOAA METARs, ${a.runwayCount} runways, ${a.gateCount} gates, and ${a.delayRiskTier.toLowerCase()} delay-risk guide.`,
+    })),
     ...CALCULATORS.map((c) => ({
       type: 'Calculator',
       title: c.title,
