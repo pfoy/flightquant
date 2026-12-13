@@ -566,8 +566,8 @@
     "publishedAt": "2026-12-11T18:05:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Finance Desk",
-    "image": "/images/cruise-ship.jpg",
-    "imageAlt": "Large ocean cruise ships docked side by side at a deep-water port terminal",
+    "image": "/images/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard.jpg",
+    "imageAlt": "Royal Caribbean's Oasis of the Seas arriving at Fort Lauderdale",
     "excerpt": "Across 12 public travel giants totaling $350.4B in SEC 10-K revenue, asset-light platforms and cruise operators convert revenue into net income at triple the rate of US airlines.",
     "keyTakeaways": [
       "Twelve tracked public airlines, cruise lines, hotels, and travel platforms generated $350.4 billion in combined Form 10-K revenue.",
@@ -613,7 +613,8 @@
           "footnote": "Source: SEC EDGAR XBRL company facts, latest annual 10-K (FY2025; Carnival fiscal year ended Nov 30, 2025). Net income divided by revenue, FlightQuant calculation."
         }
       }
-    ]
+    ],
+    "imageCredit": { "author": "Barry Bena", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oasis_of_the_Seas_arriving_in_Ft_Lauderdale_(1093544).jpg" }
   },
   {
     "slug": "winter-north-atlantic-jet-stream-turns-eastbound-flights-into-tailwind-express-lanes",
@@ -622,8 +623,8 @@
     "publishedAt": "2026-12-11T16:15:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
-    "image": "/images/wing-clouds.jpg",
-    "imageAlt": "Commercial aircraft wing slicing above winter cloud decks at cruise altitude",
+    "image": "/images/news/winter-north-atlantic-jet-stream-turns-eastbound-flights-into-tailwind-express-lanes.jpg",
+    "imageAlt": "United Airlines Boeing 767-300ER N674UA at Newark (EWR), a type United flies on transatlantic routes",
     "excerpt": "Steep December equator-to-pole temperature contrasts accelerate North Atlantic jet streaks, shaving up to an hour off New York to London flights while stretching westbound returns.",
     "keyTakeaways": [
       "Great-Circle distance from JFK to LHR is 3,451 statute miles (2,999 nautical miles), yet seasonal jet stream winds create 60 to 90 minute directional block-time swings.",
@@ -639,7 +640,13 @@
     "sources": [
       { "label": "NOAA Aviation Weather Center Upper-Air Wind Charts", "url": "https://aviationweather.gov/" },
       { "label": "FAA North Atlantic Operations Reference", "url": "https://www.faa.gov/" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "DReifGalaxyM31",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_767-300ER_N674UA_at_EWR.JPG"
+    }
   },
   {
     "slug": "eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions",
@@ -648,8 +655,8 @@
     "publishedAt": "2026-12-11T13:30:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Consumer Desk",
-    "image": "/images/cockpit-instruments.jpg",
-    "imageAlt": "Commercial aircraft cockpit instrument panel and flight deck controls",
+    "image": "/images/news/eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions.jpg",
+    "imageAlt": "Lufthansa Airbus A320neo D-AINB at Frankfurt Airport, an EU carrier covered by EU261",
     "excerpt": "Knowing the legal boundary between carrier-controllable delays and weather exemptions determines whether a 4-hour disruption pays EUR 600 in cash or an automatic DOT ticket refund.",
     "keyTakeaways": [
       "Under EC 261/2004, airline-controllable arrival delays of 3+ hours trigger statutory cash compensation of EUR 250, EUR 400, or EUR 600 based on route distance; UK261 pays the same tiers in pounds (GBP 220, GBP 350, or GBP 520).",
@@ -689,7 +696,13 @@
           ]
         }
       }
-    ]
+    ],
+    "imageCredit": {
+      "author": "tjdarmstadt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A320neo_(D-AINB)_at_Frankfurt_Airport.jpg"
+    }
   },
   {
     "slug": "2-faa-ground-stops-hit-newark-on-army-navy-game-day-delays-up-to-541-minutes",
@@ -754,6 +767,907 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NewarkAirportControlTower_01.jpg"
+    }
+  },
+  {
+    "slug": "tsa-screens-17-8m-over-thanksgiving-beating-forecast-but-1-6-percent-below-2025",
+    "title": "TSA Screens 17.8M Over Thanksgiving, Beating Forecast but 1.6% Below 2025",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-01T15:30:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-17-8m-over-thanksgiving-beating-forecast-but-1-6-percent-below-2025.jpg",
+    "imageAlt": "TSA security checkpoint at Hartsfield-Jackson Atlanta International Airport (ATL)",
+    "excerpt": "TSA screened 17,821,676 people from Tuesday, November 24, to Monday, November 30, topping its 17.6 million forecast. The same seven days in 2025 saw 18,104,378, so this year's holiday ran 1.6% lighter.",
+    "keyTakeaways": [
+      "TSA screened 17,821,676 travelers from Tuesday, Nov. 24, to Monday, Nov. 30, 2026, above its 17.6 million projection.",
+      "The matching seven days of 2025 (Nov. 25 to Dec. 1) totaled 18,104,378, so 2026 was 282,702 travelers, or 1.6%, lower (FlightQuant calculation from TSA data).",
+      "Sunday, Nov. 29, hit 3,043,874, which TSA ranks fifth busiest in its history, but it was 90,739 below the Sunday after Thanksgiving in 2025 (3,134,613).",
+      "Thanksgiving Day itself fell 10.6% and the Monday after fell 5.8%, while the Tuesday and Wednesday before rose about 2%."
+    ],
+    "body": [
+      "The Transportation Security Administration said on Monday, November 30, that it screened about 17.8 million travelers over the Thanksgiving period, more than its pre-holiday projection of 17.6 million for Tuesday, November 24, through Monday, November 30. TSA's daily checkpoint counts put the exact total at 17,821,676.",
+      "The release did not compare the week with last year. FlightQuant matched each day with the same weekday of 2025, using TSA's own published counts: Tuesday, November 25, through Monday, December 1, 2025, totaled 18,104,378 screenings. By that measure the 2026 holiday week was 282,702 travelers, or 1.6%, smaller than 2025's.",
+      "The decline was not even. The two days before the holiday ran ahead of last year: Tuesday, November 24, rose 2.0% to 2,727,681 and Wednesday, November 25, rose 2.4% to 2,818,714. Thanksgiving Day fell 10.6% to 1,394,436, and the return days were softer: Sunday, November 29, was down 2.9% and Monday, November 30, was down 5.8% at 2,726,902.",
+      "TSA said Sunday's 3,043,874 screenings made it the fifth busiest day in the agency's history. It was still 90,739 travelers short of the Sunday after Thanksgiving in 2025, when TSA counted 3,134,613. In TSA's published daily data, 2025 had eight days at or above 3 million; through November 30, 2026 had one.",
+      "The holiday week fits the trend for the year. TSA volume ran below 2025 in every month from May through October, by as much as 4.4% in August, and the year-to-date total through November 30, 823.6 million, is 0.8% below the same span of 2025, by FlightQuant's count of TSA's daily data. November as a calendar month was 1.4% higher, helped by the Sunday and Monday after Thanksgiving falling inside November this year (in 2025, the Monday fell on December 1).",
+      "TSA's next peak is the year-end holiday period. The agency advises arriving at least two hours before domestic flights and three hours before international flights. Daily counts and year-over-year comparisons are on FlightQuant's TSA tracker."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "TSA screenings, Thanksgiving week 2026 vs. same weekday 2025 (millions)",
+          "categories": ["Tue", "Wed", "Thanksgiving", "Fri", "Sat", "Sun", "Mon"],
+          "series": [
+            {
+              "name": "2026 (Nov 24-30)",
+              "data": [2.73, 2.82, 1.39, 2.37, 2.74, 3.04, 2.73]
+            },
+            {
+              "name": "2025 (Nov 25-Dec 1)",
+              "data": [2.68, 2.75, 1.56, 2.39, 2.7, 3.13, 2.89]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA checkpoint travel numbers (tsa.gov/travel/passenger-volumes and the 2025 archive). Daily passengers screened; 2025 is the same weekday 364 days earlier."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Eight out of TSA's ten busiest travel days ever have occurred since President Trump returned to office, and each time we've delivered on our mission.",
+          "attribution": "Markwayne Mullin",
+          "role": "Secretary of Homeland Security"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TSA: Thanksgiving period screening results (Nov. 30, 2026)",
+        "url": "https://www.tsa.gov/news/press/releases/2026/11/30/tsa-continues-screen-historic-numbers-travelers-under-president"
+      },
+      {
+        "label": "TSA: Thanksgiving projection of 17.6 million (Nov. 24, 2026)",
+        "url": "https://www.tsa.gov/news/press/releases/2026/11/24/tsa-ready-for-thanksgiving-passenger-volumes-urges-travelers-plan"
+      },
+      { "label": "TSA checkpoint travel numbers (2026)", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "TSA checkpoint travel numbers (2025 archive)", "url": "https://www.tsa.gov/travel/passenger-volumes/2025" }
+    ],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_in_Atlanta_(55644016180).jpg" }
+  },
+  {
+    "slug": "16-boeing-777-freighters-for-fedex-make-it-first-us-777-8f-buyer",
+    "title": "16 Boeing 777 Freighters for FedEx Make It First US Buyer of the 777-8F",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-01T16:55:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/news/16-boeing-777-freighters-for-fedex-make-it-first-us-777-8f-buyer.jpg",
+    "imageAlt": "FedEx Express Boeing 777F N859FD at Cologne Bonn Airport; the 777-8F on order is not yet in service",
+    "excerpt": "Boeing said on December 1 that FedEx will acquire eight 777-8 Freighters and eight current 777 Freighters, making FedEx the first US-based operator to order the new 777-8F.",
+    "keyTakeaways": [
+      "FedEx will acquire 16 Boeing widebody freighters: eight 777-8Fs and eight current-model 777Fs, Boeing announced on December 1, 2026.",
+      "FedEx is the first US-based operator to order the 777-8F; Boeing said the type had 89 orders before this deal, and FreightWaves and AeroTime put the new total at 97.",
+      "FedEx expects the 777Fs through 2029 and the 777-8Fs between 2032 and 2034, and tied the order to retiring its MD-11 fleet by 2032, according to FreightWaves and AeroTime.",
+      "Boeing said the 777F had 370 orders and more than 330 deliveries before the purchase. Neither company disclosed a price."
+    ],
+    "body": [
+      "FedEx will acquire eight Boeing 777-8 Freighters and eight current-model 777 Freighters, Boeing announced on December 1, 2026. The order makes FedEx the first US-based operator to buy the 777-8F, the freighter version of the 777X family that Boeing is still building and engineering.",
+      "Boeing said the 777F had 370 orders before the FedEx purchase and that more than 330 have been delivered, which it said makes the 777F the most widely operated large widebody freighter. The 777-8F had 89 orders before this deal. FreightWaves and AeroTime both report that the FedEx order lifts the 777-8F total to 97 firm orders.",
+      "Delivery timing came from FedEx rather than Boeing. FedEx expects the eight 777Fs through 2029 and the eight 777-8Fs between 2032 and 2034, according to FreightWaves and AeroTime. FedEx said the order fits its plan to replace its MD-11 fleet by 2032, and FreightWaves reports FedEx counts 28 large MD-11 freighters in that group. AeroTime notes the new agreement is separate from the eight 777Fs FedEx ordered in March 2025, and that FedEx reported 59 777Fs in its fleet as of May 31, 2026.",
+      "On spending, FedEx said it will keep aircraft capital expenditure at or below $1 billion per year through 2029, the limit it set at its February investor day, FreightWaves reports. Neither Boeing nor FedEx disclosed the value of the order.",
+      "Boeing pitched the 777-8F at express carriers like FedEx. The release says the 777-8F has room for seven more container positions than the 777F, up to 8,000 more packages per flight, and shares containers, loaders and crew familiarity with the 777F. Boeing also claims 30% better fuel efficiency and emissions than the airplanes it will replace.",
+      "The 777-8F is not yet certified. FreightWaves reports that Boeing is aiming for commercial release in 2028 but that certification delays could push production into 2029 or later. That gap is one reason the current 777F matters here: it is the only one of the two types FedEx can take before its 2032 MD-11 deadline. FreightWaves also notes that the FAA in September granted Boeing an exemption to build 35 more current-model 777Fs beyond the 2028 production cutoff for aircraft that do not meet the latest fuel-efficiency and emissions standards.",
+      "The MD-11 background explains the timing. The FAA grounded the MD-11 in November 2025 after a UPS freighter crashed shortly after takeoff from Louisville, and FedEx began returning its aircraft to service in May 2026 after the FAA approved inspection and repair procedures, AeroTime reports."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Boeing 777 freighter order book around the FedEx deal. Source: Boeing release, Dec. 1, 2026 (orders, deliveries); delivery windows from FedEx via FreightWaves and AeroTime. FlightQuant calculation: 777F orders rise to 378 and 777-8F orders to 97 with this deal",
+          "headers": ["Type", "FedEx order", "Orders before deal", "Delivered", "FedEx delivery window"],
+          "rows": [
+            ["777F (current)", "8", "370", "More than 330", "Through 2029"],
+            ["777-8F (new)", "8", "89", "0 (in development)", "2032 to 2034"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "The 777-8 Freighter will build on the range, payload and efficiency of today's 777 Freighter to meet growing air cargo demand.",
+          "attribution": "Brad McMullen",
+          "role": "Senior Vice President, Commercial Sales and Marketing, Boeing"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Boeing: Boeing Announces New Orders for Eight 777 and Eight 777-8 Freighters (Dec. 1, 2026)",
+        "url": "https://boeing.mediaroom.com/2026-12-01-Boeing-Announces-New-Orders-for-Eight-777-and-Eight-777-8-Freighters"
+      },
+      { "label": "FreightWaves: FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s", "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing" },
+      { "label": "AeroTime: FedEx orders 16 Boeing freighters, becomes first US customer for 777-8F", "url": "https://www.aerotime.aero/articles/fedex-boeing-777-freighter-order-md-11-retirement" }
+    ],
+    "imageCredit": {
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FedEx_-_Boeing_777-FS2_-N859FD_-_Cologne_Bonn_Airport-6658.jpg"
+    }
+  },
+  {
+    "slug": "300-us-boeing-737ngs-need-repeat-aileron-bite-tests-under-new-faa-ad",
+    "title": "300 US Boeing 737NGs Need Repeat Aileron BITE Tests Under New FAA AD",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-11-20T11:00:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/news/300-us-boeing-737ngs-need-repeat-aileron-bite-tests-under-new-faa-ad.jpg",
+    "imageAlt": "United Airlines Boeing 737-800 N77525 at San Francisco, one of the 737NG models covered by the AD",
+    "excerpt": "FAA AD 2026-23-04, effective December 7, requires repetitive aileron built-in tests on 300 US-registered Boeing 737-600 to -900 jets over a latent spoiler-sensor fault that could lead to an uncommanded roll.",
+    "keyTakeaways": [
+      "The FAA published AD 2026-23-04 on November 20, 2026; it took effect December 7, 2026 and covers Boeing 737-600, -700, -700C, -800 and -900 airplanes.",
+      "The FAA estimates 300 US-registered airplanes are affected, at 2 work-hours or $170 per airplane per test cycle, or $51,000 per cycle across the US fleet.",
+      "The fault: latent loss of, or erroneous, spoiler sensor position data could stop the autothrottle cruise thrust split monitor from activating, risking asymmetric thrust and an uncommanded roll.",
+      "The FAA skipped prior notice and comment for safety reasons; comments are still open until January 4, 2027."
+    ],
+    "body": [
+      "The Federal Aviation Administration has ordered repetitive aileron built-in test equipment (BITE) tests on Boeing 737 Next Generation airplanes after finding that a latent sensor fault could defeat a safety monitor and lead to an uncommanded roll. Airworthiness Directive 2026-23-04 was published in the Federal Register on November 20, 2026 and took effect on December 7, 2026. It applies to Boeing Model 737-600, -700, -700C, -800 and -900 series airplanes identified in a Boeing alert safety advisory.",
+      "The AD followed a review of the autothrottle cruise thrust split monitor, which the FAA abbreviates as MONFD. The FAA determined there is a potential for latent loss of spoiler sensor position data or erroneous spoiler sensor position data. If not addressed, the FAA says, the monitor could fail to activate, which could allow a significant throttle split, asymmetric thrust and no autothrottle disengagement, leading to an uncommanded roll. An uncommanded roll not caught and corrected by the crew in time could result in loss of control, according to the directive.",
+      "Operators must do the actions marked required for compliance in Boeing Alert Safety Advisory 737-BSA-22-001, dated October 30, 2026: repetitive aileron BITE tests of the digital flight control system, plus on-condition actions. The FAA says those on-condition actions include fixing whatever caused a test failure and repeating the test until it passes. The test intervals sit in the Boeing advisory, which is filed in the regulations.gov docket, not in the Federal Register text. Where the advisory counts time from its own issue date, the AD substitutes December 7, 2026.",
+      "The FAA estimates the directive affects 300 airplanes of US registry. Each test cycle takes an estimated 2 work-hours at $85 per hour, or $170 per airplane, with no parts cost, for $51,000 per cycle across the US fleet. The FAA says it has no definitive data to estimate the cost of on-condition actions. The directive does not name the airlines that operate the affected jets.",
+      "The FAA issued the rule without the usual proposal and comment period, citing good cause under the Administrative Procedure Act. It said the risk to the flying public justified forgoing prior comment and that the AD's compliance time is shorter than the time needed to take public comment and publish a final rule. Comments are still invited until January 4, 2027 under Docket No. FAA-2026-13812, and the FAA says it may amend the rule based on them."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Federal Register page 75193 showing the Unsafe Condition and Required Actions paragraphs of FAA AD 2026-23-04",
+          "caption": "AD 2026-23-04 paragraphs (e) Unsafe Condition and (g) Required Actions: repetitive aileron BITE tests per Boeing Alert Safety Advisory 737-BSA-22-001.",
+          "source": "FAA AD 2026-23-04, 91 FR 75193",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/11/20/2026-23697/airworthiness-directives-the-boeing-company-airplanes",
+          "src": "/images/news/fig/300-us-boeing-737ngs-need-repeat-aileron-bite-tests-under-new-faa-ad-1.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "AD 2026-23-04 at a glance. Source: FAA, AD 2026-23-04, Federal Register 2026-23697, Costs of Compliance. On-condition repair costs not estimated by the FAA",
+          "headers": ["Item", "Detail"],
+          "rows": [
+            ["Models", "737-600, -700, -700C, -800, -900"],
+            ["US-registered airplanes", "300"],
+            ["Labor per test cycle", "2 work-hours x $85 = $170"],
+            ["US fleet cost per cycle", "$51,000"],
+            ["Effective / comments due", "Dec. 7, 2026 / Jan. 4, 2027"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Airworthiness Directives; The Boeing Company Airplanes (AD 2026-23-04, FR Doc. 2026-23697)",
+        "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23697/airworthiness-directives-the-boeing-company-airplanes"
+      },
+      { "label": "GovInfo: AD 2026-23-04 PDF, 91 FR 75191-75193", "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-20/pdf/2026-23697.pdf" },
+      { "label": "Federal Register API: document 2026-23697 metadata (docket FAA-2026-13812, effective date)", "url": "https://www.federalregister.gov/api/v1/documents/2026-23697.json" }
+    ],
+    "imageCredit": {
+      "author": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_-_N77525_-_Boeing_737-824_-_San_Francisco_International_Airport-0702.jpg"
+    }
+  },
+  {
+    "slug": "allegiant-sees-2027-eps-above-10-raises-sun-country-synergies-to-180m",
+    "title": "Allegiant Sees 2027 EPS Above $10, Raises Sun Country Synergies to $180M",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-07T14:00:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/allegiant-sees-2027-eps-above-10-raises-sun-country-synergies-to-180m.jpg",
+    "imageAlt": "Allegiant Air Boeing 737 MAX 8-200 N820NV in flight",
+    "excerpt": "At its December 7 investor day, Allegiant gave a preliminary 2027 outlook of adjusted EPS above $10 and an adjusted operating margin above 11.5%, and raised its Sun Country synergy estimate from $140 million to about $180 million a year by 2029.",
+    "keyTakeaways": [
+      "2027 preliminary outlook: adjusted EPS above $10.00 and adjusted operating margin above 11.5%, against 2026 guidance of $6.25 and above 8.0%, assuming fuel at $3.75 a gallon.",
+      "Sun Country run-rate synergies raised to about $180 million from $140 million: revenue $103 million to $118 million, net cost $37 million to $62 million.",
+      "2029 targets: mid-teens-plus adjusted operating margin, double-digit ROIC, positive free cash flow and net leverage of about 2x, assuming fuel at $3.25 a gallon in 2028 and 2029.",
+      "Allegiant First, a premium cabin, comes on every future 737 MAX, with an expected fare premium of about 2.5 times the main fare."
+    ],
+    "body": [
+      "Allegiant Travel Company used its December 7, 2026 investor day in Las Vegas, held at Allegiant Stadium a day before the 20th anniversary of its IPO, to give a first look at 2027. The company expects scheduled service capacity, measured in available seat miles, to grow 1% to 4% next year, an adjusted operating margin above 11.5% and adjusted earnings per share above $10.00, assuming jet fuel at $3.75 a gallon. The presentation was furnished to the SEC on Form 8-K the same morning, and a transcript followed on December 9.",
+      "Those figures compare with 2026 guidance, as given on the November 4 third-quarter call, of capacity down about 5%, an adjusted operating margin above 8.0%, adjusted EPS of $6.25 and fuel at about $4.00 a gallon. By FlightQuant's calculation, the 2027 outlook implies EPS at least 60% higher and a margin at least 3.5 points wider. President and CFO Robert Neal said interest expense will step up in 2027 as some interest payments that were previously capitalized move onto the income statement when new MAX aircraft enter service. He said more detail will come with fourth-quarter results.",
+      "The larger revision was to the Sun Country deal. When the merger was announced in January, Allegiant identified $140 million in annual synergies. The company now expects about $180 million at full run rate, measured as impact on operating profit. Revenue synergies rise $15 million to $118 million, from redeploying existing aircraft across scheduled and charter flying plus co-brand, loyalty and ancillary revenue. Net cost synergies rise $25 million to $62 million, from vendor consolidation, airport agreements and combined purchasing.",
+      "Chief Integration Officer Michael Broderick laid out the timing: about $20 million of run-rate synergies by the end of 2026, about $65 million by the end of 2027, about $140 million by the end of 2028 and the full $180 million by the end of 2029. One-time integration costs are expected at $170 million to $200 million, excluding transaction costs. The FAA has authorized Allegiant to implement its plan to align manuals, procedures and training, and the company expects a single operating certificate in 2028. Bookings on a combined reservations platform are expected to open in late 2027.",
+      "For 2029, Allegiant set targets of a mid-teens-plus adjusted operating margin, double-digit return on invested capital, positive free cash flow and net leverage of about 2x. Those targets assume fuel at $3.25 a gallon in 2028 and 2029, which the company called a planning assumption rather than a forecast. It also plans mid-single-digit annual capacity growth through 2029, conditional on returns, and expects co-brand credit card remuneration to rise from about $160 million in 2026 to more than $275 million by 2029 under a new Bank of America agreement, with a new card suite launching in late 2027.",
+      "On fleet, Neal said 22 aircraft enter and 14 retire in 2027, leaving 201 aircraft in the operating fleet at year end, including 22 cargo aircraft flown for Amazon and 46 Boeing 737 MAX. Allegiant has 31 remaining firm MAX deliveries and 74 options, and the MAX share of Allegiant scheduled service ASMs is planned to rise from about 21% in 2026 to about 54% in 2029. Capital spending peaks in 2027 at about $975 million, a figure that assumes some option exercises the company has not committed to.",
+      "Every future MAX will carry Allegiant First, a premium cabin with priority boarding, carry-on and checked bags, snacks and drinks including alcohol, and no change fees. The company expects First fares to carry a premium of about 2.5 times the main fare and the cabin to add about $700 per departure compared with its current 737-8-200 cabin layouts. Allegiant Extra, its extra-legroom product, is now on 75% of flights."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Allegiant: 2026 guidance vs. preliminary 2027 outlook (investor day deck, Dec. 7, 2026)",
+          "headers": ["Metric", "2026 guidance", "2027 outlook"],
+          "rows": [
+            ["Scheduled service ASMs, YoY", "About -5.0%", "+1.0% to +4.0%"],
+            ["Adjusted operating margin", ">8.0%", ">11.5%"],
+            ["Fuel cost per gallon", "About $4.00", "$3.75"],
+            ["Adjusted EPS", "$6.25", ">$10.00"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "When we announced the merger, we identified $140 million in annual synergies. Seven months into the integration, I am pleased to say we're increasing that estimate to $180 million, nearly 30% higher than our original estimate, and most of that increase comes from the cost side, which we are realizing quickly.",
+          "attribution": "Greg Anderson",
+          "role": "Chief Executive Officer, Allegiant Travel Company"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Sun Country synergies, annual run-rate impact on operating profit ($M)",
+          "headers": ["Source", "Initial", "Updated", "Change"],
+          "rows": [
+            ["Revenue", "103", "118", "+15"],
+            ["Net cost", "37", "62", "+25"],
+            ["Total", "140", "About 180", "+40"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "Allegiant Travel Company: 2026 Investor Day presentation, Form 8-K Exhibit 99.1 (Dec. 7, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1362468/000136246826000067/investordaycombineddeck.htm"
+      },
+      {
+        "label": "Allegiant Travel Company: 2026 Investor Day transcript, Form 8-K Exhibit 99.1 (Dec. 9, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1362468/000136246826000071/exhibit991investordaytrans.htm"
+      }
+    ],
+    "imageCredit": {
+      "author": "Glenn Beltz",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allegiant_Air_737_MAX_8-200_N820NV.jpg"
+    }
+  },
+  {
+    "slug": "american-airlines-coo-david-seymour-to-retire-jc-gulbranson-named-ops-chief",
+    "title": "American Airlines COO David Seymour to Retire; JC Gulbranson Named Ops Chief",
+    "category": "Airline Finance",
+    "publishedAt": "2026-11-20T14:15:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/american-airlines-coo-david-seymour-to-retire-jc-gulbranson-named-ops-chief.jpg",
+    "imageAlt": "American Airlines Airbus A321 N121AN at Los Angeles (LAX)",
+    "excerpt": "American Airlines Chief Operating Officer David Seymour will step down on December 31, 2026 and stay on as a paid strategic advisor for up to three months. JonCarlo Gulbranson becomes Executive Vice President, Chief Operations Officer on January 1, 2027, adding Safety and Regulatory Compliance and Tech Ops.",
+    "keyTakeaways": [
+      "David Seymour ceases serving as COO on December 31, 2026; he is expected to advise the company for up to three months at $25,000 a month with executive benefits.",
+      "Seymour stays eligible for his 2026 annual bonus and receives severance under the covered termination terms of his September 20, 2023 severance agreement, subject to a release of claims.",
+      "JonCarlo Gulbranson, 49, becomes EVP, Chief Operations Officer on January 1, 2027, reporting to CEO Robert Isom, with a $800,000 base salary and a $2.4 million long-term incentive target for 2027.",
+      "Gulbranson adds Safety and Regulatory Compliance and the Tech Ops organization to the flight, inflight, airport and Integrated Operations Center teams he already leads."
+    ],
+    "body": [
+      "American Airlines Group said on November 20, 2026 that David Seymour will cease serving as Chief Operating Officer of the company and of American Airlines on December 31, 2026. In a memo to employees filed with the SEC, CEO Robert Isom said Seymour is retiring after a career that ran through the US Airways merger integration, industry disruptions, fleet changes and major labor agreement implementations. AirlineGeeks reported that Seymour joined American in 1999 and has been COO since 2020.",
+      "Under a transition and separation letter agreement dated November 20, Seymour is expected to serve as a strategic advisor for up to three months after December 31, paid a base salary at the rate of $25,000 a month, with eligibility for all benefits provided to Executive Vice Presidents, including company-sponsored health insurance. That is at most $75,000 in advisory salary, by FlightQuant's calculation. He remains eligible for his 2026 annual bonus. Subject to an effective release of claims and continued compliance with his September 20, 2023 restrictive covenants agreement, the company will provide the severance payments and benefits set out in the covered termination provisions of his September 20, 2023 severance agreement. The 8-K does not state a dollar amount for the severance, and the transition agreement will be filed with the 2026 Form 10-K.",
+      "JonCarlo \"JC\" Gulbranson, 49, becomes Executive Vice President, Chief Operations Officer on January 1, 2027 and will report to Isom. He has been Senior Vice President, Operations since August 2026, leading flight, inflight, airport operations, operations planning and the Integrated Operations Center. In January he adds Safety and Regulatory Compliance and the Tech Ops organization. Earlier he was SVP of Airport Operations from February 2021, VP of the Operations Planning and Control Center from August 2019 and VP of Customer Care from July 2018. He started at Northwest Airlines in 2000 and joined US Airways in 2008.",
+      "His 2027 pay package includes a base salary of $800,000, an annual incentive target of 125% of base salary and a long-term incentive award valued at $2.4 million, split evenly between performance shares and restricted stock units. By FlightQuant's calculation, that is $4.2 million at target before benefits. He is eligible for the executive severance agreement, which provides 18 months of base salary, target short-term incentive, continued equity vesting, COBRA payments and travel benefits on an involuntary termination, tied to an 18-month non-compete and a 24-month non-solicitation covenant.",
+      "Isom framed the change as part of the leadership moves he began in August and said the company will \"increase our focus on performance\" in the operation. Corporate Security will move to Global Government Affairs under SVP and Chief Government Affairs Officer Steve Neuman. Regional Airline Operations reports to Seymour through year end, and Isom said the company would share more on a new reporting structure in December."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "JC is the right leader to build on the foundation David established and to evolve our operations as we increase our focus on performance.",
+          "attribution": "Robert Isom",
+          "role": "Chief Executive Officer, American Airlines Group"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Terms disclosed in American Airlines' Form 8-K, Nov. 20, 2026",
+          "headers": ["Item", "David Seymour", "JC Gulbranson"],
+          "rows": [
+            ["Role change", "Leaves COO post Dec. 31, 2026", "EVP, Chief Operations Officer from Jan. 1, 2027"],
+            ["Salary", "$25,000 a month as advisor, up to 3 months", "$800,000 base"],
+            ["Bonus", "Eligible for 2026 annual bonus", "Target 125% of base"],
+            ["Equity", "Not stated", "$2.4M LTI target, 50% PSUs, 50% RSUs"],
+            ["Severance", "Covered termination terms of Sept. 20, 2023 agreement", "18 months on involuntary termination"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "American Airlines Group: Form 8-K, Item 5.02 (Nov. 20, 2026)", "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/aal-20261120.htm" },
+      {
+        "label": "American Airlines Group: Form 8-K Exhibit 99.1, memo from CEO Robert Isom (Nov. 20, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/a8-k11202026exhibit991.htm"
+      },
+      { "label": "AirlineGeeks: American's Longtime Chief Operating Officer to Retire (Nov. 20, 2026)", "url": "https://airlinegeeks.com/?p=102017" }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_A321-231,_N121AN,_as_AA_2448_LAX-DFW_(15440733320).jpg"
+    }
+  },
+  {
+    "slug": "jal-and-american-add-first-phoenix-tokyo-nonstop-daily-from-september-2027",
+    "title": "JAL and American Add First Phoenix-Tokyo Nonstop, Daily From September 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-08T15:00:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/jal-and-american-add-first-phoenix-tokyo-nonstop-daily-from-september-2027.jpg",
+    "imageAlt": "Japan Airlines Boeing 787-9 JA865J at Tokyo Narita",
+    "excerpt": "Japan Airlines will fly the first nonstop between Phoenix and Tokyo-Narita, daily from September 2027, under its Pacific joint business with American. American also pulled its new Chicago-Narita start forward to March 19, 2027.",
+    "keyTakeaways": [
+      "Japan Airlines will operate daily Phoenix (PHX) to Tokyo-Narita (NRT) service starting in September 2027, the first nonstop ever between the two cities.",
+      "American moved its new Chicago O'Hare (ORD) to Narita launch up to March 19, 2027. Its July 2026 announcement had given March 27, 2027.",
+      "Together the two airlines plan up to 22 daily flights between the US and Canada and East Asia in 2027.",
+      "Neither airline's release, as fetched by FlightQuant, gave a flight number, schedule times or aircraft type for Phoenix."
+    ],
+    "body": [
+      "American Airlines and Japan Airlines announced on December 8, 2026 that JAL will launch the first nonstop flights between Phoenix Sky Harbor (PHX) and Tokyo-Narita (NRT). In American's words, 'Japan Airlines will operate daily service between Phoenix (PHX) and Tokyo-Narita (NRT) starting in September 2027.' The route is part of the two carriers' Pacific joint business, which the release says is marking 15 years.",
+      "Phoenix is American's hub, not JAL's. American says it is the largest airline at the airport, was named the primary carrier for the future West Terminal, and carries more than 20 million passengers through PHX with its partners. JAL's network beyond Narita would give Phoenix travelers connections to Japanese cities including Sapporo, Osaka, Fukuoka and Okinawa, and onward to Bangkok, Singapore and Taipei, the release says.",
+      "The same release changed the date of another route. American said it 'will launch this new route earlier than planned, now starting on March 19, 2027' for its Chicago O'Hare to Narita flight, citing demand for cherry blossom season travel. When American first announced ORD-NRT on July 1, 2026, it gave a start of March 27, 2027, daily and year-round on a Boeing 787-9. Readers who booked off the older date should check their itinerary.",
+      "With both additions, the airlines say they will offer up to 22 daily flights between the US and Canada and East Asia in 2027. Status members of JAL, American and other oneworld carriers get reciprocal benefits such as priority boarding, lounge access and mileage rewards, the release says.",
+      "What is not yet public in the sources FlightQuant could open: the Phoenix flight number, departure times, an exact September start day and the aircraft type. JAL's own press release on its newsroom was not accessible to FlightQuant, and American's release does not name an aircraft. Phoenix public radio station KJZZ reported that Tokyo will be the second East Asian city with nonstop service to Phoenix, after Taipei, and that the announcement comes as Arizona leaders work to strengthen semiconductor supply chains tied to Taiwan Semiconductor Manufacturing Company's investment in north Phoenix."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "US-Tokyo routes the American-JAL joint business has announced for 2027",
+          "headers": ["Route", "Operator", "Start", "Frequency", "Aircraft"],
+          "rows": [
+            ["Phoenix (PHX) to Tokyo-Narita (NRT)", "Japan Airlines", "September 2027", "Daily", "Not announced"],
+            ["Chicago (ORD) to Tokyo-Narita (NRT)", "American Airlines", "March 19, 2027 (was March 27)", "Daily", "Boeing 787-9"]
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "quote": { "text": "American Airlines is proud to welcome our valued partner, Japan Airlines, to our Phoenix hub,", "attribution": "Robert Isom", "role": "CEO, American Airlines" }
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Airlines: American Airlines and Japan Airlines partner on first-ever nonstop service between Phoenix and Tokyo (Dec 8, 2026)",
+        "url": "https://news.aa.com/news/news-details/2026/American-Airlines-and-Japan-Airlines-partner-on-first-ever-nonstop-service-between-Phoenix-and-Tokyo-NET-RTS-12/default.aspx"
+      },
+      {
+        "label": "American Airlines: A new chapter for Chicago, American to launch nonstop service to Tokyo (Jul 1, 2026)",
+        "url": "https://news.aa.com/news/news-details/2026/A-new-chapter-for-Chicago-American-to-launch-nonstop-service-to-Tokyo-NET-RTS-07/default.aspx"
+      },
+      { "label": "KJZZ: Direct flights between Phoenix and Tokyo to start in 2027", "url": "https://www.kjzz.org/business/2026-12-09/direct-flights-between-phoenix-and-tokyo-to-start-in-2027" }
+    ],
+    "imageCredit": {
+      "author": "S5A-0043",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_Japan_Airlines_Boeing_787-9_JA865J_@_RJAA_2026-06-12.jpg"
+    }
+  },
+  {
+    "slug": "american-returns-to-tel-aviv-march-27-2027-and-signs-israir-codeshare",
+    "title": "American Returns to Tel Aviv March 27, 2027 and Signs Israir Codeshare",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-11-20T15:00:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-returns-to-tel-aviv-march-27-2027-and-signs-israir-codeshare.jpg",
+    "imageAlt": "American Airlines Boeing 777-200 N772AN at New York JFK",
+    "excerpt": "American Airlines plans to resume daily New York JFK to Tel Aviv flights on March 27, 2027 with Boeing 777-200ERs, and has signed a phased partnership with Israeli carrier Israir that starts with a codeshare on those flights.",
+    "keyTakeaways": [
+      "American plans daily JFK to Tel Aviv (TLV) service from March 27, 2027 on Boeing 777-200ER aircraft.",
+      "In the first phase, Israir will put its code on American's JFK-TLV nonstops, and the two will set up an interline deal for connections across American's network from JFK.",
+      "Israir already flies JFK-TLV five times a week with Airbus A330-200s.",
+      "Business class passengers on either carrier will be able to use The Greenwich Lounge at JFK."
+    ],
+    "body": [
+      "American Airlines and Israir Airlines said on November 20, 2026 that they have signed an agreement for a commercial partnership on travel between Israel and the US, to be rolled out in phases ahead of American's return to Tel Aviv (TLV) in 2027. American said it 'plans to resume daily service between JFK and TLV starting March 27, 2027, with Boeing 777-200ER aircraft.'",
+      "In the first phase, Israir will place its code on American's nonstop flights between New York JFK and Tel Aviv. The airlines will also set up an interline agreement so Israir customers can connect at JFK to American's network across the US, Canada, Latin America and the Caribbean. After that, the release says, the airlines will look at expanding the codeshare and adding benefits for AAdvantage members. No dates were given for the later phases.",
+      "The two carriers will be flying the same city pair. 'Israir operates five weekly flights between JFK and TLV with Airbus A330-200 aircraft,' the release says. Both airlines offer lie-flat premium cabins, and customers in American's Flagship Business or Israir's Business class will have access to The Greenwich Lounge at JFK.",
+      "American's release does not say when or why it stopped flying to Tel Aviv; it describes the March 2027 start as a return. It also does not say whether the codeshare needs government approval. Anmol Bhargava, American's Senior Vice President of Alliances, said the airline is preparing 'to resume service between New York and Tel Aviv next spring.'"
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "JFK to Tel Aviv nonstop service in the American-Israir partnership",
+          "headers": ["Carrier", "Frequency", "Aircraft", "Status"],
+          "rows": [
+            ["American Airlines", "Daily", "Boeing 777-200ER", "Resumes March 27, 2027"],
+            ["Israir Airlines", "5 weekly", "Airbus A330-200", "Operating now"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": { "text": "This cooperation marks a significant milestone for Israir and for the traveling public in Israel.", "attribution": "Uri Sirkis", "role": "Chief Executive Officer, Israir Airlines" }
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Airlines: American Airlines and Israir Airlines to partner on travel between Israel and the US (Nov 20, 2026)",
+        "url": "https://news.aa.com/news/news-details/2026/American-Airlines-and-Israir-Airlines-to-partner-on-travel-between-Israel-and-the-US-NET-ALP-11/default.aspx"
+      },
+      { "label": "Ynetnews: Israir and American Airlines reach agreement", "url": "https://www.ynetnews.com/article/injyyk8z5" }
+    ],
+    "imageCredit": { "author": "MKY661", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N772AN_JFK.JPG" }
+  },
+  {
+    "slug": "50-minutes-saved-united-brings-tsa-one-stop-security-to-sydney-san-francisco",
+    "title": "50 Minutes Saved: United Brings TSA One Stop Security to Sydney-San Francisco",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-03T14:00:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/50-minutes-saved-united-brings-tsa-one-stop-security-to-sydney-san-francisco.jpg",
+    "imageAlt": "United Airlines Boeing 787-9 N29978 departing Sydney Airport",
+    "excerpt": "Connecting passengers on United flight UA870 from Sydney no longer go back through TSA screening or recheck bags at San Francisco. United is the first US airline to run TSA's One Stop Security on a transpacific flight.",
+    "keyTakeaways": [
+      "United's daily Sydney (SYD) to San Francisco (SFO) flight, UA870, is the first transpacific route in TSA's One Stop Security program and United is the first US airline to offer it on one.",
+      "More than 1,000 passengers have used it since the pilot began on October 21; United expects more than 50,000 a year.",
+      "Connecting customers save up to 50 minutes. More than half of UA870 passengers connect at SFO.",
+      "Passengers still clear US Customs and Border Protection on arrival. Only the second TSA screening and the bag recheck are dropped."
+    ],
+    "body": [
+      "United Airlines said on December 3, 2026 that it is the first US airline to launch the Transportation Security Administration's One Stop Security on transpacific flights. Customers on United's year-round daily flight UA870 from Sydney (SYD) to San Francisco (SFO) can clear security before departure and skip TSA rescreening when they connect to their next flight.",
+      "Under the process, passengers check in and board in Sydney as usual and clear CBP inspection on arrival at SFO. They then skip the bag recheck, since United transfers checked bags to the connecting flight unless CBP directs otherwise, and follow a dedicated pathway into the secure area without going through TSA again. The bag step builds on CBP's International Remote Baggage Screening, which United says has been available on its Sydney flights since September 2025.",
+      "United says the two programs together save eligible connecting customers up to 50 minutes, on a route where more than half of passengers connect onward. 'Since the pilot program launched on October 21, more than 1,000 passengers have used the new process,' the airline said, and it expects more than 50,000 passengers a year to benefit. United plans to expand the process to more routes but named none.",
+      "TSA announced the One Stop Security pilot on August 27, 2025. It exempts passengers arriving from certain foreign airports on connecting flights from TSA rescreening, provided those airports meet standards TSA deems commensurate with its own. The first operational assessment began in July 2025 with two flights from London Heathrow: American Airlines to Dallas-Fort Worth and Delta Air Lines to Atlanta. TSA described the pilot as Congressionally authorized.",
+      "The Sydney launch is a joint effort of United, TSA, CBP, the Australian Department of Home Affairs, Sydney Airport and San Francisco International Airport. The process is for connecting customers; United's release describes no change for passengers whose trip ends in San Francisco."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "Connecting internationally should be as simple as possible, and One Stop Security eliminates the extra steps of picking up and rechecking your bag and TSA screening before your next flight,",
+          "attribution": "Jennifer Schwierzke",
+          "role": "Vice President of Customer Operations Strategy and Execution, United Airlines"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "TSA One Stop Security routes named in TSA and United releases",
+          "headers": ["Origin", "US arrival", "Carrier", "Started"],
+          "rows": [
+            ["London Heathrow (LHR)", "Dallas-Fort Worth (DFW)", "American Airlines", "July 2025"],
+            ["London Heathrow (LHR)", "Atlanta (ATL)", "Delta Air Lines", "July 2025"],
+            ["Sydney (SYD)", "San Francisco (SFO)", "United Airlines (UA870)", "Oct 21, 2026 pilot"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "United Airlines: United Becomes First U.S. Airline to Launch TSA's One Stop Security on Transpacific Flights (Dec 3, 2026)",
+        "url": "https://united.mediaroom.com/2026-12-03-United-Becomes-First-U-S-Airline-to-Launch-TSAs-One-Stop-Security-on-Transpacific-Flights"
+      },
+      { "label": "TSA: 'One Stop Security' Pilot Program Aims to Simplify International Travel (Aug 27, 2025)", "url": "https://content.govdelivery.com/accounts/USDHSTSA/bulletins/3efe470" },
+      {
+        "label": "AirlineGeeks: United Adds One-Stop Security Screening on Transpacific Route",
+        "url": "https://airlinegeeks.com/2026/12/03/united-adds-one-stop-security-screening-on-transpacific-route/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_(N29978)_Boeing_787-9_Dreamliner_departing_Sydney_Airport_(1).jpg"
+    }
+  },
+  {
+    "slug": "faa-halts-every-us-departure-for-over-4-hours-after-atc-network-fails",
+    "title": "FAA Halts Every US Departure for Over 4 Hours After ATC Network Fails",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-11-14T01:30:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-halts-every-us-departure-for-over-4-hours-after-atc-network-fails.jpg",
+    "imageAlt": "FAA air traffic controllers at work in the Washington Air Route Traffic Control Center",
+    "excerpt": "The FAA stopped all departures from US airports for more than four hours on Friday, Nov. 13, after radar and communications instability hit its en route control centers. American, United and Delta cancelled flights and waived change fees into the weekend.",
+    "keyTakeaways": [
+      "The FAA issued a nationwide ground stop at 3:54 p.m. ET on Nov. 13 and lifted it at 8:15 p.m. ET, according to Transportation Secretary Sean Duffy as reported by ABC News.",
+      "Duffy said 3,500 planes were in the air when the stop was ordered; airborne flights continued to their destinations.",
+      "American, United and Delta all offered free changes; Delta extended its rebooking window to cover travel from Nov. 13 to Nov. 16.",
+      "No airline statement gave a cancellation total; ABC News reported thousands of cancelled flights on Friday."
+    ],
+    "body": [
+      "The Federal Aviation Administration halted every departure from US airports on the afternoon of Friday, Nov. 13. Transportation Secretary Sean Duffy said the agency began seeing \"instability for our radar and communications\" at air traffic control centers and approach control facilities shortly after 3:30 p.m. ET, ABC News reported. The FAA issued the ground stop at 3:54 p.m. ET, and its alert said the stop was \"due to extraordinary circumstances and for reasons of safety.\"",
+      "Duffy said 3,500 planes were in the air at the time. Those flights kept going. United said in its first statement that flights already airborne would continue but that new domestic flights would not depart, and that international departures were being handled case by case by the FAA. United added that some flights were diverting because of the number of airplanes already on the ground at its hubs. ABC News reported it was only the second nationwide ground stop since the Sept. 11, 2001 attacks.",
+      "The stop lasted more than four hours. Duffy said it was lifted at 8:15 p.m. ET, according to ABC News, and Delta's 9 p.m. ET update said it was \"safely resuming operations now that the FAA-mandated nationwide ground stop has been lifted.\" Both Delta and United warned that resetting aircraft and crews would take time.",
+      "The airlines cancelled flights to get crews and planes back into position. United said it was \"cancelling a significant number of Friday evening flights\" because of airport congestion and the ground stop. American said it expected unavoidable cancellations, and after the stop ended it gave priority to flights from non-hub airports and international flights. American reported significant cancellations and delays again on Saturday, Nov. 14, and added resources for crews reporting for duty.",
+      "None of the three airline statements gave a cancellation total. ABC News reported thousands of cancelled flights on Friday.",
+      "All three carriers waived change fees. American's travel alert first allowed free changes, then added a refund option once the stop was lifted, and was extended twice over the weekend. United's waiver covered the weekend. Delta's free rebooking first covered travel planned for Nov. 13 to Nov. 15 and was extended on Sunday to Nov. 16, with customers urged to move flexible trips to Monday or later.",
+      "By Saturday morning United said most weekend flights were operating normally, and on Sunday night American said it expected a largely normal schedule on Monday, Nov. 16, with crews and aircraft in position.",
+      "On the cause, Duffy said Friday night that \"we're still working on the details of what went wrong today\" and blamed \"an incredibly old air traffic control system\" running on what he called \"analog telecom.\" Homeland Security Secretary Markwayne Mullin said nothing so far pointed to a cyberattack, though officials were not ruling it out. On Nov. 14, contractor L3Harris, which has been modernizing the communications infrastructure that supports the national airspace system, said it had completed more than 70% of the planned conversion from copper wires to fiber optic and was supporting the FAA's investigation."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Nov. 13 ground stop timeline (Eastern time)",
+          "headers": ["Time (ET)", "Event", "Source"],
+          "rows": [
+            ["About 3:30 p.m.", "Radar and communications instability begins", "Duffy, via ABC News"],
+            ["3:54 p.m.", "FAA issues nationwide ground stop", "ABC News"],
+            ["7:00 p.m.", "United cancelling many Friday evening flights", "United"],
+            ["8:15 p.m.", "Ground stop lifted", "Duffy, via ABC News"],
+            ["Mon., Nov. 16", "American expects a largely normal schedule", "American Airlines"]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "quote": {
+          "text": "Our switches, our routers, actually got overloaded with data ... and started to give us inconsistency in the data from those routers. And because of that, we shut the system down",
+          "attribution": "Sean Duffy",
+          "role": "US Secretary of Transportation, at a White House briefing as reported by ABC News"
+        }
+      }
+    ],
+    "updates": [
+      {
+        "date": "2026-12-01",
+        "text": "At a Dec. 1 House hearing, FAA Administrator Bryan Bedford said an L3Harris technician's attempt to install a new router on Nov. 13 caused a \"cascading event on a backup copper line that created a flooding of signaling on our network,\" according to Al Jazeera; L3Harris on Nov. 30 blamed an incompatibility between two types of network routers compounded by a copper-to-fiber circuit upgrade. Al Jazeera also reported that about 20,000 flights were cancelled on Nov. 13 and in the days that followed."
+      }
+    ],
+    "sources": [
+      { "label": "American Airlines: Update on FAA's nationwide ground stop", "url": "https://news.aa.com/news/news-details/2026/Update-on-FAAs-nationwide-ground-stop/default.aspx" },
+      { "label": "United Airlines: Statements on FAA's nationwide ground stop", "url": "https://united.mediaroom.com/news-releases?item=125498" },
+      {
+        "label": "Delta Air Lines: Operational recovery following FAA-mandated nationwide ground stop",
+        "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible"
+      },
+      { "label": "L3Harris: Statement on the Nov. 13 ground stop", "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-statement-nov-13-ground-stop" },
+      { "label": "L3Harris: Updated statement related to the Nov. 13 ground stop", "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop" },
+      { "label": "ABC News: Nationwide ground stop lifted after more than 4 hours", "url": "https://abc7chicago.com/story/nationwide-ground-stop-ordered-airports-faa/20038839/" },
+      {
+        "label": "Al Jazeera: FAA chief tells US lawmakers ground stop caused by bad installation",
+        "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation"
+      }
+    ],
+    "imageCredit": {
+      "author": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_traffic_controllers_at_the_Washington_ARTCC.jpg"
+    }
+  },
+  {
+    "slug": "50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop",
+    "title": "$50.1B ATC Request Goes to House After Router Fault Behind Nov. 13 Ground Stop",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-01T18:00:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop.jpg",
+    "imageAlt": "FAA Administrator Bryan Bedford, official FAA portrait",
+    "excerpt": "FAA Administrator Bryan Bedford asked House lawmakers on Dec. 1 to back a $50.1 billion supplemental for air traffic control, a day after contractor L3Harris traced the Nov. 13 nationwide ground stop to two incompatible network routers.",
+    "keyTakeaways": [
+      "Bedford's written testimony calls the $50.1 billion supplemental request \"the crucial final step\" in modernizing air traffic control; it itemizes $10.1 billion for systems and lists new centers, towers and airport projects for the rest.",
+      "With the first $12.5 billion, the FAA says that as of Oct. 31, 2026 it had replaced over 70% of its legacy copper network with fiber and installed 226 IP voice switches.",
+      "L3Harris said on Nov. 30 that an incompatibility between two types of routers, compounded by a copper-to-fiber circuit upgrade, flooded the network with messages on Nov. 13.",
+      "Bedford told the hearing an L3Harris technician's router installation set off a \"cascading event on a backup copper line,\" Al Jazeera reported."
+    ],
+    "body": [
+      "FAA Administrator Bryan Bedford appeared before the House Transportation and Infrastructure Committee's aviation subcommittee on Tuesday, Dec. 1, at a hearing titled \"Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS).\" Subcommittee chairman Troy Nehls said it was Bedford's fourth appearance before the panel on modernization.",
+      "In written testimony, Bedford described the ground stop as a case where \"instability at several facilities disrupted the National Airspace System,\" and said the FAA stopped departures nationwide \"out of an abundance of caution\" while it identified and isolated the issue. He called the disruption \"a stark reminder of the importance of modernizing our antiquated system.\"",
+      "The written testimony did not name a cause, but contractor L3Harris had published one the day before. In a Nov. 30 statement, L3Harris said the investigation \"revealed an incompatibility between two different types of network routers that was compounded after a recent copper-to-fiber upgrade of a telecom circuit,\" which triggered a \"flooding\" of messages that overwhelmed the network. The company said it had put immediate measures in place to prevent a repeat and had asked the router manufacturer for a software modification as a more permanent fix.",
+      "At the hearing, Bedford gave more detail, according to Al Jazeera. He said an L3Harris technician had tried to install a new router in October and stopped after running into technical problems, and that the second attempt on Nov. 13 caused a \"cascading event on a backup copper line that created a flooding of signaling on our network.\" He said the FAA had dealt with an almost identical problem in 2009 and that the procedures put in place afterward did not prevent this outage. Al Jazeera reported the routers were made by Juniper Networks.",
+      "Bedford's main request was money. The testimony says the FAA has already spent part of a $12.5 billion down payment from Congress and lists what it delivered as of Oct. 31, 2026, including replacing over 70% of the legacy copper telecommunications network with fiber. That is the same conversion L3Harris was carrying out when the network failed.",
+      "The testimony calls the $50.1 billion supplemental request \"the crucial final step\" in the administration's effort. It itemizes $10.1 billion for air traffic separation tools, a more resilient cloud-based telecommunications network, flow management technology and wider data integration for SMART, the FAA's new airspace planning tool. It says the request would also cover design, siting and construction of up to five new Air Route Traffic Control Centers to replace 1960s facilities, new and modernized FAA towers, and airport capital improvements and terminals. The testimony does not put a figure on those projects; the gap between the two totals is $40.0 billion (FlightQuant's calculation).",
+      "Committee chairman Sam Graves said in his opening statement that the November disruption showed the FAA \"cannot complete the transition from a TDM-based telecommunication infrastructure quickly enough.\" He cited a 2024 Government Accountability Office review that classified 105 of 138 air traffic control systems as unsustainable or potentially unsustainable.",
+      "Democratic leaders have pushed back, saying the administration has not used most of the money it already received, Al Jazeera reported. Bedford answered that funding is needed to plan work and buy equipment that can take years. \"I don't think we are saying we need it all today; we can't spend it all today,\" he said. The written testimony warns that without the follow-on money, the FAA will keep relying on a system that means \"more delays, more cancellations, and more frustrations\" for travelers. For how the Nov. 13 stop unfolded at the airlines, see our earlier report."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "FAA modernization delivered with the first $12.5 billion, as of Oct. 31, 2026",
+          "headers": ["Item", "Delivered"],
+          "rows": [
+            ["Legacy copper network replaced with fiber", "Over 70%"],
+            ["Towers moved to electronic flight strips", "26"],
+            ["Surface Awareness Initiative systems", "143"],
+            ["Radio sites converted to digital", "485"],
+            ["New surface movement radars", "8"],
+            ["Tower simulation systems", "20"],
+            ["IP voice switches installed", "226"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "Page 3 of FAA Administrator Bryan Bedford's Dec. 1, 2026 written testimony, listing the $50.1 billion supplemental funding request and the $10.1 billion for systems",
+          "caption": "Bedford's written testimony itemizes $10.1 billion of the $50.1 billion request and lists new centers, towers and airport projects for the rest.",
+          "source": "FAA Administrator Bryan Bedford, written testimony to the House T&I aviation subcommittee, Dec. 1, 2026",
+          "sourceUrl": "https://transportation.house.gov/calendar/EventSingle.aspx?EventID=410356",
+          "src": "/images/news/fig/50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop-2.jpg"
+        }
+      },
+      {
+        "after": 7,
+        "quote": {
+          "text": "if the follow-on investment to complete this historic project is not made, it will be a failure for the future of aviation and the future of air travel for America.",
+          "attribution": "Bryan Bedford",
+          "role": "Administrator, Federal Aviation Administration, written testimony"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA: Administrator Bryan Bedford written testimony, Dec. 1, 2026", "url": "https://transportation.house.gov/UploadedFiles/2026-12-01_Administrator_Bedford_Testimony.pdf" },
+      {
+        "label": "House Transportation and Infrastructure Committee: Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS)",
+        "url": "https://transportation.house.gov/calendar/EventSingle.aspx?EventID=410356"
+      },
+      { "label": "L3Harris: Updated statement related to the Nov. 13 ground stop", "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop" },
+      {
+        "label": "Al Jazeera: FAA chief tells US lawmakers ground stop caused by bad installation",
+        "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation"
+      }
+    ],
+    "imageCredit": { "author": "Federal Aviation Administration", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg" }
+  },
+  {
+    "slug": "4-2b-jfk-terminal-6-opens-first-5-of-10-gates-and-closes-terminal-7",
+    "title": "$4.2B JFK Terminal 6 Opens First 5 of 10 Gates and Closes Terminal 7",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-01T16:00:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/4-2b-jfk-terminal-6-opens-first-5-of-10-gates-and-closes-terminal-7.jpg",
+    "imageAlt": "Aer Lingus Airbus A330-300 EI-EAV at New York JFK; Aer Lingus is a launch tenant of the new Terminal 6 (no photo of the new terminal is available)",
+    "excerpt": "New York officials cut the ribbon on December 1 on the first phase of JFK's privately financed $4.2 billion Terminal 6, which opened 5 of its 10 gates with flights starting December 3 and Terminal 7 closing the same day.",
+    "keyTakeaways": [
+      "Phase 1 of JFK Terminal 6 opens the first 5 of 10 gates; flight operations began December 3, 2026, ending operations at Terminal 7.",
+      "The $4.2 billion terminal is privately financed by JFK Millennium Partners and is part of the Port Authority's $19 billion JFK redevelopment.",
+      "More than 15 airlines will use T6; ANA, Aer Lingus, Condor and Icelandair started on opening day, with Cathay Pacific on December 15 and Lufthansa Group in spring 2027, Afar reported.",
+      "Phase 2 is due in 2028 and brings the terminal to 10 gates and 1.2 million square feet after Terminal 7 is demolished."
+    ],
+    "body": [
+      "Governor Kathy Hochul, the Port Authority of New York and New Jersey and JFK Millennium Partners cut the ribbon on December 1, 2026, on the first phase of John F. Kennedy International Airport's new Terminal 6 (T6). The privately financed $4.2 billion terminal opens with the first 5 of its 10 gates.",
+      "The governor's release says flight operations at T6 begin on December 3 and that the start \"will mark the end of operations at Terminal 7 (T7).\" Terminal 7 will be demolished to make room for Phase 2, which is due in 2028 and brings T6 to 10 gates and 1.2 million square feet. The release's background section describes the first phase as opening on December 1, the day of the ribbon cutting.",
+      "T6 is one piece of the Port Authority's $19 billion transformation of JFK. JetBlue is the project's airline sponsor and a member of the JFK Millennium Partners consortium, and T6 is built to connect to JetBlue's Terminal 5. The release lists more than 15 airlines that will operate from T6: Aer Lingus, Air Canada, Air India, ANA, Austrian, Avianca, Brussels Airlines, Cathay Pacific, Condor, Icelandair, JetBlue, Kuwait Airways, Lufthansa, Norse, SWISS and TAP Air Portugal. It does not say when each carrier moves in.",
+      "Afar, which covered opening day, reported that ANA flight 110 pulled into T6 just before 10:30 a.m. on December 3 as the terminal's first commercial arrival, with Aer Lingus's flight from Dublin second. Condor and Icelandair also started operations that day, and Ethiopian Airlines is using T6 temporarily before moving to Terminal 1. Afar reported that Cathay Pacific starts at T6 on December 15, Avianca moves from Terminal 4 in February 2027, and the Lufthansa Group carriers shift in spring 2027. JetBlue's domestic flights stay in Terminal 5.",
+      "Inside, the state lists 60 skylights, an 80-foot oculus, more than 100,000 square feet of shops and restaurants, 40 self-service bag drops and 15 kiosks, and a walk of no more than five minutes from TSA screening to any gate. The building has a new US Customs and Border Protection facility, up to 3 MW of rooftop solar and an all-electric ground-support fleet, and is pre-certified for LEED Gold. Aer Lingus opened a 4,500-square-foot lounge with 96 seats on opening day, according to Afar.",
+      "The project supports about 4,000 jobs, including 1,800 union construction jobs, the release says. Phase 1 contracts sent $492 million to minority-owned businesses, $345 million to women-owned businesses and $342 million to local businesses, above the Port Authority's 30% MWBE and 10% local participation goals.",
+      "For travelers, the practical change is the terminal on the ticket: flights that used Terminal 7 now use T6, and carriers moving later in the 2026-27 season will switch on their own dates. Check the airline's terminal listing before heading to JFK."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JFK Terminal 6 at a glance. Source: Office of the Governor of New York, December 1, 2026",
+          "headers": ["Item", "Detail"],
+          "rows": [
+            ["Cost", "$4.2 billion, privately financed"],
+            ["Phase 1 gates", "5 of 10"],
+            ["First flights", "December 3, 2026"],
+            ["Terminal 7", "Operations end December 3, then demolition"],
+            ["Phase 2", "2028: 10 gates, 1.2 million sq ft"],
+            ["Jobs", "About 4,000 (1,800 union construction)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "When airlines start at JFK Terminal 6. Source: Afar opening-day report; airline list from the Office of the Governor of New York. Ethiopian Airlines uses T6 temporarily",
+          "headers": ["Airline", "Start at T6"],
+          "rows": [
+            ["ANA", "December 3, 2026 (first arrival)"],
+            ["Aer Lingus", "December 3, 2026"],
+            ["Condor", "December 3, 2026"],
+            ["Icelandair", "December 3, 2026"],
+            ["Cathay Pacific", "December 15, 2026"],
+            ["Avianca", "February 2027"],
+            ["Lufthansa, Austrian, Brussels, SWISS", "Spring 2027"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "A golden age of air travel is taking flight in New York. JFK is New York's gateway to the globe, and the best city in the world deserves a world-class international airport.",
+          "attribution": "Kathy Hochul",
+          "role": "Governor of New York"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Office of the Governor of New York: Governor Hochul, Port Authority and JFK Millennium Partners cut ribbon on new Terminal 6",
+        "url": "https://governor.ny.gov/news/governor-hochul-port-authority-and-jfk-millennium-partners-cut-ribbon-new-terminal-6-marking"
+      },
+      { "label": "Afar: A first look at JFK's new Terminal 6", "url": "https://www.afar.com/magazine/a-first-look-at-jfks-new-terminal-6" }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_A330-302,_EI-EAV,_named_St._Ronan,_MSN_985_(02_2009),_EI_104_New_York_(JFK)_-_Dublin_(DUB)_(18331465431).jpg"
+    }
+  },
+  {
+    "slug": "1-mile-per-dollar-delta-and-hyatt-launch-skymiles-world-of-hyatt-dual-earn",
+    "title": "1 Mile per $1: Delta and Hyatt Launch SkyMiles and World of Hyatt Dual Earn",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-11-16T14:15:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/1-mile-per-dollar-delta-and-hyatt-launch-skymiles-world-of-hyatt-dual-earn.jpg",
+    "imageAlt": "Delta Air Lines Boeing 757-200 N662DN departing Boston",
+    "excerpt": "Delta and Hyatt switched on their loyalty link on November 16, 2026: Medallion members earn 1 mile per $1 at Hyatt, Hyatt elites earn points on Delta premium cabins, and Delta awards and Hyatt free nights arrive in 2027.",
+    "keyTakeaways": [
+      "Linked Delta Medallion members (Silver to Diamond) earn 1 Delta mile per $1 of eligible spend at participating Hyatt hotels, on top of Hyatt points.",
+      "World of Hyatt Discoverists earn 1 point per $2 on Delta Comfort, Premium Select, First and Delta One fares; Explorists and Globalists earn 1 per $1.",
+      "From January 1, 2027, Hyatt Milestone Rewards add Delta e-certificates, Sky Club passes and Medallion status; from February 1, 2027, Platinum and Diamond Medallions can pick Hyatt free nights.",
+      "Hyatt's enhanced partnership with American Airlines wound down: the account-linking deadline was November 15, 2026, with remaining earning windows ending December 31, 2026 and February 28, 2027."
+    ],
+    "body": [
+      "Delta Air Lines and Hyatt launched the benefits of their new loyalty partnership on November 16, 2026, letting members who link their SkyMiles and World of Hyatt accounts earn in both programs. Linking is free at delta.com/WorldOfHyatt, and any member can link regardless of status, though the core earning benefit is limited to elites.",
+      "Delta Medallion members at Silver, Gold, Platinum and Diamond earn 1 Delta mile per $1 of eligible spend at participating Hyatt hotels and resorts, in addition to World of Hyatt points. Going the other way, World of Hyatt Discoverist members earn 1 Bonus Point per $2 of eligible spend on qualifying Delta premium cabin flights, and Explorist, Globalist and Lifetime Globalist members earn 1 Bonus Point per $1. Qualifying cabins are Delta Comfort, Delta Premium Select, Delta First and Delta One, and Delta said Basic, Classic and Extra fares count when bought in one of those cabins. Main Cabin is not on the list.",
+      "More arrives in 2027. Starting January 1, World of Hyatt members can choose Delta awards at Milestone Rewards thresholds, with the first choice unlocking at 20 qualifying nights or 35,000 Base Points: Delta e-certificates at 20 to 60 nights, two single-visit Delta Sky Club passes at 70, 80 and 90 nights, and Delta Medallion status (without Choice Benefits) at 100 to 150 nights. Starting February 1, 2027, the start of the 2028 Medallion year, Platinum Medallions can select a Category 1 to 4 Hyatt Free Night Award as a Choice Benefit and Diamond Medallions a Category 1 to 7 Free Night Award.",
+      "Two launch offers apply to linked members. Hyatt says members who register between November 17 and December 31, 2026 earn one extra Tier-Qualifying Night Credit after their first qualifying Hyatt stay. Between January 4 and February 15, 2027, linked members earn 1,000 Delta miles on a first stay at a participating Hyatt, or 1,000 World of Hyatt points on a first flight in an eligible Delta premium cabin.",
+      "The partnership replaces Hyatt's tie with American Airlines. On September 9, 2026, Hyatt said it and American had \"mutually decided to not continue our enhanced relationship.\" Members had until 11:59:59 p.m. CT on November 15, 2026 to link AAdvantage and World of Hyatt accounts; linked World of Hyatt members can earn AAdvantage awards through Milestone Rewards until December 31, 2026, and linked AAdvantage members can earn World of Hyatt awards through Loyalty Point Rewards until February 28, 2027. Hyatt said AAdvantage members can still take 500 AAdvantage miles instead of Hyatt points on eligible stays by giving their number at check-in. Delta announced the Hyatt deal the same day, and Hotel Dive reported that Hyatt announced it hours after the American update.",
+      "What it means: the value is tilted toward travelers who already hold Delta Medallion status or Hyatt elite status and buy premium cabins. By FlightQuant's calculation, a Silver Medallion spending $1,000 at a participating Hyatt earns 1,000 Delta miles on top of Hyatt points, while a Main Cabin flight earns no Hyatt points. Hotel Dive reported World of Hyatt reached 69 million members in the second quarter of 2026."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Delta and Hyatt dual earn, by status tier (linked accounts). Source: Delta News Hub (November 16, 2026) and Hyatt Newsroom (November 17, 2026). Premium cabins: Delta Comfort, Premium Select, First, Delta One",
+          "headers": ["Member tier", "Where you earn", "Rate"],
+          "rows": [
+            ["Delta Silver, Gold, Platinum, Diamond Medallion", "Participating Hyatt hotels", "1 Delta mile per $1, plus Hyatt points"],
+            ["World of Hyatt Discoverist", "Delta premium cabins", "1 Bonus Point per $2"],
+            ["World of Hyatt Explorist, Globalist, Lifetime Globalist", "Delta premium cabins", "1 Bonus Point per $1"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Key dates in the Delta-Hyatt and American-Hyatt changeover. Sources: Delta News Hub; Hyatt Newsroom releases of September 9 and November 17, 2026",
+          "headers": ["Date", "Change"],
+          "rows": [
+            ["Nov 15, 2026", "Last day to link AAdvantage and World of Hyatt"],
+            ["Nov 16, 2026", "Delta-Hyatt dual earn goes live"],
+            ["Nov 17 to Dec 31, 2026", "Extra Hyatt Tier-Qualifying Night offer"],
+            [
+              "Dec 31, 2026",
+              "Last day to earn AAdvantage awards via Hyatt Milestone Rewards"
+            ],
+            ["Jan 1, 2027", "Delta awards added to Hyatt Milestone Rewards"],
+            ["Jan 4 to Feb 15, 2027", "1,000 miles or points on first stay or flight"],
+            ["Feb 1, 2027", "Hyatt free nights as Platinum and Diamond Choice Benefits"],
+            [
+              "Feb 28, 2027",
+              "Last day to earn Hyatt awards via AAdvantage Loyalty Point Rewards"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "By connecting the Delta flight and Hyatt stay, we are helping members get more from the journeys they are already taking",
+          "attribution": "Laurie Blair",
+          "role": "Senior Vice President, Global Marketing and Loyalty, Hyatt"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Delta News Hub: Delta and Hyatt launch new benefits and experiences for SkyMiles and World of Hyatt members",
+        "url": "https://news.delta.com/delta-and-hyatt-launch-new-benefits-and-experiences-skymilesr-and-world-hyatt-members"
+      },
+      { "label": "Delta News Hub: Delta and Hyatt introduce new strategic relationship (September 9, 2026)", "url": "https://news.delta.com/delta-and-hyatt-introduce-new-strategic-relationship" },
+      { "label": "Hyatt Newsroom: Hyatt and Delta unveil more details on their new loyalty collaboration", "url": "https://newsroom.hyatt.com/meanttobe" },
+      { "label": "Hyatt Newsroom: Update on American Airlines and Hyatt relationship", "url": "https://newsroom.hyatt.com/AirlineUpdate" },
+      { "label": "Hotel Dive: Hyatt, Delta loyalty partnership", "url": "https://www.hoteldive.com/news/hyatt-hotels-delta-airlines-loyalty-partnership/830021/" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_757-200_N662DN_departing_Boston_July_2026_1.jpg"
+    }
+  },
+  {
+    "slug": "9-ntsb-recommendations-after-goose-strike-broke-up-hudson-river-tour-helicopter",
+    "title": "9 NTSB Recommendations After Goose Strike Broke Up Hudson Tour Helicopter",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-10T15:00:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/9-ntsb-recommendations-after-goose-strike-broke-up-hudson-river-tour-helicopter.jpg",
+    "imageAlt": "Downtown Manhattan Heliport (Pier 6) on the East River, a base for New York sightseeing helicopter flights",
+    "excerpt": "The NTSB found that a brant goose strike broke a main rotor blade and led to the in-flight breakup of a Bell 206L-4 tour helicopter over the Hudson River on April 10, 2025, killing six, and issued nine new recommendations.",
+    "keyTakeaways": [
+      "Probable cause: failure of a main rotor blade after impact with a brant goose, which caused a severe rotor imbalance and in-flight breakup of Bell 206L-4 N216MH on April 10, 2025.",
+      "The pilot and a family of five, including three children, died near Jersey City, New Jersey.",
+      "Contributing: no bird-strike design requirements for normal-category helicopters, and bird-hazard forecasting tools that did not capture the risk.",
+      "The NTSB issued 9 new recommendations (7 to the FAA) in report AIR-26-07 and noted the FAA never acted on its 2010 bird-strike recommendations."
+    ],
+    "body": [
+      "The National Transportation Safety Board released its final report on December 10, 2026, on the April 10, 2025 crash of a sightseeing helicopter over the Hudson River near Jersey City, New Jersey. The pilot and a family of five, including three children, died. The NTSB found that a bird strike to a main rotor blade caused the helicopter to break apart in flight.",
+      "The Bell 206L-4, registration N216MH, was owned by Meridian Helicopters and operated by New York Helicopter Charter as a Part 91 air tour flight. It left the Downtown Manhattan/Wall Street Heliport about 2:58 p.m. for a tour to the Statue of Liberty and north to the George Washington Bridge, then turned south along the New Jersey side of the river. The accident occurred about 3:15 p.m. eastern daylight time.",
+      "Investigators found the helicopter struck at least four large birds, with remains identified as brant goose, Canada goose and great black-backed gull, whose average body masses ranged from 2.7 to 7.7 pounds. At least one waterfowl, likely a brant goose, hit the tip of one of the two main rotor blades. The damage spread through the blade, and its failure caused a severe main rotor imbalance. The loads separated the tail boom, and then the cabin roof structure with the main rotor and transmission attached, while the helicopter was still in the air.",
+      "The board named two contributing factors. The 206L-4 is a normal-category helicopter, certificated under Part 27, which has no bird-strike tolerance design requirements. The bird-strike standard for transport-category helicopters (section 29.631) is built around a 2.2-pound bird, a benchmark the birds in this accident exceeded. In 2010 the NTSB recommended that the FAA set bird-strike standards for normal-category helicopters and update them for transport-category helicopters; the FAA did not, and the NTSB classified both as \"Closed – Unacceptable Action.\" Second, bird-hazard forecasting tools relied partly on weather radar that did not sample the low altitudes where the helicopter flew. The report says there was no evidence the pilot consulted a bird-hazard forecast before the flight, and the operator did not require it.",
+      "The NTSB made nine new recommendations. Seven go to the FAA: update transport-category bird-strike standards, create normal-category standards covering safe landing and windshield penetration, apply both to newly built helicopters regardless of when the type was certificated, retrofit windshields on existing helicopters (normal-category models with 6 to 9 passenger seats, and transport-category models), and improve bird-strike risk forecasting. One goes jointly to the US Air Force, USDA and NOAA to help with forecasting, and one to the Tour Operators Program of Safety to share lessons with air tour operators.",
+      "The board also reiterated four earlier recommendations on crash-resistant flight recorders. N216MH had no cockpit voice recorder, flight data recorder or cameras, and none were required, which the NTSB said limited its ability to evaluate the pilot's control inputs and the rotor's response.",
+      "The FAA said it takes \"NTSB recommendations seriously and will respond to the agency in an appropriate timeframe,\" the Associated Press reported via NY1."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Page xiv of NTSB report AIR-26-07 with the probable cause statement and the start of the What We Recommended section",
+          "caption": "The NTSB's probable cause: failure of a main rotor blade after impact with a brant goose, with missing normal-category bird-strike rules and limited forecasting tools as contributing factors.",
+          "source": "NTSB Aviation Investigation Report AIR-26-07",
+          "sourceUrl": "https://www.ntsb.gov/investigations/Pages/ERA25MA171.aspx",
+          "src": "/images/news/fig/9-ntsb-recommendations-after-goose-strike-broke-up-hudson-river-tour-helicopter-1.jpg"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "New NTSB recommendations in AIR-26-07. Source: NTSB investigation page ERA25MA171 and report AIR-26-07",
+          "headers": ["Number", "Recipient", "Subject"],
+          "rows": [
+            ["A-26-68", "FAA", "Update Part 29 bird-strike standards"],
+            ["A-26-69", "FAA", "Create Part 27 bird-strike standards"],
+            ["A-26-70", "FAA", "Apply Part 27 standards to newly built helicopters"],
+            ["A-26-71", "FAA", "Apply Part 29 standards to newly built helicopters"],
+            ["A-26-72", "FAA", "Retrofit windshields, Part 27 (6 to 9 seats)"],
+            ["A-26-73", "FAA", "Retrofit windshields, Part 29"],
+            ["A-26-74", "FAA", "Improve bird-strike risk forecasting"],
+            ["A-26-75", "USAF, USDA, NOAA", "Support FAA forecasting work"],
+            ["A-26-76", "Tour Operators Program of Safety", "Share lessons with air tour operators"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "More than 15 years ago, the NTSB identified serious shortcomings in helicopter bird-strike certification standards and called on the FAA to address them. Those safety gaps remain today. We owe it to the six people who lost their lives in this tragedy, their loved ones and everyone who flies in helicopters to ensure these recommendations are acted upon. We cannot wait for another tragedy.",
+          "attribution": "Jennifer Homendy",
+          "role": "Chairwoman, National Transportation Safety Board"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "NTSB: NTSB calls for stronger bird-strike standards following Hudson River helicopter crash", "url": "https://www.ntsb.gov/news/press-releases/Pages/nr-20261210.aspx" },
+      { "label": "NTSB: Investigation ERA25MA171", "url": "https://www.ntsb.gov/investigations/Pages/ERA25MA171.aspx" },
+      { "label": "NTSB: Aviation Investigation Report AIR-26-07", "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2607.pdf" },
+      {
+        "label": "NY1 / Associated Press: Investigators confirm helicopter struck geese before fatal Hudson River crash",
+        "url": "https://ny1.com/nyc/all-boroughs/public-safety/2026/12/10/investigators-confirm-helicopter-struck-geese-before-fatal-hudson-river-crash"
+      }
+    ],
+    "imageCredit": {
+      "author": "ajay_suresh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Manhattan_Heliport_(Pier_6)_(52301298932).jpg"
     }
   }
 ]
