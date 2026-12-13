@@ -10,6 +10,7 @@ import {
   type CompanyProfile,
 } from '../../lib/companies';
 import { getAllAirports } from '../../lib/airports';
+import { getDeep, isNoindex } from '../../lib/deep';
 
 export function getStaticPaths() {
   return getAllCompanyProfiles().map((profile) => ({
@@ -23,6 +24,8 @@ interface Props {
 }
 
 const { profile } = Astro.props;
+const deep = getDeep('airlines', profile.slug);
+const noindex = isNoindex('airlines', profile.slug);
 const fin = getLiveCompanyFinancials(profile.ticker);
 const allLive = getAllLiveCompanies();
 const allProfiles = getAllCompanyProfiles();
@@ -88,10 +91,11 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
 ---
 
 <BaseLayout
-  title={pageTitle}
-  description={pageDesc}
+  title={deep?.title ?? pageTitle}
+  description={deep?.metaDescription ?? pageDesc}
   canonicalPath={canonicalPath}
   jsonLd={[corpSchema, breadcrumbSchema, faqSchema]}
+  noindex={noindex}
 >
   <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
     <a href="/">Home</a> / <a href="/airlines/">Airlines &amp; Travel</a> / <span>{profile.ticker}</span>
@@ -233,6 +237,35 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
       </div>
     </div>
   </div>
+
+  {deep && (
+    <section class="prose" style="max-width:820px;margin-bottom:28px;">
+      <p class="eyebrow">Last reviewed {deep.updated}</p>
+      {deep.sections.map((sec) => (
+        <>
+          <h2>{sec.h}</h2>
+          {sec.paras.map((p) => <p set:html={p} />)}
+          {sec.table && (
+            <div class="table-wrap" style="margin:14px 0;">
+              <table>
+                {sec.table.caption && <caption>{sec.table.caption}</caption>}
+                <thead><tr>{sec.table.headers.map((h) => <th>{h}</th>)}</tr></thead>
+                <tbody>{sec.table.rows.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          )}
+        </>
+      ))}
+      {deep.faqs && deep.faqs.length > 0 && (
+        <>
+          <h2>Questions</h2>
+          {deep.faqs.map((f) => (<><h3>{f.q}</h3><p set:html={f.a} /></>))}
+        </>
+      )}
+      <h2>Sources</h2>
+      <ul>{deep.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>{s.publisher ? `, ${s.publisher}` : ''}</li>)}</ul>
+    </section>
+  )}
 
   <div class="section-head">
     <h2>12-Company Travel Sector Benchmark Comparison</h2>
