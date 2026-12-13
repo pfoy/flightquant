@@ -30,3 +30,8 @@ Next (airports need the deep mechanism wired into the airport template first, se
 - companies.ts `fleetOrScale` lines for other companies are rough "~" figures; check each against its latest 10-K (Hilton fixed).
 - companies.json `cashB` for AAL is $1.06B vs the 10-K's $954M cash and equivalents: check which XBRL tag fetch_data picks (restricted cash included?) and label it.
 - Carnival is now Carnival Corporation Ltd. (Bermuda, NYSE only, May 2026): update name in companies.ts.
+
+## On-time tracker (Dec 13, 2026)
+- /on-time/ live with Sep 2025 to Aug 2026 BTS data. The Sep 2026 file (and Aug 2025, needed for year-over-year) failed: the transtats server reset the connection repeatedly.
+  Refresh: download the missing months into a folder, then `python3 scripts/bts_ontime.py <folder>` (or `--fetch <folder>`). Year-over-year columns appear automatically once the same month a year earlier is in the data. Refresh monthly.
+- Next: add each airport's on-time row to its airport page and each airline's row to its airline page.

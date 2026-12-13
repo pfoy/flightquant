@@ -9,6 +9,7 @@ export const GET: APIRoute = () => {
     { type: 'Tracker', title: 'Live FAA Airport Delays & 15-Hub METARs', url: '/airports/', excerpt: 'Real-time FAA NAS ground stops, delays, and NOAA Aviation Weather Center hub METARs.' },
     { type: 'Tracker', title: 'Airlines, Cruises & Travel SEC 10-K Financials', url: '/airlines/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 public travel giants.' },
     { type: 'Tracker', title: 'TSA Daily Checkpoint Passenger Volumes', url: '/tsa/', excerpt: 'Official daily US TSA airport screening counts, 7-day average, and 2026 peak travel days.' },
+    { type: 'Tracker', title: 'Airline On-Time Performance Rankings', url: '/on-time/', excerpt: 'Monthly BTS on-time, cancellation and delay-cause rankings for US airlines and the 30 busiest airports.' },
     ...getAllAirports().map((a) => ({
       type: 'Airport',
       title: `${a.iata} (${a.shortName}) Delays, METAR & Operations`,

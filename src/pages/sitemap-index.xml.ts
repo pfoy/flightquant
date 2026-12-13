@@ -12,6 +12,7 @@ export const GET: APIRoute = () => {
     '/airports/',
     '/airlines/',
     '/tsa/',
+    '/on-time/',
     '/calculators/',
     '/news/',
     '/guides/',

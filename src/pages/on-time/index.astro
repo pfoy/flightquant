@@ -1,0 +1,328 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ChartFigure from '../../components/ChartFigure.astro';
+import news from '../../data/news.json';
+import {
+  source, months, latest, yearAgo, last12, airlineLatest, airline12, airportLatest, total12, AIRLINES, BRAND, TICKER,
+  CANC_CODES, monthName, onTimePct, cancPct, avgLate, fmtP, fmtPP, fmtN,
+} from '../../lib/ontime';
+
+const L = monthName(latest.month);
+const t = latest.total;
+const ot = onTimePct(t)!;
+const otPrior = onTimePct(yearAgo?.total);
+const cp = cancPct(t)!;
+const cpPrior = cancPct(yearAgo?.total);
+const ot12 = onTimePct(total12)!;
+const best = airlineLatest[0];
+const worst = airlineLatest[airlineLatest.length - 1];
+const best12 = airline12[0];
+const worst12 = airline12[airline12.length - 1];
+const mainline = ['AA', 'DL', 'UA', 'WN', 'AS', 'B6', 'NK', 'F9', 'G4', 'HA'];
+const bigFour = ['DL', 'UA', 'AA', 'WN'];
+
+// Trend chart: on-time % by month, all carriers + big four
+const labels = months.map((m) => monthName(m.month, true).replace(' 20', " '"));
+const trendChart = {
+  type: 'line' as const,
+  title: 'On-time arrival rate by month',
+  categories: labels,
+  series: [
+    { name: 'All carriers', data: months.map((m) => +onTimePct(m.total)!.toFixed(1)) },
+    ...bigFour.map((c) => ({ name: AIRLINES[c].replace(' Air Lines', '').replace(' Airlines', ''), data: months.map((m) => +(onTimePct(m.airlines[c]) ?? 0).toFixed(1)) })),
+  ],
+  y_axis_format: '%',
+  footnote: `Share of completed flights arriving less than 15 minutes late. ${monthName(months[0].month)} to ${L}. Source: BTS.`,
+};
+
+// Delay causes, last 12 months, share of delay minutes
+const causeTot = total12.causes!.reduce((a, b) => a + b, 0);
+const causeShares = total12.causes!.map((v) => (100 * v) / causeTot);
+const causeOrder = causeShares.map((v, i) => i).sort((a, b) => causeShares[b] - causeShares[a]);
+const causeChart = {
+  type: 'hbar' as const,
+  title: 'What caused the delay minutes, last 12 months',
+  categories: causeOrder.map((i) => source.causes[i]),
+  series: [{ name: 'Share of delay minutes', data: causeOrder.map((i) => +causeShares[i].toFixed(1)) }],
+  y_axis_format: '%',
+  footnote: `Minutes of delay on flights arriving 15+ minutes late, by cause the airline reported, ${monthName(last12[0].month)} to ${L}. Source: BTS.`,
+};
+const carrierShare = causeShares[0];
+const lateAcShare = causeShares[4];
+const weatherShare = causeShares[1];
+const nasShare = causeShares[2];
+
+// Cancellation causes, last 12 months
+const cc = total12.cancCodes!;
+const ccTot = Object.values(cc).reduce((a, b) => a + b, 0);
+const ccRows = Object.entries(cc).filter(([k]) => CANC_CODES[k]).sort((a, b) => b[1] - a[1]);
+
+// Monthly table
+const monthRows = [...months].reverse().map((m) => ({
+  m: monthName(m.month), r: m.total, ot: onTimePct(m.total)!, canc: cancPct(m.total)!, late: avgLate(m.total)!,
+}));
+const worstMonth = [...monthRows].slice(0, 12).sort((a, b) => a.ot - b.ot)[0];
+const bestMonth = [...monthRows].slice(0, 12).sort((a, b) => b.ot - a.ot)[0];
+
+const apBest = airportLatest[0];
+const apWorst = airportLatest[airportLatest.length - 1];
+
+const related = (news as any[])
+  .filter((s) => s.category === 'Airports & Operations' || /\b(delay|ground stop|cancel)/i.test(s.title))
+  .sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1))
+  .slice(0, 6);
+
+const partial = airline12
+  .filter((r) => !latest.airlines[r.code])
+  .map((r) => ({ name: r.name, last: monthName([...last12].reverse().find((m) => m.airlines[r.code])!.month) }));
+const delta = (a?: number, b?: number) => (a !== undefined && b !== undefined ? a - b : undefined);
+const brandNote = (c: string) => (BRAND[c] ? ` (${BRAND[c]})` : '');
+
+const faqs = [
+  {
+    q: `Which US airline is most on time?`,
+    a: `In ${L}, ${best.name}${brandNote(best.code)} had the best on-time arrival rate among reporting carriers at ${fmtP(best.ot)}. Over the last 12 months the leader is ${best12.name}${brandNote(best12.code)} at ${fmtP(best12.ot)}.`,
+  },
+  {
+    q: 'Which airline has the most delays?',
+    a: `In ${L}, ${worst.name}${brandNote(worst.code)} had the lowest on-time rate at ${fmtP(worst.ot)}. Over 12 months the lowest is ${worst12.name} at ${fmtP(worst12.ot)}.`,
+  },
+  {
+    q: 'What counts as an on-time flight?',
+    a: 'The US Department of Transportation counts a flight as on time if it arrives at the gate less than 15 minutes after its scheduled arrival time. Cancelled and diverted flights are reported separately.',
+  },
+  {
+    q: 'What causes most flight delays?',
+    a: `Over the last 12 months, ${source.causes[causeOrder[0]].toLowerCase()} delays account for ${fmtP(causeShares[causeOrder[0]])} of delay minutes, and ${source.causes[causeOrder[1]].toLowerCase()} for ${fmtP(causeShares[causeOrder[1]])}. Weather reported as its own cause is ${fmtP(weatherShare)}, but BTS notes that much weather delay is counted under the National Aviation System category.`,
+  },
+  {
+    q: 'Why is this data two to three months old?',
+    a: 'Airlines file each month\'s flight records with the Bureau of Transportation Statistics, which publishes them after review, usually about two months after the month ends. For live delays today, use the FAA airport status on our airport pages.',
+  },
+];
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'US airline and airport on-time performance rankings',
+  description: `Monthly on-time arrival rates, cancellation rates, average delays and delay causes for US airlines and the ${airportLatest.length} busiest US airports, from BTS flight-level data, ${monthName(months[0].month)} to ${L}.`,
+  url: 'https://flightquant.com/on-time/',
+  dateModified: source.updated,
+  creator: { '@type': 'Organization', name: 'FlightQuant' },
+  isBasedOn: source.sourceUrl,
+  temporalCoverage: `${months[0].month}/${latest.month}`,
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+
+// Worked example: the best airline in the latest month
+const ex = best;
+---
+
+<BaseLayout
+  title={`Airline On-Time Rankings: ${L} BTS Data for US Airlines and Airports`}
+  description={`${best.name} led US airlines in ${L} with ${fmtP(best.ot)} of flights on time; all carriers ${fmtP(ot)}. Monthly rankings, cancellations, delay causes and the 30 busiest airports.`}
+  jsonLd={[datasetSchema, faqSchema]}
+>
+  <div class="page-header">
+    <p class="eyebrow">Airports &amp; Operations data</p>
+    <h1>US Airline On-Time Performance Rankings</h1>
+    <p class="lead">
+      Which airlines and airports run on time, from every domestic flight US carriers report to the Department of
+      Transportation. Latest month: <strong>{L}</strong> ({fmtN(t.sched)} scheduled flights). Data checked {source.updated}.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">On time, {L}</div>
+      <div class="kpi-value">{fmtP(ot)}</div>
+      <div class="kpi-sub">{yearAgo ? `${fmtPP(delta(ot, otPrior))} vs ${monthName(yearAgo.month)}` : `${fmtN(t.ontime)} of ${fmtN(t.done)} completed flights`}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Cancelled, {L}</div>
+      <div class="kpi-value">{fmtP(cp, 2)}</div>
+      <div class="kpi-sub">{fmtN(t.canc)} flights{yearAgo ? ` · ${fmtP(cpPrior, 2)} a year earlier` : ''}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Most on time, {L}</div>
+      <div class="kpi-value">{fmtP(best.ot)}</div>
+      <div class="kpi-sub">{best.name}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">On time, last 12 months</div>
+      <div class="kpi-value">{fmtP(ot12)}</div>
+      <div class="kpi-sub">{fmtN(total12.sched)} flights · {fmtP(cancPct(total12), 2)} cancelled</div>
+    </div>
+  </div>
+
+  <section class="prose" style="max-width:820px;margin-bottom:24px;">
+    <h2>Where on-time performance stands</h2>
+    <p>
+      In {L}, {fmtP(ot)} of completed US airline flights arrived less than 15 minutes late{otPrior !== undefined
+        ? `, ${ot >= otPrior ? 'up' : 'down'} ${Math.abs(ot - otPrior).toFixed(1)} points from ${fmtP(otPrior)} a year earlier. `
+        : '. '}
+      Airlines cancelled {fmtP(cp, 2)} of scheduled flights. Flights that did arrive late were late by an average of
+      {' '}{fmtN(avgLate(t))} minutes.
+    </p>
+    <p>
+      <strong>{best.name}</strong>{brandNote(best.code)} was the most punctual carrier at {fmtP(best.ot)}, and
+      <strong> {worst.name}</strong>{brandNote(worst.code)} the least at {fmtP(worst.ot)}. Over the last 12 months,
+      the best month was {bestMonth.m} ({fmtP(bestMonth.ot)}) and the worst was {worstMonth.m} ({fmtP(worstMonth.ot)}).
+    </p>
+    <p>
+      Most delay comes from airline operations and knock-on delays, not the sky. Over 12 months, {fmtP(carrierShare)} of delay minutes were caused by
+      the airline itself (crews, maintenance, fueling, boarding) and {fmtP(lateAcShare)} by a late-arriving aircraft from an
+      earlier flight. The air traffic system accounted for {fmtP(nasShare)} and weather reported on its own for {fmtP(weatherShare)}.
+    </p>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Airline rankings, {L}</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Airline</th><th class="num">Flights</th><th class="num">On time</th>{yearAgo && <th class="num">vs year earlier</th>}<th class="num">Cancelled</th><th class="num">Avg minutes late*</th></tr></thead>
+        <tbody>
+          {airlineLatest.map((r, i) => (
+            <tr>
+              <td>{i + 1}</td>
+              <td>{TICKER[r.code] ? <a href={`/airlines/${TICKER[r.code]}/`}>{r.name}</a> : r.name}{BRAND[r.code] && <span style="font-size:12px;color:var(--ink-muted);"> {BRAND[r.code]}</span>}</td>
+              <td class="num">{fmtN(r.r.sched)}</td>
+              <td class="num"><strong>{fmtP(r.ot)}</strong></td>
+              {yearAgo && <td class="num">{fmtPP(delta(r.ot, r.prior))}</td>}
+              <td class="num">{fmtP(r.canc, 2)}</td>
+              <td class="num">{fmtN(r.late)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--ink-muted);">*Average arrival delay of flights that were 15 or more minutes late. Regional carriers fly under the brands shown. Carriers with fewer than 1,000 flights in the month are left out.</p>
+  </section>
+
+  <ChartFigure chart={trendChart} />
+
+  <section style="margin:28px 0;">
+    <h2>Airline rankings, last 12 months</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Airline</th><th class="num">Flights</th><th class="num">On time</th><th class="num">Cancelled</th><th class="num">Diverted</th></tr></thead>
+        <tbody>
+          {airline12.map((r, i) => (
+            <tr>
+              <td>{i + 1}</td>
+              <td>{r.name}{mainline.includes(r.code) ? '' : <span style="font-size:12px;color:var(--ink-muted);"> (regional)</span>}</td>
+              <td class="num">{fmtN(r.r.sched)}</td>
+              <td class="num"><strong>{fmtP(r.ot)}</strong></td>
+              <td class="num">{fmtP(r.canc, 2)}</td>
+              <td class="num">{fmtP((100 * r.r.div) / r.r.sched, 2)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--ink-muted);">{monthName(last12[0].month)} to {L}. Carriers with at least 10,000 flights.{partial.map((p) => ` ${p.name} filed BTS reports only through ${p.last}, so its row covers fewer months.`).join('')}</p>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Busiest airports: on-time departures, {L}</h2>
+    <p style="max-width:820px;">
+      The {airportLatest.length} US airports with the most departures, ranked by the share of flights leaving less than 15
+      minutes late. {apBest.name} ({apBest.code}) led at {fmtP(apBest.ot)}; {apWorst.name} ({apWorst.code}) was last at {fmtP(apWorst.ot)}.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Airport</th><th class="num">Departures</th><th class="num">On time</th>{yearAgo && <th class="num">vs year earlier</th>}<th class="num">Cancelled</th><th class="num">Avg minutes late*</th></tr></thead>
+        <tbody>
+          {airportLatest.map((r, i) => (
+            <tr>
+              <td>{i + 1}</td>
+              <td><a href={`/airports/${r.code.toLowerCase()}/`}>{r.code}</a> <span style="font-size:12px;color:var(--ink-muted);">{r.name}</span></td>
+              <td class="num">{fmtN(r.r.sched)}</td>
+              <td class="num"><strong>{fmtP(r.ot)}</strong></td>
+              {yearAgo && <td class="num">{fmtPP(delta(r.ot, r.prior))}</td>}
+              <td class="num">{fmtP(r.canc, 2)}</td>
+              <td class="num">{fmtN(r.late)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--ink-muted);">*Average departure delay of flights leaving 15 or more minutes late. Departures by reporting US carriers only.</p>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Why flights are late or cancelled</h2>
+    <ChartFigure chart={causeChart} />
+    <div class="table-wrap" style="max-width:560px;">
+      <table>
+        <caption style="text-align:left;padding:8px 0;font-weight:700;">Cancellations by cause, {monthName(last12[0].month)} to {L}</caption>
+        <thead><tr><th>Cause</th><th class="num">Flights</th><th class="num">Share</th></tr></thead>
+        <tbody>{ccRows.map(([k, n]) => <tr><td>{CANC_CODES[k]}</td><td class="num">{fmtN(n)}</td><td class="num">{fmtP((100 * n) / ccTot)}</td></tr>)}</tbody>
+      </table>
+    </div>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Month by month, all carriers</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Month</th><th class="num">Flights</th><th class="num">On time</th><th class="num">Cancelled</th><th class="num">Diverted</th><th class="num">Avg minutes late</th></tr></thead>
+        <tbody>
+          {monthRows.map((m) => (
+            <tr><td>{m.m}</td><td class="num">{fmtN(m.r.sched)}</td><td class="num">{fmtP(m.ot)}</td><td class="num">{fmtP(m.canc, 2)}</td><td class="num">{fmtP((100 * m.r.div) / m.r.sched, 2)}</td><td class="num">{fmtN(m.late)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="prose" style="max-width:820px;margin:28px 0;">
+    <h2>What it means if you are flying</h2>
+    <p>
+      A late inbound plane is the most common delay you can't see coming, so early departures are the safest bet: the first
+      flights of the day have no earlier leg to inherit delay from. On the day you fly, check your airport's
+      <a href="/airports/">live FAA status</a>. If a delay turns into a cancellation, US airlines must refund you in cash
+      if you choose not to travel, and our <a href="/calculators/flight-delay-compensation/">delay compensation calculator</a>
+      shows what you may be owed on EU and UK flights.
+    </p>
+  </section>
+
+  {related.length > 0 && (
+    <section style="margin:28px 0;">
+      <h2>Our reporting on delays and operations</h2>
+      <ul>
+        {related.map((s) => (
+          <li><a href={`/news/${s.slug}/`}>{s.title}</a> <span style="font-size:12px;color:var(--ink-muted);">({s.publishedAt.slice(0, 10)})</span></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="prose" style="max-width:820px;margin:28px 0;">
+    <h2>Questions</h2>
+    {faqs.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+
+    <h2>Method and source</h2>
+    <p>
+      Every figure is computed from the Bureau of Transportation Statistics
+      <a href={source.sourceUrl} rel="nofollow">Reporting Carrier On-Time Performance</a> files, which list every domestic
+      flight by each US airline with at least 0.5% of domestic scheduled-passenger revenue. We download each monthly file and
+      add up the flights ourselves. BTS publishes a month roughly two months after it ends.
+    </p>
+    <p>
+      Airline on-time rate is on-time arrivals (less than 15 minutes late) divided by completed flights, meaning flights that
+      were neither cancelled nor diverted. Airport on-time rate uses departures from that airport instead of arrivals.
+      Cancellation rate is cancelled flights divided by all scheduled flights. Delay causes are the minutes airlines attribute
+      to each of the five BTS causes on flights 15 or more minutes late.
+    </p>
+    <p>
+      Worked example: in {L}, {ex.name} scheduled {fmtN(ex.r.sched)} flights. {fmtN(ex.r.canc)} were cancelled and
+      {' '}{fmtN(ex.r.div)} diverted, leaving {fmtN(ex.r.done)} completed. Of those, {fmtN(ex.r.ontime)} arrived less than 15
+      minutes late. {fmtN(ex.r.ontime)} divided by {fmtN(ex.r.done)} is {fmtP(ex.ot, 2)}.
+    </p>
+  </section>
+</BaseLayout>

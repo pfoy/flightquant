@@ -15,7 +15,7 @@ follow the leaders, build big data assets from official free sources, no thin pa
 | DOT Air Travel Consumer Report | Complaints, bags, wheelchairs | BLOCKED: transportation.gov returns 403. Do not work around. Revisit if BTS publishes the same tables on transtats. |
 
 ## Build order
-1. **On-time performance tracker** (P0). BTS monthly files at transtats.bts.gov/PREZIP (reachable, through Sept 2026).
+1. **On-time performance tracker** (P0, LIVE Dec 13 with Sep 2025 to Aug 2026). BTS monthly files at transtats.bts.gov/PREZIP (reachable, through Sept 2026).
    Hub page: latest month airline ranking (on-time %, cancel %, avg arrival delay), top 30 airports, delay
    causes split, 12-month trend. Feeds airline and airport pages later. Monthly refresh in fetch_data.py.
 2. Airport pages: wire the deep mechanism, add each airport's on-time row and trend (queue.md P2).
