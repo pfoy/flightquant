@@ -1,0 +1,45 @@
+# FlightQuant newsroom slot (adapted from DollarQuant's pipeline/AUTORUN.md, read-only there)
+
+Each run is one slot. The cron prompt names it. Times are CET (machine time); ET = CET - 6h.
+
+| Days | CET | ET | Label | Focus |
+|---|---|---|---|---|
+| Mon-Fri | 15:37 | 09:37 | Morning | TSA daily numbers (posted ~9am ET), overnight FAA programs, Federal Register (posts 8:45 ET), airline releases |
+| Mon-Fri | 19:07 | 13:07 | Midday | DOT/FAA/NTSB newsrooms, SEC 8-K/10-Q filings, Airbus/Boeing, routes and loyalty |
+| Mon-Fri | 23:37 | 17:37 | Evening | FAA afternoon delay programs and ground stops (real delays only), after-close filings, late airline news |
+| Sat-Sun | 16:07 | 10:07 | Weekend AM | TSA numbers, FAA status, anything official |
+| Sat-Sun | 23:07 | 17:07 | Weekend PM | FAA delays, airline releases |
+
+Calendar: Boeing orders and deliveries post on the 2nd Tuesday of the month (investors.boeing.com); Airbus
+orders and deliveries around the 5th-8th of the month (airbus.com press); airline 10-Q/10-K season mid-Jan,
+mid-Apr, mid-Jul, mid-Oct; DOT Air Travel Consumer Report monthly.
+
+**Coverage, not a quota.** Write every item that clears the bar in `WRITER_BRIEF.md`; 0 is fine on a quiet
+slot. Quality beats volume; Google's scaled-content rules are the main risk.
+
+1. **Tree.** `cd /Users/peterfoy/code/flightquant && git status --short`. Stage only your own files.
+2. **Data.** `python3 scripts/fetch_data.py faa tsa metar`. Read `src/data/faa_status.json`: only
+   `kind: delay|closure` count as disruption.
+3. **Gather.** Federal Register (DOT/FAA, last 2 days, skip routine airspace/SIAP), DOT/FAA/NTSB/TSA
+   newsrooms, SEC EDGAR 8-Ks for DAL UAL AAL LUV JBLU ALK ULCC SKYW ALGT BA, airline/Airbus/Boeing
+   newsrooms, plus outlets (Reuters, AP, Simple Flying, TPG, View from the Wing) as demand signal only.
+   A research subagent may do the sweep (read-only).
+4. **What others shipped.** `git log --since="6 hours ago" --oneline` and the newest slugs in news.json.
+   Check outlets for the same item: a covered item needs a new angle from the primary source or an UPDATE
+   (`updates` entry) to our own story, never a duplicate.
+5. **Write.** Writer agents (1-3 items each) follow `pipeline/WRITER_BRIEF.md`. Give desk, primary URL,
+   facts, suggested visual. Never the owner's Chrome; never work around a 403.
+6. **Covers/visuals/QA.** `python3 pipeline/news_figures.py --cover ...`, then
+   `python3 pipeline/news_qa.py <slugs>`; fix every FAIL, act on NOTEs. Also replace 1-2 uncredited
+   (AI-looking) covers per slot with credited Commons photos of the right airline and type
+   (`python3 pipeline/news_qa.py --notes | grep -i credit`).
+7. **Build + deploy.** `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`,
+   then `curl -s -o /dev/null -w "%{http_code}" https://flightquant.com/news/<slug>/` = 200 for each.
+8. **Commit.** `GIT_AUTHOR_NAME="Peter Foy" GIT_AUTHOR_EMAIL="peterfoy@Peters-MacBook-Pro.local"
+   GIT_COMMITTER_NAME="Peter Foy" GIT_COMMITTER_EMAIL="peterfoy@Peters-MacBook-Pro.local" git commit ...`,
+   message `newsroom: <label> <YYYY-MM-DD HH:MM> (N new, M updated)` + Co-Authored-By trailer. Never push.
+9. **Log.** One line in `pipeline/news_log.md`:
+   `- YYYY-MM-DD HH:MM CET <label> | published N: <slugs> | updated M | covers fixed K | skipped: <reasons>`.
+10. **Top up.** CronList; every slot in the next 24h has a one-shot cron (`recurring: false`) with prompt
+   `FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
+   Ask the owner questions in plain chat text, never in pop-up dialogs.

@@ -6,8 +6,8 @@
     "publishedAt": "2026-12-12T12:15:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Network Desk",
-    "image": "/images/delta-sea-sin-a350.jpg",
-    "imageAlt": "Twin-engine widebody passenger jet climbing above Pacific coastal clouds at golden hour with a distant snow-capped mountain silhouette",
+    "image": "/images/news/delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop.jpg",
+    "imageAlt": "Delta Air Lines Airbus A350-900 N502DN, the type Delta flies on long-haul Pacific routes",
     "excerpt": "Delta Air Lines will launch daily Airbus A350-900 nonstops from Seattle-Tacoma (SEA) to Singapore Changi (SIN) in Q4 2027, ending an eight-year absence and challenging United's Pacific lead.",
     "keyTakeaways": [
       "Delta Air Lines will launch daily nonstop flights between Seattle-Tacoma (SEA) and Singapore Changi (SIN) in Q4 2027, spanning roughly 8,000 miles and 14 to 17 hours of block time.",
@@ -26,7 +26,13 @@
       { "label": "Delta Air Lines News Hub", "url": "https://news.delta.com/" },
       { "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904" },
       { "label": "SEC EDGAR Form 10-K Filings: United Airlines Holdings (CIK 0000100517)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000100517" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_-_Airbus_A350-941_-_N502DN.jpg"
+    }
   },
   {
     "slug": "wa-governor-urges-11-us-airlines-to-halt-jetway-ice-raids-after-sea-clash",
@@ -35,8 +41,8 @@
     "publishedAt": "2026-12-12T12:12:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
-    "image": "/images/sea-airport-jetway.jpg",
-    "imageAlt": "Modern Pacific Northwest airport concourse and glass jetway bridge overlooking commercial airliners on a rainy morning tarmac",
+    "image": "/images/news/wa-governor-urges-11-us-airlines-to-halt-jetway-ice-raids-after-sea-clash.jpg",
+    "imageAlt": "Delta Air Lines Airbus A321neo N598DN at a jet bridge at gate A11, Seattle-Tacoma International Airport",
     "excerpt": "Washington Gov. Bob Ferguson wrote to CEOs of 11 US airlines on December 7 urging them to petition federal officials to end ICE enforcement inside terminals and jetways after a November 21 SEA boarding disruption.",
     "keyTakeaways": [
       "On December 7, 2026, Washington Gov. Bob Ferguson sent a formal letter to leadership at 11 US carriers, including Alaska, Delta, United, American, Southwest, and JetBlue.",
@@ -54,7 +60,13 @@
     "sources": [
       { "label": "Office of the Governor of Washington State", "url": "https://governor.wa.gov/" },
       { "label": "Port of Seattle: Seattle-Tacoma International Airport (SEA)", "url": "https://www.portseattle.org/sea-tac" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A321neo_N598DN_at_gate_A11_at_Seattle-Tacoma_May_2026.jpg"
+    }
   },
   {
     "slug": "air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse",
@@ -96,8 +108,8 @@
     "publishedAt": "2026-12-12T12:08:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Finance Desk",
-    "image": "/images/budget-airline-first-class.jpg",
-    "imageAlt": "Modern commercial airliner domestic first-class cabin with wide leather recliner seats, warm LED lighting, and oval windows above daylight clouds",
+    "image": "/images/news/jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield.jpg",
+    "imageAlt": "JetBlue Airways Airbus A321neo N2038J taxiing at New York JFK",
     "excerpt": "Deep analysis: Facing steep SEC 10-K margin pressure and legacy basic-economy competition, JetBlue and Frontier are retrofitting domestic first-class cabins while Alaska-Hawaiian and Allegiant-Sun Country reshape mid-tier scale.",
     "keyTakeaways": [
       "JetBlue Airways posted a -$0.60 billion net loss and -$0.09 billion operating cash flow on $9.06 billion in FY2025 SEC 10-K revenue (-6.6% net margin), driving its push into domestic first-class seating alongside Mint.",
@@ -116,7 +128,13 @@
       { "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)", "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463" },
       { "label": "SEC EDGAR Form 10-K Filings: Alaska Air Group (CIK 0000766421)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000766421" },
       { "label": "US Department of Transportation Air Travel Consumer Reports", "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/air-travel-consumer-reports" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Adam Moreira (AEMoreira042281)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321neo_N2038J_taxiing_at_JFK_Airport.jpg"
+    }
   },
   {
     "slug": "southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit",
@@ -125,8 +143,8 @@
     "publishedAt": "2026-12-12T12:05:00Z",
     "readTime": "6 min read",
     "author": "FlightQuant Finance Desk",
-    "image": "/images/southwest-max7-gate.jpg",
-    "imageAlt": "Modern narrowbody commercial airliner parked at a sunlit US airport gate with jet bridge connected and baggage loaders on the tarmac",
+    "image": "/images/news/southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit.jpg",
+    "imageAlt": "Southwest Airlines Boeing 737 MAX 8 N8847Q at Baltimore/Washington (BWI), sister type of the 737 MAX 7",
     "excerpt": "Deep analysis: CEO Bob Jordan confirms imminent handover of Southwest's first Boeing 737 MAX 7 from a 27-jet stored backlog as assigned seating and bag fees unlock $2 billion in annual operating profit.",
     "keyTakeaways": [
       "Southwest CEO Bob Jordan confirmed the carrier expects its first Boeing 737 MAX 7 delivery imminently, opening a backlog of roughly 27 stored airframes ahead of spring 2027 revenue service.",
@@ -147,7 +165,13 @@
       { "label": "SEC EDGAR Form 10-K Filings: Southwest Airlines (CIK 0000092380)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000092380" },
       { "label": "Southwest Airlines Investor Relations & Newsroom", "url": "https://www.southwestairlinesinvestorrelations.com/" },
       { "label": "Boeing 737 MAX Program Overview", "url": "https://www.boeing.com/commercial/737max" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_N8847Q_BWI_MD2.jpg"
+    }
   },
   {
     "slug": "american-airlines-weighs-65-jet-widebody-split-with-first-airbus-a350s",
@@ -192,8 +216,8 @@
     "publishedAt": "2026-12-12T11:58:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Demand Desk",
-    "image": "/images/holiday-terminal-rush.jpg",
-    "imageAlt": "Winter travelers pulling suitcases through a bustling US airport terminal at dawn overlooking commercial jets lined up at gates",
+    "image": "/images/news/american-airlines-plans-130000-flights-for-124m-holiday-flyers-dec-17.jpg",
+    "imageAlt": "American Airlines Boeing 737-800 N907AN arriving at Dallas/Fort Worth, American's largest hub",
     "excerpt": "American Airlines projects 12.4 million passengers across 130,000 flights from December 17 to January 5, peaking December 18 at 6,850 departures as TSA volumes hold near 2.20 million per day.",
     "keyTakeaways": [
       "American Airlines expects to carry nearly 12.4 million passengers across roughly 130,000 flights between December 17, 2026 and January 5, 2027.",
@@ -212,7 +236,13 @@
       { "label": "American Airlines Holiday Travel Operations Release", "url": "https://news.aa.com/" },
       { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
       { "label": "US DOT Office of Aviation Consumer Protection", "url": "https://www.transportation.gov/airconsumer" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Tim",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_737-800_(N907AN)_arriving_at_DFW.jpg"
+    }
   },
   {
     "slug": "carnival-suspends-platinum-perks-on-full-ships-after-rewards-overhaul",
@@ -221,8 +251,8 @@
     "publishedAt": "2026-12-12T11:56:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Consumer Desk",
-    "image": "/images/carnival-cruise-pier.jpg",
-    "imageAlt": "Large ocean cruise ship moored at a sunny deep-water port pier with passengers walking along boarding gangways",
+    "image": "/images/news/carnival-suspends-platinum-perks-on-full-ships-after-rewards-overhaul.jpg",
+    "imageAlt": "Carnival Venezia, one of the two ships where Carnival paused elite boarding perks",
     "excerpt": "Heavy elite crowding on Carnival Legend and Carnival Venezia forced Carnival to pause priority boarding and luggage perks just months after replacing VIFP Club with spend-based Carnival Rewards.",
     "keyTakeaways": [
       "Carnival Cruise Line temporarily suspended Platinum priority boarding, disembarkation, early stateroom access, and luggage perks on packed late-2026 sailings including Carnival Legend and Carnival Venezia.",
@@ -243,7 +273,13 @@
       { "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887" },
       { "label": "Carnival Rewards Loyalty Program", "url": "https://www.carnival.com/loyalty" },
       { "label": "Royal Caribbean Crown & Anchor Society", "url": "https://www.royalcaribbean.com/crown-anchor-society" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnival_Venezia_-_29.jpg"
+    }
   },
   {
     "slug": "airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86",
@@ -285,8 +321,8 @@
     "publishedAt": "2026-12-12T11:50:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
-    "image": "/images/jfk-winter-runway.jpg",
-    "imageAlt": "Commercial passenger jet climbing out over a crisp winter morning US international airport runway under clear blue skies",
+    "image": "/images/news/us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr.jpg",
+    "imageAlt": "FAA air traffic control tower at New York JFK International Airport",
     "excerpt": "Live FAA NAS telemetry at 11:43 UTC shows zero commercial ground stops nationwide, while NOAA METARs flag 21-knot gusts at JFK, MVFR ceilings at SEA, and freezing ramps at DEN and CLT.",
     "keyTakeaways": [
       "FAA NAS status lists zero active commercial Ground Stops or Ground Delay Programs as of 11:43 UTC on Saturday, December 12, 2026, with 8 active closure and PPR bulletins.",
@@ -303,7 +339,8 @@
     "sources": [
       { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
       { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
-    ]
+    ],
+    "imageCredit": { "author": "Pat Guiney", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg" }
   },
   {
     "slug": "eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds",
@@ -312,8 +349,8 @@
     "publishedAt": "2026-12-12T11:45:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Consumer Desk",
-    "image": "/images/eu-airport-boarding.jpg",
-    "imageAlt": "Passengers walking with carry-on luggage through a bright modern European airport concourse overlooking commercial jets at gates",
+    "image": "/images/news/eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds.jpg",
+    "imageAlt": "Departures board at Frankfurt Airport, Germany, an EU airport covered by EU passenger rules",
     "excerpt": "Published in the EU Official Journal on December 10, Regulation (EU) 2026/2704 forces booking platforms to refund intermediation fees within 14 days alongside EC 261 reforms taking effect October 23, 2027.",
     "keyTakeaways": [
       "Regulation (EU) 2026/2704 was published in the Official Journal of the European Union on December 10, 2026 (CELEX 32026R2704), with full enforcement starting October 23, 2027.",
@@ -331,7 +368,13 @@
       { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2704", "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj" },
       { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2202", "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj" },
       { "label": "European Union Air Passenger Rights Portal", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Erica Fischer",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Departures_board,_Flughafen,_Frankfurt_am_Main,_July_2023.jpg"
+    }
   },
   {
     "slug": "united-and-american-launch-iah-ctg-and-ont-ord-nonstops-dec-17",
@@ -340,8 +383,8 @@
     "publishedAt": "2026-12-12T11:40:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Network Desk",
-    "image": "/images/holiday-jet-departure.jpg",
-    "imageAlt": "Twin-engine commercial narrowbody passenger jet taxiing past US hub terminal gates in crisp winter morning light",
+    "image": "/images/news/united-and-american-launch-iah-ctg-and-ont-ord-nonstops-dec-17.jpg",
+    "imageAlt": "United Airlines Boeing 737 MAX at Houston, United's hub for the new Cartagena route",
     "excerpt": "Both US legacy carriers deploy Boeing 737 aircraft on December 17 as United opens year-round Houston to Cartagena flights and American adds daily Ontario to Chicago O'Hare service.",
     "keyTakeaways": [
       "United Airlines inaugurates 4-times-weekly, year-round Boeing 737 nonstop service from Houston (IAH) to Cartagena, Colombia (CTG) on December 17, 2026.",
@@ -359,7 +402,13 @@
       { "label": "United Airlines Newsroom", "url": "https://www.united.com/en/us/newsroom" },
       { "label": "Ontario International Airport Press Room", "url": "https://www.flyontario.com/press-room" },
       { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Rafitaxalapa",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_de_United_airlines_en_Houston.jpg"
+    }
   },
   {
     "slug": "faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt",
@@ -641,5 +690,70 @@
         }
       }
     ]
+  },
+  {
+    "slug": "2-faa-ground-stops-hit-newark-on-army-navy-game-day-delays-up-to-541-minutes",
+    "title": "2 FAA Ground Stops Hit Newark on Army-Navy Game Day, Delays Up to 541 Minutes",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-13T03:05:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/2-faa-ground-stops-hit-newark-on-army-navy-game-day-delays-up-to-541-minutes.jpg",
+    "imageAlt": "FAA air traffic control tower at Newark Liberty International Airport (EWR)",
+    "excerpt": "The FAA held Newark-bound flights at their origin airports twice on Saturday and ran a ground delay program for nine hours as aerial displays for the Army-Navy game at MetLife Stadium cut the airport's capacity.",
+    "keyTakeaways": [
+      "FAA Command Center advisories show two ground stops for Newark (EWR) on Saturday, December 12: 11:30 a.m. to 12:48 p.m. ET, and 5 p.m. to 6:24 p.m. ET.",
+      "A ground delay program covered EWR arrivals from 1 p.m. to 11:59 p.m. ET; its last revision listed a maximum delay of 541 minutes and an average of 125 minutes.",
+      "The FAA cited aerial displays for the Army-Navy game, then security, then demand compacted by an earlier special event movement.",
+      "Teterboro (TEB) also had a security ground stop from 5:37 p.m. to 7 p.m. ET. The Newark program was cancelled at 9:59 p.m. ET."
+    ],
+    "body": [
+      "Flights bound for Newark Liberty International Airport were held at their departure airports twice on Saturday, December 12, as the Army-Navy football game at MetLife Stadium in the New Jersey Meadowlands brought military aerial displays and security restrictions to New York airspace. Advisories from the FAA's Air Traffic Control System Command Center show two ground stops and a ground delay program (GDP) that ran into the night.",
+      "The first ground stop, ATCSCC advisory 048, covered 11:30 a.m. to 2 p.m. ET (1630Z to 1900Z). The FAA wrote that 'due to special event and aerial displays related to Army/Navy game, EWR will be limited either to arrival only north/east operation or departure only south/west operation,' and that the stop was issued 'due to throughput and surface concerns.' It held Newark-bound departures from ten US air route traffic control centers and six Canadian airports, and the FAA estimated 2,438 total minutes of delay, a maximum of 119 minutes and an average of 66 minutes.",
+      "At 12:48 p.m. ET the FAA cancelled that stop and replaced it with a ground delay program (advisory 051), which gives each Newark-bound flight a set departure time. It planned 20 arrivals in the first hour, then 30, then 36 an hour, and listed the impacting condition as 'other / security.' It warned that aerial displays between 1 p.m. and 3 p.m. ET would cut throughput, and noted no unscheduled 'pop-up' flights would be accepted because of a temporary flight restriction (TFR). Kickoff was set for 3 p.m. ET.",
+      "Demand then piled up. At 5:14 p.m. ET the FAA issued a second ground stop (advisory 063) for 5 p.m. to 6:30 p.m. ET, citing 'volume compacted by previous special event movement.' Its delay estimate rose to 2,021 total minutes, a 374-minute maximum and a 75-minute average. Nearby Teterboro (TEB) got its own security ground stop (advisory 067) from 5:37 p.m. to 7 p.m. ET, with a 66-minute maximum delay.",
+      "The second Newark stop ended at 6:24 p.m. ET, when the FAA revised the GDP (advisory 072). The program was extended to 11:59 p.m. ET at 36 arrivals in the first hour and 26 an hour after that, from departure airports across the contiguous US plus six Canadian airports, with a maximum delay of 541 minutes and an average delay of 125 minutes. It was cancelled at 9:59 p.m. ET (advisory 016), and pilots were told to disregard their assigned departure times.",
+      "The advisories do not say how many flights were cancelled or diverted, and the FAA did not give a reason for the security restrictions beyond the game itself. AP reported before the game that President Donald Trump had said he would attend. FlightQuant's FAA status data showed no ground stop or delay program at any of the 15 hubs it tracks on Sunday morning.",
+      "Under DOT's refund rule, a domestic flight delayed 3 hours or more (6 hours or more for an international flight) counts as a significant change, and a passenger who declines to travel is owed a refund, within 7 business days for card purchases. The 541-minute maximum in the FAA program is past both thresholds. Current Newark conditions are on FlightQuant's EWR airport page."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "headers": ["Advisory", "Issued (ET)", "Action", "Reason given", "Max / avg delay (min)"],
+          "rows": [
+            ["048", "12:05 p.m.", "EWR ground stop, 11:30 a.m. to 2 p.m.", "Army-Navy aerial displays", "119 / 66"],
+            ["051", "12:48 p.m.", "Stop cancelled; EWR GDP 1 p.m. to 6:59 p.m.", "Security", "540 / 38"],
+            ["063", "5:14 p.m.", "EWR ground stop, 5 p.m. to 6:30 p.m.", "Compacted demand", "374 / 75"],
+            ["067", "5:53 p.m.", "TEB ground stop, 5:37 p.m. to 7 p.m.", "Security", "66 / 36"],
+            ["072", "6:24 p.m.", "Stop cancelled; EWR GDP extended to 11:59 p.m.", "Security", "541 / 125"],
+            ["016 (Dec 13)", "10:02 p.m.", "EWR GDP cancelled at 9:59 p.m.", "n/a", "n/a"]
+          ],
+          "caption": "FAA traffic programs for Newark (EWR) and Teterboro (TEB), Saturday Dec 12, 2026. Source: FAA ATCSCC advisories 048, 051, 063, 067 and 072 of Dec 12 and 016 of Dec 13, 2026 (fly.faa.gov). Times converted from UTC (Z) to ET by FlightQuant. Delays are the FAA's estimates of assigned ground delay."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA ATCSCC Advisory 048: EWR ground stop (Dec 12, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=048&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 051: EWR ground delay program", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=051&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 063: second EWR ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=063&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 067: TEB ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=067&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 072: revised EWR ground delay program", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=072&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      {
+        "label": "FAA ATCSCC Advisory 016: EWR ground delay program cancelled (Dec 13)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=016&adv_date=12132026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      },
+      {
+        "label": "AP via WJLA: Army-Navy Game returns to the New York area",
+        "url": "https://wjla.com/sports/football/army-navy-game-returns-to-the-new-york-area-to-honor-the-25th-anniversary-of-911-12-08-2026"
+      },
+      { "label": "US DOT: airline refunds and significant changes", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+    ],
+    "imageCredit": {
+      "author": "Djflem",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NewarkAirportControlTower_01.jpg"
+    }
   }
 ]
