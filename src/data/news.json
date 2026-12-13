@@ -1896,5 +1896,274 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Downtown_Manhattan_Heliport_(Pier_6)_(52301298932).jpg"
     }
+  },
+  {
+    "slug": "3-orlando-routes-to-colombia-give-frontier-its-first-south-america-flights",
+    "title": "3 Orlando Routes to Colombia Give Frontier Its First South America Flights",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-10T16:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/3-orlando-routes-to-colombia-give-frontier-its-first-south-america-flights.jpg",
+    "imageAlt": "Frontier Airlines Airbus A320 N220FR, in an older flyfrontier.com livery, parked on the apron at Orlando International Airport",
+    "excerpt": "Frontier Airlines flew its first South America service on December 10, a daily nonstop from Orlando to Medellín, Colombia. Orlando flights to Bogotá follow on December 14 and to Cartagena on December 19.",
+    "keyTakeaways": [
+      "Frontier began its first-ever South America service on December 10, 2026, with a daily nonstop from Orlando (MCO) to Medellín (MDE).",
+      "Orlando to Bogotá (BOG) starts December 14 at six flights a week, rising to daily on March 6, 2027. Orlando to Cartagena (CTG) starts December 19, once a week.",
+      "Launch fares start at $99 on all three routes, for tickets bought by 11:59 p.m. ET on December 16 for travel January 16 to May 1, 2027, with blackout dates.",
+      "AeroCorner reports that Spirit Airlines flew all three markets before it stopped flying on May 2, 2026."
+    ],
+    "body": [
+      "Frontier Airlines began its first-ever service to South America on December 10, 2026, with a daily nonstop from Orlando International Airport (MCO) to José María Córdova International Airport (MDE), which serves Medellín, Colombia. The airline announced the launch in a release datelined Orlando the same day.",
+      "Two more Colombia routes from Orlando follow this month. Service to El Dorado International Airport in Bogotá (BOG) starts December 14 at six flights a week and moves to daily on March 6, 2027. Service to Rafael Núñez International Airport in Cartagena (CTG) starts December 19 with one flight a week. Frontier says frequencies and times are subject to change.",
+      "Frontier first announced the three routes on September 10, 2026, when it listed them as subject to government approval. The intro fares in that announcement were $169 to Medellín, $99 to Bogotá and $129 to Cartagena. The launch-week sale now offers fares from $99 on all three. Those tickets must be bought by 11:59 p.m. Eastern on December 16, 2026, for nonstop travel on select days from January 16 through May 1, 2027, with a 21-day advance purchase. Blackout dates are February 12 to 15, March 20 to 31 and April 1 to 3, 2027.",
+      "The markets are not new to US low-cost travelers. AeroCorner reported in September that Spirit Airlines served all three before it stopped flying on May 2, 2026, when it cancelled every flight. Frontier's releases do not mention Spirit, and neither release names the aircraft type for the routes. Caribbean Journal notes that Cartagena already has nonstop service from other US gateways, including Avianca flights from Miami and New York.",
+      "Lance Lyttle, chief executive of the Greater Orlando Aviation Authority, which runs MCO, said the flights make it easier for South American visitors to reach Central Florida and give local residents cheaper ways to visit Colombia. The launch comes as Frontier adds First Class and extra-legroom Premium seats across its fleet, with reservations open for travel from March 5, 2027, and plans Starlink Wi-Fi and in-seat power in the first eight rows of every aircraft starting in 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Frontier's Orlando to Colombia routes. Source: Frontier Airlines releases, Sept. 10 and Dec. 10, 2026",
+          "headers": ["Route", "First flight", "Frequency", "Launch fare from"],
+          "rows": [
+            ["Orlando (MCO) to Medellín (MDE)", "Dec. 10, 2026", "Daily", "$99"],
+            ["Orlando (MCO) to Bogotá (BOG)", "Dec. 14, 2026", "6x weekly, daily from Mar. 6, 2027", "$99"],
+            ["Orlando (MCO) to Cartagena (CTG)", "Dec. 19, 2026", "1x weekly", "$99"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "This is an exciting moment for Frontier and for travelers as we begin our first-ever South American service, offering affordable travel between Orlando and three amazing Colombian destinations.",
+          "attribution": "Josh Flyr",
+          "role": "Vice President, Network and Operations Design, Frontier Airlines"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Frontier Airlines: Frontier Airlines Begins First-Ever South American Service With Launch of Nonstop Route From Orlando to Medellín, Colombia (Dec. 10, 2026)",
+        "url": "https://news.flyfrontier.com/frontier-airlines-begins-first-ever-south-american-service-with-launch-of-nonstop-route-from-orlando-to-medellin-colombia-routes-to-bogota-and-cartagena-also-launching-this-month/"
+      },
+      {
+        "label": "Frontier Airlines: Frontier Announces Major International Expansion With First-Ever Service to Colombia (Sept. 10, 2026)",
+        "url": "https://news.flyfrontier.com/frontier-announces-major-international-expansion-with-first-ever-service-to-colombia/"
+      },
+      { "label": "Caribbean Journal: Frontier Airlines Just Launched Its First Flights to South America", "url": "https://www.caribjournal.com/2026/12/10/frontier-airlines-south-america/" },
+      {
+        "label": "AeroCorner: Frontier Picks Up Three of Spirit's Old Colombia Routes for Its First South America Flights",
+        "url": "https://aerocorner.com/news/frontier-airlines-colombia-orlando-first-south-america/"
+      }
+    ],
+    "imageCredit": {
+      "author": "elisfkc",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N220FR_parked_at_MCO_(25914545292).jpg"
+    }
+  },
+  {
+    "slug": "senate-passes-supersonic-bill-giving-faa-2-years-to-set-a-noise-standard",
+    "title": "Senate Passes Supersonic Bill Giving FAA 2 Years to Set a Noise Standard",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-11T15:00:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/news/senate-passes-supersonic-bill-giving-faa-2-years-to-set-a-noise-standard.jpg",
+    "imageAlt": "NASA's X-59 quiet supersonic research aircraft in flight over California during supersonic test flights in June 2026",
+    "excerpt": "The Senate passed S. 1759, the Supersonic Aviation Modernization Act, by unanimous consent on December 10. Its version gives the FAA two years to issue a noise-based certification standard for civil supersonic aircraft, and it is not the same text the House passed in March.",
+    "keyTakeaways": [
+      "The Senate passed S. 1759, the Supersonic Aviation Modernization Act, by unanimous consent on December 10, 2026, using the Commerce Committee's substitute text.",
+      "The Senate text orders the FAA to issue a final rule creating a noise-based certification standard for civil supersonic aircraft within 2 years, with takeoff and landing noise no higher than limits for today's subsonic jets.",
+      "The House-passed H.R. 3410 is different: it gives the FAA 1 year to revise rules such as 14 CFR 91.817 so aircraft can exceed Mach 1 without special authorization as long as no sonic boom reaches the ground, and sets an April 1, 2027 deadline for noise standards.",
+      "S. 1759 reached the House on December 11 and is held at the desk. It becomes law only if both chambers pass the same text and the President signs it."
+    ],
+    "body": [
+      "The Senate passed the Supersonic Aviation Modernization Act, S. 1759, by unanimous consent on December 10, 2026, according to the bill's official action record and the Congressional Record. Senator Bernie Moreno of Ohio asked for consent on the floor to adopt the Commerce Committee's substitute text and pass the bill, and no senator objected. There was no recorded vote.",
+      "The bill was introduced on May 14, 2025, by Senator Ted Budd of North Carolina with Senators Thom Tillis, Mike Lee and Tim Sheehy. Senators John Hickenlooper and Michael Bennet of Colorado later signed on as cosponsors. The Commerce Committee approved it by voice vote on July 22, 2026, and Chairman Ted Cruz filed the committee's written report on November 10.",
+      "The version the Senate passed is narrower than the original. As introduced, S. 1759 would have given the FAA one year to rewrite rules such as 14 CFR 91.817 so civil aircraft could fly faster than Mach 1 over the United States without special authorization, as long as no sonic boom reached the ground. The committee replaced that language. The passed text instead requires the FAA, within two years of enactment, to issue a final rule creating a noise-based certification standard for the operation of civil supersonic aircraft.",
+      "Under the Senate text, the FAA must consult NASA, set takeoff and landing noise limits that do not exceed the limits required of subsonic aircraft in service when the law is enacted, and set up a process to review and update the standard as noise technology and research on sonic booms advance. The committee report describes the purpose as letting civil supersonic aircraft operate in US airspace without a special flight authorization, which today's rule requires.",
+      "That rule is 14 CFR 91.817. It bars any civil aircraft from flying in the United States at a true Mach number above 1 except under an authorization issued under section 91.818. The committee report says the FAA has banned supersonic flights over land since 1973 because of concerns about sonic boom noise.",
+      "The House passed its own bill, H.R. 3410, by voice vote on March 24, 2026. Its text keeps the approach the Senate dropped: the FAA would have one year to revise rules such as 91.817 to allow flight above Mach 1 without special authorization as long as no sonic boom reaches the ground in the United States, and would have to issue noise standards under 14 CFR part 36 by April 1, 2027. The two chambers have now passed different texts. S. 1759 was received in the House on December 11 and is being held at the desk. To become law, the House would have to pass the Senate text, or the chambers would have to agree on a single version, before it goes to the President.",
+      "The FAA is already moving on its own. Following Executive Order 14304, signed on June 6, 2025, the agency published a proposed rule on July 2, 2026 to repeal the overland ban and set an interim standard. The proposal would allow supersonic flight without an operation-specific authorization if, among other conditions, the sonic boom overpressure at the surface does not exceed 0.11 pounds per square foot. Comments closed on August 17, 2026. The Senate committee report says the FAA is expected to finalize noise certification standards by June 6, 2027.",
+      "The Congressional Budget Office estimated that implementing the Senate bill would require four full-time FAA employees a year at about $200,000 each, and would cost $4 million over 2026 to 2031, about $1 million for rulemaking and $3 million to implement, enforce and update the rules. The committee report says the bill would make no change to existing law, since it directs the FAA to write a rule rather than amending a statute.",
+      "Not everyone supports the FAA's threshold. AVweb reports that the Aviation-Impacted Communities Alliance argued in public comments in August that the 0.11 psf limit does not establish whether a boom reaching the surface creates noise, causes vibration or affects communities."
+    ],
+    "visuals": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "Senate and House versions of the Supersonic Aviation Modernization Act. Source: S. 1759 (engrossed in Senate) and H.R. 3410 (engrossed in House), govinfo.gov",
+          "headers": ["Provision", "Senate (S. 1759)", "House (H.R. 3410)"],
+          "rows": [
+            ["Passed", "Dec. 10, 2026, unanimous consent", "Mar. 24, 2026, voice vote"],
+            ["FAA deadline", "2 years after enactment", "1 year after enactment"],
+            [
+              "What the FAA must do",
+              "Final rule on a noise-based certification standard",
+              "Revise rules such as 14 CFR 91.817 to allow flight above Mach 1"
+            ],
+            ["Sonic boom condition", "Not stated", "No sonic boom reaches the ground in the US"],
+            [
+              "Noise standard",
+              "Takeoff and landing noise no higher than subsonic limits",
+              "Part 36 rule by Apr. 1, 2027, no higher than subsonic limits"
+            ],
+            ["Consult NASA", "Yes", "Not stated"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "GPO (govinfo): S. 1759, Engrossed in Senate", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/html/BILLS-119s1759es.htm" },
+      { "label": "GPO (govinfo): S. 1759, Reported in Senate", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759rs/html/BILLS-119s1759rs.htm" },
+      { "label": "GPO (govinfo): S. 1759 bill status and actions", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1759.xml" },
+      { "label": "Congressional Record, Senate, Dec. 10, 2026, pages S6150-S6151", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-pt1-PgS6150-3.pdf" },
+      { "label": "Senate Commerce Committee: Senate Report 119-160 on S. 1759", "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt160/html/CRPT-119srpt160.htm" },
+      { "label": "GPO (govinfo): H.R. 3410, Engrossed in House", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3410eh/html/BILLS-119hr3410eh.htm" },
+      { "label": "eCFR: 14 CFR 91.817, Civil aircraft sonic boom", "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-I/section-91.817" },
+      {
+        "label": "Federal Register: FAA proposed rule, Enabling Supersonic Overland Flight (91 FR 40470)",
+        "url": "https://www.federalregister.gov/documents/2026/07/02/2026-13440/enabling-supersonic-overland-flight"
+      },
+      { "label": "AVweb: Senate Passes Supersonic Aviation Modernization Act", "url": "https://avweb.com/aviation-news/senate-supersonic-aviation-modernizati-act/" }
+    ],
+    "imageCredit": {
+      "author": "NASA/Jim Ross",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_X-59_Continues_Supersonic_Flight_Testing_(nasas-x-59-continues-supersonic-flight-testing-2).jpg"
+    }
+  },
+  {
+    "slug": "2-alaska-air-executives-promoted-as-chief-lawyer-kyle-levine-retires-feb-1",
+    "title": "2 Alaska Air Executives Promoted as Chief Lawyer Kyle Levine Retires Feb. 1",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-10T18:45:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/2-alaska-air-executives-promoted-as-chief-lawyer-kyle-levine-retires-feb-1.jpg",
+    "imageAlt": "Several Alaska Airlines jets parked at the North Satellite Terminal of Seattle-Tacoma International Airport, Alaska's home hub, with the control tower in the background.",
+    "excerpt": "Alaska Air Group said on December 10 that chief legal officer Kyle Levine will retire on February 1, 2027, with Cameron Cloar-Zavaleta succeeding him, and that Brooke Vatheuer will lead revenue management and commercial strategy from January 1.",
+    "keyTakeaways": [
+      "Kyle Levine, Alaska Air Group's executive vice president government and public affairs, chief legal officer and corporate secretary, will retire effective February 1, 2027, according to an 8-K filed December 10, 2026.",
+      "The board elected Cameron Cloar-Zavaleta, now Alaska Airlines' vice president legal, as senior vice president, chief legal officer and corporate secretary of Alaska Air Group and Alaska Airlines, effective on Levine's retirement.",
+      "Brooke Vatheuer, now senior vice president of safety and audit programs, becomes senior vice president of revenue management and commercial strategy on January 1, 2027.",
+      "The filing discloses no compensation terms for either appointment."
+    ],
+    "body": [
+      "Alaska Air Group's top lawyer is retiring. In a Form 8-K filed with the SEC on December 10, 2026, the company said Kyle Levine confirmed on December 8 his plan to retire as executive vice president government and public affairs, chief legal officer and corporate secretary, effective February 1, 2027. On the same date he will step down as Alaska Airlines' chief ethics and compliance officer.",
+      "The board elected Cameron Cloar-Zavaleta, currently Alaska Airlines' vice president legal, to succeed him as senior vice president, chief legal officer and corporate secretary for both Alaska Air Group and Alaska Airlines, effective on Levine's retirement. The filing says Cloar-Zavaleta will sit on the company's management executive committee. The successor's title is senior vice president rather than Levine's executive vice president, and the company's release describes his remit as the legal, compliance and corporate governance functions; it does not say who will take over government and public affairs.",
+      "In a press release furnished with the filing, Alaska also named Brooke Vatheuer senior vice president of revenue management and commercial strategy, effective January 1, 2027. The company said the move puts the two functions under one leader to improve alignment and support commercial growth as it carries out its Alaska Accelerate strategy. Vatheuer joined Alaska in 2007 as an internal auditor and has most recently served as senior vice president of safety and audit programs, where the company says she led the rollout of an enterprise-wide safety reporting system.",
+      "Levine joined the company in 2006 and has been its chief lawyer for more than a decade; the release puts it at 11 years as chief lawyer and head of corporate affairs. Alaska credits him with leading the legal work on its acquisitions of Virgin America in 2017 and Hawaiian Airlines in 2024, and the regulatory work that let Alaska join the oneworld alliance. He has also led public affairs and government affairs since 2025.",
+      "Cloar-Zavaleta began his career as a pilot at Mesa Airlines, where he was an elected representative of the Air Line Pilots Association, and later practiced law at Nixon Peabody and American Airlines. He joined Alaska in 2018. The company says he led the Hawaiian acquisition through regulatory review and clearance and has since served as Hawaiian's general counsel and corporate secretary during the integration.",
+      "The 8-K covers the changes under Item 5.02, the item for officer departures and appointments, but discloses no new pay, equity or severance terms for any of the three executives."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Alaska Air Group leadership changes. Source: Alaska Air Group Form 8-K and Exhibit 99.1, Dec. 10, 2026",
+          "headers": ["Executive", "Current role", "New role", "Effective"],
+          "rows": [
+            [
+              "Kyle Levine",
+              "EVP government and public affairs, chief legal officer and corporate secretary",
+              "Retiring",
+              "Feb. 1, 2027"
+            ],
+            ["Cameron Cloar-Zavaleta", "VP legal, Alaska Airlines", "SVP, chief legal officer and corporate secretary", "Feb. 1, 2027"],
+            ["Brooke Vatheuer", "SVP safety and audit programs", "SVP revenue management and commercial strategy", "Jan. 1, 2027"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Cameron and Brooke are proven leaders who know our business, our people and what it takes to deliver for our guests and employees as we grow as a global airline.",
+          "attribution": "Ben Minicucci",
+          "role": "Chief Executive Officer, Alaska Air Group"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Alaska Air Group: Form 8-K (Item 5.02), filed Dec. 10, 2026", "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/alk-20261210.htm" },
+      {
+        "label": "Alaska Airlines: Alaska Airlines appoints tenured executives to senior leadership roles (Exhibit 99.1, Dec. 10, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/ex99112102026pressrelease.htm"
+      }
+    ],
+    "imageCredit": {
+      "author": "SounderBruce",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_planes_at_Sea-Tac_North_Satellite_Terminal.jpg"
+    }
+  },
+  {
+    "slug": "70000-square-foot-southwest-lounge-planned-for-denvers-concourse-c-in-2029",
+    "title": "70,000-Square-Foot Southwest Lounge Planned for Denver's Concourse C in 2029",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-09T14:15:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/70000-square-foot-southwest-lounge-planned-for-denvers-concourse-c-in-2029.jpg",
+    "imageAlt": "Travelers and moving walkways in the central section of Concourse C at Denver International Airport near gate C46, photographed in August 2014. Southwest plans its Denver lounge for this concourse's central mezzanine.",
+    "excerpt": "Southwest Airlines said on December 9 it will open a Southwest Icon Lounge of nearly 70,000 square feet on Denver International Airport's Concourse C mezzanine in 2029, which it says will be the largest airline lounge in the Americas.",
+    "keyTakeaways": [
+      "Southwest plans a Southwest Icon Lounge of nearly 70,000 square feet in the Concourse C central mezzanine at Denver International Airport, expected to open in 2029.",
+      "Southwest says the space will be the largest airline lounge in the Americas; that is the company's own claim.",
+      "Denver is the fifth announced location, after Austin and Nashville (late 2027) and Baltimore and Honolulu (2028), in a planned network of at least 11 lounges built with Chase.",
+      "Access will come through a new premium Southwest Rapid Rewards credit card issued by Chase; Southwest says details will be announced in 2027."
+    ],
+    "body": [
+      "Southwest Airlines will put its largest planned lounge in Denver. The carrier announced on December 9, 2026 that a Southwest Icon Lounge is coming to the Concourse C central mezzanine at Denver International Airport, expected to open in 2029. Southwest says the lounge will span nearly 70,000 square feet, which the company says will make it the largest airline lounge in the Americas.",
+      "The lounge is being developed with Chase and is the fifth announced location in the Icon Lounge network. Southwest expects Austin and Nashville to open in late 2027, Baltimore and Honolulu in 2028, and Denver in 2029. The company says these are part of a planned network of at least 11 lounges, with more locations to be named.",
+      "Who gets in matters for anyone weighing a Southwest credit card. Southwest says access to the Icon Lounge network will come through a new premium Southwest Rapid Rewards credit card issued by Chase, with more details to be announced in 2027. The release does not give the card's annual fee, guest rules, or whether day passes or elite status will grant entry. AirlineGeeks notes that Southwest does not currently operate lounges the way its major US competitors do.",
+      "Southwest says the Icon Lounges will pair its service style with the amenities and design of the Chase Sapphire Reserve Lounge Network, under a shared \"Golden Hour\" design with local touches in each city. In Denver the company is pointing to the Rocky Mountain view from the Concourse C mezzanine, and says more about the space will be shared closer to opening.",
+      "Denver is a logical site for the biggest one. Southwest says the city is home to its largest airport operation and is the fastest-growing airport in its history, and the lounge comes as the airline marks 20 years of service there. Denver Mayor Mike Johnston called it \"a world-class addition for travelers\" in the release."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Announced Southwest Icon Lounge locations. Source: Southwest Airlines release, Dec. 9, 2026",
+          "headers": ["Airport", "Code", "Expected opening"],
+          "rows": [
+            ["Austin", "AUS", "Late 2027"],
+            ["Nashville", "BNA", "Late 2027"],
+            ["Baltimore", "BWI", "2028"],
+            ["Honolulu", "HNL", "2028"],
+            ["Denver", "DEN", "2029"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The Southwest Icon Lounge in Denver will take that idea even further, with an expansive space where Customers can relax, recharge, and enjoy a refined experience during their travels.",
+          "attribution": "Nandika Suri",
+          "role": "Vice President Rapid Rewards, Southwest Airlines"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Southwest Airlines: Southwest Icon Lounge is Denver-bound, planned as the largest airline lounge in the Americas (Dec. 9, 2026)",
+        "url": "https://www.prnewswire.com/news-releases/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-the-americas-302962119.html"
+      },
+      {
+        "label": "Southwest Airlines Investor Relations: press release (Dec. 9, 2026)",
+        "url": "https://investors.southwest.com/news-events/press-releases/detail/1953/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-the-americas"
+      },
+      { "label": "AirlineGeeks: Southwest to Open Largest Airport Lounge in the Americas", "url": "https://airlinegeeks.com/2026/12/09/southwest-to-open-largest-airport-lounge-in-the-americas/" }
+    ],
+    "imageCredit": {
+      "author": "Sunnya343",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concourse_C_at_DIA,_08-2014.JPG"
+    }
   }
 ]
