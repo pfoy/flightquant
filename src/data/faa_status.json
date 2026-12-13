@@ -1,20 +1,56 @@
 {
-  "fetchedAt": "2026-12-13T12:25:46Z",
-  "faaUpdateTime": "Sun Dec 13 12:24:55 2026 GMT",
+  "fetchedAt": "2026-12-13T19:57:08Z",
+  "faaUpdateTime": "Sun Dec 13 19:56:19 2026 GMT",
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
-  "delayProgramCount": 0,
-  "closureCount": 1,
+  "activeCount": 12,
+  "delayProgramCount": 5,
+  "closureCount": 0,
   "restrictionCount": 7,
   "events": [
     {
+      "airport": "TEB",
+      "type": "Ground Stop",
+      "reason": "airport volume",
+      "minDelay": "Ground Stop",
+      "maxDelay": "3:45 pm EST",
+      "trend": "Active",
+      "kind": "delay"
+    },
+    {
       "airport": "SAN",
-      "type": "Airport Closure",
-      "reason": "!SAN 12/054 SAN AD AP CLSD 2612130847-2612131400",
-      "minDelay": "Closed",
-      "maxDelay": "Reopen Dec 13 at 14:00 UTC.",
-      "trend": "Closed",
-      "kind": "closure"
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 39 minutes",
+      "maxDelay": "Max 1 hour and 26 minutes",
+      "trend": "Active",
+      "kind": "delay"
+    },
+    {
+      "airport": "IAH",
+      "type": "Departure Delay",
+      "reason": "WX:Thunderstorms",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "LAS",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "TEB",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "46 minutes",
+      "maxDelay": "1 hour",
+      "trend": "Increasing",
+      "kind": "delay"
     },
     {
       "airport": "FLL",
