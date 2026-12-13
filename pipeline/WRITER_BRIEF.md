@@ -18,11 +18,17 @@ Read/write news.json with `pipeline/newsjson.py` (`load()` / `save()`) so the fi
 The homepage (`src/components/FlightDesks.astro`) and `/news/` render one section per desk. A new desk needs
 an owner decision, then edits to `DESKS` in `src/lib/content.ts` and FlightDesks.astro.
 
+## Headline rule
+Write the headline as a plain sentence: who did what, and what it means for travelers or the airline, with the
+key number inside it. Lead with the actor ("FedEx Orders 16...", "Senate Passes..."), not a bare number.
+Banned: a number forced to the front ("2 Alaska Air Executives..."), and the "Stat: Generic Tag" colon formula
+("50 Minutes Saved: United Brings..."). One colon is fine only in a true quote or name. No outlet names.
+
 ## Schema
 ```json
 {
-  "slug": "lowercase-hyphenated, number-first where possible",
-  "title": "55-80 chars, number first, no outlet name",
+  "slug": "lowercase-hyphenated, from the headline",
+  "title": "55-80 chars, who did what, with the key number; see Headline rule",
   "category": "one desk name",
   "publishedAt": "ISO UTC, when the news broke",
   "readTime": "4 min read",

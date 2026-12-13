@@ -137,6 +137,11 @@ def check(a: dict, slugs: list[str]) -> list[str]:
         errs.append(f"category {a['category']!r} is not a desk: {sorted(DESKS)}")
     if not 45 <= len(a['title']) <= 100:
         errs.append(f"title length {len(a['title'])} (aim 55-80)")
+    lead = re.match(r'^\$?\d[\d,.]*[BMK%]?\b', a['title'])
+    if lead and lead.group(0) not in {'737', '747', '757', '767', '777', '787'}:
+        errs.append('headline starts with a bare number (WRITER_BRIEF headline rule: lead with who did what)')
+    if re.search(r':\s', a['title']):
+        errs.append('headline uses the "Stat: Tag" colon formula (WRITER_BRIEF headline rule)')
     if not 2 <= len(a['keyTakeaways']) <= 5:
         errs.append(f"{len(a['keyTakeaways'])} takeaways (want 3-4)")
     try:
