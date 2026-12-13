@@ -1,6 +1,6 @@
 ---
-// Homepage desks below the lead block. One section per real `category` in news.json (Airline
-// Finance + Travel Economics share the dark "money" band). Each desk asks for a layout; the
+// Homepage desks below the lead block. One section per fixed desk (`category` in news.json, see
+// DESKS in src/lib/content.ts). Each desk asks for a layout; the
 // resolver falls back when there are too few stories (feature layouts need >= 4, the rail needs
 // >= 3) and never repeats the previous desk's layout. Desks render only with >= 2 stories;
 // leftovers go to the "More headlines" index.
@@ -22,15 +22,14 @@ interface Desk {
   fallback: Layout;
 }
 
+// One section per fixed desk (src/lib/content.ts DESKS); categories are exactly the desk names.
 const DESKS: Desk[] = [
-  { code: 'OPS', title: 'Airport Operations', cats: ['Airport Operations'], link: { href: '/airports/', label: 'Live hub board' }, prefer: 'hrows', fallback: 'hrows' },
+  { code: 'OPS', title: 'Airports & Operations', cats: ['Airports & Operations'], link: { href: '/airports/', label: 'Live hub board' }, prefer: 'hrows', fallback: 'hrows' },
   { code: 'FLT', title: 'Fleet & Orders', cats: ['Fleet & Orders'], link: { href: '/airlines/', label: 'Airline 10-K profiles' }, prefer: 'feature', fallback: 'grid' },
   { code: 'TSA', title: 'TSA & Demand', cats: ['TSA & Demand'], link: { href: '/tsa/', label: 'Daily TSA checkpoint data' }, prefer: 'rail', fallback: 'overlay' },
-  { code: 'FIN', title: 'Airline Finance & Travel Economics', cats: ['Airline Finance', 'Travel Economics'], link: { href: '/airlines/', label: 'SEC 10-K travel giants' }, prefer: 'band', fallback: 'band' },
-  { code: 'PAX', title: 'Passenger Rights', cats: ['Passenger Rights'], link: { href: '/calculators/flight-delay-compensation/', label: 'Delay compensation calculator' }, prefer: 'feature-rev', fallback: 'pair' },
+  { code: 'FIN', title: 'Airline Finance', cats: ['Airline Finance'], link: { href: '/airlines/', label: 'SEC 10-K travel giants' }, prefer: 'band', fallback: 'band' },
+  { code: 'PAX', title: 'Passenger Rights & Loyalty', cats: ['Passenger Rights & Loyalty'], link: { href: '/calculators/flight-delay-compensation/', label: 'Delay compensation calculator' }, prefer: 'feature-rev', fallback: 'pair' },
   { code: 'NET', title: 'Airlines & Routes', cats: ['Airlines & Routes'], link: { href: '/calculators/flight-time-distance/', label: 'Flight time & distance tool' }, prefer: 'grid', fallback: 'grid' },
-  { code: 'WX', title: 'Flight Operations', cats: ['Flight Operations'], link: { href: '/airports/', label: 'Hub METARs' }, prefer: 'hrows', fallback: 'grid' },
-  { code: 'LOY', title: 'Loyalty & Cruise', cats: ['Loyalty & Cruise'], link: { href: '/calculators/points-cpm/', label: 'Points value calculator' }, prefer: 'overlay', fallback: 'grid' },
 ];
 
 const MIN: Record<Layout, number> = { feature: 4, 'feature-rev': 4, rail: 3, hrows: 2, grid: 2, overlay: 2, pair: 2, band: 2 };

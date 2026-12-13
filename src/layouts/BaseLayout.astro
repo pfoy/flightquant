@@ -1,10 +1,10 @@
 ---
 import '../styles/global.css';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
-import faaData from '../data/faa_status.json';
 import metarData from '../data/metars.json';
 import tsaData from '../data/tsa_volumes.json';
 import companiesData from '../data/companies.json';
+import { FAA_SUMMARY } from '../lib/airports';
 
 interface Props {
   title: string;
@@ -19,7 +19,7 @@ const {
   title,
   description = SITE_DESCRIPTION,
   canonicalPath = Astro.url.pathname,
-  ogImage = '/images/commercial-jet.jpg',
+  ogImage = '/images/og-default.jpg',
   ogType = 'website',
   jsonLd,
 } = Astro.props;
@@ -80,7 +80,7 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
       <div class="container board-inner">
         <a href="/airports/" class="board-item">
           <span class="board-tag">FAA NAS</span>
-          <span class="board-val">{faaData.activeCount} Active Advisories</span>
+          <span class="board-val">{FAA_SUMMARY.disruptions === 0 ? 'No delays or ground stops' : `${FAA_SUMMARY.disruptions} delay${FAA_SUMMARY.disruptions === 1 ? '' : 's'}/closure${FAA_SUMMARY.disruptions === 1 ? '' : 's'}`}{FAA_SUMMARY.notices ? ` (+${FAA_SUMMARY.notices} GA/curfew notices)` : ''}</span>
         </a>
         <a href="/airports/" class="board-item">
           <span class="board-tag">AWC METAR</span>

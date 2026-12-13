@@ -58,7 +58,19 @@ export interface LiveFaaEvent {
   minDelay: string;
   maxDelay: string;
   trend: string;
+  /** Set by scripts/fetch_data.py: delay | closure | restriction | scheduled */
+  kind?: string;
 }
+
+/** Ground stops, ground delay programs, arrival/departure delays, and full unscheduled closures. */
+export function isDisruption(e: LiveFaaEvent): boolean {
+  return e.kind ? e.kind === 'delay' || e.kind === 'closure' : !e.type.includes('Closure');
+}
+
+export const FAA_SUMMARY = {
+  disruptions: (faaData.events as LiveFaaEvent[]).filter(isDisruption).length,
+  notices: (faaData.events as LiveFaaEvent[]).filter((e) => !isDisruption(e)).length,
+};
 
 export const AIRPORT_PROFILES: AirportProfile[] = [
   {

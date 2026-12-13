@@ -3,8 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import FlightDesks from '../components/FlightDesks.astro';
 import { SITE_NAME, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, formatShortDate } from '../lib/content';
-import { getAllAirports } from '../lib/airports';
-import faaData from '../data/faa_status.json';
+import { getAllAirports, FAA_SUMMARY } from '../lib/airports';
 import metarData from '../data/metars.json';
 import tsaData from '../data/tsa_volumes.json';
 import companiesData from '../data/companies.json';
@@ -53,8 +52,8 @@ const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(
         <span class="fq-val">{fmtM(tsaData.ytdPeak?.passengers)}</span>
       </a>
       <a href="/airports/" class="fq-cell fq-cell-key">
-        <span class="fq-lbl">FAA NAS advisories</span>
-        <span class="fq-val fq-amber">{faaData.activeCount}</span>
+        <span class="fq-lbl">FAA delays, stops &amp; closures</span>
+        <span class:list={['fq-val', FAA_SUMMARY.disruptions > 0 && 'fq-amber']}>{FAA_SUMMARY.disruptions}</span>
       </a>
       <a href="/airports/" class="fq-cell fq-cell-key">
         <span class="fq-lbl">Hubs VFR</span>

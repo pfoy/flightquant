@@ -1,0 +1,16 @@
+---
+import type { ImageCredit } from '../lib/content';
+interface Props { credit?: ImageCredit }
+const { credit } = Astro.props;
+const commons = credit?.sourceUrl.includes('wikimedia.org');
+---
+{credit && (
+  <p class="photo-credit">
+    Photo: <a href={credit.sourceUrl} target="_blank" rel="noopener noreferrer">{credit.author}{commons ? ' / Wikimedia Commons' : ''}</a>,
+    {credit.licenseUrl ? <a href={credit.licenseUrl} target="_blank" rel="noopener noreferrer license">{credit.license}</a> : credit.license}
+  </p>
+)}
+<style>
+  .photo-credit { margin: -14px 0 18px; font-size: 12px; color: var(--ink-muted); text-align: right; }
+  .photo-credit a { color: var(--ink-muted); text-decoration: underline; }
+</style>

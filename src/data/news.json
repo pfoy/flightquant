@@ -31,7 +31,7 @@
   {
     "slug": "wa-governor-urges-11-us-airlines-to-halt-jetway-ice-raids-after-sea-clash",
     "title": "WA Governor Urges 11 US Airlines to Halt Jetway ICE Raids After SEA Clash",
-    "category": "Airport Operations",
+    "category": "Airports & Operations",
     "publishedAt": "2026-12-12T12:12:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
@@ -63,8 +63,8 @@
     "publishedAt": "2026-12-12T12:10:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Fleet Desk",
-    "image": "/images/air-india-a350-1000.jpg",
-    "imageAlt": "Long-body widebody twin-engine jetliner touching down on a sunlit international airport runway with subtle tire smoke",
+    "image": "/images/news/air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse.jpg",
+    "imageAlt": "Air India Airbus A350-900 VT-JRB, the smaller sibling of the new A350-1000, taking off at London Heathrow",
     "excerpt": "Registered VT-JRP, Air India's first Airbus A350-1000 arrived in New Delhi on December 9 after an 8.5-hour Toulouse ferry flight, becoming India's first operator of the largest A350 variant.",
     "keyTakeaways": [
       "Air India took delivery of its first Airbus A350-1000 (registration VT-JRP) at New Delhi (DEL) on December 9, 2026 after an 8.5-hour nonstop ferry from Toulouse (TLS).",
@@ -81,7 +81,13 @@
     "sources": [
       { "label": "Air India Official Press Room", "url": "https://www.airindia.com/in/en/newsroom.html" },
       { "label": "Airbus A350-1000 Commercial Aircraft Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "S5A-0043",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(GBR-London)_Air_India_Airbus_A350-941_VT-JRB_@_EGLL_2025-06-18.jpg"
+    }
   },
   {
     "slug": "jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield",
@@ -150,8 +156,8 @@
     "publishedAt": "2026-12-12T12:00:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Fleet Desk",
-    "image": "/images/american-widebody-tarmac.jpg",
-    "imageAlt": "Two widebody long-haul commercial jetliners parked wing to wing on an international airport tarmac in crisp morning light",
+    "image": "/images/news/american-airlines-weighs-65-jet-widebody-split-with-first-airbus-a350s.jpg",
+    "imageAlt": "American Airlines Boeing 787-9 Dreamliner N820AL taking off past the Los Angeles International Airport control tower",
     "excerpt": "American Airlines is evaluating a split order of up to 65 widebody jets between the Boeing 787 and Airbus A350 starting around 2030, potentially ending Boeing's long-haul exclusivity at the carrier.",
     "keyTakeaways": [
       "American Airlines is running a widebody RFP for up to 65 long-haul aircraft delivering from roughly 2030 to replace aging Boeing 777-200ER jets.",
@@ -171,7 +177,13 @@
       { "label": "SEC EDGAR Form 10-K Filings: American Airlines Group (CIK 0000006201)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000006201" },
       { "label": "American Airlines Newsroom", "url": "https://news.aa.com/" },
       { "label": "Airbus A350 Family Commercial Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "BriYYZ from Toronto, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_787-9_N820AL_(41340276671).jpg"
+    }
   },
   {
     "slug": "american-airlines-plans-130000-flights-for-124m-holiday-flyers-dec-17",
@@ -205,7 +217,7 @@
   {
     "slug": "carnival-suspends-platinum-perks-on-full-ships-after-rewards-overhaul",
     "title": "Carnival Suspends Platinum Perks on Full Ships After Rewards Overhaul",
-    "category": "Loyalty & Cruise",
+    "category": "Passenger Rights & Loyalty",
     "publishedAt": "2026-12-12T11:56:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Consumer Desk",
@@ -240,8 +252,8 @@
     "publishedAt": "2026-12-12T11:55:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Fleet Desk",
-    "image": "/images/airbus-boeing-factory.jpg",
-    "imageAlt": "Newly assembled commercial airliners lined up on a sunny factory flightline ramp awaiting airline delivery",
+    "image": "/images/news/airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86.jpg",
+    "imageAlt": "Airbus A321 fuselages and wings on a final assembly line inside an Airbus hangar",
     "excerpt": "Airbus logged 88 November handovers to reach 709 year-to-date while Boeing delivered 45 jets (569 YTD) and topped monthly gross orders with 86 commitments.",
     "keyTakeaways": [
       "Airbus delivered 88 commercial aircraft in November 2026, bringing its 11-month cumulative total to 709 jets across 96 customers.",
@@ -258,12 +270,18 @@
     "sources": [
       { "label": "Airbus Commercial Orders and Deliveries", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/market/orders-and-deliveries" },
       { "label": "Boeing Commercial Orders and Deliveries", "url": "https://www.boeing.com/commercial#orders-deliveries" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "DearEdward from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A321_final_assembly_(9351765668).jpg"
+    }
   },
   {
     "slug": "us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr",
     "title": "US Hubs Clear of Ground Stops Dec 12 as JFK Gusts 21kt and SEA Drops MVFR",
-    "category": "Airport Operations",
+    "category": "Airports & Operations",
     "publishedAt": "2026-12-12T11:50:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
@@ -290,7 +308,7 @@
   {
     "slug": "eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds",
     "title": "EU Publishes Regulation 2026/2704 Mandating 14-Day OTA Fee Refunds",
-    "category": "Passenger Rights",
+    "category": "Passenger Rights & Loyalty",
     "publishedAt": "2026-12-12T11:45:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Consumer Desk",
@@ -346,12 +364,12 @@
   {
     "slug": "faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt",
     "title": "FAA Logs Increasing Departure Delays at LaGuardia and San Diego as Hub Winds Gust to 27 Knots",
-    "category": "Airport Operations",
+    "category": "Airports & Operations",
     "publishedAt": "2026-12-11T22:35:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
-    "image": "/images/airport-tower.jpg",
-    "imageAlt": "Airport air traffic control tower overlooking commercial runways",
+    "image": "/images/news/faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt.jpg",
+    "imageAlt": "The FAA air traffic control tower and Terminal B at New York LaGuardia Airport (LGA)",
     "excerpt": "Live FAA NAS advisories show 16 to 30 minute increasing departure delays at LGA and SAN alongside 20 to 27 knot crosswind gusts across New York and Dallas hubs.",
     "keyTakeaways": [
       "FAA NAS status lists 10 active airport advisories as of 22:32 UTC on December 11, led by increasing 16 to 30 minute departure delays at LaGuardia (LGA) and San Diego (SAN).",
@@ -368,6 +386,18 @@
     "sources": [
       { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
       { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
+    ],
+    "imageCredit": {
+      "author": "Tdorante10",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Central_Pkwy_td_(2022-01-14)_043_-_LaGuardia_Airport_Terminal_B_Tower.jpg"
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Of the 10 FAA advisories counted here, only 2 were delay programs (the LaGuardia and San Diego departure delays). The other 8 were NOTAM closures that do not touch airline schedules: prior-permission rules for non-scheduled general aviation (FLL, EWR, LAX, LAS, SAN), the SNA curfew, and two military VTOL notices at HNL. FlightQuant now counts these separately."
+      }
     ]
   },
   {
@@ -377,8 +407,8 @@
     "publishedAt": "2026-12-11T21:10:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Demand Desk",
-    "image": "/images/airport-terminal.jpg",
-    "imageAlt": "Passengers waiting at airport departure gates with overhead flight displays",
+    "image": "/images/news/tsa-screens-248-million-travelers-ahead-of-peak-december-holiday-rush.jpg",
+    "imageAlt": "TSA security checkpoint queue lanes at Long Island MacArthur Airport (ISP), New York",
     "excerpt": "Official TSA checkpoint logs record 2,482,798 screened flyers on December 10, keeping the rolling 7-day average at 2,198,847 following November's 3.04M peak day.",
     "keyTakeaways": [
       "TSA screened 2,482,798 passengers across US airport checkpoints on Thursday, December 10, 2026.",
@@ -393,8 +423,43 @@
       "Track daily screening logs on FlightQuant's live TSA Throughput Monitor and model how load factors shift route profitability in our Airline RASM/CASM Calculator."
     ],
     "sources": [
-      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" }
-    ]
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "TSA Checkpoint Travel Numbers 2025 (archive)", "url": "https://www.tsa.gov/travel/passenger-volumes/2025" }
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "TSA checkpoint screenings, Nov 27 to Dec 10, 2026 vs. same weekday 2025 (millions)",
+          "categories": ["Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10"],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.37, 2.74, 3.04, 2.73, 2.21, 2.06, 2.34, 2.35, 1.89, 2.39, 2.27, 1.91, 2.08, 2.48]
+            },
+            {
+              "name": "2025 (same weekday)",
+              "data": [2.39, 2.7, 3.13, 2.89, 2.23, 2.13, 2.44, 2.46, 1.99, 2.6, 2.47, 1.98, 2.16, 2.58]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA checkpoint travel numbers (tsa.gov/travel/passenger-volumes and the 2025 archive). 2025 values are the same weekday 364 days earlier."
+        }
+      }
+    ],
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "TSA's 2025 archive, which this story did not use, shows December 10 screenings ran 3.9% below the same weekday last year (2,584,914 on Thursday, December 11, 2025), and the 7-day average of 2,198,847 was 5.2% below 2025's 2,319,407. Year to date, 2026 checkpoint volume is 0.9% below 2025."
+      }
+    ],
+    "imageCredit": {
+      "author": "AITFFan1",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Long_Island_MacArthur_Airport_Terminal,_February_20,_2023_13.jpg"
+    }
   },
   {
     "slug": "us-airlines-top-228-billion-in-sec-10k-revenue-as-delta-and-united-capture-profit-share",
@@ -403,8 +468,8 @@
     "publishedAt": "2026-12-11T19:45:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Finance Desk",
-    "image": "/images/commercial-jet.jpg",
-    "imageAlt": "Widebody Boeing 787 Dreamliner accelerating down an international airport runway",
+    "image": "/images/news/us-airlines-top-228-billion-in-sec-10k-revenue-as-delta-and-united-capture-profit-share.jpg",
+    "imageAlt": "Delta Air Lines jets parked at gates, their red and blue tails lined up on the ramp",
     "excerpt": "Audited SEC Form 10-K filings across six major US carriers show stark profitability divergence: Delta ($5.00B) and United ($3.35B) dominate while JetBlue posts a $600M net loss.",
     "keyTakeaways": [
       "Six major US airlines (DAL, UAL, AAL, LUV, ALK, JBLU) generated $228.4 billion in combined annual Form 10-K revenue.",
@@ -420,12 +485,35 @@
     ],
     "sources": [
       { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ],
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Various_Delta_Tails_(39883377315).jpg"
+    },
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "FY2025 Form 10-K results, six US airlines (SEC EDGAR XBRL)",
+          "headers": ["Airline", "Revenue", "Net income", "Net margin"],
+          "rows": [
+            ["Delta Air Lines (DAL)", "$63.36B", "$5.00B", "7.9%"],
+            ["United Airlines Holdings (UAL)", "$59.07B", "$3.35B", "5.7%"],
+            ["American Airlines Group (AAL)", "$54.63B", "$0.11B", "0.2%"],
+            ["Southwest Airlines (LUV)", "$28.06B", "$0.44B", "1.6%"],
+            ["Alaska Air Group (ALK)", "$14.24B", "$0.10B", "0.7%"],
+            ["JetBlue Airways (JBLU)", "$9.06B", "-$0.60B", "-6.6%"]
+          ]
+        }
+      }
     ]
   },
   {
     "slug": "royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard",
-    "title": "Royal Caribbean (23.8%) and Airbnb (20.5%) Lap Airlines on Profit Margins Across $350.4B Travel Sector",
-    "category": "Travel Economics",
+    "title": "Royal Caribbean and Airbnb Beat Airlines on Profit Margins Across $350.4B Travel Sector",
+    "category": "Airline Finance",
     "publishedAt": "2026-12-11T18:05:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Finance Desk",
@@ -445,12 +533,43 @@
     ],
     "sources": [
       { "label": "SEC EDGAR Form 10-K Filings (RCL, CCL, MAR, HLT, ABNB, BKNG)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Net profit margin, latest Form 10-K fiscal year",
+          "categories": [
+            "Royal Caribbean Group (RCL)",
+            "Airbnb (ABNB)",
+            "Hilton Worldwide (HLT)",
+            "Carnival Corporation (CCL)",
+            "Marriott International (MAR)",
+            "Booking Holdings (BKNG)",
+            "Delta Air Lines (DAL)",
+            "United Airlines Holdings (UAL)",
+            "Southwest Airlines (LUV)",
+            "Alaska Air Group (ALK)",
+            "American Airlines Group (AAL)",
+            "JetBlue Airways (JBLU)"
+          ],
+          "series": [
+            {
+              "name": "Net margin",
+              "data": [23.8, 20.5, 12.1, 10.4, 9.9, 9.5, 7.9, 5.7, 1.6, 0.7, 0.2, -6.6]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Source: SEC EDGAR XBRL company facts, latest annual 10-K (FY2025; Carnival fiscal year ended Nov 30, 2025). Net income divided by revenue, FlightQuant calculation."
+        }
+      }
     ]
   },
   {
     "slug": "winter-north-atlantic-jet-stream-turns-eastbound-flights-into-tailwind-express-lanes",
     "title": "Winter North Atlantic Jet Stream Physics: How 100-Knot Tailwinds Reshape Block Times and Fuel Burn",
-    "category": "Flight Operations",
+    "category": "Airports & Operations",
     "publishedAt": "2026-12-11T16:15:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
@@ -476,7 +595,7 @@
   {
     "slug": "eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions",
     "title": "EU261 vs. US DOT Refund Rules: Exact Thresholds Passengers Can Claim During Winter Delays",
-    "category": "Passenger Rights",
+    "category": "Passenger Rights & Loyalty",
     "publishedAt": "2026-12-11T13:30:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Consumer Desk",
@@ -484,7 +603,7 @@
     "imageAlt": "Commercial aircraft cockpit instrument panel and flight deck controls",
     "excerpt": "Knowing the legal boundary between carrier-controllable delays and weather exemptions determines whether a 4-hour disruption pays EUR 600 in cash or an automatic DOT ticket refund.",
     "keyTakeaways": [
-      "Under EC 261/2004 (and UK261), airline-controllable arrival delays of 3+ hours trigger statutory cash compensation of EUR 250, EUR 400, or EUR 600 based on route distance.",
+      "Under EC 261/2004, airline-controllable arrival delays of 3+ hours trigger statutory cash compensation of EUR 250, EUR 400, or EUR 600 based on route distance; UK261 pays the same tiers in pounds (GBP 220, GBP 350, or GBP 520).",
       "Under US Department of Transportation rules, significant delays (3+ hours domestic, 6+ hours international) guarantee an automatic cash refund if the passenger opts not to travel.",
       "Severe weather and FAA air traffic control restrictions generally exempt airlines from EU261 cash penalties, though EU duty-of-care meal and hotel rules still apply."
     ],
@@ -496,7 +615,31 @@
     ],
     "sources": [
       { "label": "US Department of Transportation Airline Cancellation & Delay Dashboard", "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard" },
-      { "label": "European Union Air Passenger Rights (EC 261/2004)", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+      { "label": "European Union Air Passenger Rights (EC 261/2004)", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" },
+      { "label": "UK Civil Aviation Authority: Delays (UK261 compensation)", "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/" },
+      { "label": "eCFR: 14 CFR Part 260, Refunds", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+    ],
+    "updates": [
+      { "date": "2026-12-13", "text": "An earlier version said UK261 pays EUR 250 to EUR 600. UK261 compensation is set in pounds: GBP 220, GBP 350 or GBP 520 (UK Civil Aviation Authority)." }
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "What a long delay is worth: EU261 vs UK261 vs US DOT",
+          "headers": ["Rule", "Delay trigger", "Cash owed", "Refund option"],
+          "rows": [
+            ["EU261 (EC 261/2004)", "3+ hours late on arrival", "EUR 250 / 400 / 600 by distance", "5+ hours delay"],
+            ["UK261", "3+ hours late on arrival", "GBP 220 / 350 / 520 by distance", "5+ hours delay"],
+            [
+              "US DOT (14 CFR Part 260)",
+              "3+ hours domestic, 6+ international",
+              "None by law",
+              "Automatic if you decline: 7 business days (card), 20 calendar days (other)"
+            ]
+          ]
+        }
+      }
     ]
   }
 ]

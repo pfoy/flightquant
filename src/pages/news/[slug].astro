@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import PhotoCredit from '../../components/PhotoCredit.astro';
+import StoryExhibit from '../../components/StoryExhibit.astro';
 import { SITE_NAME, SITE_URL } from '../../config';
-import { getAllNews, formatShortDate, type NewsArticle } from '../../lib/content';
+import { getAllNews, formatShortDate, deskId, type NewsArticle } from '../../lib/content';
 
 export function getStaticPaths() {
   return getAllNews().map((article) => ({
@@ -15,7 +17,12 @@ interface Props {
 }
 
 const { article } = Astro.props;
-const related = getAllNews().filter((a) => a.slug !== article.slug).slice(0, 3);
+const all = getAllNews();
+const sameDesk = all.filter((a) => a.slug !== article.slug && a.category === article.category);
+const related = [...sameDesk, ...all.filter((a) => a.slug !== article.slug && a.category !== article.category)].slice(0, 3);
+const visuals = article.visuals ?? [];
+const lastIdx = article.body.length - 1;
+const visualsAfter = (i: number) => visuals.filter((v) => Math.min(v.after, lastIdx) === i);
 
 const articleSchema = {
   '@context': 'https://schema.org',
@@ -23,7 +30,7 @@ const articleSchema = {
   headline: article.title,
   description: article.excerpt,
   datePublished: article.publishedAt,
-  dateModified: article.publishedAt,
+  dateModified: article.updates?.length ? article.updates[article.updates.length - 1].date : article.publishedAt,
   image: [`${SITE_URL}${article.image}`],
   author: { '@type': 'Organization', name: article.author },
   publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
@@ -39,7 +46,7 @@ const articleSchema = {
   jsonLd={articleSchema}
 >
   <article class="article-wrap">
-    <p class="eyebrow"><a href="/news/">News</a> / {article.category}</p>
+    <p class="eyebrow"><a href="/news/">News</a> / <a href={`/news/#${deskId(article.category)}`}>{article.category}</a></p>
     <h1>{article.title}</h1>
     <div class="news-meta" style="margin-bottom:14px;">
       <span>By {article.author}</span>
@@ -50,6 +57,11 @@ const articleSchema = {
     </div>
 
     <img class="article-hero" src={article.image} alt={article.imageAlt} width="1200" height="675" />
+    <PhotoCredit credit={article.imageCredit} />
+
+    {article.updates?.map((u) => (
+      <p class="story-update"><strong>Update ({formatShortDate(u.date).replace(/, \d{4}$/, '')}):</strong> {u.text}</p>
+    ))}
 
     <div class="takeaway-box">
       <div class="kpi-label" style="margin-bottom:8px;color:var(--amber);">Key Aviation Takeaways</div>
@@ -61,8 +73,13 @@ const articleSchema = {
     </div>
 
     <div class="prose">
-      {article.body.map((p) => (
-        <p>{p}</p>
+      {article.body.map((p, i) => (
+        <>
+          <p>{p}</p>
+          {visualsAfter(i).map((v) => (
+            <StoryExhibit figure={v.figure} embed={v.embed} quote={v.quote} chart={v.chart} table={v.table} />
+          ))}
+        </>
       ))}
     </div>
 
@@ -101,3 +118,7 @@ const articleSchema = {
     ))}
   </div>
 </BaseLayout>
+
+<style>
+  .story-update { margin: 0 0 18px; padding: 10px 14px; background: var(--amber-soft); border-left: 3px solid var(--amber); border-radius: 0 8px 8px 0; font-size: 14.5px; }
+</style>

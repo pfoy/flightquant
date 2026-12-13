@@ -2,7 +2,11 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import faaData from '../../data/faa_status.json';
 import metarData from '../../data/metars.json';
-import { getAllAirports } from '../../lib/airports';
+import { getAllAirports, isDisruption, FAA_SUMMARY, type LiveFaaEvent } from '../../lib/airports';
+
+const faaEvents = faaData.events as LiveFaaEvent[];
+const disruptions = faaEvents.filter(isDisruption);
+const notices = faaEvents.filter((e) => !isDisruption(e));
 
 const hubCodeSet = new Set(getAllAirports().map((a) => a.iata));
 
@@ -37,9 +41,9 @@ const datasetSchema = {
 
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
-      <div class="kpi-label">Active FAA Advisories</div>
-      <div class="kpi-value" style="color:var(--amber);">{faaData.activeCount}</div>
-      <div class="kpi-sub">Ground stops, delays &amp; closures</div>
+      <div class="kpi-label">FAA Delays &amp; Ground Stops</div>
+      <div class="kpi-value" style={FAA_SUMMARY.disruptions ? 'color:var(--amber);' : 'color:var(--green);'}>{FAA_SUMMARY.disruptions}</div>
+      <div class="kpi-sub">Plus {FAA_SUMMARY.notices} GA, military or curfew notice{FAA_SUMMARY.notices === 1 ? '' : 's'}</div>
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Hubs in VFR Conditions</div>
@@ -59,22 +63,23 @@ const datasetSchema = {
   </div>
 
   <div class="section-head">
-    <h2>Active FAA NAS Advisories &amp; Delays</h2>
+    <h2>FAA Ground Stops, Delay Programs &amp; Closures</h2>
   </div>
+  {disruptions.length > 0 ? (
   <div class="table-wrap" style="margin-bottom:28px;">
     <table>
       <thead>
         <tr>
           <th>Airport</th>
-          <th>Advisory Type</th>
-          <th>Primary Cause</th>
+          <th>Type</th>
+          <th>FAA Reason / NOTAM</th>
           <th>Delay / Status</th>
           <th>Max / Reopen</th>
           <th>Trend</th>
         </tr>
       </thead>
       <tbody>
-        {faaData.events.map((e) => (
+        {disruptions.map((e) => (
           <tr>
             <td>
               {hubCodeSet.has(e.airport) ? (
@@ -84,9 +89,7 @@ const datasetSchema = {
               )}
             </td>
             <td>
-              <span class:list={['badge', e.type.includes('Stop') || e.type.includes('Closure') ? 'badge-red' : 'badge-amber']}>
-                {e.type}
-              </span>
+              <span class:list={['badge', e.type.includes('Stop') || e.type.includes('Closure') ? 'badge-red' : 'badge-amber']}>{e.type}</span>
             </td>
             <td style="font-weight:600;">{e.reason}</td>
             <td class="mono">{e.minDelay}</td>
@@ -97,6 +100,57 @@ const datasetSchema = {
       </tbody>
     </table>
   </div>
+  ) : (
+  <div class="card" style="margin-bottom:28px;border-left:4px solid var(--green);">
+    <div style="font-weight:700;color:var(--green);margin-bottom:4px;">No FAA ground stops, ground delay programs or departure/arrival delays</div>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);">As of the FAA update at <span class="mono">{faaData.faaUpdateTime || faaData.fetchedAt}</span>. Airline-specific holds can still happen; check your carrier.</p>
+  </div>
+  )}
+
+  {notices.length > 0 && (
+  <>
+  <div class="section-head">
+    <h2>Airport Notices That Do Not Affect Airline Schedules</h2>
+  </div>
+  <p style="margin:-6px 0 12px;font-size:14px;color:var(--ink-secondary);">
+    FAA lists these NOTAM closures on the same status feed, but they apply only to non-scheduled transient general aviation (prior permission required), military VTOL aircraft, or a recurring overnight curfew. Scheduled airline flights operate normally.
+  </p>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Airport</th>
+          <th>Type</th>
+          <th>FAA Reason / NOTAM</th>
+          <th>Delay / Status</th>
+          <th>Max / Reopen</th>
+          <th>Trend</th>
+        </tr>
+      </thead>
+      <tbody>
+        {notices.map((e) => (
+          <tr>
+            <td>
+              {hubCodeSet.has(e.airport) ? (
+                <a href={`/airports/${e.airport.toLowerCase()}/`} class="iata-pill">{e.airport}</a>
+              ) : (
+                <span class="iata-pill">{e.airport}</span>
+              )}
+            </td>
+            <td>
+              <span class:list={['badge', 'badge-navy']}>{e.type}</span>
+            </td>
+            <td style="font-weight:600;">{e.reason}</td>
+            <td class="mono">{e.minDelay}</td>
+            <td class="mono" style="color:var(--ink-secondary);">{e.maxDelay || 'N/A'}</td>
+            <td><span class="badge badge-navy">{e.trend}</span></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  </>
+  )}
 
   <div class="section-head">
     <h2>15-Hub Live NOAA Aviation METARs</h2>

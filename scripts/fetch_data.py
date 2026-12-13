@@ -12,7 +12,7 @@ import re
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "src", "data")
@@ -35,6 +35,19 @@ def clean(s):
     if not s:
         return ""
     return s.replace("\u2014", " - ").replace("\u2013", "-").strip()
+
+
+def faa_kind(e):
+    """delay | closure | restriction | scheduled. Only 'delay' and 'closure' affect airline flights."""
+    t = e.get("type", "")
+    if "Closure" not in t:
+        return "delay"
+    r = e.get("reason", "").upper()
+    if re.search(r"\bCLSD TO\b", r) or re.search(r"\b(PPR|TRANSIENT|NON SKED|GA ACFT|VTOL)\b", r):
+        return "restriction"
+    if re.search(r"\bCLSD DLY\b|\bDLY \d{4}-\d{4}\b", r):
+        return "scheduled"
+    return "closure"
 
 
 def pull_faa_nas():
@@ -108,11 +121,21 @@ def pull_faa_nas():
                     "trend": "Closed",
                 })
 
+    for e in events:
+        e["kind"] = faa_kind(e)
+    kinds = [e["kind"] for e in events]
     out = {
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "faaUpdateTime": update_time,
         "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
         "activeCount": len(events),
+        # Real disruption: ground stops, ground delay programs, arrival/departure delays
+        "delayProgramCount": kinds.count("delay"),
+        # Full unscheduled airport closures (rare; count as disruption too)
+        "closureCount": kinds.count("closure"),
+        # NOTAM closures that do not touch airline schedules: closed TO a subset (transient GA, PPR,
+        # V-22/F-35 VTOL) or a daily recurring curfew window ("DLY")
+        "restrictionCount": kinds.count("restriction") + kinds.count("scheduled"),
         "events": events,
     }
     with open(os.path.join(DATA_DIR, "faa_status.json"), "w") as fp:
@@ -188,55 +211,91 @@ def pull_awc_metars():
     return out
 
 
-def pull_tsa_volumes():
-    print("Fetching TSA daily checkpoint passenger volumes...")
-    html = fetch_text("https://www.tsa.gov/travel/passenger-volumes", timeout=15)
-    # Extract rows from table: <tr><td>12/10/2026</td><td>2,456,789</td><td>2,312,456</td>...
-    rows = []
-    # Find header years
-    th_matches = re.findall(r"<th[^>]*>(.*?)</th>", html, re.S | re.I)
-    headers = [re.sub(r"<[^>]+>", "", h).strip() for h in th_matches]
-    year_cols = [h for h in headers if re.match(r"^20\d\d$", h)]
-    cur_year = year_cols[0] if year_cols else "2026"
-    prev_year = year_cols[1] if len(year_cols) > 1 else "2025"
-
-    tr_matches = re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I)
-    for tr in tr_matches:
+def _tsa_table(html):
+    """Rows of (date, count) from a tsa.gov passenger-volumes table (Date | Numbers)."""
+    out = {}
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
         tds = [re.sub(r"<[^>]+>", "", td).strip() for td in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S | re.I)]
         if len(tds) >= 2 and re.match(r"^\d{1,2}/\d{1,2}/\d{4}$", tds[0]):
-            try:
-                cur_val = int(tds[1].replace(",", "")) if tds[1].replace(",", "").isdigit() else None
-                prev_val = int(tds[2].replace(",", "")) if len(tds) >= 3 and tds[2].replace(",", "").isdigit() else None
-                if cur_val:
-                    yoy = round(((cur_val - prev_val) / prev_val) * 100, 2) if prev_val else None
-                    rows.append({
-                        "date": tds[0],
-                        "passengers": cur_val,
-                        "priorYear": prev_val,
-                        "yoyPct": yoy,
-                    })
-            except Exception:
-                continue
+            n = tds[1].replace(",", "")
+            if n.isdigit() and int(n) > 0:
+                m, d, y = (int(x) for x in tds[0].split("/"))
+                out[date(y, m, d)] = int(n)
+    return out
+
+
+def pull_tsa_volumes():
+    """TSA checkpoint counts. Since 2025 tsa.gov/travel/passenger-volumes shows only the current year
+    (Date | Numbers); earlier years live at /travel/passenger-volumes/<year>. We fetch both so every day
+    gets a prior-year comparison on the same weekday (364 days earlier, TSA's own convention)."""
+    print("Fetching TSA daily checkpoint passenger volumes (current + prior year)...")
+    cur = _tsa_table(fetch_text("https://www.tsa.gov/travel/passenger-volumes", timeout=20))
+    if not cur:
+        raise RuntimeError("TSA table not found")
+    cur_year = max(cur).year
+    prior = {}
+    try:
+        prior = _tsa_table(fetch_text(f"https://www.tsa.gov/travel/passenger-volumes/{cur_year - 1}", timeout=20))
+    except Exception as e:  # keep the current-year data if the archive page fails
+        print(f"  TSA {cur_year - 1} archive failed: {e}")
+
+    days = sorted(cur, reverse=True)
+    rows = []
+    for d in days:
+        pd = d - timedelta(days=364)
+        pv = prior.get(pd)
+        rows.append({
+            "date": f"{d.month}/{d.day}/{d.year}",
+            "passengers": cur[d],
+            "priorYear": pv,
+            "priorYearDate": f"{pd.month}/{pd.day}/{pd.year}" if pv else None,
+            "yoyPct": round((cur[d] - pv) / pv * 100, 2) if pv else None,
+        })
 
     recent = rows[:21]
     latest = recent[0] if recent else None
-    avg_7d = round(sum(r["passengers"] for r in recent[:7]) / len(recent[:7])) if recent[:7] else 0
+    last7 = recent[:7]
+    avg_7d = round(sum(r["passengers"] for r in last7) / len(last7)) if last7 else 0
+    p7 = [r["priorYear"] for r in last7 if r["priorYear"]]
+    avg_7d_prior = round(sum(p7) / len(p7)) if len(p7) == len(last7) and p7 else None
     peak_row = max(rows, key=lambda r: r["passengers"]) if rows else None
+    # Year to date vs the same span of the prior year (same weekday alignment)
+    ytd = sum(cur.values())
+    ytd_prior = sum(prior.get(d - timedelta(days=364), 0) for d in cur) if prior else None
 
     out = {
         "fetchedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "source": "Transportation Security Administration (tsa.gov)",
-        "currentYearLabel": cur_year,
-        "priorYearLabel": prev_year,
+        "sourceUrl": "https://www.tsa.gov/travel/passenger-volumes",
+        "priorYearUrl": f"https://www.tsa.gov/travel/passenger-volumes/{cur_year - 1}",
+        "comparison": "Prior year = same weekday 364 days earlier",
+        "currentYearLabel": str(cur_year),
+        "priorYearLabel": str(cur_year - 1),
         "totalDaysTracked": len(rows),
         "latest": latest,
         "avg7Day": avg_7d,
+        "avg7DayPriorYear": avg_7d_prior,
+        "avg7DayYoyPct": round((avg_7d - avg_7d_prior) / avg_7d_prior * 100, 2) if avg_7d_prior else None,
+        "ytdTotal": ytd,
+        "ytdPriorYear": ytd_prior or None,
+        "ytdYoyPct": round((ytd - ytd_prior) / ytd_prior * 100, 2) if ytd_prior else None,
         "ytdPeak": peak_row,
         "recentDays": recent,
     }
     with open(os.path.join(DATA_DIR, "tsa_volumes.json"), "w") as fp:
         json.dump(out, fp, indent=2)
-    print(f"Saved {len(rows)} TSA days! Latest: {latest}, 7d avg: {avg_7d:,}, Peak: {peak_row}")
+    # Full daily series for both years (for the TSA tracker chart / history table)
+    daily = {
+        "fetchedAt": out["fetchedAt"],
+        "source": out["source"],
+        "years": {
+            str(cur_year): [[d.isoformat(), cur[d]] for d in sorted(cur)],
+            str(cur_year - 1): [[d.isoformat(), prior[d]] for d in sorted(prior)],
+        },
+    }
+    with open(os.path.join(DATA_DIR, "tsa_daily.json"), "w") as fp:
+        json.dump(daily, fp, separators=(",", ":"))
+    print(f"Saved {len(rows)} TSA days ({len(prior)} prior-year days). Latest: {latest}, 7d avg: {avg_7d:,} (prior {avg_7d_prior})")
     return out
 
 
@@ -345,8 +404,14 @@ def pull_sec_companies():
 
 
 if __name__ == "__main__":
-    pull_faa_nas()
-    pull_awc_metars()
-    pull_tsa_volumes()
-    pull_sec_companies()
+    import sys
+    only = set(sys.argv[1:])  # e.g. `fetch_data.py faa tsa` to refresh a subset
+    if not only or "faa" in only:
+        pull_faa_nas()
+    if not only or "metar" in only:
+        pull_awc_metars()
+    if not only or "tsa" in only:
+        pull_tsa_volumes()
+    if not only or "sec" in only:
+        pull_sec_companies()
     print("ALL FLIGHTQUANT LIVE DATA FETCHED SUCCESSFULLY.")
