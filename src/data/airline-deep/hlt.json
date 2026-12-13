@@ -1,0 +1,92 @@
+{
+  "slug": "hlt",
+  "updated": "2026-12-13",
+  "title": "Hilton (HLT) Financials: How the Fee Model Works, 2025 10-K",
+  "metaDescription": "Hilton's 2025 10-K in plain English: where the $12.04B of revenue comes from, why 59% is pass-through, and the margin math behind $1.46B of net income.",
+  "sections": [
+    {
+      "h": "What Hilton actually sells",
+      "paras": [
+        "Hilton Worldwide is mostly a brand and booking company, not a landlord. At December 31, 2025 its system had 9,158 properties and 1,351,351 rooms in 143 countries and territories, but only 46 hotels (15,287 rooms) sat in its ownership segment, and 42 of those were leased rather than owned.",
+        "Everyone else's hotels pay Hilton to use names like Hampton, DoubleTree and Waldorf Astoria, its reservation channels and its Hilton Honors loyalty program, which had 243 million members at the end of 2025. The U.S. held 64 percent of system rooms."
+      ]
+    },
+    {
+      "h": "Where the $12.04 billion of 2025 revenue came from",
+      "paras": [
+        "Hilton reported total revenue of <strong>$12,039 million</strong> for fiscal 2025, up 7.7 percent from $11,174 million in 2024. The biggest line is not fees. It is <strong>cost reimbursement revenue of $7,085 million</strong>: money hotel owners send back to Hilton for payroll and other costs Hilton pays on their behalf at managed hotels and for system-wide programs such as Honors and marketing. It shows up as revenue and, almost dollar for dollar, as reimbursed expenses ($7,550 million in 2025).",
+        "Strip that out and Hilton earned $4,954 million. Franchise and licensing fees were the core. Franchisees typically pay a royalty based on a percentage of monthly gross room revenue, and licensing fees come from strategic partners, including co-branded credit card arrangements and Hilton Grand Vacations. Licensing fees rose $104 million in 2025, mainly from credit card activity and HGV."
+      ],
+      "table": {
+        "caption": "Hilton revenue by line, fiscal 2025 (Form 10-K, $ millions)",
+        "headers": ["Line", "FY2025", "FY2024", "Share of $4,954M"],
+        "rows": [
+          ["Franchise and licensing fees", "2,780", "2,600", "56.1%"],
+          ["Management fees (base + incentive)", "689", "659", "13.9%"],
+          ["Ownership (leased hotels)", "1,233", "1,255", "24.9%"],
+          ["Other revenues", "252", "232", "5.1%"],
+          ["Cost reimbursement revenues", "7,085", "6,428", "not included"],
+          ["Total revenues", "12,039", "11,174", ""]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: Hilton's margin with and without pass-through revenue",
+      "paras": [
+        "Step 1, headline margin. Net income of $1,461 million divided by total revenue of $12,039 million is 0.1214, or a <strong>12.1 percent net margin</strong>. That matches the figure in our sector table.",
+        "Step 2, how much is pass-through. $7,085 million of cost reimbursement revenue divided by $12,039 million is 0.5885, so <strong>58.9 percent of reported revenue</strong> is owners' money flowing through.",
+        "Step 3, margin on revenue Hilton keeps. $12,039 million minus $7,085 million leaves $4,954 million. $1,461 million divided by $4,954 million is 0.2949, a <strong>29.5 percent margin</strong>. Same profit, very different picture.",
+        "Step 4, the hotel-level math behind the fees. Hilton's system-wide 2025 occupancy was 71.5 percent and its average daily rate (ADR) was $159.89. RevPAR is occupancy times ADR: 0.715 x $159.89 = $114.32, which matches the reported $114.39 once you allow for occupancy being rounded to one decimal. RevPAR rose just 0.4 percent in 2025, and U.S. RevPAR fell 0.8 percent to $121.91, so most of Hilton's fee growth came from adding rooms, not from pricier rooms. Net additions of 81,100 rooms (6.7 percent net unit growth) added about $60 million of franchise fees and $11 million of management fees.",
+        "One more check: reimbursed expenses ($7,550 million) exceeded cost reimbursement revenue ($7,085 million) by $465 million in 2025. Those two lines rarely net to zero in a given year, which is one reason analysts look at the fee lines rather than total revenue."
+      ]
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "Hilton's Form 10-Q for the quarter ended September 30, 2026 shows nine-month revenue of $9,603 million, up 7.3 percent from $8,952 million, and nine-month net income of $1,401 million, up 20.5 percent from $1,163 million. Demand improved: nine-month system-wide RevPAR rose 4.7 percent to $118.96, and U.S. RevPAR rose 5.6 percent, after a flat 2025.",
+        "The system reached 9,620 properties and 1,408,417 rooms in 144 countries and territories by September 30, 2026, with net unit growth of 6.0 percent over twelve months. Hilton Honors grew to 270 million members. The development pipeline held 3,869 hotels and 543,100 rooms, and Hilton repurchased about 8.2 million shares for $2,602 million in the first nine months of 2026."
+      ]
+    },
+    {
+      "h": "Common misconceptions about Hilton's numbers",
+      "paras": [
+        "<strong>\"Hilton's revenue is the room money guests pay.\"</strong> No. Room revenue stays with hotel owners. Hilton books a royalty or management fee on it, plus the reimbursements described above.",
+        "<strong>\"Honors points cost Hilton nothing.\"</strong> Points are an obligation. At the end of 2025 Hilton carried a $2,913 million liability for its guest loyalty program ($1,289 million current plus $1,624 million long-term) and $1,514 million of deferred Honors revenue it expects to recognize over about two years.",
+        "<strong>\"A bigger pipeline means guaranteed growth.\"</strong> The 520,500 pipeline rooms at year-end 2025 equal about 38.5 percent of the existing system, but Hilton's 10-K notes that projects depend on owners getting financing and finishing construction, and almost half of those rooms were under construction."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "If you earn Hilton Honors points, run a redemption through our <a href=\"/calculators/points-cpm/\">points value calculator</a> and read the <a href=\"/guides/frequent-flyer-points-cents-per-point-valuation-guide/\">cents-per-point guide</a> before deciding whether a free night is a good use of points.",
+        "To compare business models, see <a href=\"/airlines/mar/\">Marriott</a>, which uses the same fee structure at a larger scale, and <a href=\"/airlines/bkng/\">Booking Holdings</a>, which sells many of the same rooms as a third party. Our <a href=\"/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/\">travel profit scoreboard</a> ranks Hilton's 12.1 percent margin against airlines and cruise lines, and <a href=\"/tsa/\">TSA checkpoint volumes</a> give a daily read on U.S. air travel, a useful early signal for U.S. hotel demand."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much money did Hilton make in 2025?",
+      "a": "Hilton reported net income of $1,461 million on total revenue of $12,039 million for fiscal 2025, a 12.1 percent net margin. Net income attributable to Hilton stockholders was $1,457 million, or $6.12 per diluted share."
+    },
+    {
+      "q": "Does Hilton own its hotels?",
+      "a": "Very few. At the end of 2025 Hilton's ownership segment held 46 hotels with 15,287 rooms out of 1,351,351 system rooms, and 42 of those were leased. It franchised or licensed 8,239 properties and managed 873 hotels for third-party owners."
+    },
+    {
+      "q": "What is cost reimbursement revenue at Hilton?",
+      "a": "It is money hotel owners repay Hilton for costs Hilton incurs on their behalf, such as staff at managed hotels and system programs like Hilton Honors. It was $7,085 million in 2025, 58.9 percent of total revenue, and is largely offset by reimbursed expenses."
+    },
+    {
+      "q": "How does Hilton make money from credit cards?",
+      "a": "Hilton earns licensing fees from strategic partners, including co-branded credit card arrangements, for use of its brand and for the Honors points issued. The fees are recognized as points are issued, generally as cardholders spend, and licensing fees rose $104 million in 2025, mainly from card activity and Hilton Grand Vacations."
+    },
+    {
+      "q": "How many Hilton Honors members are there?",
+      "a": "Hilton reported 270 million Hilton Honors members as of September 30, 2026, up 15 percent from a year earlier. The count was 243 million at December 31, 2025."
+    }
+  ],
+  "sources": [
+    { "title": "Hilton Worldwide Holdings Form 10-K for fiscal 2025", "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000007/hlt-20251231.htm", "publisher": "SEC EDGAR" },
+    { "title": "Hilton Worldwide Holdings Form 10-Q for the quarter ended September 30, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1585689/000158568926000054/hlt-20260930.htm", "publisher": "SEC EDGAR" }
+  ]
+}

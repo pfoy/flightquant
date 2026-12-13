@@ -1,0 +1,92 @@
+{
+  "slug": "bkng",
+  "updated": "2026-12-13",
+  "title": "Booking Holdings (BKNG) Financials: Take Rate and 2025 10-K",
+  "metaDescription": "Booking Holdings' 2025 10-K in plain English: $186.1B of bookings, $26.92B of revenue, a 14.5% take rate, $5.4B of net income and the 2026 FTC charge.",
+  "sections": [
+    {
+      "h": "What Booking Holdings is",
+      "paras": [
+        "Booking Holdings is an online travel marketplace that owns five consumer brands: Booking.com, Priceline, Agoda, KAYAK and OpenTable. It does not own hotels or planes; it earns a cut of the trips it sells, plus advertising and payment fees.",
+        "Booking.com is the engine. At December 31, 2025 it listed about 4.4 million properties in over 220 countries and territories, of which roughly 500,000 were hotels, motels and resorts and about 3.9 million were homes, apartments and other places to stay. Alternative accommodations were about 36 percent of Booking.com room nights in 2025."
+      ]
+    },
+    {
+      "h": "How Booking makes money: merchant, agency and ads",
+      "paras": [
+        "Travelers booked <strong>$186,107 million</strong> of travel through Booking's brands in 2025 (gross bookings, up 12.4 percent), including 1,235 million room nights, 88 million rental car days and 68 million airline tickets. Booking kept <strong>$26,917 million</strong> of that as revenue.",
+        "<strong>Agency</strong> revenue is a commission when the traveler pays the hotel directly. <strong>Merchant</strong> revenue comes from trips where Booking takes the traveler's payment at booking; it includes the commission plus payment-related revenue such as card processing rebates. Booking.com is moving from agency to merchant, so merchant revenue rose to 66.0 percent of the total in 2025 from 59.6 percent in 2024.",
+        "The main cost is advertising. Marketing expenses were $8,186 million in 2025, 30.4 percent of revenue, and the 10-K says most performance marketing goes to online search engines, primarily Google. The mix of room nights booked in Booking's mobile apps, where most bookings are direct, rose to a mid-fifties percentage in 2025."
+      ],
+      "table": {
+        "caption": "Booking Holdings revenue by type (Form 10-K, $ millions)",
+        "headers": ["Revenue type", "FY2025", "FY2024", "Change"],
+        "rows": [
+          ["Merchant revenues", "17,755", "14,142", "+25.5%"],
+          ["Agency revenues", "7,968", "8,524", "-6.5%"],
+          ["Advertising and other", "1,194", "1,073", "+11.3%"],
+          ["Total revenues", "26,917", "23,739", "+13.4%"]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: what Booking earns on $1,000 of travel",
+      "paras": [
+        "Step 1, take rate. Revenue of $26,917 million divided by gross bookings of $186,107 million is 0.1446, a <strong>14.5 percent take rate</strong>, matching the 10-K. On $1,000 of bookings, Booking's revenue is about $144.63.",
+        "Step 2, advertising. Marketing of $8,186 million divided by $186,107 million is 0.0440, so about <strong>$43.99 of every $1,000</strong> booked goes back out as marketing.",
+        "Step 3, transaction costs. Sales and other expenses of $3,453 million divided by $186,107 million is 0.0186, about $18.55 per $1,000, much of it payment processing on merchant bookings.",
+        "Step 4, bottom line. Net income of $5,404 million divided by revenue of $26,917 million is 0.2008, a <strong>20.1 percent net margin</strong>. That is about $29 of profit on each $1,000 of travel booked ($5,404 million divided by $186,107 million is 0.0290).",
+        "Step 5, why net income fell while the business grew. Operating income rose 16.8 percent to $8,825 million from $7,555 million, yet net income fell 8.1 percent to $5,404 million from $5,882 million. The gap is below the operating line: other expense of $1,297 million included $1,428 million of unrealized foreign currency losses on euro-denominated debt, a non-cash item, and operating income already absorbed a $457 million impairment of KAYAK."
+      ]
+    },
+    {
+      "h": "What changed in 2026: the FTC charge",
+      "paras": [
+        "In July 2026, FTC staff told Priceline they intended to recommend a complaint alleging unfair or deceptive practices on disclosures, fees, customer support and billing. In the quarter ended September 30, 2026, Booking cut revenue by $900 million and accrued a further $100 million loss for the matter. No settlement had been agreed at the 10-Q date, and the FTC may seek more.",
+        "That charge made third-quarter 2026 revenue fall 1.3 percent to $8,893 million even though gross bookings rose 9.6 percent. Over nine months, gross bookings rose 11.3 percent to $159,177 million, room nights rose 6.0 percent, and net income rose to $5,750 million from $3,976 million, helped by $655 million of foreign currency gains on the same euro debt that hurt 2025.",
+        "In Europe, our report on <a href=\"/news/eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds/\">EU Regulation 2026/2704</a> covers new refund deadlines for flights sold through online travel agencies, which apply from October 23, 2027."
+      ]
+    },
+    {
+      "h": "Common misconceptions",
+      "paras": [
+        "<strong>\"Booking's revenue is what travelers spend on the site.\"</strong> Gross bookings ($186.1 billion) are the trip value; revenue ($26.9 billion) is Booking's share. Confusing the two overstates the company about sevenfold.",
+        "<strong>\"Falling agency revenue means Booking.com is shrinking.\"</strong> Agency revenue fell 6.5 percent in 2025 because bookings moved to the merchant model, where Booking collects payment. Total room nights still grew 8.0 percent.",
+        "<strong>\"KAYAK and OpenTable are major profit drivers.\"</strong> Booking says the majority of merchant revenue and substantially all agency revenue come from Booking.com accommodation reservations, and it wrote down KAYAK in 2025 because of expected increases in customer acquisition costs."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "Compare Booking with the hotel chains whose rooms it sells, <a href=\"/airlines/mar/\">Marriott</a> and <a href=\"/airlines/hlt/\">Hilton</a>, which push travelers to book direct through their loyalty programs, and with <a href=\"/airlines/abnb/\">Airbnb</a>, its main rival in rentals. Our <a href=\"/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/\">travel profit scoreboard</a> puts Booking's 20.1 percent margin beside airline margins.",
+        "Booking also sells flights: airline tickets rose 36.6 percent to 68 million in 2025. If a flight bought through an online agency is delayed or canceled, our <a href=\"/calculators/flight-delay-compensation/\">delay compensation calculator</a> and <a href=\"/guides/eu261-and-us-dot-passenger-rights-complete-reference/\">passenger rights reference</a> explain what the airline owes you."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much did Booking Holdings earn in 2025?",
+      "a": "Booking Holdings reported net income of $5,404 million on revenue of $26,917 million for fiscal 2025, a 20.1 percent net margin. Operating cash flow was $9,409 million and year-end cash and cash equivalents were $17,203 million."
+    },
+    {
+      "q": "What is Booking Holdings' take rate?",
+      "a": "About 14.5 percent in 2025: revenue of $26,917 million on gross bookings of $186,107 million. In the first nine months of 2026 it was 13.7 percent, pulled down by the $900 million FTC-related revenue reduction, which gross bookings do not reflect."
+    },
+    {
+      "q": "What is the Priceline FTC matter?",
+      "a": "It is a potential FTC complaint over Priceline's disclosures, fees, customer support and billing practices, raised by FTC staff in July 2026. Booking recorded a $900 million revenue reduction and a $100 million accrued loss in the third quarter of 2026 while it negotiates."
+    },
+    {
+      "q": "Which brands does Booking Holdings own?",
+      "a": "Booking.com, Priceline, Agoda, KAYAK and OpenTable are its five primary consumer brands. Booking.com generates most of the revenue."
+    },
+    {
+      "q": "How much does Booking spend on advertising?",
+      "a": "Booking spent $8,186 million on marketing in 2025, equal to 4.4 percent of gross bookings and 30.4 percent of revenue. Most performance marketing is paid search, primarily on Google."
+    }
+  ],
+  "sources": [
+    { "title": "Booking Holdings Form 10-K for fiscal 2025", "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/bkng-20251231.htm", "publisher": "SEC EDGAR" },
+    { "title": "Booking Holdings Form 10-Q for the quarter ended September 30, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000045/bkng-20260930.htm", "publisher": "SEC EDGAR" }
+  ]
+}

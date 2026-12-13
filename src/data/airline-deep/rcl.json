@@ -1,0 +1,129 @@
+{
+  "slug": "rcl",
+  "updated": "2026-12-13",
+  "title": "Royal Caribbean (RCL) Financials: 2025 10-K Explained",
+  "metaDescription": "Royal Caribbean's 2025 10-K explained: $17.9B revenue, a 23.8% net margin, how Net Yield is calculated, fuel hedging, and 2026 results so far.",
+  "sections": [
+    {
+      "h": "What Royal Caribbean Group is",
+      "paras": [
+        "Royal Caribbean Group owns three cruise brands: Royal Caribbean (29 ships, about 111,000 berths), Celebrity Cruises (15 ships, about 38,900 berths) and the luxury and expedition line Silversea (12 ships, about 5,500 berths), per its 2025 Form 10-K. It also owns half of TUI Cruises, a German joint venture that it does not consolidate.",
+        "Its fiscal year is the calendar year, so fiscal 2025 ended December 31, 2025. In 2025 it carried 9.45 million passengers, 10.3% more than in 2024, and took delivery of Star of the Seas and Celebrity Xcel."
+      ]
+    },
+    {
+      "h": "How the money works",
+      "paras": [
+        "Revenue reached <strong>$17.94 billion</strong> in 2025, up 8.8%. Tickets were $12.52 billion (69.8%) and onboard and other revenue $5.42 billion (30.2%). Ships sailed at 109.7% occupancy: 58.5 million passenger cruise days against 53.3 million available, because many cabins held more than two guests.",
+        "Cruise operating expenses were $9.08 billion. Commissions and transportation ($2.37 billion) and other operating costs ($2.20 billion) were the largest lines, then payroll ($1.37 billion), fuel ($1.15 billion), food ($1.02 billion) and onboard costs ($0.98 billion). Marketing and administration added $2.22 billion and depreciation $1.72 billion, for operating income of $4.91 billion.",
+        "Below operating income, two lines did a lot of work. Interest expense fell to $992 million from $1.59 billion in 2024, and the company booked $414 million of equity investment income, which includes its share of TUI Cruises. Net income attributable to Royal Caribbean was <strong>$4.27 billion</strong>, a <strong>23.8%</strong> net margin and $15.61 per diluted share."
+      ],
+      "table": {
+        "caption": "Royal Caribbean Group fiscal 2025 vs 2024 (calendar years), from the 2025 Form 10-K",
+        "headers": [
+          "Line",
+          "FY2024",
+          "FY2025"
+        ],
+        "rows": [
+          [
+            "Total revenues",
+            "$16.48B",
+            "$17.94B"
+          ],
+          [
+            "Fuel expense",
+            "$1.16B",
+            "$1.15B"
+          ],
+          [
+            "Operating income",
+            "$4.11B",
+            "$4.91B"
+          ],
+          [
+            "Interest expense",
+            "$1.59B",
+            "$0.99B"
+          ],
+          [
+            "Net income (attributable)",
+            "$2.88B",
+            "$4.27B"
+          ],
+          [
+            "Occupancy",
+            "108.5%",
+            "109.7%"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: how Net Yield is calculated",
+      "paras": [
+        "Net Yield is the number cruise investors watch most. It is the revenue left per available berth-day after the costs that move directly with each sale. The 10-K shows every input for 2025.",
+        "<strong>Step 1:</strong> start with total revenues of $17,935 million. <strong>Step 2:</strong> subtract commissions, transportation and other ($2,369 million) and onboard and other costs ($981 million): $17,935 - $2,369 - $981 = <strong>$14,585 million</strong>, which the company calls Adjusted Gross Margin. <strong>Step 3:</strong> divide by 53,325,212 available passenger cruise days: $14,585 million / 53,325,212 = <strong>$273.51</strong>.",
+        "That matches the $273.51 Net Yield in the filing, up 3.8% from $263.59 in 2024. The same denominator gives profit per berth-day: $4,268 million / 53,325,212 = $80.04, which the 10-K also reports.",
+        "A second check uses fuel. Fuel was $1,146 million, or 6.4% of revenue. A flat 10% price rise on that base would be about $115 million. Because swaps fixed prices on 60% of projected 2026 fuel, the company estimates the hit from a 10% rise at about $55 million for 2026, net of hedges. For scale, the unhedged 40% of that $115 million is $46 million. The company's figure is applied to its forecast 2026 fuel cost, not 2025's, and the filing does not break it down further."
+      ]
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "The 10-Q for the quarter ended September 30, 2026 shows third-quarter revenue up 8.8% to $5.59 billion and net income up 9.7% to $1.73 billion. Capacity grew 8.4% in the quarter after Legend of the Seas, the third Icon-class ship, was delivered in June 2026 with a $1.9 billion export-credit-backed loan.",
+        "Fuel cost $347 million in the quarter, up from $297 million. Customer deposits rose to $6.03 billion from $5.74 billion at the end of 2025, and debt including the current portion was $22.36 billion, up from $21.35 billion as new ships were financed. Ships on order totaled about $19.4 billion, with $1.5 billion already deposited.",
+        "Beyond ships, the group is adding land and rivers. The 10-K lists Royal Beach Club Paradise Island (opened 2025), the Costa Maya port purchase, and Celebrity River Cruises, launching in 2027, with commitments for 20 river vessels as of January 2026."
+      ]
+    },
+    {
+      "h": "Common misconceptions",
+      "paras": [
+        "<strong>\"Net Yield is the average fare.\"</strong> It is revenue net of commissions and onboard costs, spread over every available berth-day, including onboard spending. It is not what a guest pays for a cabin.",
+        "<strong>\"All of the 23.8% margin comes from its own ships.\"</strong> The $414 million of equity investment income, which includes the TUI Cruises joint venture, equals about 9.7% of 2025 net income ($414 million / $4,268 million). Strip it out and the margin is still high, but lower.",
+        "<strong>\"Bigger revenue means bigger profit.\"</strong> Carnival had more revenue in its fiscal year ended November 30, 2025 ($26.62 billion) but less net income ($2.76 billion). Royal Caribbean earned about $306 of revenue per passenger cruise day ($17,935 million / 58.5 million) and paid less interest."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "Set Royal Caribbean beside <a href=\"/airlines/ccl/\">Carnival's page</a>, keeping in mind that Carnival's year ends November 30. Our <a href=\"/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/\">margin scoreboard story</a> ranks Royal Caribbean first among the 12 travel companies we track.",
+        "The average 2025 guest sailed about 6.2 days (58.5 million cruise days / 9.45 million passengers) and generated about $1,899 in revenue. For guests flying in to meet a ship, our <a href=\"/airports/mia/\">Miami</a>, <a href=\"/airports/mco/\">Orlando</a> and <a href=\"/airports/sea/\">Seattle</a> pages show live delays at the airports we monitor for Royal Caribbean."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How profitable is Royal Caribbean?",
+      "a": "It earned $4.27 billion of net income on $17.94 billion of revenue in 2025, a 23.8% net margin, the highest of the 12 travel companies FlightQuant tracks. Diluted earnings were $15.61 per share."
+    },
+    {
+      "q": "What was Royal Caribbean's Net Yield in 2025?",
+      "a": "$273.51 per available passenger cruise day, up 3.8% from $263.59 in 2024. It equals Adjusted Gross Margin of $14,585 million divided by 53,325,212 available berth-days."
+    },
+    {
+      "q": "Does Royal Caribbean hedge fuel?",
+      "a": "Yes. At December 31, 2025, fuel swaps covered 60% of projected 2026 fuel needs, with about $1.0 billion of notional value maturing through 2028. The company estimated a 10% fuel price rise would add about $55 million to 2026 fuel cost after hedges."
+    },
+    {
+      "q": "How much debt does Royal Caribbean have?",
+      "a": "$21.35 billion including the current portion at December 31, 2025, at a 4.69% weighted average interest rate. By September 30, 2026 it was $22.36 billion after financing Legend of the Seas."
+    },
+    {
+      "q": "Who owns Celebrity and Silversea?",
+      "a": "Royal Caribbean Group owns both outright, alongside the Royal Caribbean brand. It also owns 50% of TUI Cruises, which runs the TUI Cruises and Hapag-Lloyd Cruises brands in Germany."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Royal Caribbean Cruises Ltd. Form 10-K for fiscal year 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm",
+      "publisher": "SEC EDGAR"
+    },
+    {
+      "title": "Royal Caribbean Cruises Ltd. Form 10-Q for the quarter ended September 30, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000044/rcl-20260930.htm",
+      "publisher": "SEC EDGAR"
+    }
+  ]
+}

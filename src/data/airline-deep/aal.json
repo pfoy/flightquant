@@ -1,0 +1,103 @@
+{
+  "slug": "aal",
+  "updated": "2026-12-13",
+  "title": "American Airlines (AAL) Financials: 2025 10-K Explained",
+  "metaDescription": "American Airlines' FY2025 10-K in plain English: $54.63B revenue, a 0.2% net margin, unhedged fuel math, AAdvantage card cash and what changed in 2026.",
+  "sections": [
+    {
+      "h": "What American Airlines Group is",
+      "paras": [
+        "American Airlines Group (AAL) is the holding company for American Airlines and its American Eagle regional carriers. In fiscal 2025 it booked <strong>$54.63 billion</strong> of revenue but kept only <strong>$111 million</strong> as net income, a 0.2% net margin, against 7.9% at <a href=\"/airlines/dal/\">Delta</a> and 5.7% at <a href=\"/airlines/ual/\">United</a>.",
+        "Its network runs through nine hubs: Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York, Philadelphia, Phoenix and Washington, D.C. About 224 million passengers boarded its flights in 2025. At year end it flew 1,013 mainline jets, regional partners flew another 567 aircraft as American Eagle, and it had about 139,100 full-time equivalent employees."
+      ]
+    },
+    {
+      "h": "Where American's money comes from and where it goes",
+      "paras": [
+        "Tickets dominate. Passenger revenue was $49.64 billion in 2025, or 90.9% of the total. Cargo added $839 million and other revenue $4.15 billion. The AAdvantage program sits inside both lines: $4.04 billion of passenger revenue came from miles redeemed for flights, and $3.51 billion of other revenue came from loyalty marketing services, mostly miles sold to card and other partners. Together that is $7.55 billion, or 13.8% of revenue.",
+        "On the cost side, salaries, wages and benefits rose 9.6% to $17.57 billion, which the 10-K ties to wage increases in labor agreements reached in 2024. Fuel cost $10.72 billion, 20% of operating expenses, for 4,488 million gallons at an average $2.39 a gallon. American had no fuel hedges at December 31, 2025, so price moves pass straight into its costs."
+      ],
+      "table": {
+        "caption": "American Airlines Group income statement, FY2025 vs FY2024 (US$ millions, Form 10-K)",
+        "headers": ["Line item", "FY2025", "FY2024", "Change"],
+        "rows": [
+          ["Passenger revenue", "49,643", "49,586", "+0.1%"],
+          ["Cargo revenue", "839", "804", "+4.3%"],
+          ["Other revenue", "4,151", "3,821", "+8.7%"],
+          ["Total operating revenue", "54,633", "54,211", "+0.8%"],
+          ["Salaries, wages and benefits", "17,566", "16,021", "+9.6%"],
+          ["Aircraft fuel and taxes", "10,718", "11,418", "-6.1%"],
+          ["Total operating expenses", "53,166", "51,597", "+3.0%"],
+          ["Operating income", "1,467", "2,614", "-43.9%"],
+          ["Net income", "111", "846", "-86.8%"]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: why a 0.2% margin makes fuel the swing factor",
+      "paras": [
+        "<strong>Step 1, net margin.</strong> Net income of $111 million divided by revenue of $54,633 million is 0.0020, or 0.2%. That is about 20 cents of profit on every $100 of sales.",
+        "<strong>Step 2, where the operating profit went.</strong> Operating income was $1,467 million, a 2.7% operating margin. Net nonoperating expense, mainly $1,716 million of net interest expense partly offset by $357 million of interest income, took $1,277 million. That left $190 million of pre-tax income and, after a $79 million tax provision, $111 million.",
+        "<strong>Step 3, a 10-cent fuel move.</strong> American burned 4,488 million gallons in 2025. Multiply by $0.10 and you get $448.8 million a year, about 4 times 2025 net income ($448.8 million divided by $111 million is 4.0). The 10-K's own estimate for 2026 is $50 million per cent a gallon, or $500 million for 10 cents.",
+        "<strong>Step 4, the unit view.</strong> Revenue per available seat mile (TRASM) was 18.25 cents and cost per available seat mile (CASM) was 17.76 cents, a 0.49-cent gap. Multiply 0.49 cents by 299,411 million seat miles and you get about $1,467 million, the operating income above. Try your own inputs in the <a href=\"/calculators/airline-unit-economics/\">airline unit economics calculator</a> or read the <a href=\"/guides/airline-rasm-casm-and-breakeven-load-factor-guide/\">RASM and CASM guide</a>."
+      ]
+    },
+    {
+      "h": "AAdvantage and the Citi card: the cash behind the airline",
+      "paras": [
+        "Co-branded credit card and other partners paid American $6.2 billion in cash in 2025, up from $6.1 billion in 2024. That equals 11.3% of revenue and about 56 times 2025 net income. Starting in 2026, Citi became the exclusive issuer of the AAdvantage co-branded card in the US, and a one-time 2024 payment tied to that agreement is being amortized from 2026. In the third quarter of 2026, partner cash rose to $1.7 billion from $1.5 billion a year earlier.",
+        "If you collect AAdvantage miles, the <a href=\"/calculators/points-cpm/\">points value calculator</a> and our <a href=\"/guides/frequent-flyer-points-cents-per-point-valuation-guide/\">cents-per-point guide</a> show how to judge a redemption."
+      ]
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "Fuel turned against an unhedged airline. In the first nine months of 2026, American paid an average $3.58 a gallon against $2.38 a year earlier, and fuel expense rose $4.43 billion to $12.44 billion. Revenue grew $6.35 billion to $46.98 billion, yet the company posted a $580 million nine-month net loss against a $12 million profit. In its third-quarter 10-Q it put the 2026 sensitivity at $45 million per cent a gallon. Liquidity was $11.8 billion at September 30.",
+        "The widebody fleet is next. American still flies 47 Boeing 777-200ERs averaging 25.0 years old, and it is <a href=\"/news/american-airlines-nears-widebody-order-of-up-to-65-jets-as-airbus-bids/\">close to a widebody order</a> with Airbus bidding against Boeing. American has never operated the A350: an April 2018 8-K shows it terminated an order for 22 A350s while adding 47 Boeing 787s.",
+        "Operations leadership is also changing. An 8-K filed November 20, 2026 says COO David Seymour steps down on December 31, and <a href=\"/news/american-airlines-coo-david-seymour-to-retire-jc-gulbranson-named-ops-chief/\">JC Gulbranson takes over operations</a> on January 1, 2027."
+      ]
+    },
+    {
+      "h": "Common misconceptions about American's numbers",
+      "paras": [
+        "<strong>\"Big revenue means big profit.\"</strong> American's 2025 revenue was within $9 billion of Delta's, but Delta earned $5.00 billion and American $111 million. Interest on about $29.0 billion of debt and finance leases ($3.75 billion current plus $25.25 billion long-term at year end) is a large part of the gap.",
+        "<strong>\"The $6.2 billion of card cash is all profit.\"</strong> It is cash, not revenue. Part is booked as marketing revenue when received, and the part tied to miles is deferred until members redeem them for travel.",
+        "<strong>\"Airlines lock in fuel prices.\"</strong> American's stated policy is not to hedge, which is why the 2026 price jump flowed through to its loss."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "Hub conditions matter most for American travelers: check <a href=\"/airports/dfw/\">Dallas/Fort Worth</a>, <a href=\"/airports/clt/\">Charlotte</a>, <a href=\"/airports/ord/\">Chicago O'Hare</a>, <a href=\"/airports/mia/\">Miami</a> and <a href=\"/airports/lax/\">Los Angeles</a>, plus <a href=\"/tsa/\">TSA checkpoint volumes</a>. If a flight goes wrong, the <a href=\"/calculators/flight-delay-compensation/\">delay compensation calculator</a> shows what you may be owed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Was American Airlines profitable in 2025?",
+      "a": "Barely. American Airlines Group reported net income of $111 million on $54.63 billion of revenue for fiscal 2025, a 0.2% net margin, down from $846 million in 2024. Operating income was $1.47 billion before $1.28 billion of net nonoperating expense, mostly interest."
+    },
+    {
+      "q": "Does American Airlines hedge jet fuel?",
+      "a": "No. The 2025 10-K says American had no fuel hedging contracts at December 31, 2025 and its policy is not to hedge. It estimated each one-cent rise per gallon would add about $50 million to 2026 fuel expense, later revised to $45 million in its third-quarter 2026 10-Q."
+    },
+    {
+      "q": "How much does the AAdvantage credit card bring in?",
+      "a": "Co-branded credit card and other partners paid American $6.2 billion in cash in 2025. From 2026, Citi is the exclusive US issuer of the AAdvantage co-branded card. Partner cash was $1.7 billion in the third quarter of 2026 alone."
+    },
+    {
+      "q": "How old is American's widebody fleet?",
+      "a": "Its 47 Boeing 777-200ERs averaged 25.0 years at the end of 2025, the oldest type in the mainline fleet. Its 33 Boeing 787-9s averaged 5.6 years. American is weighing a new widebody order to replace the 777-200ERs."
+    },
+    {
+      "q": "Where are American Airlines' hubs?",
+      "a": "American lists nine hubs: Charlotte, Chicago, Dallas/Fort Worth, Los Angeles, Miami, New York, Philadelphia, Phoenix and Washington, D.C. It also uses partner gateways such as London, Doha, Madrid, Seattle/Tacoma, Sydney and Tokyo."
+    }
+  ],
+  "sources": [
+    { "title": "American Airlines Group Form 10-K for fiscal 2025", "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm", "publisher": "SEC EDGAR" },
+    { "title": "American Airlines Group Form 10-Q for the quarter ended September 30, 2026", "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm", "publisher": "SEC EDGAR" },
+    { "title": "American Airlines Group Form 8-K, November 20, 2026 (COO transition)", "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/aal-20261120.htm", "publisher": "SEC EDGAR" },
+    { "title": "American Airlines Group Form 8-K, April 9, 2018 (787 order, A350 agreement terminated)", "url": "https://www.sec.gov/Archives/edgar/data/6201/000119312518110873/d553534d8k.htm", "publisher": "SEC EDGAR" }
+  ]
+}

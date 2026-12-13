@@ -12,22 +12,21 @@ after a build. "Unique" = words in paragraphs that appear on fewer than 3 pages 
 | news | 18 | 0% | 357 | 0 |
 
 ## P1 data pages (one per push)
-1. `/tsa/` TSA checkpoint volume tracker (data ready: src/data/tsa_daily.json, 2026 + 2025)
+1. ~~`/tsa/` TSA checkpoint tracker~~ done push 1 (2026-12-13): 2019/2024/2025/2026 daily, YoY, 7/28/91-day, YTD, monthly, holidays, top 10.
+   Later: add Jan 2020 (or all of 2020) so 2019's year-end period fills in; consider 2023.
 2. `/airlines/` 10-K financials tracker (needs 5-year history in fetch_data.py)
 3. `/airports/` hub delay & weather board (needs a rolling faa/metar history file)
 
-## P2 rewrites: next 12
-Noindexed now (under 250 unique words), thinnest first:
-1. `airlines/hlt` Hilton (213)
-2. `airlines/bkng` Booking Holdings (214)
-3. `airlines/mar` Marriott (227)
-4. `airlines/abnb` Airbnb (228)
-5. `airlines/ccl` Carnival (238)
-6. `airlines/rcl` Royal Caribbean (238)
-7. `airlines/aal` American Airlines (242)
-Indexed but under 300 unique words (rewrite next; airports need the deep mechanism wired first, see EVERGREEN.md):
-8. `airlines/dal` Delta (250)
-9. `airports/atl` (289)
-10. `airports/sea` (295)
-11. `airports/mia` (298)
-12. `airports/mco` (300)
+## P2 rewrites
+Done push 1: airlines/hlt, bkng, mar, abnb, ccl, rcl, aal, dal (deep files in src/data/airline-deep/, re-indexed).
+Next (airports need the deep mechanism wired into the airport template first, see EVERGREEN.md):
+1. `airports/atl` (289)
+2. `airports/sea` (295)
+3. `airports/mia` (298)
+4. `airports/mco` (300)
+5. remaining airlines without deep files: ual, luv, alk, jblu (indexed, check unique words after build)
+
+## Fact follow-ups found in push 1
+- companies.ts `fleetOrScale` lines for other companies are rough "~" figures; check each against its latest 10-K (Hilton fixed).
+- companies.json `cashB` for AAL is $1.06B vs the 10-K's $954M cash and equivalents: check which XBRL tag fetch_data picks (restricted cash included?) and label it.
+- Carnival is now Carnival Corporation Ltd. (Bermuda, NYSE only, May 2026): update name in companies.ts.

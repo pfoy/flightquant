@@ -1,0 +1,92 @@
+{
+  "slug": "mar",
+  "updated": "2026-12-13",
+  "title": "Marriott (MAR) Financials: Fees, Bonvoy and the 2025 10-K",
+  "metaDescription": "Marriott's 2025 10-K explained: why 73% of its $26.19B revenue is pass-through, how franchise fees and Bonvoy cards drive profit, and a worked margin example.",
+  "sections": [
+    {
+      "h": "What Marriott is, in two sentences",
+      "paras": [
+        "Marriott International had 9,805 properties and 1,779,936 rooms in 145 countries and territories at year-end 2025, yet it owned or leased just 51 hotels (14,406 rooms), less than one percent of its system. It earns fees from owners who fly its flags, from Ritz-Carlton and JW Marriott down to Courtyard and Fairfield, and it runs the Marriott Bonvoy loyalty program and its co-branded credit cards.",
+        "By Marriott's own estimate in its 10-K, it holds about 17 percent of the U.S. hotel market and about 4 percent outside the U.S., measured by rooms. Bonvoy members booked about 75 percent of its U.S. room nights in 2025."
+      ]
+    },
+    {
+      "h": "How the money flows: three kinds of fees, plus pass-through",
+      "paras": [
+        "Marriott reported total revenue of <strong>$26,186 million</strong> for fiscal 2025. Gross fee revenues were $5,438 million: franchise fees, typically a percentage of room revenue; base management fees, a percentage of a managed hotel's revenue; and incentive management fees, a share of a managed hotel's profit. Owned, leased and other revenue added $1,679 million.",
+        "The largest line, <strong>cost reimbursement revenue of $19,204 million</strong>, is owners repaying Marriott for costs it incurs for them, such as managed-hotel staff and centralized programs including Bonvoy. Reimbursed expenses were $19,503 million, so the two lines nearly cancel. Marriott's 10-K says the gap reflects timing and that these programs are not designed to make or lose money over the long term.",
+        "Co-branded cards matter more than the income statement suggests. Marriott has Bonvoy cards in 11 countries, with JPMorgan Chase and American Express in the U.S. Card fees are booked inside franchise fees and cost reimbursement revenue, and they drove $105 million of the $212 million rise in franchise fees in 2025, more than rooms growth ($94 million)."
+      ],
+      "table": {
+        "caption": "Marriott fee revenue, fiscal 2025 (Form 10-K, $ millions)",
+        "headers": ["Fee type", "FY2025", "FY2024", "Share of gross fees"],
+        "rows": [
+          ["Franchise fees", "3,325", "3,113", "61.1%"],
+          ["Base management fees", "1,322", "1,288", "24.3%"],
+          ["Incentive management fees", "791", "769", "14.5%"],
+          ["Gross fee revenues", "5,438", "5,170", "100%"],
+          ["Net fee revenues (after contract amortization)", "5,303", "5,067", ""]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: Marriott's 9.9% margin is really much higher",
+      "paras": [
+        "Step 1, headline margin. Net income of $2,601 million divided by total revenue of $26,186 million is 0.0993, a <strong>9.9 percent net margin</strong>, the figure shown in our sector table.",
+        "Step 2, pass-through share. $19,204 million of cost reimbursement revenue divided by $26,186 million is 0.7334, so <strong>73.3 percent</strong> of Marriott's reported revenue is reimbursement.",
+        "Step 3, revenue Marriott keeps. $26,186 million minus $19,204 million is $6,982 million, which equals net fee revenues ($5,303 million) plus owned, leased and other revenue ($1,679 million). Net income of $2,601 million divided by $6,982 million is 0.3725, a <strong>37.3 percent margin</strong>.",
+        "Step 4, the RevPAR behind the fees. Comparable systemwide worldwide occupancy was 69.3 percent in 2025 and average daily rate was $185.81. Occupancy times rate: 0.693 x $185.81 = $128.77, in line with the reported RevPAR of $128.80 (occupancy is rounded). Worldwide RevPAR rose 2.0 percent, but only 0.7 percent in the U.S. and Canada, where the 10-K cites softer select-service demand and fewer government trips.",
+        "The lesson: Marriott's pass-through share (73.3 percent) is much larger than Hilton's (58.9 percent), so Marriott looks less profitable on a headline basis even though it keeps a bigger share of the revenue it controls."
+      ]
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "In 2026 Marriott signed new multi-year U.S. co-branded card agreements with JPMorgan Chase and American Express. Its third-quarter 10-Q says it expects them to lift total revenue in future periods, mainly in cost reimbursement revenue and then franchise fees. Co-branded card fees already added $200 million to franchise fees in the first nine months of 2026.",
+        "Nine-month 2026 net fee revenues rose 13 percent to $4,434 million from $3,927 million, while net income rose 2.4 percent to $2,208 million from $2,156 million. Worldwide RevPAR rose 4.8 percent over the nine months and 7.4 percent in the U.S. and Canada in the third quarter. The ongoing Middle East conflict weighed on that region. The system reached 10,241 properties and 1,833,801 rooms at September 30, 2026, and Marriott now expects full-year 2026 net rooms growth toward the low end of its 4.5 to 5.0 percent range."
+      ]
+    },
+    {
+      "h": "Common misconceptions",
+      "paras": [
+        "<strong>\"Marriott makes most of its money running hotels.\"</strong> Franchise fees were 61.1 percent of 2025 gross fees. Managed hotels pay base and incentive fees, but the franchised side, including card-related fees, grows faster.",
+        "<strong>\"Bonvoy points are just a marketing cost.\"</strong> They are a debt to members. Marriott's liability for its guest loyalty program reached $7,992 million at December 31, 2025, up $473 million in a year, and the company recognized $3,160 million of revenue during 2025 that had been deferred at the end of 2024.",
+        "<strong>\"A low cash balance means trouble.\"</strong> Marriott ended 2025 with $358 million of cash but generated $3,212 million of operating cash flow, and it repurchased 12.1 million shares for $3.3 billion in 2025. Owners pay for the buildings, so Marriott funds buybacks from operating cash flow rather than keeping a large cash pile."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "Before you redeem Bonvoy points, test the value with our <a href=\"/calculators/points-cpm/\">points value calculator</a> and the <a href=\"/guides/frequent-flyer-points-cents-per-point-valuation-guide/\">cents-per-point guide</a>; Bonvoy points can also be moved into airline miles, so compare both uses.",
+        "For a side-by-side on the same fee model, read our <a href=\"/airlines/hlt/\">Hilton profile</a>. For the companies that sell Marriott rooms alongside rentals, see <a href=\"/airlines/bkng/\">Booking Holdings</a> and <a href=\"/airlines/abnb/\">Airbnb</a>. The <a href=\"/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/\">travel profit scoreboard</a> places Marriott's 9.9 percent margin next to airlines, and <a href=\"/tsa/\">TSA checkpoint volumes</a> track U.S. air travel day by day."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much profit did Marriott make in 2025?",
+      "a": "Marriott reported net income of $2,601 million on revenue of $26,186 million in fiscal 2025, a 9.9 percent net margin. Diluted earnings per share were $9.51, up from $8.33 in 2024."
+    },
+    {
+      "q": "Why is Marriott's revenue so much bigger than Hilton's?",
+      "a": "Mostly because of pass-through accounting. Marriott booked $19,204 million of cost reimbursement revenue in 2025 against Hilton's $7,085 million; excluding it, Marriott kept $6,982 million and Hilton $4,954 million."
+    },
+    {
+      "q": "How many hotels does Marriott own?",
+      "a": "Very few. At December 31, 2025 Marriott owned or leased 51 hotels with 14,406 rooms, out of 9,805 properties in its system. It franchised or licensed 7,644 properties and managed 1,966."
+    },
+    {
+      "q": "Which banks issue Marriott Bonvoy credit cards in the U.S.?",
+      "a": "JPMorgan Chase and American Express, under new multi-year agreements signed in 2026. Marriott also licenses Bonvoy card programs in other countries, including Japan, the United Arab Emirates, China and Canada, for 11 countries in total."
+    },
+    {
+      "q": "How big is Marriott's development pipeline?",
+      "a": "Marriott had more than 4,200 properties and over 634,000 rooms in its pipeline at the end of the third quarter of 2026, with 44 percent of those rooms under construction. Over half of the pipeline rooms were outside the U.S. and Canada."
+    }
+  ],
+  "sources": [
+    { "title": "Marriott International Form 10-K for fiscal 2025", "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000007/mar-20251231.htm", "publisher": "SEC EDGAR" },
+    { "title": "Marriott International Form 10-Q for the quarter ended September 30, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1048286/000104828626000043/mar-20260930.htm", "publisher": "SEC EDGAR" }
+  ]
+}

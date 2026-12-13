@@ -1,0 +1,130 @@
+{
+  "slug": "ccl",
+  "updated": "2026-12-13",
+  "title": "Carnival (CCL) Financials: Fiscal 2025 10-K Explained",
+  "metaDescription": "Carnival's fiscal 2025 10-K in plain English: $26.6B revenue, fuel and debt math, the 2026 Bermuda unification, and why its year ends November 30.",
+  "sections": [
+    {
+      "h": "What Carnival is, and when its year ends",
+      "paras": [
+        "Carnival owns eight cruise lines: Carnival Cruise Line, Princess, Holland America and Seabourn in its North America segment, and AIDA, Costa, P&O Cruises and Cunard in Europe. On November 30, 2025 it operated 94 ships with 272,380 lower berths, and it carried 13.6 million passengers that fiscal year.",
+        "Carnival's fiscal year ends <strong>November 30</strong>, not December 31. Every annual figure on this page labeled fiscal 2025 covers December 1, 2024 through November 30, 2025, so it is not a clean match for calendar-year rivals such as <a href=\"/airlines/rcl/\">Royal Caribbean</a>. Fiscal 2026 closed on November 30, 2026; its 10-K had not been filed as of this page's review date (the fiscal 2025 10-K was filed January 27, 2026)."
+      ]
+    },
+    {
+      "h": "How Carnival makes and spends money",
+      "paras": [
+        "Fiscal 2025 revenue was a record <strong>$26.62 billion</strong>. Cruise tickets brought in $17.42 billion (65%). The other $9.20 billion (35%) came from onboard and other spending: drinks, casinos, shore excursions, Wi-Fi, spas and specialty dining. Onboard revenue grew 7.5%, faster than tickets at 5.8%.",
+        "Running the ships cost $15.95 billion. The largest pieces were other operating costs such as port fees and dry-docks ($3.90 billion), travel-agent commissions and transportation ($3.33 billion), crew payroll ($2.59 billion) and fuel ($1.81 billion). Selling and administration added $3.40 billion and depreciation $2.79 billion, leaving operating income of $4.48 billion, up 25%.",
+        "Debt is what separates operating profit from net profit. Interest expense was $1.35 billion, down from $1.76 billion in fiscal 2024, and refinancing cost another $409 million in debt extinguishment charges. Net income was <strong>$2.76 billion</strong>, a 10.4% net margin. Guests also pay well ahead of sailing: customer deposits stood at $6.83 billion at year end."
+      ],
+      "table": {
+        "caption": "Carnival fiscal 2025 (year ended Nov. 30, 2025) vs fiscal 2024, from the Form 10-K",
+        "headers": [
+          "Line",
+          "FY2024",
+          "FY2025"
+        ],
+        "rows": [
+          [
+            "Passenger ticket revenue",
+            "$16.46B",
+            "$17.42B"
+          ],
+          [
+            "Onboard and other revenue",
+            "$8.56B",
+            "$9.20B"
+          ],
+          [
+            "Fuel expense",
+            "$2.01B",
+            "$1.81B"
+          ],
+          [
+            "Operating income",
+            "$3.57B",
+            "$4.48B"
+          ],
+          [
+            "Interest expense",
+            "$1.76B",
+            "$1.35B"
+          ],
+          [
+            "Net income",
+            "$1.92B",
+            "$2.76B"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: what a fuel price move costs Carnival",
+      "paras": [
+        "The 10-K's statistics table gives both inputs for fiscal 2025: fuel consumption of <strong>2.8 million metric tons</strong> and an average cost of <strong>$610 per metric ton</strong>, excluding emission allowances.",
+        "<strong>Step 1, check the base:</strong> 2.8 million tons x $610 = $1,708 million. The income statement shows fuel of $1,808 million. The roughly $100 million gap fits the filing's own explanation that the fuel line also includes delivery costs and emission allowances; EU emissions trading alone cost $91 million in fiscal 2025.",
+        "<strong>Step 2, the sensitivity:</strong> a $100 per ton rise across the year is 2.8 million x $100 = <strong>$280 million</strong>. That equals about 10% of fiscal 2025 net income ($280 million / $2,760 million = 10.1%).",
+        "<strong>Step 3, see it happen:</strong> in the three months ended August 31, 2026 (fiscal Q3 2026), fuel averaged $826 a ton against $607 a year earlier. With consumption of about 0.7 million tons, that is 0.7 million x $219 = $153 million of extra cost. The reported fuel line rose $164 million, from $451 million to $615 million; the 10-Q rounds tonnage to one decimal, which accounts for part of the gap.",
+        "Carnival's filings describe managing fuel price risk by using less fuel (fleet changes, efficiency and itinerary planning) rather than describing a fuel swap program. Consumption per thousand berth-days fell from 30.9 tons in fiscal 2024 to 29.2 in fiscal 2025, which saved $109 million by the 10-K's count."
+      ]
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "In December 2025, Carnival finished a $19 billion refinancing plan and said total debt was down more than $10 billion from its January 2023 peak. It reinstated its dividend with an initial $0.15 per share, paid February 27, 2026.",
+        "In May 2026 it merged its old dual listing (Carnival Corporation in the US and Carnival plc in London) into one company, <strong>Carnival Corporation Ltd.</strong>, listed only on the New York Stock Exchange. It also moved its legal home from Panama to Bermuda. The 10-Q says the business itself did not change.",
+        "Fiscal Q3 2026 revenue rose 3.5% to $8.44 billion and net income rose to $1.92 billion from $1.85 billion, but operating income slipped to $2.22 billion from $2.27 billion as fuel costs climbed. Long-term debt including the current portion fell to $23.91 billion at August 31, 2026, from $26.64 billion at November 30, 2025. Carnival expects EU emissions costs of about $160 million in 2026, up from $91 million, as the rules phase in fully."
+      ]
+    },
+    {
+      "h": "Common misconceptions",
+      "paras": [
+        "<strong>\"105% occupancy means overbooked ships.\"</strong> Cruise lines count capacity as two guests per cabin. Fiscal 2025 had 101.7 million passenger cruise days against 96.5 million available lower berth days, or 105.4%, because many cabins held a third or fourth guest.",
+        "<strong>\"Carnival's lower margin means emptier ships.\"</strong> Its ships ran above 100% full. Two differences from Royal Caribbean's 23.8% margin show up in the filings: price and financing. Carnival earned about $262 of revenue per passenger cruise day ($26,622 million / 101.7 million), against about $306 at Royal Caribbean in calendar 2025, and it carried $1.35 billion of interest expense against Royal Caribbean's $992 million.",
+        "<strong>\"Fiscal 2025 means calendar 2025.\"</strong> It ends November 30. Comparing Carnival's fiscal 2025 with a December-year rival mixes in a different December."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "A typical fiscal 2025 Carnival guest generated about $1,958 in revenue ($26,622 million / 13.6 million passengers) on a cruise averaging about 7.5 days (101.7 million cruise days / 13.6 million passengers). Compare that model with <a href=\"/airlines/rcl/\">Royal Caribbean's page</a> and the margin rankings in our <a href=\"/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/\">travel scoreboard story</a>.",
+        "Loyalty changes are covered in our story on <a href=\"/news/carnival-pulls-platinum-perks-on-2-nov-29-sailings-citing-too-many-elites/\">Carnival pulling Platinum perks on two sailings</a>. For fly-in cruise trips, check delays at <a href=\"/airports/mia/\">Miami</a>, <a href=\"/airports/mco/\">Orlando</a> and <a href=\"/airports/sea/\">Seattle</a>, three of the airports FlightQuant tracks, before booking a same-day flight to the port."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "When does Carnival's fiscal year end?",
+      "a": "November 30. Fiscal 2025 ran from December 1, 2024 to November 30, 2025, and that 10-K was filed January 27, 2026. Quarters end in February, May, August and November."
+    },
+    {
+      "q": "How much does Carnival spend on fuel?",
+      "a": "$1.81 billion in fiscal 2025, about 6.8% of revenue, down from $2.01 billion in fiscal 2024. It burned about 2.8 million metric tons at an average $610 per ton before emission allowances."
+    },
+    {
+      "q": "Does Carnival pay a dividend again?",
+      "a": "Yes. In December 2025 its boards reinstated the quarterly dividend with an initial $0.15 per share, paid February 27, 2026. Carnival paid no dividend during fiscal 2025."
+    },
+    {
+      "q": "What is Carnival Corporation Ltd.?",
+      "a": "It is the single company that replaced Carnival's dual listed structure in May 2026. Carnival plc holders got the new shares one for one, the London listing ended, and the company is now incorporated in Bermuda and listed only on the NYSE."
+    },
+    {
+      "q": "How much debt does Carnival have?",
+      "a": "$23.91 billion of long-term debt including the current portion at August 31, 2026, per its fiscal Q3 2026 10-Q. That compares with $26.64 billion at November 30, 2025."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Carnival Corporation & plc Form 10-K for fiscal year ended November 30, 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000007/ccl-20251130.htm",
+      "publisher": "SEC EDGAR"
+    },
+    {
+      "title": "Carnival Corporation Ltd. Form 10-Q for the quarter ended August 31, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000107/ccl-20260831.htm",
+      "publisher": "SEC EDGAR"
+    }
+  ]
+}

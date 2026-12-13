@@ -1,74 +1,364 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import tsaData from '../../data/tsa_volumes.json';
+import ChartFigure from '../../components/ChartFigure.astro';
+import news from '../../data/news.json';
+import {
+  years, curYear, priorYear, latest, latestDate, fetchedAt, rollingWindow, ytd, MONTHS, monthTotals, daysInMonth,
+  weeklyAverages, topDays, topDaysYear, weekdayAverages, HOLIDAYS, holidayYears, get, shift,
+  fmtDate, fmtPct, fmtN, fmtM,
+} from '../../lib/tsa';
 
-const maxRecent = Math.max(...tsaData.recentDays.map((d) => d.passengers), 1);
+const pct = (a?: number, b?: number) => (a !== undefined && b ? ((a - b) / b) * 100 : undefined);
+
+const w7 = rollingWindow(7, '7-day average');
+const w28 = rollingWindow(28, '28-day average');
+const w91 = rollingWindow(91, '13-week average');
+const windows = [w7, w28, w91];
+const latestYoy = pct(latest.n, latest.prior);
+const latestVs2019 = pct(latest.n, latest.base2019);
+
+// Last 21 days with YoY
+const recent = Array.from({ length: 21 }, (_, i) => shift(latestDate, -i))
+  .map((d) => ({ d, n: get(d), p: get(shift(d, -364)) }))
+  .filter((r) => r.n !== undefined);
+
+// Weekly chart (Jan 1 weeks) for every year on file
+const weekly = years.map((y) => ({ name: y, data: weeklyAverages(y) }));
+const nWeeks = Math.max(...weekly.map((s) => s.data.length));
+const weekLabels = Array.from({ length: nWeeks }, (_, w) => {
+  const d = new Date(Date.UTC(2026, 0, 1 + w * 7));
+  const prev = new Date(Date.UTC(2026, 0, 1 + (w - 1) * 7));
+  return w === 0 || d.getUTCMonth() !== prev.getUTCMonth() ? MONTHS[d.getUTCMonth()] : '';
+});
+const weeklyChart = {
+  type: 'line' as const,
+  title: 'Average daily TSA screenings by week of the year',
+  categories: weekLabels,
+  series: weekly.map((s) => ({ name: s.name, data: s.data.map((v) => Math.round(v / 1000) / 1000) })),
+  y_axis_format: 'M',
+  footnote: `Millions of people screened per day, averaged over each 7-day week starting January 1. ${curYear} runs through ${fmtDate(latestDate)}. Source: TSA.`,
+};
+
+// Monthly table: current year vs prior, plus 2024 and 2019
+const mCur = monthTotals(curYear);
+const mPrior = monthTotals(priorYear);
+const m24 = monthTotals('2024');
+const m19 = monthTotals('2019');
+const monthRows = MONTHS.map((m, i) => {
+  const complete = mCur[i].days === daysInMonth(Number(curYear), i);
+  return { m, cur: mCur[i], prior: mPrior[i].total, y24: m24[i].total, y19: m19[i].total, complete };
+}).filter((r) => r.cur.days > 0);
+
+const monthlyChart = {
+  type: 'bar' as const,
+  title: `Monthly TSA screenings, ${curYear} vs ${priorYear} and 2019`,
+  categories: monthRows.filter((r) => r.complete).map((r) => r.m),
+  series: [
+    { name: curYear, data: monthRows.filter((r) => r.complete).map((r) => Math.round(r.cur.total / 1e5) / 10) },
+    { name: priorYear, data: monthRows.filter((r) => r.complete).map((r) => Math.round(r.prior / 1e5) / 10) },
+    { name: '2019', data: monthRows.filter((r) => r.complete).map((r) => Math.round(r.y19 / 1e5) / 10) },
+  ],
+  y_axis_format: 'M',
+  footnote: 'Millions of people screened per calendar month. Complete months only. Source: TSA.',
+};
+
+const busiest = topDays(10);
+const busiestCur = topDaysYear(curYear, 5);
+const weekdays = weekdayAverages(curYear);
+const wdSorted = [...weekdays].sort((a, b) => b.avg - a.avg);
+
+const holidays = HOLIDAYS.map((h) => ({ ...h, rows: holidayYears.map((y) => h.get(y)) }));
+const tg = holidays.find((h) => h.name === 'Thanksgiving week')!;
+const tgCur = tg.rows.find((r) => String(r.year) === curYear)!;
+const tgPrior = tg.rows.find((r) => String(r.year) === priorYear)!;
+
+// Months above / below last year
+const fullMonths = monthRows.filter((r) => r.complete);
+const monthsUp = fullMonths.filter((r) => r.cur.total > r.prior).map((r) => r.m);
+const monthsDown = fullMonths.filter((r) => r.cur.total <= r.prior).map((r) => r.m);
+
+const monthSentence = ` Of the ${fullMonths.length} complete months, ${monthsUp.length} (${monthsUp.join(', ') || 'none'}) ${monthsUp.length === 1 ? 'was' : 'were'} above ${priorYear} and ${monthsDown.length} (${monthsDown.join(', ') || 'none'}) ${monthsDown.length === 1 ? 'was' : 'were'} at or below it.`;
+const busiestWd = busiest.map(([d]) => new Date(d + 'T00:00:00Z').getUTCDay());
+const nSun = busiestWd.filter((w) => w === 0).length;
+const otherNames = [...new Set(busiestWd.filter((w) => w !== 0).map((w) => ['Sundays', 'Mondays', 'Tuesdays', 'Wednesdays', 'Thursdays', 'Fridays', 'Saturdays'][w]))];
+const otherDays = otherNames.length ? otherNames.join(' and ') : 'none';
+
+const related = (news as any[])
+  .filter((s) => s.category === 'TSA & Demand' || /\bTSA\b/.test(s.title))
+  .sort((a, b) => (a.publishedAt < b.publishedAt ? 1 : -1))
+  .slice(0, 6);
+
+const updated = fetchedAt.slice(0, 10);
+const faqs = [
+  {
+    q: 'How many people does TSA screen a day?',
+    a: `In ${curYear} TSA has averaged ${fmtN(Math.round(ytd.total / ytd.days))} people a day at its checkpoints through ${fmtDate(latestDate)}. Over the latest 7 days the average was ${fmtN(w7.avg)}.`,
+  },
+  {
+    q: 'What is the busiest day ever at TSA checkpoints?',
+    a: `The highest count in the years on this page (2019 and 2024 onward) is ${fmtN(busiest[0][1])} people on ${fmtDate(busiest[0][0])}. ${nSun} of the 10 busiest days in the list above are Sundays.`,
+  },
+  {
+    q: `Is air travel up or down in ${curYear}?`,
+    a: `${ytd.yoy < 0 ? 'Down' : 'Up'} ${Math.abs(ytd.yoy).toFixed(1)}% at TSA checkpoints. Year to date through ${fmtDate(latestDate)}, TSA screened ${fmtM(ytd.total, 1)} people, ${fmtPct(ytd.yoy)} versus the same weekday-matched span of ${priorYear} (${fmtM(ytd.prior, 1)}).`,
+  },
+  {
+    q: 'Why compare with 364 days earlier instead of the same date?',
+    a: 'Because travel depends on the day of the week. 364 days is exactly 52 weeks, so a Sunday is always compared with a Sunday. TSA uses the same convention on its own page.',
+  },
+  {
+    q: 'Do TSA numbers count passengers or trips?',
+    a: 'They count people screened at TSA checkpoints. A traveler connecting without leaving the secure area is screened once, so the count is lower than airline passenger totals, which count each flight boarded.',
+  },
+];
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'TSA checkpoint travel numbers: daily tracker',
+  description: `Daily TSA checkpoint screening counts for 2019, 2024, ${priorYear} and ${curYear} with year-over-year change, rolling averages, monthly totals and holiday comparisons.`,
+  url: 'https://flightquant.com/tsa/',
+  dateModified: updated,
+  creator: { '@type': 'Organization', name: 'FlightQuant' },
+  isBasedOn: 'https://www.tsa.gov/travel/passenger-volumes',
+  temporalCoverage: `2019-01-01/${latestDate}`,
+};
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
 ---
 
 <BaseLayout
-  title="TSA Daily Checkpoint Passenger Volumes (2026 Live Tracker)"
-  description="Official daily US Transportation Security Administration (TSA) checkpoint passenger screening counts, 7-day moving average, and 2026 peak holiday travel days."
+  title={`TSA Checkpoint Numbers Today: Daily Tracker vs ${priorYear} and 2019`}
+  description={`TSA screened ${fmtN(latest.n)} people on ${fmtDate(latestDate, false)} (${fmtPct(latestYoy)} vs last year). Daily counts, 7- and 28-day averages, YTD, busiest days and holiday weeks since 2019.`}
+  jsonLd={[datasetSchema, faqSchema]}
 >
   <div class="page-header">
-    <p class="eyebrow">Official TSA Checkpoint Telemetry</p>
-    <h1>TSA Daily Passenger Throughput Monitor</h1>
+    <p class="eyebrow">TSA &amp; Demand data</p>
+    <h1>TSA Checkpoint Travel Numbers: Daily Tracker</h1>
     <p class="lead">
-      Tracking {tsaData.totalDaysTracked} days of official Transportation Security Administration (TSA) airport checkpoint screenings across the United States.
+      How many people TSA screened at US airport checkpoints, day by day, compared with the same weekday last year and
+      with 2019. Latest TSA day: <strong>{fmtDate(latestDate)}</strong>. Data checked {updated}.
     </p>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
-      <div class="kpi-label">Latest Daily Count</div>
-      <div class="kpi-value">{tsaData.latest ? tsaData.latest.passengers.toLocaleString() : 'N/A'}</div>
-      <div class="kpi-sub">Date: {tsaData.latest?.date}</div>
+      <div class="kpi-label">Latest day</div>
+      <div class="kpi-value">{fmtN(latest.n)}</div>
+      <div class="kpi-sub">{fmtDate(latestDate)} · {fmtPct(latestYoy)} vs {fmtDate(latest.priorDate, false)}, {priorYear}</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">7-Day Average</div>
-      <div class="kpi-value">{tsaData.avg7Day.toLocaleString()}</div>
-      <div class="kpi-sub">Daily screened travelers</div>
+      <div class="kpi-label">7-day average</div>
+      <div class="kpi-value">{fmtN(w7.avg)}</div>
+      <div class="kpi-sub">{fmtPct(w7.yoy)} vs last year · {fmtPct(w7.vs2019)} vs 2019</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">2026 YTD Peak Day</div>
-      <div class="kpi-value" style="color:var(--amber);">{tsaData.ytdPeak ? tsaData.ytdPeak.passengers.toLocaleString() : 'N/A'}</div>
-      <div class="kpi-sub">Recorded {tsaData.ytdPeak?.date}</div>
+      <div class="kpi-label">28-day average</div>
+      <div class="kpi-value">{fmtN(w28.avg)}</div>
+      <div class="kpi-sub">{fmtPct(w28.yoy)} vs last year · {fmtPct(w28.vs2019)} vs 2019</div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Days Tracked (YTD)</div>
-      <div class="kpi-value">{tsaData.totalDaysTracked}</div>
-      <div class="kpi-sub">Source: tsa.gov</div>
+      <div class="kpi-label">{curYear} year to date</div>
+      <div class="kpi-value">{fmtM(ytd.total, 1)}</div>
+      <div class="kpi-sub">{fmtPct(ytd.yoy)} vs {priorYear} · {ytd.days} days</div>
     </div>
   </div>
 
-  <div class="table-wrap">
+  <section class="prose" style="max-width:820px;margin-bottom:24px;">
+    <h2>Where checkpoint traffic stands</h2>
+    <p>
+      TSA screened <strong>{fmtN(latest.n)}</strong> people on {fmtDate(latestDate)}, against {fmtN(latest.prior)} on the
+      matching {fmtDate(latest.priorDate, false)} in {priorYear}, a change of {fmtPct(latestYoy)}. On the same weekday in
+      2019 ({fmtDate(latest.base2019Date)}) the count was {fmtN(latest.base2019)}, so the latest day is {fmtPct(latestVs2019)}
+      against the pre-pandemic baseline.
+    </p>
+    <p>
+      Single days swing with weather, holidays and the calendar, so the rolling averages are the better read. The 7-day
+      average is {fmtN(w7.avg)} a day ({fmtPct(w7.yoy)} vs last year), the 28-day average is {fmtN(w28.avg)} ({fmtPct(w28.yoy)}),
+      and the 13-week average is {fmtN(w91.avg)} ({fmtPct(w91.yoy)}). Year to date, {curYear} is {Math.abs(ytd.yoy).toFixed(1)}% {ytd.yoy < 0 ? 'behind' : 'ahead of'}
+      {priorYear}: {fmtM(ytd.total, 1)} screenings in {ytd.days} days versus {fmtM(ytd.prior, 1)} in the weekday-matched span.
+      {fullMonths.length > 0 && (
+        <>{monthSentence}</>
+      )}
+    </p>
+  </section>
+
+  <div class="table-wrap" style="margin-bottom:28px;">
     <table>
+      <caption style="text-align:left;padding:8px 0;font-weight:700;">Rolling averages vs last year and 2019</caption>
       <thead>
-        <tr>
-          <th>Date</th>
-          <th class="num">Screened Passengers</th>
-          <th style="width:45%;">Relative Daily Volume</th>
-          <th>Load Tier</th>
-        </tr>
+        <tr><th>Window</th><th class="num">{curYear}</th><th class="num">{priorYear}</th><th class="num">Change</th><th class="num">2019</th><th class="num">vs 2019</th></tr>
       </thead>
       <tbody>
-        {tsaData.recentDays.map((d) => {
-          const pct = Math.round((d.passengers / maxRecent) * 100);
-          const tier = d.passengers >= 2700000 ? 'Peak Holiday' : d.passengers >= 2300000 ? 'Heavy' : 'Normal';
-          const cls = d.passengers >= 2700000 ? 'badge-red' : d.passengers >= 2300000 ? 'badge-amber' : 'badge-green';
-          return (
-            <tr>
-              <td class="mono" style="font-weight:700;">{d.date}</td>
-              <td class="num" style="font-weight:700;">{d.passengers.toLocaleString()}</td>
-              <td>
-                <div style="background:var(--surface-alt);border-radius:4px;height:10px;overflow:hidden;">
-                  <div style={`width:${pct}%;height:100%;background:var(--navy);`}></div>
-                </div>
-              </td>
-              <td><span class:list={['badge', cls]}>{tier}</span></td>
-            </tr>
-          );
-        })}
+        {windows.map((w) => (
+          <tr>
+            <td>{w.label}</td>
+            <td class="num">{fmtN(w.avg)}</td>
+            <td class="num">{fmtN(w.avgPrior)}</td>
+            <td class="num">{fmtPct(w.yoy)}</td>
+            <td class="num">{fmtN(w.avg2019)}</td>
+            <td class="num">{fmtPct(w.vs2019)}</td>
+          </tr>
+        ))}
       </tbody>
     </table>
   </div>
+
+  <ChartFigure chart={weeklyChart} />
+
+  <section style="margin:28px 0;">
+    <h2>Last 21 days</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Date</th><th class="num">Screened</th><th>Same weekday {priorYear}</th><th class="num">Then</th><th class="num">Change</th></tr>
+        </thead>
+        <tbody>
+          {recent.map((r) => {
+            const ch = pct(r.n, r.p);
+            return (
+              <tr>
+                <td class="mono">{fmtDate(r.d)}</td>
+                <td class="num" style="font-weight:700;">{fmtN(r.n)}</td>
+                <td class="mono">{fmtDate(shift(r.d, -364), false)}</td>
+                <td class="num">{fmtN(r.p)}</td>
+                <td class="num"><span class:list={['badge', ch !== undefined && ch >= 0 ? 'badge-green' : 'badge-red']}>{fmtPct(ch)}</span></td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Monthly totals</h2>
+    <ChartFigure chart={monthlyChart} />
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Month</th><th class="num">{curYear}</th><th class="num">{priorYear}</th><th class="num">Change</th><th class="num">2024</th><th class="num">2019</th></tr>
+        </thead>
+        <tbody>
+          {monthRows.map((r) => (
+            <tr>
+              <td>{r.m}{!r.complete && <> (1-{r.cur.days})</>}</td>
+              <td class="num">{fmtN(r.cur.total)}</td>
+              <td class="num">{r.complete ? fmtN(r.prior) : 'partial'}</td>
+              <td class="num">{r.complete ? fmtPct(pct(r.cur.total, r.prior)) : 'n/a'}</td>
+              <td class="num">{fmtN(r.y24)}</td>
+              <td class="num">{fmtN(r.y19)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--ink-muted);margin-top:8px;">Monthly totals use calendar months, so a month with one extra weekend day can look stronger. The daily and rolling comparisons above match weekdays.</p>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Holiday travel periods</h2>
+    <p style="max-width:820px;">
+      Each period is defined the same way every year, so the totals compare like with like. Thanksgiving week {curYear}
+      totaled {fmtM(tgCur.total)} screenings, {fmtPct(pct(tgCur.total, tgPrior.total))} versus {fmtM(tgPrior.total)} in {priorYear}.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Period</th>{holidayYears.map((y) => <th class="num">{y}</th>)}<th class="num">{curYear} vs {priorYear}</th></tr>
+        </thead>
+        <tbody>
+          {holidays.map((h) => {
+            const c = h.rows.find((r) => String(r.year) === curYear);
+            const p = h.rows.find((r) => String(r.year) === priorYear);
+            return (
+              <tr>
+                <td><strong>{h.name}</strong><br /><span style="font-size:12px;color:var(--ink-muted);">{h.rule}</span></td>
+                {h.rows.map((r) => <td class="num">{r.total ? fmtM(r.total) : 'not yet'}</td>)}
+                <td class="num">{fmtPct(pct(c?.total, p?.total))}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--ink-muted);margin-top:8px;">The 2019 year-end period runs into January 2020, which is not on file. The {curYear} period fills in as TSA posts the days.</p>
+  </section>
+
+  <section style="margin:28px 0;">
+    <h2>Busiest days on record</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Date</th><th class="num">Screened</th></tr></thead>
+        <tbody>
+          {busiest.map(([d, n], i) => (
+            <tr><td>{i + 1}</td><td class="mono">{fmtDate(d)}</td><td class="num">{fmtN(n)}</td></tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <p style="font-size:13px;color:var(--ink-muted);margin-top:8px;">Across the years on this page (2019, 2024, {priorYear}, {curYear}). {curYear}'s busiest day so far: {fmtN(busiestCur[0][1])} on {fmtDate(busiestCur[0][0])}.</p>
+  </section>
+
+  <section class="prose" style="max-width:820px;margin:28px 0;">
+    <h2>What it means if you are flying</h2>
+    <p>
+      In {curYear}, <strong>{wdSorted[0].day}</strong> has been the busiest day of the week at checkpoints, averaging
+      {fmtN(wdSorted[0].avg)} people, followed by {wdSorted[1].day} ({fmtN(wdSorted[1].avg)}). The quietest has been
+      <strong>{wdSorted[6].day}</strong> at {fmtN(wdSorted[6].avg)}, {Math.abs(pct(wdSorted[6].avg, wdSorted[0].avg)!).toFixed(1)}% below the
+      peak day. If your dates are flexible, a {wdSorted[6].day} or {wdSorted[5].day} trip puts you among far fewer people at the checkpoint.
+    </p>
+    <p>
+      {nSun} of the 10 busiest days on record are Sundays (see the list above), and the
+      rest are {otherDays}. On days like those, plan for longer lines and check your airport's
+      <a href="/airports/">live FAA delay status</a> before leaving. If a delay turns into a cancellation, our
+      <a href="/calculators/">refund and compensation calculators</a> show what the airline owes you.
+    </p>
+  </section>
+
+  <div class="table-wrap" style="max-width:520px;margin-bottom:28px;">
+    <table>
+      <caption style="text-align:left;padding:8px 0;font-weight:700;">Average daily screenings by weekday, {curYear}</caption>
+      <thead><tr><th>Weekday</th><th class="num">Average</th></tr></thead>
+      <tbody>{weekdays.map((w) => <tr><td>{w.day}</td><td class="num">{fmtN(w.avg)}</td></tr>)}</tbody>
+    </table>
+  </div>
+
+  {related.length > 0 && (
+    <section style="margin:28px 0;">
+      <h2>Our reporting on the numbers</h2>
+      <ul>
+        {related.map((s) => (
+          <li><a href={`/news/${s.slug}/`}>{s.title}</a> <span style="font-size:12px;color:var(--ink-muted);">({s.publishedAt.slice(0, 10)})</span></li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <section class="prose" style="max-width:820px;margin:28px 0;">
+    <h2>Questions</h2>
+    {faqs.map((f) => (<><h3>{f.q}</h3><p>{f.a}</p></>))}
+
+    <h2>Method and source</h2>
+    <p>
+      Daily counts come from TSA's <a href="https://www.tsa.gov/travel/passenger-volumes" rel="nofollow">checkpoint travel numbers</a>
+      page and its yearly archive pages (for example <a href="https://www.tsa.gov/travel/passenger-volumes/2019" rel="nofollow">2019</a>).
+      This page shows the latest day TSA has posted ({fmtDate(latestDate)}) and is refreshed with each FlightQuant newsroom update.
+    </p>
+    <p>
+      Year-over-year figures compare each day with the same weekday 364 days earlier. The 2019 baseline uses the same
+      weekday 365 weeks (2,555 days) earlier. Rolling averages are simple means of the last 7, 28 and 91 days. Year to date
+      runs from January 1 to the latest day and is compared with the weekday-matched span of {priorYear}. Holiday periods
+      use the fixed rules shown in the holiday table. Monthly totals are calendar months.
+    </p>
+    <p>
+      Worked example: the seven daily counts ending {fmtDate(latestDate)} add up to {fmtN(w7.sum)}. Divided by 7, that is
+      an average of {fmtN(w7.avg)} a day. The same seven weekdays a year earlier add up to {fmtN(w7.sumPrior)}, or
+      {fmtN(w7.avgPrior)} a day. The change is ({fmtN(w7.sum)} minus {fmtN(w7.sumPrior)}) divided by {fmtN(w7.sumPrior)},
+      which is {fmtPct(w7.yoy)}.
+    </p>
+  </section>
 </BaseLayout>

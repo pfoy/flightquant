@@ -1,0 +1,172 @@
+{
+  "slug": "abnb",
+  "updated": "2026-12-13",
+  "title": "Airbnb (ABNB) Financials: 2025 10-K Explained",
+  "metaDescription": "How Airbnb makes money, from its 2025 10-K: $91.3B booked, $12.2B revenue, a 13.4% cut of each booking, and what 2026 filings show about growth.",
+  "sections": [
+    {
+      "h": "What Airbnb is, in two sentences",
+      "paras": [
+        "Airbnb runs an online marketplace where more than 5 million hosts (per its 2025 Form 10-K) rent out homes, rooms, experiences and services to guests in over 220 countries and regions. It owns none of those homes; it earns service fees on each booking and pays almost nothing for physical assets.",
+        "That model is the opposite of the airlines and cruise lines elsewhere on FlightQuant. Airbnb has no fuel bill and no fleet, and in fiscal 2025 (the calendar year) it spent only $33 million on property and equipment. As a result, free cash flow of $4.61 billion was almost identical to operating cash flow of $4.65 billion."
+      ]
+    },
+    {
+      "h": "Where the money comes from and where it goes",
+      "paras": [
+        "Guests booked <strong>$91.27 billion</strong> of stays, experiences and services in 2025. Airbnb calls this Gross Booking Value (GBV), and it includes host earnings, cleaning fees, taxes and Airbnb's own fees. Only the fee portion, net of incentives and refunds, becomes revenue: <strong>$12.24 billion</strong> in 2025, up 10%. Revenue is booked when the guest checks in, not when the booking is made.",
+        "The biggest costs are people and promotion, not physical operations. Sales and marketing was $2.59 billion (21% of revenue), product development $2.35 billion, and cost of revenue $2.09 billion, mostly card-processing fees. Stock-based compensation, spread across those lines, was $1.59 billion. Operating income was $2.54 billion, flat with 2024.",
+        "Net income fell 5% to $2.51 billion, a 20.5% net margin. The 10-K points to higher pay and marketing spend plus lower interest income, which dropped from $818 million to $705 million as rates fell. Airbnb earns interest on its own cash and on guest money it holds before stays happen, so rate cuts hit its bottom line directly."
+      ],
+      "table": {
+        "caption": "Airbnb fiscal 2025 vs 2024, from the 2025 Form 10-K (USD)",
+        "headers": [
+          "Metric",
+          "FY2024",
+          "FY2025",
+          "Change"
+        ],
+        "rows": [
+          [
+            "Nights and Seats Booked",
+            "492M",
+            "533M",
+            "+8%"
+          ],
+          [
+            "Gross Booking Value",
+            "$81.78B",
+            "$91.27B",
+            "+12%"
+          ],
+          [
+            "Revenue",
+            "$11.10B",
+            "$12.24B",
+            "+10%"
+          ],
+          [
+            "Net income",
+            "$2.65B",
+            "$2.51B",
+            "-5%"
+          ],
+          [
+            "Free cash flow",
+            "$4.48B",
+            "$4.61B",
+            "+3%"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: how much of a booking Airbnb keeps",
+      "paras": [
+        "Use the 10-K's own full-year 2025 numbers. <strong>Step 1:</strong> average booking value per night or seat is GBV divided by Nights and Seats Booked: $91,273 million / 533 million = <strong>$171.24</strong>.",
+        "<strong>Step 2:</strong> Airbnb's share is revenue divided by GBV: $12,241 million / $91,273 million = <strong>13.4%</strong>. <strong>Step 3:</strong> revenue per night or seat is $12,241 million / 533 million = <strong>$22.97</strong>. As a cross-check, $171.24 x 13.4% = about $22.97.",
+        "<strong>Step 4:</strong> net income per night or seat is $2,511 million / 533 million = <strong>$4.71</strong>. So on a $171 booking, roughly $23 reaches Airbnb as revenue and under $5 is left as profit after all costs and taxes.",
+        "Treat this as an estimate. GBV is counted when a trip is booked and revenue when it starts, so the two do not line up exactly within a year. GBV also includes taxes and cleaning fees that are not Airbnb's to keep, so the fee rate on the room price alone is higher than 13.4%.",
+        "The same math by region shows why North America still produces the most revenue with fewer nights: $40,295 million of GBV over 158 million nights and seats is $255 per night, against $159 in EMEA, $118 in Asia Pacific and $95 in Latin America."
+      ],
+      "table": {
+        "caption": "Airbnb 2025 by host location (10-K regional table; GBV per night is a FlightQuant calculation)",
+        "headers": [
+          "Region",
+          "Nights and Seats",
+          "GBV",
+          "GBV per night/seat",
+          "Revenue"
+        ],
+        "rows": [
+          [
+            "North America",
+            "158M",
+            "$40.30B",
+            "$255",
+            "$5.20B"
+          ],
+          [
+            "EMEA",
+            "215M",
+            "$34.16B",
+            "$159",
+            "$4.73B"
+          ],
+          [
+            "Latin America",
+            "90M",
+            "$8.54B",
+            "$95",
+            "$1.16B"
+          ],
+          [
+            "Asia Pacific",
+            "70M",
+            "$8.27B",
+            "$118",
+            "$1.16B"
+          ]
+        ]
+      }
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "Airbnb's 10-Q for the quarter ended September 30, 2026 (filed November 5, 2026) shows growth speeding up. Third-quarter revenue rose 19% to $4.87 billion, Nights and Seats Booked rose 16% to 155 million, and GBV rose 21% to $27.72 billion. Net income was $1.89 billion, up $516 million; part of that gain came from the prior-year quarter's $213 million tax valuation allowance.",
+        "Growth was led by Latin America and Asia Pacific, with North America and EMEA growing more slowly. The company now cites more than 5.5 million hosts. It bought back 4.4 million shares for $712 million in the quarter and had $2.7 billion left under its repurchase program.",
+        "The change to watch is Reserve Now, Pay Later, launched in 2025 and expanded internationally in 2026. Guests pay nothing at booking, so GBV is recorded before any cash arrives. The 10-Q says these bookings cancel more often and that GBV, revenue and cash are becoming less closely linked."
+      ]
+    },
+    {
+      "h": "Common misconceptions about Airbnb's numbers",
+      "paras": [
+        "<strong>\"Airbnb's revenue is what guests pay.\"</strong> It is not. Guests paid $91.3 billion in 2025; Airbnb's revenue was $12.2 billion. Headlines that quote booking volume as sales overstate the company's size by about 7.5 times.",
+        "<strong>\"A strong booking quarter is a strong revenue quarter.\"</strong> Revenue arrives at check-in. In the third quarter of 2026, revenue equaled 17.6% of that quarter's GBV ($4,869 million / $27,715 million), well above the 13.4% full-year rate, because summer check-ins came from bookings made earlier in the year.",
+        "<strong>\"Airbnb is mostly a US business.\"</strong> North America was 30% of 2025 nights and seats and 42% of revenue. EMEA had more nights (40%), and the two fastest-growing regions were Latin America (+18% nights) and Asia Pacific (+15%).",
+        "<strong>\"Lower 2025 profit means fewer trips.\"</strong> Nights and Seats Booked grew 8%. Operating income was flat at $2.54 billion; the net income dip came mostly from $113 million less interest income and higher other expense."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "Compare Airbnb with the hotel side of the same traveler's wallet on our <a href=\"/airlines/mar/\">Marriott</a> and <a href=\"/airlines/hlt/\">Hilton</a> pages, and with the other big booking platform on our <a href=\"/airlines/bkng/\">Booking Holdings</a> page. Our story on <a href=\"/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/\">travel profit margins</a> ranks Airbnb's 20.5% net margin against airlines and cruise lines.",
+        "For a read on US travel demand between Airbnb's quarterly filings, the daily checkpoint counts on our <a href=\"/tsa/\">TSA volume page</a> are published every day, while Airbnb reports nights booked only four times a year. Airbnb's next annual report, for fiscal 2026, is expected in early 2027; the 2025 10-K was filed February 12, 2026."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much of each booking does Airbnb keep?",
+      "a": "About 13.4% of Gross Booking Value became revenue in 2025: $12.24 billion of revenue on $91.27 billion of bookings. That is a blended figure across guest and host fees, net of incentives and refunds, and GBV includes taxes and cleaning fees Airbnb does not keep."
+    },
+    {
+      "q": "Is Airbnb profitable?",
+      "a": "Yes. Airbnb reported net income of $2.51 billion on $12.24 billion of revenue in fiscal 2025, a 20.5% net margin, per its Form 10-K. It also produced $4.61 billion of free cash flow."
+    },
+    {
+      "q": "Why did Airbnb's profit fall in 2025 if revenue grew?",
+      "a": "Costs and lower interest income outweighed revenue growth. Total costs rose 13% against 10% revenue growth, led by a 20% jump in sales and marketing, and interest income fell from $818 million to $705 million as rates declined. Operating income was roughly flat at $2.54 billion."
+    },
+    {
+      "q": "What is Airbnb's Reserve Now, Pay Later?",
+      "a": "It lets guests book with no payment upfront and pay closer to the stay. Airbnb launched it in 2025 and expanded it internationally in 2026. Its Q3 2026 10-Q says these bookings have higher cancellation rates and loosen the link between bookings, revenue and cash."
+    },
+    {
+      "q": "How fast is Airbnb growing in 2026?",
+      "a": "Faster than in 2025. In the quarter ended September 30, 2026, revenue grew 19% and Gross Booking Value grew 21% year over year, versus 10% and 12% for full-year 2025."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Airbnb, Inc. Form 10-K for fiscal year 2025",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000004/abnb-20251231.htm",
+      "publisher": "SEC EDGAR"
+    },
+    {
+      "title": "Airbnb, Inc. Form 10-Q for the quarter ended September 30, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1559720/000155972026000032/abnb-20260930.htm",
+      "publisher": "SEC EDGAR"
+    }
+  ]
+}

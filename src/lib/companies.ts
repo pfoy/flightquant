@@ -416,7 +416,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
     businessModel: 'Asset-light global hotel franchisor and manager (Waldorf Astoria, Conrad, Hilton, DoubleTree, Hampton, Home2 Suites, Spark)',
     loyaltyProgram: 'Hilton Honors (200M+ members; American Express co-brand cards)',
     hubAirports: [],
-    fleetOrScale: '8,300+ properties and 1.25M+ rooms across 138+ countries',
+    fleetOrScale: '9,158 properties and 1,351,351 rooms in 143 countries and territories (Dec. 31, 2025)',
     revenueDrivers: [
       'High-margin franchise royalty fees (over 70% of EBITDA) from scale focused-service brands like Hampton, Home2 Suites, and Tru.',
       'Industry-leading net unit growth (6-7% annual room expansion) driven by conversion-friendly brands like Spark by Hilton.',

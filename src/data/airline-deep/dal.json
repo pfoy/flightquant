@@ -1,0 +1,94 @@
+{
+  "slug": "dal",
+  "updated": "2026-12-13",
+  "title": "Delta Air Lines (DAL) Financials: 2025 10-K Explained",
+  "metaDescription": "Delta's FY2025 10-K in plain English: $63.36B revenue, a 7.9% net margin, $8.2B from American Express, its refinery, fuel math and what changed in 2026.",
+  "sections": [
+    {
+      "h": "What Delta Air Lines is",
+      "paras": [
+        "Delta Air Lines (DAL) is the Atlanta-based network airline that led US carriers in fiscal 2025 with <strong>$63.36 billion</strong> of revenue and <strong>$5.00 billion</strong> of net income, a 7.9% net margin. It also owns an oil refinery through its Monroe Energy subsidiary, which changes how its revenue and fuel figures should be read.",
+        "Its domestic network rests on four core hubs, Atlanta, Detroit, Minneapolis-St. Paul and Salt Lake City, plus coastal hubs in Boston, Los Angeles, New York-LaGuardia, New York-JFK and Seattle. At the end of 2025 it flew 989 mainline aircraft averaging 14.8 years old, regional partners flew another 325 for Delta, and it had about 103,000 full-time equivalent employees."
+      ]
+    },
+    {
+      "h": "Where Delta's revenue comes from",
+      "paras": [
+        "Premium cabins now carry almost half of ticket sales. In 2025, premium products (Delta One, First Class, Premium Select and Comfort+) brought in $22.10 billion, up 7%, while main cabin tickets fell 5% to $23.39 billion. Premium was 48.6% of the $45.49 billion ticket total.",
+        "The biggest single partner is American Express. Delta says Amex remuneration totaled $8.2 billion in 2025, equal to about 12.9% of revenue, and it expects that to reach $10 billion over the next few years. In the income statement, SkyMiles shows up in two places: $4.24 billion of loyalty travel awards in passenger revenue and $3.36 billion of loyalty program revenue in other revenue.",
+        "Other revenue of $10.70 billion also includes $5.08 billion of refinery sales to third parties, made by Delta's Monroe Energy subsidiary at the Trainer refinery near Philadelphia. That is fuel products, not flying."
+      ],
+      "table": {
+        "caption": "Delta Air Lines operating revenue, FY2025 vs FY2024 (US$ millions, Form 10-K)",
+        "headers": ["Revenue line", "FY2025", "FY2024", "Change"],
+        "rows": [
+          ["Ticket: main cabin", "23,391", "24,497", "-5%"],
+          ["Ticket: premium products", "22,097", "20,599", "+7%"],
+          ["Loyalty travel awards", "4,237", "3,841", "+10%"],
+          ["Travel-related services", "2,043", "1,957", "+4%"],
+          ["Cargo", "900", "822", "+9%"],
+          ["Other (incl. refinery 5,077)", "10,696", "9,927", "+8%"],
+          ["Total operating revenue", "63,364", "61,643", "+3%"]
+        ]
+      }
+    },
+    {
+      "h": "Worked example: Delta's margin, with and without the extras",
+      "paras": [
+        "<strong>Step 1, reported net margin.</strong> Net income of $5,005 million divided by revenue of $63,364 million is 0.079, or 7.9%. Operating income of $5,822 million gives a 9.2% operating margin.",
+        "<strong>Step 2, strip out refinery sales.</strong> Third-party refinery sales add revenue at thin margins. Take $63,364 million minus $5,077 million and you get $58,287 million. Net income divided by that smaller base is 8.6%, which is closer to what the airline itself earns per dollar of sales.",
+        "<strong>Step 3, note the investment gain.</strong> Pre-tax income of $6,185 million included a $1,212 million net gain on investments; the cash flow statement attributes $1,209 million of gains to fair value investments. That is 19.6% of pre-tax income. Without it, pre-tax income would have been $4,973 million. In 2024 the same line was a $319 million loss.",
+        "<strong>Step 4, a 10-cent fuel move.</strong> Delta used 4,269 million gallons in 2025 at an average $2.30. Multiply the gallons by $0.10 and annual fuel cost moves by $426.9 million, or 8.5% of 2025 net income. The 10-K's rule of thumb is about $40 million per cent, based on roughly four billion gallons, or $400 million for 10 cents.",
+        "<strong>Step 5, the unit view.</strong> Revenue per available seat mile was 21.26 cents and cost per seat mile 19.31 cents, a 1.95-cent gap. Over 298,045 million seat miles that is about $5,812 million, within rounding of the $5,822 million operating income. Test your own numbers in the <a href=\"/calculators/airline-unit-economics/\">airline unit economics calculator</a>."
+      ]
+    },
+    {
+      "h": "What changed in 2026",
+      "paras": [
+        "Fuel rose sharply. Delta paid an average $3.44 a gallon in the first nine months of 2026 against $2.31 a year earlier. Revenue rose 17.8% to $55.80 billion, helped by refinery sales that jumped to $6.35 billion from $3.68 billion, but nine-month net income fell 45% to $2.07 billion. Cash sales from loyalty marketing agreements, led by Amex, reached $6.8 billion against $6.0 billion.",
+        "The widebody fleet is being renewed. In January 2026 Delta agreed to buy 30 Boeing 787-10s, with deliveries from 2031, and 16 Airbus A330-900s plus 15 A350-900s. It already flies 40 A350-900s, and it plans to use the type on a <a href=\"/news/delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop/\">daily Seattle-Singapore nonstop</a> from the fourth quarter of 2027.",
+        "Two more dates matter. Delta's pilot contract, covering about 17,260 pilots, becomes amendable on December 31, 2026; under the Railway Labor Act, the 10-K notes, an airline contract does not expire but becomes open to renegotiation. On the loyalty side, <a href=\"/news/1-mile-per-dollar-delta-and-hyatt-launch-skymiles-world-of-hyatt-dual-earn/\">Delta and Hyatt launched SkyMiles and World of Hyatt dual earning</a> on November 16, 2026."
+      ]
+    },
+    {
+      "h": "Common misconceptions about Delta's numbers",
+      "paras": [
+        "<strong>\"All $63 billion is airline revenue.\"</strong> About $5.08 billion was refinery sales to outside buyers. Delta's own adjusted unit revenue measure excludes them, cutting TRASM from 21.26 cents to 19.56 cents.",
+        "<strong>\"The refinery makes Delta's fuel cheap.\"</strong> It shaved about 4 cents a gallon in 2025: Delta's purchase cost was $2.34 a gallon, and refinery results brought the total to $2.30 after hedges. In 2024 the refinery effect was about 1 cent.",
+        "<strong>\"Amex pays Delta $8.2 billion of profit.\"</strong> Remuneration is cash for miles and other benefits. Much of it is recognized only as members redeem miles, which is why the income statement lines are smaller than the cash figure."
+      ]
+    },
+    {
+      "h": "Where to look next",
+      "paras": [
+        "Delta's operation is concentrated at <a href=\"/airports/atl/\">Atlanta</a>, with coastal hubs at <a href=\"/airports/jfk/\">New York-JFK</a>, <a href=\"/airports/lga/\">LaGuardia</a>, <a href=\"/airports/bos/\">Boston</a>, <a href=\"/airports/lax/\">Los Angeles</a> and <a href=\"/airports/sea/\">Seattle</a>. Check <a href=\"/tsa/\">TSA checkpoint volumes</a> before peak travel days, value SkyMiles redemptions with the <a href=\"/calculators/points-cpm/\">points calculator</a>, and compare Delta with <a href=\"/airlines/aal/\">American</a> and <a href=\"/airlines/ual/\">United</a>."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much money did Delta make in 2025?",
+      "a": "Delta reported net income of $5.00 billion on $63.36 billion of revenue for fiscal 2025, a 7.9% net margin. Operating income was $5.82 billion. About $1.21 billion of pre-tax income came from gains on investments rather than flying."
+    },
+    {
+      "q": "How much does American Express pay Delta?",
+      "a": "Delta's 2025 10-K says remuneration from American Express totaled $8.2 billion in 2025. Delta expects it to grow to $10 billion over the next few years. It is cash for miles and benefits, so it is not the same as revenue or profit."
+    },
+    {
+      "q": "Why does Delta own an oil refinery?",
+      "a": "Delta owns Monroe Energy, which runs the Trainer refinery near Philadelphia, to reduce the refining margin built into jet fuel prices and to secure supply for its New York hubs. The refinery can process about 200,000 barrels of crude a day and sold $5.08 billion of non-jet products to third parties in 2025."
+    },
+    {
+      "q": "Does Delta hedge its jet fuel?",
+      "a": "Only marginally. The 10-K says substantially all of its fuel derivative contracts relate to Monroe's refinery inventory, and the hedge impact on 2025 fuel expense was a $17 million benefit. A one-cent move in jet fuel changes annual cost by about $40 million."
+    },
+    {
+      "q": "How big is Delta's fleet?",
+      "a": "Delta operated 989 mainline aircraft at the end of 2025, averaging 14.8 years old, plus 325 regional jets flown for it by Endeavor, SkyWest and Republic. It had 256 aircraft on firm order before adding Boeing 787-10s and more Airbus widebodies in January 2026."
+    }
+  ],
+  "sources": [
+    { "title": "Delta Air Lines Form 10-K for fiscal 2025", "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm", "publisher": "SEC EDGAR" },
+    { "title": "Delta Air Lines Form 10-Q for the quarter ended September 30, 2026", "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm", "publisher": "SEC EDGAR" }
+  ]
+}

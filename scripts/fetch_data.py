@@ -284,16 +284,40 @@ def pull_tsa_volumes():
     }
     with open(os.path.join(DATA_DIR, "tsa_volumes.json"), "w") as fp:
         json.dump(out, fp, indent=2)
-    # Full daily series for both years (for the TSA tracker chart / history table)
+    # Full daily series for the TSA tracker: current + prior year (refetched every run) plus fixed
+    # archive years (two years back and 2019 as the pre-pandemic baseline). Archive years never change,
+    # so they are kept from the existing file and fetched only when missing.
+    years = {
+        str(cur_year): [[d.isoformat(), cur[d]] for d in sorted(cur)],
+        str(cur_year - 1): [[d.isoformat(), prior[d]] for d in sorted(prior)],
+    }
+    daily_path = os.path.join(DATA_DIR, "tsa_daily.json")
+    try:
+        old_years = json.load(open(daily_path)).get("years", {})
+    except Exception:
+        old_years = {}
+    for y in (cur_year - 2, 2019):
+        key = str(y)
+        if len(old_years.get(key, [])) >= 365:
+            years[key] = old_years[key]
+            continue
+        try:
+            arc = _tsa_table(fetch_text(f"https://www.tsa.gov/travel/passenger-volumes/{y}", timeout=20))
+            if len(arc) >= 365:
+                years[key] = [[d.isoformat(), arc[d]] for d in sorted(arc)]
+            else:
+                print(f"  TSA {y} archive incomplete ({len(arc)} days); skipped")
+        except Exception as e:
+            print(f"  TSA {y} archive failed: {e}")
+            if key in old_years:
+                years[key] = old_years[key]
     daily = {
         "fetchedAt": out["fetchedAt"],
         "source": out["source"],
-        "years": {
-            str(cur_year): [[d.isoformat(), cur[d]] for d in sorted(cur)],
-            str(cur_year - 1): [[d.isoformat(), prior[d]] for d in sorted(prior)],
-        },
+        "archiveUrl": "https://www.tsa.gov/travel/passenger-volumes/<year>",
+        "years": dict(sorted(years.items(), reverse=True)),
     }
-    with open(os.path.join(DATA_DIR, "tsa_daily.json"), "w") as fp:
+    with open(daily_path, "w") as fp:
         json.dump(daily, fp, separators=(",", ":"))
     print(f"Saved {len(rows)} TSA days ({len(prior)} prior-year days). Latest: {latest}, 7d avg: {avg_7d:,} (prior {avg_7d_prior})")
     return out
