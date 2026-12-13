@@ -323,11 +323,13 @@ def pull_sec_companies():
         "SalesRevenueNet",
         "OperatingRevenues",
     ]
-    ni_tags = ["NetIncomeLoss", "ProfitLoss"]
+    ni_tags = ["NetIncomeLoss", "ProfitLoss", "NetIncomeLossAvailableToCommonStockholdersBasic"]
     ocf_tags = ["NetCashProvidedByUsedInOperatingActivities"]
     cash_tags = ["CashAndCashEquivalentsAtCarryingValue", "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"]
 
-    def latest_10k(us_gaap, tags, duration_only=True):
+    def latest_10k(us_gaap, tags, duration_only=True, must_end=None):
+        # must_end: only accept facts for this period end, so a tag a company stopped using cannot
+        # supply a stale figure from an old fiscal year (Booking NetIncomeLoss stopped in FY2015).
         best = None
         for tag in tags:
             node = us_gaap.get(tag)
@@ -346,6 +348,8 @@ def pull_sec_companies():
                     except Exception:
                         continue
                 end_dt = item.get("end") or ""
+                if must_end and end_dt != must_end:
+                    continue
                 filed = item.get("filed") or ""
                 val = item.get("val")
                 if val is None:
@@ -362,9 +366,11 @@ def pull_sec_companies():
             data = fetch_json(url, timeout=20)
             us_gaap = (data.get("facts") or {}).get("us-gaap") or {}
             rev, rev_end = latest_10k(us_gaap, rev_tags, True)
-            ni, _ = latest_10k(us_gaap, ni_tags, True)
-            ocf, _ = latest_10k(us_gaap, ocf_tags, True)
-            cash, _ = latest_10k(us_gaap, cash_tags, False)
+            ni, _ = latest_10k(us_gaap, ni_tags, True, rev_end)
+            ocf, _ = latest_10k(us_gaap, ocf_tags, True, rev_end)
+            cash, _ = latest_10k(us_gaap, cash_tags, False, rev_end)
+            if ni is None or ocf is None or cash is None:
+                print(f"  WARNING {ticker}: missing FY {rev_end} value (ni={ni}, ocf={ocf}, cash={cash})")
             margin = round((ni / rev) * 100, 1) if rev and ni is not None and rev != 0 else None
             results.append({
                 "ticker": ticker,

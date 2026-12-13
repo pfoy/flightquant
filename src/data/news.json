@@ -8,65 +8,97 @@
     "author": "FlightQuant Network Desk",
     "image": "/images/news/delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop.jpg",
     "imageAlt": "Delta Air Lines Airbus A350-900 N502DN, the type Delta flies on long-haul Pacific routes",
-    "excerpt": "Delta Air Lines will launch daily Airbus A350-900 nonstops from Seattle-Tacoma (SEA) to Singapore Changi (SIN) in Q4 2027, ending an eight-year absence and challenging United's Pacific lead.",
+    "excerpt": "Delta Air Lines will launch daily Airbus A350-900 nonstops between Seattle-Tacoma (SEA) and Singapore Changi (SIN) in Q4 2027, its first Singapore service since 2019, subject to government approval.",
     "keyTakeaways": [
-      "Delta Air Lines will launch daily nonstop flights between Seattle-Tacoma (SEA) and Singapore Changi (SIN) in Q4 2027, spanning roughly 8,000 miles and 14 to 17 hours of block time.",
-      "The route will deploy a premium-heavy Airbus A350-900 with roughly one-third of its floorplan dedicated to Delta One suites and Delta Premium Select.",
-      "The expansion marks Delta's return to Singapore after exiting its Tokyo-Narita link in 2019, escalating its transpacific contest against United Airlines ($59.07B FY2025 revenue vs. Delta's $63.36B)."
+      "Delta announced on December 2, 2026 that it will fly daily nonstops between Seattle-Tacoma (SEA) and Singapore Changi (SIN) starting in Q4 2027, subject to government approval.",
+      "The route will use the Airbus A350-900 with four cabins: Delta One, Delta Premium Select, Delta Comfort and Delta Main. At about 8,070 miles it would be Delta's third-longest flight.",
+      "Delta last served Singapore in 2019, from Tokyo-Narita. In the Pacific, United earned $6.9 billion of 2025 revenue against about $2.8 billion for Delta, according to Skift."
     ],
     "body": [
-      "Delta Air Lines is making its boldest Southeast Asia network move in nearly a decade, announcing daily nonstop service between Seattle-Tacoma International Airport (SEA) and Singapore Changi Airport (SIN) beginning in the fourth quarter of 2027.",
-      "Covering roughly 8,000 statute miles, SEA to SIN will immediately become one of the longest flights in Delta's global network, requiring 14 to 17 hours airborne depending on seasonal North Pacific jet stream winds. Delta plans to operate the sector with a premium-heavy Airbus A350-900 configuration in which approximately one-third of cabin capacity consists of lie-flat Delta One suites and Delta Premium Select recliners.",
-      "The launch marks Delta's return to Singapore after an eight-year hiatus. Delta previously served Changi via a fifth-freedom tag from Tokyo-Narita (NRT) before discontinuing the link in 2019 as it shifted Tokyo operations to Haneda (HND) and retired older widebodies. By flying nonstop from its Pacific Northwest hub at Seattle, Delta captures high-yield corporate technology traffic linking Puget Sound enterprises with Singapore's financial and regional headquarters hub.",
-      "Strategically, the announcement intensifies a long-running transpacific battle with United Airlines, which has long held the largest US carrier footprint across Asia-Pacific from San Francisco (SFO) and Los Angeles (LAX), including its own twice-daily SFO-SIN Boeing 787-9 flights. Audited SEC Form 10-K filings tracked on FlightQuant's Airlines Scoreboard underscore why both carriers prioritize ultra-long-haul premium routes: Delta led all US airlines with $63.36 billion in FY2025 revenue and $5.00 billion in net income (7.9% net margin), while United generated $59.07 billion in revenue and $3.35 billion in net income (5.7% margin).",
-      "Operating an 8,000-mile daily schedule also tests widebody aircraft utilization and winter wind reserves. Westbound flights facing winter North Pacific headwinds routinely require strict payload management and fuel-burn optimization, making the A350-900's carbon-fiber airframe and Rolls-Royce Trent XWB efficiency central to route profitability.",
+      "Delta Air Lines announced on December 2, 2026 that it will fly daily nonstops between Seattle-Tacoma International Airport (SEA) and Singapore Changi Airport (SIN) beginning in the fourth quarter of 2027, subject to government approval.",
+      "The route covers about 8,070 miles, which would make it Delta's third-longest flight after its Atlanta routes to Johannesburg and Cape Town. Delta will fly it with the Airbus A350-900 in a four-cabin layout: Delta One, Delta Premium Select, Delta Comfort and Delta Main. Singapore Airlines is currently the only other carrier flying nonstop between Seattle and Singapore.",
+      "The launch marks Delta's return to Singapore. Delta last served Changi in 2019, with flights from Tokyo-Narita (NRT).",
+      "The route adds to a Pacific network in which United Airlines is the larger US carrier. Skift reports that United earned $6.9 billion of Pacific revenue in 2025 across 32 cities, against about $2.8 billion and roughly eight cities for Delta. Audited SEC Form 10-K filings tracked on FlightQuant's Airlines Scoreboard show Delta led all US airlines with $63.36 billion in FY2025 revenue and $5.00 billion in net income (7.9% net margin), while United generated $59.07 billion in revenue and $3.35 billion in net income (5.7% margin). Net margins are FlightQuant's calculation.",
       "Test exact Great-Circle distances and jet-stream flight times across Pacific gateways in FlightQuant's Flight Time & Distance Calculator."
     ],
     "sources": [
-      { "label": "Delta Air Lines News Hub", "url": "https://news.delta.com/" },
       { "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904" },
-      { "label": "SEC EDGAR Form 10-K Filings: United Airlines Holdings (CIK 0000100517)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000100517" }
+      { "label": "SEC EDGAR Form 10-K Filings: United Airlines Holdings (CIK 0000100517)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000100517" },
+      { "label": "Delta Air Lines: SEA you in Singapore, new nonstop service (Dec 2, 2026)", "url": "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service" },
+      {
+        "label": "Aviation Week: Delta to launch Seattle-Singapore flights in 2027 fourth quarter",
+        "url": "https://aviationweek.com/air-transport/airports-networks/delta-launch-seattle-singapore-flights-2027-fourth-quarter"
+      },
+      { "label": "One Mile at a Time: Delta plans Seattle to Singapore A350 flights", "url": "https://onemileatatime.com/news/delta-singapore-flights/" },
+      {
+        "label": "Skift: Behind Delta's Singapore nonstop, a 2.5x Pacific revenue gap with United",
+        "url": "https://skift.com/2026/12/02/behind-deltas-singapore-nonstop-a-2-5-pacific-revenue-gap-with-united/"
+      }
     ],
     "imageCredit": {
       "author": "formulanone from Huntsville, United States",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_-_Airbus_A350-941_-_N502DN.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Corrected: an earlier version gave a 14 to 17 hour flight time, a one-third premium cabin share and a twice-daily United SFO-SIN 787-9 schedule that could not be sourced, and said Delta exited Tokyo-Narita in 2019; Delta ended its Narita-Singapore flights in 2019. The new route is subject to government approval."
+      }
+    ]
   },
   {
-    "slug": "wa-governor-urges-11-us-airlines-to-halt-jetway-ice-raids-after-sea-clash",
-    "title": "WA Governor Urges 11 US Airlines to Halt Jetway ICE Raids After SEA Clash",
+    "slug": "wa-governor-asks-11-airlines-to-press-ice-to-end-airport-arrests-after-sea-case",
+    "title": "WA Governor Asks 11 Airlines to Press ICE to End Airport Arrests After SEA Case",
     "category": "Airports & Operations",
     "publishedAt": "2026-12-12T12:12:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
-    "image": "/images/news/wa-governor-urges-11-us-airlines-to-halt-jetway-ice-raids-after-sea-clash.jpg",
+    "image": "/images/news/wa-governor-asks-11-airlines-to-press-ice-to-end-airport-arrests-after-sea-case.jpg",
     "imageAlt": "Delta Air Lines Airbus A321neo N598DN at a jet bridge at gate A11, Seattle-Tacoma International Airport",
-    "excerpt": "Washington Gov. Bob Ferguson wrote to CEOs of 11 US airlines on December 7 urging them to petition federal officials to end ICE enforcement inside terminals and jetways after a November 21 SEA boarding disruption.",
+    "excerpt": "Washington Gov. Bob Ferguson wrote to 11 airlines on December 7 asking them to press federal officials to end civil immigration enforcement at airports, after ICE officers detained a father and daughter boarding an Alaska Airlines flight at SEA on November 21.",
     "keyTakeaways": [
-      "On December 7, 2026, Washington Gov. Bob Ferguson sent a formal letter to leadership at 11 US carriers, including Alaska, Delta, United, American, Southwest, and JetBlue.",
-      "The directive follows a November 21, 2026 incident at Seattle-Tacoma (SEA) in which plainclothes ICE agents detained two Washington residents in the jetway of Alaska Airlines Flight 1306 to LAX.",
-      "Multiple Alaska Airlines crew members declined to operate the flight out of distress, spotlighting operational crew-readiness and gate-turnaround risks during peak holiday travel."
+      "On December 7, 2026, Washington Gov. Bob Ferguson wrote to the 11 airlines that operate domestic flights in the state, including Alaska, Delta, United, American, Southwest and JetBlue.",
+      "The letter followed a November 21, 2026 incident at Seattle-Tacoma (SEA) in which masked, plainclothes ICE officers detained a father and daughter as they boarded Alaska Airlines Flight 1306 to Los Angeles.",
+      "Ferguson wrote that multiple Alaska Airlines crew members chose not to fly afterward. Alaska said ICE gave it no advance notice of the enforcement action."
     ],
     "body": [
-      "A high-profile immigration enforcement action inside a Seattle-Tacoma International Airport (SEA) jetway has escalated into a multi-carrier operational and policy flashpoint ahead of the winter holiday travel peak.",
-      "On December 7, 2026, Washington Governor Bob Ferguson sent an official letter to executives at 11 domestic airlines operating in the state, urging them to join together and formally request that federal authorities halt civil immigration enforcement actions inside airport terminals and boarding bridges. The letter went to Alaska Airlines, American Airlines, Delta Air Lines, Southwest Airlines, United Airlines, JetBlue Airways, Frontier Airlines, Hawaiian Airlines, Allegiant Air, SkyWest Airlines, and Sun Country Airlines.",
-      "Ferguson's intervention followed a November 21, 2026 incident at SEA in which plainclothes, masked US Immigration and Customs Enforcement (ICE) agents detained two Washington residents, a father and daughter, as they boarded the jetway for Alaska Airlines Flight 1306 bound for Los Angeles (LAX). Widely circulated video of the detention drew national attention and triggered an immediate operational disruption after multiple members of the scheduled Alaska Airlines flight crew declined to fly due to distress over the encounter.",
-      "In his letter, Ferguson acknowledged that state governments lack the legal authority to bar federal enforcement officers from federalized airport spaces, arguing instead that the collective commercial and operational weight of the 11 carriers carries substantial influence with federal leadership.",
-      "For airline operations managers and crew unions, the episode underscores a sensitive operational vulnerability at major hubs like SEA, where both Alaska Air Group and Delta Air Lines run dense connecting banks. Unplanned crew removals during boarding require rapid reserve-crew callouts and can cascade into multi-hour gate delays, missed connections, and crew duty-time timeouts across downstream sectors.",
+      "An immigration arrest at a Seattle-Tacoma International Airport (SEA) jetway has led Washington's governor to ask the airlines serving the state to lobby federal officials.",
+      "On December 7, 2026, Washington Governor Bob Ferguson sent a letter to executives at the 11 airlines that operate domestic flights in the state, asking them to join forces and formally request that the federal government halt civil immigration enforcement in airport terminals and jetways. The letter went to Alaska Airlines, American Airlines, Delta Air Lines, Southwest Airlines, United Airlines, JetBlue Airways, Frontier Airlines, Hawaiian Airlines, Allegiant Air, SkyWest Airlines, and Sun Country Airlines.",
+      "Ferguson's letter followed a November 21, 2026 incident at SEA in which masked, plainclothes US Immigration and Customs Enforcement (ICE) officers detained a father and daughter as they boarded Alaska Airlines Flight 1306 to Los Angeles (LAX). Passengers filmed the detention, and the recordings were widely viewed on social media. Ferguson wrote that multiple members of the Alaska Airlines flight crew chose not to fly afterward, and the flight was delayed. Alaska said ICE gave it no advance notice.",
+      "Ferguson's office has said the governor has no jurisdiction over federal agencies that handle immigration. The letter instead appeals to the airlines' combined weight: \"Combined, your voices are powerful,\" Ferguson wrote.",
       "Track live flight categories, runway delays, and operational status at Seattle-Tacoma (SEA) and 14 other major US hubs on FlightQuant's Live Airport Board."
     ],
     "sources": [
-      { "label": "Office of the Governor of Washington State", "url": "https://governor.wa.gov/" },
-      { "label": "Port of Seattle: Seattle-Tacoma International Airport (SEA)", "url": "https://www.portseattle.org/sea-tac" }
+      { "label": "Office of Gov. Bob Ferguson: letter to airlines on ICE enforcement at airports (Dec 7, 2026)", "url": "https://content.govdelivery.com/accounts/WAGOV/bulletins/4357f62" },
+      {
+        "label": "KOMO News: Ferguson asks airlines to push for end to ICE enforcement at airports",
+        "url": "https://komonews.com/news/local/washington-governor-bob-ferguson-asks-airlines-to-push-for-end-to-ice-enforcement-at-airports-united-states-immigration-customs-enforcement-ice-administration"
+      },
+      { "label": "Fox 13 Seattle: Ferguson calls on airlines to ask feds to halt airport immigration enforcement", "url": "https://www.fox13seattle.com/news/furguson-airlines-ice-arrests-airports" },
+      {
+        "label": "OPB (AP): Father and daughter detained by ICE at Seattle airport",
+        "url": "https://www.opb.org/article/2026/11/23/lawyer-father-and-daughter-detained-by-ice-at-seattle-airport-were-traveling-to-family-baptism/"
+      },
+      { "label": "MyNorthwest: DOJ account responds to Ferguson letter, tags 11 airlines", "url": "https://mynorthwest.com/mynorthwest-politics/ferguson-airlines-ice/4309311" },
+      {
+        "label": "VisaVerge: Washington governor asks 11 airlines to urge ICE to end airport enforcement",
+        "url": "https://www.visaverge.com/airlines/washington-governor-asks-11-airlines-urge-ice-end-airport/"
+      }
     ],
     "imageCredit": {
       "author": "4300streetcar",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A321neo_N598DN_at_gate_A11_at_Seattle-Tacoma_May_2026.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Corrected: an earlier version described the two people detained as Washington residents and said Ferguson's letter acknowledged the state lacks authority over federal officers. Neither is supported by the sources; the no-jurisdiction statement came from the governor's office. The headline now says Ferguson asked airlines to press federal officials, not to halt ICE themselves."
+      }
+    ]
   },
   {
     "slug": "air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse",
@@ -79,27 +111,43 @@
     "imageAlt": "Air India Airbus A350-900 VT-JRB, the smaller sibling of the new A350-1000, taking off at London Heathrow",
     "excerpt": "Registered VT-JRP, Air India's first Airbus A350-1000 arrived in New Delhi on December 9 after an 8.5-hour Toulouse ferry flight, becoming India's first operator of the largest A350 variant.",
     "keyTakeaways": [
-      "Air India took delivery of its first Airbus A350-1000 (registration VT-JRP) at New Delhi (DEL) on December 9, 2026 after an 8.5-hour nonstop ferry from Toulouse (TLS).",
-      "The delivery flight briefly ranked as the most-tracked aircraft worldwide on Flightradar24, marking India's first commercial operator of the flagship A350-1000 variant.",
-      "VT-JRP is Air India's seventh A350 overall (joining six A350-900s) under its 50-aircraft A350 order book and contributes to Airbus's steep December year-end delivery push."
+      "Air India's first Airbus A350-1000 (registration VT-JRP) arrived at New Delhi (DEL) on December 9, 2026 after a nonstop delivery flight of about eight and a half hours from Toulouse (TLS).",
+      "The delivery flight became the most-tracked flight in the world on Flightradar24, and Air India is the first Indian airline to operate the A350-1000.",
+      "VT-JRP is Air India's seventh A350, joining six A350-900s, under an order for 50 A350s. It arrived as Airbus needed a record December to reach its target of about 870 deliveries for 2026."
     ],
     "body": [
-      "Air India crossed a major widebody fleet milestone on December 9, 2026, taking delivery of its first Airbus A350-1000 at Indira Gandhi International Airport in New Delhi (DEL). Registered VT-JRP, the flagship twin-aisle jet completed an 8.5-hour nonstop ferry flight from the Airbus Delivery Centre in Toulouse, France (TLS), briefly climbing to the top of Flightradar24's global tracking leaderboard during its transit.",
-      "The arrival makes Air India the first carrier in India to operate the stretched A350-1000, the largest member of Airbus's flagship widebody family. VT-JRP is the seventh A350 to join Air India's fleet overall, building on six smaller A350-900s already flying commercial sectors, and forms the spearhead of the airline's broader 50-aircraft A350 order aimed at overhauling its long-haul international network to Europe and North America.",
-      "Painted in Air India's modernized red, gold, and purple livery, the jet will undergo final domestic regulatory clearances and ground readiness checks before entering scheduled passenger service. Higher-capacity A350-1000 aircraft allow Air India to deploy dense premium cabins alongside strong belly-cargo payloads on trunk routes linking Delhi (DEL) and Mumbai (BOM) with London, New York, and San Francisco.",
+      "Air India reached a widebody fleet milestone on December 9, 2026, when its first Airbus A350-1000 arrived at Indira Gandhi International Airport in New Delhi (DEL). Registered VT-JRP, the jet flew nonstop for about eight and a half hours from Toulouse, France (TLS), and became the most-tracked flight in the world on Flightradar24 during the trip.",
+      "The arrival makes Air India the first carrier in India to operate the A350-1000, the largest member of Airbus's A350 family. VT-JRP is the seventh A350 in Air India's fleet, joining six A350-900s already in service, under an order for 50 A350s: 40 ordered in 2023 and 10 more in December 2024.",
+      "Painted in Air India's new livery, the jet still has to complete regulatory and operational preparations before entering passenger service. Air India has not announced a service date or a first route for the A350-1000.",
       "For Airbus, getting VT-JRP across the line in early December carries added significance. After delivering 88 commercial aircraft in November to reach 709 handovers across the first 11 months of 2026, the European planemaker faces a steep December sprint to approach its full-year target of roughly 870 deliveries.",
       "Explore how widebody range and Great-Circle routing shape nonstops between North America, Europe, and South Asia in FlightQuant's Flight Time & Distance Calculator."
     ],
     "sources": [
       { "label": "Air India Official Press Room", "url": "https://www.airindia.com/in/en/newsroom.html" },
-      { "label": "Airbus A350-1000 Commercial Aircraft Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000" }
+      { "label": "Airbus A350-1000 Commercial Aircraft Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000" },
+      {
+        "label": "Air Journal: Air India's first A350-1000 has arrived in Delhi",
+        "url": "https://www.air-journal.fr/en/2026-12-10-air-indias-first-a350-1000-has-arrived-in-delhi-a-first-for-the-indian-aviation-industry-5280476.html"
+      },
+      { "label": "Inside Flyer: Air India takes delivery of first A350-1000", "url": "https://www.insideflyer.com/posts/air-india-takes-delivery-of-first-a350-1000/" },
+      { "label": "AeroTime: Airbus delivers Air India's first A350-1000", "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft" },
+      {
+        "label": "AirData News: Airbus delivers 88 aircraft in November 2026",
+        "url": "https://www.airdatanews.com/airbus-delivers-88-aircraft-in-november-but-faces-record-breaking-december-to-meet-2026-target/"
+      }
     ],
     "imageCredit": {
       "author": "S5A-0043",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:(GBR-London)_Air_India_Airbus_A350-941_VT-JRB_@_EGLL_2025-06-18.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Corrected: an earlier version said Air India would fly the A350-1000 from Delhi and Mumbai to London, New York and San Francisco; Air India has not announced routes or a service date. The jet left Toulouse on December 8 and arrived in Delhi on December 9."
+      }
+    ]
   },
   {
     "slug": "jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield",
@@ -110,27 +158,44 @@
     "author": "FlightQuant Finance Desk",
     "image": "/images/news/jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield.jpg",
     "imageAlt": "JetBlue Airways Airbus A321neo N2038J taxiing at New York JFK",
-    "excerpt": "Deep analysis: Facing steep SEC 10-K margin pressure and legacy basic-economy competition, JetBlue and Frontier are retrofitting domestic first-class cabins while Alaska-Hawaiian and Allegiant-Sun Country reshape mid-tier scale.",
+    "excerpt": "JetBlue is adding a domestic first-class cabin called BlueFirst and Frontier sells first-class seats for travel from March 5, 2027, as JetBlue's losses continue and Alaska-Hawaiian and Allegiant-Sun Country reshape the middle of the US market.",
     "keyTakeaways": [
-      "JetBlue Airways posted a -$0.60 billion net loss and -$0.09 billion operating cash flow on $9.06 billion in FY2025 SEC 10-K revenue (-6.6% net margin), driving its push into domestic first-class seating alongside Mint.",
-      "Frontier Airlines is rolling out first-class-style front-cabin seats to capture comfort-focused leisure travelers as legacy basic-economy fares squeeze ultra-low-cost yields.",
-      "Mid-tier consolidation is accelerating: Alaska Air Group ($14.24B rev, 0.7% margin) is integrating Hawaiian Airlines with 737 interisland support ahead of a 2028 Boeing 717 exit, following Allegiant's acquisition of Sun Country."
+      "JetBlue posted a $0.60 billion net loss and -$0.09 billion operating cash flow on $9.06 billion of FY2025 revenue (a -6.6% net margin), per its 10-K. Its new BlueFirst domestic first class has 12 seats on A220s and A320s and 16 on A321s.",
+      "Frontier opened bookings on November 10, 2026 for first-class seats in its first two rows, two-by-two, for travel from March 5, 2027, with an introductory $129 one-way First bundle.",
+      "Alaska Air Group ($14.24B revenue, 0.7% net margin) plans to replace Hawaiian's Boeing 717s with 737-800s starting in 2028, and Allegiant completed its acquisition of Sun Country on May 13, 2026."
     ],
     "body": [
-      "The traditional boundary between US legacy airlines and low-cost carriers is rapidly disappearing in late 2026. Squeezed by higher cockpit and cabin labor costs alongside aggressive basic-economy pricing from Delta, United, and American, non-legacy carriers including JetBlue Airways and Frontier Airlines are reconfiguring their cabins to chase higher-yielding premium passengers.",
-      "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard lay bare the financial pressure behind the cabin overhaul. Across FY2025, JetBlue Airways generated $9.06 billion in revenue but posted a -$0.60 billion net loss (a -6.6% net margin) and -$0.09 billion in operating cash flow. Following the court-blocked Spirit Airlines buyout and the termination of its Northeast Alliance with American Airlines, JetBlue has faced ongoing investor scrutiny over balance-sheet leverage and scale, prompting management to pursue domestic first-class seating to complement its transcontinental and transatlantic Mint suites.",
-      "Ultra-low-cost rival Frontier Airlines is executing a parallel pivot upmarket, rolling out first-class-style seating options modeled on higher-yield front-cabin products to capture flyers willing to pay extra for space without defecting to legacy carriers. While a mid-December pullback in crude oil and jet fuel prices offered a welcome tailwind to low-cost airline equities, fuel relief alone has not solved structural domestic yield compression.",
-      "Elsewhere in the budget tier, Spirit Airlines ceased operations on May 2, 2026, after failing to secure federal rescue financing, which removed the largest US ultra-low-cost carrier from the market and shows how hard standalone ultra-low-cost growth has become.",
-      "Meanwhile, scale consolidation is reshaping the middle of the US airline map. Alaska Air Group, which generated $14.24 billion in FY2025 revenue and $0.10 billion in net income (0.7% net margin), is deep into integrating Hawaiian Airlines, aligning loyalty structures and deploying Alaska-branded Boeing 737 aircraft to bolster interisland frequency ahead of a planned Boeing 717 fleet replacement closer to 2028. Combined with Allegiant's acquisition of Sun Country earlier in 2026, the sector enters 2027 with fewer pure-play discount seats and a heavier industry-wide bet on segmented premium cabins.",
+      "Two US airlines outside the Big Three, JetBlue Airways and Frontier Airlines, are adding first-class cabins to win passengers willing to pay more than the base fare.",
+      "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard show the financial pressure at JetBlue. Across FY2025, JetBlue generated $9.06 billion in revenue but posted a $0.60 billion net loss (a -6.6% net margin, FlightQuant's calculation) and -$0.09 billion in operating cash flow. A federal judge blocked its planned $3.8 billion purchase of Spirit Airlines in January 2024, and JetBlue and American began winding down their Northeast Alliance in July 2023. On September 1, 2026, JetBlue unveiled BlueFirst, a domestic first-class cabin for markets without its Mint business class, with 12 seats on A220s and A320s, 16 on A321s and seven more inches of legroom. Skift reported the first aircraft would debut later in 2026.",
+      "Ultra-low-cost rival Frontier Airlines opened bookings on November 10, 2026 for first-class seats in the first two rows of its cabin, in a two-by-two layout with no middle seat, for travel beginning March 5, 2027. Introductory pricing is $129 one-way for a First bundle.",
+      "Elsewhere in the budget tier, Spirit Airlines ceased operations on May 2, 2026, after talks on a government bailout did not produce a deal, removing a major US ultra-low-cost carrier from the market.",
+      "Consolidation is also reshaping the middle of the US airline map. Alaska Air Group, which generated $14.24 billion in FY2025 revenue and $0.10 billion in net income (0.7% net margin), owns Hawaiian Airlines and plans to replace Hawaiian's Boeing 717 interisland fleet with Boeing 737-800s starting in 2028; an Alaska-branded 737 was scheduled to start flying between Honolulu and Maui in October 2026. Allegiant completed its acquisition of Sun Country on May 13, 2026.",
       "Compare full SEC 10-K revenue, cash reserves, and net margins for JetBlue (JBLU), Alaska Air Group (ALK), Southwest (LUV), and the Big Three on FlightQuant's Airlines Scoreboard."
     ],
     "sources": [
       { "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)", "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463" },
       { "label": "SEC EDGAR Form 10-K Filings: Alaska Air Group (CIK 0000766421)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000766421" },
-      { "label": "US Department of Transportation Air Travel Consumer Reports", "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/air-travel-consumer-reports" },
       {
         "label": "PBS NewsHour (AP): Spirit Airlines goes out of business after 34 years",
         "url": "https://pbs.org/newshour/economy/spirit-airlines-goes-out-of-business-after-34-years-ceases-operations-immediately"
+      },
+      { "label": "Skift: JetBlue unveils new domestic first class seats (Sep 1, 2026)", "url": "https://skift.com/2026/09/01/jetblue-unveils-new-domestic-first-class-seats/" },
+      {
+        "label": "Frontier Airlines: Frontier opens First Class reservations (Nov 10, 2026)",
+        "url": "https://finviz.com/news/420205/frontier-opens-first-class-reservations-expands-cabin-transformation-with-more-extra-legroom-premium-seats-and-in-seat-power"
+      },
+      {
+        "label": "PBS NewsHour (AP): JetBlue and Spirit end proposed merger after judge blocks deal",
+        "url": "https://www.pbs.org/newshour/economy/jetblue-spirit-airlines-put-an-end-to-proposed-multi-billion-dollar-merger-plan"
+      },
+      {
+        "label": "American Airlines: Northeast Alliance update for customers (Jul 14, 2023)",
+        "url": "https://news.aa.com/news/news-details/2023/Northeast-Alliance-update-for-customers-NET-ALP-07/default.aspx"
+      },
+      { "label": "One Mile at a Time: Hawaiian Airlines will fly Boeing 737s as of 2028, replacing 717s", "url": "https://onemileatatime.com/news/hawaiian-airlines-boeing-737/" },
+      {
+        "label": "Allegiant: Allegiant completes acquisition of Sun Country Airlines (May 13, 2026)",
+        "url": "https://ir.allegiantair.com/news/news-details/2026/Allegiant-Completes-Acquisition-of-Sun-Country-Airlines-Creating-the-Leading-Leisure-Focused-U-S--Airline/default.aspx"
       }
     ],
     "imageCredit": {
@@ -140,7 +205,11 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321neo_N2038J_taxiing_at_JFK_Airport.jpg"
     },
     "updates": [
-      { "date": "2026-12-13", "text": "Corrected: an earlier version said Spirit Airlines was still managing debt maturities and route cuts. Spirit ceased operations on May 2, 2026." }
+      { "date": "2026-12-13", "text": "Corrected: an earlier version said Spirit Airlines was still managing debt maturities and route cuts. Spirit ceased operations on May 2, 2026." },
+      {
+        "date": "2026-12-13",
+        "text": "Corrected: an earlier version said Frontier was already rolling out first-class seats; Frontier began selling them on November 10, 2026 for travel from March 5, 2027. An unsourced claim about a mid-December fall in fuel prices was removed."
+      }
     ],
     "visuals": [
       {
@@ -158,77 +227,126 @@
     ]
   },
   {
-    "slug": "southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit",
-    "title": "Southwest Nears First 737 MAX 7 Delivery as Paid Seats Add $2B Profit",
+    "slug": "southwest-nears-first-737-max-7-delivery-as-bag-and-seat-fees-lift-profit",
+    "title": "Southwest Nears First 737 MAX 7 Delivery as Bag and Seat Fees Lift Profit",
     "category": "Airline Finance",
     "publishedAt": "2026-12-12T12:05:00Z",
     "readTime": "6 min read",
     "author": "FlightQuant Finance Desk",
-    "image": "/images/news/southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit.jpg",
+    "image": "/images/news/southwest-nears-first-737-max-7-delivery-as-bag-and-seat-fees-lift-profit.jpg",
     "imageAlt": "Southwest Airlines Boeing 737 MAX 8 N8847Q at Baltimore/Washington (BWI), sister type of the 737 MAX 7",
-    "excerpt": "Deep analysis: CEO Bob Jordan confirms imminent handover of Southwest's first Boeing 737 MAX 7 from a 27-jet stored backlog as assigned seating and bag fees unlock $2 billion in annual operating profit.",
+    "excerpt": "Southwest Airlines is working with Boeing on delivery of its first 737 MAX 7, certified by the FAA in August, for service in spring 2027, while its CFO says bag fees and paid seating will each add about $1 billion of operating profit in 2026.",
     "keyTakeaways": [
-      "Southwest CEO Bob Jordan confirmed the carrier expects its first Boeing 737 MAX 7 delivery imminently, opening a backlog of roughly 27 stored airframes ahead of spring 2027 revenue service.",
-      "Assigned seating (launched January 27, 2026) and checked bag fees ($45 first bag, $55 second bag on basic fares) are generating over $2 billion in incremental annual operating profit, with ancillary attach rates jumping from under 20% to roughly 60%.",
-      "SEC Form 10-K filings show Southwest generated $28.06 billion in FY2025 revenue and just $0.44 billion in net income (1.6% net margin), making the 2026 commercial and fleet inflection pivotal for closing the margin gap with Delta (7.9%) and United (5.7%)."
+      "The FAA certified the Boeing 737 MAX 7 on August 3, 2026. As of December 8, Southwest had not yet taken its first one and was working with Boeing on delivery, with passenger service planned for spring 2027.",
+      "Southwest CFO Tom Doxey said in September that bag fees would add about $1 billion of operating profit in 2026 and assigned and extra-legroom seating more than another $1 billion, before any lost business. Bags now cost $45 for the first and $55 for the second on Basic and Choice fares.",
+      "SEC Form 10-K filings show Southwest generated $28.06 billion in FY2025 revenue and $0.44 billion in net income (1.6% net margin), against 7.9% at Delta and 5.7% at United."
     ],
     "body": [
-      "Southwest Airlines is reaching a rare double inflection point in mid-December 2026, pairing the imminent arrival of its long-delayed Boeing 737 MAX 7 fleet with the full financial payoff from dismantling its half-century-old open seating and free-baggage playbook.",
-      "Speaking at an industry conference this week, Southwest CEO Bob Jordan confirmed the carrier is poised to take delivery of its first Boeing 737 MAX 7 imminently following FAA certification in August 2026. The handover marks a milestone for both Southwest and Boeing after years of engine anti-ice redesigns and regulatory reviews that stranded roughly 27 completed MAX 7 airframes in storage. Southwest expects to put the smaller, longer-range narrowbody into scheduled passenger service in spring 2027, giving network planners a right-sized replacement for aging 737-700s on thinner business routes and high-altitude airports such as Denver (DEN) and Las Vegas (LAS).",
-      "For airline equity analysts, however, the bigger earnings catalyst is already running through Southwest's revenue management engine. After formally ending open seating for flights beginning January 27, 2026, and implementing checked bag fees on lower-tier fares (standardized at $45 for the first mainland checked bag and $55 for the second following an April 2026 adjustment), Southwest executives report that assigned seating, extra-legroom cabins, and bag fees are delivering more than $2 billion in incremental annual operating profit.",
-      "The behavioral shift inside Southwest's cabin has been dramatic. Historically, fewer than 20% of Southwest passengers paid for ancillary add-ons such as EarlyBird Check-In. Under the new fare-bundle architecture, roughly 60% of travelers now purchase seat assignments, extra-legroom upgrades, or bundled flexibility, aligning Southwest's ancillary yield profile much closer to legacy rivals Delta Air Lines and United Airlines.",
-      "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard illustrate why that $2 billion profit lever was essential. In fiscal year 2025, prior to the full rollout of assigned seating, Southwest posted $28.06 billion in revenue and $1.84 billion in operating cash flow, yet converted only $0.44 billion to net income, a razor-thin 1.6% net margin. By comparison, Delta Air Lines converted $63.36 billion in revenue into $5.00 billion of net income (7.9% margin), while United Airlines earned $3.35 billion on $59.07 billion in revenue (5.7% margin).",
-      "Even with ancillary revenue surging, Southwest has maintained strict capacity discipline heading into winter 2027, trimming earlier expansion targets to protect unit revenue (RASM) against elevated pilot and flight attendant labor contracts. Bringing the 737 MAX 7 online allows Southwest to retire older, higher-CASM 737-700 jets without flooding domestic markets with excess seats.",
-      "Key risks to watch in early 2027 include Boeing's delivery cadence as it works through the 27 stored MAX 7 airframes, potential customer churn among price-sensitive leisure flyers comparing basic fares at Southwest against legacy basic economy, and whether Southwest can sustain a 60% ancillary attach rate outside peak holiday travel windows.",
+      "Southwest Airlines is close to two milestones in December 2026: the first delivery of its long-delayed Boeing 737 MAX 7, and the end of its first year of assigned and paid seating.",
+      "The FAA certified the 737 MAX 7 on August 3, 2026, after requiring Boeing to make safety changes including a redesigned engine anti-ice system. As of December 8, Southwest said it had not yet taken delivery and was still working with Boeing on the first aircraft, which must pass safety and operational tests before carrying passengers. Southwest plans to start MAX 7 service in spring 2027. An internal Southwest memo dated December 7 says the MAX 7 will first fly in markets similar to those served by its 737-700s, with Hawaii and Anchorage to follow.",
+      "The revenue change is already in Southwest's results. Assigned seating began on flights from January 27, 2026, and Southwest now charges $45 for the first checked bag and $55 for the second on Basic and Choice fares within the US mainland. Chief Financial Officer Tom Doxey said in September that bags would contribute about $1 billion of operating profit in 2026, with assigned and extra-legroom seating adding more than another $1 billion. Those figures do not deduct business lost to the changes, View from the Wing noted.",
+      "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard show why the new revenue matters. In fiscal year 2025, before assigned seating began, Southwest posted $28.06 billion in revenue and $1.84 billion in operating cash flow, but $0.44 billion in net income, a 1.6% net margin. By comparison, Delta Air Lines converted $63.36 billion in revenue into $5.00 billion of net income (7.9% margin), while United Airlines earned $3.35 billion on $59.07 billion in revenue (5.7% margin). Net margins are FlightQuant's calculation.",
+      "In its October 21, 2026 third-quarter release, Southwest cut its full-year 2026 capacity growth estimate to about 1.2% from about 1.5% and said removing six seats from its 737-700s for extra-legroom seating would add one point to fourth-quarter unit cost growth. It expected a total of 67 Boeing 737-8 and 737-7 deliveries and about 60 aircraft retirements in 2026.",
+      "Items to watch in early 2027 include the pace of MAX 7 deliveries from Boeing and how much business Southwest loses to the new seat and bag charges.",
       "Model how seat-revenue uplift and newer narrowbody fuel burn shift carrier profitability using FlightQuant's Airline RASM/CASM Calculator and compare full 10-K balance sheets on our SEC Airlines Scoreboard."
     ],
     "sources": [
       { "label": "SEC EDGAR Form 10-K Filings: Southwest Airlines (CIK 0000092380)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000092380" },
       { "label": "Southwest Airlines Investor Relations & Newsroom", "url": "https://www.southwestairlinesinvestorrelations.com/" },
-      { "label": "Boeing 737 MAX Program Overview", "url": "https://www.boeing.com/commercial/737max" }
+      {
+        "label": "AP via WTOP: FAA certifies Boeing's new 737 Max 7 jetliner (Aug 3, 2026)",
+        "url": "https://wtop.com/news/2026/08/faa-certifies-boeings-new-737-max-7-jetliner-for-flight-after-years-of-delays/"
+      },
+      {
+        "label": "Paddle Your Own Kanoo: Southwest pencils in first Boeing 737 MAX 7s (Dec 8, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/08/southwest-airlines-pencils-in-first-boeing-737-max-7s-nearly-eight-years-late-but-any-flights-you-see-are-subject-to-change/"
+      },
+      {
+        "label": "View from the Wing: Leaked Southwest memo on 737 MAX 7 rollout (Dec 7, 2026)",
+        "url": "https://viewfromthewing.com/leaked-southwest-airlines-memo-reveals-how-737-max-7-rolls-out-to-its-schedule/"
+      },
+      {
+        "label": "View from the Wing: Southwest touts its transformation (Oct 21, 2026)",
+        "url": "https://viewfromthewing.com/southwest-touts-its-transformation-but-asset-sales-and-credit-card-drive-most-of-its-profit/"
+      },
+      {
+        "label": "Southwest Airlines: third quarter 2026 results (Oct 21, 2026)",
+        "url": "https://finviz.com/news/405898/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion"
+      },
+      { "label": "Southwest Airlines: Optional travel charges", "url": "https://www.southwest.com/html/customer-service/travel-fees.html" },
+      {
+        "label": "Fortune (AP): Southwest ends 50-year open seating tradition (Jan 28, 2026)",
+        "url": "https://www.fortune.com/2026/01/28/50-year-tradition-of-southwest-airlines-letting-you-choose-your-own-seat-comes-to-an-end"
+      }
     ],
     "imageCredit": {
       "author": "Acroterion",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_N8847Q_BWI_MD2.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Corrected: an earlier version attributed the MAX 7 timing to remarks by CEO Bob Jordan at a conference, said 27 MAX 7s were in storage, said paid seats add $2 billion and that ancillary purchase rates rose from under 20% to about 60%. None could be sourced. Southwest's CFO said bag fees add about $1 billion and paid seating more than $1 billion of 2026 operating profit."
+      }
+    ]
   },
   {
-    "slug": "american-airlines-weighs-65-jet-widebody-split-with-first-airbus-a350s",
-    "title": "American Airlines Weighs 65-Jet Widebody Split With First Airbus A350s",
+    "slug": "american-airlines-nears-widebody-order-of-up-to-65-jets-as-airbus-bids",
+    "title": "American Airlines Nears Widebody Order of Up to 65 Jets as Airbus Bids",
     "category": "Fleet & Orders",
     "publishedAt": "2026-12-12T12:00:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Fleet Desk",
-    "image": "/images/news/american-airlines-weighs-65-jet-widebody-split-with-first-airbus-a350s.jpg",
+    "image": "/images/news/american-airlines-nears-widebody-order-of-up-to-65-jets-as-airbus-bids.jpg",
     "imageAlt": "American Airlines Boeing 787-9 Dreamliner N820AL taking off past the Los Angeles International Airport control tower",
-    "excerpt": "American Airlines is evaluating a split order of up to 65 widebody jets between the Boeing 787 and Airbus A350 starting around 2030, potentially ending Boeing's long-haul exclusivity at the carrier.",
+    "excerpt": "American Airlines says it is getting close to a widebody order after a six- to seven-month contest between Boeing and Airbus; a September report put the order at up to 65 aircraft for delivery in the 2030s. The aircraft type has not been announced.",
     "keyTakeaways": [
-      "American Airlines is running a widebody RFP for up to 65 long-haul aircraft delivering from roughly 2030 to replace aging Boeing 777-200ER jets.",
-      "Industry reports indicate American is weighing a split commitment between the Boeing 787 Dreamliner and the Airbus A350, which would mark the carrier's first direct A350 order.",
-      "While CFO Devon May previously targeted a year-end 2026 decision, active negotiations between both airframers could push a formal announcement into early 2027."
+      "American has run a widebody competition between Boeing and Airbus to replace its Boeing 777-200 fleet over the next decade. CFO Devon May said on October 22, 2026: \"I think we are getting close.\"",
+      "View from the Wing reported in September that the order could cover as many as 65 widebodies, possibly including options, with deliveries in the 2030s. American has not said which aircraft it will choose.",
+      "An Airbus win would end American's all-Boeing widebody fleet. American canceled an order for 22 Airbus A350s in April 2018 when it ordered 47 Boeing 787s."
     ],
     "body": [
-      "American Airlines is weighing a landmark shift in its long-haul fleet strategy, actively evaluating an order for the Airbus A350 alongside the Boeing 787 Dreamliner as part of a widebody campaign covering up to 65 aircraft for delivery starting around 2030.",
-      "A commitment to the A350 would end Boeing's exclusive hold on American's widebody fleet, which currently consists solely of Boeing 777 and 787 aircraft. American previously inherited an order for 22 Airbus A350-900s through its 2013 merger with US Airways, but executives repeatedly deferred and ultimately canceled those slots in 2018 to standardize on Boeing widebodies.",
-      "Eight years later, persistent widebody production bottlenecks and long delivery lead times across both manufacturers have reshaped airline procurement math. Splitting a 65-aircraft campaign between the Boeing 787 and Airbus A350 would give American supply-chain diversification as it prepares to retire its aging Boeing 777-200ER subfleet, while preserving pricing leverage over both Toulouse and Charleston.",
-      "The strategic urgency shows up clearly in audited SEC Form 10-K financials. Across FY2025 filings tracked by FlightQuant, American Airlines generated $54.63 billion in revenue but posted just $0.11 billion in net income (a 0.2% net margin), trailing both Delta Air Lines (7.9% net margin on $63.36 billion revenue) and United Airlines (5.7% net margin on $59.07 billion revenue). Both Delta and United have leaned heavily on widebody transatlantic and transpacific premium cabins, with Delta operating a large Airbus A350 and A330neo fleet and United expanding its 787 widebody order book.",
-      "American's narrowbody fleet is already heavily weighted toward Airbus A320-family jets alongside Boeing 737 MAX aircraft, meaning the carrier maintains deep institutional relationships with Airbus engineering and support teams. Adding the A350 would introduce a new widebody pilot type rating and Rolls-Royce Trent XWB engine maintenance line, a fixed-cost hurdle that typically requires a sizable subfleet of 25 to 35 aircraft to justify.",
-      "Although American CFO Devon May previously indicated management aimed to conclude the widebody RFP before the end of 2026, industry observers note that pricing, delivery slot guarantees, and engine-support negotiations are intense and could carry an official announcement into early 2027.",
+      "American Airlines is close to choosing its next widebody aircraft, and Airbus is competing with Boeing for the order. CEO Robert Isom said in July that an order was expected in 2026, with deliveries likely starting in the early or middle part of the next decade, and that Airbus \"could play a big role.\"",
+      "An Airbus order would end American's all-Boeing widebody fleet. American previously held an order for 22 Airbus A350s, originally placed by US Airways, and canceled it in April 2018 when it ordered 47 Boeing 787s.",
+      "The new order is aimed at American's Boeing 777-200ER fleet, which averages more than 25.7 years old and will be retired as new widebodies arrive, according to ch-aviation. View from the Wing reported in September that American was close to deciding on as many as 65 widebodies, a figure that may include options and purchase rights, with deliveries in the 2030s. That report named the Airbus A330-900 and more Boeing 787-9s as the likeliest choices and said an A350 order would be a surprise. American's current widebody order book is 19 Boeing 787-9s with options for 28 more, according to CAPA.",
+      "The financial stakes show up in audited SEC Form 10-K results. Across FY2025 filings tracked by FlightQuant, American Airlines generated $54.63 billion in revenue but posted just $0.11 billion in net income (a 0.2% net margin), trailing both Delta Air Lines (7.9% net margin on $63.36 billion revenue) and United Airlines (5.7% net margin on $59.07 billion revenue). Net margins are FlightQuant's calculation. CFO Devon May has said American will measure success by closing its revenue and unit revenue gap with Delta and United.",
+      "On October 22, 2026, May said American had been running the Boeing and Airbus competition for six or seven months and added, \"I think we are getting close.\"",
       "Track how widebody capacity and international yields shape carrier margins on FlightQuant's SEC Airlines & Travel Scoreboard."
     ],
     "sources": [
       { "label": "SEC EDGAR Form 10-K Filings: American Airlines Group (CIK 0000006201)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000006201" },
       { "label": "American Airlines Newsroom", "url": "https://news.aa.com/" },
-      { "label": "Airbus A350 Family Commercial Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family" }
+      {
+        "label": "CAPA: American Airlines getting close to announcing a widebody order, CFO (Oct 23, 2026)",
+        "url": "https://centreforaviation.com/news/american-airlines-getting-close-to-announcing-a-widebody-order-cfo-1376890"
+      },
+      {
+        "label": "ch-aviation: American Airlines seeks to close profit gap, widebody order (Jul 28, 2026)",
+        "url": "https://www.ch-aviation.com/news/169938-american-airlines-seeks-to-close-profit-gap-widebody-order"
+      },
+      {
+        "label": "View from the Wing: American may end its all-Boeing widebody fleet with up to 65 jets (Sep 4, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-may-end-its-all-boeing-widebody-fleet-with-up-to-65-airbus-jets-its-already-prepping-trump-for-the-switch/"
+      },
+      {
+        "label": "Aviation Week: American orders 47 787s, cancels A350 order (Apr 6, 2018)",
+        "url": "https://aviationweek.com/air-transport/aircraft-propulsion/american-orders-47-787s-cancels-a350-order"
+      }
     ],
     "imageCredit": {
       "author": "BriYYZ from Toronto, Canada",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_787-9_N820AL_(41340276671).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Corrected: an earlier version said American was weighing a split order that would include its first Airbus A350s and that CFO Devon May had targeted a year-end 2026 decision. No source names the A350 or a split, American canceled an earlier order for 22 A350s in 2018, and it was CEO Robert Isom who said an order was expected in 2026."
+      }
+    ]
   },
   {
     "slug": "american-airlines-plans-130000-flights-for-124m-holiday-flyers-dec-17",
@@ -241,66 +359,97 @@
     "imageAlt": "American Airlines Boeing 737-800 N907AN arriving at Dallas/Fort Worth, American's largest hub",
     "excerpt": "American Airlines projects 12.4 million passengers across 130,000 flights from December 17 to January 5, peaking December 18 at 6,850 departures as TSA volumes hold near 2.20 million per day.",
     "keyTakeaways": [
-      "American Airlines expects to carry nearly 12.4 million passengers across roughly 130,000 flights between December 17, 2026 and January 5, 2027.",
-      "Friday, December 18 is projected to be American's busiest single operating day of the winter period, with nearly 6,850 scheduled departures.",
-      "Live TSA checkpoint telemetry shows US throughput averaging 2,198,847 passengers over the past seven days (2,482,798 on December 10), setting up tight rebooking capacity during winter weather."
+      "American Airlines and its regional partners expect nearly 12.4 million customers on nearly 130,000 flights between December 17, 2026 and January 5, 2027.",
+      "Friday, December 18 is American's busiest day of the period, with nearly 6,850 scheduled flights.",
+      "TSA screened 2,482,798 people on December 10, and the seven-day average through that date was 2,198,847 per day (FlightQuant calculation from TSA data)."
     ],
     "body": [
-      "US commercial aviation is bracing for its heaviest winter operational push of the year, led by American Airlines' forecast of nearly 12.4 million passengers across approximately 130,000 flights between Thursday, December 17, 2026, and Tuesday, January 5, 2027.",
-      "According to American Airlines' winter operational briefing, peak departure volume will hit on Friday, December 18, when the carrier plans to operate nearly 6,850 mainline and regional flights across its Dallas/Fort Worth (DFW), Charlotte (CLT), Miami (MIA), Chicago O'Hare (ORD), and Phoenix (PHX) hub network. The schedule ramp coincides with American's new daily Boeing 737 nonstop launch between Ontario, California (ONT) and Chicago O'Hare (ORD) on December 17.",
-      "Systemwide demand data from the Transportation Security Administration confirms that US airport checkpoints are already running at high utilization ahead of the school-break surge. Official TSA logs tracked by FlightQuant recorded 2,482,798 screened travelers on Thursday, December 10, keeping the rolling seven-day national average at 2,198,847 passengers per day. The 2026 single-day record stands at 3,043,874 passengers screened on Thanksgiving Sunday, November 29, a benchmark that late-December outbound and return peaks could threaten.",
-      "For operations control centers, the operational margin for error remains thin. Major US airlines are still tallying the financial tail from autumn airspace disruptions and FAA telecommunications outages that triggered cascading delays across hub banks. In response to lingering administrative backlogs from those ground stops, the US Department of Transportation's Office of Aviation Consumer Protection (OACP) issued an Enforcement Notice temporarily modifying lengthy tarmac delay reporting mechanics, while keeping strict enforcement intact for passenger care rules including food, water, and working lavatories.",
-      "With load factors projected above 85% across trunk holiday routes, travelers booked between December 18 and January 4 face limited same-day rebooking inventory if winter storms trigger FAA Ground Delay Programs. Early morning departures typically carry the lowest cumulative delay risk before afternoon hub banks stack up.",
+      "American Airlines and its regional partners expect to carry nearly 12.4 million customers on nearly 130,000 flights between Thursday, December 17, 2026, and Tuesday, January 5, 2027, according to an American Airlines news release dated December 11.",
+      "The busiest day will be Friday, December 18, when American plans nearly 6,850 scheduled flights, according to the release. On December 17, American also begins daily Boeing 737 nonstop service between Ontario, California (ONT) and Chicago O'Hare (ORD), according to Ontario International Airport.",
+      "TSA screened 2,482,798 travelers on Thursday, December 10, and the seven-day average through that date was 2,198,847 per day (FlightQuant calculation from TSA data). The 2026 single-day high so far is 3,043,874 travelers, screened on Sunday, November 29, after Thanksgiving.",
       "Track daily nationwide screening logs on FlightQuant's Live TSA Throughput Monitor and check real-time hub weather ceilings on our Live Airport Board."
     ],
     "sources": [
-      { "label": "American Airlines Holiday Travel Operations Release", "url": "https://news.aa.com/" },
       { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
-      { "label": "US DOT Office of Aviation Consumer Protection", "url": "https://www.transportation.gov/airconsumer" }
+      {
+        "label": "American Airlines: Home for the holidays, American prepares for nearly 12.4 million customers (Dec. 11, 2026)",
+        "url": "https://news.aa.com/news/news-details/2026/Home-for-the-holidays-American-Airlines-prepares-for-nearly-12-4-million-customers-OPS-OTH-12/default.aspx"
+      },
+      {
+        "label": "Ontario International Airport via AviationPros: American Airlines adds Ontario-Chicago service",
+        "url": "https://www.aviationpros.com/airport-business/news/55389425/american-airlines-adds-ontario-chicago-service"
+      }
     ],
     "imageCredit": {
       "author": "Tim",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_737-800_(N907AN)_arriving_at_DFW.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "An earlier version attributed a five-hub peak schedule to American's release and described a DOT enforcement notice changing tarmac delay reporting; neither appears in American or DOT sources, and both were removed."
+      }
+    ]
   },
   {
-    "slug": "carnival-suspends-platinum-perks-on-full-ships-after-rewards-overhaul",
-    "title": "Carnival Suspends Platinum Perks on Full Ships After Rewards Overhaul",
+    "slug": "carnival-pulls-platinum-perks-on-2-nov-29-sailings-citing-too-many-elites",
+    "title": "Carnival Pulls Platinum Perks on 2 Nov. 29 Sailings, Citing Too Many Elites",
     "category": "Passenger Rights & Loyalty",
     "publishedAt": "2026-12-12T11:56:00Z",
     "readTime": "5 min read",
     "author": "FlightQuant Consumer Desk",
-    "image": "/images/news/carnival-suspends-platinum-perks-on-full-ships-after-rewards-overhaul.jpg",
+    "image": "/images/news/carnival-pulls-platinum-perks-on-2-nov-29-sailings-citing-too-many-elites.jpg",
     "imageAlt": "Carnival Venezia, one of the two ships where Carnival paused elite boarding perks",
-    "excerpt": "Heavy elite crowding on Carnival Legend and Carnival Venezia forced Carnival to pause priority boarding and luggage perks just months after replacing VIFP Club with spend-based Carnival Rewards.",
+    "excerpt": "Carnival suspended Platinum priority boarding, early stateroom access and priority luggage on Carnival Legend and Carnival Venezia sailings departing November 29, citing the high number of Platinum guests, three months after Carnival Rewards replaced VIFP Club.",
     "keyTakeaways": [
-      "Carnival Cruise Line temporarily suspended Platinum priority boarding, disembarkation, early stateroom access, and luggage perks on packed late-2026 sailings including Carnival Legend and Carnival Venezia.",
-      "The operational crunch follows the September 1, 2026 launch of Carnival Rewards, which replaced day-counted VIFP Club status with spend-based Status Qualifying Stars (3 stars per $1 spent; Platinum at 50,000 stars).",
-      "Rival Royal Caribbean Group (23.8% SEC 10-K net margin vs. Carnival's 10.4%) kept nights-sailed qualification while launching cross-brand Points Choice across Royal Caribbean, Celebrity, and Silversea."
+      "Carnival suspended Platinum priority embarkation and debarkation, early stateroom access and priority luggage delivery on the November 29, 2026 Carnival Legend and Carnival Venezia sailings, citing the high number of Platinum guests.",
+      "Carnival Rewards replaced VIFP Club on September 1, 2026: 3 Status Qualifying Stars per $1 on eligible spending, with Gold at 10,000, Platinum at 50,000 and Diamond at 100,000 Stars.",
+      "Opted-in VIFP members keep their status through December 31, 2028, and Carnival also pulled Platinum perks on three sailings in late October and early November.",
+      "Royal Caribbean Group (23.8% net margin in its latest 10-K vs. Carnival's 10.4%) offers Points Choice on sailings from January 30, 2026, letting members apply points to the Royal Caribbean, Celebrity or Silversea program."
     ],
     "body": [
-      "Elite loyalty congestion is no longer just an airport lounge problem. Carnival Cruise Line notified passengers booked on heavily subscribed late-2026 voyages, including sailings aboard Carnival Legend and Carnival Venezia, that core Platinum priority perks are temporarily suspended due to an unusually high concentration of top-tier members onboard.",
-      "On affected sailings, Platinum cruisers lose priority embarkation, priority port and final disembarkation, early stateroom drop-and-go luggage access, and dedicated Guest Services priority lines. Carnival confirmed that non-operational onboard benefits, such as complimentary beverages where applicable and free wash-and-fold laundry service, remain intact.",
-      "The logistical bottleneck lands just months after Carnival's sweeping loyalty reset. On September 1, 2026, the cruise line retired its longtime lifetime VIFP Club and launched Carnival Rewards, shifting elite qualification from nights sailed to a rolling two-year spend model. Guests now earn 3 Status Qualifying Stars and 3 redeemable Carnival Rewards Points per $1 spent on eligible cruise fares and onboard purchases, plus 1 Star per casino point. Tier thresholds require 10,000 Stars for Gold, 50,000 Stars for Platinum, and 100,000 Stars for Diamond, with the initial qualification window running through December 31, 2028.",
-      "Because legacy VIFP members transitioned into the new system with elevated tier counts before the two-year spend requalification filter takes full effect, longer specialty itineraries and peak holiday sailings have routinely exceeded the crew and pier-lane capacity required to deliver meaningful priority boarding.",
-      "The friction highlights a sharp strategic divergence between the two largest publicly traded cruise operators. While Carnival pivoted toward airline-style spend-based status, Royal Caribbean Group kept nights-sailed qualification across its Crown & Anchor Society, Celebrity Cruises Captain's Club, and Silversea Venetian Society. On January 30, 2026, Royal Caribbean Group also introduced Points Choice, giving passengers a 14-day post-cruise window to credit earned points to whichever sister brand they prefer alongside one-for-one status matching.",
-      "Audited SEC Form 10-K filings tracked on FlightQuant's Travel Scoreboard show both operators enjoying strong post-recovery profitability, though Royal Caribbean holds a decisive margin lead. Royal Caribbean Group generated $17.93 billion in revenue and $4.27 billion in net income (a 23.8% net margin), while Carnival Corporation posted $26.62 billion in revenue and $2.76 billion in net income (10.4% net margin). How effectively Carnival manages elite frustration during its two-year Carnival Rewards transition will be a key indicator for 2027 wave-season repeat bookings.",
+      "Elite loyalty congestion is no longer just an airport lounge problem. Carnival Cruise Line notified guests booked on two sailings departing November 29, 2026, aboard Carnival Legend and Carnival Venezia, that core Platinum priority perks are suspended because of the high number of Platinum guests on board, CruiseHive reported. Carnival did not say how many Platinum guests are booked.",
+      "On those sailings, Platinum guests lose priority embarkation and debarkation, including at ports of call, early stateroom access, and priority luggage delivery including Drop and Go, and priority Guest Services lines may not be available. Benefits such as two complimentary beverages, preferred dining times and free wash-and-fold laundry remain.",
+      "The suspensions come three months after Carnival's loyalty reset. On September 1, 2026, the cruise line replaced its VIFP Club with Carnival Rewards, which awards status on spending within a two-year Status Qualifying Window. Guests earn 3 Status Qualifying Stars and 3 Carnival Rewards Points per $1 spent on eligible Carnival purchases, including gratuities, plus 1 Star per casino point. Gold requires 10,000 Stars, Platinum 50,000 and Diamond 100,000, and the first qualifying window runs from September 1, 2026 through December 31, 2028.",
+      "The problem predates the new program. VIFP members who opted into Carnival Rewards keep their VIFP status through December 31, 2028, and Carnival also suspended Platinum benefits on the October 31 Mardi Gras sailing and the November 1 Carnival Legend and Carnival Pride departures, after doing the same on three sailings in March 2026, according to CruiseHive.",
+      "Royal Caribbean Group takes a different approach. Its Crown & Anchor Society still awards cruise points per night sailed (1 per night, 2 for suites or solo bookings). For sailings departing on or after January 30, 2026, its Points Choice program lets members apply points earned on Royal Caribbean, Celebrity Cruises or Silversea to whichever of the three brands' loyalty programs they choose, up to 14 days after the cruise. It builds on Status Match, introduced in May 2024, which gives members equivalent tier status across the three brands.",
+      "Audited SEC Form 10-K filings tracked on FlightQuant's Travel Scoreboard show Royal Caribbean with the higher margin. Royal Caribbean Group generated $17.93 billion in revenue and $4.27 billion in net income (a 23.8% net margin) in fiscal 2025, while Carnival Corporation posted $26.62 billion in revenue and $2.76 billion in net income (10.4% net margin) in its fiscal year ended November 30, 2025.",
       "Compare audited revenue, operating cash flow, and net margins across Carnival (CCL), Royal Caribbean (RCL), and major US airlines on FlightQuant's SEC Travel Scoreboard."
     ],
     "sources": [
       { "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097" },
       { "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887" },
       { "label": "Carnival Rewards Loyalty Program", "url": "https://www.carnival.com/loyalty" },
-      { "label": "Royal Caribbean Crown & Anchor Society", "url": "https://www.royalcaribbean.com/crown-anchor-society" }
+      { "label": "Royal Caribbean Crown & Anchor Society", "url": "https://www.royalcaribbean.com/crown-anchor-society" },
+      {
+        "label": "CruiseHive: Two Carnival sailings lose priority benefits days before sailing (Nov. 20, 2026)",
+        "url": "https://www.cruisehive.com/two-carnival-sailings-lose-priority-benefits-days-before-sailing/224151"
+      },
+      {
+        "label": "CruiseHive: Carnival Rewards fails to fix Platinum perk problem on three sailings (Oct. 27, 2026)",
+        "url": "https://www.cruisehive.com/carnival-rewards-fails-to-fix-platinum-perk-problem-on-three-sailings/221961"
+      },
+      {
+        "label": "Cruise Industry News: Carnival Cruise Line launches Carnival Rewards (Sept. 1, 2026)",
+        "url": "https://cruiseindustrynews.com/cruise-news/2026/09/carnival-cruise-line-launches-carnival-rewards/"
+      },
+      { "label": "Travelweek: Carnival rolls out revamped rewards and status program", "url": "https://www.travelweek.ca/?p=195967" },
+      { "label": "Royal Caribbean Group: Introduces Points Choice (Jan. 15, 2026)", "url": "https://www.rclinvestor.com/press-releases/release/?id=1805" }
     ],
     "imageCredit": {
       "author": "Oleg Yunakov",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnival_Venezia_-_29.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "An earlier version called Carnival Rewards a rolling two-year model, said Points Choice launched January 30 with status matching, and implied the perk suspensions began with the new program; the first qualifying window is fixed (Sept. 1, 2026 to Dec. 31, 2028), Points Choice was announced January 15 for sailings from January 30 (Status Match dates to 2024), and Carnival paused Platinum perks on full sailings before Carnival Rewards launched."
+      }
+    ]
   },
   {
     "slug": "airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86",
@@ -319,14 +468,20 @@
     ],
     "body": [
       "The year-end commercial aircraft delivery race between Airbus and Boeing has narrowed to a steep December sprint. Official November 2026 tallies show Airbus delivered 88 commercial jets during the month, lifting its 11-month cumulative total to 709 aircraft across 96 airline and lessor customers.",
-      "That leaves Airbus needing roughly 161 handovers in December to hit its full-year target of around 870 deliveries. Meeting that mark would shatter the European planemaker's single-month delivery record of 138 aircraft set in December 2019, even as engine supply constraints and A330 quality checks tighten final assembly schedules.",
+      "That leaves Airbus needing roughly 161 handovers in December to hit its full-year target of around 870 deliveries, which would exceed its single-month delivery record of 138 aircraft set in December 2019, according to AviationA2Z. The outlet cited Pratt & Whitney engine availability as a major constraint on A320 family output.",
       "Boeing, meanwhile, saw November handovers ease to 45 jets, composed of 32 single-aisle 737 aircraft and 13 widebodies, bringing its 2026 year-to-date tally to 569 deliveries. Despite trailing Airbus by 140 deliveries over the first 11 months, Boeing won the monthly commercial sales battle in November with 86 gross orders, including 52 commitments for the 737 MAX family, compared with 23 gross orders at Airbus.",
-      "Fleet planners at major US carriers are watching both assembly lines closely heading into 2027 capacity schedules. Southwest Airlines continues preparing for initial 737 MAX 7 certification milestones, while widebody replacement campaigns remain active across legacy carriers managing long-haul growth.",
       "Compare how fleet utilization and aircraft ownership costs feed into carrier unit economics in FlightQuant's Airline RASM/CASM Calculator."
     ],
     "sources": [
-      { "label": "Airbus Commercial Orders and Deliveries", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/market/orders-and-deliveries" },
-      { "label": "Boeing Commercial Orders and Deliveries", "url": "https://www.boeing.com/commercial#orders-deliveries" }
+      { "label": "Airbus: Orders and deliveries (November 2026 summary)", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries" },
+      {
+        "label": "Forecast International: Airbus and Boeing report November 2026 orders and deliveries",
+        "url": "https://flightplan.forecastinternational.com/2026/12/11/airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries/"
+      },
+      {
+        "label": "AviationA2Z: Airbus needs record 161 December deliveries to hit 2026 target",
+        "url": "https://aviationa2z.com/index.php/2026/12/09/airbus-needs-record-161-december-deliveries-to-hit-2026-target/"
+      }
     ],
     "imageCredit": {
       "author": "DearEdward from New York, NY, USA",
@@ -337,31 +492,43 @@
   },
   {
     "slug": "us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr",
-    "title": "US Hubs Clear of Ground Stops Dec 12 as JFK Gusts 21kt and SEA Drops MVFR",
+    "title": "US Hubs Start Dec 12 Clear of Ground Stops as JFK Gusts 21kt, SEA Goes MVFR",
     "category": "Airports & Operations",
     "publishedAt": "2026-12-12T11:50:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airspace Desk",
     "image": "/images/news/us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr.jpg",
     "imageAlt": "FAA air traffic control tower at New York JFK International Airport",
-    "excerpt": "Live FAA NAS telemetry at 11:43 UTC shows zero commercial ground stops nationwide, while NOAA METARs flag 21-knot gusts at JFK, MVFR ceilings at SEA, and freezing ramps at DEN and CLT.",
+    "excerpt": "FAA NAS status at 11:43 UTC showed no ground stops or ground delay programs nationwide, while NOAA METARs logged 21-knot gusts at JFK, MVFR ceilings at SEA, and below-freezing temperatures at DEN and CLT.",
     "keyTakeaways": [
       "FAA NAS status lists zero active commercial Ground Stops or Ground Delay Programs as of 11:43 UTC on Saturday, December 12, 2026, with 8 active closure and PPR bulletins.",
-      "New York JFK is the windiest of 15 tracked US hubs at 15 knots gusting 21 knots (320 degrees), followed by Las Vegas (LAS) at 16 knots sustained and LaGuardia (LGA) at 14 knots.",
+      "New York JFK is the only one of 15 tracked US hubs reporting gusts, at 15 knots gusting 21 knots (320 degrees); Las Vegas (LAS) has the highest sustained wind at 16 knots and LaGuardia (LGA) reports 14 knots.",
       "Seattle-Tacoma (SEA) is the sole major hub in Marginal VFR (MVFR) with broken 1,000-foot ceilings at 37 F, while Denver (26.1 F) and Charlotte (30.9 F) sit below freezing."
     ],
     "body": [
       "Morning departure banks across the US National Airspace System opened cleanly on Saturday, December 12, with live FAA NAS telemetry reporting zero commercial Ground Stops or Ground Delay Programs nationwide as of 11:43 UTC. The 8 active FAA bulletins consist of scheduled curfew and non-commercial traffic notices rather than airline flow restrictions.",
       "According to FAA NOTAM feeds, John Wayne Airport (SNA) remains under its scheduled daily curfew window until 14:15 UTC, while Prior Permission Required (PPR) restrictions apply to non-scheduled transient general aviation aircraft at Fort Lauderdale (FLL, 48-hour PPR through December 15), Newark (EWR, 24-hour PPR through December 14), Los Angeles (LAX), Las Vegas (LAS), and San Diego (SAN). Honolulu (HNL) also maintains active closure notices for V-22 and F-35 VTOL operations.",
-      "Across the 15 major US commercial hubs tracked via NOAA Aviation Weather Center METARs, 14 airports are operating in clear Visual Flight Rules (VFR) with 10+ statute miles of visibility. New York JFK leads the country in surface gusts at 15 knots gusting 21 knots from the northwest at 42.1 F, while Las Vegas Harry Reid (LAS) reports 16 knots sustained and LaGuardia (LGA) holds at 14 knots.",
-      "The lone non-VFR major hub is Seattle-Tacoma (SEA), where a 11:12 UTC special observation (SPECI) logged Marginal VFR conditions with broken cloud layers at 1,000 feet and 4,000 feet at 37.0 F. Meanwhile, sub-freezing morning temperatures at Denver International (DEN, 26.1 F) and Charlotte Douglas (CLT, 30.9 F) keep ramp de-icing crews active for early departures.",
+      "Across the 15 major US commercial hubs tracked via NOAA Aviation Weather Center METARs, 14 airports are operating in Visual Flight Rules (VFR) conditions and all 15 report 10 statute miles of visibility. New York JFK is the only one of the 15 reporting gusts, at 15 knots gusting 21 knots from the northwest at 42.1 F, while Las Vegas Harry Reid (LAS) reports 16 knots sustained and LaGuardia (LGA) 14 knots.",
+      "The lone non-VFR major hub is Seattle-Tacoma (SEA), where an 11:12 UTC special observation (SPECI) logged Marginal VFR conditions with broken cloud layers at 1,000 feet and 4,000 feet at 37.0 F. Denver International (DEN, 26.1 F) and Charlotte Douglas (CLT, 30.9 F) report below-freezing temperatures.",
       "Monitor live runway ceilings, wind vectors, and FAA NAS advisories throughout the day on FlightQuant's Live Airport Board."
     ],
     "sources": [
       { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
-      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" },
+      {
+        "label": "Iowa Environmental Mesonet: ASOS METAR archive, Dec 12, 2026 10:40-11:45 UTC",
+        "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=JFK&station=LGA&station=EWR&station=DFW&station=SEA&station=LAS&station=DEN&station=CLT&data=metar&year1=2026&month1=12&day1=12&hour1=10&minute1=40&year2=2026&month2=12&day2=12&hour2=11&minute2=45&tz=Etc/UTC&format=onlycomma&latlon=no&missing=M&report_type=3&report_type=4"
+      },
+      { "label": "FAA ATCSCC Advisory 048 (Dec 12, 2026): EWR ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=48&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 036 (Dec 12, 2026): AUS ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=36&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" }
     ],
-    "imageCredit": { "author": "Pat Guiney", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg" }
+    "imageCredit": { "author": "Pat Guiney", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "After this 11:43 UTC snapshot, the FAA issued a ground stop at Austin (14:18 to 16:00 UTC, runway construction) and at Newark (16:30 to 19:00 UTC, for Army-Navy game aerial displays) followed by a Newark ground delay program, so the zero count applies to the morning only."
+      }
+    ]
   },
   {
     "slug": "eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds",
@@ -372,30 +539,43 @@
     "author": "FlightQuant Consumer Desk",
     "image": "/images/news/eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds.jpg",
     "imageAlt": "Departures board at Frankfurt Airport, Germany, an EU airport covered by EU passenger rules",
-    "excerpt": "Published in the EU Official Journal on December 10, Regulation (EU) 2026/2704 forces booking platforms to refund intermediation fees within 14 days alongside EC 261 reforms taking effect October 23, 2027.",
+    "excerpt": "Published in the EU Official Journal on December 10, Regulation (EU) 2026/2704 sets deadlines for refunding ticket prices and intermediation fees: 7 days when the airline pays directly and up to 14 days when an intermediary paid the airline, from October 23, 2027.",
     "keyTakeaways": [
-      "Regulation (EU) 2026/2704 was published in the Official Journal of the European Union on December 10, 2026 (CELEX 32026R2704), with full enforcement starting October 23, 2027.",
-      "When a flight is canceled, online travel agencies (OTAs) and booking intermediaries must refund both the ticket fare and intermediation fees within 14 days.",
-      "Companion Regulation (EU) 2026/2202 keeps core EUR 250, EUR 400, and EUR 600 delay payouts intact while banning no-show return-leg cancellations and guaranteeing free adjacent seating for children under 14."
+      "Regulation (EU) 2026/2704 was published in the Official Journal of the European Union on December 10, 2026 (CELEX 32026R2704) and applies from October 23, 2027.",
+      "When a passenger chooses a refund, the airline must repay the ticket and any intermediation fee within 7 days; if an online travel agency paid the airline, the airline repays it within 7 days and the agency has a further 7 days, 14 in total.",
+      "Companion Regulation (EU) 2026/2202 keeps the EUR 250, EUR 400 and EUR 600 compensation amounts for arrival delays over 3 hours, bans denying boarding on a return leg because the outbound was not flown, and requires free adjacent seats for people accompanying children under 14."
     ],
     "body": [
-      "The European Union formally closed one of the biggest refund loopholes in commercial aviation on December 10, 2026, publishing Regulation (EU) 2026/2704 in the Official Journal. Adopted on November 25 and scheduled to enter application on October 23, 2027, the law strengthens passenger-rights enforcement across air, rail, bus, and maritime travel.",
-      "For air travelers who book through online travel agencies (OTAs) and third-party platforms, the centerpiece mandate is straightforward: whenever a flight is canceled, the intermediary must reimburse both the full ticket price and any booking or intermediation fees within a maximum of 14 days. National enforcement bodies (NEBs) also receive expanded investigative authority to compel carrier records and levy dissuasive penalties.",
+      "The European Union published Regulation (EU) 2026/2704 in the Official Journal on December 10, 2026. Adopted on November 25 and applying from October 23, 2027, the law strengthens passenger-rights enforcement across air, rail, bus and coach, and sea and inland waterway travel.",
+      "For air travelers who book through online travel agencies (OTAs) and other intermediaries, the regulation sets how the ticket price and any intermediation fee are refunded when a passenger chooses reimbursement, for example after a cancellation. Where the airline refunds the passenger directly, it must pay within seven calendar days. Where an intermediary paid the airline from its own account, the airline has seven calendar days to repay the intermediary, which then has a further seven calendar days to refund the passenger; if the airline has no confirmation of payment after 14 days, it must contact the passenger and pay directly. National enforcement bodies (NEBs) can require carriers to provide documents and information, and Member States must set effective, proportionate and dissuasive penalties.",
       "Regulation (EU) 2026/2704 also standardizes protections for passengers with reduced mobility, stipulating that if an airline requires an accompanying person without supplying its own assistance, that companion must travel free of charge.",
-      "The enforcement act pairs directly with Regulation (EU) 2026/2202, published on October 2, 2026 and also taking effect on October 23, 2027. That companion overhaul preserves existing EC 261/2004 fixed delay compensation tiers (EUR 250, EUR 400, and EUR 600 for 3+ hour arrival delays) while abolishing airline no-show clauses that cancel return legs, guaranteeing free adjacent seating for children under 14, and establishing a public European Commission list of extraordinary circumstances.",
+      "The enforcement act pairs with Regulation (EU) 2026/2202, published on October 2, 2026 and also applying from October 23, 2027. That overhaul keeps the EC 261/2004 compensation amounts (EUR 250, EUR 400 and EUR 600 for arrival delays over three hours), bars airlines from denying boarding or charging a fee on a return flight because the passenger did not fly the outbound, requires airlines to offer free adjacent seats to people accompanying children under 14, and adds a list of extraordinary circumstances as an annex to the regulation.",
       "Check current EU261 and US DOT delay refund thresholds for your route using FlightQuant's EU261 & US DOT Compensation Calculator."
     ],
     "sources": [
       { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2704", "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj" },
       { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2202", "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj" },
-      { "label": "European Union Air Passenger Rights Portal", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+      { "label": "European Union Air Passenger Rights Portal", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" },
+      {
+        "label": "Council of the EU: Regulation of 25 November 2026 on enforcement of passenger rights (PE-CONS 59/1/26 REV 1, final text)",
+        "url": "https://data.consilium.europa.eu/doc/document/PE-59-2026-REV-1/en/pdf"
+      },
+      { "label": "EFTA EEA-Lex: Regulation (EU) 2026/2704", "url": "https://www.efta.int/eea-lex/32026R2704" },
+      { "label": "EFTA EEA-Lex: Regulation (EU) 2026/2202", "url": "https://www.efta.int/eea-lex/32026R2202" },
+      { "label": "Official Journal L 2026/2202 (Spanish edition, BOE copy)", "url": "https://www.boe.es/doue/2026/2202/L00001-00045.pdf" }
     ],
     "imageCredit": {
       "author": "Erica Fischer",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Departures_board,_Flughafen,_Frankfurt_am_Main,_July_2023.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "An earlier version said intermediaries must refund all cancellations within 14 days and called the extraordinary-circumstances list a Commission list; the regulation sets 7 days for direct airline refunds and up to 14 days (7 plus 7) when an intermediary paid the airline, and the list is an annex to Regulation 2026/2202."
+      }
+    ]
   },
   {
     "slug": "united-and-american-launch-iah-ctg-and-ont-ord-nonstops-dec-17",
@@ -408,28 +588,43 @@
     "imageAlt": "United Airlines Boeing 737 MAX at Houston, United's hub for the new Cartagena route",
     "excerpt": "Both US legacy carriers deploy Boeing 737 aircraft on December 17 as United opens year-round Houston to Cartagena flights and American adds daily Ontario to Chicago O'Hare service.",
     "keyTakeaways": [
-      "United Airlines inaugurates 4-times-weekly, year-round Boeing 737 nonstop service from Houston (IAH) to Cartagena, Colombia (CTG) on December 17, 2026.",
-      "American Airlines launches daily Boeing 737 nonstop flights linking Ontario, California (ONT) to Chicago O'Hare (ORD) on the same day.",
-      "The targeted winter launches arrive as TSA daily checkpoint volumes average 2.20 million flyers over the past seven days ahead of the peak December 18 to January 4 holiday surge."
+      "United Airlines starts year-round Boeing 737 nonstop service from Houston (IAH) to Cartagena, Colombia (CTG) on December 17, 2026, with four weekly flights in the winter season.",
+      "American Airlines launches daily Boeing 737 nonstop flights between Ontario, California (ONT) and Chicago O'Hare (ORD) on the same day.",
+      "TSA screened 2,482,798 people on December 10, and the seven-day average through that date was 2,198,847 (FlightQuant calculation from TSA data)."
     ],
     "body": [
-      "Major US network carriers are rolling out targeted Boeing 737 route additions on Thursday, December 17, 2026, capturing high-yield holiday leisure and secondary-gateway demand just ahead of the peak Christmas travel week.",
-      "United Airlines is expanding its Latin America hub bank out of Houston George Bush Intercontinental (IAH) with new four-times-weekly, year-round nonstop service to Cartagena, Colombia (CTG). The route adds a high-demand Caribbean-coast destination to United's Houston international complex alongside seasonal holiday frequencies linking Washington Dulles (IAD) to Liberia, Costa Rica (LIR) and Houston (IAH) to Santo Domingo (SDQ).",
-      "On the domestic network front, American Airlines begins new daily Boeing 737 nonstop service on December 17 between Ontario International Airport (ONT) in Southern California's Inland Empire and its Midwest connecting hub at Chicago O'Hare (ORD). The link gives Inland Empire flyers one-stop access to American's East Coast and transatlantic banks without driving into Los Angeles International (LAX).",
-      "Both launches reflect disciplined winter fleet allocation as US airlines focus narrowbody hours on proven hub-to-leisure and underserved metro pairs. Official TSA checkpoint logs show US passenger screening holding at a 2,198,847 rolling seven-day average, including 2,482,798 travelers on December 10, setting up elevated load factors through early January.",
+      "Two US network carriers start new Boeing 737 routes on Thursday, December 17, 2026, a week before Christmas.",
+      "United Airlines begins year-round nonstop service from Houston George Bush Intercontinental (IAH) to Cartagena, Colombia (CTG) on December 17, with four weekly Boeing 737 flights during the winter season, according to Houston Airports. United starts four-weekly Boeing 737 service from Washington Dulles (IAD) to Cartagena the same day.",
+      "On the domestic network, American Airlines begins daily Boeing 737 nonstop service on December 17 between Ontario International Airport (ONT) in Southern California's Inland Empire and its Chicago O'Hare (ORD) hub. American will fly a 172-seat 737 with 16 First, 24 Main Cabin Extra and 132 Main Cabin seats, according to Ontario International Airport. United already flies nonstop between the two airports.",
+      "TSA screened 2,482,798 travelers on December 10, and the seven-day average through that date was 2,198,847 per day (FlightQuant calculation from TSA data).",
       "Check Great-Circle distances and winter jet-stream flight times across US and Latin American gateways in FlightQuant's Flight Time & Distance Calculator."
     ],
     "sources": [
       { "label": "United Airlines Newsroom", "url": "https://www.united.com/en/us/newsroom" },
       { "label": "Ontario International Airport Press Room", "url": "https://www.flyontario.com/press-room" },
-      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      {
+        "label": "Houston Airports: United Airlines launches new nonstop service between Houston and Cartagena",
+        "url": "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/united-airlines-launches-new-nonstop-service-between-houston-and-cartagena/"
+      },
+      { "label": "AirlineGeeks: United adds new destination in South America", "url": "https://airlinegeeks.com/2026/06/29/united-adds-new-destination-in-south-america/" },
+      {
+        "label": "Ontario International Airport via AviationPros: American Airlines adds Ontario-Chicago service",
+        "url": "https://www.aviationpros.com/airport-business/news/55389425/american-airlines-adds-ontario-chicago-service"
+      }
     ],
     "imageCredit": {
       "author": "Rafitaxalapa",
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_de_United_airlines_en_Houston.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "An earlier version said United was adding seasonal Washington Dulles to Liberia and Houston to Santo Domingo flights; those could not be confirmed and were removed. United's same-day Washington Dulles to Cartagena launch was added."
+      }
+    ]
   },
   {
     "slug": "faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt",
@@ -440,22 +635,31 @@
     "author": "FlightQuant Airspace Desk",
     "image": "/images/news/faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt.jpg",
     "imageAlt": "The FAA air traffic control tower and Terminal B at New York LaGuardia Airport (LGA)",
-    "excerpt": "Live FAA NAS advisories show 16 to 30 minute increasing departure delays at LGA and SAN alongside 20 to 27 knot crosswind gusts across New York and Dallas hubs.",
+    "excerpt": "FAA NAS status showed increasing 16 to 30 minute departure delays at LGA and SAN, while NOAA METARs logged gusts of 20 to 27 knots at the New York and Dallas hubs.",
     "keyTakeaways": [
-      "FAA NAS status lists 10 active airport advisories as of 22:32 UTC on December 11, led by increasing 16 to 30 minute departure delays at LaGuardia (LGA) and San Diego (SAN).",
-      "NOAA Aviation Weather Center METARs show Dallas/Fort Worth (DFW) as the windiest major hub at 22 knots gusting 27 knots, while Newark (23 kt), LaGuardia (21 kt), and JFK (20 kt) battle brisk gusts.",
+      "FAA NAS status lists two delay programs as of 22:32 UTC on December 11: increasing 16 to 30 minute departure delays at LaGuardia (LGA) and San Diego (SAN).",
+      "NOAA Aviation Weather Center METARs show Dallas/Fort Worth (DFW) as the windiest of 15 tracked hubs at 22 knots gusting 27 knots, with gusts of 23 knots at Newark, 21 knots at LaGuardia and 20 knots at JFK.",
       "Seattle-Tacoma (SEA) is the sole major hub reporting MVFR ceilings among the 15 tracked US airports."
     ],
     "body": [
-      "Evening push operations across the US National Airspace System are running under localized wind and traffic compression constraints on December 11, with live FAA NAS telemetry reporting 10 active airport advisories nationwide. Both New York LaGuardia (LGA) and San Diego International (SAN) are experiencing increasing departure delays averaging 16 to 30 minutes.",
-      "At LaGuardia, FAA air traffic managers cited wind-driven runway configuration limits (WX:WIND RY CONFIG) as gusty surface flow forced departures onto tighter spacing patterns. Live NOAA Aviation Weather Center METAR telemetry confirms gusting conditions across the entire New York metro airspace: Newark Liberty (EWR) reported gusts to 23 knots, LaGuardia gusted to 21 knots, and JFK clocked 20-knot gusts despite clear VFR visibility.",
-      "Further south, Dallas/Fort Worth International (DFW) registered the strongest sustained surface winds of all 15 tracked US commercial hubs at 22 knots with peak gusts reaching 27 knots under warm 70 F clear skies. On the West Coast, San Diego's single-runway layout triggered 16 to 30 minute departure queues driven by compacted demand volume, while Seattle-Tacoma (SEA) posted Marginal VFR (MVFR) conditions at 44 F.",
+      "FAA NAS status at 22:32 UTC on December 11 listed two departure delay programs nationwide. New York LaGuardia (LGA) and San Diego International (SAN) were both reporting increasing departure delays of 16 to 30 minutes.",
+      "At LaGuardia, the FAA listed the cause as wind and runway configuration (WX:WIND RY CONFIG). NOAA Aviation Weather Center METARs showed gusts across the New York metro airports: Newark Liberty (EWR) gusted to 23 knots, LaGuardia to 21 knots, and JFK to 20 knots, all with 10 statute miles of visibility.",
+      "Dallas/Fort Worth International (DFW) reported the strongest sustained surface wind of the 15 tracked US commercial hubs, 22 knots gusting 27 knots, at 70 F with few clouds. At San Diego, the FAA listed the departure delays as compacted demand (VOL:Compacted Demand). Seattle-Tacoma (SEA) reported Marginal VFR (MVFR) conditions at 44 F.",
       "Separately, FAA NAS closure bulletins flagged active Prior Permission Required (PPR) restrictions on non-scheduled transient general aviation traffic at Fort Lauderdale (FLL), Newark (EWR), Los Angeles (LAX), Las Vegas (LAS), and San Diego (SAN), alongside overnight curfew windows at John Wayne Airport (SNA).",
-      "Travelers facing evening delays can check real-time hub METAR flight categories on FlightQuant's Live Airport Board and verify statutory cash refund thresholds with our EU261 & US DOT Delay Compensation Calculator."
+      "Travelers can check real-time hub METAR flight categories on FlightQuant's Live Airport Board."
     ],
     "sources": [
       { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
-      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" },
+      {
+        "label": "Iowa Environmental Mesonet: ASOS METAR archive, Dec 11, 2026 21:40-22:35 UTC",
+        "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=JFK&station=LGA&station=EWR&station=DFW&station=SEA&station=LAS&station=DEN&station=CLT&data=metar&year1=2026&month1=12&day1=11&hour1=21&minute1=40&year2=2026&month2=12&day2=11&hour2=22&minute2=35&tz=Etc/UTC&format=onlycomma&latlon=no&missing=M&report_type=3&report_type=4"
+      },
+      { "label": "FAA ATCSCC Advisory 057 (Dec 11, 2026): SAN ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=57&adv_date=12112026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      {
+        "label": "FAA ATCSCC Advisory 014 (Dec 12, 2026): SAN ground delay program cancelled",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=14&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      }
     ],
     "imageCredit": {
       "author": "Tdorante10",
@@ -467,6 +671,10 @@
       {
         "date": "2026-12-13",
         "text": "Of the 10 FAA advisories counted here, only 2 were delay programs (the LaGuardia and San Diego departure delays). The other 8 were NOTAM closures that do not touch airline schedules: prior-permission rules for non-scheduled general aviation (FLL, EWR, LAX, LAS, SAN), the SNA curfew, and two military VTOL notices at HNL. FlightQuant now counts these separately."
+      },
+      {
+        "date": "2026-12-13",
+        "text": "Minutes after publication the FAA issued a ground stop for San Diego from 22:35 UTC citing runway and taxiway maintenance, extended it to 02:00 UTC on December 12, and replaced it with a ground delay program that was cancelled at 05:52 UTC."
       }
     ]
   },
@@ -482,14 +690,13 @@
     "excerpt": "Official TSA checkpoint logs record 2,482,798 screened flyers on December 10, keeping the rolling 7-day average at 2,198,847 following November's 3.04M peak day.",
     "keyTakeaways": [
       "TSA screened 2,482,798 passengers across US airport checkpoints on Thursday, December 10, 2026.",
-      "Rolling 7-day throughput stands at 2,198,847 passengers per day, anchored by strong Thursday, Friday, and Sunday leisure-business overlap.",
+      "Rolling 7-day throughput through December 10 stands at 2,198,847 passengers per day, 5.2% below the same seven days in 2025 (FlightQuant calculation).",
       "The 2026 year-to-date single-day record sits at 3,043,874 passengers screened on Thanksgiving Sunday, November 29."
     ],
     "body": [
-      "US commercial air travel demand is entering the mid-December holiday ramp at brisk capacity, with official Transportation Security Administration logs showing 2,482,798 passengers screened nationwide on Thursday, December 10. That single-day volume sits nearly 284,000 travelers above the rolling 7-day average of 2,198,847.",
-      "Recent daily checkpoint tallies highlight the persistent Thursday-through-Monday peaking structure reshaping post-2024 airline scheduling. Across the past seven recorded days, throughput touched 2.39 million on Sunday, December 6, and 2.35 million on Friday, December 4, before dipping below 1.91 million on midweek shoulder days (Saturday and Tuesday).",
-      "With 344 days of 2026 TSA data logged, the year's high-water mark remains Sunday, November 29, when checkpoints cleared 3,043,874 travelers in a single 24-hour span. Airline revenue management desks typically expect December 18 through January 4 to rival Thanksgiving Sunday peaks as international outbound traffic stacks atop domestic family travel.",
-      "High checkpoint utilization directly supports carrier load factors above 84% on trunk routes, reducing the number of empty seats available for rebooking whenever winter weather triggers FAA Ground Delay Programs.",
+      "Transportation Security Administration data show 2,482,798 passengers screened nationwide on Thursday, December 10. That single-day volume sits about 284,000 travelers above the rolling 7-day average of 2,198,847 (FlightQuant calculation).",
+      "Across the seven days through December 10, throughput reached 2.39 million on Sunday, December 6, and 2.35 million on Friday, December 4, and fell below 1.91 million on Saturday, December 5, and Tuesday, December 8.",
+      "With 344 days of 2026 TSA data logged, the year's highest day remains Sunday, November 29, when checkpoints screened 3,043,874 travelers.",
       "Track daily screening logs on FlightQuant's live TSA Throughput Monitor and model how load factors shift route profitability in our Airline RASM/CASM Calculator."
     ],
     "sources": [
@@ -533,7 +740,7 @@
   },
   {
     "slug": "us-airlines-top-228-billion-in-sec-10k-revenue-as-delta-and-united-capture-profit-share",
-    "title": "US Airlines Top $228.4B in SEC 10-K Revenue as Delta and United Capture the Lion's Share of Profits",
+    "title": "US Airlines Top $228B in 10-K Revenue as Delta and United Earn Most Profit",
     "category": "Airline Finance",
     "publishedAt": "2026-12-11T19:45:00Z",
     "readTime": "5 min read",
@@ -542,19 +749,24 @@
     "imageAlt": "Delta Air Lines jets parked at gates, their red and blue tails lined up on the ramp",
     "excerpt": "Audited SEC Form 10-K filings across six major US carriers show stark profitability divergence: Delta ($5.00B) and United ($3.35B) dominate while JetBlue posts a $600M net loss.",
     "keyTakeaways": [
-      "Six major US airlines (DAL, UAL, AAL, LUV, ALK, JBLU) generated $228.4 billion in combined annual Form 10-K revenue.",
-      "Delta Air Lines ($63.36B rev, $5.00B net income) and United Airlines ($59.07B rev, $3.35B net income) produced nearly all of the sector's bottom-line earnings.",
-      "American Airlines ($54.63B rev, $0.11B net income), Southwest ($28.06B rev, $0.44B NI), and JetBlue ($9.06B rev, -$0.60B loss) highlight sharp margin compression on domestic-heavy networks."
+      "Six major US airlines (DAL, UAL, AAL, LUV, ALK, JBLU) generated $228.4 billion in combined fiscal 2025 Form 10-K revenue, up from $221.4 billion in fiscal 2024.",
+      "Delta Air Lines ($63.36B rev, $5.00B net income) and United Airlines ($59.07B rev, $3.35B net income) earned $8.36B of the group's $8.41B combined net income.",
+      "American Airlines' net income fell to $0.11B from $0.85B and Alaska Air Group's to $0.10B from $0.40B, Southwest earned $0.44B on $28.06B, and JetBlue narrowed its net loss to $0.60B from $0.80B."
     ],
     "body": [
-      "Audited SEC EDGAR Form 10-K filings across six publicly traded US carriers reveal an increasingly bifurcated aviation industry. While combined annual revenue across Delta, United, American, Southwest, Alaska Air Group, and JetBlue climbed to $228.4 billion, net profitability concentrated overwhelmingly at the top two premium international network carriers.",
-      "Delta Air Lines led the sector with $63.36 billion in annual revenue and $5.00 billion in net income (a 7.9% net margin), supported by high-margin co-branded credit card remuneration and transatlantic premium cabins. United Airlines followed closely with $59.07 billion in revenue and $3.35 billion in net income (5.7% margin), leveraging widebody Pacific and European hub dominance.",
-      "By contrast, domestic-heavy and higher-leverage peers faced far tighter unit spreads. American Airlines posted $54.63 billion in revenue but converted just $0.11 billion to net income (0.2% margin). Southwest Airlines generated $28.06 billion in revenue and $0.44 billion in net income (1.6% margin), Alaska Air Group reported $14.24 billion in revenue and $0.10 billion in net income, and JetBlue recorded a -$0.60 billion net loss on $9.06 billion in revenue.",
-      "For airline investors and industry analysts, the gap underscores why RASM-to-CASM spreads of even 1.5 cents per available seat mile separate multi-billion-dollar cash generators from breakeven operators.",
+      "Audited SEC EDGAR Form 10-K filings for fiscal 2025 across six publicly traded US carriers show profits concentrated at two airlines. Combined revenue across Delta, United, American, Southwest, Alaska Air Group, and JetBlue rose to $228.4 billion from $221.4 billion in fiscal 2024, and Delta and United earned $8.36 billion of the group's $8.41 billion combined net income (FlightQuant calculation).",
+      "Delta Air Lines led the group with $63.36 billion in annual revenue and $5.00 billion in net income (a 7.9% net margin). United Airlines followed with $59.07 billion in revenue and $3.35 billion in net income (5.7% margin).",
+      "American Airlines posted $54.63 billion in revenue but converted just $0.11 billion to net income (0.2% margin), down from $0.85 billion in fiscal 2024. Southwest Airlines generated $28.06 billion in revenue and $0.44 billion in net income (1.6% margin). Alaska Air Group reported $14.24 billion in revenue and $0.10 billion in net income, down from $0.40 billion, and JetBlue recorded a $0.60 billion net loss on $9.06 billion in revenue, narrower than its $0.80 billion loss in fiscal 2024.",
       "Compare full audited revenue, net margins, and operating cash flow across all 12 airlines, cruise lines, and hospitality leaders on FlightQuant's SEC Airlines & Travel Scoreboard."
     ],
     "sources": [
-      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" },
+      { "label": "SEC EDGAR XBRL company facts: Delta", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json" },
+      { "label": "SEC EDGAR XBRL company facts: United", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json" },
+      { "label": "SEC EDGAR XBRL company facts: American", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006201.json" },
+      { "label": "SEC EDGAR XBRL company facts: Southwest", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json" },
+      { "label": "SEC EDGAR XBRL company facts: Alaska Air Group", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766421.json" },
+      { "label": "SEC EDGAR XBRL company facts: JetBlue", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001158463.json" }
     ],
     "imageCredit": {
       "author": "formulanone from Huntsville, United States",
@@ -578,6 +790,12 @@
           ]
         }
       }
+    ],
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "An earlier version grouped JetBlue and Southwest under sharp margin compression; JetBlue's net loss narrowed to $0.60 billion in fiscal 2025 from $0.80 billion in 2024 and Southwest's net income was little changed, while American's and Alaska's profits fell."
+      }
     ]
   },
   {
@@ -589,20 +807,26 @@
     "author": "FlightQuant Finance Desk",
     "image": "/images/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard.jpg",
     "imageAlt": "Royal Caribbean's Oasis of the Seas arriving at Fort Lauderdale",
-    "excerpt": "Across 12 public travel giants totaling $350.4B in SEC 10-K revenue, asset-light platforms and cruise operators convert revenue into net income at triple the rate of US airlines.",
+    "excerpt": "Across 12 public travel companies totaling $350.4B in SEC 10-K revenue, cruise lines, hotel groups and booking platforms earned a combined 15.6% net margin, about four times the 3.7% of six US airlines.",
     "keyTakeaways": [
       "Twelve tracked public airlines, cruise lines, hotels, and travel platforms generated $350.4 billion in combined Form 10-K revenue.",
-      "Royal Caribbean Group led all 12 companies with a 23.8% net profit margin ($4.27B net income on $17.93B revenue), followed by Airbnb at 20.5% ($2.51B on $12.24B).",
-      "Booking Holdings ($26.92B rev, $2.55B NI), Carnival ($26.62B rev, $2.76B NI), Marriott ($26.19B rev, $2.60B NI), and Hilton ($12.04B rev, $1.46B NI) all posted double-digit or near-double-digit margins."
+      "Royal Caribbean Group led all 12 companies with a 23.8% net profit margin ($4.27B net income on $17.93B revenue), followed by Airbnb at 20.5% ($2.51B on $12.24B) and Booking Holdings at 20.1% ($5.40B on $26.92B).",
+      "Carnival ($26.62B rev, $2.76B NI), Marriott ($26.19B rev, $2.60B NI), and Hilton ($12.04B rev, $1.46B NI) posted margins of 9.9% to 12.1%."
     ],
     "body": [
-      "Airlines move the passengers, yet cruise operators, franchise hoteliers, and digital booking marketplaces capture dramatically higher profit margins per dollar of travel spend. That structural reality stands out clearly in FlightQuant's 12-company SEC EDGAR Form 10-K travel scoreboard, which aggregates $350.4 billion in annual revenue.",
-      "Royal Caribbean Group posted the highest net profit margin in the entire cohort at 23.8%, earning $4.27 billion in net income on $17.93 billion in revenue as onboard spend and private-island pricing surged. Rival Carnival Corporation generated $26.62 billion in revenue and $2.76 billion in net income (10.4% net margin), proving cruise pricing power remained durable across both mass-market and premium fleets.",
-      "Asset-light digital intermediaries and fee-based hotel franchises delivered similarly robust capital efficiency. Airbnb converted $12.24 billion in revenue into $2.51 billion of net income (20.5% margin). Hilton Worldwide achieved a 12.1% net margin ($1.46B on $12.04B), Marriott International posted 9.9% ($2.60B on $26.19B), and Booking Holdings logged 9.5% ($2.55B on $26.92B).",
-      "Unlike commercial airlines exposed to volatile jet fuel cracks, unionized cockpit labor escalators, and FAA air traffic bottlenecks, cruise lines and hospitality franchises retain greater operating leverage once ships and software platforms clear fixed overhead."
+      "Airlines move the passengers, yet cruise operators, hotel groups, and booking platforms earn far higher profit margins. In FlightQuant's 12-company SEC EDGAR Form 10-K travel scoreboard, which totals $350.4 billion in annual revenue, the six non-airline companies earned a combined 15.6% net margin against 3.7% for the six US airlines (FlightQuant calculation).",
+      "Royal Caribbean Group posted the highest net profit margin in the cohort at 23.8%, earning $4.27 billion in net income on $17.93 billion in revenue. Carnival Corporation generated $26.62 billion in revenue and $2.76 billion in net income (10.4% net margin) in its fiscal year ended November 30, 2025.",
+      "Airbnb converted $12.24 billion in revenue into $2.51 billion of net income (20.5% margin). Booking Holdings earned 20.1% ($5.40B on $26.92B), Hilton Worldwide 12.1% ($1.46B on $12.04B), and Marriott International 9.9% ($2.60B on $26.19B)."
     ],
     "sources": [
-      { "label": "SEC EDGAR Form 10-K Filings (RCL, CCL, MAR, HLT, ABNB, BKNG)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+      { "label": "SEC EDGAR Form 10-K Filings (RCL, CCL, MAR, HLT, ABNB, BKNG)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" },
+      { "label": "SEC EDGAR: Booking Holdings FY2025 Form 10-K filing", "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/" },
+      { "label": "SEC EDGAR XBRL company facts: Royal Caribbean", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json" },
+      { "label": "SEC EDGAR XBRL company facts: Carnival", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json" },
+      { "label": "SEC EDGAR XBRL company facts: Marriott", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json" },
+      { "label": "SEC EDGAR XBRL company facts: Hilton", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585689.json" },
+      { "label": "SEC EDGAR XBRL company facts: Airbnb", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json" },
+      { "label": "SEC EDGAR XBRL company facts: Booking Holdings", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json" }
     ],
     "visuals": [
       {
@@ -613,10 +837,10 @@
           "categories": [
             "Royal Caribbean Group (RCL)",
             "Airbnb (ABNB)",
+            "Booking Holdings (BKNG)",
             "Hilton Worldwide (HLT)",
             "Carnival Corporation (CCL)",
             "Marriott International (MAR)",
-            "Booking Holdings (BKNG)",
             "Delta Air Lines (DAL)",
             "United Airlines Holdings (UAL)",
             "Southwest Airlines (LUV)",
@@ -627,7 +851,7 @@
           "series": [
             {
               "name": "Net margin",
-              "data": [23.8, 20.5, 12.1, 10.4, 9.9, 9.5, 7.9, 5.7, 1.6, 0.7, 0.2, -6.6]
+              "data": [23.8, 20.5, 20.1, 12.1, 10.4, 9.9, 7.9, 5.7, 1.6, 0.7, 0.2, -6.6]
             }
           ],
           "y_axis_format": "%",
@@ -635,39 +859,13 @@
         }
       }
     ],
-    "imageCredit": { "author": "Barry Bena", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oasis_of_the_Seas_arriving_in_Ft_Lauderdale_(1093544).jpg" }
-  },
-  {
-    "slug": "winter-north-atlantic-jet-stream-turns-eastbound-flights-into-tailwind-express-lanes",
-    "title": "Winter North Atlantic Jet Stream Physics: How 100-Knot Tailwinds Reshape Block Times and Fuel Burn",
-    "category": "Airports & Operations",
-    "publishedAt": "2026-12-11T16:15:00Z",
-    "readTime": "4 min read",
-    "author": "FlightQuant Airspace Desk",
-    "image": "/images/news/winter-north-atlantic-jet-stream-turns-eastbound-flights-into-tailwind-express-lanes.jpg",
-    "imageAlt": "United Airlines Boeing 767-300ER N674UA at Newark (EWR), a type United flies on transatlantic routes",
-    "excerpt": "Steep December equator-to-pole temperature contrasts accelerate North Atlantic jet streaks, shaving up to an hour off New York to London flights while stretching westbound returns.",
-    "keyTakeaways": [
-      "Great-Circle distance from JFK to LHR is 3,451 statute miles (2,999 nautical miles), yet seasonal jet stream winds create 60 to 90 minute directional block-time swings.",
-      "A 55-knot tailwind raises a 480-knot jet's groundspeed to 535 knots (616 mph), trimming airborne duration to roughly 6 hours.",
-      "Westbound flights facing equal headwinds burn significantly more fuel and require stricter dispatch alternate reserves."
-    ],
-    "body": [
-      "As December cold pools deepen over Canada and the North Atlantic, steeper latitudinal thermal gradients accelerate the polar jet stream at flight levels 340 to 390 (34,000 to 39,000 feet). For commercial dispatchers running the daily North Atlantic Organized Track System (NAT OTS), those upper-level wind cores dictate both schedule reliability and fuel economics.",
-      "On paper, New York JFK to London Heathrow spans 3,451 statute miles (2,999 nautical miles) along a Great-Circle arc. At a typical widebody cruise true airspeed of 480 knots, zero wind produces an airborne time of roughly 6 hours and 37 minutes. Add a modest winter 55-knot tailwind and effective groundspeed climbs to 535 knots (616 mph), cutting airborne time under 6 hours.",
-      "The symmetry cuts sharply in the reverse direction. Westbound Europe-to-US flights that cannot route north or south of a 90-knot jet core drop below 400 knots groundspeed, adding over an hour of block time, stressing crew duty limits, and pushing fuel burn up by thousands of pounds per widebody sector.",
-      "Test exact Great-Circle distances, groundspeeds, and tailwind vs. headwind block times across 12 major global hubs with FlightQuant's interactive Flight Time & Jet Stream Calculator."
-    ],
-    "sources": [
-      { "label": "NOAA Aviation Weather Center Upper-Air Wind Charts", "url": "https://aviationweather.gov/" },
-      { "label": "FAA North Atlantic Operations Reference", "url": "https://www.faa.gov/" }
-    ],
-    "imageCredit": {
-      "author": "DReifGalaxyM31",
-      "license": "CC BY 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_767-300ER_N674UA_at_EWR.JPG"
-    }
+    "imageCredit": { "author": "Barry Bena", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oasis_of_the_Seas_arriving_in_Ft_Lauderdale_(1093544).jpg" },
+    "updates": [
+      {
+        "date": "2026-12-13",
+        "text": "Booking Holdings' fiscal 2025 net income was $5.40 billion (20.1% margin), not $2.55 billion (9.5%) as first published; the earlier figure was a data error. The non-airline group's combined margin is 15.6%, about four times the airlines' 3.7%."
+      }
+    ]
   },
   {
     "slug": "eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions",
@@ -685,19 +883,27 @@
       "Severe weather and FAA air traffic control restrictions generally exempt airlines from EU261 cash penalties, though EU duty-of-care meal and hotel rules still apply."
     ],
     "body": [
-      "When winter winds trigger runway delays or crew timeouts stack up across hub banks, millions of holiday flyers misunderstand what airlines legally owe them. Passenger rights diverge sharply depending on whether an itinerary touches European/UK statutory protections or falls solely under US Department of Transportation rules.",
+      "When winter weather or crew problems delay flights, what an airline owes depends on whether the itinerary falls under European or UK rules or only under US Department of Transportation rules.",
       "For flights departing the EU or UK on any carrier, or arriving in the EU/UK on an EU/UK-licensed airline, Regulation EC 261/2004 mandates fixed cash payouts whenever an airline-controllable issue (such as aircraft maintenance or crew scheduling) causes an arrival delay of three hours or more: EUR 250 for routes up to 1,500 km, EUR 400 for 1,500 to 3,500 km, and EUR 600 for long-haul flights over 3,500 km.",
       "Crucially, US federal law does not mandate cash delay penalties. Instead, US DOT rules require automatic cash refunds (not travel vouchers) to the original form of payment whenever a flight is canceled or significantly delayed (3 hours domestic, 6 hours international) and the traveler declines rebooking.",
-      "Weather and FAA ATC restrictions remain the critical dividing line: carriers do not owe EU261 cash penalties for genuine severe weather, though EU carriers must still provide meals and overnight hotel accommodations during extended weather strandings. Check any scenario instantly in FlightQuant's EU261 & US DOT Compensation Calculator."
+      "Weather and air traffic control restrictions remain the critical dividing line: airlines do not owe EU261 cash compensation for genuine severe weather, though the airline operating a covered flight must still provide meals and, for overnight delays, hotel accommodation. Check any scenario in FlightQuant's EU261 & US DOT Compensation Calculator."
     ],
     "sources": [
       { "label": "US Department of Transportation Airline Cancellation & Delay Dashboard", "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard" },
       { "label": "European Union Air Passenger Rights (EC 261/2004)", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" },
       { "label": "UK Civil Aviation Authority: Delays (UK261 compensation)", "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/" },
-      { "label": "eCFR: 14 CFR Part 260, Refunds", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+      { "label": "eCFR: 14 CFR Part 260, Refunds", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" },
+      {
+        "label": "Federal Register: DOT final rule, Refunds and Other Consumer Protections (89 FR 32760, Apr. 26, 2024)",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-26/html/2024-07177.htm"
+      }
     ],
     "updates": [
-      { "date": "2026-12-13", "text": "An earlier version said UK261 pays EUR 250 to EUR 600. UK261 compensation is set in pounds: GBP 220, GBP 350 or GBP 520 (UK Civil Aviation Authority)." }
+      { "date": "2026-12-13", "text": "An earlier version said UK261 pays EUR 250 to EUR 600. UK261 compensation is set in pounds: GBP 220, GBP 350 or GBP 520 (UK Civil Aviation Authority)." },
+      {
+        "date": "2026-12-13",
+        "text": "An earlier version said only EU carriers must provide meals and hotels during weather delays; under EU261 and UK261 the airline operating any covered flight owes that care regardless of the cause of the delay."
+      }
     ],
     "visuals": [
       {

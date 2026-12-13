@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-12T12:06:19Z",
+  "fetchedAt": "2026-12-13T16:17:54Z",
   "source": "SEC EDGAR XBRL CompanyFacts 10-K Filings (data.sec.gov)",
   "companyCount": 12,
   "combinedRevenueB": 350.4,
-  "combinedNetIncomeB": 24.6,
+  "combinedNetIncomeB": 27.4,
   "usAirlinesRevenueB": 228.4,
   "companies": [
     {
@@ -61,10 +61,10 @@
       "sector": "Online Travel Agency",
       "fiscalYearEnd": "2025-12-31",
       "revenueB": 26.92,
-      "netIncomeB": 2.55,
+      "netIncomeB": 5.4,
       "operatingCashFlowB": 9.41,
       "cashB": 17.2,
-      "netMarginPct": 9.5
+      "netMarginPct": 20.1
     },
     {
       "ticker": "CCL",
