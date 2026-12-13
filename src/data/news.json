@@ -2165,5 +2165,92 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Concourse_C_at_DIA,_08-2014.JPG"
     }
+  },
+  {
+    "slug": "2031-ads-b-in-mandate-clears-senate-in-compromise-dca-crash-safety-bill",
+    "title": "2031 ADS-B In Mandate Clears Senate in Compromise DCA Crash Safety Bill",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-11T15:00:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/2031-ads-b-in-mandate-clears-senate-in-compromise-dca-crash-safety-bill.jpg",
+    "imageAlt": "The air traffic control tower at Ronald Reagan Washington National Airport, seen from the terminal entrance",
+    "excerpt": "The Senate on December 10 passed, by unanimous consent, the House-Senate compromise on aviation safety legislation written after the January 2025 midair collision near Reagan National. The bill would require ADS-B In on every aircraft that must carry ADS-B Out by December 31, 2031. The House still has to approve the Senate's version.",
+    "keyTakeaways": [
+      "Eight Senate and House committee leaders announced a deal on December 7, 2026 merging the Senate's ROTOR Act (S. 2503) and the House's ALERT Act (H.R. 7613).",
+      "The Senate passed H.R. 7613 with the compromise text (Amendment No. 7070) by unanimous consent on December 10. The House, which adjourned December 11 until December 14, has not yet voted on it.",
+      "Every aircraft required to carry ADS-B Out would have to be equipped with and operating ADS-B In by December 31, 2031. The FAA would have 1 year to propose the rule and 28 months to finalize it.",
+      "The FAA would have to start a safety review of all flight routes in the National Capital Region within 90 days of enactment and finish it within 120 days of starting."
+    ],
+    "body": [
+      "The Senate on December 10, 2026 passed the compromise version of the aviation safety bill Congress has worked on since the January 29, 2025 midair collision near Ronald Reagan Washington National Airport (DCA). Senator Jerry Moran asked for unanimous consent to discharge H.R. 7613 from the Commerce Committee, swap in the negotiated text as Amendment No. 7070, and pass the bill. No senator objected, according to the Congressional Record. The text renames the bill the Rotorcraft Operations Transparency and Oversight Reform Act, or ROTOR Act.",
+      "The vote came three days after the deal was announced. On December 7, the chairs and ranking members of four committees announced the agreement: Senate Commerce (Ted Cruz and Maria Cantwell), House Transportation and Infrastructure (Sam Graves and Rick Larsen), Senate Armed Services (Roger Wicker and Jack Reed) and House Armed Services (Mike Rogers and Adam Smith). The compromise merges the Senate's ROTOR Act, S. 2503, with the House's Airspace Location and Enhanced Risk Transparency (ALERT) Act of 2026, H.R. 7613. On November 17 the transportation committees had announced agreement in principle on only the civil aviation provisions.",
+      "The bill is not law yet. Because the Senate changed a House bill, the House has to approve the Senate's version before it goes to the President. The House adjourned on December 11 until December 14 without taking it up, according to the Congressional Record. In their December 7 announcement, the committees said both chambers were expected to consider the bill as part of a larger year-end package. Graves said he expects it to be \"signed into law before the end of the year.\"",
+      "The core of the bill is an ADS-B In mandate. ADS-B Out broadcasts an aircraft's position, and ADS-B In lets the cockpit receive those broadcasts and show nearby traffic. The bill would require every aircraft that must carry ADS-B Out under FAA rules to be equipped with and operating ADS-B In, with aural traffic alerts, by December 31, 2031. The FAA would have to propose the rule within 1 year of enactment and publish the final rule within 28 months. The bill tells the FAA to presume the final rule is cost-beneficial unless there is clear and compelling evidence otherwise.",
+      "Airline-size aircraft face a stricter version of the mandate. Nonmilitary turbine-powered fixed-wing aircraft over 12,500 pounds, plus aircraft already required to carry collision avoidance systems, would need an integrated ADS-B In system tied into the cockpit displays by the same 2031 date. Smaller aircraft could meet the rule with portable receivers shown on an electronic flight bag or panel display. Operators of the larger aircraft could apply for an extension of up to 2 years if they show progress and the FAA agrees, and the FAA would have to report approved extensions to Congress every quarter.",
+      "The bill also narrows when government aircraft can fly without broadcasting their position. Starting on enactment, the exception for sensitive government missions would no longer cover routine flights, proficiency flights or transport of officials other than the President, Vice President, Cabinet secretaries, members of the Joint Chiefs of Staff and combatant commanders. The FAA would have 1 year to update its rule and its agreements with other agencies to match.",
+      "For the Pentagon, the bill adds a new aviation safety chapter to title 10. The Defense Department and the FAA would have to update their May 10, 2024 memorandum of agreement by December 31, 2027. Within 1 year of enactment at the latest, military helicopters could not fly in ADS-B Out airspace without broadcasting unless the flight is a sensitive government mission and a risk assessment has been done. Defense Department aircraft other than special mission aircraft and certain exempt aircraft would need ADS-B In by December 31, 2031. Special mission aircraft would be accommodated rather than required to equip.",
+      "Several provisions are aimed at Reagan National. Within 30 days of enactment the FAA would have to set up an Office of FAA-DOD Coordination. Within 90 days it would start a safety review of all military, law enforcement and civilian flight routes in the National Capital Region, including charted helicopter routes near DCA, finish it within 120 days and revise routes as needed to keep helicopter and airplane traffic separated. Within 30 days it would start reassessing DCA's arrival rate, finish within 180 days, and then push airlines to spread out schedule banks of arrivals. The FAA would also review helicopter and other routes at airports with scheduled airline (Part 121) passenger service that meet risk criteria, starting within 90 days and finishing within 1 year.",
+      "The bill also states that the stretch of Helicopter Route 4 between Hains Point and the Woodrow Wilson Memorial Bridge, as it existed on the day of the crash, \"presented unacceptable operational risk\" near DCA. It would require the FAA to set time-on-position limits for air traffic operations supervisors within 1 year. The collision killed 67 people when American Airlines Flight 5342, a regional jet, struck an Army Black Hawk helicopter operating as PAT25 over the Potomac River."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Key deadlines in the ROTOR Act compromise, counted from enactment unless dated. Source: Senate Amendment No. 7070 to H.R. 7613, Congressional Record, Dec. 10, 2026.",
+          "headers": ["Requirement", "Who", "Deadline"],
+          "rows": [
+            ["Office of FAA-DOD Coordination set up", "FAA", "30 days"],
+            ["Start NCR / DCA route safety review", "FAA", "90 days (finish 120 days later)"],
+            ["Start DCA arrival-rate assessment", "FAA", "30 days (finish 180 days later)"],
+            ["Proposed ADS-B In rule", "FAA", "1 year"],
+            ["Final ADS-B In rule", "FAA", "28 months"],
+            ["Updated FAA-DOD memorandum of agreement", "FAA and DOD", "Dec. 31, 2027"],
+            ["ADS-B In installed and operating", "Civil and most DOD aircraft", "Dec. 31, 2031"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Today, with our bipartisan, bicameral agreement, we directly address the root causes of the devastating crash identified by the NTSB, including by mandating ADS-B In wherever ADS-B Out is required.",
+          "attribution": "Ted Cruz",
+          "role": "Chairman, Senate Commerce, Science, and Transportation Committee"
+        }
+      },
+      {
+        "after": 7,
+        "figure": {
+          "alt": "FAA helicopter route chart of the Washington, D.C. area around Reagan National Airport",
+          "caption": "FAA helicopter route chart for the Washington, D.C. area, December 2024 edition. The bill says the Route 4 segment between Hains Point and the Woodrow Wilson Bridge presented unacceptable risk near DCA.",
+          "source": "FAA / Wikimedia Commons, Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:DCA_Helicopter_Routes_December_2024.jpg",
+          "src": "/images/news/fig/2031-ads-b-in-mandate-clears-senate-in-compromise-dca-crash-safety-bill-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Congressional Record: Text of Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026), pages S6328-S6346",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm"
+      },
+      { "label": "Congressional Record: Senate passage of H.R. 7613 (Dec. 10, 2026), page S6140", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6140-2.htm" },
+      {
+        "label": "House Armed Services Committee: Key Congressional Leaders Announce Deal on ROTOR Act (Dec. 7, 2026)",
+        "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6768"
+      },
+      {
+        "label": "House Transportation and Infrastructure Committee Democrats: Key House and Senate Committee Leaders Agree on Aviation Safety Legislation Framework (Nov. 17, 2026)",
+        "url": "https://democrats-transportation.house.gov/news/press-releases/key-house-and-senate-committee-leaders-agree-on-aviation-safety-legislation-framework"
+      },
+      { "label": "Congressional Record Daily Digest (Dec. 11, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-dailydigest.pdf" },
+      { "label": "AvWeb: Congress Reaches Deal On ROTOR Act, Expanding ADS-B In Requirements", "url": "https://avweb.com/aviation-news/congress-reaches-deal-rotor-act-ads-b-in/" }
+    ],
+    "imageCredit": {
+      "author": "dbking",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_Washington_National_Airport_-_entrance_and_control_tower.jpg"
+    }
   }
 ]
