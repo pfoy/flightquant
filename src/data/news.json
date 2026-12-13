@@ -120,21 +120,42 @@
       "The traditional boundary between US legacy airlines and low-cost carriers is rapidly disappearing in late 2026. Squeezed by higher cockpit and cabin labor costs alongside aggressive basic-economy pricing from Delta, United, and American, non-legacy carriers including JetBlue Airways and Frontier Airlines are reconfiguring their cabins to chase higher-yielding premium passengers.",
       "Audited SEC EDGAR Form 10-K filings tracked on FlightQuant's Airlines & Travel Scoreboard lay bare the financial pressure behind the cabin overhaul. Across FY2025, JetBlue Airways generated $9.06 billion in revenue but posted a -$0.60 billion net loss (a -6.6% net margin) and -$0.09 billion in operating cash flow. Following the court-blocked Spirit Airlines buyout and the termination of its Northeast Alliance with American Airlines, JetBlue has faced ongoing investor scrutiny over balance-sheet leverage and scale, prompting management to pursue domestic first-class seating to complement its transcontinental and transatlantic Mint suites.",
       "Ultra-low-cost rival Frontier Airlines is executing a parallel pivot upmarket, rolling out first-class-style seating options modeled on higher-yield front-cabin products to capture flyers willing to pay extra for space without defecting to legacy carriers. While a mid-December pullback in crude oil and jet fuel prices offered a welcome tailwind to low-cost airline equities, fuel relief alone has not solved structural domestic yield compression.",
-      "Elsewhere in the budget tier, Spirit Airlines continues navigating heavy debt maturities and route retrenchment after the blocked JetBlue merger, underscoring how difficult standalone ultra-low-cost growth has become in major hub markets.",
+      "Elsewhere in the budget tier, Spirit Airlines ceased operations on May 2, 2026, after failing to secure federal rescue financing, which removed the largest US ultra-low-cost carrier from the market and shows how hard standalone ultra-low-cost growth has become.",
       "Meanwhile, scale consolidation is reshaping the middle of the US airline map. Alaska Air Group, which generated $14.24 billion in FY2025 revenue and $0.10 billion in net income (0.7% net margin), is deep into integrating Hawaiian Airlines, aligning loyalty structures and deploying Alaska-branded Boeing 737 aircraft to bolster interisland frequency ahead of a planned Boeing 717 fleet replacement closer to 2028. Combined with Allegiant's acquisition of Sun Country earlier in 2026, the sector enters 2027 with fewer pure-play discount seats and a heavier industry-wide bet on segmented premium cabins.",
       "Compare full SEC 10-K revenue, cash reserves, and net margins for JetBlue (JBLU), Alaska Air Group (ALK), Southwest (LUV), and the Big Three on FlightQuant's Airlines Scoreboard."
     ],
     "sources": [
       { "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)", "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463" },
       { "label": "SEC EDGAR Form 10-K Filings: Alaska Air Group (CIK 0000766421)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000766421" },
-      { "label": "US Department of Transportation Air Travel Consumer Reports", "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/air-travel-consumer-reports" }
+      { "label": "US Department of Transportation Air Travel Consumer Reports", "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/air-travel-consumer-reports" },
+      {
+        "label": "PBS NewsHour (AP): Spirit Airlines goes out of business after 34 years",
+        "url": "https://pbs.org/newshour/economy/spirit-airlines-goes-out-of-business-after-34-years-ceases-operations-immediately"
+      }
     ],
     "imageCredit": {
       "author": "Adam Moreira (AEMoreira042281)",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321neo_N2038J_taxiing_at_JFK_Airport.jpg"
-    }
+    },
+    "updates": [
+      { "date": "2026-12-13", "text": "Corrected: an earlier version said Spirit Airlines was still managing debt maturities and route cuts. Spirit ceased operations on May 2, 2026." }
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FY2025 results from SEC 10-K filings. Source: SEC EDGAR XBRL company facts, via FlightQuant's airline data; net margin is FlightQuant's calculation.",
+          "headers": ["Airline", "Revenue", "Net income", "Net margin", "Operating cash flow"],
+          "rows": [
+            ["JetBlue Airways", "$9.06B", "-$0.60B", "-6.6%", "-$0.09B"],
+            ["Alaska Air Group", "$14.24B", "$0.10B", "0.7%", "$1.25B"],
+            ["Southwest Airlines", "$28.06B", "$0.44B", "1.6%", "$1.84B"]
+          ]
+        }
+      }
+    ]
   },
   {
     "slug": "southwest-nears-first-737-max-7-delivery-as-paid-seats-add-2b-profit",
