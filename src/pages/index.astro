@@ -1,7 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import FlightDesks from '../components/FlightDesks.astro';
 import { SITE_NAME, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, formatShortDate } from '../lib/content';
+import { getAllAirports } from '../lib/airports';
 import faaData from '../data/faa_status.json';
 import metarData from '../data/metars.json';
 import tsaData from '../data/tsa_volumes.json';
@@ -9,68 +11,106 @@ import companiesData from '../data/companies.json';
 
 const news = getAllNews();
 const lead = news[0];
-const rail = news.slice(1, 5);
+const side = news.slice(1, 5);
+const rest = news.slice(5);
 const guides = getAllGuides().slice(0, 3);
 const topAirlines = companiesData.companies.slice(0, 6);
 const topHubs = metarData.hubs.slice(0, 6);
+const updated = lead ? formatShortDate(lead.publishedAt) : '';
+
+// Departures-board strip: only numbers from the repo's own TSA / FAA / NOAA METAR data files.
+const airportSlugs = new Set(getAllAirports().map((a) => a.slug));
+const fmtM = (n?: number | null) => (n ? `${(n / 1e6).toFixed(2)}M` : '-');
+const shortDay = (mdy?: string) => {
+  if (!mdy) return '';
+  const [m, d, y] = mdy.split('/').map(Number);
+  return formatShortDate(new Date(Date.UTC(y, m - 1, d)).toISOString()).replace(/, \d{4}$/, '');
+};
+const vfrHubs = metarData.hubCount - metarData.nonVfrCount;
+const hubCells = metarData.hubs.map((h) => ({
+  iata: h.iata,
+  href: airportSlugs.has(h.iata.toLowerCase()) ? `/airports/${h.iata.toLowerCase()}/` : '/airports/',
+  cat: h.flightCategory,
+  wind: `${h.windKt}${h.gustKt ? `G${h.gustKt}` : ''}kt`,
+  temp: h.tempF != null ? `${Math.round(h.tempF)}°F` : '',
+}));
+const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(c.sector));
 ---
 
 <BaseLayout title={SITE_NAME}>
-  <div class="hero-grid">
-    {lead && (
-      <article class="hero-lead">
-        <a href={`/news/${lead.slug}/`}>
-          <img src={lead.image} alt={lead.imageAlt} width="1200" height="675" />
+  <div class="fq-board" aria-label="US air travel departures board">
+    <div class="fq-board-in">
+      <a href="/tsa/" class="fq-cell fq-cell-key">
+        <span class="fq-lbl">TSA screened &middot; {shortDay(tsaData.latest?.date)}</span>
+        <span class="fq-val">{fmtM(tsaData.latest?.passengers)}</span>
+      </a>
+      <a href="/tsa/" class="fq-cell fq-cell-key">
+        <span class="fq-lbl">TSA 7-day avg</span>
+        <span class="fq-val">{fmtM(tsaData.avg7Day)}</span>
+      </a>
+      <a href="/tsa/" class="fq-cell fq-cell-key">
+        <span class="fq-lbl">TSA {tsaData.currentYearLabel} peak &middot; {shortDay(tsaData.ytdPeak?.date)}</span>
+        <span class="fq-val">{fmtM(tsaData.ytdPeak?.passengers)}</span>
+      </a>
+      <a href="/airports/" class="fq-cell fq-cell-key">
+        <span class="fq-lbl">FAA NAS advisories</span>
+        <span class="fq-val fq-amber">{faaData.activeCount}</span>
+      </a>
+      <a href="/airports/" class="fq-cell fq-cell-key">
+        <span class="fq-lbl">Hubs VFR</span>
+        <span class="fq-val">{vfrHubs}/{metarData.hubCount}</span>
+      </a>
+      {hubCells.map((h) => (
+        <a href={h.href} class="fq-cell fq-hub">
+          <span class="fq-iata">{h.iata}</span>
+          <span class:list={['fq-cat', h.cat === 'VFR' ? 'fq-vfr' : 'fq-ifr']}>{h.cat}</span>
+          <span class="fq-wx">{h.wind} &middot; {h.temp}</span>
         </a>
-        <div class="hero-lead-body">
-          <div class="news-meta">
-            <span class="badge badge-amber">{lead.category}</span>
-            <span>{formatShortDate(lead.publishedAt)}</span>
-            <span>&middot;</span>
-            <span>{lead.readTime}</span>
-          </div>
-          <h1><a href={`/news/${lead.slug}/`}>{lead.title}</a></h1>
-          <p class="news-excerpt">{lead.excerpt}</p>
-        </div>
-      </article>
-    )}
-
-    <div class="hero-rail">
-      <div class="kpi-card" style="background:#101724;color:#ffffff;border-color:#233044;border-top:3px solid #f59e0b;">
-        <div class="kpi-label" style="color:#94a3b8;">Live US Aviation Operations</div>
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px;">
-          <div>
-            <div style="font-size:11px;color:#94a3b8;font-family:var(--font-mono);">FAA ADVISORIES</div>
-            <div style="font-size:1.35rem;font-weight:700;font-family:var(--font-mono);color:#fbbf24;">{faaData.activeCount} Active</div>
-          </div>
-          <div>
-            <div style="font-size:11px;color:#94a3b8;font-family:var(--font-mono);">TSA LATEST DAY</div>
-            <div style="font-size:1.35rem;font-weight:700;font-family:var(--font-mono);color:#34d399;">{tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2) + 'M' : '2.48M'}</div>
-          </div>
-          <div>
-            <div style="font-size:11px;color:#94a3b8;font-family:var(--font-mono);">US AIRLINES REV</div>
-            <div style="font-size:1.2rem;font-weight:700;font-family:var(--font-mono);color:#60a5fa;">${companiesData.usAirlinesRevenueB}B</div>
-          </div>
-          <div>
-            <div style="font-size:11px;color:#94a3b8;font-family:var(--font-mono);">PEAK HUB WIND</div>
-            <div style="font-size:1.2rem;font-weight:700;font-family:var(--font-mono);color:#f87171;">{metarData.windiestHub.iata} {metarData.windiestHub.windKt}kt</div>
-          </div>
-        </div>
-      </div>
-
-      {rail.map((item) => (
-        <article class="rail-item">
-          <div class="news-meta">
-            <span class="badge badge-navy">{item.category}</span>
-            <span>{formatShortDate(item.publishedAt)}</span>
-          </div>
-          <h3><a href={`/news/${item.slug}/`}>{item.title}</a></h3>
-        </article>
       ))}
     </div>
   </div>
 
-  <div class="section-head">
+  <section class="fq-head">
+    <div>
+      <span class="eyebrow">Air Travel Desk &middot; Updated {updated}</span>
+      <h1>Airlines, Airports &amp; Airfares, by the Numbers</h1>
+    </div>
+    <div class="fq-chips">
+      <a href="/airlines/"><span>US airline 10-K revenue</span><strong>${companiesData.usAirlinesRevenueB}B</strong><small>{usAirlines.length} carriers</small></a>
+      <a href="/airlines/"><span>Travel sector net income</span><strong>${companiesData.combinedNetIncomeB}B</strong><small>{companiesData.companyCount} filers</small></a>
+    </div>
+  </section>
+
+  {lead && (
+    <section class="fq-top">
+      <a href={`/news/${lead.slug}/`} class="fq-lead">
+        <div class="fq-lead-img"><img src={lead.image} alt={lead.imageAlt} width="800" height="450" /></div>
+        <div class="fq-lead-body">
+          <span class="badge badge-amber">{lead.category}</span>
+          <h2>{lead.title}</h2>
+          <p>{lead.excerpt}</p>
+          <div class="news-meta">{formatShortDate(lead.publishedAt)} &middot; {lead.readTime} &middot; {lead.author}</div>
+        </div>
+      </a>
+      <div class="fq-side">
+        {side.map((a) => (
+          <a href={`/news/${a.slug}/`} class="fq-side-item">
+            <div>
+              <div class="fq-side-kick">{a.category} &middot; {formatShortDate(a.publishedAt)}</div>
+              <h3>{a.title}</h3>
+            </div>
+            <div class="fq-side-thumb"><img src={a.image} alt={a.imageAlt} width="160" height="90" loading="lazy" /></div>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
+
+  <FlightDesks stories={rest} total={news.length} />
+
+  <div class="fq-divider"><span>Data &amp; Tools</span></div>
+
+  <div class="section-head" style="margin-top:0;">
     <h2>Live US Hub METARs &amp; SEC 10-K Travel Giants</h2>
     <a href="/airports/" class="section-link">Full Airport Board &rarr;</a>
   </div>
@@ -88,7 +128,7 @@ const topHubs = metarData.hubs.slice(0, 6);
         <tbody>
           {topHubs.map((h) => (
             <tr>
-              <td><span class="iata-pill">{h.iata}</span> <span style="margin-left:6px;font-weight:600;">{h.name.split(' ')[0]}</span></td>
+              <td><span class="iata-pill">{h.iata}</span> <span style="margin-left:6px;font-weight:600;">{h.name}</span></td>
               <td><span class:list={['badge', h.flightCategory === 'VFR' ? 'badge-green' : 'badge-amber']}>{h.flightCategory}</span></td>
               <td class="num">{h.tempF?.toFixed(0)}&deg;F</td>
               <td class="num">{h.windKt} kt{h.gustKt ? ` G${h.gustKt}` : ''}</td>
@@ -159,3 +199,54 @@ const topHubs = metarData.hubs.slice(0, 6);
     ))}
   </div>
 </BaseLayout>
+
+<style>
+  .fq-board { background: #101724; border: 1px solid #233044; border-bottom: 2px solid #f59e0b; border-radius: var(--radius); margin: 0 0 24px; overflow-x: auto; scrollbar-width: thin; }
+  .fq-board-in { display: flex; min-width: max-content; }
+  .fq-cell { display: flex; flex-direction: column; gap: 2px; padding: 10px 15px; border-right: 1px solid #233044; font-family: var(--font-mono); color: #e2e8f0; }
+  .fq-cell:hover { background: #1a2436; text-decoration: none; color: #fff; }
+  .fq-cell-key { background: #0b111b; }
+  .fq-lbl { font-size: 10px; text-transform: uppercase; letter-spacing: .07em; color: #94a3b8; white-space: nowrap; }
+  .fq-val { font-size: 17px; font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
+  .fq-amber { color: #fbbf24; }
+  .fq-hub { align-items: flex-start; padding: 10px 13px; }
+  .fq-iata { font-size: 14px; font-weight: 700; color: #fbbf24; letter-spacing: .08em; }
+  .fq-cat { font-size: 9.5px; font-weight: 700; padding: 1px 5px; border-radius: 3px; letter-spacing: .05em; }
+  .fq-vfr { background: rgba(52,211,153,.16); color: #34d399; }
+  .fq-ifr { background: rgba(248,113,113,.18); color: #f87171; }
+  .fq-wx { font-size: 10.5px; color: #cbd5e1; white-space: nowrap; }
+
+  .fq-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
+  .fq-head h1 { font-size: clamp(26px, 3.4vw, 38px); margin: 4px 0 0; max-width: 700px; }
+  .fq-chips { display: flex; gap: 10px; flex-wrap: wrap; }
+  .fq-chips a { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--navy); border-radius: 8px; padding: 8px 14px; display: flex; flex-direction: column; color: var(--ink); }
+  .fq-chips a:hover { border-color: var(--navy); text-decoration: none; }
+  .fq-chips span { font: 700 10px/1.3 var(--font-mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-muted); }
+  .fq-chips strong { font: 800 21px/1.2 var(--font-display); font-variant-numeric: tabular-nums; }
+  .fq-chips small { font-size: 11px; color: var(--ink-muted); }
+
+  .fq-top { display: grid; grid-template-columns: 1.35fr 1fr; gap: 18px; align-items: stretch; }
+  .fq-lead { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--navy); border-radius: var(--radius); overflow: hidden; color: var(--ink); transition: border-color .15s; }
+  .fq-lead:hover, .fq-side-item:hover { border-color: var(--navy); text-decoration: none; color: var(--ink); }
+  .fq-lead-img { aspect-ratio: 16 / 9; overflow: hidden; background: #1f2b3e; }
+  .fq-lead-img img { width: 100%; height: 100%; object-fit: cover; transition: transform .25s ease; }
+  .fq-lead:hover .fq-lead-img img { transform: scale(1.02); }
+  .fq-lead-body { padding: 16px 20px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .fq-lead-body .badge { align-self: flex-start; }
+  .fq-lead-body h2 { margin: 0; font-size: clamp(22px, 2.4vw, 29px); line-height: 1.18; }
+  .fq-lead:hover h2 { color: var(--navy); }
+  .fq-lead-body p { margin: 0; color: var(--ink-secondary); font-size: 15px; }
+  .fq-side { display: flex; flex-direction: column; gap: 12px; }
+  .fq-side-item { flex: 1; display: grid; grid-template-columns: 1fr 124px; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; color: var(--ink); transition: border-color .15s; }
+  .fq-side-kick { font: 700 10.5px/1.4 var(--font-mono); text-transform: uppercase; letter-spacing: .05em; color: var(--amber); margin-bottom: 4px; }
+  .fq-side-item h3 { margin: 0; font-size: 15.5px; line-height: 1.3; }
+  .fq-side-item:hover h3 { color: var(--navy); }
+  .fq-side-thumb { aspect-ratio: 16 / 9; border-radius: 6px; overflow: hidden; background: #1f2b3e; }
+  .fq-side-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+  .fq-divider { display: flex; align-items: center; gap: 14px; margin: 54px 0 22px; font: 700 11px/1 var(--font-mono); text-transform: uppercase; letter-spacing: .12em; color: var(--ink-muted); }
+  .fq-divider::before, .fq-divider::after { content: ''; flex: 1; height: 1px; background: var(--border-strong); }
+
+  @media (max-width: 960px) { .fq-top { grid-template-columns: 1fr; } }
+  @media (max-width: 600px) { .fq-side-item { grid-template-columns: 1fr 96px; } }
+</style>
