@@ -18,7 +18,9 @@ import json
 import os
 import re
 import sys
-from datetime import datetime
+from datetime import datetime, timezone
+
+CHECK_FRESH: set = set()  # slugs named on the command line (new stories); --update skips the freshness check
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'src', 'data')
@@ -148,6 +150,13 @@ def check(a: dict, slugs: list[str]) -> list[str]:
         datetime.fromisoformat(a['publishedAt'].replace('Z', '+00:00'))
     except Exception:  # noqa: BLE001
         errs.append('publishedAt not ISO')
+    else:
+        # A story named on the command line is being published now: no backdating (owner 2026-12-14).
+        age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(a['publishedAt'].replace('Z', '+00:00'))).total_seconds() / 3600
+        if CHECK_FRESH and a['slug'] in CHECK_FRESH and age_h > 3:
+            errs.append(f'publishedAt is {age_h:.0f}h old: stamp the real publish time, not when the news broke')
+        if age_h < -0.25:
+            errs.append('publishedAt is in the future')
     if not a['body'] or any(not isinstance(p, str) or not p.strip() for p in a['body']):
         errs.append('empty body paragraph')
     text = ' '.join(strings({k: v for k, v in a.items() if k != 'sources'}))
@@ -224,6 +233,8 @@ def notes(a: dict) -> list[str]:
 
 def main() -> int:
     args = [x for x in sys.argv[1:] if not x.startswith('--')]
+    if '--update' not in sys.argv:
+        CHECK_FRESH.update(args)
     stories = json.load(open(os.path.join(DATA, 'news.json')))
     slugs = [a.get('slug') for a in stories]
     pick = [a for a in stories if not args or a.get('slug') in args]

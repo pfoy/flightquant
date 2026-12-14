@@ -38,7 +38,8 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
 5. **Write.** Writer agents (1-3 items each) follow `pipeline/WRITER_BRIEF.md`. Give desk, primary URL,
    facts, suggested visual. Never the owner's Chrome; never work around a 403.
 6. **Covers/visuals/QA.** `python3 pipeline/news_figures.py --cover ...`, then
-   `python3 pipeline/news_qa.py <slugs>`; fix every FAIL, act on NOTEs. Also replace 1-2 uncredited
+   `python3 pipeline/news_qa.py <new slugs>` (and `--update <slugs>` for updated stories); fix every FAIL, act on NOTEs.
+   publishedAt is the time we publish (merge tool stamps it; QA fails a new story dated over 3h ago). Never backdate to when the news broke. Also replace 1-2 uncredited
    (AI-looking) covers per slot with credited Commons photos of the right airline and type
    (`python3 pipeline/news_qa.py --notes | grep -i credit`).
 7. **Build + deploy.** `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`,

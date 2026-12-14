@@ -6,6 +6,7 @@ usage (repo root): python3 pipeline/tools/merge_staging.py <slug>
 - the staging file is renamed to .merged
 """
 import json, os, subprocess, sys
+from datetime import datetime, timezone
 sys.path.insert(0, 'pipeline')
 from newsjson import load, save
 
@@ -15,6 +16,8 @@ s = json.load(open(p))
 cover = s.pop('coverCandidate', None)
 alt = s.pop('altText', None) or s.get('imageAlt', '')
 s['imageAlt'] = alt
+# publishedAt = when we publish, never when the news broke (owner 2026-12-14: no backdating)
+s['publishedAt'] = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:00Z')
 for v in s.get('visuals', []):
     t = v.get('table')
     if t and t.get('footnote'):

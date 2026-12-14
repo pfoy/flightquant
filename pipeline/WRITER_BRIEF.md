@@ -30,7 +30,7 @@ Banned: a number forced to the front ("2 Alaska Air Executives..."), and the "St
   "slug": "lowercase-hyphenated, from the headline",
   "title": "55-80 chars, who did what, with the key number; see Headline rule",
   "category": "one desk name",
-  "publishedAt": "ISO UTC, when the news broke",
+  "publishedAt": "ISO UTC, the time WE publish (the merge tool stamps it); never the date the news broke. Say when events happened in the text.",
   "readTime": "4 min read",
   "author": "FlightQuant <Desk> Desk",
   "image": "/images/news/<slug>.jpg",
