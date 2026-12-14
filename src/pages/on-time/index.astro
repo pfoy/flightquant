@@ -2,6 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ChartFigure from '../../components/ChartFigure.astro';
 import news from '../../data/news.json';
+import { getAllAirports } from '../../lib/airports';
+const airportPages = new Set(getAllAirports().map((a: any) => String(a.code ?? a.iata).toUpperCase()));
 import {
   source, months, latest, yearAgo, last12, airlineLatest, airline12, airportLatest, total12, AIRLINES, BRAND, TICKER,
   CANC_CODES, monthName, onTimePct, cancPct, avgLate, fmtP, fmtPP, fmtN,
@@ -240,7 +242,7 @@ const ex = best;
           {airportLatest.map((r, i) => (
             <tr>
               <td>{i + 1}</td>
-              <td><a href={`/airports/${r.code.toLowerCase()}/`}>{r.code}</a> <span style="font-size:12px;color:var(--ink-muted);">{r.name}</span></td>
+              <td>{airportPages.has(r.code) ? <a href={`/airports/${r.code.toLowerCase()}/`}>{r.code}</a> : r.code} <span style="font-size:12px;color:var(--ink-muted);">{r.name}</span></td>
               <td class="num">{fmtN(r.r.sched)}</td>
               <td class="num"><strong>{fmtP(r.ot)}</strong></td>
               {yearAgo && <td class="num">{fmtPP(delta(r.ot, r.prior))}</td>}

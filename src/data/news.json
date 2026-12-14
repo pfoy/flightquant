@@ -1,151 +1,5 @@
 [
   {
-    "slug": "faa-delays-san-diego-flights-up-to-86-minutes-on-busy-sunday-push",
-    "title": "FAA Delays San Diego Flights up to 86 Minutes on Busy Sunday Push",
-    "category": "Airport Operations",
-    "publishedAt": "2026-12-13T19:58:00Z",
-    "readTime": "4 min read",
-    "author": "FlightQuant Airspace Desk",
-    "image": "/images/san-diego-sunday-queue.jpg",
-    "imageAlt": "Commercial passenger jets lined up on a coastal California airport taxiway waiting for late afternoon departure",
-    "excerpt": "Live FAA NAS telemetry at 19:56 UTC logs 5 active delay programs across US airspace, led by an 86-minute max Ground Delay Program at San Diego (SAN) and increasing departure queues at Las Vegas (LAS).",
-    "keyTakeaways": [
-      "San Diego International (SAN) is operating under an active FAA Ground Delay Program averaging 39 minutes with peak delays reaching 1 hour 26 minutes due to airport volume.",
-      "Teterboro (TEB) is under a volume Ground Stop through 3:45 pm EST alongside 46 to 60 minute increasing departure delays, while Las Vegas (LAS) sees 31 to 45 minute increasing queues and Houston (IAH) faces 15 to 29 minute thunderstorm delays.",
-      "NOAA METARs show 3 of 15 tracked US hubs below VFR: Seattle-Tacoma (SEA) dropped to IFR (900-foot overcast and light rain), while Miami (MIA, 17kt gusting 23kt) and Dallas/Fort Worth (DFW) are operating in MVFR."
-    ],
-    "body": [
-      "Sunday afternoon return traffic has triggered five active air traffic control delay programs across the US National Airspace System on December 13, 2026, led by an FAA Ground Delay Program at San Diego International Airport (SAN) holding inbound flights for an average of 39 minutes and up to 1 hour and 26 minutes.",
-      "Live FAA NAS telemetry updated at 19:56 UTC shows volume compression stacking up across both coasts. Alongside San Diego's single-runway arrival metering, Teterboro Airport (TEB) in the New York metro area is under a volume Ground Stop until 3:45 pm EST paired with 46 to 60 minute increasing departure delays. Further west, Las Vegas Harry Reid (LAS) is logging 31 to 45 minute increasing departure delays driven by Sunday leisure return volume, while Houston George Bush Intercontinental (IAH) is working through 15 to 29 minute decreasing thunderstorm departure delays.",
-      "Weather conditions have deteriorated across three of the 15 major US commercial hubs monitored via NOAA Aviation Weather Center METAR feeds. Seattle-Tacoma (SEA) fell to Instrument Flight Rules (IFR) with 900-foot overcast ceilings, light rain, mist, and 6 miles visibility at 45 F. Miami International (MIA) is the windiest tracked hub at 17 knots gusting 23 knots (with peak gusts to 28 knots) under light rain and Marginal VFR (MVFR) ceilings, while Dallas/Fort Worth (DFW) also sits in MVFR beneath a 1,900-foot overcast layer.",
-      "Separately, seven FAA restriction notices remain active for non-scheduled transient general aviation traffic requiring Prior Permission Required (PPR) at Fort Lauderdale (FLL), Newark (EWR), Los Angeles (LAX), Las Vegas (LAS), and San Diego (SAN), plus VTOL restrictions at Honolulu (HNL).",
-      "Check live runway ceilings, gust speeds, and active FAA NAS advisories on FlightQuant's Live Airport Board before heading to the terminal."
-    ],
-    "sources": [
-      {
-        "label": "FAA National Airspace System Status API",
-        "url": "https://nasstatus.faa.gov/api/airport-status-information"
-      },
-      {
-        "label": "NOAA Aviation Weather Center METAR Feed",
-        "url": "https://aviationweather.gov/"
-      }
-    ]
-  },
-  {
-    "slug": "strikes-at-rome-and-paris-airports-threaten-dec-14-20-holiday-flights",
-    "title": "Strikes at Rome and Paris Airports Threaten Dec 14-20 Holiday Flights",
-    "category": "Passenger Rights",
-    "publishedAt": "2026-12-13T19:55:00Z",
-    "readTime": "4 min read",
-    "author": "FlightQuant Consumer Desk",
-    "image": "/images/europe-airport-strikes.jpg",
-    "imageAlt": "Crowded international air travelers waiting with luggage near check-in counters inside a modern European airport terminal",
-    "excerpt": "Ground-handling walkouts hit Rome Fiumicino (FCO) and Ciampino (CIA) on December 14, followed by a four-day Paris CDG and Orly airport strike and rolling London Underground walkouts from December 17 to 20.",
-    "keyTakeaways": [
-      "Ground-handling and security workers at Rome Fiumicino (FCO) and Ciampino (CIA) are scheduled to strike on Monday, December 14, 2026.",
-      "French airport operator staff represented by CGT and FO unions at Paris Charles de Gaulle (CDG) and Orly (ORY) have called a four-day walkout from December 17 to December 20 as school holiday departures peak.",
-      "Rolling London Underground driver strikes on December 17-18 and December 19-20 add rail transfer bottlenecks for travelers connecting to London airports, while EU261 duty-of-care meal and hotel rules still protect stranded flyers."
-    ],
-    "body": [
-      "Transatlantic and intra-European holiday travelers face a week of coordinated airport and transit labor disruptions beginning Monday, December 14, 2026, when ground-handling and security personnel stage a walkout at Rome Fiumicino (FCO) and Rome Ciampino (CIA).",
-      "The sharpest aviation bottleneck arrives three days later in France. Airport operator staff represented by the CGT and FO unions at Paris Charles de Gaulle (CDG) and Paris Orly (ORY) have scheduled a four-day strike running from Thursday, December 17 through Sunday, December 20, directly colliding with the start of the French winter school holiday exodus and peak US-to-Europe Christmas outbound waves.",
-      "Travelers routing through the United Kingdom face separate ground-transport friction during the exact same window. London Underground drivers have scheduled rolling strikes across December 17-18 and December 19-20, tightening Piccadilly Line and central-London rail connections for passengers heading to Heathrow (LHR) and Gatwick (LGW).",
-      "Understanding European passenger-rights boundaries is critical during airport labor actions. Under Regulation EC 261/2004 (and UK261), strikes by third-party airport security or ground-handling contractors are frequently classified as extraordinary circumstances that exempt airlines from fixed EUR 250 to EUR 600 cash compensation payouts. However, airlines remain legally obligated to provide duty-of-care assistance, including meals, refreshments, rebooking on the earliest available flight, and overnight hotel accommodations whenever cancellations or extended delays strand passengers.",
-      "Flyers booked on Rome, Paris, or London itineraries between December 14 and December 20 should check carrier travel waivers early, pack essential items in carry-on bags to avoid baggage-handling backlogs, and verify statutory claim eligibility in FlightQuant's EU261 & US DOT Compensation Calculator."
-    ],
-    "sources": [
-      {
-        "label": "European Union Air Passenger Rights (EC 261/2004)",
-        "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
-      },
-      {
-        "label": "Aeroporti di Roma (FCO/CIA) Passenger Information",
-        "url": "https://www.adr.it/web/aeroporti-di-roma-en"
-      },
-      {
-        "label": "Paris Aeroport (CDG/ORY) Live Operations",
-        "url": "https://www.parisaeroport.fr/en"
-      }
-    ]
-  },
-  {
-    "slug": "cruise-investors-eye-carnivals-dec-18-earnings-for-2027-booking-clues",
-    "title": "Cruise Investors Eye Carnival's Dec 18 Earnings for 2027 Booking Clues",
-    "category": "Travel Economics",
-    "publishedAt": "2026-12-13T19:52:00Z",
-    "readTime": "4 min read",
-    "author": "FlightQuant Finance Desk",
-    "image": "/images/carnival-earnings-fleet.jpg",
-    "imageAlt": "Two modern ocean cruise ships sailing through sunlit turquoise Caribbean waters with crisp white wakes",
-    "excerpt": "Carnival Corporation reports Q4 results on December 18, giving Wall Street its first major read on peak holiday pricing and 2027 wave-season cruise demand.",
-    "keyTakeaways": [
-      "Carnival Corporation (CCL) reports Q4 fiscal 2026 earnings on Friday, December 18, setting the first major benchmark for winter holiday occupancy and early 2027 wave-season pricing.",
-      "Audited SEC Form 10-K filings show Carnival generated $26.62 billion in FY2025 revenue, $2.76 billion in net income (10.4% net margin), and $6.22 billion in operating cash flow.",
-      "Rival Royal Caribbean Group (RCL) continues to pace the 12-company travel cohort at a 23.8% net margin ($4.27B on $17.93B revenue) as Legend of the Seas and Star of the Seas anchor Caribbean holiday capacity."
-    ],
-    "body": [
-      "Wall Street's travel analysts turn their focus to Miami on Friday, December 18, 2026, when Carnival Corporation (CCL) releases fourth-quarter earnings that will serve as the industry's earliest barometer for holiday pricing power and 2027 wave-season bookings.",
-      "Major cruise operators are running near full capacity across Christmas and New Year departures, supported by sustained multi-generational leisure demand in the Caribbean and warm-weather ports. Investors are watching Carnival's booked position, net yield guidance, and onboard spending trends closely to gauge whether ticket-price momentum can hold into 2027 alongside Carnival's ongoing transition to its spend-based Carnival Rewards loyalty program.",
-      "Audited SEC Form 10-K filings tracked on FlightQuant's Travel Scoreboard highlight how dramatically cruise balance sheets have strengthened since the post-pandemic recovery. Carnival generated $26.62 billion in FY2025 revenue, $2.76 billion in net income (a 10.4% net margin), and $6.22 billion in operating cash flow, giving management room to keep retiring high-cost debt.",
-      "Even so, Carnival still trails rival Royal Caribbean Group (RCL) on capital efficiency. Royal Caribbean leads all 12 public airlines, cruise lines, hoteliers, and booking platforms tracked by FlightQuant with a 23.8% net margin ($4.27 billion in net income on $17.93 billion in revenue), buoyed by premium-priced Caribbean hardware including Star of the Seas and Legend of the Seas.",
-      "With crude oil and bunker fuel prices easing in mid-December, Carnival's December 18 commentary on 2027 occupancy, private-destination pricing, and repeat-guest retention will set the tone for travel equities heading into January.",
-      "Compare audited revenue, operating cash flow, and net margins across Carnival (CCL), Royal Caribbean (RCL), and US airlines on FlightQuant's SEC Travel Scoreboard."
-    ],
-    "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097"
-      },
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887"
-      },
-      {
-        "label": "Carnival Corporation Investor Relations",
-        "url": "https://www.carnivalcorp.com/"
-      }
-    ]
-  },
-  {
-    "slug": "only-two-airbus-a350-1000s-will-reach-delta-in-2027-after-latest-slip",
-    "title": "Only Two Airbus A350-1000s Will Reach Delta in 2027 After Latest Slip",
-    "category": "Fleet & Orders",
-    "publishedAt": "2026-12-13T19:50:00Z",
-    "readTime": "5 min read",
-    "author": "FlightQuant Fleet Desk",
-    "image": "/images/delta-a350-1000-hangar.jpg",
-    "imageAlt": "Large twin-engine widebody passenger jet inside a bright aerospace final assembly hangar with technicians and scaffolding around the engines",
-    "excerpt": "Supply-chain and Rolls-Royce bottlenecks push Delta's flagship Airbus A350-1000 handover to August 2027, cutting next year's intake from eight jets to two and shifting 18 deliveries into 2028.",
-    "keyTakeaways": [
-      "Delta Air Lines now expects to take delivery of only two Airbus A350-1000 widebodies in 2027, down sharply from the eight jets previously scheduled.",
-      "The first A350-1000 handover has slipped to August 2027, pushing commercial passenger debut into late 2027 and clustering the remaining 18 jets from Delta's 20-aircraft initial order into 2028.",
-      "The delay slows rollout of Delta's next-generation Thompson Aero VantageNOVA Delta One suites and reinforces Delta's slower ~1.8% flight-growth pace compared with rival United's ~6% expansion."
-    ],
-    "body": [
-      "Widebody supply-chain bottlenecks have dealt another schedule setback to Delta Air Lines' international fleet plan, trimming the carrier's expected 2027 intake of flagship Airbus A350-1000 aircraft from eight jets down to just two.",
-      "Under the revised delivery schedule reported this week, Delta's first A350-1000 handover is now slated for August 2027, pushing initial commercial revenue service into the final stretch of next year. The remaining 18 aircraft from Delta's original 20-jet firm order are now projected to compress into a rapid 2028 delivery wave, contingent on Airbus airframe output and Rolls-Royce Trent XWB-97 engine availability.",
-      "The A350-1000 is central to Delta's next phase of ultra-long-haul growth across Asia-Pacific and deep South America, as well as the launch platform for its upgraded Thompson Aero VantageNOVA Delta One business-class suites. With only two airframes arriving in 2027, Delta will continue relying heavily on its existing A350-900 fleet, including for its newly announced daily Seattle-to-Singapore (SEA-SIN) route launching in Q4 2027.",
-      "The hardware constraint also dovetails with Delta's deliberate capacity discipline heading into 2027. Recent network analyses highlight that Delta has trimmed nearly 20 underperforming routes while growing daily flight movements at roughly 1.8%, compared with nearly 6% daily movement growth at rival United Airlines. Rather than chasing raw seat volume, Delta has leaned on pricing power and premium-cabin mix to defend its industry-leading profitability.",
-      "Audited SEC Form 10-K filings tracked on FlightQuant's Airlines Scoreboard show why Wall Street has rewarded that restraint: Delta generated $63.36 billion in FY2025 revenue and $5.00 billion in net income (a 7.9% net margin), outpacing United's 5.7% net margin ($3.35 billion net income on $59.07 billion revenue). Still, any further slippage in the 2028 A350-1000 delivery wave would cap Delta's ability to capture high-yield Pacific expansion.",
-      "Compare widebody margin performance and cash flows across Delta (DAL), United (UAL), and American (AAL) on FlightQuant's SEC Airlines Scoreboard."
-    ],
-    "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904"
-      },
-      {
-        "label": "Airbus A350-1000 Program Overview",
-        "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000"
-      },
-      {
-        "label": "Delta Air Lines News Hub",
-        "url": "https://news.delta.com/"
-      }
-    ]
-  },
-  {
     "slug": "delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop",
     "title": "Delta Returns to Singapore With Daily 8,000-Mile SEA-SIN A350 Nonstop",
     "category": "Airlines & Routes",
@@ -168,26 +22,14 @@
       "Test exact Great-Circle distances and jet-stream flight times across Pacific gateways in FlightQuant's Flight Time & Distance Calculator."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904"
-      },
-      {
-        "label": "SEC EDGAR Form 10-K Filings: United Airlines Holdings (CIK 0000100517)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000100517"
-      },
-      {
-        "label": "Delta Air Lines: SEA you in Singapore, new nonstop service (Dec 2, 2026)",
-        "url": "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service"
-      },
+      { "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904" },
+      { "label": "SEC EDGAR Form 10-K Filings: United Airlines Holdings (CIK 0000100517)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000100517" },
+      { "label": "Delta Air Lines: SEA you in Singapore, new nonstop service (Dec 2, 2026)", "url": "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service" },
       {
         "label": "Aviation Week: Delta to launch Seattle-Singapore flights in 2027 fourth quarter",
         "url": "https://aviationweek.com/air-transport/airports-networks/delta-launch-seattle-singapore-flights-2027-fourth-quarter"
       },
-      {
-        "label": "One Mile at a Time: Delta plans Seattle to Singapore A350 flights",
-        "url": "https://onemileatatime.com/news/delta-singapore-flights/"
-      },
+      { "label": "One Mile at a Time: Delta plans Seattle to Singapore A350 flights", "url": "https://onemileatatime.com/news/delta-singapore-flights/" },
       {
         "label": "Skift: Behind Delta's Singapore nonstop, a 2.5x Pacific revenue gap with United",
         "url": "https://skift.com/2026/12/02/behind-deltas-singapore-nonstop-a-2-5-pacific-revenue-gap-with-united/"
@@ -229,26 +71,17 @@
       "Track live flight categories, runway delays, and operational status at Seattle-Tacoma (SEA) and 14 other major US hubs on FlightQuant's Live Airport Board."
     ],
     "sources": [
-      {
-        "label": "Office of Gov. Bob Ferguson: letter to airlines on ICE enforcement at airports (Dec 7, 2026)",
-        "url": "https://content.govdelivery.com/accounts/WAGOV/bulletins/4357f62"
-      },
+      { "label": "Office of Gov. Bob Ferguson: letter to airlines on ICE enforcement at airports (Dec 7, 2026)", "url": "https://content.govdelivery.com/accounts/WAGOV/bulletins/4357f62" },
       {
         "label": "KOMO News: Ferguson asks airlines to push for end to ICE enforcement at airports",
         "url": "https://komonews.com/news/local/washington-governor-bob-ferguson-asks-airlines-to-push-for-end-to-ice-enforcement-at-airports-united-states-immigration-customs-enforcement-ice-administration"
       },
-      {
-        "label": "Fox 13 Seattle: Ferguson calls on airlines to ask feds to halt airport immigration enforcement",
-        "url": "https://www.fox13seattle.com/news/furguson-airlines-ice-arrests-airports"
-      },
+      { "label": "Fox 13 Seattle: Ferguson calls on airlines to ask feds to halt airport immigration enforcement", "url": "https://www.fox13seattle.com/news/furguson-airlines-ice-arrests-airports" },
       {
         "label": "OPB (AP): Father and daughter detained by ICE at Seattle airport",
         "url": "https://www.opb.org/article/2026/11/23/lawyer-father-and-daughter-detained-by-ice-at-seattle-airport-were-traveling-to-family-baptism/"
       },
-      {
-        "label": "MyNorthwest: DOJ account responds to Ferguson letter, tags 11 airlines",
-        "url": "https://mynorthwest.com/mynorthwest-politics/ferguson-airlines-ice/4309311"
-      },
+      { "label": "MyNorthwest: DOJ account responds to Ferguson letter, tags 11 airlines", "url": "https://mynorthwest.com/mynorthwest-politics/ferguson-airlines-ice/4309311" },
       {
         "label": "VisaVerge: Washington governor asks 11 airlines to urge ICE to end airport enforcement",
         "url": "https://www.visaverge.com/airlines/washington-governor-asks-11-airlines-urge-ice-end-airport/"
@@ -290,26 +123,14 @@
       "Explore how widebody range and Great-Circle routing shape nonstops between North America, Europe, and South Asia in FlightQuant's Flight Time & Distance Calculator."
     ],
     "sources": [
-      {
-        "label": "Air India Official Press Room",
-        "url": "https://www.airindia.com/in/en/newsroom.html"
-      },
-      {
-        "label": "Airbus A350-1000 Commercial Aircraft Overview",
-        "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000"
-      },
+      { "label": "Air India Official Press Room", "url": "https://www.airindia.com/in/en/newsroom.html" },
+      { "label": "Airbus A350-1000 Commercial Aircraft Overview", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000" },
       {
         "label": "Air Journal: Air India's first A350-1000 has arrived in Delhi",
         "url": "https://www.air-journal.fr/en/2026-12-10-air-indias-first-a350-1000-has-arrived-in-delhi-a-first-for-the-indian-aviation-industry-5280476.html"
       },
-      {
-        "label": "Inside Flyer: Air India takes delivery of first A350-1000",
-        "url": "https://www.insideflyer.com/posts/air-india-takes-delivery-of-first-a350-1000/"
-      },
-      {
-        "label": "AeroTime: Airbus delivers Air India's first A350-1000",
-        "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft"
-      },
+      { "label": "Inside Flyer: Air India takes delivery of first A350-1000", "url": "https://www.insideflyer.com/posts/air-india-takes-delivery-of-first-a350-1000/" },
+      { "label": "AeroTime: Airbus delivers Air India's first A350-1000", "url": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft" },
       {
         "label": "AirData News: Airbus delivers 88 aircraft in November 2026",
         "url": "https://www.airdatanews.com/airbus-delivers-88-aircraft-in-november-but-faces-record-breaking-december-to-meet-2026-target/"
@@ -352,22 +173,13 @@
       "Compare full SEC 10-K revenue, cash reserves, and net margins for JetBlue (JBLU), Alaska Air Group (ALK), Southwest (LUV), and the Big Three on FlightQuant's Airlines Scoreboard."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463"
-      },
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Alaska Air Group (CIK 0000766421)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000766421"
-      },
+      { "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)", "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463" },
+      { "label": "SEC EDGAR Form 10-K Filings: Alaska Air Group (CIK 0000766421)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000766421" },
       {
         "label": "PBS NewsHour (AP): Spirit Airlines goes out of business after 34 years",
         "url": "https://pbs.org/newshour/economy/spirit-airlines-goes-out-of-business-after-34-years-ceases-operations-immediately"
       },
-      {
-        "label": "Skift: JetBlue unveils new domestic first class seats (Sep 1, 2026)",
-        "url": "https://skift.com/2026/09/01/jetblue-unveils-new-domestic-first-class-seats/"
-      },
+      { "label": "Skift: JetBlue unveils new domestic first class seats (Sep 1, 2026)", "url": "https://skift.com/2026/09/01/jetblue-unveils-new-domestic-first-class-seats/" },
       {
         "label": "Frontier Airlines: Frontier opens First Class reservations (Nov 10, 2026)",
         "url": "https://finviz.com/news/420205/frontier-opens-first-class-reservations-expands-cabin-transformation-with-more-extra-legroom-premium-seats-and-in-seat-power"
@@ -380,10 +192,7 @@
         "label": "American Airlines: Northeast Alliance update for customers (Jul 14, 2023)",
         "url": "https://news.aa.com/news/news-details/2023/Northeast-Alliance-update-for-customers-NET-ALP-07/default.aspx"
       },
-      {
-        "label": "One Mile at a Time: Hawaiian Airlines will fly Boeing 737s as of 2028, replacing 717s",
-        "url": "https://onemileatatime.com/news/hawaiian-airlines-boeing-737/"
-      },
+      { "label": "One Mile at a Time: Hawaiian Airlines will fly Boeing 737s as of 2028, replacing 717s", "url": "https://onemileatatime.com/news/hawaiian-airlines-boeing-737/" },
       {
         "label": "Allegiant: Allegiant completes acquisition of Sun Country Airlines (May 13, 2026)",
         "url": "https://ir.allegiantair.com/news/news-details/2026/Allegiant-Completes-Acquisition-of-Sun-Country-Airlines-Creating-the-Leading-Leisure-Focused-U-S--Airline/default.aspx"
@@ -396,10 +205,7 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321neo_N2038J_taxiing_at_JFK_Airport.jpg"
     },
     "updates": [
-      {
-        "date": "2026-12-13",
-        "text": "Corrected: an earlier version said Spirit Airlines was still managing debt maturities and route cuts. Spirit ceased operations on May 2, 2026."
-      },
+      { "date": "2026-12-13", "text": "Corrected: an earlier version said Spirit Airlines was still managing debt maturities and route cuts. Spirit ceased operations on May 2, 2026." },
       {
         "date": "2026-12-13",
         "text": "Corrected: an earlier version said Frontier was already rolling out first-class seats; Frontier began selling them on November 10, 2026 for travel from March 5, 2027. An unsourced claim about a mid-December fall in fuel prices was removed."
@@ -410,35 +216,11 @@
         "after": 1,
         "table": {
           "caption": "FY2025 results from SEC 10-K filings. Source: SEC EDGAR XBRL company facts, via FlightQuant's airline data; net margin is FlightQuant's calculation.",
-          "headers": [
-            "Airline",
-            "Revenue",
-            "Net income",
-            "Net margin",
-            "Operating cash flow"
-          ],
+          "headers": ["Airline", "Revenue", "Net income", "Net margin", "Operating cash flow"],
           "rows": [
-            [
-              "JetBlue Airways",
-              "$9.06B",
-              "-$0.60B",
-              "-6.6%",
-              "-$0.09B"
-            ],
-            [
-              "Alaska Air Group",
-              "$14.24B",
-              "$0.10B",
-              "0.7%",
-              "$1.25B"
-            ],
-            [
-              "Southwest Airlines",
-              "$28.06B",
-              "$0.44B",
-              "1.6%",
-              "$1.84B"
-            ]
+            ["JetBlue Airways", "$9.06B", "-$0.60B", "-6.6%", "-$0.09B"],
+            ["Alaska Air Group", "$14.24B", "$0.10B", "0.7%", "$1.25B"],
+            ["Southwest Airlines", "$28.06B", "$0.44B", "1.6%", "$1.84B"]
           ]
         }
       }
@@ -469,14 +251,8 @@
       "Model how seat-revenue uplift and newer narrowbody fuel burn shift carrier profitability using FlightQuant's Airline RASM/CASM Calculator and compare full 10-K balance sheets on our SEC Airlines Scoreboard."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Southwest Airlines (CIK 0000092380)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000092380"
-      },
-      {
-        "label": "Southwest Airlines Investor Relations & Newsroom",
-        "url": "https://www.southwestairlinesinvestorrelations.com/"
-      },
+      { "label": "SEC EDGAR Form 10-K Filings: Southwest Airlines (CIK 0000092380)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000092380" },
+      { "label": "Southwest Airlines Investor Relations & Newsroom", "url": "https://www.southwestairlinesinvestorrelations.com/" },
       {
         "label": "AP via WTOP: FAA certifies Boeing's new 737 Max 7 jetliner (Aug 3, 2026)",
         "url": "https://wtop.com/news/2026/08/faa-certifies-boeings-new-737-max-7-jetliner-for-flight-after-years-of-delays/"
@@ -497,10 +273,7 @@
         "label": "Southwest Airlines: third quarter 2026 results (Oct 21, 2026)",
         "url": "https://finviz.com/news/405898/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion"
       },
-      {
-        "label": "Southwest Airlines: Optional travel charges",
-        "url": "https://www.southwest.com/html/customer-service/travel-fees.html"
-      },
+      { "label": "Southwest Airlines: Optional travel charges", "url": "https://www.southwest.com/html/customer-service/travel-fees.html" },
       {
         "label": "Fortune (AP): Southwest ends 50-year open seating tradition (Jan 28, 2026)",
         "url": "https://www.fortune.com/2026/01/28/50-year-tradition-of-southwest-airlines-letting-you-choose-your-own-seat-comes-to-an-end"
@@ -543,14 +316,8 @@
       "Track how widebody capacity and international yields shape carrier margins on FlightQuant's SEC Airlines & Travel Scoreboard."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: American Airlines Group (CIK 0000006201)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000006201"
-      },
-      {
-        "label": "American Airlines Newsroom",
-        "url": "https://news.aa.com/"
-      },
+      { "label": "SEC EDGAR Form 10-K Filings: American Airlines Group (CIK 0000006201)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000006201" },
+      { "label": "American Airlines Newsroom", "url": "https://news.aa.com/" },
       {
         "label": "CAPA: American Airlines getting close to announcing a widebody order, CFO (Oct 23, 2026)",
         "url": "https://centreforaviation.com/news/american-airlines-getting-close-to-announcing-a-widebody-order-cfo-1376890"
@@ -603,10 +370,7 @@
       "Track daily nationwide screening logs on FlightQuant's Live TSA Throughput Monitor and check real-time hub weather ceilings on our Live Airport Board."
     ],
     "sources": [
-      {
-        "label": "TSA Official Daily Checkpoint Passenger Volumes",
-        "url": "https://www.tsa.gov/travel/passenger-volumes"
-      },
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
       {
         "label": "American Airlines: Home for the holidays, American prepares for nearly 12.4 million customers (Dec. 11, 2026)",
         "url": "https://news.aa.com/news/news-details/2026/Home-for-the-holidays-American-Airlines-prepares-for-nearly-12-4-million-customers-OPS-OTH-12/default.aspx"
@@ -655,22 +419,10 @@
       "Compare audited revenue, operating cash flow, and net margins across Carnival (CCL), Royal Caribbean (RCL), and major US airlines on FlightQuant's SEC Travel Scoreboard."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097"
-      },
-      {
-        "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)",
-        "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887"
-      },
-      {
-        "label": "Carnival Rewards Loyalty Program",
-        "url": "https://www.carnival.com/loyalty"
-      },
-      {
-        "label": "Royal Caribbean Crown & Anchor Society",
-        "url": "https://www.royalcaribbean.com/crown-anchor-society"
-      },
+      { "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097" },
+      { "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887" },
+      { "label": "Carnival Rewards Loyalty Program", "url": "https://www.carnival.com/loyalty" },
+      { "label": "Royal Caribbean Crown & Anchor Society", "url": "https://www.royalcaribbean.com/crown-anchor-society" },
       {
         "label": "CruiseHive: Two Carnival sailings lose priority benefits days before sailing (Nov. 20, 2026)",
         "url": "https://www.cruisehive.com/two-carnival-sailings-lose-priority-benefits-days-before-sailing/224151"
@@ -683,14 +435,8 @@
         "label": "Cruise Industry News: Carnival Cruise Line launches Carnival Rewards (Sept. 1, 2026)",
         "url": "https://cruiseindustrynews.com/cruise-news/2026/09/carnival-cruise-line-launches-carnival-rewards/"
       },
-      {
-        "label": "Travelweek: Carnival rolls out revamped rewards and status program",
-        "url": "https://www.travelweek.ca/?p=195967"
-      },
-      {
-        "label": "Royal Caribbean Group: Introduces Points Choice (Jan. 15, 2026)",
-        "url": "https://www.rclinvestor.com/press-releases/release/?id=1805"
-      }
+      { "label": "Travelweek: Carnival rolls out revamped rewards and status program", "url": "https://www.travelweek.ca/?p=195967" },
+      { "label": "Royal Caribbean Group: Introduces Points Choice (Jan. 15, 2026)", "url": "https://www.rclinvestor.com/press-releases/release/?id=1805" }
     ],
     "imageCredit": {
       "author": "Oleg Yunakov",
@@ -727,10 +473,7 @@
       "Compare how fleet utilization and aircraft ownership costs feed into carrier unit economics in FlightQuant's Airline RASM/CASM Calculator."
     ],
     "sources": [
-      {
-        "label": "Airbus: Orders and deliveries (November 2026 summary)",
-        "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries"
-      },
+      { "label": "Airbus: Orders and deliveries (November 2026 summary)", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries" },
       {
         "label": "Forecast International: Airbus and Boeing report November 2026 orders and deliveries",
         "url": "https://flightplan.forecastinternational.com/2026/12/11/airbus-and-boeing-report-november-2026-commercial-aircraft-orders-and-deliveries/"
@@ -770,33 +513,16 @@
       "Monitor live runway ceilings, wind vectors, and FAA NAS advisories throughout the day on FlightQuant's Live Airport Board."
     ],
     "sources": [
-      {
-        "label": "FAA National Airspace System Status API",
-        "url": "https://nasstatus.faa.gov/api/airport-status-information"
-      },
-      {
-        "label": "NOAA Aviation Weather Center METAR Feed",
-        "url": "https://aviationweather.gov/"
-      },
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" },
       {
         "label": "Iowa Environmental Mesonet: ASOS METAR archive, Dec 12, 2026 10:40-11:45 UTC",
         "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=JFK&station=LGA&station=EWR&station=DFW&station=SEA&station=LAS&station=DEN&station=CLT&data=metar&year1=2026&month1=12&day1=12&hour1=10&minute1=40&year2=2026&month2=12&day2=12&hour2=11&minute2=45&tz=Etc/UTC&format=onlycomma&latlon=no&missing=M&report_type=3&report_type=4"
       },
-      {
-        "label": "FAA ATCSCC Advisory 048 (Dec 12, 2026): EWR ground stop",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=48&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
-      {
-        "label": "FAA ATCSCC Advisory 036 (Dec 12, 2026): AUS ground stop",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=36&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      }
+      { "label": "FAA ATCSCC Advisory 048 (Dec 12, 2026): EWR ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=48&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 036 (Dec 12, 2026): AUS ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=36&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" }
     ],
-    "imageCredit": {
-      "author": "Pat Guiney",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg"
-    },
+    "imageCredit": { "author": "Pat Guiney", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Control_Tower.jpg" },
     "updates": [
       {
         "date": "2026-12-13",
@@ -827,34 +553,16 @@
       "Check current EU261 and US DOT delay refund thresholds for your route using FlightQuant's EU261 & US DOT Compensation Calculator."
     ],
     "sources": [
-      {
-        "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2704",
-        "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj"
-      },
-      {
-        "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2202",
-        "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj"
-      },
-      {
-        "label": "European Union Air Passenger Rights Portal",
-        "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
-      },
+      { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2704", "url": "https://eur-lex.europa.eu/eli/reg/2026/2704/oj" },
+      { "label": "EUR-Lex Official Journal: Regulation (EU) 2026/2202", "url": "https://eur-lex.europa.eu/eli/reg/2026/2202/oj" },
+      { "label": "European Union Air Passenger Rights Portal", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" },
       {
         "label": "Council of the EU: Regulation of 25 November 2026 on enforcement of passenger rights (PE-CONS 59/1/26 REV 1, final text)",
         "url": "https://data.consilium.europa.eu/doc/document/PE-59-2026-REV-1/en/pdf"
       },
-      {
-        "label": "EFTA EEA-Lex: Regulation (EU) 2026/2704",
-        "url": "https://www.efta.int/eea-lex/32026R2704"
-      },
-      {
-        "label": "EFTA EEA-Lex: Regulation (EU) 2026/2202",
-        "url": "https://www.efta.int/eea-lex/32026R2202"
-      },
-      {
-        "label": "Official Journal L 2026/2202 (Spanish edition, BOE copy)",
-        "url": "https://www.boe.es/doue/2026/2202/L00001-00045.pdf"
-      }
+      { "label": "EFTA EEA-Lex: Regulation (EU) 2026/2704", "url": "https://www.efta.int/eea-lex/32026R2704" },
+      { "label": "EFTA EEA-Lex: Regulation (EU) 2026/2202", "url": "https://www.efta.int/eea-lex/32026R2202" },
+      { "label": "Official Journal L 2026/2202 (Spanish edition, BOE copy)", "url": "https://www.boe.es/doue/2026/2202/L00001-00045.pdf" }
     ],
     "imageCredit": {
       "author": "Erica Fischer",
@@ -892,26 +600,14 @@
       "Check Great-Circle distances and winter jet-stream flight times across US and Latin American gateways in FlightQuant's Flight Time & Distance Calculator."
     ],
     "sources": [
-      {
-        "label": "United Airlines Newsroom",
-        "url": "https://www.united.com/en/us/newsroom"
-      },
-      {
-        "label": "Ontario International Airport Press Room",
-        "url": "https://www.flyontario.com/press-room"
-      },
-      {
-        "label": "TSA Official Daily Checkpoint Passenger Volumes",
-        "url": "https://www.tsa.gov/travel/passenger-volumes"
-      },
+      { "label": "United Airlines Newsroom", "url": "https://www.united.com/en/us/newsroom" },
+      { "label": "Ontario International Airport Press Room", "url": "https://www.flyontario.com/press-room" },
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
       {
         "label": "Houston Airports: United Airlines launches new nonstop service between Houston and Cartagena",
         "url": "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/united-airlines-launches-new-nonstop-service-between-houston-and-cartagena/"
       },
-      {
-        "label": "AirlineGeeks: United adds new destination in South America",
-        "url": "https://airlinegeeks.com/2026/06/29/united-adds-new-destination-in-south-america/"
-      },
+      { "label": "AirlineGeeks: United adds new destination in South America", "url": "https://airlinegeeks.com/2026/06/29/united-adds-new-destination-in-south-america/" },
       {
         "label": "Ontario International Airport via AviationPros: American Airlines adds Ontario-Chicago service",
         "url": "https://www.aviationpros.com/airport-business/news/55389425/american-airlines-adds-ontario-chicago-service"
@@ -953,22 +649,13 @@
       "Travelers can check real-time hub METAR flight categories on FlightQuant's Live Airport Board."
     ],
     "sources": [
-      {
-        "label": "FAA National Airspace System Status API",
-        "url": "https://nasstatus.faa.gov/api/airport-status-information"
-      },
-      {
-        "label": "NOAA Aviation Weather Center METAR Feed",
-        "url": "https://aviationweather.gov/"
-      },
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" },
       {
         "label": "Iowa Environmental Mesonet: ASOS METAR archive, Dec 11, 2026 21:40-22:35 UTC",
         "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/asos.py?station=JFK&station=LGA&station=EWR&station=DFW&station=SEA&station=LAS&station=DEN&station=CLT&data=metar&year1=2026&month1=12&day1=11&hour1=21&minute1=40&year2=2026&month2=12&day2=11&hour2=22&minute2=35&tz=Etc/UTC&format=onlycomma&latlon=no&missing=M&report_type=3&report_type=4"
       },
-      {
-        "label": "FAA ATCSCC Advisory 057 (Dec 11, 2026): SAN ground stop",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=57&adv_date=12112026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
+      { "label": "FAA ATCSCC Advisory 057 (Dec 11, 2026): SAN ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=57&adv_date=12112026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
       {
         "label": "FAA ATCSCC Advisory 014 (Dec 12, 2026): SAN ground delay program cancelled",
         "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=14&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
@@ -1013,14 +700,8 @@
       "Track daily screening logs on FlightQuant's live TSA Throughput Monitor and model how load factors shift route profitability in our Airline RASM/CASM Calculator."
     ],
     "sources": [
-      {
-        "label": "TSA Official Daily Checkpoint Passenger Volumes",
-        "url": "https://www.tsa.gov/travel/passenger-volumes"
-      },
-      {
-        "label": "TSA Checkpoint Travel Numbers 2025 (archive)",
-        "url": "https://www.tsa.gov/travel/passenger-volumes/2025"
-      }
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "TSA Checkpoint Travel Numbers 2025 (archive)", "url": "https://www.tsa.gov/travel/passenger-volumes/2025" }
     ],
     "visuals": [
       {
@@ -1028,60 +709,15 @@
         "chart": {
           "type": "line",
           "title": "TSA checkpoint screenings, Nov 27 to Dec 10, 2026 vs. same weekday 2025 (millions)",
-          "categories": [
-            "Nov 27",
-            "Nov 28",
-            "Nov 29",
-            "Nov 30",
-            "Dec 1",
-            "Dec 2",
-            "Dec 3",
-            "Dec 4",
-            "Dec 5",
-            "Dec 6",
-            "Dec 7",
-            "Dec 8",
-            "Dec 9",
-            "Dec 10"
-          ],
+          "categories": ["Nov 27", "Nov 28", "Nov 29", "Nov 30", "Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10"],
           "series": [
             {
               "name": "2026",
-              "data": [
-                2.37,
-                2.74,
-                3.04,
-                2.73,
-                2.21,
-                2.06,
-                2.34,
-                2.35,
-                1.89,
-                2.39,
-                2.27,
-                1.91,
-                2.08,
-                2.48
-              ]
+              "data": [2.37, 2.74, 3.04, 2.73, 2.21, 2.06, 2.34, 2.35, 1.89, 2.39, 2.27, 1.91, 2.08, 2.48]
             },
             {
               "name": "2025 (same weekday)",
-              "data": [
-                2.39,
-                2.7,
-                3.13,
-                2.89,
-                2.23,
-                2.13,
-                2.44,
-                2.46,
-                1.99,
-                2.6,
-                2.47,
-                1.98,
-                2.16,
-                2.58
-              ]
+              "data": [2.39, 2.7, 3.13, 2.89, 2.23, 2.13, 2.44, 2.46, 1.99, 2.6, 2.47, 1.98, 2.16, 2.58]
             }
           ],
           "y_axis_format": "M",
@@ -1124,34 +760,13 @@
       "Compare full audited revenue, net margins, and operating cash flow across all 12 airlines, cruise lines, and hospitality leaders on FlightQuant's SEC Airlines & Travel Scoreboard."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR XBRL CompanyFacts Filings",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Delta",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: United",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: American",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006201.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Southwest",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Alaska Air Group",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766421.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: JetBlue",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001158463.json"
-      }
+      { "label": "SEC EDGAR XBRL CompanyFacts Filings", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" },
+      { "label": "SEC EDGAR XBRL company facts: Delta", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000027904.json" },
+      { "label": "SEC EDGAR XBRL company facts: United", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000100517.json" },
+      { "label": "SEC EDGAR XBRL company facts: American", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000006201.json" },
+      { "label": "SEC EDGAR XBRL company facts: Southwest", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000092380.json" },
+      { "label": "SEC EDGAR XBRL company facts: Alaska Air Group", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000766421.json" },
+      { "label": "SEC EDGAR XBRL company facts: JetBlue", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001158463.json" }
     ],
     "imageCredit": {
       "author": "formulanone from Huntsville, United States",
@@ -1164,49 +779,14 @@
         "after": 2,
         "table": {
           "caption": "FY2025 Form 10-K results, six US airlines (SEC EDGAR XBRL)",
-          "headers": [
-            "Airline",
-            "Revenue",
-            "Net income",
-            "Net margin"
-          ],
+          "headers": ["Airline", "Revenue", "Net income", "Net margin"],
           "rows": [
-            [
-              "Delta Air Lines (DAL)",
-              "$63.36B",
-              "$5.00B",
-              "7.9%"
-            ],
-            [
-              "United Airlines Holdings (UAL)",
-              "$59.07B",
-              "$3.35B",
-              "5.7%"
-            ],
-            [
-              "American Airlines Group (AAL)",
-              "$54.63B",
-              "$0.11B",
-              "0.2%"
-            ],
-            [
-              "Southwest Airlines (LUV)",
-              "$28.06B",
-              "$0.44B",
-              "1.6%"
-            ],
-            [
-              "Alaska Air Group (ALK)",
-              "$14.24B",
-              "$0.10B",
-              "0.7%"
-            ],
-            [
-              "JetBlue Airways (JBLU)",
-              "$9.06B",
-              "-$0.60B",
-              "-6.6%"
-            ]
+            ["Delta Air Lines (DAL)", "$63.36B", "$5.00B", "7.9%"],
+            ["United Airlines Holdings (UAL)", "$59.07B", "$3.35B", "5.7%"],
+            ["American Airlines Group (AAL)", "$54.63B", "$0.11B", "0.2%"],
+            ["Southwest Airlines (LUV)", "$28.06B", "$0.44B", "1.6%"],
+            ["Alaska Air Group (ALK)", "$14.24B", "$0.10B", "0.7%"],
+            ["JetBlue Airways (JBLU)", "$9.06B", "-$0.60B", "-6.6%"]
           ]
         }
       }
@@ -1239,38 +819,14 @@
       "Airbnb converted $12.24 billion in revenue into $2.51 billion of net income (20.5% margin). Booking Holdings earned 20.1% ($5.40B on $26.92B), Hilton Worldwide 12.1% ($1.46B on $12.04B), and Marriott International 9.9% ($2.60B on $26.19B)."
     ],
     "sources": [
-      {
-        "label": "SEC EDGAR Form 10-K Filings (RCL, CCL, MAR, HLT, ABNB, BKNG)",
-        "url": "https://www.sec.gov/edgar/searchedgar/companysearch"
-      },
-      {
-        "label": "SEC EDGAR: Booking Holdings FY2025 Form 10-K filing",
-        "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Royal Caribbean",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Carnival",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Marriott",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Hilton",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585689.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Airbnb",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json"
-      },
-      {
-        "label": "SEC EDGAR XBRL company facts: Booking Holdings",
-        "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json"
-      }
+      { "label": "SEC EDGAR Form 10-K Filings (RCL, CCL, MAR, HLT, ABNB, BKNG)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" },
+      { "label": "SEC EDGAR: Booking Holdings FY2025 Form 10-K filing", "url": "https://www.sec.gov/Archives/edgar/data/1075531/000107553126000009/" },
+      { "label": "SEC EDGAR XBRL company facts: Royal Caribbean", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000884887.json" },
+      { "label": "SEC EDGAR XBRL company facts: Carnival", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000815097.json" },
+      { "label": "SEC EDGAR XBRL company facts: Marriott", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001048286.json" },
+      { "label": "SEC EDGAR XBRL company facts: Hilton", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585689.json" },
+      { "label": "SEC EDGAR XBRL company facts: Airbnb", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json" },
+      { "label": "SEC EDGAR XBRL company facts: Booking Holdings", "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json" }
     ],
     "visuals": [
       {
@@ -1295,20 +851,7 @@
           "series": [
             {
               "name": "Net margin",
-              "data": [
-                23.8,
-                20.5,
-                20.1,
-                12.1,
-                10.4,
-                9.9,
-                7.9,
-                5.7,
-                1.6,
-                0.7,
-                0.2,
-                -6.6
-              ]
+              "data": [23.8, 20.5, 20.1, 12.1, 10.4, 9.9, 7.9, 5.7, 1.6, 0.7, 0.2, -6.6]
             }
           ],
           "y_axis_format": "%",
@@ -1316,11 +859,7 @@
         }
       }
     ],
-    "imageCredit": {
-      "author": "Barry Bena",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oasis_of_the_Seas_arriving_in_Ft_Lauderdale_(1093544).jpg"
-    },
+    "imageCredit": { "author": "Barry Bena", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oasis_of_the_Seas_arriving_in_Ft_Lauderdale_(1093544).jpg" },
     "updates": [
       {
         "date": "2026-12-13",
@@ -1350,32 +889,17 @@
       "Weather and air traffic control restrictions remain the critical dividing line: airlines do not owe EU261 cash compensation for genuine severe weather, though the airline operating a covered flight must still provide meals and, for overnight delays, hotel accommodation. Check any scenario in FlightQuant's EU261 & US DOT Compensation Calculator."
     ],
     "sources": [
-      {
-        "label": "US Department of Transportation Airline Cancellation & Delay Dashboard",
-        "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard"
-      },
-      {
-        "label": "European Union Air Passenger Rights (EC 261/2004)",
-        "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
-      },
-      {
-        "label": "UK Civil Aviation Authority: Delays (UK261 compensation)",
-        "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/"
-      },
-      {
-        "label": "eCFR: 14 CFR Part 260, Refunds",
-        "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
-      },
+      { "label": "US Department of Transportation Airline Cancellation & Delay Dashboard", "url": "https://www.transportation.gov/airconsumer/airline-cancellation-delay-dashboard" },
+      { "label": "European Union Air Passenger Rights (EC 261/2004)", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" },
+      { "label": "UK Civil Aviation Authority: Delays (UK261 compensation)", "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/" },
+      { "label": "eCFR: 14 CFR Part 260, Refunds", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" },
       {
         "label": "Federal Register: DOT final rule, Refunds and Other Consumer Protections (89 FR 32760, Apr. 26, 2024)",
         "url": "https://www.govinfo.gov/content/pkg/FR-2024-04-26/html/2024-07177.htm"
       }
     ],
     "updates": [
-      {
-        "date": "2026-12-13",
-        "text": "An earlier version said UK261 pays EUR 250 to EUR 600. UK261 compensation is set in pounds: GBP 220, GBP 350 or GBP 520 (UK Civil Aviation Authority)."
-      },
+      { "date": "2026-12-13", "text": "An earlier version said UK261 pays EUR 250 to EUR 600. UK261 compensation is set in pounds: GBP 220, GBP 350 or GBP 520 (UK Civil Aviation Authority)." },
       {
         "date": "2026-12-13",
         "text": "An earlier version said only EU carriers must provide meals and hotels during weather delays; under EU261 and UK261 the airline operating any covered flight owes that care regardless of the cause of the delay."
@@ -1386,25 +910,10 @@
         "after": 2,
         "table": {
           "caption": "What a long delay is worth: EU261 vs UK261 vs US DOT",
-          "headers": [
-            "Rule",
-            "Delay trigger",
-            "Cash owed",
-            "Refund option"
-          ],
+          "headers": ["Rule", "Delay trigger", "Cash owed", "Refund option"],
           "rows": [
-            [
-              "EU261 (EC 261/2004)",
-              "3+ hours late on arrival",
-              "EUR 250 / 400 / 600 by distance",
-              "5+ hours delay"
-            ],
-            [
-              "UK261",
-              "3+ hours late on arrival",
-              "GBP 220 / 350 / 520 by distance",
-              "5+ hours delay"
-            ],
+            ["EU261 (EC 261/2004)", "3+ hours late on arrival", "EUR 250 / 400 / 600 by distance", "5+ hours delay"],
+            ["UK261", "3+ hours late on arrival", "GBP 220 / 350 / 520 by distance", "5+ hours delay"],
             [
               "US DOT (14 CFR Part 260)",
               "3+ hours domestic, 6+ international",
@@ -1451,82 +960,25 @@
       {
         "after": 1,
         "table": {
-          "headers": [
-            "Advisory",
-            "Issued (ET)",
-            "Action",
-            "Reason given",
-            "Max / avg delay (min)"
-          ],
+          "headers": ["Advisory", "Issued (ET)", "Action", "Reason given", "Max / avg delay (min)"],
           "rows": [
-            [
-              "048",
-              "12:05 p.m.",
-              "EWR ground stop, 11:30 a.m. to 2 p.m.",
-              "Army-Navy aerial displays",
-              "119 / 66"
-            ],
-            [
-              "051",
-              "12:48 p.m.",
-              "Stop cancelled; EWR GDP 1 p.m. to 6:59 p.m.",
-              "Security",
-              "540 / 38"
-            ],
-            [
-              "063",
-              "5:14 p.m.",
-              "EWR ground stop, 5 p.m. to 6:30 p.m.",
-              "Compacted demand",
-              "374 / 75"
-            ],
-            [
-              "067",
-              "5:53 p.m.",
-              "TEB ground stop, 5:37 p.m. to 7 p.m.",
-              "Security",
-              "66 / 36"
-            ],
-            [
-              "072",
-              "6:24 p.m.",
-              "Stop cancelled; EWR GDP extended to 11:59 p.m.",
-              "Security",
-              "541 / 125"
-            ],
-            [
-              "016 (Dec 13)",
-              "10:02 p.m.",
-              "EWR GDP cancelled at 9:59 p.m.",
-              "n/a",
-              "n/a"
-            ]
+            ["048", "12:05 p.m.", "EWR ground stop, 11:30 a.m. to 2 p.m.", "Army-Navy aerial displays", "119 / 66"],
+            ["051", "12:48 p.m.", "Stop cancelled; EWR GDP 1 p.m. to 6:59 p.m.", "Security", "540 / 38"],
+            ["063", "5:14 p.m.", "EWR ground stop, 5 p.m. to 6:30 p.m.", "Compacted demand", "374 / 75"],
+            ["067", "5:53 p.m.", "TEB ground stop, 5:37 p.m. to 7 p.m.", "Security", "66 / 36"],
+            ["072", "6:24 p.m.", "Stop cancelled; EWR GDP extended to 11:59 p.m.", "Security", "541 / 125"],
+            ["016 (Dec 13)", "10:02 p.m.", "EWR GDP cancelled at 9:59 p.m.", "n/a", "n/a"]
           ],
           "caption": "FAA traffic programs for Newark (EWR) and Teterboro (TEB), Saturday Dec 12, 2026. Source: FAA ATCSCC advisories 048, 051, 063, 067 and 072 of Dec 12 and 016 of Dec 13, 2026 (fly.faa.gov). Times converted from UTC (Z) to ET by FlightQuant. Delays are the FAA's estimates of assigned ground delay."
         }
       }
     ],
     "sources": [
-      {
-        "label": "FAA ATCSCC Advisory 048: EWR ground stop (Dec 12, 2026)",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=048&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
-      {
-        "label": "FAA ATCSCC Advisory 051: EWR ground delay program",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=051&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
-      {
-        "label": "FAA ATCSCC Advisory 063: second EWR ground stop",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=063&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
-      {
-        "label": "FAA ATCSCC Advisory 067: TEB ground stop",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=067&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
-      {
-        "label": "FAA ATCSCC Advisory 072: revised EWR ground delay program",
-        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=072&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
-      },
+      { "label": "FAA ATCSCC Advisory 048: EWR ground stop (Dec 12, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=048&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 051: EWR ground delay program", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=051&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 063: second EWR ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=063&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 067: TEB ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=067&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 072: revised EWR ground delay program", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=072&adv_date=12122026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
       {
         "label": "FAA ATCSCC Advisory 016: EWR ground delay program cancelled (Dec 13)",
         "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=016&adv_date=12132026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
@@ -1535,10 +987,7 @@
         "label": "AP via WJLA: Army-Navy Game returns to the New York area",
         "url": "https://wjla.com/sports/football/army-navy-game-returns-to-the-new-york-area-to-honor-the-25th-anniversary-of-911-12-08-2026"
       },
-      {
-        "label": "US DOT: airline refunds and significant changes",
-        "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260"
-      }
+      { "label": "US DOT: airline refunds and significant changes", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
     ],
     "imageCredit": {
       "author": "Djflem",
@@ -1577,39 +1026,15 @@
         "chart": {
           "type": "bar",
           "title": "TSA screenings, Thanksgiving week 2026 vs. same weekday 2025 (millions)",
-          "categories": [
-            "Tue",
-            "Wed",
-            "Thanksgiving",
-            "Fri",
-            "Sat",
-            "Sun",
-            "Mon"
-          ],
+          "categories": ["Tue", "Wed", "Thanksgiving", "Fri", "Sat", "Sun", "Mon"],
           "series": [
             {
               "name": "2026 (Nov 24-30)",
-              "data": [
-                2.73,
-                2.82,
-                1.39,
-                2.37,
-                2.74,
-                3.04,
-                2.73
-              ]
+              "data": [2.73, 2.82, 1.39, 2.37, 2.74, 3.04, 2.73]
             },
             {
               "name": "2025 (Nov 25-Dec 1)",
-              "data": [
-                2.68,
-                2.75,
-                1.56,
-                2.39,
-                2.7,
-                3.13,
-                2.89
-              ]
+              "data": [2.68, 2.75, 1.56, 2.39, 2.7, 3.13, 2.89]
             }
           ],
           "y_axis_format": "M",
@@ -1634,20 +1059,10 @@
         "label": "TSA: Thanksgiving projection of 17.6 million (Nov. 24, 2026)",
         "url": "https://www.tsa.gov/news/press/releases/2026/11/24/tsa-ready-for-thanksgiving-passenger-volumes-urges-travelers-plan"
       },
-      {
-        "label": "TSA checkpoint travel numbers (2026)",
-        "url": "https://www.tsa.gov/travel/passenger-volumes"
-      },
-      {
-        "label": "TSA checkpoint travel numbers (2025 archive)",
-        "url": "https://www.tsa.gov/travel/passenger-volumes/2025"
-      }
+      { "label": "TSA checkpoint travel numbers (2026)", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "TSA checkpoint travel numbers (2025 archive)", "url": "https://www.tsa.gov/travel/passenger-volumes/2025" }
     ],
-    "imageCredit": {
-      "author": "DHSgov",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_in_Atlanta_(55644016180).jpg"
-    }
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_in_Atlanta_(55644016180).jpg" }
   },
   {
     "slug": "16-boeing-777-freighters-for-fedex-make-it-first-us-777-8f-buyer",
@@ -1679,28 +1094,10 @@
         "after": 1,
         "table": {
           "caption": "Boeing 777 freighter order book around the FedEx deal. Source: Boeing release, Dec. 1, 2026 (orders, deliveries); delivery windows from FedEx via FreightWaves and AeroTime. FlightQuant calculation: 777F orders rise to 378 and 777-8F orders to 97 with this deal",
-          "headers": [
-            "Type",
-            "FedEx order",
-            "Orders before deal",
-            "Delivered",
-            "FedEx delivery window"
-          ],
+          "headers": ["Type", "FedEx order", "Orders before deal", "Delivered", "FedEx delivery window"],
           "rows": [
-            [
-              "777F (current)",
-              "8",
-              "370",
-              "More than 330",
-              "Through 2029"
-            ],
-            [
-              "777-8F (new)",
-              "8",
-              "89",
-              "0 (in development)",
-              "2032 to 2034"
-            ]
+            ["777F (current)", "8", "370", "More than 330", "Through 2029"],
+            ["777-8F (new)", "8", "89", "0 (in development)", "2032 to 2034"]
           ]
         }
       },
@@ -1718,14 +1115,8 @@
         "label": "Boeing: Boeing Announces New Orders for Eight 777 and Eight 777-8 Freighters (Dec. 1, 2026)",
         "url": "https://boeing.mediaroom.com/2026-12-01-Boeing-Announces-New-Orders-for-Eight-777-and-Eight-777-8-Freighters"
       },
-      {
-        "label": "FreightWaves: FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
-        "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing"
-      },
-      {
-        "label": "AeroTime: FedEx orders 16 Boeing freighters, becomes first US customer for 777-8F",
-        "url": "https://www.aerotime.aero/articles/fedex-boeing-777-freighter-order-md-11-retirement"
-      }
+      { "label": "FreightWaves: FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s", "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing" },
+      { "label": "AeroTime: FedEx orders 16 Boeing freighters, becomes first US customer for 777-8F", "url": "https://www.aerotime.aero/articles/fedex-boeing-777-freighter-order-md-11-retirement" }
     ],
     "imageCredit": {
       "author": "Raimond Spekking",
@@ -1772,31 +1163,13 @@
         "after": 3,
         "table": {
           "caption": "AD 2026-23-04 at a glance. Source: FAA, AD 2026-23-04, Federal Register 2026-23697, Costs of Compliance. On-condition repair costs not estimated by the FAA",
-          "headers": [
-            "Item",
-            "Detail"
-          ],
+          "headers": ["Item", "Detail"],
           "rows": [
-            [
-              "Models",
-              "737-600, -700, -700C, -800, -900"
-            ],
-            [
-              "US-registered airplanes",
-              "300"
-            ],
-            [
-              "Labor per test cycle",
-              "2 work-hours x $85 = $170"
-            ],
-            [
-              "US fleet cost per cycle",
-              "$51,000"
-            ],
-            [
-              "Effective / comments due",
-              "Dec. 7, 2026 / Jan. 4, 2027"
-            ]
+            ["Models", "737-600, -700, -700C, -800, -900"],
+            ["US-registered airplanes", "300"],
+            ["Labor per test cycle", "2 work-hours x $85 = $170"],
+            ["US fleet cost per cycle", "$51,000"],
+            ["Effective / comments due", "Dec. 7, 2026 / Jan. 4, 2027"]
           ]
         }
       }
@@ -1806,14 +1179,8 @@
         "label": "Federal Register: Airworthiness Directives; The Boeing Company Airplanes (AD 2026-23-04, FR Doc. 2026-23697)",
         "url": "https://www.federalregister.gov/documents/2026/11/20/2026-23697/airworthiness-directives-the-boeing-company-airplanes"
       },
-      {
-        "label": "GovInfo: AD 2026-23-04 PDF, 91 FR 75191-75193",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-20/pdf/2026-23697.pdf"
-      },
-      {
-        "label": "Federal Register API: document 2026-23697 metadata (docket FAA-2026-13812, effective date)",
-        "url": "https://www.federalregister.gov/api/v1/documents/2026-23697.json"
-      }
+      { "label": "GovInfo: AD 2026-23-04 PDF, 91 FR 75191-75193", "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-20/pdf/2026-23697.pdf" },
+      { "label": "Federal Register API: document 2026-23697 metadata (docket FAA-2026-13812, effective date)", "url": "https://www.federalregister.gov/api/v1/documents/2026-23697.json" }
     ],
     "imageCredit": {
       "author": "Raimond Spekking",
@@ -1852,32 +1219,12 @@
         "after": 1,
         "table": {
           "caption": "Allegiant: 2026 guidance vs. preliminary 2027 outlook (investor day deck, Dec. 7, 2026)",
-          "headers": [
-            "Metric",
-            "2026 guidance",
-            "2027 outlook"
-          ],
+          "headers": ["Metric", "2026 guidance", "2027 outlook"],
           "rows": [
-            [
-              "Scheduled service ASMs, YoY",
-              "About -5.0%",
-              "+1.0% to +4.0%"
-            ],
-            [
-              "Adjusted operating margin",
-              ">8.0%",
-              ">11.5%"
-            ],
-            [
-              "Fuel cost per gallon",
-              "About $4.00",
-              "$3.75"
-            ],
-            [
-              "Adjusted EPS",
-              "$6.25",
-              ">$10.00"
-            ]
+            ["Scheduled service ASMs, YoY", "About -5.0%", "+1.0% to +4.0%"],
+            ["Adjusted operating margin", ">8.0%", ">11.5%"],
+            ["Fuel cost per gallon", "About $4.00", "$3.75"],
+            ["Adjusted EPS", "$6.25", ">$10.00"]
           ]
         }
       },
@@ -1893,31 +1240,11 @@
         "after": 3,
         "table": {
           "caption": "Sun Country synergies, annual run-rate impact on operating profit ($M)",
-          "headers": [
-            "Source",
-            "Initial",
-            "Updated",
-            "Change"
-          ],
+          "headers": ["Source", "Initial", "Updated", "Change"],
           "rows": [
-            [
-              "Revenue",
-              "103",
-              "118",
-              "+15"
-            ],
-            [
-              "Net cost",
-              "37",
-              "62",
-              "+25"
-            ],
-            [
-              "Total",
-              "140",
-              "About 180",
-              "+40"
-            ]
+            ["Revenue", "103", "118", "+15"],
+            ["Net cost", "37", "62", "+25"],
+            ["Total", "140", "About 180", "+40"]
           ]
         }
       }
@@ -1976,55 +1303,25 @@
         "after": 3,
         "table": {
           "caption": "Terms disclosed in American Airlines' Form 8-K, Nov. 20, 2026",
-          "headers": [
-            "Item",
-            "David Seymour",
-            "JC Gulbranson"
-          ],
+          "headers": ["Item", "David Seymour", "JC Gulbranson"],
           "rows": [
-            [
-              "Role change",
-              "Leaves COO post Dec. 31, 2026",
-              "EVP, Chief Operations Officer from Jan. 1, 2027"
-            ],
-            [
-              "Salary",
-              "$25,000 a month as advisor, up to 3 months",
-              "$800,000 base"
-            ],
-            [
-              "Bonus",
-              "Eligible for 2026 annual bonus",
-              "Target 125% of base"
-            ],
-            [
-              "Equity",
-              "Not stated",
-              "$2.4M LTI target, 50% PSUs, 50% RSUs"
-            ],
-            [
-              "Severance",
-              "Covered termination terms of Sept. 20, 2023 agreement",
-              "18 months on involuntary termination"
-            ]
+            ["Role change", "Leaves COO post Dec. 31, 2026", "EVP, Chief Operations Officer from Jan. 1, 2027"],
+            ["Salary", "$25,000 a month as advisor, up to 3 months", "$800,000 base"],
+            ["Bonus", "Eligible for 2026 annual bonus", "Target 125% of base"],
+            ["Equity", "Not stated", "$2.4M LTI target, 50% PSUs, 50% RSUs"],
+            ["Severance", "Covered termination terms of Sept. 20, 2023 agreement", "18 months on involuntary termination"]
           ]
         }
       }
     ],
     "updates": [],
     "sources": [
-      {
-        "label": "American Airlines Group: Form 8-K, Item 5.02 (Nov. 20, 2026)",
-        "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/aal-20261120.htm"
-      },
+      { "label": "American Airlines Group: Form 8-K, Item 5.02 (Nov. 20, 2026)", "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/aal-20261120.htm" },
       {
         "label": "American Airlines Group: Form 8-K Exhibit 99.1, memo from CEO Robert Isom (Nov. 20, 2026)",
         "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000081/a8-k11202026exhibit991.htm"
       },
-      {
-        "label": "AirlineGeeks: American's Longtime Chief Operating Officer to Retire (Nov. 20, 2026)",
-        "url": "https://airlinegeeks.com/?p=102017"
-      }
+      { "label": "AirlineGeeks: American's Longtime Chief Operating Officer to Retire (Nov. 20, 2026)", "url": "https://airlinegeeks.com/?p=102017" }
     ],
     "imageCredit": {
       "author": "Charles from Port Chester, New York",
@@ -2061,38 +1358,16 @@
         "after": 2,
         "table": {
           "caption": "US-Tokyo routes the American-JAL joint business has announced for 2027",
-          "headers": [
-            "Route",
-            "Operator",
-            "Start",
-            "Frequency",
-            "Aircraft"
-          ],
+          "headers": ["Route", "Operator", "Start", "Frequency", "Aircraft"],
           "rows": [
-            [
-              "Phoenix (PHX) to Tokyo-Narita (NRT)",
-              "Japan Airlines",
-              "September 2027",
-              "Daily",
-              "Not announced"
-            ],
-            [
-              "Chicago (ORD) to Tokyo-Narita (NRT)",
-              "American Airlines",
-              "March 19, 2027 (was March 27)",
-              "Daily",
-              "Boeing 787-9"
-            ]
+            ["Phoenix (PHX) to Tokyo-Narita (NRT)", "Japan Airlines", "September 2027", "Daily", "Not announced"],
+            ["Chicago (ORD) to Tokyo-Narita (NRT)", "American Airlines", "March 19, 2027 (was March 27)", "Daily", "Boeing 787-9"]
           ]
         }
       },
       {
         "after": 0,
-        "quote": {
-          "text": "American Airlines is proud to welcome our valued partner, Japan Airlines, to our Phoenix hub,",
-          "attribution": "Robert Isom",
-          "role": "CEO, American Airlines"
-        }
+        "quote": { "text": "American Airlines is proud to welcome our valued partner, Japan Airlines, to our Phoenix hub,", "attribution": "Robert Isom", "role": "CEO, American Airlines" }
       }
     ],
     "sources": [
@@ -2104,10 +1379,7 @@
         "label": "American Airlines: A new chapter for Chicago, American to launch nonstop service to Tokyo (Jul 1, 2026)",
         "url": "https://news.aa.com/news/news-details/2026/A-new-chapter-for-Chicago-American-to-launch-nonstop-service-to-Tokyo-NET-RTS-07/default.aspx"
       },
-      {
-        "label": "KJZZ: Direct flights between Phoenix and Tokyo to start in 2027",
-        "url": "https://www.kjzz.org/business/2026-12-09/direct-flights-between-phoenix-and-tokyo-to-start-in-2027"
-      }
+      { "label": "KJZZ: Direct flights between Phoenix and Tokyo to start in 2027", "url": "https://www.kjzz.org/business/2026-12-09/direct-flights-between-phoenix-and-tokyo-to-start-in-2027" }
     ],
     "imageCredit": {
       "author": "S5A-0043",
@@ -2143,35 +1415,16 @@
         "after": 2,
         "table": {
           "caption": "JFK to Tel Aviv nonstop service in the American-Israir partnership",
-          "headers": [
-            "Carrier",
-            "Frequency",
-            "Aircraft",
-            "Status"
-          ],
+          "headers": ["Carrier", "Frequency", "Aircraft", "Status"],
           "rows": [
-            [
-              "American Airlines",
-              "Daily",
-              "Boeing 777-200ER",
-              "Resumes March 27, 2027"
-            ],
-            [
-              "Israir Airlines",
-              "5 weekly",
-              "Airbus A330-200",
-              "Operating now"
-            ]
+            ["American Airlines", "Daily", "Boeing 777-200ER", "Resumes March 27, 2027"],
+            ["Israir Airlines", "5 weekly", "Airbus A330-200", "Operating now"]
           ]
         }
       },
       {
         "after": 3,
-        "quote": {
-          "text": "This cooperation marks a significant milestone for Israir and for the traveling public in Israel.",
-          "attribution": "Uri Sirkis",
-          "role": "Chief Executive Officer, Israir Airlines"
-        }
+        "quote": { "text": "This cooperation marks a significant milestone for Israir and for the traveling public in Israel.", "attribution": "Uri Sirkis", "role": "Chief Executive Officer, Israir Airlines" }
       }
     ],
     "sources": [
@@ -2179,16 +1432,9 @@
         "label": "American Airlines: American Airlines and Israir Airlines to partner on travel between Israel and the US (Nov 20, 2026)",
         "url": "https://news.aa.com/news/news-details/2026/American-Airlines-and-Israir-Airlines-to-partner-on-travel-between-Israel-and-the-US-NET-ALP-11/default.aspx"
       },
-      {
-        "label": "Ynetnews: Israir and American Airlines reach agreement",
-        "url": "https://www.ynetnews.com/article/injyyk8z5"
-      }
+      { "label": "Ynetnews: Israir and American Airlines reach agreement", "url": "https://www.ynetnews.com/article/injyyk8z5" }
     ],
-    "imageCredit": {
-      "author": "MKY661",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N772AN_JFK.JPG"
-    }
+    "imageCredit": { "author": "MKY661", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N772AN_JFK.JPG" }
   },
   {
     "slug": "50-minutes-saved-united-brings-tsa-one-stop-security-to-sydney-san-francisco",
@@ -2226,31 +1472,11 @@
         "after": 3,
         "table": {
           "caption": "TSA One Stop Security routes named in TSA and United releases",
-          "headers": [
-            "Origin",
-            "US arrival",
-            "Carrier",
-            "Started"
-          ],
+          "headers": ["Origin", "US arrival", "Carrier", "Started"],
           "rows": [
-            [
-              "London Heathrow (LHR)",
-              "Dallas-Fort Worth (DFW)",
-              "American Airlines",
-              "July 2025"
-            ],
-            [
-              "London Heathrow (LHR)",
-              "Atlanta (ATL)",
-              "Delta Air Lines",
-              "July 2025"
-            ],
-            [
-              "Sydney (SYD)",
-              "San Francisco (SFO)",
-              "United Airlines (UA870)",
-              "Oct 21, 2026 pilot"
-            ]
+            ["London Heathrow (LHR)", "Dallas-Fort Worth (DFW)", "American Airlines", "July 2025"],
+            ["London Heathrow (LHR)", "Atlanta (ATL)", "Delta Air Lines", "July 2025"],
+            ["Sydney (SYD)", "San Francisco (SFO)", "United Airlines (UA870)", "Oct 21, 2026 pilot"]
           ]
         }
       }
@@ -2260,10 +1486,7 @@
         "label": "United Airlines: United Becomes First U.S. Airline to Launch TSA's One Stop Security on Transpacific Flights (Dec 3, 2026)",
         "url": "https://united.mediaroom.com/2026-12-03-United-Becomes-First-U-S-Airline-to-Launch-TSAs-One-Stop-Security-on-Transpacific-Flights"
       },
-      {
-        "label": "TSA: 'One Stop Security' Pilot Program Aims to Simplify International Travel (Aug 27, 2025)",
-        "url": "https://content.govdelivery.com/accounts/USDHSTSA/bulletins/3efe470"
-      },
+      { "label": "TSA: 'One Stop Security' Pilot Program Aims to Simplify International Travel (Aug 27, 2025)", "url": "https://content.govdelivery.com/accounts/USDHSTSA/bulletins/3efe470" },
       {
         "label": "AirlineGeeks: United Adds One-Stop Security Screening on Transpacific Route",
         "url": "https://airlinegeeks.com/2026/12/03/united-adds-one-stop-security-screening-on-transpacific-route/"
@@ -2307,37 +1530,13 @@
         "after": 2,
         "table": {
           "caption": "Nov. 13 ground stop timeline (Eastern time)",
-          "headers": [
-            "Time (ET)",
-            "Event",
-            "Source"
-          ],
+          "headers": ["Time (ET)", "Event", "Source"],
           "rows": [
-            [
-              "About 3:30 p.m.",
-              "Radar and communications instability begins",
-              "Duffy, via ABC News"
-            ],
-            [
-              "3:54 p.m.",
-              "FAA issues nationwide ground stop",
-              "ABC News"
-            ],
-            [
-              "7:00 p.m.",
-              "United cancelling many Friday evening flights",
-              "United"
-            ],
-            [
-              "8:15 p.m.",
-              "Ground stop lifted",
-              "Duffy, via ABC News"
-            ],
-            [
-              "Mon., Nov. 16",
-              "American expects a largely normal schedule",
-              "American Airlines"
-            ]
+            ["About 3:30 p.m.", "Radar and communications instability begins", "Duffy, via ABC News"],
+            ["3:54 p.m.", "FAA issues nationwide ground stop", "ABC News"],
+            ["7:00 p.m.", "United cancelling many Friday evening flights", "United"],
+            ["8:15 p.m.", "Ground stop lifted", "Duffy, via ABC News"],
+            ["Mon., Nov. 16", "American expects a largely normal schedule", "American Airlines"]
           ]
         }
       },
@@ -2357,30 +1556,15 @@
       }
     ],
     "sources": [
-      {
-        "label": "American Airlines: Update on FAA's nationwide ground stop",
-        "url": "https://news.aa.com/news/news-details/2026/Update-on-FAAs-nationwide-ground-stop/default.aspx"
-      },
-      {
-        "label": "United Airlines: Statements on FAA's nationwide ground stop",
-        "url": "https://united.mediaroom.com/news-releases?item=125498"
-      },
+      { "label": "American Airlines: Update on FAA's nationwide ground stop", "url": "https://news.aa.com/news/news-details/2026/Update-on-FAAs-nationwide-ground-stop/default.aspx" },
+      { "label": "United Airlines: Statements on FAA's nationwide ground stop", "url": "https://united.mediaroom.com/news-releases?item=125498" },
       {
         "label": "Delta Air Lines: Operational recovery following FAA-mandated nationwide ground stop",
         "url": "https://news.delta.com/delta-continues-operational-recovery-following-faa-mandated-nationwide-ground-stop-extends-flexible"
       },
-      {
-        "label": "L3Harris: Statement on the Nov. 13 ground stop",
-        "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-statement-nov-13-ground-stop"
-      },
-      {
-        "label": "L3Harris: Updated statement related to the Nov. 13 ground stop",
-        "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop"
-      },
-      {
-        "label": "ABC News: Nationwide ground stop lifted after more than 4 hours",
-        "url": "https://abc7chicago.com/story/nationwide-ground-stop-ordered-airports-faa/20038839/"
-      },
+      { "label": "L3Harris: Statement on the Nov. 13 ground stop", "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-statement-nov-13-ground-stop" },
+      { "label": "L3Harris: Updated statement related to the Nov. 13 ground stop", "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop" },
+      { "label": "ABC News: Nationwide ground stop lifted after more than 4 hours", "url": "https://abc7chicago.com/story/nationwide-ground-stop-ordered-airports-faa/20038839/" },
       {
         "label": "Al Jazeera: FAA chief tells US lawmakers ground stop caused by bad installation",
         "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation"
@@ -2423,39 +1607,15 @@
         "after": 4,
         "table": {
           "caption": "FAA modernization delivered with the first $12.5 billion, as of Oct. 31, 2026",
-          "headers": [
-            "Item",
-            "Delivered"
-          ],
+          "headers": ["Item", "Delivered"],
           "rows": [
-            [
-              "Legacy copper network replaced with fiber",
-              "Over 70%"
-            ],
-            [
-              "Towers moved to electronic flight strips",
-              "26"
-            ],
-            [
-              "Surface Awareness Initiative systems",
-              "143"
-            ],
-            [
-              "Radio sites converted to digital",
-              "485"
-            ],
-            [
-              "New surface movement radars",
-              "8"
-            ],
-            [
-              "Tower simulation systems",
-              "20"
-            ],
-            [
-              "IP voice switches installed",
-              "226"
-            ]
+            ["Legacy copper network replaced with fiber", "Over 70%"],
+            ["Towers moved to electronic flight strips", "26"],
+            ["Surface Awareness Initiative systems", "143"],
+            ["Radio sites converted to digital", "485"],
+            ["New surface movement radars", "8"],
+            ["Tower simulation systems", "20"],
+            ["IP voice switches installed", "226"]
           ]
         }
       },
@@ -2479,28 +1639,18 @@
       }
     ],
     "sources": [
-      {
-        "label": "FAA: Administrator Bryan Bedford written testimony, Dec. 1, 2026",
-        "url": "https://transportation.house.gov/UploadedFiles/2026-12-01_Administrator_Bedford_Testimony.pdf"
-      },
+      { "label": "FAA: Administrator Bryan Bedford written testimony, Dec. 1, 2026", "url": "https://transportation.house.gov/UploadedFiles/2026-12-01_Administrator_Bedford_Testimony.pdf" },
       {
         "label": "House Transportation and Infrastructure Committee: Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS)",
         "url": "https://transportation.house.gov/calendar/EventSingle.aspx?EventID=410356"
       },
-      {
-        "label": "L3Harris: Updated statement related to the Nov. 13 ground stop",
-        "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop"
-      },
+      { "label": "L3Harris: Updated statement related to the Nov. 13 ground stop", "url": "https://l3harris.com/newsroom/press-release/2026/11/l3harris-updated-statement-related-nov-13-ground-stop" },
       {
         "label": "Al Jazeera: FAA chief tells US lawmakers ground stop caused by bad installation",
         "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation"
       }
     ],
-    "imageCredit": {
-      "author": "Federal Aviation Administration",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg"
-    }
+    "imageCredit": { "author": "Federal Aviation Administration", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg" }
   },
   {
     "slug": "4-2b-jfk-terminal-6-opens-first-5-of-10-gates-and-closes-terminal-7",
@@ -2532,35 +1682,14 @@
         "after": 1,
         "table": {
           "caption": "JFK Terminal 6 at a glance. Source: Office of the Governor of New York, December 1, 2026",
-          "headers": [
-            "Item",
-            "Detail"
-          ],
+          "headers": ["Item", "Detail"],
           "rows": [
-            [
-              "Cost",
-              "$4.2 billion, privately financed"
-            ],
-            [
-              "Phase 1 gates",
-              "5 of 10"
-            ],
-            [
-              "First flights",
-              "December 3, 2026"
-            ],
-            [
-              "Terminal 7",
-              "Operations end December 3, then demolition"
-            ],
-            [
-              "Phase 2",
-              "2028: 10 gates, 1.2 million sq ft"
-            ],
-            [
-              "Jobs",
-              "About 4,000 (1,800 union construction)"
-            ]
+            ["Cost", "$4.2 billion, privately financed"],
+            ["Phase 1 gates", "5 of 10"],
+            ["First flights", "December 3, 2026"],
+            ["Terminal 7", "Operations end December 3, then demolition"],
+            ["Phase 2", "2028: 10 gates, 1.2 million sq ft"],
+            ["Jobs", "About 4,000 (1,800 union construction)"]
           ]
         }
       },
@@ -2568,39 +1697,15 @@
         "after": 3,
         "table": {
           "caption": "When airlines start at JFK Terminal 6. Source: Afar opening-day report; airline list from the Office of the Governor of New York. Ethiopian Airlines uses T6 temporarily",
-          "headers": [
-            "Airline",
-            "Start at T6"
-          ],
+          "headers": ["Airline", "Start at T6"],
           "rows": [
-            [
-              "ANA",
-              "December 3, 2026 (first arrival)"
-            ],
-            [
-              "Aer Lingus",
-              "December 3, 2026"
-            ],
-            [
-              "Condor",
-              "December 3, 2026"
-            ],
-            [
-              "Icelandair",
-              "December 3, 2026"
-            ],
-            [
-              "Cathay Pacific",
-              "December 15, 2026"
-            ],
-            [
-              "Avianca",
-              "February 2027"
-            ],
-            [
-              "Lufthansa, Austrian, Brussels, SWISS",
-              "Spring 2027"
-            ]
+            ["ANA", "December 3, 2026 (first arrival)"],
+            ["Aer Lingus", "December 3, 2026"],
+            ["Condor", "December 3, 2026"],
+            ["Icelandair", "December 3, 2026"],
+            ["Cathay Pacific", "December 15, 2026"],
+            ["Avianca", "February 2027"],
+            ["Lufthansa, Austrian, Brussels, SWISS", "Spring 2027"]
           ]
         }
       },
@@ -2618,10 +1723,7 @@
         "label": "Office of the Governor of New York: Governor Hochul, Port Authority and JFK Millennium Partners cut ribbon on new Terminal 6",
         "url": "https://governor.ny.gov/news/governor-hochul-port-authority-and-jfk-millennium-partners-cut-ribbon-new-terminal-6-marking"
       },
-      {
-        "label": "Afar: A first look at JFK's new Terminal 6",
-        "url": "https://www.afar.com/magazine/a-first-look-at-jfks-new-terminal-6"
-      }
+      { "label": "Afar: A first look at JFK's new Terminal 6", "url": "https://www.afar.com/magazine/a-first-look-at-jfks-new-terminal-6" }
     ],
     "imageCredit": {
       "author": "Charles from Port Chester, New York",
@@ -2659,27 +1761,11 @@
         "after": 1,
         "table": {
           "caption": "Delta and Hyatt dual earn, by status tier (linked accounts). Source: Delta News Hub (November 16, 2026) and Hyatt Newsroom (November 17, 2026). Premium cabins: Delta Comfort, Premium Select, First, Delta One",
-          "headers": [
-            "Member tier",
-            "Where you earn",
-            "Rate"
-          ],
+          "headers": ["Member tier", "Where you earn", "Rate"],
           "rows": [
-            [
-              "Delta Silver, Gold, Platinum, Diamond Medallion",
-              "Participating Hyatt hotels",
-              "1 Delta mile per $1, plus Hyatt points"
-            ],
-            [
-              "World of Hyatt Discoverist",
-              "Delta premium cabins",
-              "1 Bonus Point per $2"
-            ],
-            [
-              "World of Hyatt Explorist, Globalist, Lifetime Globalist",
-              "Delta premium cabins",
-              "1 Bonus Point per $1"
-            ]
+            ["Delta Silver, Gold, Platinum, Diamond Medallion", "Participating Hyatt hotels", "1 Delta mile per $1, plus Hyatt points"],
+            ["World of Hyatt Discoverist", "Delta premium cabins", "1 Bonus Point per $2"],
+            ["World of Hyatt Explorist, Globalist, Lifetime Globalist", "Delta premium cabins", "1 Bonus Point per $1"]
           ]
         }
       },
@@ -2687,39 +1773,18 @@
         "after": 2,
         "table": {
           "caption": "Key dates in the Delta-Hyatt and American-Hyatt changeover. Sources: Delta News Hub; Hyatt Newsroom releases of September 9 and November 17, 2026",
-          "headers": [
-            "Date",
-            "Change"
-          ],
+          "headers": ["Date", "Change"],
           "rows": [
-            [
-              "Nov 15, 2026",
-              "Last day to link AAdvantage and World of Hyatt"
-            ],
-            [
-              "Nov 16, 2026",
-              "Delta-Hyatt dual earn goes live"
-            ],
-            [
-              "Nov 17 to Dec 31, 2026",
-              "Extra Hyatt Tier-Qualifying Night offer"
-            ],
+            ["Nov 15, 2026", "Last day to link AAdvantage and World of Hyatt"],
+            ["Nov 16, 2026", "Delta-Hyatt dual earn goes live"],
+            ["Nov 17 to Dec 31, 2026", "Extra Hyatt Tier-Qualifying Night offer"],
             [
               "Dec 31, 2026",
               "Last day to earn AAdvantage awards via Hyatt Milestone Rewards"
             ],
-            [
-              "Jan 1, 2027",
-              "Delta awards added to Hyatt Milestone Rewards"
-            ],
-            [
-              "Jan 4 to Feb 15, 2027",
-              "1,000 miles or points on first stay or flight"
-            ],
-            [
-              "Feb 1, 2027",
-              "Hyatt free nights as Platinum and Diamond Choice Benefits"
-            ],
+            ["Jan 1, 2027", "Delta awards added to Hyatt Milestone Rewards"],
+            ["Jan 4 to Feb 15, 2027", "1,000 miles or points on first stay or flight"],
+            ["Feb 1, 2027", "Hyatt free nights as Platinum and Diamond Choice Benefits"],
             [
               "Feb 28, 2027",
               "Last day to earn Hyatt awards via AAdvantage Loyalty Point Rewards"
@@ -2741,22 +1806,10 @@
         "label": "Delta News Hub: Delta and Hyatt launch new benefits and experiences for SkyMiles and World of Hyatt members",
         "url": "https://news.delta.com/delta-and-hyatt-launch-new-benefits-and-experiences-skymilesr-and-world-hyatt-members"
       },
-      {
-        "label": "Delta News Hub: Delta and Hyatt introduce new strategic relationship (September 9, 2026)",
-        "url": "https://news.delta.com/delta-and-hyatt-introduce-new-strategic-relationship"
-      },
-      {
-        "label": "Hyatt Newsroom: Hyatt and Delta unveil more details on their new loyalty collaboration",
-        "url": "https://newsroom.hyatt.com/meanttobe"
-      },
-      {
-        "label": "Hyatt Newsroom: Update on American Airlines and Hyatt relationship",
-        "url": "https://newsroom.hyatt.com/AirlineUpdate"
-      },
-      {
-        "label": "Hotel Dive: Hyatt, Delta loyalty partnership",
-        "url": "https://www.hoteldive.com/news/hyatt-hotels-delta-airlines-loyalty-partnership/830021/"
-      }
+      { "label": "Delta News Hub: Delta and Hyatt introduce new strategic relationship (September 9, 2026)", "url": "https://news.delta.com/delta-and-hyatt-introduce-new-strategic-relationship" },
+      { "label": "Hyatt Newsroom: Hyatt and Delta unveil more details on their new loyalty collaboration", "url": "https://newsroom.hyatt.com/meanttobe" },
+      { "label": "Hyatt Newsroom: Update on American Airlines and Hyatt relationship", "url": "https://newsroom.hyatt.com/AirlineUpdate" },
+      { "label": "Hotel Dive: Hyatt, Delta loyalty partnership", "url": "https://www.hoteldive.com/news/hyatt-hotels-delta-airlines-loyalty-partnership/830021/" }
     ],
     "imageCredit": {
       "author": "4300streetcar",
@@ -2805,57 +1858,17 @@
         "after": 4,
         "table": {
           "caption": "New NTSB recommendations in AIR-26-07. Source: NTSB investigation page ERA25MA171 and report AIR-26-07",
-          "headers": [
-            "Number",
-            "Recipient",
-            "Subject"
-          ],
+          "headers": ["Number", "Recipient", "Subject"],
           "rows": [
-            [
-              "A-26-68",
-              "FAA",
-              "Update Part 29 bird-strike standards"
-            ],
-            [
-              "A-26-69",
-              "FAA",
-              "Create Part 27 bird-strike standards"
-            ],
-            [
-              "A-26-70",
-              "FAA",
-              "Apply Part 27 standards to newly built helicopters"
-            ],
-            [
-              "A-26-71",
-              "FAA",
-              "Apply Part 29 standards to newly built helicopters"
-            ],
-            [
-              "A-26-72",
-              "FAA",
-              "Retrofit windshields, Part 27 (6 to 9 seats)"
-            ],
-            [
-              "A-26-73",
-              "FAA",
-              "Retrofit windshields, Part 29"
-            ],
-            [
-              "A-26-74",
-              "FAA",
-              "Improve bird-strike risk forecasting"
-            ],
-            [
-              "A-26-75",
-              "USAF, USDA, NOAA",
-              "Support FAA forecasting work"
-            ],
-            [
-              "A-26-76",
-              "Tour Operators Program of Safety",
-              "Share lessons with air tour operators"
-            ]
+            ["A-26-68", "FAA", "Update Part 29 bird-strike standards"],
+            ["A-26-69", "FAA", "Create Part 27 bird-strike standards"],
+            ["A-26-70", "FAA", "Apply Part 27 standards to newly built helicopters"],
+            ["A-26-71", "FAA", "Apply Part 29 standards to newly built helicopters"],
+            ["A-26-72", "FAA", "Retrofit windshields, Part 27 (6 to 9 seats)"],
+            ["A-26-73", "FAA", "Retrofit windshields, Part 29"],
+            ["A-26-74", "FAA", "Improve bird-strike risk forecasting"],
+            ["A-26-75", "USAF, USDA, NOAA", "Support FAA forecasting work"],
+            ["A-26-76", "Tour Operators Program of Safety", "Share lessons with air tour operators"]
           ]
         }
       },
@@ -2869,18 +1882,9 @@
       }
     ],
     "sources": [
-      {
-        "label": "NTSB: NTSB calls for stronger bird-strike standards following Hudson River helicopter crash",
-        "url": "https://www.ntsb.gov/news/press-releases/Pages/nr-20261210.aspx"
-      },
-      {
-        "label": "NTSB: Investigation ERA25MA171",
-        "url": "https://www.ntsb.gov/investigations/Pages/ERA25MA171.aspx"
-      },
-      {
-        "label": "NTSB: Aviation Investigation Report AIR-26-07",
-        "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2607.pdf"
-      },
+      { "label": "NTSB: NTSB calls for stronger bird-strike standards following Hudson River helicopter crash", "url": "https://www.ntsb.gov/news/press-releases/Pages/nr-20261210.aspx" },
+      { "label": "NTSB: Investigation ERA25MA171", "url": "https://www.ntsb.gov/investigations/Pages/ERA25MA171.aspx" },
+      { "label": "NTSB: Aviation Investigation Report AIR-26-07", "url": "https://www.ntsb.gov/investigations/AccidentReports/Reports/AIR2607.pdf" },
       {
         "label": "NY1 / Associated Press: Investigators confirm helicopter struck geese before fatal Hudson River crash",
         "url": "https://ny1.com/nyc/all-boroughs/public-safety/2026/12/10/investigators-confirm-helicopter-struck-geese-before-fatal-hudson-river-crash"
@@ -2921,31 +1925,11 @@
         "after": 1,
         "table": {
           "caption": "Frontier's Orlando to Colombia routes. Source: Frontier Airlines releases, Sept. 10 and Dec. 10, 2026",
-          "headers": [
-            "Route",
-            "First flight",
-            "Frequency",
-            "Launch fare from"
-          ],
+          "headers": ["Route", "First flight", "Frequency", "Launch fare from"],
           "rows": [
-            [
-              "Orlando (MCO) to Medellín (MDE)",
-              "Dec. 10, 2026",
-              "Daily",
-              "$99"
-            ],
-            [
-              "Orlando (MCO) to Bogotá (BOG)",
-              "Dec. 14, 2026",
-              "6x weekly, daily from Mar. 6, 2027",
-              "$99"
-            ],
-            [
-              "Orlando (MCO) to Cartagena (CTG)",
-              "Dec. 19, 2026",
-              "1x weekly",
-              "$99"
-            ]
+            ["Orlando (MCO) to Medellín (MDE)", "Dec. 10, 2026", "Daily", "$99"],
+            ["Orlando (MCO) to Bogotá (BOG)", "Dec. 14, 2026", "6x weekly, daily from Mar. 6, 2027", "$99"],
+            ["Orlando (MCO) to Cartagena (CTG)", "Dec. 19, 2026", "1x weekly", "$99"]
           ]
         }
       },
@@ -2967,10 +1951,7 @@
         "label": "Frontier Airlines: Frontier Announces Major International Expansion With First-Ever Service to Colombia (Sept. 10, 2026)",
         "url": "https://news.flyfrontier.com/frontier-announces-major-international-expansion-with-first-ever-service-to-colombia/"
       },
-      {
-        "label": "Caribbean Journal: Frontier Airlines Just Launched Its First Flights to South America",
-        "url": "https://www.caribjournal.com/2026/12/10/frontier-airlines-south-america/"
-      },
+      { "label": "Caribbean Journal: Frontier Airlines Just Launched Its First Flights to South America", "url": "https://www.caribjournal.com/2026/12/10/frontier-airlines-south-america/" },
       {
         "label": "AeroCorner: Frontier Picks Up Three of Spirit's Old Colombia Routes for Its First South America Flights",
         "url": "https://aerocorner.com/news/frontier-airlines-colombia-orlando-first-south-america/"
@@ -3015,83 +1996,39 @@
         "after": 5,
         "table": {
           "caption": "Senate and House versions of the Supersonic Aviation Modernization Act. Source: S. 1759 (engrossed in Senate) and H.R. 3410 (engrossed in House), govinfo.gov",
-          "headers": [
-            "Provision",
-            "Senate (S. 1759)",
-            "House (H.R. 3410)"
-          ],
+          "headers": ["Provision", "Senate (S. 1759)", "House (H.R. 3410)"],
           "rows": [
-            [
-              "Passed",
-              "Dec. 10, 2026, unanimous consent",
-              "Mar. 24, 2026, voice vote"
-            ],
-            [
-              "FAA deadline",
-              "2 years after enactment",
-              "1 year after enactment"
-            ],
+            ["Passed", "Dec. 10, 2026, unanimous consent", "Mar. 24, 2026, voice vote"],
+            ["FAA deadline", "2 years after enactment", "1 year after enactment"],
             [
               "What the FAA must do",
               "Final rule on a noise-based certification standard",
               "Revise rules such as 14 CFR 91.817 to allow flight above Mach 1"
             ],
-            [
-              "Sonic boom condition",
-              "Not stated",
-              "No sonic boom reaches the ground in the US"
-            ],
+            ["Sonic boom condition", "Not stated", "No sonic boom reaches the ground in the US"],
             [
               "Noise standard",
               "Takeoff and landing noise no higher than subsonic limits",
               "Part 36 rule by Apr. 1, 2027, no higher than subsonic limits"
             ],
-            [
-              "Consult NASA",
-              "Yes",
-              "Not stated"
-            ]
+            ["Consult NASA", "Yes", "Not stated"]
           ]
         }
       }
     ],
     "sources": [
-      {
-        "label": "GPO (govinfo): S. 1759, Engrossed in Senate",
-        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/html/BILLS-119s1759es.htm"
-      },
-      {
-        "label": "GPO (govinfo): S. 1759, Reported in Senate",
-        "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759rs/html/BILLS-119s1759rs.htm"
-      },
-      {
-        "label": "GPO (govinfo): S. 1759 bill status and actions",
-        "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1759.xml"
-      },
-      {
-        "label": "Congressional Record, Senate, Dec. 10, 2026, pages S6150-S6151",
-        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-pt1-PgS6150-3.pdf"
-      },
-      {
-        "label": "Senate Commerce Committee: Senate Report 119-160 on S. 1759",
-        "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt160/html/CRPT-119srpt160.htm"
-      },
-      {
-        "label": "GPO (govinfo): H.R. 3410, Engrossed in House",
-        "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3410eh/html/BILLS-119hr3410eh.htm"
-      },
-      {
-        "label": "eCFR: 14 CFR 91.817, Civil aircraft sonic boom",
-        "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-I/section-91.817"
-      },
+      { "label": "GPO (govinfo): S. 1759, Engrossed in Senate", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759es/html/BILLS-119s1759es.htm" },
+      { "label": "GPO (govinfo): S. 1759, Reported in Senate", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s1759rs/html/BILLS-119s1759rs.htm" },
+      { "label": "GPO (govinfo): S. 1759 bill status and actions", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/s/BILLSTATUS-119s1759.xml" },
+      { "label": "Congressional Record, Senate, Dec. 10, 2026, pages S6150-S6151", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-pt1-PgS6150-3.pdf" },
+      { "label": "Senate Commerce Committee: Senate Report 119-160 on S. 1759", "url": "https://www.govinfo.gov/content/pkg/CRPT-119srpt160/html/CRPT-119srpt160.htm" },
+      { "label": "GPO (govinfo): H.R. 3410, Engrossed in House", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3410eh/html/BILLS-119hr3410eh.htm" },
+      { "label": "eCFR: 14 CFR 91.817, Civil aircraft sonic boom", "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-F/part-91/subpart-I/section-91.817" },
       {
         "label": "Federal Register: FAA proposed rule, Enabling Supersonic Overland Flight (91 FR 40470)",
         "url": "https://www.federalregister.gov/documents/2026/07/02/2026-13440/enabling-supersonic-overland-flight"
       },
-      {
-        "label": "AVweb: Senate Passes Supersonic Aviation Modernization Act",
-        "url": "https://avweb.com/aviation-news/senate-supersonic-aviation-modernizati-act/"
-      }
+      { "label": "AVweb: Senate Passes Supersonic Aviation Modernization Act", "url": "https://avweb.com/aviation-news/senate-supersonic-aviation-modernizati-act/" }
     ],
     "imageCredit": {
       "author": "NASA/Jim Ross",
@@ -3128,12 +2065,7 @@
         "after": 1,
         "table": {
           "caption": "Alaska Air Group leadership changes. Source: Alaska Air Group Form 8-K and Exhibit 99.1, Dec. 10, 2026",
-          "headers": [
-            "Executive",
-            "Current role",
-            "New role",
-            "Effective"
-          ],
+          "headers": ["Executive", "Current role", "New role", "Effective"],
           "rows": [
             [
               "Kyle Levine",
@@ -3141,18 +2073,8 @@
               "Retiring",
               "Feb. 1, 2027"
             ],
-            [
-              "Cameron Cloar-Zavaleta",
-              "VP legal, Alaska Airlines",
-              "SVP, chief legal officer and corporate secretary",
-              "Feb. 1, 2027"
-            ],
-            [
-              "Brooke Vatheuer",
-              "SVP safety and audit programs",
-              "SVP revenue management and commercial strategy",
-              "Jan. 1, 2027"
-            ]
+            ["Cameron Cloar-Zavaleta", "VP legal, Alaska Airlines", "SVP, chief legal officer and corporate secretary", "Feb. 1, 2027"],
+            ["Brooke Vatheuer", "SVP safety and audit programs", "SVP revenue management and commercial strategy", "Jan. 1, 2027"]
           ]
         }
       },
@@ -3166,10 +2088,7 @@
       }
     ],
     "sources": [
-      {
-        "label": "Alaska Air Group: Form 8-K (Item 5.02), filed Dec. 10, 2026",
-        "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/alk-20261210.htm"
-      },
+      { "label": "Alaska Air Group: Form 8-K (Item 5.02), filed Dec. 10, 2026", "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/alk-20261210.htm" },
       {
         "label": "Alaska Airlines: Alaska Airlines appoints tenured executives to senior leadership roles (Exhibit 99.1, Dec. 10, 2026)",
         "url": "https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/ex99112102026pressrelease.htm"
@@ -3210,37 +2129,13 @@
         "after": 1,
         "table": {
           "caption": "Announced Southwest Icon Lounge locations. Source: Southwest Airlines release, Dec. 9, 2026",
-          "headers": [
-            "Airport",
-            "Code",
-            "Expected opening"
-          ],
+          "headers": ["Airport", "Code", "Expected opening"],
           "rows": [
-            [
-              "Austin",
-              "AUS",
-              "Late 2027"
-            ],
-            [
-              "Nashville",
-              "BNA",
-              "Late 2027"
-            ],
-            [
-              "Baltimore",
-              "BWI",
-              "2028"
-            ],
-            [
-              "Honolulu",
-              "HNL",
-              "2028"
-            ],
-            [
-              "Denver",
-              "DEN",
-              "2029"
-            ]
+            ["Austin", "AUS", "Late 2027"],
+            ["Nashville", "BNA", "Late 2027"],
+            ["Baltimore", "BWI", "2028"],
+            ["Honolulu", "HNL", "2028"],
+            ["Denver", "DEN", "2029"]
           ]
         }
       },
@@ -3262,10 +2157,7 @@
         "label": "Southwest Airlines Investor Relations: press release (Dec. 9, 2026)",
         "url": "https://investors.southwest.com/news-events/press-releases/detail/1953/southwest-icon-lounge-is-denver-bound-planned-as-the-largest-airline-lounge-in-the-americas"
       },
-      {
-        "label": "AirlineGeeks: Southwest to Open Largest Airport Lounge in the Americas",
-        "url": "https://airlinegeeks.com/2026/12/09/southwest-to-open-largest-airport-lounge-in-the-americas/"
-      }
+      { "label": "AirlineGeeks: Southwest to Open Largest Airport Lounge in the Americas", "url": "https://airlinegeeks.com/2026/12/09/southwest-to-open-largest-airport-lounge-in-the-americas/" }
     ],
     "imageCredit": {
       "author": "Sunnya343",
@@ -3306,47 +2198,15 @@
         "after": 4,
         "table": {
           "caption": "Key deadlines in the ROTOR Act compromise, counted from enactment unless dated. Source: Senate Amendment No. 7070 to H.R. 7613, Congressional Record, Dec. 10, 2026.",
-          "headers": [
-            "Requirement",
-            "Who",
-            "Deadline"
-          ],
+          "headers": ["Requirement", "Who", "Deadline"],
           "rows": [
-            [
-              "Office of FAA-DOD Coordination set up",
-              "FAA",
-              "30 days"
-            ],
-            [
-              "Start NCR / DCA route safety review",
-              "FAA",
-              "90 days (finish 120 days later)"
-            ],
-            [
-              "Start DCA arrival-rate assessment",
-              "FAA",
-              "30 days (finish 180 days later)"
-            ],
-            [
-              "Proposed ADS-B In rule",
-              "FAA",
-              "1 year"
-            ],
-            [
-              "Final ADS-B In rule",
-              "FAA",
-              "28 months"
-            ],
-            [
-              "Updated FAA-DOD memorandum of agreement",
-              "FAA and DOD",
-              "Dec. 31, 2027"
-            ],
-            [
-              "ADS-B In installed and operating",
-              "Civil and most DOD aircraft",
-              "Dec. 31, 2031"
-            ]
+            ["Office of FAA-DOD Coordination set up", "FAA", "30 days"],
+            ["Start NCR / DCA route safety review", "FAA", "90 days (finish 120 days later)"],
+            ["Start DCA arrival-rate assessment", "FAA", "30 days (finish 180 days later)"],
+            ["Proposed ADS-B In rule", "FAA", "1 year"],
+            ["Final ADS-B In rule", "FAA", "28 months"],
+            ["Updated FAA-DOD memorandum of agreement", "FAA and DOD", "Dec. 31, 2027"],
+            ["ADS-B In installed and operating", "Civil and most DOD aircraft", "Dec. 31, 2031"]
           ]
         }
       },
@@ -3374,10 +2234,7 @@
         "label": "Congressional Record: Text of Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026), pages S6328-S6346",
         "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm"
       },
-      {
-        "label": "Congressional Record: Senate passage of H.R. 7613 (Dec. 10, 2026), page S6140",
-        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6140-2.htm"
-      },
+      { "label": "Congressional Record: Senate passage of H.R. 7613 (Dec. 10, 2026), page S6140", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6140-2.htm" },
       {
         "label": "House Armed Services Committee: Key Congressional Leaders Announce Deal on ROTOR Act (Dec. 7, 2026)",
         "url": "https://armedservices.house.gov/news/documentsingle.aspx?DocumentID=6768"
@@ -3386,20 +2243,79 @@
         "label": "House Transportation and Infrastructure Committee Democrats: Key House and Senate Committee Leaders Agree on Aviation Safety Legislation Framework (Nov. 17, 2026)",
         "url": "https://democrats-transportation.house.gov/news/press-releases/key-house-and-senate-committee-leaders-agree-on-aviation-safety-legislation-framework"
       },
-      {
-        "label": "Congressional Record Daily Digest (Dec. 11, 2026)",
-        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-dailydigest.pdf"
-      },
-      {
-        "label": "AvWeb: Congress Reaches Deal On ROTOR Act, Expanding ADS-B In Requirements",
-        "url": "https://avweb.com/aviation-news/congress-reaches-deal-rotor-act-ads-b-in/"
-      }
+      { "label": "Congressional Record Daily Digest (Dec. 11, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-dailydigest.pdf" },
+      { "label": "AvWeb: Congress Reaches Deal On ROTOR Act, Expanding ADS-B In Requirements", "url": "https://avweb.com/aviation-news/congress-reaches-deal-rotor-act-ads-b-in/" }
     ],
     "imageCredit": {
       "author": "dbking",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_Washington_National_Airport_-_entrance_and_control_tower.jpg"
+    }
+  },
+  {
+    "slug": "indigo-cancels-about-282-flights-in-india-after-microsoft-azure-outage",
+    "title": "Microsoft Azure Outage Forces IndiGo to Cancel About 282 Flights, Minister Says",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-14T08:30:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/indigo-cancels-about-282-flights-in-india-after-microsoft-azure-outage.jpg",
+    "imageAlt": "IndiGo Airbus A320neo VT-IJB starting its takeoff roll at Chhatrapati Shivaji Maharaj International Airport, Mumbai",
+    "excerpt": "A failure in Microsoft's Azure Storage service overnight knocked out IndiGo's check-in systems in India for about six hours on Monday, December 14. India's civil aviation minister said the airline cancelled about 282 flights, affecting about 51,000 passengers.",
+    "keyTakeaways": [
+      "Microsoft's Azure status history says a subset of Azure Storage infrastructure in multiple regions failed between about 17:20 UTC on December 13 and 04:30 UTC on December 14, 2026 (10:50 pm to 10:00 am India time, FlightQuant's conversion).",
+      "Civil Aviation Minister Kinjarapu Ram Mohan Naidu said IndiGo's check-in systems were down for about six hours and the airline cancelled about 282 flights, affecting about 51,000 passengers, according to Open Magazine, citing ANI.",
+      "The minister said about 35,000 of those passengers had been moved to later flights, about 5,000 chose refunds and about 10,000 were still being contacted.",
+      "Microsoft traced the failures to its Host Agent software, found signs of memory corruption, and said it saw no evidence of a cybersecurity event. FlightQuant found no FAA notice or US airline statement tying any US disruption to the outage."
+    ],
+    "body": [
+      "IndiGo, India's largest airline, cancelled hundreds of flights on Monday, December 14, 2026 after an overnight Microsoft Azure outage took down the systems it uses to check in passengers. Union Civil Aviation Minister Kinjarapu Ram Mohan Naidu said the airline cancelled about 282 flights and that about 51,000 passengers were affected, according to an ANI-sourced report in Open Magazine. He said the disruption started around midnight and that the Microsoft server was restored at 6:10 am, roughly six hours later.",
+      "Microsoft's Azure status history lists the incident as \"Azure Storage experiencing issues across multiple regions\" (tracking ID YG6T-SK8). It says customer impact ran from about 17:20 UTC on December 13 to 04:30 UTC on December 14, when monitoring confirmed recovery. Only a subset of storage clusters in the affected regions failed, but services that depend on that storage, including virtual machines and databases, were also disrupted. Microsoft does not name the affected regions or customers.",
+      "According to Microsoft, the failures came from the Host Agent (RDAgent), the software that manages the servers behind Azure Storage. The agent was crashing or failing to start, which left servers unable to handle storage requests. Engineers paused deployments at 19:20 UTC, which stopped new failures from spreading, then rolled out a recovery procedure that reset and restarted the agent without a full server reboot. About 97.8% of affected storage nodes were back by 00:28 UTC, or 5:58 am India time, which lines up with the minister's 6:10 am restoration time. Microsoft said it found signs of memory corruption in the agent, is still investigating the exact change behind it, and saw no evidence of a cybersecurity event in its early review. It plans a preliminary post-incident review within 72 hours of full mitigation.",
+      "The minister said IndiGo cancelled flights in advance because at first there was no clear timeline for a fix, and it did not want passengers going to airports only to wait. He described it as a server problem rather than a ground operations problem. Of the roughly 51,000 affected passengers, he said about 35,000 had been re-accommodated on later flights, about 5,000 had opted for refunds and about 10,000 were still being contacted. Airports, especially in the metro cities, were told to provide food and water, and Delhi airport set up six extra help stations, two at each of Terminals 1, 2 and 3.",
+      "Counts of the cancellations differ by source and time of day. CNBC reported more than 250 cancellations listed on IndiGo's website early Monday, and The Week counted at least 297 on the airline's cancellation page at around 11 am. The Week also reported that the Ministry of Civil Aviation put the cancellations at about 12% of IndiGo's scheduled flights for the day. Both outlets said the cancellations hit flights at major cities including Delhi, Mumbai, Bengaluru and Hyderabad.",
+      "An IndiGo spokesperson said the airline switched to an alternative system to keep serving customers at airports, but cancelled some flights to limit the effect on its schedule, according to Open Magazine. IndiGo said its systems had been restored and operations were stabilising, offered affected customers free rescheduling or a full refund, and said it was working with its service provider on the cause. The Week reported that India's aviation regulator, the DGCA, had asked airlines on December 10 to strengthen their preparedness for IT outages.",
+      "FlightQuant found no FAA notice and no US airline statement linking any US flight disruption to the Azure outage, and neither CNBC nor The Week reported a US carrier or airport affected. The minister said the government would look at how such incidents can be handled in future."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Azure Storage incident YG6T-SK8 timeline. UTC times from Microsoft's Azure status history; India Standard Time (UTC+5:30) is FlightQuant's conversion.",
+          "headers": ["Event", "UTC", "India time"],
+          "rows": [
+            ["Customer impact begins", "17:20 Dec 13", "10:50 pm Dec 13"],
+            ["Host Agent identified as likely failure point", "19:15 Dec 13", "12:45 am Dec 14"],
+            ["Deployments paused, failures stabilize", "19:20 Dec 13", "12:50 am Dec 14"],
+            ["Recovery procedure validated", "20:11 Dec 13", "1:41 am Dec 14"],
+            ["Recovery expanded across infrastructure", "23:46 Dec 13", "5:16 am Dec 14"],
+            ["About 97.8% of affected storage nodes restored", "00:28 Dec 14", "5:58 am Dec 14"],
+            ["Recovery confirmed on remaining infrastructure", "04:30 Dec 14", "10:00 am Dec 14"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Microsoft Azure status history: Azure Storage experiencing issues across multiple regions (Tracking ID YG6T-SK8)", "url": "https://azure.status.microsoft/en-us/status/history/" },
+      {
+        "label": "Open Magazine (ANI): Microsoft Azure outage disrupts IndiGo check-in systems for 6 hours; 282 flights cancelled, says Civil Aviation Minister",
+        "url": "https://openthemagazine.com/india/microsoft-azure-outage-disrupts-indigo-check-in-systems-for-6-hours-282-flights-cancelled-civil-aviation-minister"
+      },
+      {
+        "label": "CNBC: India's largest airline cancels hundreds of flights amid global Microsoft outage",
+        "url": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html"
+      },
+      {
+        "label": "The Week: IndiGo flight cancellations after Microsoft Azure global outage",
+        "url": "https://www.theweek.in/news/india/2026/12/14/indigo-flight-cancellations-planes-affected-by-microsoft-azure-global-outage.html"
+      }
+    ],
+    "imageCredit": {
+      "author": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but pl",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndiGo_VT-IJB_A320neo_Mumbai_Apr22_R16_05934.jpg"
     }
   }
 ]

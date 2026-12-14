@@ -2,3 +2,5 @@
 2026-12-14 | DOT Dec 11 enforcement notice on Nov 13 ground-stop tarmac-delay reporting | write only if it appears on regulations.gov or Federal Register (transportation.gov is 403)
 2026-12-14 | Ryanair/APEXX ~500k passenger data breach | write only if Ryanair, APEXX or Irish DPC posts a statement
 2026-12-14 | ROTOR Act (H.R. 7613): if House passes Senate version or it lands in year-end package, add update to 2031-ads-b-in-mandate story
+2026-12-14 | Delta/Fetcherr/Sabre surveillance-pricing class action (Forman v. Delta, 1:26-cv-07320, N.D. Ga., filed Dec 1) | write if complaint reachable via a sanctioned source (CourtListener 403/401) or Delta posts a statement; context: FTC personalized pricing inquiry (Oct 2026), Delta Pallone letter (Sept 2026)
+2026-12-18 | CDC international-arrival attestation requirement runs through Dec 18 unless extended (Ebola; DRC/Uganda/South Sudan entry suspension renewed Dec 10, FR 2026-25288) | write if CDC extends or lets it lapse (Federal Register / cdc.gov)

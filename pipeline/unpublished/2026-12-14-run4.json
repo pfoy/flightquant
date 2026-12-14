@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "faa-delays-san-diego-flights-up-to-86-minutes-on-busy-sunday-push",
+    "title": "FAA Delays San Diego Flights up to 86 Minutes on Busy Sunday Push",
+    "category": "Airport Operations",
+    "publishedAt": "2026-12-13T19:58:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airspace Desk",
+    "image": "/images/san-diego-sunday-queue.jpg",
+    "imageAlt": "Commercial passenger jets lined up on a coastal California airport taxiway waiting for late afternoon departure",
+    "excerpt": "Live FAA NAS telemetry at 19:56 UTC logs 5 active delay programs across US airspace, led by an 86-minute max Ground Delay Program at San Diego (SAN) and increasing departure queues at Las Vegas (LAS).",
+    "keyTakeaways": [
+      "San Diego International (SAN) is operating under an active FAA Ground Delay Program averaging 39 minutes with peak delays reaching 1 hour 26 minutes due to airport volume.",
+      "Teterboro (TEB) is under a volume Ground Stop through 3:45 pm EST alongside 46 to 60 minute increasing departure delays, while Las Vegas (LAS) sees 31 to 45 minute increasing queues and Houston (IAH) faces 15 to 29 minute thunderstorm delays.",
+      "NOAA METARs show 3 of 15 tracked US hubs below VFR: Seattle-Tacoma (SEA) dropped to IFR (900-foot overcast and light rain), while Miami (MIA, 17kt gusting 23kt) and Dallas/Fort Worth (DFW) are operating in MVFR."
+    ],
+    "body": [
+      "Sunday afternoon return traffic has triggered five active air traffic control delay programs across the US National Airspace System on December 13, 2026, led by an FAA Ground Delay Program at San Diego International Airport (SAN) holding inbound flights for an average of 39 minutes and up to 1 hour and 26 minutes.",
+      "Live FAA NAS telemetry updated at 19:56 UTC shows volume compression stacking up across both coasts. Alongside San Diego's single-runway arrival metering, Teterboro Airport (TEB) in the New York metro area is under a volume Ground Stop until 3:45 pm EST paired with 46 to 60 minute increasing departure delays. Further west, Las Vegas Harry Reid (LAS) is logging 31 to 45 minute increasing departure delays driven by Sunday leisure return volume, while Houston George Bush Intercontinental (IAH) is working through 15 to 29 minute decreasing thunderstorm departure delays.",
+      "Weather conditions have deteriorated across three of the 15 major US commercial hubs monitored via NOAA Aviation Weather Center METAR feeds. Seattle-Tacoma (SEA) fell to Instrument Flight Rules (IFR) with 900-foot overcast ceilings, light rain, mist, and 6 miles visibility at 45 F. Miami International (MIA) is the windiest tracked hub at 17 knots gusting 23 knots (with peak gusts to 28 knots) under light rain and Marginal VFR (MVFR) ceilings, while Dallas/Fort Worth (DFW) also sits in MVFR beneath a 1,900-foot overcast layer.",
+      "Separately, seven FAA restriction notices remain active for non-scheduled transient general aviation traffic requiring Prior Permission Required (PPR) at Fort Lauderdale (FLL), Newark (EWR), Los Angeles (LAX), Las Vegas (LAS), and San Diego (SAN), plus VTOL restrictions at Honolulu (HNL).",
+      "Check live runway ceilings, gust speeds, and active FAA NAS advisories on FlightQuant's Live Airport Board before heading to the terminal."
+    ],
+    "sources": [
+      {
+        "label": "FAA National Airspace System Status API",
+        "url": "https://nasstatus.faa.gov/api/airport-status-information"
+      },
+      {
+        "label": "NOAA Aviation Weather Center METAR Feed",
+        "url": "https://aviationweather.gov/"
+      }
+    ],
+    "unpublishReason": "287-word FAA status snapshot; invalid desk; uncredited cover"
+  },
+  {
+    "slug": "strikes-at-rome-and-paris-airports-threaten-dec-14-20-holiday-flights",
+    "title": "Strikes at Rome and Paris Airports Threaten Dec 14-20 Holiday Flights",
+    "category": "Passenger Rights",
+    "publishedAt": "2026-12-13T19:55:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Consumer Desk",
+    "image": "/images/europe-airport-strikes.jpg",
+    "imageAlt": "Crowded international air travelers waiting with luggage near check-in counters inside a modern European airport terminal",
+    "excerpt": "Ground-handling walkouts hit Rome Fiumicino (FCO) and Ciampino (CIA) on December 14, followed by a four-day Paris CDG and Orly airport strike and rolling London Underground walkouts from December 17 to 20.",
+    "keyTakeaways": [
+      "Ground-handling and security workers at Rome Fiumicino (FCO) and Ciampino (CIA) are scheduled to strike on Monday, December 14, 2026.",
+      "French airport operator staff represented by CGT and FO unions at Paris Charles de Gaulle (CDG) and Orly (ORY) have called a four-day walkout from December 17 to December 20 as school holiday departures peak.",
+      "Rolling London Underground driver strikes on December 17-18 and December 19-20 add rail transfer bottlenecks for travelers connecting to London airports, while EU261 duty-of-care meal and hotel rules still protect stranded flyers."
+    ],
+    "body": [
+      "Transatlantic and intra-European holiday travelers face a week of coordinated airport and transit labor disruptions beginning Monday, December 14, 2026, when ground-handling and security personnel stage a walkout at Rome Fiumicino (FCO) and Rome Ciampino (CIA).",
+      "The sharpest aviation bottleneck arrives three days later in France. Airport operator staff represented by the CGT and FO unions at Paris Charles de Gaulle (CDG) and Paris Orly (ORY) have scheduled a four-day strike running from Thursday, December 17 through Sunday, December 20, directly colliding with the start of the French winter school holiday exodus and peak US-to-Europe Christmas outbound waves.",
+      "Travelers routing through the United Kingdom face separate ground-transport friction during the exact same window. London Underground drivers have scheduled rolling strikes across December 17-18 and December 19-20, tightening Piccadilly Line and central-London rail connections for passengers heading to Heathrow (LHR) and Gatwick (LGW).",
+      "Understanding European passenger-rights boundaries is critical during airport labor actions. Under Regulation EC 261/2004 (and UK261), strikes by third-party airport security or ground-handling contractors are frequently classified as extraordinary circumstances that exempt airlines from fixed EUR 250 to EUR 600 cash compensation payouts. However, airlines remain legally obligated to provide duty-of-care assistance, including meals, refreshments, rebooking on the earliest available flight, and overnight hotel accommodations whenever cancellations or extended delays strand passengers.",
+      "Flyers booked on Rome, Paris, or London itineraries between December 14 and December 20 should check carrier travel waivers early, pack essential items in carry-on bags to avoid baggage-handling backlogs, and verify statutory claim eligibility in FlightQuant's EU261 & US DOT Compensation Calculator."
+    ],
+    "sources": [
+      {
+        "label": "European Union Air Passenger Rights (EC 261/2004)",
+        "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm"
+      },
+      {
+        "label": "Aeroporti di Roma (FCO/CIA) Passenger Information",
+        "url": "https://www.adr.it/web/aeroporti-di-roma-en"
+      },
+      {
+        "label": "Paris Aeroport (CDG/ORY) Live Operations",
+        "url": "https://www.parisaeroport.fr/en"
+      }
+    ],
+    "unpublishReason": "homepage sources only; mixes London Underground; invalid desk; uncredited cover"
+  },
+  {
+    "slug": "cruise-investors-eye-carnivals-dec-18-earnings-for-2027-booking-clues",
+    "title": "Cruise Investors Eye Carnival's Dec 18 Earnings for 2027 Booking Clues",
+    "category": "Travel Economics",
+    "publishedAt": "2026-12-13T19:52:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Finance Desk",
+    "image": "/images/carnival-earnings-fleet.jpg",
+    "imageAlt": "Two modern ocean cruise ships sailing through sunlit turquoise Caribbean waters with crisp white wakes",
+    "excerpt": "Carnival Corporation reports Q4 results on December 18, giving Wall Street its first major read on peak holiday pricing and 2027 wave-season cruise demand.",
+    "keyTakeaways": [
+      "Carnival Corporation (CCL) reports Q4 fiscal 2026 earnings on Friday, December 18, setting the first major benchmark for winter holiday occupancy and early 2027 wave-season pricing.",
+      "Audited SEC Form 10-K filings show Carnival generated $26.62 billion in FY2025 revenue, $2.76 billion in net income (10.4% net margin), and $6.22 billion in operating cash flow.",
+      "Rival Royal Caribbean Group (RCL) continues to pace the 12-company travel cohort at a 23.8% net margin ($4.27B on $17.93B revenue) as Legend of the Seas and Star of the Seas anchor Caribbean holiday capacity."
+    ],
+    "body": [
+      "Wall Street's travel analysts turn their focus to Miami on Friday, December 18, 2026, when Carnival Corporation (CCL) releases fourth-quarter earnings that will serve as the industry's earliest barometer for holiday pricing power and 2027 wave-season bookings.",
+      "Major cruise operators are running near full capacity across Christmas and New Year departures, supported by sustained multi-generational leisure demand in the Caribbean and warm-weather ports. Investors are watching Carnival's booked position, net yield guidance, and onboard spending trends closely to gauge whether ticket-price momentum can hold into 2027 alongside Carnival's ongoing transition to its spend-based Carnival Rewards loyalty program.",
+      "Audited SEC Form 10-K filings tracked on FlightQuant's Travel Scoreboard highlight how dramatically cruise balance sheets have strengthened since the post-pandemic recovery. Carnival generated $26.62 billion in FY2025 revenue, $2.76 billion in net income (a 10.4% net margin), and $6.22 billion in operating cash flow, giving management room to keep retiring high-cost debt.",
+      "Even so, Carnival still trails rival Royal Caribbean Group (RCL) on capital efficiency. Royal Caribbean leads all 12 public airlines, cruise lines, hoteliers, and booking platforms tracked by FlightQuant with a 23.8% net margin ($4.27 billion in net income on $17.93 billion in revenue), buoyed by premium-priced Caribbean hardware including Star of the Seas and Legend of the Seas.",
+      "With crude oil and bunker fuel prices easing in mid-December, Carnival's December 18 commentary on 2027 occupancy, private-destination pricing, and repeat-guest retention will set the tone for travel equities heading into January.",
+      "Compare audited revenue, operating cash flow, and net margins across Carnival (CCL), Royal Caribbean (RCL), and US airlines on FlightQuant's SEC Travel Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097"
+      },
+      {
+        "label": "SEC EDGAR Form 10-K Filings: Royal Caribbean Group (CIK 0000884887)",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000884887"
+      },
+      {
+        "label": "Carnival Corporation Investor Relations",
+        "url": "https://www.carnivalcorp.com/"
+      }
+    ],
+    "unpublishReason": "earnings preview with no news; EDGAR browse pages as sources; invalid desk"
+  },
+  {
+    "slug": "only-two-airbus-a350-1000s-will-reach-delta-in-2027-after-latest-slip",
+    "title": "Only Two Airbus A350-1000s Will Reach Delta in 2027 After Latest Slip",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-13T19:50:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Fleet Desk",
+    "image": "/images/delta-a350-1000-hangar.jpg",
+    "imageAlt": "Large twin-engine widebody passenger jet inside a bright aerospace final assembly hangar with technicians and scaffolding around the engines",
+    "excerpt": "Supply-chain and Rolls-Royce bottlenecks push Delta's flagship Airbus A350-1000 handover to August 2027, cutting next year's intake from eight jets to two and shifting 18 deliveries into 2028.",
+    "keyTakeaways": [
+      "Delta Air Lines now expects to take delivery of only two Airbus A350-1000 widebodies in 2027, down sharply from the eight jets previously scheduled.",
+      "The first A350-1000 handover has slipped to August 2027, pushing commercial passenger debut into late 2027 and clustering the remaining 18 jets from Delta's 20-aircraft initial order into 2028.",
+      "The delay slows rollout of Delta's next-generation Thompson Aero VantageNOVA Delta One suites and reinforces Delta's slower ~1.8% flight-growth pace compared with rival United's ~6% expansion."
+    ],
+    "body": [
+      "Widebody supply-chain bottlenecks have dealt another schedule setback to Delta Air Lines' international fleet plan, trimming the carrier's expected 2027 intake of flagship Airbus A350-1000 aircraft from eight jets down to just two.",
+      "Under the revised delivery schedule reported this week, Delta's first A350-1000 handover is now slated for August 2027, pushing initial commercial revenue service into the final stretch of next year. The remaining 18 aircraft from Delta's original 20-jet firm order are now projected to compress into a rapid 2028 delivery wave, contingent on Airbus airframe output and Rolls-Royce Trent XWB-97 engine availability.",
+      "The A350-1000 is central to Delta's next phase of ultra-long-haul growth across Asia-Pacific and deep South America, as well as the launch platform for its upgraded Thompson Aero VantageNOVA Delta One business-class suites. With only two airframes arriving in 2027, Delta will continue relying heavily on its existing A350-900 fleet, including for its newly announced daily Seattle-to-Singapore (SEA-SIN) route launching in Q4 2027.",
+      "The hardware constraint also dovetails with Delta's deliberate capacity discipline heading into 2027. Recent network analyses highlight that Delta has trimmed nearly 20 underperforming routes while growing daily flight movements at roughly 1.8%, compared with nearly 6% daily movement growth at rival United Airlines. Rather than chasing raw seat volume, Delta has leaned on pricing power and premium-cabin mix to defend its industry-leading profitability.",
+      "Audited SEC Form 10-K filings tracked on FlightQuant's Airlines Scoreboard show why Wall Street has rewarded that restraint: Delta generated $63.36 billion in FY2025 revenue and $5.00 billion in net income (a 7.9% net margin), outpacing United's 5.7% net margin ($3.35 billion net income on $59.07 billion revenue). Still, any further slippage in the 2028 A350-1000 delivery wave would cap Delta's ability to capture high-yield Pacific expansion.",
+      "Compare widebody margin performance and cash flows across Delta (DAL), United (UAL), and American (AAL) on FlightQuant's SEC Airlines Scoreboard."
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR Form 10-K Filings: Delta Air Lines (CIK 0000027904)",
+        "url": "https://www.sec.gov/edgar/browse/?CIK=0000027904"
+      },
+      {
+        "label": "Airbus A350-1000 Program Overview",
+        "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a350-family/a350-1000"
+      },
+      {
+        "label": "Delta Air Lines News Hub",
+        "url": "https://news.delta.com/"
+      }
+    ],
+    "unpublishReason": "states unconfirmed insider (JonNYC) delivery timeline as fact, cited to EDGAR browse page; uncredited cover"
+  }
+]
