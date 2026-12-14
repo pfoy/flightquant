@@ -14,16 +14,24 @@ Calendar: Boeing orders and deliveries post on the 2nd Tuesday of the month (inv
 orders and deliveries around the 5th-8th of the month (airbus.com press); airline 10-Q/10-K season mid-Jan,
 mid-Apr, mid-Jul, mid-Oct; DOT Air Travel Consumer Report monthly.
 
-**Coverage, not a quota.** Write every item that clears the bar in `WRITER_BRIEF.md`; 0 is fine on a quiet
-slot. Quality beats volume; Google's scaled-content rules are the main risk.
+**Judgment, not quotas.** Publish what people read: breaking air-travel news, viral hits, and strong
+planned pieces when news is thin. Don't pad and don't sit idle. Use the best sources you can get (an official
+document is great when there is one; credible named reporting is fine, especially for viral hits) and never
+invent a figure. Quality beats volume; Google's scaled-content rules are the main risk.
 
 1. **Tree.** `cd /Users/peterfoy/code/flightquant && git status --short`. Stage only your own files.
 2. **Data.** `python3 scripts/fetch_data.py faa tsa metar`. Read `src/data/faa_status.json`: only
    `kind: delay|closure` count as disruption.
 3. **Gather.** Federal Register (DOT/FAA, last 2 days, skip routine airspace/SIAP), DOT/FAA/NTSB/TSA
    newsrooms, SEC EDGAR 8-Ks for DAL UAL AAL LUV JBLU ALK ULCC SKYW ALGT BA, airline/Airbus/Boeing
-   newsrooms, plus outlets (Reuters, AP, Simple Flying, TPG, View from the Wing) as demand signal only.
-   A research subagent may do the sweep (read-only).
+   newsrooms.
+   **Hits desk (required, every slot):** `W=data/desk-runs/$(date +%m%d-%H%M); python3 pipeline/hitscan.py $W --hours <since last slot, 3-10>`.
+   It scans travel Discover sites, Google News air-travel packs and Google Trends, clusters by story (xN = sources)
+   and marks new/maybe/COVERED against news.json. Pick every `new` row people would read: a big name (TSA, FAA,
+   the big airlines, Boeing) or an everyday flyer stake (fees, refunds, delays, outages, miles, lounges, safety),
+   ONE striking number, surprise or conflict. Skip deals, card-bonus posts, trip reports and stock-move chatter.
+   Write from the best source available: official document first; credible named reporting is fine, attributed.
+   Log the picks as `hits: ...` in the log line. A research subagent may do the sweep (read-only).
 4. **What others shipped.** `git log --since="6 hours ago" --oneline` and the newest slugs in news.json.
    Check outlets for the same item: a covered item needs a new angle from the primary source or an UPDATE
    (`updates` entry) to our own story, never a duplicate.

@@ -49,8 +49,11 @@ Banned: a number forced to the front ("2 Alaska Air Executives..."), and the "St
 - Every fact, number, date and quote comes from a page you actually fetched. Prefer the primary source (FAA,
   DOT, TSA, NTSB, SEC filing, airline or airport press release, Federal Register, EUR-Lex) plus one independent
   outlet. Your training data predates these events: never fill gaps from memory.
+- No official document, or it's blocked? Credible named reporting is fine (Reuters, AP, Bloomberg, CNBC, WSJ,
+  Skift, The Air Current, Aviation Week, local news, airline-trade press), attributed by name in the text.
+  Unconfirmed insider or social-media claims are reported as claims, never as fact.
 - If a site blocks you (403/401), do not work around it and do not use search-snippet text as fact: use another
-  official source or drop the claim. Never use the owner's browser. Never cite news.google.com redirects.
+  source (official or credible reporting) or drop the claim. Never use the owner's browser. Never cite news.google.com redirects.
 - Site data first: TSA counts from `src/data/tsa_daily.json` / `tsa_volumes.json` (prior year = same weekday
   364 days earlier), hub weather from `metars.json`, FAA status from `faa_status.json`, 10-K figures from
   `companies.json`. Passenger-rights amounts must match `src/data/facts.ts` (EU261 EUR 250/400/600,
