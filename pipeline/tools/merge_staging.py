@@ -32,5 +32,7 @@ if cover:
 if any('fetch' in (v.get('figure') or {}) for v in s.get('visuals', [])):
     r = subprocess.run(['python3', 'pipeline/news_figures.py', slug], capture_output=True, text=True)
     print(r.stdout.strip()[-400:], r.stderr.strip()[-300:])
+if not cover and s.get('imagePrompt'):
+    print(f"NEEDS GEMINI COVER {slug}: {s['imagePrompt']}")
 os.rename(p, p + '.merged')
 print('merged', slug)

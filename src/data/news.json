@@ -3021,7 +3021,7 @@
     "readTime": "4 min read",
     "author": "FlightQuant Airports & Operations Desk",
     "image": "/images/news/faa-halts-dfw-arrivals-twice-on-dec-13-over-d10-controller-staffing.jpg",
-    "imageAlt": "An American Airlines MD-80 climbs out over the air traffic control tower at Dallas/Fort Worth International Airport in 2012",
+    "imageAlt": "AI-generated illustration: unbranded passenger jets queued on a taxiway at dusk below an airport control tower",
     "excerpt": "The FAA stopped flights bound for Dallas/Fort Worth International twice on the evening of Sunday, Dec. 13, citing staffing at D10, the Dallas-Fort Worth TRACON. The two stops ran a combined 2 hours 11 minutes, and FlightAware counted 502 delays at DFW that day, according to AirlineGeeks.",
     "keyTakeaways": [
       "The first ground stop for DFW-bound flights started at 5:03 p.m. Central on Sunday, Dec. 13, covered departures from 5 en route centers and listed the impacting condition as \"D10 STAFFING.\"",
@@ -3062,12 +3062,7 @@
       { "label": "AVweb: Controller Staffing Prompts Two DFW Ground Stops (Dec. 14, 2026)", "url": "https://avweb.com/aviation-news/staffing-prompts-two-dfw-ground-stops/" },
       { "label": "The Contrail: DFW Ground Stop: Air Traffic Controller Shortage Tonight (Dec. 13, 2026)", "url": "https://www.thecontrail.org/dfw-ground-stop-air-traffic-controller-staffing/" }
     ],
-    "imageCredit": {
-      "author": "Larry D. Moore",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dfw_tower_and_plane_2012.jpg"
-    }
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
   },
   {
     "slug": "porter-pilots-serve-72-hour-strike-notice-walkout-possible-from-dec-17",

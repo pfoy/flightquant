@@ -8,6 +8,8 @@ export interface ImageCredit {
   license: string;
   licenseUrl?: string;
   sourceUrl: string;
+  /** AI-generated cover (Gemini); rendered as an illustration credit, not a photo credit */
+  ai?: boolean;
 }
 
 /** One in-article visual, rendered after body paragraph `after` (0-indexed). See pipeline/WRITER_BRIEF.md. */

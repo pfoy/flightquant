@@ -70,8 +70,16 @@ Banned: a number forced to the front ("2 Alaska Air Executives..."), and the "St
   news.json). Set it with:
   `python3 pipeline/news_figures.py --cover "File:<Commons file>.jpg" <slug> --alt "..."`
   (checks the license: CC0, public domain, CC BY, CC BY-SA). US government photos (FAA, NTSB, TSA, DOT, NASA,
-  DoD) are public domain. If no fitting photo exists, use the closest honest one and say so in imageAlt
+  DoD) are public domain. A sister ship or sister type is fine if imageAlt says so
   (e.g. "Air India A350-900, sister type of the A350-1000").
+- No fitting real photo (wrong airline, wrong type, generic subject such as a TSA line, a delay board, a
+  strike, a lawsuit, a storm-hit ramp)? Don't force a bad match: give an `imagePrompt` instead and the
+  editor makes a Gemini cover (credited "AI-generated illustration (Google Gemini)"). The prompt describes a
+  literal news-photo scene of the real subject, natural colour, one clear focal subject, 16:9. No text, no
+  logos, no airline liveries or tail art (Gemini fakes them), no recognisable real people, no specific real
+  aircraft registration, no symbolic props (papers, gavels on desks, hourglasses). Never use AI for a real
+  event photo the reader could mistake for the actual incident (a crash, a collision): there use a real
+  photo of the aircraft type or the airport.
 - Finish with `python3 pipeline/news_qa.py <slug>`; fix every FAIL. Read the NOTE lines.
 
 ## Visuals where they fit (adapted from MLQ.ai's newsroom rules)

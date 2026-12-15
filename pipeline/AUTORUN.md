@@ -42,6 +42,18 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    publishedAt is the time we publish (merge tool stamps it; QA fails a new story dated over 3h ago). Never backdate to when the news broke. Also replace 1-2 uncredited
    (AI-looking) covers per slot with credited Commons photos of the right airline and type
    (`python3 pipeline/news_qa.py --notes | grep -i credit`).
+   **Gemini covers (fallback, owner 2026-12-15):** for any story the merge tool flags `NEEDS GEMINI COVER`, or
+   whose best Commons match is a poor fit. Same flow as PointsQuant/RatesQuant/GamedayQuant:
+   - Chrome only for this. `tabs_context_mcp` first, then `tabs_create_mcp` for your OWN tab; never use, navigate
+     or close any other tab; re-check the URL before closing yours at the end.
+   - Account: https://gemini.google.com/u/0/app (peter.foy5) first; /u/1 (peter@mlq.ai) only if /u/0 shows a limit.
+     Never a dealroom.co account. Never sign in or type credentials. Check the prompt box is empty before typing.
+   - New chat per image. Prompt: `Create an image, 16:9 landscape: <imagePrompt>`. One at a time, human pace.
+   - Download with Gemini's own "Download full size" button. ~/Downloads is shared with other newsrooms:
+     `touch` a marker first, look only at files newer than it, Read each and claim only the one matching your prompt.
+   - Look at it: no fake lettering, logos, liveries, mangled aircraft (wrong engine count, extra wings). Redo if off.
+   - Install: `python3 pipeline/tools/gemini_cover.py <slug> <file> --alt "<what it shows>"`.
+   - Chrome not connected or Gemini at its limit: publish with the closest honest Commons photo, log `covers todo: <slugs>`.
 7. **Build + deploy.** `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`,
    then `curl -s -o /dev/null -w "%{http_code}" https://flightquant.com/news/<slug>/` = 200 for each.
 8. **Commit.** `GIT_AUTHOR_NAME="Peter Foy" GIT_AUTHOR_EMAIL="peterfoy@Peters-MacBook-Pro.local"
