@@ -9,3 +9,6 @@
 2026-12-15 | held: data-staging/held/judge-backs-american-...json (AA award small-claims ruling, single interested blogger) | publish only if case name/judge/docket surfaces
 2026-12-15 | Boeing Nov orders/deliveries post 2nd Tuesday (Dec 8 already passed? check investors.boeing.com); Airbus Dec numbers ~Jan 8
 2026-12-15 | DOT ATCR (Dec release, October flights): WFAA-only (403), bts.gov 403, transtats PREZIP resets | write when a readable outlet (AP/Reuters/USA Today/DMN/BTN) or BTS data (PREZIP 2026_10) is reachable; then also refresh /on-time/ with Sep+Oct 2026
+2026-12-16 | Aer Lingus 12-hour strike Wed Dec 23 5am-5pm (Forsa) | update aer-lingus-cabin-crew... story on cancellations list, talks, WRC/Labour Court, or call-off
+2026-12-16 | AI171 final report expected 2nd week Jan 2027, filed under seal to Supreme Court | update indias-supreme-court... story if released or court rules on publication
+2026-12-16 | Delta DL2063 FLL-ATL 757 depressurization diversion to JAX (Dec 15) | write only if Delta/FAA statement or credible named outlet

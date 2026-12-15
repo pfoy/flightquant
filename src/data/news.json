@@ -3870,5 +3870,241 @@
       }
     ],
     "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+  },
+  {
+    "slug": "airbus-breaks-ground-on-203-million-kinston-a350-plant-expansion-with-300-jobs",
+    "title": "Airbus Breaks Ground on $203 Million Kinston A350 Plant Expansion With 300 Jobs",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-15T23:12:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/airbus-breaks-ground-on-203-million-kinston-a350-plant-expansion-with-300-jobs.jpg",
+    "imageAlt": "An Airbus A350-900 for Finnair on the final assembly line in Toulouse, France",
+    "excerpt": "Airbus broke ground on Dec. 15 on a 365,000-square-foot expansion of its A350 composites plant in Kinston, North Carolina, which the company says will add 300 jobs and support its goal of building 12 A350s a month by 2028. North Carolina Governor Josh Stein's office put the investment at more than $203.1 million.",
+    "keyTakeaways": [
+      "Airbus and North Carolina Governor Josh Stein broke ground on Dec. 15, 2026 on a 365,000-square-foot expansion of the Airbus plant at the North Carolina Global TransPark in Kinston.",
+      "The governor's office says Airbus will invest more than $203.1 million and add 300 full-time jobs with an average salary of $69,229, against a Lenoir County average wage of $51,026.",
+      "The Kinston plant, which Airbus took over from Spirit AeroSystems in December 2025, builds A350 fuselage and wing spar parts. It does not assemble aircraft; Airbus's US final assembly lines for the A320 family and A220 are in Mobile, Alabama.",
+      "Airbus says the expansion will contribute to the A350 production trajectory of 12 aircraft per month by 2028. The state awarded a $900,000 performance-based grant from the One North Carolina Fund."
+    ],
+    "body": [
+      "Airbus broke ground on Tuesday, Dec. 15, 2026 on an expansion of its plant in Kinston, North Carolina, that makes parts for the A350 widebody. The company said the project adds a 365,000-square-foot site expansion to the current 500,000-square-foot facility at the North Carolina Global TransPark, which it described as \"more than a 50% increase in size.\" By FlightQuant's calculation, the new space equals 73% of the existing floor area, taking the site to about 865,000 square feet.",
+      "Airbus said the expansion will create 300 new full-time jobs and \"contribute to the A350 production trajectory at a rate of 12 aircraft per month by 2028.\" Governor Josh Stein's office said Airbus will invest more than $203.1 million. The new positions include assembly, manufacturing, operator, quality and technician roles, with an average annual salary of $69,229, above the Lenoir County average wage of $51,026, according to the governor's office. It estimated the jobs could add more than $20.7 million a year to the region's payroll.",
+      "The Kinston plant does not assemble finished aircraft. Airbus says it is a center of excellence for advanced composite manufacturing of A350 fuselage and wing spar aerostructures. Neuse News, a local outlet that covered the announcement at Lenoir Community College, reported that the site already employs about 1,000 people and that the parts are shipped to Europe for assembly. Airbus took over the plant from Spirit AeroSystems and began operating it in December 2025. The company's US final assembly lines, for the A320 family and the A220, are in Mobile, Alabama.",
+      "Robin Hayes, chairman and chief executive of Airbus in North America, said the investment supports \"the production ramp-up of the A350.\" Neuse News reported that Hayes said demand for the A350 is greater than what Airbus can build today. Neither Airbus nor the governor's office gave a timeline for hiring or for finishing construction.",
+      "The state awarded Airbus Aerosystems Kinston, Inc. a $900,000 performance-based grant from the One North Carolina Fund. The company receives no money upfront and must meet job creation and capital investment targets to be paid, and the award requires matching participation from local governments, the governor's office said. Airbus also plans a new locker room area, a new canteen and parking improvements for employees at the site."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Airbus Kinston expansion at a glance. Source: Airbus press release and Office of Governor Josh Stein, Dec. 15, 2026; total site size is FlightQuant's calculation.",
+          "headers": ["Item", "Figure"],
+          "rows": [
+            ["Investment", "More than $203.1 million"],
+            ["New full-time jobs", "300"],
+            ["Average salary, new jobs", "$69,229"],
+            ["Lenoir County average wage", "$51,026"],
+            ["Current site", "500,000 sq ft"],
+            ["Expansion", "365,000 sq ft"],
+            ["State grant (One North Carolina Fund)", "$900,000, performance-based"],
+            ["A350 rate target", "12 per month by 2028"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Airbus is proud to invest in Kinston and expand our manufacturing capabilities supporting the production ramp-up of the A350 - the long-range widebody aircraft leader.",
+          "attribution": "Robin Hayes",
+          "role": "Chairman and Chief Executive Officer, Airbus in North America"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Airbus: Airbus expands operations at its Kinston, North Carolina facility (Dec. 15, 2026)",
+        "url": "https://www.airbus.com/en/newsroom/press-releases/2026-12-airbus-expands-operations-at-its-kinston-north-carolina-facility"
+      },
+      {
+        "label": "Office of Governor Josh Stein: Governor Stein Announces $200 Million Expansion for Airbus' Composites Manufacturing Facility in Lenoir County (Dec. 15, 2026)",
+        "url": "https://governor.nc.gov/news/press-releases/2026/12/15/governor-stein-announces-200-million-expansion-airbus-composites-manufacturing-facility-lenoir"
+      },
+      {
+        "label": "Neuse News: Airbus to add 300 jobs in $203 million Kinston expansion (Dec. 15, 2026)",
+        "url": "https://www.neusenews.com/index/2026/12/15/airbus-to-add-300-jobs-in-203-million-kinston-expansion"
+      }
+    ],
+    "imageCredit": {
+      "author": "Bernd K",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_on_the_assembly_line_in_Toulouse.jpg"
+    }
+  },
+  {
+    "slug": "united-express-jet-with-19-aboard-returns-to-newark-after-anti-icing-fault",
+    "title": "United Express Jet With 19 Aboard Returns to Newark After Anti-Icing Fault",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-15T23:12:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/united-express-jet-with-19-aboard-returns-to-newark-after-anti-icing-fault.jpg",
+    "imageAlt": "A GoJet-operated United Express Bombardier CRJ-550, N562GJ, parked on an airport ramp; a fleet photo, not the aircraft involved in the Newark return, whose type was not reported",
+    "excerpt": "A GoJet-operated United Express flight bound for Reagan National returned safely to Newark on Tuesday, Dec. 15, after its pilots reported picking up ice and a malfunction in the anti-icing system and declared an emergency, Fox Weather reported. There were 19 people aboard.",
+    "keyTakeaways": [
+      "United Express Flight 4457, operated by GoJet Airlines from Newark to Ronald Reagan Washington National Airport, returned safely to Newark Liberty on Dec. 15, 2026, according to Fox Weather.",
+      "The crew reported picking up ice at 6,000 feet and an anti-icing system malfunction, and declared an emergency, according to air traffic control communications cited by Fox Weather.",
+      "19 people were aboard. Fox Weather said the outside air temperature where the jet hit icing was about 16 degrees Fahrenheit.",
+      "GoJet had not responded to Fox Weather's request for comment, and no FAA or United statement had been published."
+    ],
+    "body": [
+      "A United Express flight from Newark to Washington returned to Newark Liberty International Airport (EWR) on Tuesday, Dec. 15, 2026, after the pilots reported ice buildup and an anti-icing system malfunction and declared an emergency, Fox Weather reported. United Express Flight 4457, operated by GoJet Airlines, was headed to Ronald Reagan Washington National Airport (DCA) with 19 people aboard. It landed safely back at Newark, according to the report.",
+      "The crew reported picking up ice at 6,000 feet, according to air traffic control communications cited by Fox Weather. After reporting the initial anti-icing malfunction, one of the pilots told controllers, \"So as long as we can stay out of icing, we should be good.\" Fox Weather said the outside air temperature where the jet encountered icing was about 16 degrees Fahrenheit, while Newark had rain and mist on Tuesday morning with temperatures in the low to mid 60s at the airport.",
+      "Fox Weather did not identify the aircraft type or say when the flight departed. GoJet, which says on its website that it is a United Express carrier and flies the Bombardier CRJ-550, had not responded to Fox Weather's request for comment. Fox Weather said it had contacted the FAA and the NTSB. No statement from the FAA, the NTSB or United had been published as of Tuesday evening.",
+      "Ice on an aircraft's wings can reduce lift, increase drag and raise the speed at which the wing stalls, according to FAA guidance quoted by Fox Weather. The agency warns that a stalled plane \"can roll or pitch uncontrollably, and recovery may be impossible.\""
+    ],
+    "visuals": [],
+    "sources": [
+      {
+        "label": "Fox Weather: Flight makes emergency return to Newark after pilots report ice buildup and anti-icing system malfunction (Dec. 15, 2026)",
+        "url": "https://www.foxweather.com/weather-news/flight-makes-emergency-return-to-newark-after-pilots-report-ice-buildup-and-anti-icing-system-malfunction"
+      },
+      { "label": "GoJet Airlines: company website", "url": "https://www.gojetairlines.com/" }
+    ],
+    "imageCredit": {
+      "author": "Colin Brown",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N562GJ_-_Bombardier_CRJ-550_-_United_Express.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "slug": "indias-supreme-court-orders-air-india-171-crash-report-filed-under-seal",
+    "title": "India's Supreme Court Orders Air India 171 Crash Report Filed Under Seal",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T23:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/indias-supreme-court-orders-air-india-171-crash-report-filed-under-seal.jpg",
+    "imageAlt": "Air India Boeing 787-8 VT-ANM, a sister aircraft of the crashed VT-ANB, climbing out of London Heathrow in March 2022",
+    "excerpt": "India's Supreme Court on Dec. 15 told the government to hand the final report on the June 2025 crash of Air India Flight 171 to the court in a sealed cover. The judges will read it first and then decide whether the public sees it. The probe is now about 18 months old and has missed several of its own deadlines.",
+    "keyTakeaways": [
+      "A three-judge bench led by Chief Justice Surya Kant ordered the Aircraft Accident Investigation Bureau's (AAIB) final report on AI171 to be filed in a sealed cover, according to Simple Flying and Euronews/AFP.",
+      "The court will decide later whether to make the findings public. The request came from the father of the flight's captain, Sumeet Sabharwal.",
+      "Solicitor General Tushar Mehta told the court the probe was at \"the final leg, the final stage.\" Simple Flying reports the report is now expected in the second week of January 2027, about 19 months after the crash.",
+      "The Boeing 787-8 crashed shortly after takeoff from Ahmedabad on June 12, 2025, killing 241 of the 242 people on board and 19 people on the ground."
+    ],
+    "body": [
+      "India's Supreme Court on Tuesday, Dec. 15, 2026 ordered the government to submit the final report on the crash of Air India Flight 171 to the court in a sealed cover. A three-judge bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V Mohana said it would read the Aircraft Accident Investigation Bureau's report first and then decide whether to make it public, according to Simple Flying. Euronews, citing AFP, reported the same order and said the court is hearing a batch of petitions on the crash.",
+      "The sealed-cover request came from the father of Captain Sumeet Sabharwal, who commanded the flight. A lawyer for the petitioners asked that the report stay confidential, citing speculation, fuelled by last year's preliminary report, that one pilot may have deliberately crashed the aircraft, Euronews reported. Simple Flying said the request followed concerns from the petitioners' lawyers about earlier leaks of investigation details to the media. The court had first accepted the father's request at a July 28 hearing, when the Solicitor General said the government would file the report in a sealed cover once it was finalised, according to LawBeat.",
+      "The petitioners want more than a sealed file. Simple Flying said the father and the Federation of Indian Pilots are seeking an independent inquiry headed by a retired Supreme Court judge. Oneindia, citing ANI, said the other petition before the bench was filed by the NGO Safety Matters Foundation, and that its lawyer, Prashant Bhushan, opposed further delay. Simple Flying noted the court has previously said nothing in the initial findings suggested the captain was at fault.",
+      "The government again said the report is almost done. Solicitor General Tushar Mehta told the bench, \"We are at the final leg, the final stage,\" according to Simple Flying, and the government asked for an adjournment, Euronews reported. Oneindia said the report is expected to reach the court within two to three weeks. Simple Flying put the expected filing in the second week of January 2027, about 19 months after the accident.",
+      "The bureau has missed its own targets before. In a July affidavit the AAIB said a draft final report would be ready by the first week of October. On Nov. 18 the government said the probe was nearly complete and asked for 2 to 3 more weeks, according to Simple Flying, which said the petitioners' lawyer noted a similar three-week promise was made in February. In June 2026, around the first anniversary, the AAIB said the final report was \"not ready\" and evidence was still being analysed, Euronews reported.",
+      "A report held by a court sits awkwardly with international rules. Under ICAO standards, the state running the investigation is expected to publish a final report within 12 months where possible, and otherwise to issue an interim public statement on each anniversary. Simple Flying, citing the BBC, said it is unclear how a report held by the court fits those obligations.",
+      "Flight 171, a Boeing 787-8 registered VT-ANB, was bound for London Gatwick when it crashed into a medical college shortly after takeoff from Ahmedabad on June 12, 2025. It killed 241 of the 242 people on board and 19 people on the ground, 260 in all. The AAIB's 15-page preliminary report, published in July 2025, said both engines' fuel control switches moved from run to cutoff shortly after takeoff, but did not establish why. No final conclusions have been published."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "How the AI171 final report timeline has moved. Sources: LawBeat (July 28), Euronews/AFP (June 2026 and Dec. 15), Simple Flying (Nov. 18 and Dec. 15), Oneindia/ANI (Dec. 15).",
+          "headers": ["When", "What was said", "Target"],
+          "rows": [
+            ["June 2026", "AAIB says final report \"not ready\"", "None given"],
+            ["July 2026", "AAIB affidavit to Supreme Court", "Draft final report by first week of October"],
+            ["Nov. 18, 2026", "Government says probe nearly complete", "2 to 3 more weeks"],
+            ["Dec. 15, 2026", "Solicitor General: \"the final stage\"", "Second week of January 2027, sealed cover"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: London-Bound Boeing 787 Crash Report May Never Be Made Public, India's Supreme Court Signals (Dec. 15, 2026)",
+        "url": "https://simpleflying.com/air-india-171-crash-report-may-never-be-made-public-supreme-court/"
+      },
+      {
+        "label": "Euronews (with AFP): India Supreme Court orders report on Air India crash be sealed (Dec. 15, 2026)",
+        "url": "https://www.euronews.com/2026/12/15/india-top-court-orders-report-on-air-india-crash-be-sealed-after-request-from-pilots-fathe"
+      },
+      {
+        "label": "Oneindia (ANI): Air India AI171 Crash, Top Court To Examine AAIB Findings Before Public Disclosure",
+        "url": "https://www.oneindia.com/india/air-india-ai171-crash-top-court-to-examine-aaib-findings-before-public-disclosure-8289729.html"
+      },
+      {
+        "label": "LawBeat: Supreme Court orders AAIB report be submitted in sealed cover (July 28, 2026 hearing)",
+        "url": "https://lawbeat.in/top-stories/air-india-plane-crash-supreme-court-orders-aaib-report-be-submitted-in-sealed-cover-1617169"
+      }
+    ],
+    "imageCredit": {
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%98VT-ANM%E2%80%99_Air_India.jpg"
+    }
+  },
+  {
+    "slug": "aer-lingus-cabin-crew-and-office-staff-call-12-hour-strike-for-dec-23",
+    "title": "Aer Lingus Cabin Crew and Office Staff Call 12-Hour Strike for Dec. 23",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T23:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/aer-lingus-cabin-crew-and-office-staff-call-12-hour-strike-for-dec-23.jpg",
+    "imageAlt": "Aer Lingus Airbus A320 EI-DVG parked at a gate at Dublin Airport Terminal 2, seen from another aircraft's wing",
+    "excerpt": "The Fórsa union served notice on Dec. 15 of a 12-hour strike by Aer Lingus cabin crew and office staff from 5 a.m. to 5 p.m. on Dec. 23, one of the busiest days before Christmas, plus a work-to-rule from the same day. The dispute is over compulsory redundancies. Aer Lingus has asked the union to withdraw within 24 hours and go to the Workplace Relations Commission.",
+    "keyTakeaways": [
+      "Fórsa members at Aer Lingus will strike from 5 a.m. to 5 p.m. Irish time on Wednesday, Dec. 23, and start a work-to-rule the same day, RTE and the BBC reported.",
+      "Members backed action by a margin of almost 98% in a ballot that closed at midday on Dec. 15, according to RTE. About 2,000 cabin crew and head office staff were balloted, Business Plus reported.",
+      "Aer Lingus management told the Irish Times up to 24,000 passengers planning to fly that day could be affected, according to AirlineGeeks. The airline has not yet announced cancellations.",
+      "Aer Lingus proposed in July to cut up to 500 jobs alongside a 6% capacity cut: 290 head office, 140 cabin crew and 70 pilot roles."
+    ],
+    "body": [
+      "Aer Lingus cabin crew and office staff represented by the Fórsa union will strike for 12 hours on Wednesday, Dec. 23, from 5 a.m. to 5 p.m. Irish time, RTE reported on Dec. 15. A work-to-rule will start the same day. The union served notice after a ballot that closed at midday on Dec. 15, in which members voted in favour by a margin of almost 98%, according to RTE. Business Plus reported that about 2,000 staff were balloted.",
+      "The strike falls in the last days before Christmas. Aer Lingus management told the Irish Times that up to 24,000 people planning to fly on Dec. 23 could be affected, AirlineGeeks reported. The airline had not announced any cancellations as of Dec. 15. AirlineGeeks noted that the airline flies to 18 U.S. destinations, including New York JFK, Newark, Chicago O'Hare, Boston and Los Angeles, so transatlantic travelers could be caught up too. The notice covers cabin crew and office staff, not pilots.",
+      "The dispute is over compulsory redundancies. In July, Aer Lingus said up to 500 jobs could go as part of a planned 6% reduction in flight capacity: 290 head office roles, 140 cabin roles and 70 pilot positions, according to the BBC and RTE. The airline has about 6,000 employees, the BBC said. Donal Moriarty, Aer Lingus's chief corporate affairs officer, told RTE that 47 head office staff faced compulsory redundancy the previous week, that the figure has since fallen to 34, and that he expects it to fall further. He said 180 head office staff had been offered voluntary severance or a new role.",
+      "Fórsa says the strike can be avoided if Aer Lingus withdraws the threat of compulsory redundancies and negotiates. National secretary Hazel Nolan told RTE that \"redundancies are for life not just for Christmas.\" The union said Aer Lingus \"has pushed ahead with avoidable measures to reduce costs,\" according to the BBC, and RTE reported that Fórsa says the airline is advertising 26 external posts.",
+      "Aer Lingus called the strike notice \"a cynical step designed to cause anxiety and uncertainty for customers at Christmas,\" RTE reported. It said a ballot of all Fórsa members was unnecessary because the redundancy concern involved less than 5% of head office staff, and that the head office consultation is \"still ongoing.\" In a statement quoted by the BBC, the airline said it had written to Fórsa \"requesting that within the next 24 hours they withdraw the planned industrial action\" and agree to talks at the Workplace Relations Commission. \"If Fórsa refuse to engage in the WRC, Aer Lingus's priority will have to shift to the impact of Forsa's action on our customers,\" it said, adding that it would then contact customers directly about how the action may affect their travel plans.",
+      "Passengers whose Aer Lingus flight is cancelled are covered by the EU's air passenger rights rules, Regulation 261/2004. Under the European Commission's guidance, they can choose between a refund, re-routing or a return flight, and are entitled to meals and, if rebooked to the next day, a hotel while they wait. The Commission lists strikes by an airline's own staff as an event that does not count as an extraordinary circumstance, so compensation of EUR 250, 400 or 600, depending on distance, can apply if a passenger is told of the cancellation less than 14 days before departure, unless the airline offers a re-routing within set time limits. Dec. 23 is eight days after the strike notice."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Aer Lingus restructuring plan announced in July 2026: roles at risk, alongside a planned 6% cut in flight capacity. Sources: BBC News NI and RTE, Dec. 15, 2026.",
+          "headers": ["Area", "Roles at risk"],
+          "rows": [
+            ["Head office", "290"],
+            ["Cabin crew", "140"],
+            ["Pilots", "70"],
+            ["Total", "Up to 500"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": { "text": "redundancies are for life not just for Christmas", "attribution": "Hazel Nolan", "role": "National Secretary, Fórsa (to RTE)" }
+      }
+    ],
+    "sources": [
+      { "label": "RTE: Fórsa members at Aer Lingus to strike on 23 December (Dec. 15, 2026)", "url": "https://www.rte.ie/news/ireland/2026/1215/1602906-aer-lingus/" },
+      {
+        "label": "BBC News NI via Yahoo News: Aer Lingus staff strike planned for 23 December (Dec. 15, 2026)",
+        "url": "https://www.yahoo.com/news/world/articles/aer-lingus-staff-strike-planned-173656610.html"
+      },
+      {
+        "label": "AirlineGeeks: Aer Lingus Cabin Crew, Office Workers to Strike Ahead of Christmas (Dec. 15, 2026)",
+        "url": "https://airlinegeeks.com/2026/12/15/aer-lingus-cabin-crew-office-workers-to-strike-ahead-of-christmas/"
+      },
+      { "label": "Business Plus: Aer Lingus staff ballot for industrial action (Dec. 10, 2026)", "url": "https://businessplus.ie/news/aer-lingus-christmas-strike" },
+      { "label": "European Commission, Your Europe: Air passenger rights", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+    ],
+    "imageCredit": {
+      "author": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aer_Lingus,_EI-DVG,_Airbus_A320_-_2024-05-18.jpg"
+    }
   }
 ]
