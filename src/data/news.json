@@ -2954,7 +2954,13 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:4X-EDA_B787_ELAL_(36223235823).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-15",
+        "text": "The FAA posted a statement on Dec. 15 saying El Al Flight 8, while being pushed back from the gate under tow, struck the tail of Endeavor Flight 5264 at about 12:30 a.m. local time, in a non-movement area where aircraft are not under air traffic control. The FAA said it will investigate; its statement does not mention the National Transportation Safety Board. The FAA's time differs from the 12:11 a.m. the Port Authority gave."
+      }
+    ]
   },
   {
     "slug": "japan-airlines-777-300er-aborts-o-hare-takeoff-after-reported-engine-fireball",
@@ -3226,7 +3232,13 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-15",
+        "text": "TSA has since posted Monday, Dec. 14: 2,280,950 people screened vs 2,503,757 on Monday, Dec. 15, 2025, down 8.9%. That puts the latest seven days (Dec. 8-14) at 15,528,364, down 6.6%, and December to date (Dec. 1-14) at 31,052,005, down 5.7%, by FlightQuant's calculation from TSA data."
+      }
+    ]
   },
   {
     "slug": "state-department-opens-online-passport-applications-to-some-first-time-adults",
@@ -3313,6 +3325,136 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-07-27_15_06_52_Front_cover_of_a_standard_issue_2024_United_States_passport_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg"
+    }
+  },
+  {
+    "slug": "austrian-airlines-plans-16-hour-vienna-perth-787-9-nonstop-from-dec-2027",
+    "title": "Austrian Airlines Plans 16-Hour Vienna-Perth 787-9 Nonstop From Dec. 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T15:11:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/austrian-airlines-plans-16-hour-vienna-perth-787-9-nonstop-from-dec-2027.jpg",
+    "imageAlt": "Austrian Airlines Boeing 787-9 Dreamliner OE-LPL taxiing on an airport apron",
+    "excerpt": "Austrian Airlines will fly Vienna to Perth nonstop three times a week from December 2, 2027, using a Boeing 787-9. The Lufthansa Group says it will be the first nonstop scheduled flight by a European airline to Australia and the longest flight any of its airlines has operated.",
+    "keyTakeaways": [
+      "Flights OS001 and OS002 run three times weekly between Vienna (VIE) and Perth (PER) from December 2, 2027 to February 28, 2028, according to the Lufthansa Group.",
+      "Scheduled flight time is about 15 hours 10 minutes to Perth and 16 hours 20 minutes back to Vienna.",
+      "The route covers about 8,221 miles, according to One Mile at a Time, on a 294-seat Boeing 787-9 with 26 business, 21 premium economy and 247 economy seats.",
+      "Qantas, an Australian airline, has flown Perth nonstops to London, Paris and Rome; Austrian would be the first European carrier on a Europe-Australia nonstop."
+    ],
+    "body": [
+      "Austrian Airlines will start nonstop flights between Vienna and Perth, Western Australia, on December 2, 2027, the Lufthansa Group announced on December 15, 2026. The group says it will be the first nonstop scheduled service by a European airline to Australia. Until now, the release says, no European airline has offered a flight between Europe and Australia without a stop.",
+      "The flights run three times a week, departing Vienna on Mondays, Thursdays and Saturdays. Flight OS001 leaves Vienna at 20:25 and lands in Perth at 18:35 local time the next day, about 15 hours 10 minutes in the air. The return, OS002, leaves Perth at 20:45 and reaches Vienna at 06:05 the next morning, about 16 hours 20 minutes. Austrian will fly a Boeing 787-9, and the Lufthansa Group says the route will be the longest flight ever operated within the group.",
+      "The service is seasonal for now. Austrian will initially sell it from December 2, 2027 to February 28, 2028, aimed at tourism demand during the European winter and the Australian summer, according to the release. The route is open for booking now. One Mile at a Time found round-trip economy fares from $1,869 on Lufthansa Group booking channels.",
+      "One Mile at a Time puts the distance at about 8,221 miles. Austrian's 787-9s carry 294 seats: 26 lie-flat business class seats, 21 premium economy and 247 economy, according to Simple Flying, which also reports, citing ch-aviation data, that Austrian has five 787-9s in service and two more on order.",
+      "The first claim is limited to European airlines. Qantas, an Australian carrier, has flown 787 nonstops from Perth to London, Paris and Rome, according to Simple Flying, which noted those routes faced complications this year because of the Iran war and that London-Perth is longer than the new Vienna route.",
+      "In the same release, the Lufthansa Group said Austrian plans Vienna-Seoul flights from May 3, 2027, pending government approval, and Discover Airlines will start Frankfurt-Belize City service in December 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Austrian Airlines Vienna-Perth schedule, from Dec. 2, 2027 (local times). Source: Lufthansa Group newsroom, Dec. 15, 2026.",
+          "headers": ["Flight", "Route", "Departs", "Arrives", "Flight time"],
+          "rows": [
+            ["OS001", "Vienna to Perth", "20:25", "18:35 next day", "about 15h 10m"],
+            ["OS002", "Perth to Vienna", "20:45", "06:05 next day", "about 16h 20m"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lufthansa Group: Austrian Airlines becomes the first and only European airline to connect Europe non-stop with Australia (Dec. 15, 2026)",
+        "url": "https://newsroom.lufthansagroup.com/en/historic-premier-austrian-airlines-becomes-the-first-and-only-european-airline-to-connect-europe-non-stop-with-the-continent-of-australia"
+      },
+      {
+        "label": "One Mile at a Time: Lufthansa Group Adds Historic Nonstop Flight From Europe to Australia",
+        "url": "https://onemileatatime.com/news/austrian-airlines-nonstop-flight-europe-australia/"
+      },
+      {
+        "label": "Simple Flying: Austrian Airlines To Serve Australia In 2027 With 16-Hour Nonstop Boeing 787 Flights",
+        "url": "https://simpleflying.com/austrian-airlines-reveals-2027-nonstop-perth-flights/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Anna Zvereva",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austrian_Airlines,_OE-LPL,_Boeing_787-9_Dreamliner_(54430281935).jpg"
+    }
+  },
+  {
+    "slug": "southwest-schedules-150-seat-737-max-7-flights-from-march-11-2027",
+    "title": "Southwest Schedules 150-Seat 737 MAX 7 Flights From March 11, 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T15:14:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/southwest-schedules-150-seat-737-max-7-flights-from-march-11-2027.jpg",
+    "imageAlt": "Southwest Airlines Boeing 737 MAX 7 N7208U parked at Grant County International Airport in Moses Lake, Washington, seen from above in August 2024",
+    "excerpt": "Southwest Airlines has filed its first Boeing 737 MAX 7 flights, with the earliest on March 11, 2027 and 32 one-way sectors out of its Dallas Love Field home base, according to schedule data published by AeroRoutes. The jet itself has not yet been publicly delivered.",
+    "keyTakeaways": [
+      "The earliest scheduled 737 MAX 7 flights are on March 11, 2027, according to AeroRoutes, which said further changes remain likely.",
+      "The schedule as of December 13 lists the 150-seat jet on 693 one-way sectors touching 102 airports between March and late September 2027 (FlightQuant's count of the AeroRoutes list).",
+      "Dallas Love Field has 32 MAX 7 departures listed, tied with Baltimore/Washington, Houston Hobby and Phoenix and behind Las Vegas (48) and Denver (36). Love Field flights to Birmingham, Chicago Midway, Las Vegas and San Diego are listed from March 11.",
+      "Boeing could deliver the first MAX 7 as soon as December 14, The Air Current reported on December 4. As of December 15, Boeing's newsroom had not announced a delivery."
+    ],
+    "body": [
+      "Southwest Airlines has filed its first Boeing 737 MAX 7 flights in its schedule, with the earliest scheduled for March 11, 2027, according to schedule data published on December 14 by the route-tracking site AeroRoutes. AeroRoutes said Southwest filed the flights the week before and that further changes remain likely. The listing, current as of December 13, shows the 150-seat jet on 693 one-way sectors touching 102 airports between March and late September 2027, by FlightQuant's count of the AeroRoutes list.",
+      "Dallas Love Field, Southwest's home base, is one of the largest MAX 7 stations in the filing, with 32 departures listed. That ties it with Baltimore/Washington, Houston Hobby and Phoenix, behind Las Vegas with 48 and Denver with 36 (FlightQuant's count). From Love Field, MAX 7 flights to Birmingham, Chicago Midway, Las Vegas and San Diego are listed from March 11, followed by Houston Hobby, St. Louis and San Francisco from March 13 and Miami and Phoenix from March 14. Across the whole network, 59 one-way sectors have a MAX 7 date window that opens on March 11.",
+      "Many of the listings are short windows rather than permanent assignments. Love Field to San Francisco, for example, shows the MAX 7 only from March 13 to April 3, and Love Field to Miami from March 14 to April 4. Others, such as Love Field to Las Vegas from March 11 and to Houston Hobby from March 13, show no end date.",
+      "The plan matches what Southwest told employees on December 7. In an internal memo from Chief Commercial Officer Justin Jones and Chief Operating Officer Andrew Watterson, first reported by View from the Wing, Southwest said: \"For the first time, our published schedule includes multiple MAX 7 aircraft scheduled to operate daily.\" The memo said: \"Initially, we're scheduling the aircraft in markets similar to those served by our 737-700 fleet,\" and that this \"gives us greater flexibility to substitute aircraft and minimize Customer and operational disruptions.\" It also said the plans \"remain subject to final readiness requirements and operational considerations.\"",
+      "The memo said the MAX 7 would later expand into Hawaii and Anchorage, where distance, weather, runway conditions and fuel needs limit what aircraft can carry, according to View from the Wing. The filed schedule already reaches those markets: Honolulu to Kona is listed from April 6, Honolulu to Lihue and Anchorage to Denver and Las Vegas from June 3, and Honolulu to Hilo and Kahului from August 3. The list also includes international flights to San Juan from March 13 and to St. Thomas and San Jose, Costa Rica from June.",
+      "The MAX 7 seats 150, according to View from the Wing and AeroRoutes. That is 13 more than Southwest's 137-seat 737-700 and 25 fewer than its 175-seat 737 MAX 8, View from the Wing reported. Southwest had 271 737-700s at the end of September, averaging 20 years old, and 240 undelivered MAX 7s on order, according to Aviation A2Z, citing the airline's quarterly filing.",
+      "The aircraft is not in Southwest's fleet yet. The FAA certified the 737-7 on August 3, 2026, according to Boeing. On December 4, The Air Current reported that Boeing could deliver the first MAX 7 to Southwest as soon as December 14, citing people close to the matter, and said the timing could shift because the jet was still in final inspections. Southwest and Boeing declined to comment to The Air Current. As of December 15, Boeing's newsroom had not announced a delivery.",
+      "For travelers, a MAX 7 shown on a booking does not guarantee the aircraft. Southwest picked routes now flown by 737-700s so it can swap in an older jet if the MAX 7 is not ready, and the memo's own example of an early MAX 7 flight, Flight 31 from Love Field to Houston Hobby on June 3, came with the same readiness caveat."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "First 737 MAX 7 departures listed from Dallas Love Field, by date window. Source: AeroRoutes, Southwest 737 MAX 7 schedule as of Dec. 13, 2026 (published Dec. 14). Subject to change.",
+          "headers": ["Love Field to", "MAX 7 listed"],
+          "rows": [
+            ["Birmingham, Ala.", "Mar. 11 to May 30"],
+            ["Chicago Midway", "Mar. 11 to Apr. 5, again from Aug. 3"],
+            ["Las Vegas", "From Mar. 11"],
+            ["San Diego", "Mar. 11 to Apr. 5, again from Aug. 3"],
+            ["Houston Hobby", "From Mar. 13"],
+            ["St. Louis", "Mar. 13 to Apr. 3"],
+            ["San Francisco", "Mar. 13 to Apr. 3"],
+            ["Miami", "Mar. 14 to Apr. 4"],
+            ["Phoenix", "From Mar. 14"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AeroRoutes: Southwest Outlines Mar - Sep 2027 737 MAX 7 Network (Dec. 14, 2026)", "url": "https://www.aeroroutes.com/eng/261214-wnns277m7" },
+      {
+        "label": "View from the Wing: Leaked Southwest Airlines memo reveals how 737 MAX 7 rolls out to its schedule (Dec. 7, 2026)",
+        "url": "https://viewfromthewing.com/leaked-southwest-airlines-memo-reveals-how-737-max-7-rolls-out-to-its-schedule/"
+      },
+      {
+        "label": "The Air Current: Boeing days away from first 737 Max 7 delivery to Southwest (Dec. 4, 2026)",
+        "url": "https://theaircurrent.com/aircraft-production/boeing-southwest-737-max-7-nearing-delivery/"
+      },
+      {
+        "label": "Aviation A2Z: Southwest schedules 737 MAX 7 routes before first delivery (Dec. 8, 2026)",
+        "url": "https://aviationa2z.com/index.php/2026/12/08/southwest-schedules-737-max-7-routes-before-first-delivery/"
+      },
+      {
+        "label": "Boeing: U.S. FAA certifies new Boeing 737-7 airplane (Aug. 3, 2026)",
+        "url": "https://investors.boeing.com/investors/news/press-release-details/2026/U-S--FAA-certifies-new-Boeing-737-7-airplane/default.aspx"
+      }
+    ],
+    "imageCredit": {
+      "author": "DUNCAN KIRK from Coeur d'Alene, United States",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N7208U_B737_MAX_7,_Southwest,_Grant_County_08-29-24_(55178942589).jpg"
     }
   }
 ]
