@@ -51,7 +51,7 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    - Account: https://gemini.google.com/u/0/app (peter.foy5) first; /u/1 (peter@mlq.ai) only if /u/0 shows a limit.
      Never a dealroom.co account. Never sign in or type credentials. Check the prompt box is empty before typing.
    - New chat per image. Prompt: `Create an image, 16:9 landscape: <imagePrompt>`. One at a time, human pace.
-   - Download with Gemini's own "Download full size" button. ~/Downloads is shared with other newsrooms:
+   - Download: the image's "More options" (…) menu, then "Download" (use find + ref clicks; older UI had a "Download full size" button). Wait up to 30s. ~/Downloads is shared with other newsrooms:
      `touch` a marker first, look only at files newer than it, Read each and claim only the one matching your prompt.
    - Look at it: no fake lettering, logos, liveries, mangled aircraft (wrong engine count, extra wings). Redo if off.
    - Install: `python3 pipeline/tools/gemini_cover.py <slug> <file> --alt "<what it shows>"`.

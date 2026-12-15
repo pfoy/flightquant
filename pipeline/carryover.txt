@@ -8,3 +8,4 @@
 2026-12-15 | JFK El Al/Endeavor ground collision: FAA investigating | update el-al-787 story on NTSB involvement or findings
 2026-12-15 | held: data-staging/held/judge-backs-american-...json (AA award small-claims ruling, single interested blogger) | publish only if case name/judge/docket surfaces
 2026-12-15 | Boeing Nov orders/deliveries post 2nd Tuesday (Dec 8 already passed? check investors.boeing.com); Airbus Dec numbers ~Jan 8
+2026-12-15 | DOT ATCR (Dec release, October flights): WFAA-only (403), bts.gov 403, transtats PREZIP resets | write when a readable outlet (AP/Reuters/USA Today/DMN/BTN) or BTS data (PREZIP 2026_10) is reachable; then also refresh /on-time/ with Sep+Oct 2026

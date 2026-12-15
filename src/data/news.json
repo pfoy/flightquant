@@ -3148,6 +3148,10 @@
       {
         "label": "Yahoo News Canada (David Carrigg): Porter Airlines pilots issue 72-hour strike notice (Dec. 15, 2026)",
         "url": "https://ca.news.yahoo.com/porter-airlines-pilots-issue-72-050018253.html"
+      },
+      {
+        "label": "Global News: Porter says no flights cancelled on Tuesday after pilots give strike notice (Dec. 15, 2026)",
+        "url": "https://globalnews.ca/news/12193154/porter-pilots-strike-flights-tuesday/"
       }
     ],
     "imageCredit": {
@@ -3155,7 +3159,13 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_(Dash8-400)_01.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-15",
+        "text": "On Tuesday, Dec. 15, Porter said there would be no flight cancellations that day and that \"both sides remain in active negotiations and we anticipate reaching an agreement that avoids disrupting travel plans,\" Global News reported. Thomas Hebb, secretary-treasurer of the Porter ALPA Master Executive Council, told Global News the union would \"stay at the table\" and that \"our goal is not to disrupt our passengers.\" The notice has not been withdrawn, and the earliest a strike could start is still about 7 p.m. ET on Thursday, Dec. 17."
+      }
+    ]
   },
   {
     "slug": "tsa-screens-2-26-million-on-sunday-down-12-7-for-decembers-widest-gap",
@@ -3800,5 +3810,65 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A330-900_N402DX_departing_Boston_June_2025_2.jpg"
     }
+  },
+  {
+    "slug": "united-brings-fresh-first-class-meals-to-chicago-new-york-flights-on-dec-17",
+    "title": "United Brings Fresh First Class Meals to Chicago-New York Flights on Dec. 17",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-15T18:41:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/united-brings-fresh-first-class-meals-to-chicago-new-york-flights-on-dec-17.jpg",
+    "imageAlt": "AI-generated illustration: a light meal of a chicken grain bowl, fruit cup and water on an airplane tray table by a window",
+    "excerpt": "Starting Thursday, Dec. 17, United First passengers flying between Chicago O'Hare and New York's LaGuardia or Newark will get a fresh, light meal they can preorder or pick onboard. The routes are shorter than the 900 miles United usually requires for a domestic first class meal, and the move comes about five weeks after American added similar \"light bites\" between Chicago and New York.",
+    "keyTakeaways": [
+      "From Dec. 17, every United mainline and United Express flight between Chicago O'Hare and New York LaGuardia or Newark will offer United First passengers a choice of 2 fresh, light meals, according to a United spokesperson's statement to TheTravel.",
+      "Passengers can preorder the meal or choose it onboard. Morning flights offer a smoked salmon deli plate or a yogurt bowl; afternoon flights offer a Tuscan deli plate or a mezze plate, APEX and PAX International reported.",
+      "Chicago-Newark is 719 miles and Chicago-LaGuardia about 733 miles, according to TheTravel, below the 900-mile line above which United usually serves domestic first class meals.",
+      "American announced onboard-only \"light bites\" on select Chicago-JFK and Chicago-LaGuardia first class flights on Nov. 11, 2026. United has not linked its change to American's."
+    ],
+    "body": [
+      "United Airlines will start serving fresh meals in first class on its flights between Chicago O'Hare (ORD) and New York on Thursday, Dec. 17. \"Starting Dec. 17, United First customers flying between Chicago O'Hare (ORD) and New York's LaGuardia (LGA) or Newark (EWR) will enjoy a fresh, light meal they can preorder or order onboard,\" a United spokesperson said in a statement to TheTravel. The spokesperson said the service will be available on all United mainline and United Express flights on those routes, with morning and afternoon options.",
+      "Passengers get a choice of 2 meals, depending on the time of day, according to APEX and PAX International. In the morning the options are a smoked salmon deli plate with everything spice potato salad, cucumber, tomatoes and pickled onions, or vanilla yogurt with chia seeds, mixed berry compote, fresh berries and maple vanilla roasted nuts. In the afternoon they are a Tuscan deli plate with grilled zucchini and yellow squash, prosciutto, salami and antipasti salad, or a Mediterranean-style mezze plate with hummus, baba ghanoush, goat cheese, marinated olives and a Persian cucumber and tomato salad. APEX reported that the preorder and onboard menus are the same, and that preordering may help United load the right quantities and cut food waste.",
+      "The two routes fall below United's usual cutoff for a first class meal. TheTravel reported that United changed its domestic first class food service on Jan. 1, 2024, and that, according to United's own first class web page, meals are now usually served only on flights over 900 miles. Chicago-Newark is 719 miles and Chicago-LaGuardia about 733 miles, TheTravel said. It is not clear whether United will add the meals on other short routes.",
+      "American Airlines moved first. On Nov. 11, 2026, American announced \"light bites\" in First Class on select flights between Chicago O'Hare and New York's JFK or LaGuardia, starting that month. Its menu rotates through the year and includes items such as smoked salmon, whipped burrata, poached shrimp with noodle salad and a mezze plate. \"Our light bites menu provides an elevated experience on one of our most popular routes,\" said Raphael Girardoni, American's vice president of culinary strategy and operations, in the release. American's light bites are available only onboard and cannot be preordered, the airline said.",
+      "The two offers differ in reach. United says its meal will be on every mainline and Express flight between O'Hare and both LaGuardia and Newark, while American's release covers select flights between O'Hare and JFK or LaGuardia. United has not said its decision is a response to American, APEX and TheTravel noted.",
+      "The meals add to other recent food changes at United. APEX reported that United says it invested more than $150 million in dining improvements in 2025, and that it has recently added or refreshed four snackboxes, expanded meal preordering in economy and launched a Chef's Table program for Polaris business class on international flights."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "First class meals on Chicago-New York flights. Sources: United spokesperson statement to TheTravel (Dec. 15, 2026); APEX (Dec. 14, 2026); American Airlines news release (Nov. 11, 2026).",
+          "headers": ["", "United", "American"],
+          "rows": [
+            ["Start", "Dec. 17, 2026", "November 2026"],
+            ["New York airports", "LaGuardia, Newark", "JFK, LaGuardia"],
+            ["Flights", "All mainline and Express", "Select flights"],
+            ["Choices per flight", "2", "2"],
+            ["Preorder", "Yes, or order onboard", "No, onboard only"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TheTravel: United Airlines Brings Back Beloved Cabin Perk On December 17 (Dec. 15, 2026), with United spokesperson statement",
+        "url": "https://www.thetravel.com/united-airlines-brings-back-beloved-cabin-perk-on-december-17-in-competitive-move-against-american-airlines/"
+      },
+      {
+        "label": "APEX: United Airlines to Offer Fresh First Class Meals on Chicago-New York Flights (Dec. 14, 2026)",
+        "url": "https://apex.aero/articles/united-airlines-to-offer-fresh-first-class-meals-on-chicago-new-york-flights/"
+      },
+      {
+        "label": "PAX International: United Airlines adds fresh First Class meals on Chicago-New York routes (Dec. 15, 2026)",
+        "url": "https://www.pax-intl.com/passenger-services/catering/2026/12/15/united-airlines-adds-fresh-first-class-meals-on-chicago%E2%80%93new-york-routes/"
+      },
+      {
+        "label": "American Airlines: First Class favorites take flight: American Airlines brings light bites to the menu between Chicago and New York (Nov. 11, 2026)",
+        "url": "https://news.aa.com/news/news-details/2026/American-brings-light-bites-to-the-menu-between-Chicago-and-New-York-MKG-OB-11/default.aspx"
+      }
+    ],
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
   }
 ]
