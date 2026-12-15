@@ -17,15 +17,12 @@ Google "scaled content" rules are the main risk.
 - `pipeline/news_log.md` (one line per slot: read the last ~8 lines first), `pipeline/carryover.txt`
   (leads waiting on a trigger), `pipeline/evergreen/CATEGORY_KING.md` (data-asset plan, only when asked).
 
-## Schedule (paused locally on December 15, 2026)
-The owner moved newsroom runs elsewhere. All five local jobs were unloaded and archived.
-Do not enable them unless the owner explicitly resumes local scheduling.
-
-When enabled, five recurring macOS LaunchAgents use machine time and the slot table in AUTORUN.md.
-Run `python3 pipeline/tools/newsroom_schedule.py` to check them or add `--ensure` to restore missing jobs.
-Jobs run Codex CLI with live search and automatic approval review while the user is logged in.
-They persist across sessions. A missed slot can run on wake. Logs go to ~/Library/Logs/FlightQuant/.
-Never add a second scheduler. After a pause, catch up from the last news_log line.
+## Schedule
+Runs in the Claude Code session as 5 recurring CronCreate jobs (weekdays 37 15, 7 19, 37 23; weekends 7 16,
+7 23; CET), prompt `FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
+Session-only: they die on logout/restart and expire after 30 days; recreate when the owner says to run it,
+then catch up from the last news_log line. The Codex LaunchAgents (newsroom_schedule.py) were used 18:48-19:00
+on 2026-12-15 and are now removed; never run both schedulers.
 
 ## Owner rules (standing)
 - Short, plain-language reports. Ask questions in plain chat text, never pop-up dialogs.
@@ -41,11 +38,11 @@ Never add a second scheduler. After a pause, catch up from the last news_log lin
 - Deploy: `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`, then
   curl each new page for 200 (a fresh deploy can 404 for ~30s; retry with ?v=random).
 - Commit with author+committer "Peter Foy" <peterfoy@Peters-MacBook-Pro.local>, trailer
-  `Co-Authored-By: OpenAI Codex <noreply@openai.com>`. Stage only your own files. NEVER push.
+  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` (Codex sessions use their own). Stage only your own files. NEVER push.
 - Read only: never modify the dollarquant or blockdecode repos (sister-site patterns live there).
 - Never put the owner's email or personal details in external requests.
 
-## Release baseline after the December 15 catch-up
+## Release baseline after the December 15 catch-up (historical; deploy now per AUTORUN step 7)
 Production e87c4086 has 60 articles. Check the latest deployment and news_log before each run.
 For this deployment we extracted commit 9592e09 into a clean temporary directory, overlaid
 the committed newsroom public assets, src/data/news.json, src/components/PhotoCredit.astro
