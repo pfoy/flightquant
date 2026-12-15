@@ -2887,5 +2887,437 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A330-900_N428DX_departing_Boston_July_2026.jpg"
     }
+  },
+  {
+    "slug": "el-al-787-under-pushback-clips-delta-connection-jet-at-jfk-leaving-3-hurt",
+    "title": "El Al 787 Under Pushback Clips Delta Connection Jet at JFK, Leaving 3 Hurt",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-15T09:38:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/el-al-787-under-pushback-clips-delta-connection-jet-at-jfk-leaving-3-hurt.jpg",
+    "imageAlt": "El Al Boeing 787-9 4X-EDA, the aircraft involved in the JFK ground collision, photographed at London Heathrow in September 2017",
+    "excerpt": "An El Al Boeing 787-9 being pushed back from the gate at New York JFK made tail contact with an Endeavor Air CRJ900 flying as Delta Connection shortly after midnight on Tuesday, Dec. 15. The Port Authority said three people had non-life-threatening injuries, and both flights were canceled.",
+    "keyTakeaways": [
+      "The Port Authority of New York and New Jersey said two aircraft operated by El Al and Endeavor Air made contact on JFK's terminal ramp at 12:11 a.m. on Tuesday, Dec. 15.",
+      "Three people had non-life-threatening injuries, according to the Port Authority. Officials told Reuters the injuries were minor and that the three refused medical attention.",
+      "The jets were El Al flight LY8 to Tel Aviv, a Boeing 787-9, and Delta Connection flight 5264 to Buffalo, an Endeavor Air CRJ900. The FDNY said 310 passengers were aboard the two planes, Reuters reported.",
+      "El Al said its 787 was attached to a tow vehicle during pushback when the contact happened. Both flights were canceled, and the airport kept operating normally, the Port Authority said."
+    ],
+    "body": [
+      "An El Al Boeing 787 and a Delta Connection regional jet came into contact on the ground at New York's John F. Kennedy International Airport (JFK) shortly after midnight on Tuesday, Dec. 15. The Port Authority of New York and New Jersey, which runs JFK, said the two aircraft, operated by El Al and Endeavor Air, made contact at 12:11 a.m. on the airport's terminal ramp, according to UPI. Three people suffered what the Port Authority called non-life-threatening injuries. It did not say who was hurt or whether they were aboard either plane.",
+      "Officials later said the three injuries were minor and that the three people refused medical attention, Reuters reported. The New York City Fire Department (FDNY) said 310 passengers were aboard the two planes in total and that the incident was under control, according to Reuters. CNN, citing the FDNY, reported that the department got the first call at 12:45 a.m. and sent 46 units, including 141 fire and EMS personnel, to Taxiway A8.",
+      "The El Al jet was flight LY8 to Tel Aviv, a Boeing 787-9 registered 4X-EDA, according to Simple Flying, which reported that it was El Al's first Dreamliner and joined the fleet in August 2017. The regional jet was Delta Connection flight 5264 to Buffalo, a Bombardier CRJ900 registered N316PQ and operated by Endeavor Air, the Delta-owned regional airline. Simple Flying reported that LY8 had been scheduled to leave at 11:50 p.m. on Monday and flight 5264 at 10:30 p.m., and that both had been delayed in low visibility.",
+      "El Al confirmed that the Tel Aviv flight was being pushed back from the gate by a tow vehicle when the contact happened, according to The Times of Israel. The airline said it canceled the flight, that passengers were taken off the plane and would be rebooked, and that the safety of passengers and crew was never at risk. El Al gave no details on the damage. Simple Flying, citing Airlive, reported that El Al had first said no injuries were reported. Several outlets said the tails of the two jets touched.",
+      "The Port Authority said passengers on both aircraft were taken off and bused back to the terminal, and that \"the airport is operating normally.\" Delta Connection flight 5264 was also canceled, according to Simple Flying. Delta was not immediately available for comment, The Times of Israel reported.",
+      "Air traffic control audio published after the incident captured the regional jet's crew reporting the contact. \"We believe that the aircraft behind us collided with us,\" the crew said, according to Simple Flying. The crew said they were shutting down their engines, and a pilot of another aircraft that had just passed them said \"it doesn't look good,\" according to The Tribune's account of the recording.",
+      "No cause has been given. The Federal Aviation Administration did not immediately respond to a request for comment outside business hours, Reuters reported, and as of Tuesday morning the FAA's accident and incident statements page had no entry on the collision. FlightQuant found no announcement of a National Transportation Safety Board investigation. Any aircraft involved in a ground collision has to be inspected before it flies again, and neither airline has said when its jet will return to service, Simple Flying reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "The two flights involved at JFK on Dec. 15, 2026. Sources: Port Authority of New York and New Jersey via UPI; Simple Flying; Reuters via The Times of Israel.",
+          "headers": ["Flight", "Operator", "Aircraft", "Registration", "Destination"],
+          "rows": [
+            ["LY8", "El Al", "Boeing 787-9", "4X-EDA", "Tel Aviv (TLV)"],
+            ["DL5264 (Delta Connection)", "Endeavor Air", "Bombardier CRJ900", "N316PQ", "Buffalo (BUF)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "UPI: Two aircraft collide on JFK Airport apron, injuring three people (Port Authority statement, Dec. 15, 2026)",
+        "url": "https://www.upi.com/Top_News/US/2026/12/15/aircraft-collide-JFK/8081797325041"
+      },
+      {
+        "label": "The Times of Israel liveblog, Dec. 15, 2026: El Al confirmation and Reuters report on injuries and FDNY passenger count",
+        "url": "https://www.timesofisrael.com/liveblog-december-15-2026/"
+      },
+      {
+        "label": "The Times of Israel: Three reported injured in JFK plane collision (Reuters, citing CNN and FDNY)",
+        "url": "https://www.timesofisrael.com/liveblog_entry/three-reported-injured-in-jfk-plane-collision/"
+      },
+      {
+        "label": "Simple Flying: El Al Boeing 787 Collides With Delta Regional Jet At New York JFK, Leaving 3 Injured",
+        "url": "https://simpleflying.com/el-al-boeing-787-delta-jet-collision-new-york-jfk/"
+      },
+      {
+        "label": "The Tribune: 2 aircraft collide on taxiway at New York's JFK airport, 3 injured",
+        "url": "https://www.tribuneindia.com/news/world/2-aircraft-collide-on-taxiway-at-new-yorks-jfk-airport-3-injured"
+      },
+      { "label": "FAA: Accident and incident statements", "url": "https://www.faa.gov/newsroom/statements/accident_incidents" }
+    ],
+    "imageCredit": {
+      "author": "Jonathan Payne from Ayr, United Kingdom",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:4X-EDA_B787_ELAL_(36223235823).jpg"
+    }
+  },
+  {
+    "slug": "japan-airlines-777-300er-aborts-o-hare-takeoff-after-reported-engine-fireball",
+    "title": "Japan Airlines 777-300ER Aborts O'Hare Takeoff After Reported Engine Fireball",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-15T09:38:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/japan-airlines-777-300er-aborts-o-hare-takeoff-after-reported-engine-fireball.jpg",
+    "imageAlt": "Japan Airlines Boeing 777-300ER JA741J, a sister ship of the jet involved, touching down at Tokyo Haneda on a flight from Chicago O'Hare in September 2024",
+    "excerpt": "A Japan Airlines Boeing 777-300ER bound for Tokyo Haneda stopped its takeoff roll at Chicago O'Hare on Monday, Dec. 14, after a United crew reported a fireball from its left engine. No injuries have been reported, and the flight was canceled.",
+    "keyTakeaways": [
+      "Japan Airlines flight JL9 from Chicago O'Hare to Tokyo Haneda aborted its takeoff on Runway 9R on Monday, Dec. 14, according to Simple Flying and CBS Chicago.",
+      "A United Airlines crew waiting nearby told the tower it saw a fireball and a yellow flame from the 777's left engine, according to air traffic control audio quoted by Simple Flying.",
+      "The jet was 777-300ER JA743J, powered by two GE90-115B engines and fitted with 244 seats. It has flown for JAL for more than 17 years, Simple Flying reported.",
+      "JL9 was canceled and passengers are being rebooked. No injuries have been publicly reported, and JAL, the FAA and the Chicago Department of Aviation have not commented publicly."
+    ],
+    "body": [
+      "A Japan Airlines Boeing 777 stopped its takeoff at Chicago O'Hare International Airport on Monday, Dec. 14, after flames were seen coming from one of its engines. CBS Chicago reported that the flight did not take off after pilots heard a sound from one of the plane's engines. Simple Flying identified the flight as JL9 from O'Hare to Tokyo Haneda and reported that the crew rejected the takeoff on Runway 9R, slowed safely and moved the jet to a safe area off the runway.",
+      "The flames were spotted by another crew. United Airlines flight 1128, a departure to Washington Dulles, was nearby and its crew alerted air traffic control, according to Simple Flying, which quoted the recorded exchange. \"We saw a little fireball,\" the United crew told the Chicago tower, adding that when the Japan Airlines jet aborted they \"definitely saw a nice yellow flame\" from the left engine. The tower then relayed to the Japan Airlines crew that there was a fireball out of the left engine. Simple Flying, citing a FlightDrama report, said the Japan Airlines crew was already rejecting the takeoff after hearing loud noises.",
+      "The aircraft was a Boeing 777-300ER registered JA743J, powered by two General Electric GE90-115B engines, according to Simple Flying. The jet made its first flight on Oct. 6, 2009, was delivered to JAL later that month and has flown for the airline for more than 17 years. It is laid out with 244 seats: 8 in first class, 49 in business, 40 in premium economy and 147 in economy. Simple Flying reported that it is one of nine 777-300ERs JAL still flies, a fleet the airline is replacing with the Airbus A350-1000.",
+      "There have been no public reports of injuries to passengers or crew, Simple Flying reported. The number of people on board has not been reported. JL9 was canceled and its passengers are being rebooked onto other flights, according to Simple Flying, which said it could not reach a JAL spokesperson.",
+      "The cause of the engine problem has not been given. As of Tuesday morning the Federal Aviation Administration had posted no statement on the event on its accident and incident page, and FlightQuant found no public statement from the Chicago Department of Aviation, which runs O'Hare. Besides JL9, JAL flies a daily morning flight from O'Hare to Tokyo Narita, which is set to end in late March, when American Airlines starts its own Chicago to Narita nonstop on March 27, Simple Flying reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "The Japan Airlines jet involved in the rejected takeoff at O'Hare on Dec. 14, 2026. Source: Simple Flying.",
+          "headers": ["Detail", "JA743J"],
+          "rows": [
+            ["Type", "Boeing 777-300ER (777-346ER)"],
+            ["Engines", "2 x GE90-115B"],
+            ["First flight", "Oct. 6, 2009"],
+            ["Seats", "244 (8 first, 49 business, 40 premium economy, 147 economy)"],
+            ["Flight and route", "JL9, Chicago O'Hare to Tokyo Haneda"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBS Chicago: Japan Airlines flight aborted at O'Hare after reported fireball from engine",
+        "url": "https://www.cbsnews.com/chicago/video/japan-airlines-flight-aborted-at-ohare-after-reported-fireball-from-engine/"
+      },
+      {
+        "label": "Simple Flying: Japan Airlines Boeing 777 Aborts Takeoff At Chicago O'Hare As Flames Shoot From Engine",
+        "url": "https://simpleflying.com/japan-airlines-boeing-777-aborts-takeoff-at-chicago-ohare-as-flames-shoot-from-engine/"
+      },
+      { "label": "FAA: Accident and incident statements", "url": "https://www.faa.gov/newsroom/statements/accident_incidents" }
+    ],
+    "imageCredit": {
+      "author": "BWard 1997",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_JA741J_777-346ER_HND_17-09-2024.jpg"
+    }
+  },
+  {
+    "slug": "faa-halts-dfw-arrivals-twice-on-dec-13-over-d10-controller-staffing",
+    "title": "FAA Halts DFW Arrivals Twice on Dec. 13 Over D10 Controller Staffing",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-15T09:41:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-halts-dfw-arrivals-twice-on-dec-13-over-d10-controller-staffing.jpg",
+    "imageAlt": "An American Airlines MD-80 climbs out over the air traffic control tower at Dallas/Fort Worth International Airport in 2012",
+    "excerpt": "The FAA stopped flights bound for Dallas/Fort Worth International twice on the evening of Sunday, Dec. 13, citing staffing at D10, the Dallas-Fort Worth TRACON. The two stops ran a combined 2 hours 11 minutes, and FlightAware counted 502 delays at DFW that day, according to AirlineGeeks.",
+    "keyTakeaways": [
+      "The first ground stop for DFW-bound flights started at 5:03 p.m. Central on Sunday, Dec. 13, covered departures from 5 en route centers and listed the impacting condition as \"D10 STAFFING.\"",
+      "A second stop ran from 6:39 p.m. to 7:44 p.m. Central and held flights from the Houston and Fort Worth centers, again for D10 staffing.",
+      "The FAA projected average delays of 40 and 37 minutes for held flights, with maximums of 67 and 61 minutes.",
+      "FlightAware counted 502 delays and 2 cancellations at DFW on Sunday, according to AirlineGeeks. DFW is American Airlines' largest hub."
+    ],
+    "body": [
+      "The Federal Aviation Administration twice stopped flights headed to Dallas/Fort Worth International Airport (DFW) on the evening of Sunday, Dec. 13, because of air traffic controller staffing. Both ground stop advisories from the FAA's Air Traffic Control System Command Center list the impacting condition as \"STAFFING\" with the comment \"D10 STAFFING.\" D10 is the Dallas-Fort Worth Terminal Radar Approach Control (TRACON), the facility that handles arrivals and departures in the airspace around DFW and Dallas Love Field.",
+      "The first stop took effect at 5:03 p.m. Central (2303Z) and was scheduled to run until 6:15 p.m. It held flights to DFW departing from airports in five FAA en route centers: Houston, Fort Worth, Kansas City, Memphis and Albuquerque. The FAA projected a total of 1,028 minutes of delay, an average of 40 minutes and a maximum of 67 minutes, and rated the chance of an extension as medium. The FAA canceled the stop at 6:09 p.m. Central, according to its cancellation advisory.",
+      "Thirty minutes later the FAA issued a second stop. It ran from 6:39 p.m. Central and was scheduled to end at 7:45 p.m., this time covering only flights departing within the Houston and Fort Worth centers. The FAA projected 861 total minutes of delay, an average of 37 minutes and a maximum of 61 minutes. A cancellation advisory lifted it at 7:44 p.m. Central. By FlightQuant's count from the advisories, the two stops lasted 66 and 65 minutes, or 2 hours 11 minutes in all.",
+      "The FAA's national operations plan that evening listed D10 TRACON as a staffing trigger until 0400Z, or 10 p.m. Central, alongside Philadelphia TRACON's Area C. The same plan listed thunderstorms as a terminal constraint at D10, Houston (I90), Austin, Orlando and Tampa, and as an en route constraint in the Fort Worth and Houston centers. Houston Bush Intercontinental and Austin had their own ground stops that evening for thunderstorms. The plan also notes that DFW runway 18L/36R is closed until May 2027.",
+      "The FAA did not explain the staffing shortfall beyond the advisories. AirlineGeeks reported that the FAA had not commented further, and it described the cause as staffing at the Fort Worth Air Route Traffic Control Center. The FAA's own advisories name the D10 TRACON, as did reporting by AVweb, which quoted the operations plan's \"staffing constraints at the Dallas-Fort Worth TRACON through 10 p.m. Sunday.\"",
+      "FlightAware counted 502 delays and 2 cancellations at DFW on Sunday, according to AirlineGeeks. DFW is American Airlines' largest hub, so many held passengers were connecting through Dallas, The Contrail noted. American did not issue a statement about the stops. The Contrail reported that departures from DFW were already running 16 to 30 minutes late for weather before the first stop and reached 46 minutes to an hour later in the evening. By 12:10 a.m. Eastern on Monday, the FAA no longer listed delays at DFW.",
+      "Controller staffing has caused ground stops at large hubs before this holiday season. AVweb noted a November stop at Chicago O'Hare during the Thanksgiving period tied to TRACON staffing, and reported that the FAA said in October it hired a record 2,235 controller trainees in fiscal 2026. A separate FAA ground stop at Tampa International from 8:27 a.m. to 9:38 a.m. Eastern on Monday, Dec. 14, was for thunderstorms, not staffing, according to the FAA's advisories."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "FAA ground stops for flights to DFW, Sunday, Dec. 13, 2026 (Central time). Delay figures are the FAA's projections for held flights, in minutes. Source: FAA ATCSCC advisories 089 (Dec. 13), 001, 006 and 010 (Dec. 14 UTC).",
+          "headers": ["Stop", "In effect", "Departure centers held", "Avg / max delay", "Cause listed"],
+          "rows": [
+            ["First", "5:03 to 6:09 p.m.", "Houston, Fort Worth, Kansas City, Memphis, Albuquerque", "40 / 67 min", "D10 staffing"],
+            ["Second", "6:39 to 7:44 p.m.", "Houston, Fort Worth", "37 / 61 min", "D10 staffing"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA ATCSCC Advisory 089: DFW CDM ground stop, D10 staffing (Dec. 13, 2026, 2319Z)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12132026&advn=89" },
+      { "label": "FAA ATCSCC Advisory 001: DFW ground stop cancellation (Dec. 14, 2026, 0014Z)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=1" },
+      { "label": "FAA ATCSCC Advisory 006: second DFW CDM ground stop, D10 staffing (Dec. 14, 2026, 0054Z)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=6" },
+      { "label": "FAA ATCSCC Advisory 010: second DFW ground stop cancellation (Dec. 14, 2026, 0149Z)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=10" },
+      { "label": "FAA ATCSCC Advisory 079: national operations plan, D10 TRACON staffing trigger (Dec. 13, 2026, 2227Z)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12132026&advn=79" },
+      { "label": "FAA ATCSCC Advisory 037: TPA ground stop, thunderstorms (Dec. 14, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12142026&advn=37" },
+      { "label": "AirlineGeeks: ATC Staffing Problems Trigger Ground Stops at DFW (Dec. 14, 2026)", "url": "https://airlinegeeks.com/2026/12/14/atc-staffing-problems-trigger-ground-stops-at-dfw/" },
+      { "label": "AVweb: Controller Staffing Prompts Two DFW Ground Stops (Dec. 14, 2026)", "url": "https://avweb.com/aviation-news/staffing-prompts-two-dfw-ground-stops/" },
+      { "label": "The Contrail: DFW Ground Stop: Air Traffic Controller Shortage Tonight (Dec. 13, 2026)", "url": "https://www.thecontrail.org/dfw-ground-stop-air-traffic-controller-staffing/" }
+    ],
+    "imageCredit": {
+      "author": "Larry D. Moore",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dfw_tower_and_plane_2012.jpg"
+    }
+  },
+  {
+    "slug": "porter-pilots-serve-72-hour-strike-notice-walkout-possible-from-dec-17",
+    "title": "Porter Pilots Serve 72-Hour Strike Notice, Walkout Possible From Dec. 17",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T09:41:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/porter-pilots-serve-72-hour-strike-notice-walkout-possible-from-dec-17.jpg",
+    "imageAlt": "Porter Airlines De Havilland Dash 8-400 C-GLQE on approach to Billy Bishop Toronto City Airport",
+    "excerpt": "The Air Line Pilots Association served Porter Airlines with 72-hour strike notice at 7 p.m. ET on Monday, Dec. 14, so its roughly 920 pilots could walk off the job from about 7 p.m. ET on Thursday, Dec. 17. Porter says talks continue and it does not expect travel disruptions.",
+    "keyTakeaways": [
+      "ALPA filed 72-hour strike notice at 7 p.m. ET on Dec. 14. The earliest a strike could begin is about 7 p.m. ET on Thursday, Dec. 17, according to Global News.",
+      "ALPA represents about 920 Porter pilots, who are bargaining for their first contract. In a Dec. 4 vote, 93% backed a strike mandate, with 88.4% of eligible pilots voting.",
+      "Scheduling and wages are the main sticking points, the union says. Porter says it is in active negotiations and does not expect travel disruptions from the notice.",
+      "Porter has not announced pre-emptive cancellations. It has said passengers on flights cancelled because of a strike are eligible for refunds, according to Travel Market Report."
+    ],
+    "body": [
+      "The Air Line Pilots Association (ALPA) served Porter Airlines with a 72-hour strike notice on Monday, Dec. 14, putting a walkout by the Toronto-based carrier's pilots in play days before Canada's busiest travel week. The notice was filed at 7 p.m. ET, according to Global News, and the earliest the pilots could strike is about 7 p.m. ET on Thursday, Dec. 17. Global News said the union represents about 920 Porter pilots. Other outlets, including Open Jaw, put the number at about 900.",
+      "Porter says it does not expect the notice to disrupt flights. \"We remain in active negotiations and do not expect travel disruptions based on this notification,\" Porter spokesperson Brad Cicero said in a statement reported by Global News and Travel Market Report. As of Monday evening Porter had not announced pre-emptive cancellations, Travel Market Report said. Last week CEO Michael Deluce told Reuters that \"both parties are optimistic,\" according to Travel Market Report.",
+      "The union said on its bargaining website that it had served the company the notice, Global News reported. ALPA said it remains at the table and is committed to a fair first contract before the notice expires, Open Jaw reported. Capt. Brian Smith, who chairs the Porter ALPA Master Executive Council, said, \"If management leaves us no alternative, we are ready to act,\" according to Open Jaw. Thomas Hebb, the union's secretary-treasurer, told Global News, \"We have really done everything we can to try and avoid this.\"",
+      "Scheduling and wages are the main sticking points, according to the union. Hebb told Global News the pilots want predictable schedules and less reliance on forced overtime and extended duty. \"We need them to have scheduling rules where they know when they're coming to work,\" he said. ALPA has said significant gaps remain at the table, Open Jaw reported.",
+      "This is the pilots' first contract with Porter. They joined ALPA in August 2025, served notice to bargain in September 2025 and moved into federal conciliation in September 2026, according to Open Jaw. In a strike vote announced Dec. 4, 93% of votes cast backed a strike mandate, with 88.4% of eligible pilots voting. A 21-day cooling-off period ended Dec. 13. ALPA opened a strike centre in Mississauga the week before the notice and, in October, approved a US$2 million grant to support the pilots if job action became necessary, Open Jaw said.",
+      "The timing is tight. Canadian airports are preparing for the busiest travel week of the year starting Friday, Dec. 18, Global News reported. Porter operates about 15 flights a day in and out of Vancouver International Airport alone, according to a report by David Carrigg published on Yahoo News Canada. Rob Kokonis of AirTrav told Open Jaw he expects a deal. He said Porter may selectively cancel some longer-distance routes but he does not foresee a broad pre-emptive shutdown and lockout. McGill University's John Gradek noted that pilots at PAL Airlines and WestJet settled near their deadlines.",
+      "Ottawa could also step in. Federal labour ministers can use the Canada Labour Code to direct the Canada Industrial Relations Board to end a strike and impose arbitration, as happened about 12 hours into the Air Canada flight attendant strike in August 2025, Open Jaw noted. Bill C-39, which would give the labour minister explicit authority to end lawful strikes, is before the Senate and has not received royal assent.",
+      "For passengers, Porter has said that travellers whose flights are cancelled because of a strike are eligible for refunds, Travel Market Report reported. Under Canada's Air Passenger Protection Regulations, a large airline such as Porter must offer a refund of the unused portion of the ticket or rebook passengers on its next available flight or a partner's. If it cannot do so within 9 hours of the original departure, it must book them on a competing airline if seats are available, Global News explained. Global News advised against cancelling non-refundable tickets before any strike is called, since a passenger who cancels generally gets no refund."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We remain in active negotiations and do not expect travel disruptions based on this notification.",
+          "attribution": "Brad Cicero",
+          "role": "Director of communications, Porter Airlines"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Key dates in the Porter pilot dispute. Sources: Open Jaw, Global News, Travel Market Report.",
+          "headers": ["Date", "Event"],
+          "rows": [
+            ["Aug. 2025", "Porter pilots join ALPA"],
+            ["Sept. 2026", "Talks move to federal conciliation"],
+            ["Dec. 4, 2026", "93% of votes cast back a strike mandate"],
+            ["Dec. 13, 2026", "21-day cooling-off period ends"],
+            ["Dec. 14, 7 p.m. ET", "ALPA serves 72-hour strike notice"],
+            ["Dec. 17, about 7 p.m. ET", "Earliest possible strike"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Global News: Porter pilots file 72-hour notice, starting countdown to possible strike (Dec. 14, 2026)", "url": "https://globalnews.ca/news/12192705/porter-pilots-strike-notice/" },
+      { "label": "Open Jaw: Porter Pilots Issue 72-Hour Strike Notice (Dec. 14, 2026)", "url": "https://openjaw.com/newsroom/airline/2026/12/14/porter-pilots-issue-72-hour-strike-notice/" },
+      {
+        "label": "Travel Market Report: Porter Pilots Serve 72-Hour Strike Notice; Airline Says No Disruptions Expected (Dec. 14, 2026)",
+        "url": "https://www.travelmarketreport.com/canada/air/articles/porter-pilots-serve-72-hour-strike-notice"
+      },
+      {
+        "label": "Travel Market Report: Porter Pilots Make Progress in Contract Talks; What Customers Need To Know (Dec. 11, 2026)",
+        "url": "https://www.travelmarketreport.com/canada/air/articles/porter-pilots-make-progress-in-contract-talks-what-customers-need-to-know"
+      },
+      {
+        "label": "Global News: Porter Airlines possible strike timelines and passenger rights (Dec. 13, 2026)",
+        "url": "https://globalnews.ca/news/12190800/porter-airlines-possible-strike-timelines/"
+      },
+      {
+        "label": "Yahoo News Canada (David Carrigg): Porter Airlines pilots issue 72-hour strike notice (Dec. 15, 2026)",
+        "url": "https://ca.news.yahoo.com/porter-airlines-pilots-issue-72-050018253.html"
+      }
+    ],
+    "imageCredit": {
+      "author": "Fabian Roudra Baroi",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_(Dash8-400)_01.jpg"
+    }
+  },
+  {
+    "slug": "tsa-screens-2-26-million-on-sunday-down-12-7-for-decembers-widest-gap",
+    "title": "TSA Screens 2.26 Million on Sunday, Down 12.7% for December's Widest Gap",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-15T09:45:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-2-26-million-on-sunday-down-12-7-for-decembers-widest-gap.jpg",
+    "imageAlt": "Travelers queue at a TSA security checkpoint at New Orleans airport, seen from an upper level",
+    "excerpt": "TSA screened 2,258,258 people at airport checkpoints on Sunday, December 13, down 12.7% from the same Sunday last year, the widest year-over-year gap of any day so far this December. Over the latest seven days, checkpoint volumes ran 6.4% below 2025.",
+    "keyTakeaways": [
+      "TSA screened 2,258,258 people on Sunday, December 13, versus 2,586,427 on Sunday, December 14, 2025, a drop of 328,169 or 12.7% (FlightQuant calculation).",
+      "From Monday, December 7 through Sunday, December 13, TSA screened 15,522,189 people, 6.4% fewer than the 16,589,090 on the same weekdays a year earlier (FlightQuant calculation).",
+      "December to date (December 1 to 13), checkpoints screened 28,771,055 people, down 5.4% from 30,428,136 on the matching 2025 days (FlightQuant calculation). Every day this month has run below last year.",
+      "Weather waivers were in place at some airports that weekend, but TSA gives no reason for daily counts and no source has tied Sunday's drop to the weather."
+    ],
+    "body": [
+      "Airport checkpoints were noticeably quieter than a year ago on Sunday. The Transportation Security Administration screened 2,258,258 people on Sunday, December 13, according to its daily throughput page. On the same weekday a year earlier, Sunday, December 14, 2025, TSA screened 2,586,427. That is 328,169 fewer travelers, a decline of 12.7% (FlightQuant calculation: 2,258,258 / 2,586,427 = 0.873).",
+      "It is the widest year-over-year gap of December so far. From December 1 to 10, daily counts ran between 1.1% and 7.9% below the matching days of 2025. The two days before Sunday were also soft: Friday, December 11 came in at 2,468,760, down 6.9% from 2,651,654, and Saturday, December 12 at 2,043,097, down 5.3% from 2,157,148. FlightQuant compares each day with the same weekday 364 days earlier, so Sundays line up with Sundays.",
+      "Over the full week from Monday, December 7 through Sunday, December 13, TSA screened 15,522,189 people, an average of 2,217,456 a day. On the matching days a year earlier (December 8 to 14, 2025), it screened 16,589,090, or 2,369,870 a day. That is 1,066,901 fewer, a decline of 6.4% (FlightQuant calculation). The week before, December 4 to 10, ran 5.2% below 2025, so the gap widened.",
+      "Month to date, TSA screened 28,771,055 people from December 1 to 13, compared with 30,428,136 from December 2 to 14, 2025. That is 1,657,081 fewer, or 5.4% below last year (FlightQuant calculation). All 13 days were below the prior-year comparison day.",
+      "Weather was a factor for some flyers that weekend. As FlightQuant reported on Monday, JetBlue had a fee waiver for travel December 13 through 15 at five Florida airports, and Delta's waiver for 28 eastern airports covered travel on December 14 and 15. TSA does not explain its daily counts, and no source FlightQuant found has attributed Sunday's lower number to the weather, so the two coincided but are not linked on the record.",
+      "The softer numbers fit AAA's year-end outlook. On December 9, AAA forecast 7.94 million domestic air travelers between December 23 and January 3, down 1.9% from last year, and said average domestic round-trip airfare booked through AAA was $1,000, up 14%. The busiest stretch of the holidays is still ahead, and TSA's daily figures will show whether the gap narrows once the Christmas rush starts."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TSA checkpoint throughput, last 7 days vs. same weekday in 2025. Change is FlightQuant's calculation. Source: TSA checkpoint travel numbers, tsa.gov.",
+          "headers": ["2026 day", "Screened 2026", "2025 day", "Screened 2025", "Change"],
+          "rows": [
+            ["Mon Dec 7", "2,274,775", "Mon Dec 8", "2,470,751", "-7.9%"],
+            ["Tue Dec 8", "1,909,843", "Tue Dec 9", "1,977,202", "-3.4%"],
+            ["Wed Dec 9", "2,084,658", "Wed Dec 10", "2,160,994", "-3.5%"],
+            ["Thu Dec 10", "2,482,798", "Thu Dec 11", "2,584,914", "-4.0%"],
+            ["Fri Dec 11", "2,468,760", "Fri Dec 12", "2,651,654", "-6.9%"],
+            ["Sat Dec 12", "2,043,097", "Sat Dec 13", "2,157,148", "-5.3%"],
+            ["Sun Dec 13", "2,258,258", "Sun Dec 14", "2,586,427", "-12.7%"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "line",
+          "title": "TSA daily checkpoint throughput, December 2026 vs. same weekday 2025",
+          "categories": ["Dec 1", "Dec 2", "Dec 3", "Dec 4", "Dec 5", "Dec 6", "Dec 7", "Dec 8", "Dec 9", "Dec 10", "Dec 11", "Dec 12", "Dec 13"],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2209122, 2060916, 2338973, 2351432, 1893622, 2394801, 2274775, 1909843, 2084658, 2482798, 2468760, 2043097, 2258258]
+            },
+            {
+              "name": "2025 (same weekday, 364 days earlier)",
+              "data": [2233828, 2125688, 2437542, 2456311, 1987785, 2597892, 2470751, 1977202, 2160994, 2584914, 2651654, 2157148, 2586427]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA checkpoint travel numbers (tsa.gov). 2025 values are the same weekday 364 days earlier (Dec 2 to 14, 2025)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA: Checkpoint travel numbers, 2026", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "TSA: Checkpoint travel numbers, 2025", "url": "https://www.tsa.gov/travel/passenger-volumes/2025" },
+      {
+        "label": "AAA - The Auto Club Group: AAA national year-end holiday travel forecast (Dec. 9, 2026)",
+        "url": "https://newsroom.acg.aaa.com/sc-aaa-more-than-121-million-americans-will-travel-for-the-year-end-holidays"
+      },
+      { "label": "JetBlue: Travel alerts (Florida Weather fee waiver)", "url": "https://www.jetblue.com/travel-alerts" },
+      {
+        "label": "Delta Professional: Eastern United States Severe Weather, Bulletin 1 (Dec. 13, 2026)",
+        "url": "https://pro.delta.com/content/agency/us/en/news/exception-policy-archive/2026/december-2026/eastern-united-states-severe-weather---bulletin-1-.html"
+      },
+      {
+        "label": "FlightQuant: Delta, JetBlue, Southwest and American Waive Change Fees at 33 Airports",
+        "url": "https://flightquant.com/news/delta-jetblue-southwest-and-american-waive-change-fees-at-33-airports/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Tony Webster",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_at_Airport.jpg"
+    }
+  },
+  {
+    "slug": "state-department-opens-online-passport-applications-to-some-first-time-adults",
+    "title": "State Department Opens Online Passport Applications to Some First-Time Adults",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-15T09:45:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/state-department-opens-online-passport-applications-to-some-first-time-adults.jpg",
+    "imageAlt": "Front cover of a standard-issue 2024 United States passport book",
+    "excerpt": "Some Americans who need a full passport application, not a renewal, can now file it entirely online through America.gov, with a Login.gov face check and a video-recorded oath. The pilot starts with adults in the U.S. who are naturalized citizens or past passport holders who cannot renew, and the $35 execution fee still applies.",
+    "keyTakeaways": [
+      "GSA announced on December 11 that eligible Americans can apply for a U.S. passport entirely online through America.gov, under a State Department pilot for the DS-11 form that runs from November 16, 2026 to November 20, 2027 unless extended.",
+      "The first phase covers adults 18 and over located in the U.S. who either held a fully valid U.S. passport but cannot use the DS-82 renewal form, or are first-time applicants proving citizenship with a USCIS Certificate of Naturalization.",
+      "Applicants verify their identity through Login.gov, which includes a live photo compared with their ID using facial recognition, and record themselves reading the passport oath. The $35 execution fee still applies.",
+      "U.S.-born first-time applicants using a birth certificate are not in the first phase. The State Department says it expects to add them later, starting with states that choose to take part."
+    ],
+    "body": [
+      "For the first time, some Americans can file a full U.S. passport application without visiting a post office or passport acceptance facility. On December 11, the General Services Administration announced that eligible citizens can apply for a passport entirely online, only through America.gov, in a project with the National Design Studio and the State Department. Until now, only people eligible to renew with form DS-82 could apply online, according to the State Department's Federal Register notice. The new option moves the DS-11, the form used for first passports and for people who cannot renew by mail, online.",
+      "The service is a pilot, and a narrow one at first. The State Department's notice, published November 16, says the pilot runs from November 16, 2026 until November 20, 2027, unless extended, and will roll out in phases. It is limited to people 18 and over who have an ID that Login.gov accepts: a valid U.S. passport book or card, or a valid state, District of Columbia or territory driver's license or non-driver ID. Mobile driver's licenses do not count. The first phase covers adults located in the United States who were previously issued a fully valid U.S. passport but are not eligible to renew with the DS-82, and first-time adult applicants who prove citizenship with a Certificate of Naturalization issued by USCIS.",
+      "That leaves out the largest group of first-time applicants for now: people born in the U.S. who would use a birth certificate. The department says it expects to expand the pilot later to adults using a certified U.S. birth certificate issued by vital records offices in states that choose to participate, a USCIS Certificate of Citizenship or a Consular Report of Birth Abroad, and to eligible applicants overseas. Children are not covered. America.gov asks a series of screening questions first, including whether the applicant has urgent travel plans. People who do not qualify, including anyone whose application involves an affidavit or court order, are pointed to the paper process.",
+      "Identity checks replace the in-person visit. Eligible applicants sign in to Login.gov, GSA's sign-in service, and provide an ID, pass a liveness check, enter their Social Security number and address. The notice says the liveness check captures a live photo and that Login.gov compares the person with their identification documents using tools that include facial recognition. Back on America.gov, applicants confirm the details imported from Login.gov, fill in the rest of the form, upload a passport photo, choose the passport product and delivery type, and record a video of themselves reading the oath. A passport agent reviews the recording with the application before it is accepted. From there, the State Department says the application is adjudicated the same way as a paper DS-11, including citizenship checks against USCIS records, and the passport is mailed to the applicant.",
+      "Applying online does not remove the fee for having the application accepted. The notice says the $35 execution fee, normally paid when someone applies in person, will still be charged because the department still has to review the whole application, including the recorded oath and identity evidence. It says it will study the actual costs during the pilot and update its fee schedule if needed. Neither the GSA release nor the notice gives a processing time for online applications.",
+      "The scale of the potential change is large. The State Department processed 13,913,231 DS-11 applications in fiscal year 2025, and it estimates that completing one takes an average of 85 minutes. GSA says the launch is the first phase of a national rollout, with the goal of reaching every eligible American by the summer 2027 travel season. The State Department is taking public comments on the pilot at Regulations.gov under docket DOS-2026-1222.",
+      "For travelers, the practical point is timing. Anyone with a trip coming up who is not in the pilot's first groups, including most U.S.-born adults getting a first passport and all children, still has to apply in person."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Who can use the online DS-11 passport pilot. Source: U.S. Department of State, Federal Register notice 2026-23317 (Nov. 16, 2026).",
+          "headers": ["Applicant", "Phase"],
+          "rows": [
+            [
+              "Adult in U.S., held a fully valid U.S. passport, not eligible for DS-82 renewal",
+              "First phase"
+            ],
+            [
+              "First-time adult in U.S. with USCIS Certificate of Naturalization",
+              "First phase"
+            ],
+            [
+              "First-time adult with certified birth certificate from a participating state",
+              "Expected later"
+            ],
+            [
+              "Adult with USCIS Certificate of Citizenship or Consular Report of Birth Abroad",
+              "Expected later"
+            ],
+            ["Eligible applicants located overseas", "Expected later"],
+            ["Applicants under 18", "Not included"]
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "quote": {
+          "text": "Starting today, eligible Americans can apply for their first passport entirely online, from the device of their choice, marking the first phase of a national rollout with the goal of reaching every eligible American by the summer 2027 travel season.",
+          "attribution": "Joe Gebbia",
+          "role": "U.S. Chief Design Officer"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Department of State: Pilot for Online Version of Application for a U.S. Passport (Form DS-11), Federal Register notice 2026-23317 (Nov. 16, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/11/16/2026-23317/pilot-for-online-version-of-application-for-a-us-passport-form-ds-11"
+      },
+      {
+        "label": "GSA: GSA, Department of State, NDS Launch Historic Online Passport Application on America.gov (Dec. 11, 2026)",
+        "url": "https://gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026"
+      },
+      {
+        "label": "Nextgov/FCW: America.gov adds first-time passport application feature (Dec. 11, 2026)",
+        "url": "https://nextgov.com/digital-government/2026/12/americagov-adds-first-time-passport-application-feature/417735/"
+      },
+      {
+        "label": "Fox Business: New program lets eligible Americans apply for passports entirely online (Dec. 11, 2026)",
+        "url": "https://foxbusiness.com/politics/new-program-lets-eligible-americans-apply-passports-entirely-online"
+      }
+    ],
+    "imageCredit": {
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024-07-27_15_06_52_Front_cover_of_a_standard_issue_2024_United_States_passport_in_Ewing_Township,_Mercer_County,_New_Jersey.jpg"
+    }
   }
 ]

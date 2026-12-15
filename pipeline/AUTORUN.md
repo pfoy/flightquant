@@ -49,6 +49,7 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    message `newsroom: <label> <YYYY-MM-DD HH:MM> (N new, M updated)` + Co-Authored-By trailer. Never push.
 9. **Log.** One line in `pipeline/news_log.md`:
    `- YYYY-MM-DD HH:MM CET <label> | published N: <slugs> | updated M | covers fixed K | skipped: <reasons>`.
-10. **Top up.** CronList; every slot in the next 24h has a one-shot cron (`recurring: false`) with prompt
+10. **Schedule check.** CronList should show 5 recurring slot jobs (one per row of the table above) with prompt
    `FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
+   Recreate any that are missing (recurring, not one-shot; they die on logout and expire after 30 days). Never duplicate.
    Ask the owner questions in plain chat text, never in pop-up dialogs.

@@ -1,6 +1,6 @@
 # FlightQuant writer task (shared rules)
 
-You write news stories for FlightQuant (repo /Users/peterfoy/code/flightquant), an air travel news site. Today is Monday 2026-12-14 (machine clock is CET; US Eastern is 6 hours behind).
+You write news stories for FlightQuant (repo /Users/peterfoy/code/flightquant), an air travel news site. Today is Tuesday 2026-12-15 (machine clock is CET; US Eastern is 6 hours behind).
 
 READ FIRST: /Users/peterfoy/code/flightquant/pipeline/WRITER_BRIEF.md (the house rules; follow them exactly).
 Example of the finished JSON shape: /Users/peterfoy/code/flightquant/pipeline/tools/example_story.json
@@ -11,7 +11,7 @@ Hard rules:
 - If a site returns 403 or blocks you, do NOT work around it (no mirrors of that page, no caches, no archive.org, no proxies). Use another source instead, including credible reporting about it. Only SKIP if you cannot confirm the core fact from any credible source.
 - Never use a browser / Chrome tools. Use WebFetch/WebSearch/curl only.
 - Every number must be from a source you read. Re-check every calculation by hand. No invented reasons, quotes, routes, dates.
-- Before writing, check the lead is fresh (broke or moved in the last few days, Dec 10-14, 2026) and that people would want to read it. Viral and trending air-travel stories (incidents, fees, lawsuits, strikes, outages, big orders) are worth writing even without an agency trigger.
+- Before writing, check the lead is fresh (broke or moved in the last few days, Dec 11-15, 2026) and that people would want to read it. Viral and trending air-travel stories (incidents, fees, lawsuits, strikes, outages, big orders) are worth writing even without an agency trigger.
 - Desk (category) must be one of: Airlines & Routes, Airports & Operations, Fleet & Orders, TSA & Demand, Airline Finance, Passenger Rights & Loyalty.
 - publishedAt: leave it as the current UTC time; the merge tool overwrites it with the real publish time. Never backdate a story to when the news broke. Put event dates in the text ("on Dec. 7, American said...").
 - Cover: find a Wikimedia Commons photo showing the RIGHT airline and RIGHT aircraft type (or right airport/building). Search helper: python3 /Users/peterfoy/code/flightquant/pipeline/tools/commons_search.py "<query>" (keep queries slow, one at a time; supports "Category:..." names). Put it in "coverCandidate": "File:....jpg". Check the license is CC-BY/CC-BY-SA/CC0/PD via the Commons API imageinfo extmetadata. Do NOT run news_figures.py and do not touch src/data/news.json.
