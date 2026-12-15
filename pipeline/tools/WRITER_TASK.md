@@ -1,6 +1,6 @@
 # FlightQuant writer task (shared rules)
 
-You write news stories for FlightQuant (repo /Users/peterfoy/code/flightquant), an air travel news site. Today is Tuesday 2026-12-15 (machine clock is CET; US Eastern is 6 hours behind).
+You write news stories for FlightQuant (repo /Users/peterfoy/code/flightquant), an air travel news site. Today is Tuesday 2026-12-15. Machine time is CET, six hours ahead of US Eastern. Prioritize developments since the most recent slot in pipeline/news_log.md.
 
 READ FIRST: /Users/peterfoy/code/flightquant/pipeline/WRITER_BRIEF.md (the house rules; follow them exactly).
 Example of the finished JSON shape: /Users/peterfoy/code/flightquant/pipeline/tools/example_story.json

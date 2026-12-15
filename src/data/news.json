@@ -611,7 +611,12 @@
       {
         "label": "Ontario International Airport via AviationPros: American Airlines adds Ontario-Chicago service",
         "url": "https://www.aviationpros.com/airport-business/news/55389425/american-airlines-adds-ontario-chicago-service"
-      }
+      },
+      {
+        "label": "Houston Airports, Santo Domingo and Cartagena schedules",
+        "url": "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/houston-expands-its-gateway-to-latin-america-with-new-nonstop-flights/"
+      },
+      { "label": "Simple Flying, United’s December route launches", "url": "https://simpleflying.com/united-airlines-launches-5-international-routes-next-4-days/" }
     ],
     "imageCredit": {
       "author": "Rafitaxalapa",
@@ -623,6 +628,10 @@
       {
         "date": "2026-12-13",
         "text": "An earlier version said United was adding seasonal Washington Dulles to Liberia and Houston to Santo Domingo flights; those could not be confirmed and were removed. United's same-day Washington Dulles to Cartagena launch was added."
+      },
+      {
+        "date": "2026-12-15",
+        "text": "Houston Airports now confirms United will fly Houston to Santo Domingo three times a week from December 18 through January 3. Simple Flying reports daily Washington Dulles to Liberia, Costa Rica, flights from December 17 through January 4. We removed both routes on December 13 while seeking confirmation."
       }
     ]
   },
@@ -3455,6 +3464,341 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N7208U_B737_MAX_7,_Southwest,_Grant_County_08-29-24_(55178942589).jpg"
+    }
+  },
+  {
+    "slug": "faa-lists-66-minute-delay-at-sfo-and-holds-san-jose-bound-flights",
+    "title": "FAA Lists 66-Minute Average Delay at SFO and Holds San Jose Flights",
+    "category": "Airports & Operations",
+    "readTime": "2 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-lists-66-minute-delay-at-sfo-and-holds-san-jose-bound-flights.jpg",
+    "excerpt": "Low ceilings slowed arrivals at two Bay Area airports Tuesday morning. The FAA assigned departure times to flights bound for San Francisco and held flights headed to San Jose at their origins.",
+    "keyTakeaways": [
+      "The FAA put the average delay for San Francisco arrivals under its program at 1 hour and 6 minutes.",
+      "The longest delay listed for SFO was 3 hours and 46 minutes.",
+      "The San Jose ground stop had a listed end time of 10:30 a.m. Pacific."
+    ],
+    "body": [
+      "A passenger flying into San Francisco on Tuesday morning could face a wait of nearly four hours before takeoff. The Federal Aviation Administration listed a maximum delay of 3 hours and 46 minutes for flights in its San Francisco International Airport ground delay program at 9:38 a.m. Pacific on December 15.",
+      "The average was much shorter at 66 minutes. At nearby San Jose, the FAA took a different step for the same reason, low ceilings. It issued a ground stop for inbound flights.",
+      "The difference matters at the departure gate. Under a ground delay program, the FAA gives flights specific times to leave so they reach the destination at a pace the airport can handle. A flight with an assigned time can take off while the program is still in effect.",
+      "A ground stop holds affected flights at their departure airports for the duration of the stop. San Jose’s listed end time was the time to check for a change in the program. It gave passengers no guarantee that their plane would leave at 10:30.",
+      "The FAA had forecast low clouds in San Francisco in its Tuesday air traffic report. Travelers connecting there should check their inbound flight’s revised arrival against the next flight’s boarding time. The 66-minute figure applies to the program as a whole. An individual flight can run well ahead of that average or hours behind it."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Bay Area arrival controls at 9:38 a.m. Pacific on December 15. Source: FAA National Airspace System Status. Conditions can change.",
+          "headers": ["Airport", "FAA program", "Timing"],
+          "rows": [
+            ["San Francisco (SFO)", "Ground delay", "1 hr 6 min average, 3 hr 46 min maximum"],
+            ["San Jose (SJC)", "Ground stop", "Listed through 10:30 a.m. Pacific"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status, live airport feed (observed December 15 at 17:38 UTC)", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "FAA guide to ground delay programs and ground stops", "url": "https://www.fly.faa.gov/ais/Help/ais_message_help.html" },
+      { "label": "FAA Daily Air Traffic Report for December 15", "url": "https://www.faa.gov/newsroom/faa-daily-air-traffic-report" }
+    ],
+    "imageAlt": "Aerial view of San Francisco International Airport and its runways beside the bay",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "imageCredit": {
+      "author": "Daniel L. Lu (user:dllu)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_San_Francisco_International_Airport_dllu.jpg"
+    }
+  },
+  {
+    "slug": "cathay-pacific-opens-jfk-terminal-6-lounge-with-direct-boarding",
+    "title": "Cathay Pacific Opens JFK Terminal 6 Lounge With Direct Boarding",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/cathay-pacific-opens-jfk-terminal-6-lounge-with-direct-boarding.jpg",
+    "imageAlt": "Cathay Pacific Boeing 777-300ER B-KPP at New York JFK for flight CX831 to Hong Kong",
+    "excerpt": "Passengers near Gate 606 can board through a corridor inside Cathay's first New York lounge. The lounge closes between the afternoon and overnight departures.",
+    "keyTakeaways": [
+      "Cathay set December 15 for its move to JFK Terminal 6 and the opening of its first New York lounge.",
+      "The entrance is near Gate 606, less than three minutes from security by Cathay’s estimate.",
+      "The lounge opens at 5 a.m. and reopens at 8:45 p.m. for the overnight flight."
+    ],
+    "body": [
+      "Cathay Pacific opened its first New York lounge at John F. Kennedy International Airport on December 15, 2026. Passengers can walk from the lounge through a dedicated corridor, scan at a biometric boarding gate and step onto the jet bridge. Cathay says this is the first time it has offered direct boarding from any of its lounges.",
+      "Travelers with long connections should check the hours before heading to Gate 606 in Terminal 6. Cathay runs three daily round trips between New York and Hong Kong, but the lounge closes after the afternoon flight and reopens in the evening for the overnight departure.",
+      "On Cathay's Hong Kong service, first and business class passengers qualify under Oneworld rules. Travelers with Oneworld Sapphire or Emerald status can also use the business class lounge when flying economy on a qualifying flight. The alliance requires a member airline to market the flight and a member airline to operate it.",
+      "Sapphire and Emerald members can bring one guest traveling on a qualifying Oneworld flight. The alliance advises travelers to have their boarding pass and membership card ready and warns that lounges can limit entry at busy times.",
+      "Inside, Cathay reserves a separate seating area for its own first class passengers and Cathay Diamond members or higher. Elsewhere in the lounge, travelers can work in one of three enclosed rooms, order wonton noodles at the Noodle Bar or pick up a pastrami Reuben at the deli."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Cathay Pacific's published JFK lounge hours in New York time. Closing times follow the listed departures.",
+          "headers": ["Opens", "Scheduled close", "Flight"],
+          "rows": [
+            ["5 a.m.", "1:40 p.m.", "CX831"],
+            ["8:45 p.m.", "1:45 a.m. next day", "CX843"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cathay Pacific unveils its first New York lounge on December 14",
+        "url": "https://news.cathaypacific.com/cathay-pacific-unveils-its-first-lounge-in-new-york-at-jfk-s-new-terminal-6-elevating-the-journey-from-check-in-to-boarding"
+      },
+      { "label": "Cathay Pacific JFK lounge location, hours and facilities", "url": "https://www.cathaypacific.com/cx/en_US/destinations/lounges/new-york-jfk/cathay-pacific-lounge.html" },
+      { "label": "Oneworld lounge entry and guest rules", "url": "https://www.oneworld.com/airport-lounges" }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Airways_B777-367(ER),_B-KPP,_as_CX_831_JFK-HKG_(17950847904).jpg"
+    }
+  },
+  {
+    "slug": "american-offers-2000-aadvantage-miles-to-new-doordash-customers",
+    "title": "American Offers 2,000 AAdvantage Miles to New DoorDash Customers",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/american-offers-2000-aadvantage-miles-to-new-doordash-customers.jpg",
+    "imageAlt": "American Airlines Airbus A321 N109NN at New York's John F. Kennedy International Airport",
+    "excerpt": "New DoorDash customers can earn 2,000 miles on their first delivery. A discount or refund that brings the eligible subtotal below $20 can wipe out the reward.",
+    "keyTakeaways": [
+      "Link both accounts before placing the order. The offer runs through February 29, 2028.",
+      "The 2,000-mile offer replaces regular mileage earning on the first qualifying delivery.",
+      "Existing customers can earn 1 base mile and 1 Loyalty Point per eligible dollar on deliveries of $20 or more."
+    ],
+    "body": [
+      "American Airlines and DoorDash began awarding AAdvantage miles for deliveries on December 15, 2026. First-time DoorDash customers can earn 2,000 miles if they link their accounts before ordering and spend at least $20 on eligible items in their first delivery.",
+      "Check the subtotal after applying any promo code or account credit. DoorDash excludes taxes, tips and fees, so even a checkout total above $20 can fall short. Gift cards, alcohol, THC and hemp products also fall outside the calculation. Pickup orders earn nothing.",
+      "American says the regular rate is one base mile and one Loyalty Point per eligible dollar. DoorDash rounds the eligible amount on each qualifying order to the nearest dollar, rounding up at 50 cents. Its terms limit the new-customer offer to once per AAdvantage member and rule out earning the regular miles on that same delivery.",
+      "To enroll, sign in at aa.com and select DoorDash under “Offers from our partners.” In American's app, open Partners and select “Link Partner Account.” The terms cover deliveries in the 50 states and Puerto Rico through 11:59 p.m. Eastern on February 29, 2028.",
+      "DoorDash sends mileage credits to American five days after the order date. American can take another seven days to post the miles. A refund that drops the eligible subtotal below $20 cancels the reward, including the first-order bonus."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AAdvantage miles on completed deliveries with at least $20 in eligible purchases, according to DoorDash's offer terms.",
+          "headers": ["Customer", "Delivery", "Miles"],
+          "rows": [
+            ["New to DoorDash", "First order", "2,000"],
+            ["Returning customer", "Each qualifying order", "1 per eligible dollar"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Airlines announces DoorDash earning and account linking",
+        "url": "https://news.aa.com/news/news-details/2026/From-delivery-to-getaway-American-Airlines-and-DoorDash-introduce-new-AAdvantage-miles-benefit-AADV-12/default.aspx"
+      },
+      { "label": "DoorDash announces the AAdvantage partnership", "url": "https://about.doordash.com/en-us/news/doordash-and-american-airlines" },
+      {
+        "label": "DoorDash eligibility, exclusions and posting terms",
+        "url": "https://help.doordash.com/en-us/consumers/article/doordash-american-airlines-advantag-miles-earning-benefit-terms-and-conditions"
+      }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_A321-231,_N109NN,_as_AA_85_JFK-SFO_(18254348210).jpg"
+    }
+  },
+  {
+    "slug": "senators-ask-4-airlines-how-often-they-offer-automatic-refunds",
+    "title": "Senators Ask 4 Airlines How Often They Offer Automatic Refunds",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/senators-ask-4-airlines-how-often-they-offer-automatic-refunds.jpg",
+    "imageAlt": "Delta Air Lines ticket counters and self-service kiosks at Atlanta's airport in 2007",
+    "excerpt": "Five senators want American, Delta, Southwest and United to show how often passengers get a refund offer after a cancellation or significant delay and how long it takes to get the money back.",
+    "keyTakeaways": [
+      "The Dec. 15 inquiry covers disruptions dating back to May 2024.",
+      "Senators also asked the Transportation Department how it handles refund complaints.",
+      "After a passenger declines a replacement flight, the refund deadline for an eligible credit card purchase is 7 business days."
+    ],
+    "body": [
+      "Five U.S. senators asked the CEOs of American Airlines, Delta Air Lines, Southwest Airlines and United Airlines on Dec. 15 to explain how they issue automatic ticket refunds, Reuters reported. The senators also questioned Transportation Secretary Sean Duffy about enforcement.",
+      "One passenger told lawmakers it took several attempts over multiple days to get money back after a cancellation, according to CBS News. Under federal rules, a traveler who booked directly with the airline and declines all alternatives after a cancellation should get that money back without filing a claim.",
+      "Sens. Elizabeth Warren, Ed Markey, Richard Blumenthal, Bernie Sanders and Ron Wyden asked each airline to count cancellations and significant delays since May 2024 and report what share of affected passengers received an automatic refund offer, CBS News reported. They also asked for payment times and the instructions airlines give staff.",
+      "Whether a passenger takes the replacement flight matters. The Transportation Department says passengers who accept and fly the new itinerary give up the right to a ticket refund for that disruption. Passengers who choose a voucher or travel credit instead also give up the refund.",
+      "For a schedule change, the department measures a late arrival at the destination against the original itinerary. A domestic itinerary with a new scheduled arrival at least 3 hours later qualifies. For an international itinerary, the threshold is 6 hours. An earlier departure by the same margin also qualifies.",
+      "If an eligible traveler turns down the alternative, that decision starts the refund clock. The deadline depends on how the traveler paid.",
+      "The department told CBS News that passengers still waiting for a refund should check with their airline and can file a complaint with its Office of Aviation Consumer Protection."
+    ],
+    "visuals": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "Refund deadlines after declining an alternative, under 14 CFR § 260.2 and U.S. Department of Transportation guidance",
+          "headers": ["Original payment", "Refund due within"],
+          "rows": [
+            ["Credit card", "7 business days"],
+            ["Debit card, cash, check or other payment", "20 calendar days"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reuters via StreetInsider, Dec. 15 inquiry to airline CEOs",
+        "url": "https://www.streetinsider.com/Reuters/Democratic%2Bsenators%2Bwants%2Bairline%2BCEOs%2Bto%2Bdetail%2Bticket%2Brefund,%2Bflight%2Bissues/27477853.html"
+      },
+      { "label": "CBS News, passenger complaints and questions in the letters", "url": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/?intcid=CNR-01-0623" },
+      { "label": "U.S. Department of Transportation, ticket refunds and rebooking", "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds" },
+      { "label": "14 CFR § 260.2, prompt refund definition via Cornell Legal Information Institute", "url": "https://www.law.cornell.edu/cfr/text/14/260.2" }
+    ],
+    "imageCredit": { "author": "Atlantacitizen", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_check_in_at_ATL.jpg" }
+  },
+  {
+    "slug": "emirates-drops-march-28-a380-return-to-dulles-and-keeps-daily-777",
+    "title": "Emirates Drops March 28 A380 Return to Dulles and Keeps Daily 777",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/emirates-drops-march-28-a380-return-to-dulles-and-keeps-daily-777.jpg",
+    "imageAlt": "Emirates Boeing 777-300ER",
+    "excerpt": "Emirates will keep flying a Boeing 777 between Washington Dulles and Dubai next summer. Premium economy joins the route in January, according to Simple Flying.",
+    "keyTakeaways": [
+      "Emirates had planned to bring a 489-seat Airbus A380 back to Washington on March 28, 2027, Simple Flying reported.",
+      "The daily Dubai nonstop stays on a Boeing 777-300ER, with 24 premium economy seats scheduled from January 1.",
+      "The new cabin plan cuts first and business class from 90 seats combined to 48 per flight, by FlightQuant’s count."
+    ],
+    "body": [
+      "Emirates has dropped plans to bring the Airbus A380 back to Washington Dulles on March 28, 2027. The daily Dubai nonstop will stay on a Boeing 777-300ER next summer, Simple Flying reported on December 15, citing Emirates and flight schedule provider OAG.",
+      "Emirates told Simple Flying it reviewed how best to use its fleet and remains committed to Washington. The airline’s current timetable lists seven flights a week on the Boeing 777, with EK231 flying from Dubai to Dulles and EK232 returning to Dubai.",
+      "The A380 last served Dulles in August, according to Simple Flying. Emirates had planned a daily return with a 489-seat version of the double-decker. That aircraft would have offered 14 first class suites, 76 business class seats and 399 economy seats.",
+      "Washington passengers will gain a cabin option in January. Simple Flying reports that from January 1, Emirates plans to fly a four-class 777 with eight first class suites, 40 business class seats, 24 premium economy seats and either 256 or 260 economy seats.",
+      "That works out to 328 or 332 seats, depending on the economy layout. By FlightQuant’s calculation, each departure will have 157 to 161 fewer seats than the planned A380, including 42 fewer in first and business class combined."
+    ],
+    "sources": [
+      { "label": "Emirates, Washington Dulles and Dubai flight schedule", "url": "https://www.emirates.com/ae/english/destinations/iad/dxb/flights-from-washington-dc-to-dubai/" },
+      { "label": "Simple Flying, Emirates statement and OAG summer schedule", "url": "https://simpleflying.com/emirates-axes-all-airbus-a380-flights-on-major-us-route/" }
+    ],
+    "imageCredit": {
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emirates_Airlines,_Boeing_777-300ER.jpg"
+    },
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Seats per departure on the planned Dulles A380 and replacement 777. FlightQuant totals from cabin counts reported by Simple Flying.",
+          "headers": ["Cabin", "A380", "777-300ER"],
+          "rows": [
+            ["First", "14", "8"],
+            ["Business", "76", "40"],
+            ["Premium economy", "0", "24"],
+            ["Economy", "399", "256 or 260"],
+            ["Total", "489", "328 or 332"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "slug": "united-starts-3-seasonal-routes-dec-17-to-19-two-ending-in-early-january",
+    "title": "United Starts 3 Seasonal Routes Dec. 17 to 19, Two Ending in Early January",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/united-starts-3-seasonal-routes-dec-17-to-19-two-ending-in-early-january.jpg",
+    "imageAlt": "United Airlines Boeing 737 MAX 9 N77585 at Los Angeles International Airport",
+    "excerpt": "Flights from Dulles to Liberia and Houston to Santo Domingo run through the holidays. Denver gets Saturday nonstops to Turks and Caicos through April.",
+    "keyTakeaways": [
+      "United plans daily flights from Washington Dulles to Liberia, Costa Rica, from December 17 through January 4, Simple Flying reports.",
+      "Houston to Santo Domingo runs three times a week from December 18 through January 3, according to Houston Airports.",
+      "Denver’s first nonstop to Providenciales starts December 19 and runs Saturdays through April 24."
+    ],
+    "body": [
+      "United Airlines starts three seasonal nonstops in three days this week. The holiday schedules from Houston to Santo Domingo and Washington Dulles to Liberia, Costa Rica, end in early January. Denver travelers get a longer season to Turks and Caicos, but only one departure each week.",
+      "The first to start is Dulles to Liberia on December 17. United plans daily Boeing 737 MAX 9 flights through January 4, 2027, according to Simple Flying. The outlet expects the service to resume in May.",
+      "Houston Airports says United will fly from George Bush Intercontinental to Santo Domingo in the Dominican Republic three times a week from December 18 through January 3. Simple Flying lists the Boeing 737 MAX 8 for that route.",
+      "The longer season belongs to Denver. On December 19, United opens the airport’s first nonstop to Providenciales in Turks and Caicos. Denver International Airport says the Boeing 737 MAX 9 flight takes five hours outbound and runs on Saturdays through April 24. Simple Flying reports that the return also runs only on Saturdays.",
+      "The seasonal flights are part of a group of five international routes starting this week, according to Simple Flying. The other two connect Houston and Dulles with Cartagena, Colombia, beginning December 17. Houston Airports lists four weekly flights from Houston and says that service runs year-round."
+    ],
+    "sources": [
+      {
+        "label": "Denver International Airport, first nonstop to Turks and Caicos",
+        "url": "https://www.flydenver.com/press-release/united-announces-new-winter-service-to-turks-and-caicos-from-denver-international-airport/"
+      },
+      {
+        "label": "Houston Airports, Santo Domingo and Cartagena schedules",
+        "url": "https://www.fly2houston.com/airport-business/newsroom/press-releases/item/houston-expands-its-gateway-to-latin-america-with-new-nonstop-flights/"
+      },
+      { "label": "Simple Flying, United’s December route launches", "url": "https://simpleflying.com/united-airlines-launches-5-international-routes-next-4-days/" }
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United’s December launches from Houston and Denver, according to Houston Airports and Denver International Airport",
+          "headers": ["From", "To", "First flight", "Frequency", "Season ends"],
+          "rows": [
+            ["Houston", "Cartagena", "Dec. 17", "4 weekly", "Year-round"],
+            ["Houston", "Santo Domingo", "Dec. 18", "3 weekly", "Jan. 3"],
+            ["Denver", "Providenciales", "Dec. 19", "Saturdays", "April 24"]
+          ]
+        }
+      }
+    ],
+    "imageCredit": {
+      "author": "Liam Thompson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N77585_@_LAX,_2026-09-07.jpg"
+    }
+  },
+  {
+    "slug": "delta-drops-seattle-to-tokyo-narita-flights-from-winter-2027-schedule",
+    "title": "Delta Drops Seattle to Tokyo Narita Flights From Winter 2027 Schedule",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-15T17:43:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/delta-drops-seattle-to-tokyo-narita-flights-from-winter-2027-schedule.jpg",
+    "imageAlt": "Delta Air Lines Airbus A330-900neo N402DX departing Boston",
+    "excerpt": "Delta still plans to start daily flights on March 27. Travelers can book the new nonstop only through late October, according to One Mile at a Time.",
+    "keyTakeaways": [
+      "Delta plans to fly daily from Seattle to Tokyo Narita starting March 27, 2027.",
+      "One Mile at a Time found no flights for sale beyond late October 2027 on the new route.",
+      "Delta already serves a second Tokyo airport, Haneda, nonstop from Seattle."
+    ],
+    "body": [
+      "Delta Air Lines has taken its new Seattle to Tokyo Narita nonstop off sale for winter, months before the first flight. On December 14, One Mile at a Time reported that the airline’s schedule now shows flights only through late October 2027.",
+      "The change leaves a gap for travelers planning a fall trip that straddles the end of October. Even if they can book the outbound nonstop to Narita, they may need to fly home from a different airport or choose a different airline for the return.",
+      "Delta’s August 7 announcement put the first departure from Seattle on March 27, 2027. The airline said it would fly daily using an Airbus A330-900neo with Delta One, Premium Select, Comfort and Main cabins.",
+      "Seattle passengers already have another Delta nonstop to Tokyo. The airline serves Haneda from Seattle, as well as from Atlanta, Detroit, Minneapolis-St. Paul, Los Angeles and Honolulu, according to the announcement.",
+      "One Mile at a Time credited Enilria with spotting the schedule change. Delta has yet to explain the shorter booking window, The Aviation Hub reported on December 15. Whether the Narita flights will return the following summer remains open."
+    ],
+    "sources": [
+      { "label": "Delta Air Lines, Seattle to Narita launch and aircraft", "url": "https://news.delta.com/new-way-tokyo-delta-launch-new-seattle-tokyo-narita-service-march-2027" },
+      { "label": "One Mile at a Time, December 14 schedule review", "url": "https://onemileatatime.com/news/delta-axing-tokyo-narita-flights-before-route-lauches/" },
+      { "label": "The Aviation Hub, December 15 booking update", "url": "https://theaviationhub.co.uk/delta-narita-flights-from-seattle-look-summer-only/" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A330-900_N402DX_departing_Boston_June_2025_2.jpg"
     }
   }
 ]

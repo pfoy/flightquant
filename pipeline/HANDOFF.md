@@ -17,12 +17,12 @@ Google "scaled content" rules are the main risk.
 - `pipeline/news_log.md` (one line per slot: read the last ~8 lines first), `pipeline/carryover.txt`
   (leads waiting on a trigger), `pipeline/evergreen/CATEGORY_KING.md` (data-asset plan, only when asked).
 
-## Schedule (PAUSED by the owner 2026-12-15 16:30 CET for usage)
-No crons are running. To resume, only when the owner says so: create 5 RECURRING CronCreate jobs
-(weekdays 37 15, 7 19, 37 23; weekends 7 16, 7 23; CET) with prompt
-`FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
-They are session-only (die on logout/restart) and expire after 30 days. On resume, run one catch-up slot
-covering the gap since the last news_log line.
+## Schedule
+Five recurring macOS LaunchAgents use machine time and the slot table in AUTORUN.md.
+Run `python3 pipeline/tools/newsroom_schedule.py` to check them or add `--ensure` to restore missing jobs.
+Jobs run Codex CLI with live search and automatic approval review while the user is logged in.
+They persist across sessions. A missed slot can run on wake. Logs go to ~/Library/Logs/FlightQuant/.
+Never add a second scheduler. After a pause, catch up from the last news_log line.
 
 ## Owner rules (standing)
 - Short, plain-language reports. Ask questions in plain chat text, never pop-up dialogs.
@@ -38,11 +38,21 @@ covering the gap since the last news_log line.
 - Deploy: `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`, then
   curl each new page for 200 (a fresh deploy can 404 for ~30s; retry with ?v=random).
 - Commit with author+committer "Peter Foy" <peterfoy@Peters-MacBook-Pro.local>, trailer
-  `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`. Stage only your own files. NEVER push.
+  `Co-Authored-By: OpenAI Codex <noreply@openai.com>`. Stage only your own files. NEVER push.
 - Read only: never modify the dollarquant or blockdecode repos (sister-site patterns live there).
 - Never put the owner's email or personal details in external requests.
 
-## State at handoff
+## Release baseline after the December 15 catch-up
+Production e87c4086 has 60 articles. Check the latest deployment and news_log before each run.
+For this deployment we extracted commit 9592e09 into a clean temporary directory, overlaid
+the committed newsroom public assets, src/data/news.json, src/components/PhotoCredit.astro
+and src/lib/content.ts from main, then applied the main diff since d500f9f for
+src/pages/airlines/[ticker].astro and src/pages/sitemap-index.xml.ts to retain the product links.
+We preserved the existing full-height passport cover from production. Use the same approach
+while production is on this baseline. Compare against production before publishing, especially
+if another session has deployed. Include the slot's FAA, METAR and TSA snapshots in the build.
+
+## Historical state at handoff
 - Last slot: 2026-12-15 16:16 CET Morning (commit 050aa5b). 53 stories live; all QA-passing.
 - Today published: JFK El Al/Endeavor collision (+FAA update), JAL ORD rejected takeoff, DFW D10 staffing
   stops (first Gemini cover), Porter strike notice, TSA Sunday -12.7% (+Monday update), online passports,

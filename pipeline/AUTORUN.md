@@ -1,6 +1,6 @@
 # FlightQuant newsroom slot (adapted from DollarQuant's pipeline/AUTORUN.md, read-only there)
 
-Each run is one slot. The cron prompt names it. Times are CET (machine time); ET = CET - 6h.
+Each run is one slot. The scheduled prompt names it. Times are CET (machine time); ET = CET - 6h.
 
 | Days | CET | ET | Label | Focus |
 |---|---|---|---|---|
@@ -20,6 +20,8 @@ document is great when there is one; credible named reporting is fine, especiall
 invent a figure. Quality beats volume; Google's scaled-content rules are the main risk.
 
 1. **Tree.** `cd /Users/peterfoy/code/flightquant && git status --short`. Stage only your own files.
+   Read the last 10 lines of pipeline/news_log.md and pipeline/carryover.txt. Set the date in
+   pipeline/tools/WRITER_TASK.md to today and cover the gap since the last slot.
 2. **Data.** `python3 scripts/fetch_data.py faa tsa metar`. Read `src/data/faa_status.json`: only
    `kind: delay|closure` count as disruption.
 3. **Gather.** Federal Register (DOT/FAA, last 2 days, skip routine airspace/SIAP), DOT/FAA/NTSB/TSA
@@ -54,14 +56,16 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    - Look at it: no fake lettering, logos, liveries, mangled aircraft (wrong engine count, extra wings). Redo if off.
    - Install: `python3 pipeline/tools/gemini_cover.py <slug> <file> --alt "<what it shows>"`.
    - Chrome not connected or Gemini at its limit: publish with the closest honest Commons photo, log `covers todo: <slugs>`.
-7. **Build + deploy.** `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`,
+7. **Build + deploy.** Exclude unrelated product edits. If the tree has other work, reproduce the live
+   build in a separate directory and verify it against production before applying the newsroom changes.
+   Preserve existing pages and assets. Never deploy from a mixed working tree.
+   `npm run build && npx wrangler pages deploy dist --project-name flightquant --branch main`,
    then `curl -s -o /dev/null -w "%{http_code}" https://flightquant.com/news/<slug>/` = 200 for each.
 8. **Commit.** `GIT_AUTHOR_NAME="Peter Foy" GIT_AUTHOR_EMAIL="peterfoy@Peters-MacBook-Pro.local"
    GIT_COMMITTER_NAME="Peter Foy" GIT_COMMITTER_EMAIL="peterfoy@Peters-MacBook-Pro.local" git commit ...`,
    message `newsroom: <label> <YYYY-MM-DD HH:MM> (N new, M updated)` + Co-Authored-By trailer. Never push.
 9. **Log.** One line in `pipeline/news_log.md`:
    `- YYYY-MM-DD HH:MM CET <label> | published N: <slugs> | updated M | covers fixed K | skipped: <reasons>`.
-10. **Schedule check.** CronList should show 5 recurring slot jobs (one per row of the table above) with prompt
-   `FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
-   Recreate any that are missing (recurring, not one-shot; they die on logout and expire after 30 days). Never duplicate.
-   Ask the owner questions in plain chat text, never in pop-up dialogs.
+10. **Schedule check.** Run `python3 pipeline/tools/newsroom_schedule.py --ensure` on the Mac.
+    It checks the five recurring LaunchAgents and restores missing jobs. Never duplicate them with cron.
+    Ask the owner questions in plain chat text, never in pop-up dialogs.
