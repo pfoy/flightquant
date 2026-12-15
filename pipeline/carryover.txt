@@ -2,5 +2,9 @@
 2026-12-14 | DOT Dec 11 enforcement notice on Nov 13 ground-stop tarmac-delay reporting | write only if it appears on regulations.gov or Federal Register (transportation.gov is 403)
 2026-12-14 | Ryanair/APEXX ~500k passenger data breach | write only if Ryanair, APEXX or Irish DPC posts a statement
 2026-12-14 | ROTOR Act (H.R. 7613): if House passes Senate version or it lands in year-end package, add update to 2031-ads-b-in-mandate story
-2026-12-14 | Delta/Fetcherr/Sabre surveillance-pricing class action (Forman v. Delta, 1:26-cv-07320, N.D. Ga., filed Dec 1) | write if complaint reachable via a sanctioned source (CourtListener 403/401) or Delta posts a statement; context: FTC personalized pricing inquiry (Oct 2026), Delta Pallone letter (Sept 2026)
+2026-12-14 | [WRITTEN 2026-12-14 as delta-sued-by-8-customers...; only update now] Delta/Fetcherr/Sabre surveillance-pricing class action (Forman v. Delta, 1:26-cv-07320, N.D. Ga., filed Dec 1) | write if complaint reachable via a sanctioned source (CourtListener 403/401) or Delta posts a statement; context: FTC personalized pricing inquiry (Oct 2026), Delta Pallone letter (Sept 2026)
 2026-12-18 | CDC international-arrival attestation requirement runs through Dec 18 unless extended (Ebola; DRC/Uganda/South Sudan entry suspension renewed Dec 10, FR 2026-25288) | write if CDC extends or lets it lapse (Federal Register / cdc.gov)
+2026-12-15 | Porter pilots can strike from ~7 p.m. ET Thu Dec 17 | update porter-pilots-serve-72-hour-strike-notice story if strike, deal, lockout or federal intervention
+2026-12-15 | JFK El Al/Endeavor ground collision: FAA investigating | update el-al-787 story on NTSB involvement or findings
+2026-12-15 | held: data-staging/held/judge-backs-american-...json (AA award small-claims ruling, single interested blogger) | publish only if case name/judge/docket surfaces
+2026-12-15 | Boeing Nov orders/deliveries post 2nd Tuesday (Dec 8 already passed? check investors.boeing.com); Airbus Dec numbers ~Jan 8
