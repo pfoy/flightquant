@@ -66,6 +66,7 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    message `newsroom: <label> <YYYY-MM-DD HH:MM> (N new, M updated)` + Co-Authored-By trailer. Never push.
 9. **Log.** One line in `pipeline/news_log.md`:
    `- YYYY-MM-DD HH:MM CET <label> | published N: <slugs> | updated M | covers fixed K | skipped: <reasons>`.
-10. **Schedule check.** Run `python3 pipeline/tools/newsroom_schedule.py --ensure` on the Mac.
+10. **Schedule check.** Local scheduling is paused while the owner runs the newsroom elsewhere.
+    Do not recreate local jobs during this pause. Only after explicit local resumption, run `python3 pipeline/tools/newsroom_schedule.py --ensure` on the Mac.
     It checks the five recurring LaunchAgents and restores missing jobs. Never duplicate them with cron.
     Ask the owner questions in plain chat text, never in pop-up dialogs.

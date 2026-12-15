@@ -17,8 +17,11 @@ Google "scaled content" rules are the main risk.
 - `pipeline/news_log.md` (one line per slot: read the last ~8 lines first), `pipeline/carryover.txt`
   (leads waiting on a trigger), `pipeline/evergreen/CATEGORY_KING.md` (data-asset plan, only when asked).
 
-## Schedule
-Five recurring macOS LaunchAgents use machine time and the slot table in AUTORUN.md.
+## Schedule (paused locally on December 15, 2026)
+The owner moved newsroom runs elsewhere. All five local jobs were unloaded and archived.
+Do not enable them unless the owner explicitly resumes local scheduling.
+
+When enabled, five recurring macOS LaunchAgents use machine time and the slot table in AUTORUN.md.
 Run `python3 pipeline/tools/newsroom_schedule.py` to check them or add `--ensure` to restore missing jobs.
 Jobs run Codex CLI with live search and automatic approval review while the user is logged in.
 They persist across sessions. A missed slot can run on wake. Logs go to ~/Library/Logs/FlightQuant/.
