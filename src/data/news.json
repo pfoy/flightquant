@@ -4634,5 +4634,217 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:A7-AHX_Airbus_A320-232_A320_-_QTR_(18665792370).jpg"
     }
+  },
+  {
+    "slug": "researchers-say-a-hackers-server-exposed-742-000-frontier-booking-records",
+    "title": "Researchers Say a Hacker's Server Exposed 742,000 Frontier Booking Records",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-16T21:12:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/researchers-say-a-hackers-server-exposed-742-000-frontier-booking-records.jpg",
+    "imageAlt": "Frontier Airlines Airbus A321neo N653FR departing Boston Logan from Runway 22R",
+    "excerpt": "Cybernews researchers say more than 742,000 Frontier Airlines booking records from 2018 through September 2026, some with full payment card details, sat on a publicly accessible server tied to a hacker. Frontier has not publicly confirmed the exposure.",
+    "keyTakeaways": [
+      "Cybernews researchers say they found more than 742,000 Frontier booking records in nine reservation data files on an unsecured server on Sept. 15, Simple Flying reported on Dec. 16.",
+      "The records reportedly include names, addresses, phone numbers, email addresses, booking references, airports and booking dates; some held full payment card details.",
+      "Frontier had not publicly confirmed the exposure and did not immediately respond to Simple Flying. No SEC cybersecurity filing (Form 8-K Item 1.05) appears on EDGAR as of Dec. 16.",
+      "Separately, a federal court order says Frontier breaches on May 12 and June 3, 2026 compromised data of at least 11,482 people, including Social Security numbers."
+    ],
+    "body": [
+      "Researchers at the security news site Cybernews say they found more than 742,000 Frontier Airlines booking records, dating from 2018 through September 2026, on a publicly accessible server that Simple Flying described as belonging to a hacker. Simple Flying reported the findings on Wednesday, Dec. 16. Frontier has not publicly confirmed that the records are genuine or said how they were taken, and Simple Flying said the airline did not immediately respond to its request for comment.",
+      "According to Simple Flying's account of the research, the records include full names and addresses, telephone numbers, email addresses, booking reference numbers, departure and arrival airports, and booking and modification dates. Some records also contained full payment card details. The number of payment cards involved is not known, and Simple Flying noted that the number of booking records does not establish how many individual passengers were affected.",
+      "The researchers said they discovered the unsecured server on Sept. 15 and found the data spread across nine reservation data files. The server was no longer publicly accessible on Sept. 25, and the researchers notified Frontier of their findings on Oct. 2, Simple Flying reported. Cybernews suspects an older version of the Umbraco content management system was involved; that version reached end of support in September 2023. Frontier has not confirmed that explanation. A second security tracker, Threat Watch by Helix Cyber, logged the incident on Dec. 16 under a headline describing 742,000 stolen booking records.",
+      "No formal disclosure has surfaced. Public companies must report material cybersecurity incidents to the SEC on Form 8-K under Item 1.05. Frontier Group Holdings' filings on EDGAR show no such report as of Dec. 16; the 8-K it filed that day covers a material agreement and a financial obligation, not a cyber incident (FlightQuant's check of EDGAR). FlightQuant did not find a state attorney general notice tied to these booking records.",
+      "It is not Frontier's first data problem this year. A federal court order in Denver, filed Oct. 13, says the consolidated class action Bennett v. Frontier Airlines arises from data breaches Frontier sustained on May 12 and June 3, 2026, which compromised the names, addresses, Social Security numbers, driver's license numbers and other personal information of at least 11,482 people. The order says Frontier did not notify affected people until July 9. The court appointed interim co-lead class counsel and stayed the case pending mediation. Frontier also issued a separate data incident notice on Oct. 2 about its customer care database, Simple Flying reported. No link between those incidents and the 742,000 records has been established.",
+      "Frontier has also warned passengers about scam emails. In early November it posted a notice saying it is \"aware of an active email phishing campaign targeting our customers.\" The notice says Frontier will never contact customers to ask them to revalidate or confirm a flight or reservation, re-enter or confirm credit card information, or provide payment information to receive a refund.",
+      "What travelers can do: Frontier's notice tells customers not to click links or buttons in suspicious messages, not to enter card, login or personal details, and to review any reservation by going to Frontier's website or app directly. Anyone who gave payment information in response to a suspicious email should contact their card issuer or bank, the notice says, and customers with questions can call Frontier at 801-401-9000. Simple Flying also advises Frontier customers to monitor their financial accounts."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Timeline of the reported exposure. Sources: Simple Flying (Cybernews findings), Threat Watch by Helix Cyber.",
+          "headers": ["Date", "Event"],
+          "rows": [
+            ["2018 to Sept. 2026", "Period covered by the booking records"],
+            ["Sept. 15, 2026", "Researchers find the unsecured server"],
+            ["Sept. 25, 2026", "Server no longer publicly accessible"],
+            ["Oct. 2, 2026", "Researchers notify Frontier"],
+            ["Dec. 16, 2026", "Findings published; Frontier has not confirmed"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Frontier Airlines does not email customers requesting flight, reservation, payment or contact detail information.",
+          "attribution": "Frontier Airlines",
+          "role": "Phishing awareness notice, flyfrontier.com"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Hacker exposes 742,000 Frontier Airlines booking records dating to 2018, researchers say (Dec. 16, 2026)",
+        "url": "https://simpleflying.com/hacker-exposes-742000-frontier-airlines-booking-records-2018-researchers/"
+      },
+      {
+        "label": "Threat Watch by Helix Cyber: Frontier Airlines misconfigured server exposes 742,000 stolen booking records (Dec. 16, 2026)",
+        "url": "https://helix.ml/threat-watch/i/frontier-airlines-misconfigured-server-exposes-742-000-stolen-booking-records-with-full-payment-card-data"
+      },
+      {
+        "label": "U.S. District Court for the District of Colorado: Order in Bennett v. Frontier Airlines, No. 26-cv-03129 (Oct. 13, 2026)",
+        "url": "https://www.govinfo.gov/content/pkg/USCOURTS-cod-1_26-cv-03129/pdf/USCOURTS-cod-1_26-cv-03129-0.pdf"
+      },
+      { "label": "Frontier Airlines: Beware of Phishing Scams notice", "url": "https://www.flyfrontier.com/phishing-awareness" },
+      { "label": "SEC EDGAR: Frontier Group Holdings filings", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001670076&type=8-K" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_A321neo_N653FR_departing_Boston_Dec_2024_1.jpg"
+    }
+  },
+  {
+    "slug": "summer-2027-schedules-drop-23-us-europe-routes-but-10-are-swaps-or-norse-exits",
+    "title": "Summer 2027 Schedules Drop 23 US-Europe Routes, but 10 Are Swaps or Norse Exits",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-16T21:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/summer-2027-schedules-drop-23-us-europe-routes-but-10-are-swaps-or-norse-exits.jpg",
+    "imageAlt": "American Airlines Boeing 777-200ER N774AN climbing after takeoff from London Heathrow, bound for Miami, September 2024",
+    "excerpt": "Thirteen airlines, including American, Delta and United, have 23 US-Europe routes from summer 2026 that are missing from their summer 2027 schedules, according to a Simple Flying schedule analysis published Dec. 16. Several are moves to another airport or sister airline rather than lost service, and total US-Europe flying is still set to grow.",
+    "keyTakeaways": [
+      "A Simple Flying analysis of summer 2027 schedules, published Dec. 16, lists 23 US-Europe routes flown in summer 2026 that will not operate next summer, across 13 airlines. The article's text says 22 routes; its table lists 23.",
+      "US airlines on the list: American (Dallas/Fort Worth-Zurich), Delta (Detroit-Keflavik) and United (Washington Dulles-Keflavik). Delta has announced daily Boston-Keflavik flights from April 12, 2027.",
+      "At least 6 of the 23 are not lost city pairs: Lufthansa hands its 2 Seattle routes to sister airline Discover, British Airways moves Tampa and Orlando flights between London airports, and Delta swaps Detroit for Boston to Iceland. Four more belong to Norse Atlantic, which halted all flights in late November.",
+      "Total US-Europe flying is still up 3% on summer 2026, with an average of 600 daily departures scheduled, according to the same analysis."
+    ],
+    "body": [
+      "Thirteen airlines, including American, Delta and United, have dropped 23 US-Europe routes they flew in summer 2026 from their summer 2027 schedules, according to an analysis of airline schedules published by Simple Flying on December 16. The article does not name the schedule data it used, and it describes the schedule as \"subject to a little fine-tuning.\" Not every route on the list was announced as a cut by the airline: several are flights moving to a different airport or a sister carrier, and some ended months ago.",
+      "The overall picture is still growth. According to the analysis, an average of 600 daily departures are scheduled between the US and Europe in summer 2027, and activity is up 3% from summer 2026. It says July 2027 is set to have more flights than any other month on record. Northern-hemisphere airlines switch to summer schedules on March 28, 2027. The article's text refers to 22 routes ending, while its table lists 23; FlightQuant counted the 23 rows below.",
+      "The three US airlines on the list each lose one route. American's Dallas/Fort Worth-Zurich flight and United's Washington Dulles-Reykjavik Keflavik flight do not appear for summer 2027, according to Simple Flying. Delta's Detroit-Keflavik route is replaced by Boston: Delta announced daily Boston-Reykjavik flights on Boeing 757-200s from April 12 through October 30, 2027. As recently as August 31, AeroRoutes reported that Delta's summer 2027 filings still included Detroit-Keflavik, rising to daily from May 28, 2027, so the Detroit flight was dropped after that.",
+      "Some of the cuts were confirmed by the airlines months ago. Aer Lingus said in July it would end Dublin-Denver after September 28, Dublin-Minneapolis/St. Paul after October 24 and Dublin-Las Vegas after December 3, 2026, according to Aviation Week, and offered affected passengers reaccommodation or refunds. Air France filed schedule changes for Paris Charles de Gaulle-Denver and closed reservations for summer 2027, AeroRoutes reported on September 29; the route had been filed at 3 weekly Boeing 777-200ER flights from April 26, 2027.",
+      "Seattle keeps its Lufthansa Group flights under a different name. Lufthansa filed to hand both Seattle routes to its leisure airline Discover, according to AeroRoutes: Frankfurt-Seattle from March 28, 2027 with an Airbus A330-300 in place of an A350-900, 5 weekly and then daily from May 1, and Munich-Seattle from April 7, 3 weekly and then 6 weekly from April 26. British Airways is also shifting rather than leaving: Simple Flying says London Gatwick-Tampa moves to Heathrow and a temporary Heathrow-Orlando flight is being consolidated at Gatwick.",
+      "Four routes on the list belonged to Norse Atlantic, the low-cost long-haul airline that canceled all flights and stopped selling tickets in late November, with its main Norwegian operating unit moving to file for bankruptcy, according to AirlineGeeks. Its Athens, London Gatwick and Rome flights to New York JFK and its Gatwick-Orlando route are on Simple Flying's list.",
+      "The rest are European carriers trimming US leisure routes, per Simple Flying: Level ends its three Barcelona routes to Boston, Los Angeles and San Francisco; Neos ends Milan Malpensa and Palermo to New York JFK; Edelweiss ends Zurich-Las Vegas; Virgin Atlantic ends Manchester-Las Vegas; and Discover's Frankfurt-Fort Myers flight ends April 2, 2027. FlightQuant did not find statements from these airlines confirming the summer 2027 exits.",
+      "For travelers, the practical point is that schedules for next summer can still change, and a route missing from a schedule does not by itself cancel a booked flight. Anyone holding a ticket on one of these routes should check the booking with the airline, since airlines generally offer rebooking or a refund when they cancel service."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "US-Europe routes flown in summer 2026 that are not scheduled for summer 2027. Source: Simple Flying schedule analysis, Dec. 16, 2026; notes from Simple Flying, Aviation Week, AeroRoutes and AirlineGeeks.",
+          "headers": ["Airline", "Route", "Note"],
+          "rows": [
+            ["Aer Lingus", "Dublin-Denver", "Ended Sept. 2026"],
+            ["Aer Lingus", "Dublin-Minneapolis", "Ended Oct. 2026"],
+            ["Aer Lingus", "Dublin-Las Vegas", "Ended Dec. 2026"],
+            ["Air France", "Paris CDG-Denver", "Summer 2027 sales closed"],
+            ["American", "Dallas/Fort Worth-Zurich", "-"],
+            ["British Airways", "London Gatwick-Tampa", "Moves to Heathrow"],
+            ["British Airways", "London Heathrow-Orlando", "Consolidated at Gatwick"],
+            ["Delta", "Detroit-Reykjavik Keflavik", "Boston-Keflavik added"],
+            ["Discover", "Frankfurt-Fort Myers", "Ends April 2, 2027"],
+            ["Edelweiss", "Zurich-Las Vegas", "-"],
+            ["Level", "Barcelona-Boston", "-"],
+            ["Level", "Barcelona-Los Angeles", "-"],
+            ["Level", "Barcelona-San Francisco", "-"],
+            ["Lufthansa", "Frankfurt-Seattle", "Taken over by Discover"],
+            ["Lufthansa", "Munich-Seattle", "Taken over by Discover"],
+            ["Neos", "Milan Malpensa-New York JFK", "-"],
+            ["Neos", "Palermo-New York JFK", "-"],
+            ["Norse Atlantic", "Athens-New York JFK", "Airline halted flights"],
+            ["Norse Atlantic", "London Gatwick-New York JFK", "Airline halted flights"],
+            ["Norse Atlantic", "London Gatwick-Orlando", "Airline halted flights"],
+            ["Norse Atlantic", "Rome-New York JFK", "Airline halted flights"],
+            ["United", "Washington Dulles-Reykjavik Keflavik", "-"],
+            ["Virgin Atlantic", "Manchester-Las Vegas", "-"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: American, Delta & 11 Others Ditch 23 US-Europe Routes For Summer 2027 (Dec. 16, 2026)",
+        "url": "https://simpleflying.com/american-delta-11-others-ditch-23-us-europe-routes-for-summer-2027/"
+      },
+      {
+        "label": "Delta News Hub: Delta announces new route to Iceland from Boston (updated Oct. 16, 2026)",
+        "url": "https://news.delta.com/no-one-better-connects-boston-world-delta-announces-new-route-iceland"
+      },
+      { "label": "AeroRoutes: Delta NS27 Intercontinental Network Changes (Aug. 31, 2026)", "url": "https://www.aeroroutes.com/eng/260831-dlns27inc" },
+      {
+        "label": "Aviation Week: Aer Lingus Trims U.S. Network With Three Route Exits (July 17, 2026)",
+        "url": "https://aviationweek.com/air-transport/airports-networks/aer-lingus-trims-us-network-three-route-exits"
+      },
+      { "label": "AeroRoutes: Air France Cancels Paris - Denver in NS27 (Sept. 29, 2026)", "url": "https://www.aeroroutes.com/eng/260929-afns27den" },
+      { "label": "AeroRoutes: Lufthansa Moves Seattle Service to Discover From NS27 (Oct. 28, 2026)", "url": "https://www.aeroroutes.com/eng/261028-lh4yns27sea" },
+      {
+        "label": "AirlineGeeks: Norse Atlantic Cancels All Flights, Will File For Bankruptcy (Nov. 27, 2026)",
+        "url": "https://airlinegeeks.com/2026/11/27/norse-atlantic-cancels-all-flights-will-file-for-bankruptcy/"
+      }
+    ],
+    "imageCredit": {
+      "author": "BWard 1997",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_777-223ER_N774AN_LHR_12-09-2024.jpg"
+    }
+  },
+  {
+    "slug": "united-launches-41-seat-crj450-with-first-class-from-chicago-on-dec-18",
+    "title": "United Launches 41-Seat CRJ450 With First Class From Chicago on Dec. 18",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-16T21:13:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/united-launches-41-seat-crj450-with-first-class-from-chicago-on-dec-18.jpg",
+    "imageAlt": "SkyWest-operated United Express Bombardier CRJ200 N952SW on the runway at Albuquerque in 2013; the CRJ450 is a rebuilt CRJ200",
+    "excerpt": "United's CRJ450, a rebuilt 41-seat CRJ200 with seven United First seats and a closet in place of front overhead bins, makes its first passenger flight from Chicago O'Hare to South Bend, Indiana on Friday, Dec. 18. SkyWest operates it, and Fort Wayne is the second route.",
+    "keyTakeaways": [
+      "United's CRJ450 makes its inaugural flight from Chicago O'Hare to South Bend International (SBN) on Dec. 18, 2026, nine months after it was announced, United said on Dec. 16.",
+      "The first two routes are Chicago-South Bend and Chicago-Fort Wayne, Indiana (FWA); United said more routes will be announced in 2027.",
+      "The cabin has 41 seats: 7 United First and 34 economy, including 4 rows of Economy Plus. Starlink Wi-Fi is free for MileagePlus members and seat power arrives in early 2027.",
+      "SkyWest operates the jet. United said in March it expected more than 50 CRJ450s in service by 2028, according to ch-aviation."
+    ],
+    "body": [
+      "United Airlines will fly its new CRJ450 regional jet with passengers for the first time on Friday, December 18, from Chicago O'Hare (ORD) to South Bend International Airport (SBN) in Indiana, the airline said in a December 16 press release. United called it its \"most premium regional jet yet\" and said it brings a \"private jet-inspired experience\" to small communities. The debut comes nine months after United first announced the aircraft in March.",
+      "The CRJ450 will first fly from Chicago to South Bend and to Fort Wayne, Indiana (FWA), United said, with more routes to be announced in 2027. The release did not give frequencies. As more of the jets join the fleet, United plans to fly them from its Denver hub as well as Chicago, according to The Points Guy.",
+      "The aircraft is not new-built. United describes the CRJ450 as a reimagined and redesigned version of the CRJ200, the 50-seat Bombardier regional jet. It has 41 seats: 7 in United First and 34 in economy, including 4 rows of extra-legroom Economy Plus. Going from 50 seats to 41 removes 9 seats, or 18% of the cabin by FlightQuant's calculation. In United First, a dedicated luggage closet replaces the overhead bins, and the overhead bins in economy are large enough for full-size rollaboard bags, United said.",
+      "Every MileagePlus member gets free Starlink Wi-Fi on board. Power at every seat starts in early 2027, so the first passengers will fly without outlets. United said more than half of its planes now have Starlink and it expects to finish installations by the end of next year. Seat designs and materials take cues from United's Elevated 787-9.",
+      "SkyWest, United's largest regional partner, operates the CRJ450. When United announced the jet in March, it said it expected to have more than 50 CRJ450s and nearly 120 CRJ550s in service by 2028, according to ch-aviation. The December 16 release did not repeat a fleet target.",
+      "The CRJ450 follows the CRJ550, which United introduced in 2019 by converting the 70-seat CRJ700 into a 50-seat jet with 10 United First seats. United said it now flies more than 100 CRJ550s. United said the CRJ450 is the third new airplane to join its fleet this year; its release also pointed to the Elevated 787-9, which entered service in April, and the Airbus A321XLR, which took its first flight from Washington Dulles to Amsterdam and Dublin earlier this month. United said tickets and the CRJ450 seat map are available at united.com and in the United app."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "The CRJ450 sets a new standard for regional travel, bringing a more premium experience to the smaller communities we serve.",
+          "attribution": "Patrick Quayle",
+          "role": "Senior Vice President of Global Network Planning and Alliances, United Airlines"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "United Airlines: United's Most Premium Regional Jet Takes Flight This Month (Dec. 16, 2026)",
+        "url": "https://united.mediaroom.com/2026-12-16-Uniteds-Most-Premium-Regional-Jet-Takes-Flight-This-Month"
+      },
+      {
+        "label": "The Points Guy: United announces first 2 routes for posh new regional jet (Dec. 16, 2026)",
+        "url": "https://thepointsguy.com/news/united-airlines-crj-450-private-jet-inspired-debut"
+      },
+      { "label": "ch-aviation: United Airlines announces new CRJ450 version (March 25, 2026)", "url": "https://www.ch-aviation.com/news/165159-united-airlines-announces-new-crj450-version" }
+    ],
+    "imageCredit": {
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N952SW_Canadair_CRJ.200ER_United_Express_(8735374413).jpg"
+    }
   }
 ]
