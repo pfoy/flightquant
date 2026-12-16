@@ -13,5 +13,6 @@
 2026-12-16 | AI171 final report expected 2nd week Jan 2027, filed under seal to Supreme Court | update indias-supreme-court... story if released or court rules on publication
 2026-12-16 | [WRITTEN 2026-12-16] Delta DL2063 FLL-ATL 757 depressurization diversion to JAX (Dec 15) | write only if Delta/FAA statement or credible named outlet
 2026-12-16 | AAdvantage 2027: watch for AA official program-change page/terms (news.aa.com 403) and Citi card details for Silverbird | update american-raises-executive-platinum story
-2026-12-16 | held: data-staging/held/boeing-board-due-to-meet-families-of-346-killed-in-737-max-crashes.json (Boeing board met 737 MAX families Dec 16 in Arlington; Reuters/Clifford Law; Yahoo/FOX2 source removed) | publish retitled once Reuters/AP or families' lawyers report what happened at the meeting
-2026-12-16 | Frontier 8-K Dec 16 (Items 1.01/2.03 financing agreement) | finance desk: check terms, write if material
+2026-12-16 | [WRITTEN 2026-12-17 from Clifford Law account; add Boeing statement or wire report as update] held: data-staging/held/boeing-board-due-to-meet-families-of-346-killed-in-737-max-crashes.json (Boeing board met 737 MAX families Dec 16 in Arlington; Reuters/Clifford Law; Yahoo/FOX2 source removed) | publish retitled once Reuters/AP or families' lawyers report what happened at the meeting
+2026-12-16 | [CHECKED 2026-12-17: not material, Citi loyalty revolver maturity extended to Sep 2028, $220M undrawn] Frontier 8-K Dec 16
+2026-12-17 | AFA v. Norse Atlantic Airways US LLC (E.D.N.Y. 1:26-cv-08097?, filed ~Dec 15): WARN Act suit over JFK flight attendant base closure (~150 FAs per Law360 snippet, 403) | write when a readable outlet or AFA release confirms
