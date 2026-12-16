@@ -1,10 +1,10 @@
 ---
 import '../styles/global.css';
 import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
-import metarData from '../data/metars.json';
+import ReportTime from '../components/ReportTime.astro';
 import tsaData from '../data/tsa_volumes.json';
 import companiesData from '../data/companies.json';
-import { FAA_SUMMARY } from '../lib/airports';
+import { FAA, measured, oldest, failedStations } from '../lib/airports';
 
 interface Props {
   title: string;
@@ -27,10 +27,12 @@ const {
   noindex = false,
 } = Astro.props;
 
-const fullTitle = title === SITE_NAME ? `${SITE_NAME} | Live FAA Delays, TSA Throughput & Airline Economics` : `${title} | ${SITE_NAME}`;
+const fullTitle = title === SITE_NAME ? `${SITE_NAME} | FAA Delays, TSA Throughput & Airline Economics` : `${title} | ${SITE_NAME}`;
 const canonicalUrl = `${SITE_URL}${canonicalPath.endsWith('/') ? canonicalPath : canonicalPath + '/'}`;
 const fullOgImage = ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`;
 const currentPath = Astro.url.pathname;
+const isFlagship = currentPath.startsWith('/airports/') || currentPath.startsWith('/airlines/') ||
+  ['/on-time/','/aircraft/','/airline-quarters/','/tsa/','/watchlist/','/weekly/','/calculators/flight-delay-compensation/'].includes(currentPath);
 
 const orgSchema = {
   '@context': 'https://schema.org',
@@ -46,14 +48,14 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="en" class:list={{ "airport-tool": isFlagship }}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow, max-image-preview:large"} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="alternate" type="application/rss+xml" title={`${SITE_NAME} RSS Feed`} href="/rss.xml" />
 
@@ -80,15 +82,19 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
     ))}
   </head>
   <body>
-    <div class="board-strip" aria-label="Live US aviation telemetry board">
+    <a class="skip-board" href="#main-content">Skip to main content</a>
+    <div class="board-strip" aria-label="US aviation snapshots">
       <div class="container board-inner">
         <a href="/airports/" class="board-item">
           <span class="board-tag">FAA NAS</span>
-          <span class="board-val">{FAA_SUMMARY.disruptions === 0 ? 'No delays or ground stops' : `${FAA_SUMMARY.disruptions} delay${FAA_SUMMARY.disruptions === 1 ? '' : 's'}/closure${FAA_SUMMARY.disruptions === 1 ? '' : 's'}`}{FAA_SUMMARY.notices ? ` (+${FAA_SUMMARY.notices} GA/curfew notices)` : ''}</span>
+          <span class="board-val">{FAA.counts}<ReportTime stamp={FAA.stamp} /></span>
         </a>
-        <a href="/airports/" class="board-item">
+        <a href="/airports/#weather" class="board-item">
           <span class="board-tag">AWC METAR</span>
-          <span class="board-val">{metarData.hubCount - metarData.nonVfrCount}/{metarData.hubCount} Hubs VFR (Peak {metarData.windiestHub.iata} {metarData.windiestHub.windKt}kt)</span>
+          <span class="board-val">{measured.length ? `${measured.length} reports · oldest below` : 'Weather unavailable'}
+            {oldest && <ReportTime stamp={oldest.stamp} />}
+            {failedStations > 0 && <small>Includes stale data after refresh failure</small>}
+          </span>
         </a>
         <a href="/tsa/" class="board-item">
           <span class="board-tag">TSA DAILY</span>
@@ -121,7 +127,7 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
       </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
       <div class="container">
         <slot />
       </div>
@@ -133,14 +139,17 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
           <div>
             <div class="footer-brand">FlightQuant</div>
             <p style="margin:0;font-size:14px;line-height:1.65;">
-              Quantitative aviation and travel intelligence built directly on live FAA NAS airport status feeds, NOAA Aviation Weather Center METARs, TSA checkpoint throughput, and SEC EDGAR 10-K filings.
+              Quantitative aviation and travel intelligence built directly on dated FAA NAS airport status feeds, NOAA Aviation Weather Center METARs, TSA checkpoint throughput, and SEC EDGAR 10-K filings.
             </p>
           </div>
           <div class="footer-col">
-            <h4>Live Aviation Boards</h4>
+            <h4>Aviation Boards</h4>
             <ul>
               <li><a href="/airports/">FAA Delays &amp; Hub METARs</a></li>
               <li><a href="/airlines/">SEC 10-K Airlines &amp; Travel</a></li>
+              <li><a href="/watchlist/">My flight watchlist</a></li>
+              <li><a href="/weekly/">Weekly air travel review</a></li>
+              <li><a href="/aircraft/">Aircraft orders &amp; deliveries</a></li>
               <li><a href="/tsa/">TSA Passenger Throughput</a></li>
               <li><a href="/on-time/">Airline On-Time Rankings</a></li>
             </ul>
