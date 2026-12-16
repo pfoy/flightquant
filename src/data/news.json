@@ -4730,7 +4730,7 @@
       "Some of the cuts were confirmed by the airlines months ago. Aer Lingus said in July it would end Dublin-Denver after September 28, Dublin-Minneapolis/St. Paul after October 24 and Dublin-Las Vegas after December 3, 2026, according to Aviation Week, and offered affected passengers reaccommodation or refunds. Air France filed schedule changes for Paris Charles de Gaulle-Denver and closed reservations for summer 2027, AeroRoutes reported on September 29; the route had been filed at 3 weekly Boeing 777-200ER flights from April 26, 2027.",
       "Seattle keeps its Lufthansa Group flights under a different name. Lufthansa filed to hand both Seattle routes to its leisure airline Discover, according to AeroRoutes: Frankfurt-Seattle from March 28, 2027 with an Airbus A330-300 in place of an A350-900, 5 weekly and then daily from May 1, and Munich-Seattle from April 7, 3 weekly and then 6 weekly from April 26. British Airways is also shifting rather than leaving: Simple Flying says London Gatwick-Tampa moves to Heathrow and a temporary Heathrow-Orlando flight is being consolidated at Gatwick.",
       "Four routes on the list belonged to Norse Atlantic, the low-cost long-haul airline that canceled all flights and stopped selling tickets in late November, with its main Norwegian operating unit moving to file for bankruptcy, according to AirlineGeeks. Its Athens, London Gatwick and Rome flights to New York JFK and its Gatwick-Orlando route are on Simple Flying's list.",
-      "The rest are European carriers trimming US leisure routes, per Simple Flying: Level ends its three Barcelona routes to Boston, Los Angeles and San Francisco; Neos ends Milan Malpensa and Palermo to New York JFK; Edelweiss ends Zurich-Las Vegas; Virgin Atlantic ends Manchester-Las Vegas; and Discover's Frankfurt-Fort Myers flight ends April 2, 2027. FlightQuant did not find statements from these airlines confirming the summer 2027 exits.",
+      "The rest are European carriers trimming US leisure routes, per Simple Flying: Level ends its three Barcelona routes to Boston, Los Angeles and San Francisco; Neos ends Milan Malpensa and Palermo to New York JFK; Edelweiss ends Zurich-Las Vegas; Virgin Atlantic ends Manchester-Las Vegas; and Discover's Frankfurt-Fort Myers flight ends in early April 2027. FlightQuant did not find statements from these airlines confirming the summer 2027 exits.",
       "For travelers, the practical point is that schedules for next summer can still change, and a route missing from a schedule does not by itself cancel a booked flight. Anyone holding a ticket on one of these routes should check the booking with the airline, since airlines generally offer rebooking or a refund when they cancel service."
     ],
     "visuals": [
@@ -4748,7 +4748,7 @@
             ["British Airways", "London Gatwick-Tampa", "Moves to Heathrow"],
             ["British Airways", "London Heathrow-Orlando", "Consolidated at Gatwick"],
             ["Delta", "Detroit-Reykjavik Keflavik", "Boston-Keflavik added"],
-            ["Discover", "Frankfurt-Fort Myers", "Ends April 2, 2027"],
+            ["Discover", "Frankfurt-Fort Myers", "Ends early April 2027"],
             ["Edelweiss", "Zurich-Las Vegas", "-"],
             ["Level", "Barcelona-Boston", "-"],
             ["Level", "Barcelona-Los Angeles", "-"],
@@ -4846,5 +4846,216 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N952SW_Canadair_CRJ.200ER_United_Express_(8735374413).jpg"
     }
+  },
+  {
+    "slug": "ntsb-says-learjet-fell-over-50-000-feet-a-minute-before-crash-that-killed-9",
+    "title": "NTSB Says Learjet Fell Over 50,000 Feet a Minute Before Crash That Killed 9",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-16T22:46:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/ntsb-says-learjet-fell-over-50-000-feet-a-minute-before-crash-that-killed-9.jpg",
+    "imageAlt": "A Learjet 60, registration N208BH, departing Scottsdale Airport in Arizona; same model as the accident aircraft, not the jet that crashed",
+    "excerpt": "The NTSB's preliminary report on the Nov. 1 Learjet 60 crash in Greenacres, Florida, says the crew reported ice and moderate turbulence at 35,000 feet, then declared a mayday 73 seconds before the jet's last ADS-B position. The airplane no longer had a flight data recorder installed, and the damaged cockpit voice recorder is still being repaired.",
+    "keyTakeaways": [
+      "Learjet 60 N722BD, flown by Aurora Aviation (doing business as Upper Jets) as a Part 135 charter from Austin to North Eleuthera, Bahamas, crashed near Greenacres, Florida, about 12:50 p.m. EST on Nov. 1, 2026. All 9 aboard died and 2 people on the ground had minor injuries.",
+      "At about 35,000 feet the crew reported light clear ice at -46°C to -47°C, moderate turbulence and altitude swings of 600 to 700 feet, then asked to climb to 37,000 feet.",
+      "At 12:48:29 the co-pilot declared a mayday, descending 10,000 feet per minute; 10 seconds later the crew reported an overspeed at 20,000 feet per minute. The last ADS-B point, at 12:49:42, showed the jet at 325 feet descending at a calculated rate above 50,000 feet per minute.",
+      "The jet's flight data recorder had been removed and was not required for the flight. The cockpit voice recorder's circuitry was damaged on impact and is being repaired to see if data can be recovered."
+    ],
+    "body": [
+      "The National Transportation Safety Board has published its preliminary report on the Learjet 60 that crashed onto a road in Greenacres, Florida, on Nov. 1, killing all 9 people aboard. The NTSB updated its investigation page with the report on Dec. 16. The report gives no cause. It lays out about the last 35 minutes of the flight from air traffic control audio and ADS-B data: a turn toward a large area of storms, reports of ice and turbulence, a request to climb, and then a mayday as the jet descended at 10,000 and then 20,000 feet per minute.",
+      "The airplane, registration N722BD, was operated by Aurora Aviation, Inc., doing business as Upper Jets, as a Part 135 on-demand air taxi flight. It was flying on an instrument flight plan from Austin-Bergstrom International Airport in Texas to North Eleuthera Airport in the Bahamas. The pilot-in-command, the second-in-command and seven passengers were killed. Two people on the ground had minor injuries, according to the report.",
+      "Controllers warned the crew about the weather well before the emergency. About 12:15 p.m. EST, roughly 70 miles west-southwest of Clearwater, the captain asked for and received a deviation from course. About 12:32, near Fort Myers Beach, the co-pilot asked to go direct to Freeport, Bahamas. The controller approved it but told the crew \"that turn to Freeport looks pretty nasty,\" and described areas of moderate to extreme precipitation starting 25 miles ahead and measuring 100 miles in diameter. The co-pilot replied, \"we're going to look at it.\"",
+      "The jet was cruising at 41,000 feet. About 12:36 the controller cleared it down to 35,000 feet, and at 12:39:38 the captain asked to deviate 20 degrees left for weather. About 12:40, with the jet about 63 nautical miles west-southwest of West Palm Beach, a new controller warned that moderate to heavy precipitation extended for the next 70 miles. By about 12:41 the airplane was on a northeast track, consistent with the deviation.",
+      "At 12:44:09, at about 35,000 feet, the co-pilot reported \"picking up some ice,\" which the crew described as light clear ice at -46°C. Asked whether they wanted a different altitude, the co-pilot said they were \"managing it with our systems.\" At 12:46:09 the captain reported moderate turbulence and altitude changes of plus or minus 300 feet, and asked whether a lower altitude was better. The controller asked another flight about conditions, but that flight did not reply. At 12:46:43 the captain said the flight would turn direct to Freeport.",
+      "At 12:47:09 the co-pilot reported \"light clear ice that is manageable and moderate turbulence,\" with altitude deviations of 600 to 700 feet and an outside air temperature of -47°C. At 12:48:00 the co-pilot said \"now we're picking up precipitation\" and asked to climb to 37,000 feet if able. The controller cleared the climb.",
+      "Twenty-nine seconds later, at 12:48:29, the co-pilot radioed: \"we're descending eight thousand mayday mayday we're descending ten thousand feet per minute.\" Ten seconds after that the crew reported that the airplane was in an overspeed condition descending at 20,000 feet per minute. At 12:49:03 the co-pilot said the airplane was in a 60-degree bank, and a final transmission came 19 seconds later. The controller could not raise the crew again. The last ADS-B position, at 12:49:42, showed the jet descending through 325 feet at a calculated rate of more than 50,000 feet per minute. By FlightQuant's count from the report's times, that was 73 seconds after the mayday call.",
+      "Videos of the final descent were generally consistent with the ADS-B data and showed the airplane in a steep, nose-down attitude at high speed, the NTSB said. The jet struck a sidewalk and the westernmost lane of a multi-lane road, leaving an impact crater about 19 feet by 15 feet. Wreckage was scattered across the road, a canal, nearby businesses, a manufactured home community and a school. Some parts came down miles away: two pieces of the left elevator about 1.3 statute miles north-northeast of the crater, a third piece about 3.8 miles north-northwest, and skin from the right ventral fin about 4.2 miles northwest. At a Nov. 2 briefing, NTSB board member Tom Chapman said, \"We do have some evidence that there was some breakup of the aircraft before impact,\" according to CBS12.",
+      "The recorders may offer little help. The Learjet left the factory with both a flight data recorder and a cockpit voice recorder, but maintenance records show the flight data recorder was no longer installed, and it was not required for this flight, the NTSB said. The cockpit voice recorder was dug out of the impact crater and sent to the NTSB Recorders Laboratory. Its internal circuitry was damaged by the impact, and it is being repaired to determine whether any data can be recovered. The report lists instrument meteorological conditions at the accident site, and a weather station 3.2 nautical miles away reported wind of 16 knots gusting to 28 knots at 12:53. The wreckage has been kept for further examination. The NTSB has not determined a probable cause."
+    ],
+    "visuals": [
+      {
+        "after": 6,
+        "table": {
+          "caption": "Final minutes of Learjet 60 N722BD, Nov. 1, 2026 (times EST). Source: NTSB preliminary report ERA27MA026.",
+          "headers": ["Time", "Altitude", "Crew report or event"],
+          "rows": [
+            ["12:44:09", "About 35,000 ft", "Picking up light clear ice, -46°C"],
+            ["12:46:09", "35,000 ft", "Moderate turbulence, plus or minus 300 ft"],
+            ["12:47:09", "35,000 ft", "Ice manageable, 600 to 700 ft altitude swings"],
+            ["12:48:00", "35,000 ft", "Precipitation; cleared to climb to 37,000 ft"],
+            ["12:48:29", "Descending", "Mayday, descending 10,000 ft per minute"],
+            ["12:48:39", "Descending", "Overspeed, descending 20,000 ft per minute"],
+            ["12:49:03", "Descending", "Airplane in a 60-degree bank"],
+            ["12:49:42", "325 ft", "Last ADS-B point, over 50,000 ft per minute"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "NTSB: Preliminary report ERA27MA026, Learjet 60 N722BD, Greenacres, Florida", "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/204095/pdf" },
+      { "label": "NTSB: Crash of Learjet 60, Greenacres, Florida (investigation page, updated Dec. 16, 2026)", "url": "https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx" },
+      {
+        "label": "CBS12: NTSB says Learjet crew reported ice, turbulence before deadly Florida crash (Nov. 2, 2026)",
+        "url": "https://cbs12.com/news/local/national-transportation-safety-board-share-new-details-palm-beach-county-learjet-60-emergency-operation-center-crash-greenacres-south-military-trail-co-pilot-identified-nathalia-filgueiras-florida-news"
+      }
+    ],
+    "imageCredit": {
+      "author": "Piemags Aviation",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Learjet_60_N208BH_at_Scottsdale_Airport,_October_2023.jpg"
+    }
+  },
+  {
+    "slug": "faa-wind-delays-hit-5-northeast-airports-up-to-3-hours-48-minutes-at-laguardia",
+    "title": "FAA Wind Delays Hit 5 Northeast Airports, Up to 3 Hours 48 Minutes at LaGuardia",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-16T22:52:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-wind-delays-hit-5-northeast-airports-up-to-3-hours-48-minutes-at-laguardia.jpg",
+    "imageAlt": "Taxiway signs and the runway 4-22 marker on the LaGuardia Airport airfield, with the Manhattan skyline in the distance, March 2013",
+    "excerpt": "Gusty west and northwest winds behind a cold front led the FAA to hold or slow flights bound for LaGuardia, JFK, Newark, Boston Logan and Washington Dulles on Wednesday afternoon. At 5:43 p.m. ET, LaGuardia's ground delay program averaged 1 hour 28 minutes, with a maximum of 3 hours 48 minutes.",
+    "keyTakeaways": [
+      "FAA airport status at 5:43 p.m. ET (22:43 UTC) on Wednesday, December 16 listed wind ground delay programs at LaGuardia, JFK, Newark, Boston and Dulles, plus a Dulles ground stop until 6 p.m. ET.",
+      "LaGuardia had the longest maximum delay, 3 hours 48 minutes, with a 1 hour 28 minute average. Boston had the highest average, 1 hour 45 minutes.",
+      "LaGuardia and JFK both logged peak gusts of 45 knots (about 52 mph) shortly after 4 p.m. ET, according to their weather reports.",
+      "The FAA's programs run until 9:59 p.m. ET at JFK, 10:59 p.m. at Newark, 11:59 p.m. at LaGuardia and 12:59 a.m. Thursday at Boston."
+    ],
+    "body": [
+      "Strong west and northwest winds slowed air traffic across the Northeast on Wednesday, December 16. At 5:43 p.m. ET (22:43 UTC), the FAA's national airport status feed listed ground delay programs for wind at five airports: New York LaGuardia (LGA), New York JFK, Newark Liberty (EWR), Boston Logan (BOS) and Washington Dulles (IAD). Dulles was also under a ground stop until 6 p.m. ET. A ground delay program holds flights at their departure airports and gives each one a takeoff time, so the waits happen on the ground at the origin rather than in holding patterns.",
+      "The averages and maximums in the FAA feed at that time were: LaGuardia, an average of 1 hour 28 minutes and a maximum of 3 hours 48 minutes; Newark, 1 hour 21 minutes and 2 hours 46 minutes; JFK, 1 hour 16 minutes and 2 hours 20 minutes; Dulles, 1 hour 7 minutes and 1 hour 42 minutes. Boston had the highest average, 1 hour 45 minutes. The FAA did not publish a usable maximum for Boston, so FlightQuant does not report one.",
+      "LaGuardia was hit first. FAA Command Center advisories show a brief ground stop there from 7:48 a.m. to 8:48 a.m. ET, a second one from 1:16 p.m., and then, at 1:43 p.m., a ground delay program covering arrivals from 1 p.m. to 11:59 p.m. ET. The FAA cut LaGuardia to 26 arrivals an hour for the first seven hours of the program, rising to 40 an hour after that. At 2:23 p.m. the Command Center also warned of arrival delays and airborne holding of up to 30 minutes into the New York metro airports because of wind, through 9 p.m. ET.",
+      "The other airports followed through the afternoon. JFK's program, issued at 2:47 p.m., covers 5 p.m. to 9:59 p.m. ET at 36 arrivals an hour. Boston had a ground stop from 3:57 p.m., and at 5:06 p.m. the FAA replaced it with a revised ground delay program at 32 arrivals an hour, running until 12:59 a.m. Thursday. Newark had a ground stop from 4:13 p.m. and a ground delay program from 5:35 p.m. to 10:59 p.m. ET at 30 arrivals an hour. Dulles had a program from 3 p.m. to 5:59 p.m. ET at 34 arrivals an hour, then a ground stop from 4:24 p.m. to 6 p.m. In its planning note for 6 p.m. ET, the FAA said the wind at Dulles was beginning to diminish and that it intended to lift the stop at 6 p.m. and move the airport to a more favorable runway configuration. The FAA's 6 a.m. plan had already flagged Dulles programs as probable and Boston, Newark and LaGuardia programs as possible.",
+      "Airport weather reports explain the slowdown. LaGuardia reported wind from 290 degrees at 26 knots gusting to 36 at 4:51 p.m. ET, with a peak gust of 45 knots (about 52 mph) at 4:03 p.m. JFK reported 25 knots gusting to 36 at 4:51 p.m. and a 45-knot peak at 4:22 p.m. Newark reported 13 knots gusting to 28 at 5:05 p.m., with a 34-knot peak at 4:55 p.m. Boston reported 22 knots gusting to 34 at 5:02 p.m. in light snow and rain with 4 miles of visibility, and Dulles 19 knots gusting to 33 at 4:52 p.m.",
+      "The National Weather Service office in Norton, Massachusetts has a wind advisory for all of southern New England, including Suffolk County and Boston, until 4 a.m. Thursday, forecasting west winds of 15 to 30 mph with gusts of 40 to 50 mph and a few brief gusts up to 55 mph. NBC Boston reported that FlightAware's MiseryMap showed 53 delays and 8 cancellations at Logan as of early Wednesday evening.",
+      "Under DOT's refund rule, a domestic flight that departs 3 hours or more late counts as a significant change, and a passenger who chooses not to travel is owed a refund, within 7 business days for card purchases. LaGuardia's 3 hour 48 minute maximum is past that line. Live conditions are on FlightQuant's airport pages for LGA, JFK, EWR and BOS."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Wind delay programs on Dec. 16, 2026 (times ET). Delays from FAA airport status at 5:43 p.m. ET; program times from FAA Command Center advisories; peak gusts from each airport's METAR. Source: FAA, NOAA Aviation Weather Center.",
+          "headers": ["Airport", "FAA program", "Avg / max delay", "Peak gust"],
+          "rows": [
+            ["LaGuardia (LGA)", "GDP 1 p.m. to 11:59 p.m.", "1h28 / 3h48", "45 kt, 4:03 p.m."],
+            ["JFK", "GDP 5 p.m. to 9:59 p.m.", "1h16 / 2h20", "45 kt, 4:22 p.m."],
+            ["Newark (EWR)", "Stop 4:13 p.m., GDP 5:35 p.m. to 10:59 p.m.", "1h21 / 2h46", "34 kt, 4:55 p.m."],
+            ["Boston (BOS)", "Stop 3:57 p.m., GDP to 12:59 a.m.", "1h45 / n/a", "34 kt, 4:59 p.m."],
+            ["Dulles (IAD)", "GDP 3 p.m. to 5:59 p.m., stop 4:24 to 6 p.m.", "1h07 / 1h42", "33 kt, 4:46 p.m."]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status: airport status information (Dec. 16, 2026, 22:43 UTC)", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      {
+        "label": "FAA ATCSCC Advisory 095 (Dec. 16, 2026): LGA ground delay program",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=95&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 099 (Dec. 16, 2026): JFK ground delay program",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=99&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 116 (Dec. 16, 2026): EWR ground delay program",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=116&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 112 (Dec. 16, 2026): BOS ground delay program",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=112&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      },
+      { "label": "FAA ATCSCC Advisory 109 (Dec. 16, 2026): IAD ground stop", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=109&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      { "label": "FAA ATCSCC Advisory 115 (Dec. 16, 2026): operations plan", "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=115&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x" },
+      {
+        "label": "FAA ATCSCC Advisory 097 (Dec. 16, 2026): NY metro arrival delays",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis?advn=97&adv_date=12162026&facId=DCC&title=ATCSCC%20ADVZY&titleDate=x"
+      },
+      { "label": "NOAA Aviation Weather Center: METARs for KLGA, KJFK, KEWR, KBOS, KIAD", "url": "https://aviationweather.gov/api/data/metar?ids=KLGA,KJFK,KEWR,KBOS,KIAD&hours=3" },
+      {
+        "label": "National Weather Service Boston/Norton: Wind Advisory for southern New England (Dec. 16, 2026)",
+        "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.40f582ee3c41a7df4040603d7f1c363593e44d2f.003.1"
+      },
+      { "label": "NBC Boston: snow travel impacts and Logan delays (Dec. 16, 2026)", "url": "https://www.nbcboston.com/news/local/nh-vt-mass-snow-travel-wednesday/4065154/" }
+    ],
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LaGuardiaRunwayWithSkyline-Mar2013_(34466212843).jpg"
+    }
+  },
+  {
+    "slug": "jetblue-drops-marine-air-terminal-move-adds-laguardia-flights-from-april-21",
+    "title": "JetBlue Drops Marine Air Terminal Move, Adds LaGuardia Flights From April 21",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-16T22:52:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/jetblue-drops-marine-air-terminal-move-adds-laguardia-flights-from-april-21.jpg",
+    "imageAlt": "JetBlue and Alaska Airlines arrivals canopy at the Marine Air Terminal (Terminal A) at LaGuardia Airport, photographed in March 2018 when JetBlue flew from the terminal",
+    "excerpt": "JetBlue will stay in LaGuardia's Terminal B instead of moving to the historic Marine Air Terminal it said it wanted in July, a spokesperson told The Points Guy on December 16. The airline is adding Fort Lauderdale, Orlando and seasonal flights from Terminal B starting April 21.",
+    "keyTakeaways": [
+      "A JetBlue spokesperson said on December 16: \"We plan to remain in Terminal B and are no longer considering a move to the Marine Air Terminal.\" No reason was given.",
+      "JetBlue said in July, after winning former Spirit Airlines slots at LaGuardia for up to 12 daily round trips, that it wanted to move to the six-gate Marine Air Terminal (Terminal A) to cut costs.",
+      "From April 21 JetBlue adds 2 daily Fort Lauderdale flights (8 total) and 3 Orlando flights (6 total), plus a summer Nantucket and a winter West Palm Beach frequency, according to The Points Guy.",
+      "JetBlue will have up to 19 daily LaGuardia departures after the additions and says it is still deciding how to use its remaining slots."
+    ],
+    "body": [
+      "JetBlue has dropped its plan to move its LaGuardia Airport (LGA) operation to the historic Marine Air Terminal and will grow from Terminal B instead. \"We plan to remain in Terminal B and are no longer considering a move to the Marine Air Terminal,\" a JetBlue spokesperson told The Points Guy in a report published December 16. The spokesperson did not give a reason for the change.",
+      "The move had been JetBlue's stated plan since July. On July 20, CNBC reported that JetBlue had won Spirit Airlines' former LaGuardia takeoff and landing slots, enough for up to 12 daily round trips, and had told staff it wanted to move to Terminal A, the Art Deco Marine Air Terminal that Spirit used until it shut down in early May. JetBlue called it \"a convenient terminal travelers love,\" according to CNBC. Simple Flying reported that JetBlue's winning bid was $58.5 million, ahead of Frontier Airlines' $57.5 million, subject to court and regulatory approvals.",
+      "Cost was the main argument for the move. JetBlue president Marty St. George told The Points Guy in July that the Marine Air Terminal was \"significantly cheaper\" than Terminal B and \"definitely lower-cost, which means, hopefully, better fares for our customers.\" The Port Authority of New York and New Jersey, which runs LaGuardia, had the final say and said at the time that it was \"in dialogue with JetBlue regarding their space needs.\" The terminal, which opened in 1940, has six gates and has had no airline service since Spirit left. The Port Authority plans to redevelop its non-historic concourse as part of a capital plan running through 2035, according to The Points Guy.",
+      "For passengers, nothing moves. JetBlue has flown all of its LaGuardia flights from Terminal B since completing its consolidation there in 2022, and those flights stay put. What changes is the schedule. Starting April 21, JetBlue adds two daily Fort Lauderdale flights for a total of eight, and three Orlando flights for a total of six, according to The Points Guy. It also adds one summer flight to Nantucket and one winter flight to West Palm Beach, where it will run five daily. All are routes JetBlue already flies from LaGuardia.",
+      "The Points Guy counts the additions as six flights, which matches the total in any one season since the Nantucket and West Palm Beach flights do not run at the same time of year. JetBlue will have up to 19 daily LaGuardia departures afterward and can add six more with the slots bought from Spirit. The spokesperson said the airline is \"still evaluating how best to utilize the remaining slots.\" JetBlue faces American Airlines and Delta Air Lines on the Fort Lauderdale and Orlando routes, and Frontier and Southwest also fly LaGuardia to Orlando.",
+      "The Points Guy also reported that all LaGuardia flights will use aircraft with JetBlue's BlueFirst first-class cabin by April."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We plan to remain in Terminal B and are no longer considering a move to the Marine Air Terminal.",
+          "attribution": "JetBlue spokesperson",
+          "role": "Statement to The Points Guy, Dec. 16, 2026"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "JetBlue LaGuardia additions from April 21, 2027. Source: The Points Guy, Dec. 16, 2026.",
+          "headers": ["Route", "New flights", "Daily total"],
+          "rows": [
+            ["LGA to Fort Lauderdale", "2", "8"],
+            ["LGA to Orlando", "3", "6"],
+            ["LGA to Nantucket (summer)", "1", "1"],
+            ["LGA to West Palm Beach (winter)", "1", "5"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Points Guy: JetBlue drops plan to move to LaGuardia's historic Marine Air Terminal, will grow from Terminal B (Dec. 16, 2026)",
+        "url": "https://thepointsguy.com/news/jetblue-drops-plans-to-move-to-marine-air-terminal-at-laguardia-will-stay-in-terminal-b"
+      },
+      {
+        "label": "CNBC: JetBlue wins Spirit slots at LaGuardia Airport, eyes move to Marine Air Terminal (July 20, 2026)",
+        "url": "https://www.cnbc.com/2026/07/20/jetblue-spirit-airlines-laguardia-airport-new-york.html"
+      },
+      {
+        "label": "Simple Flying: JetBlue Wins $58.5 Million Bid For 22 Ex-Spirit Slots At LaGuardia (July 20, 2026)",
+        "url": "https://simpleflying.com/jetblue-wins-585m-bid-22-ex-spirit-slots-laguardia/"
+      },
+      {
+        "label": "The Points Guy: It might be LaGuardia's nicest terminal. So why does JetBlue want out? (July 28, 2026)",
+        "url": "https://thepointsguy.com/news/jetblue-new-york-laguardia-airport-vision"
+      },
+      {
+        "label": "The Points Guy: JetBlue wins Spirit's LaGuardia slots, eyes Marine Air Terminal (July 21, 2026)",
+        "url": "https://thepointsguy.com/news/jetblue-wins-spirit-airlines-slots-laguardia"
+      }
+    ],
+    "imageCredit": { "author": "Mehraz111", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jetblue_laguardia.jpg" }
   }
 ]
