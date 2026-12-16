@@ -277,7 +277,10 @@
       {
         "label": "Fortune (AP): Southwest ends 50-year open seating tradition (Jan 28, 2026)",
         "url": "https://www.fortune.com/2026/01/28/50-year-tradition-of-southwest-airlines-letting-you-choose-your-own-seat-comes-to-an-end"
-      }
+      },
+      { "label": "Boeing: Boeing delivers first 737-7 to Southwest Airlines (Dec. 15, 2026)", "url": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines" },
+      { "label": "FAA Registry: N7209U", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=7209U" },
+      { "label": "AeroTime: Boeing finally delivers first 737-7 to Southwest", "url": "https://www.aerotime.aero/articles/boeing-delivers-first-737-7-max-southwest-airlines-delay" }
     ],
     "imageCredit": {
       "author": "Acroterion",
@@ -289,6 +292,10 @@
       {
         "date": "2026-12-13",
         "text": "Corrected: an earlier version attributed the MAX 7 timing to remarks by CEO Bob Jordan at a conference, said 27 MAX 7s were in storage, said paid seats add $2 billion and that ancillary purchase rates rose from under 20% to about 60%. None could be sourced. Southwest's CFO said bag fees add about $1 billion and paid seating more than $1 billion of 2026 operating profit."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "Boeing said it delivered the first 737-7 (MAX 7) to launch customer Southwest Airlines on Dec. 15, 2026. Southwest Chief Operating Officer Andrew Watterson said in Boeing's release that the airline will \"immediately begin putting the plane into our operational and safety make-ready protocols before it enters revenue service in the first quarter of 2027.\" FAA registry records show the 737-7 N7209U (serial 42620) registered to Southwest Airlines on Dec. 14; AeroTime identified it as the delivered aircraft."
       }
     ]
   },
@@ -3256,6 +3263,10 @@
       {
         "date": "2026-12-15",
         "text": "TSA has since posted Monday, Dec. 14: 2,280,950 people screened vs 2,503,757 on Monday, Dec. 15, 2025, down 8.9%. That puts the latest seven days (Dec. 8-14) at 15,528,364, down 6.6%, and December to date (Dec. 1-14) at 31,052,005, down 5.7%, by FlightQuant's calculation from TSA data."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "TSA screened 2,019,973 people on Tuesday, Dec. 15, 1.4% fewer than the 2,047,653 on the same weekday last year (Dec. 16, 2025), the narrowest daily gap this month so far. Over the seven days through Dec. 15, checkpoints handled 15,638,494 travelers, 6.3% below the 16,692,547 a year earlier; December 1-15 is down 5.5% (33,071,978 vs. 34,979,546), per FlightQuant's sums of TSA daily data."
       }
     ]
   },
@@ -4105,6 +4116,333 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aer_Lingus,_EI-DVG,_Airbus_A320_-_2024-05-18.jpg"
+    }
+  },
+  {
+    "slug": "american-raises-executive-platinum-bar-to-225-000-points-adds-silverbird-tier",
+    "title": "American Raises Executive Platinum Bar to 225,000 Points, Adds Silverbird Tier",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-16T15:10:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/american-raises-executive-platinum-bar-to-225-000-points-adds-silverbird-tier.jpg",
+    "imageAlt": "American Airlines Boeing 737-800 N929NN landing on Runway 27 at Boston Logan International Airport",
+    "excerpt": "American Airlines on Dec. 16 raised the Loyalty Points needed for its top three AAdvantage tiers, starting with the year that opens March 1, 2027, and added an entry tier called Silverbird that co-branded cardholders get automatically. Members with no status and no card will earn 3 miles per dollar instead of 5.",
+    "keyTakeaways": [
+      "For the qualification year starting March 1, 2027, Platinum rises from 75,000 to 80,000 Loyalty Points, Platinum Pro from 125,000 to 140,000 and Executive Platinum from 200,000 to 225,000. Gold stays at 40,000.",
+      "A new Silverbird tier launches May 4, 2027, earned with 10,000 Loyalty Points or held automatically by primary holders of American's Citi co-branded credit cards. It brings Group 5 boarding, 25% off Preferred Seats and 6 miles per dollar.",
+      "Members with no status earn 3 miles per dollar instead of 5, a 40% cut, on tickets bought from Feb. 16, 2027 for travel from May 4, according to View from the Wing and The Points Guy.",
+      "Loyalty Point Rewards move too: the first reward goes from 15,000 to 20,000 points, the 550,000 level to 600,000 and the 750,000 level to 800,000."
+    ],
+    "body": [
+      "American Airlines on Dec. 16, 2026 announced changes to its AAdvantage loyalty program for 2027, raising the number of Loyalty Points needed for its top three elite tiers and adding a new entry-level tier called Silverbird, according to CNBC, The Points Guy, One Mile at a Time and View from the Wing. CNBC described it as the first time in years American has raised its status requirements. View from the Wing said it is the first increase for Platinum and above since American moved to Loyalty Points in 2022.",
+      "The new thresholds apply to the qualification year that runs from March 1, 2027 through Feb. 29, 2028, which decides status for the following year. Gold stays at 40,000 Loyalty Points. Platinum rises 5,000 points to 80,000, Platinum Pro rises 15,000 to 140,000 and Executive Platinum rises 25,000 to 225,000. By FlightQuant's calculation, that is 6.7% more for Platinum, 12.0% more for Platinum Pro and 12.5% more for Executive Platinum. Status members are working toward in the current year, which ends Feb. 28, 2027, is not affected, according to The Points Guy.",
+      "Silverbird starts May 4, 2027 and requires 10,000 Loyalty Points. Primary holders of American's co-branded Citi credit cards get it automatically, according to CNBC and One Mile at a Time; View from the Wing reported that the no-annual-fee Citi AAdvantage MileUp card also qualifies. Silverbird members get Group 5 boarding, 25% off Preferred Seats, higher priority when calling reservations, extra miles and points on AAdvantage Hotels and Cars bookings, and better value on AAdvantage Exchange gift card purchases. It does not include complimentary upgrades, free checked bags or Main Cabin Extra access, which still start at Gold, The Points Guy reported.",
+      "The second part of the change hits members without status. They will earn 3 miles per dollar on eligible American flights instead of 5, a 40% cut. View from the Wing and The Points Guy reported that the lower rate applies to tickets bought from Feb. 16, 2027 for travel from May 4. Silverbird members earn 6 miles per dollar, so a cardholder with no other status earns twice as much as a non-cardholder. Gold (7), Platinum (8), Platinum Pro (9) and Executive Platinum (11) earning rates do not change, according to CNBC and One Mile at a Time. Basic economy fares already earn no miles.",
+      "Loyalty Point Rewards, the prizes members pick as they cross point levels during the year, are also moving from March 1, 2027. The first reward choice moves from 15,000 to 20,000 points, though Group 5 boarding, which members now get at 15,000, will come with Silverbird at 10,000. The 550,000-point level moves to 600,000 and the 750,000-point level to 800,000. Members who reach 600,000 points in a year get personalized travel support, including proactive help with delays and cancellations and a next-flight guarantee. American also said members will see greater availability and quicker confirmation when choosing systemwide upgrades as a reward, without giving specifics, according to One Mile at a Time.",
+      "Scott Long, the senior vice president who runs AAdvantage, told The Points Guy the increases are \"relatively small\" but \"not inconsequential.\" He told CNBC that \"this isn't expected to be an every year thing\" and that program enrollments each quarter have been up over 25% year over year. American's loyalty revenue for the first nine months of 2026 rose almost 9% from a year earlier to $3.24 billion, CNBC reported.",
+      "For travelers the math is simple. A Platinum Pro who earned exactly 125,000 points in 2026 would need 15,000 more in the 2027 year to keep the tier, and a non-elite flyer without an American card would earn 600 miles on a $200 fare instead of 1,000, by FlightQuant's calculation from the new rates."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AAdvantage Loyalty Points needed for status. 2027 column applies to the qualification year from March 1, 2027. Change is FlightQuant's calculation. Source: American Airlines via CNBC, The Points Guy, One Mile at a Time, View from the Wing (Dec. 16, 2026).",
+          "headers": ["Tier", "2026 requirement", "2027 requirement", "Change"],
+          "rows": [
+            ["Silverbird (new)", "None", "10,000", "New tier"],
+            ["Gold", "40,000", "40,000", "No change"],
+            ["Platinum", "75,000", "80,000", "+5,000 (+6.7%)"],
+            ["Platinum Pro", "125,000", "140,000", "+15,000 (+12.0%)"],
+            ["Executive Platinum", "200,000", "225,000", "+25,000 (+12.5%)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "AAdvantage miles earned per dollar on eligible American flights. The no-status cut applies to tickets bought from Feb. 16, 2027 for travel from May 4. Source: CNBC, One Mile at a Time, View from the Wing (Dec. 16, 2026).",
+          "headers": ["Member", "Now", "From May 4, 2027"],
+          "rows": [
+            ["No status, no card", "5", "3"],
+            ["Silverbird (incl. cardholders)", "n/a", "6"],
+            ["Gold", "7", "7"],
+            ["Platinum", "8", "8"],
+            ["Platinum Pro", "9", "9"],
+            ["Executive Platinum", "11", "11"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CNBC: American Airlines hikes frequent flyer status requirements for the first time in years (Dec. 16, 2026)",
+        "url": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html"
+      },
+      {
+        "label": "The Points Guy: American hikes status requirements, unveils new beginner tier (Dec. 16, 2026)",
+        "url": "https://thepointsguy.com/news/american-airlines-aadvantage-status-changes-2027"
+      },
+      {
+        "label": "One Mile at a Time: American AAdvantage Elite Status & Mileage Earning Changes Coming 2027 (Dec. 16, 2026)",
+        "url": "https://onemileatatime.com/news/american-aadvantage-elite-status-mileage-earning-changes/"
+      },
+      {
+        "label": "View from the Wing: American Airlines overhauls AAdvantage for 2027 (Dec. 16, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-overhauls-aadvantage-for-2027-credit-cards-get-you-status-non-elites-earn-40-fewer-miles/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_737-800_N929NN_landing_at_Boston_Dec_2024.jpg"
+    }
+  },
+  {
+    "slug": "dot-lets-airlines-skip-food-and-water-details-in-nov-13-tarmac-delay-reports",
+    "title": "DOT Lets Airlines Skip Food and Water Details in Nov. 13 Tarmac Delay Reports",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-16T15:14:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/dot-lets-airlines-skip-food-and-water-details-in-nov-13-tarmac-delay-reports.jpg",
+    "imageAlt": "AI-generated illustration of a line of unbranded white passenger jets queued on a wet taxiway at dusk",
+    "excerpt": "The Transportation Department will let airlines file one spreadsheet for the long tarmac delays caused by the Nov. 13 nationwide ground stop instead of a full report on each flight. The spreadsheet leaves out how long passengers sat on board and whether they got food and water. DOT says it will ask an airline for those details if a passenger complains.",
+    "keyTakeaways": [
+      "DOT's Office of Aviation Consumer Protection issued the enforcement notice on Friday, Dec. 11, three days after Airlines for America asked for relief on Dec. 8, according to TheTravel and View from the Wing.",
+      "It covers tarmac delays tied to the ground stop and recovery from 3:30 p.m. ET on Nov. 13 through 11:59 p.m. ET on Nov. 15, 2026.",
+      "Airlines list airline, flight number, route, date and airport for each delay, give one explanation, certify the filing and send it within 30 days. They do not have to report each delay's length or how passengers were cared for.",
+      "The care rules themselves still apply: deplaning before 3 hours domestic or 4 hours international, and food and water within 2 hours, under 14 CFR 259.4."
+    ],
+    "body": [
+      "The U.S. Department of Transportation has eased how airlines report the long tarmac delays caused by the Federal Aviation Administration's nationwide ground stop on Friday, Nov. 13. In an enforcement notice issued on Friday, Dec. 11, DOT's Office of Aviation Consumer Protection said airlines may file a single consolidated Excel spreadsheet and a brief written explanation instead of a detailed narrative report for each delayed flight, according to TheTravel, which quoted the notice. View from the Wing and InsideFlyer reported the same terms on Dec. 16.",
+      "The notice, titled \"Reporting Requirements For Lengthy Tarmac Delays Resulting From The November 13, 2026 FAA Nationwide Ground Stop,\" applies to tarmac delays directly caused by the ground stop, including the recovery, from 3:30 p.m. ET on Nov. 13 through 11:59 p.m. ET on Nov. 15, TheTravel and View from the Wing reported. The FAA issued the ground stop at 3:54 p.m. ET after radar and communications instability that began shortly after 3:30 p.m., and lifted it at 8:15 p.m. ET, as FlightQuant reported at the time. Contractor L3Harris later traced the outage to two incompatible network routers.",
+      "Under the normal rule, 14 CFR 259.4(g), an airline must file a written report with DOT within 30 days for every flight held on the tarmac at a U.S. airport for more than 3 hours on a domestic flight or more than 4 hours on an international flight. Each report has to give the carrier and flight number, the scheduled origin and destination, the airport and date of the delay, the length of the delay, and an explanation that covers the precise cause, \"the actions taken to minimize hardships for passengers (including the provision of food and water, the maintenance and servicing of lavatories, and medical assistance), and the resolution of the incident.\" A company officer has to sign a certification that the report is true and correct.",
+      "For the ground stop window, the spreadsheet only has to list the airline, flight number, route, date and the airport where passengers were held, View from the Wing and InsideFlyer reported. Each airline can explain once that the delays came from the FAA disruption and were resolved during the recovery. The filing must still be certified and submitted within 30 days of each delay. It does not have to say how long passengers stayed on board, and it does not record whether they got water and snacks. View from the Wing noted that DOT separately collects gate departure, takeoff, landing and gate arrival times, from which it could estimate the length of each delay.",
+      "Airlines for America, the main U.S. airline trade group, asked for relief on Dec. 8, saying a single report generally takes more than a dozen hours to research and compile, according to View from the Wing. DOT's own paperwork estimate is about 2 hours per report for a U.S. airline and 4 hours for a foreign airline, the notice says, as quoted by TheTravel. DOT reasoned that the ground stop was outside airlines' control and \"is expected to result in a significantly higher number of reportable tarmac delays than usual,\" according to TheTravel. DOT has not said how many tarmac delays the ground stop caused.",
+      "The notice changes the paperwork, not the passenger protections. Under 14 CFR 259.4, airlines must still give passengers the chance to deplane before a tarmac delay passes 3 hours on a domestic flight or 4 hours on an international flight, with exceptions for safety, security and air traffic control. They must provide adequate food and drinking water no later than 2 hours after the delay starts unless the captain decides safety or security rules it out, keep lavatories working, provide medical attention if needed, and update passengers once the delay passes 30 minutes.",
+      "What changes is who has to raise a problem. If a passenger complains that an airline broke the tarmac rules on a specific flight, DOT says it \"will request the necessary information\" from the airline, according to View from the Wing. Travelers who sat on a plane for hours on Nov. 13 can file through DOT's online air travel complaint form. A complaint should name the airline, date, flight number and airports, since the agency will now ask for flight-level details only when a passenger points to a specific flight."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What airlines report for a lengthy tarmac delay: the normal rule vs. the Nov. 13-15 ground stop notice. Sources: 14 CFR 259.4(g); DOT enforcement notice of Dec. 11, 2026 as reported by View from the Wing, InsideFlyer and TheTravel.",
+          "headers": ["Item", "Normal report", "Nov. 13-15 spreadsheet"],
+          "rows": [
+            ["Airline, flight number", "Yes", "Yes"],
+            ["Route, date, delay airport", "Yes", "Yes"],
+            ["Length of the delay", "Yes", "No"],
+            ["Cause of the delay", "Precise cause, per flight", "One explanation for all"],
+            ["Food, water, lavatories, medical care", "Per flight", "No, unless a passenger complains"],
+            ["Signed certification, 30-day deadline", "Yes", "Yes"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TheTravel: Passenger complaints now key to airline scrutiny over nationwide ground stop under one-off DOT policy (Dec. 12, 2026)",
+        "url": "https://www.thetravel.com/us-air-passenger-complaints-are-now-key-to-airline-scrutiny-over-nationwide-ground-stop-under-one-off-dot-policy/"
+      },
+      {
+        "label": "View from the Wing: Airlines can skip reporting whether they gave stranded passengers water during the FAA meltdown, unless you complain (Dec. 16, 2026)",
+        "url": "https://viewfromthewing.com/airlines-can-skip-reporting-whether-they-gave-stranded-passengers-water-during-the-faa-meltdown-unless-you-complain/"
+      },
+      { "label": "InsideFlyer: DOT eases airline reporting after FAA ground stop (Dec. 16, 2026)", "url": "https://www.insideflyer.com/posts/dot-eases-airline-reporting-after-faa-ground-stop/" },
+      {
+        "label": "14 CFR 259.4, Contingency plan for lengthy tarmac delays (govinfo, 2026 edition)",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol4/xml/CFR-2026-title14-vol4-sec259-4.xml"
+      },
+      {
+        "label": "FlightQuant: FAA Halts Every US Departure for Over 4 Hours After ATC Network Fails",
+        "url": "https://flightquant.com/news/faa-halts-every-us-departure-for-over-4-hours-after-atc-network-fails/"
+      },
+      {
+        "label": "FlightQuant: FAA Asks House for $50.1B in ATC Funding After Router Fault Caused Nov. 13 Halt",
+        "url": "https://flightquant.com/news/50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop/"
+      }
+    ],
+    "imagePrompt": "Wide news photograph at dusk of a long line of unbranded white narrow-body passenger jets queued nose to tail on a wet airport taxiway, waiting to depart, with cabin window lights glowing and a distant control tower and terminal under an overcast evening sky. Natural colour, realistic, 16:9, one clear focal subject (the queue of jets). No text, no logos, no airline liveries or tail art, no registrations, no people visible.",
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+  },
+  {
+    "slug": "dot-fires-2-laguardia-controllers-who-left-early-before-fatal-air-canada-crash",
+    "title": "DOT Fires 2 LaGuardia Controllers Who Left Early Before Fatal Air Canada Crash",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-16T15:14:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/dot-fires-2-laguardia-controllers-who-left-early-before-fatal-air-canada-crash.jpg",
+    "imageAlt": "The FAA air traffic control tower at LaGuardia Airport in Queens, with the steel frame of the new Terminal B under construction, April 2018",
+    "excerpt": "The Transportation Department has fired the two LaGuardia air traffic controllers who left their shifts early on the night an Air Canada Express jet hit a fire truck on the runway, killing both pilots, plus four others for timecard fraud. DOT's inspector general disclosed the firings on Dec. 15 while announcing an audit of how the FAA tracks controllers' hours.",
+    "keyTakeaways": [
+      "Four controllers were scheduled in the LaGuardia tower on March 22, 2026, but only two were on duty when Air Canada Express Flight 8646 collided with a fire truck. The other two had left before their shifts ended, the DOT inspector general said.",
+      "Besides the two LaGuardia controllers, the department has terminated four other individuals for timecard fraud, according to the Dec. 15 audit memo.",
+      "The audit, requested by Transportation Secretary Sean Duffy, covers 5 areas including supervisors' ability to alter timecards and handwritten timesheets. It starts in January 2027.",
+      "The crash killed the captain and first officer. 39 people were taken to hospitals, 6 with serious injuries, according to the NTSB, whose investigation is still open."
+    ],
+    "body": [
+      "The U.S. Department of Transportation has fired the two air traffic controllers who left the LaGuardia Airport tower before the end of their shifts on the night of the fatal Air Canada Express crash in March, and four other people for timecard fraud. The firings were disclosed in a Dec. 15 memo from Marshall E. Jackson, the DOT Office of Inspector General's assistant inspector general for aviation audits, announcing an audit of the Federal Aviation Administration's controller timekeeping.",
+      "\"At the time of the collision, only two air traffic controllers were on duty in the LGA control tower, although four controllers were scheduled to be present,\" the memo says. It adds that later reviews found two controllers had left before the end of their assigned shifts and were not present during the accident, and that \"in addition to the two LGA controllers, the Department has terminated four other individuals for timecard fraud.\" The memo does not say where the other four worked or what jobs they held. Simple Flying and AvWeb described all six as air traffic controllers, while ABC7 New York said it was unclear where the other four worked. The FAA said on Dec. 15 that it looks forward to working with the inspector general, ABC7 reported.",
+      "The crash happened at 11:37 p.m. on March 22, 2026, according to the National Transportation Safety Board. Jazz Aviation flight 646, operating as Air Canada flight 8646 from Montreal, was landing on runway 4 when the CRJ-900 collided with Rescue 35, an airport aircraft rescue and firefighting truck. The captain and first officer were killed. The jet carried 72 passengers, 2 flight attendants and the 2 pilots, and the truck had 2 crew aboard. The NTSB says 39 people were taken to local hospitals and 6 were seriously injured.",
+      "The NTSB's preliminary report, released April 23, found that the tower's ground surveillance system gave no alert before the collision and that the runway entrance lights stayed on until about three seconds before impact, the Associated Press reported. The fire truck was leading a convoy to an outbound United Airlines jet whose cabin crew had reported a strong odor, and the controller's final warning was \"Stop, stop, stop, stop. Truck 1. Stop, stop, stop, stop,\" according to the AP. ABC7 reported that one controller was handling both the arriving jet and the fire truck while the other handled other duties. The NTSB has not said whether the absence of the two scheduled controllers played a role, and its investigation is ongoing.",
+      "The early departures first came out in August. The Wall Street Journal reported on Aug. 28 that the two controllers left about an hour before their shifts ended, NY1 reported, and the FAA said then that it was \"committed to holding employees accountable.\" The NTSB said at the time that two controllers in the tower is common, according to NY1. Simple Flying, citing The New York Times, said in August that as many as 12 controllers could lose their jobs in the FAA's wider timecard inquiry.",
+      "The memo traces the audit to a Sept. 28, 2026 letter from Transportation Secretary Sean Duffy asking for a review of the FAA Air Traffic Organization's timecard processes at the 20 busiest airports. The inspector general will look at 5 areas: the timecard fraud allegations, supervisors' ability to approve or alter timecards, the continued use of handwritten timesheets, whether misrepresented timecards led to wrongful payment of public funds, and how facilities use Personal Identity Verification cards to record time. Its stated objective is to assess the effectiveness of FAA controls over controllers' time and attendance.",
+      "The work starts next month at FAA headquarters in Washington and at selected air traffic control facilities around the country, the memo says. The inspector general did not give a date for a final report."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Subsequent reviews determined that two controllers departed the facility before the end of their assigned shifts and were not present during the accident.",
+          "attribution": "Marshall E. Jackson",
+          "role": "Assistant Inspector General for Aviation Audits, U.S. DOT Office of Inspector General (Dec. 15, 2026 audit announcement)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "DOT Office of Inspector General: Audit announcement, FAA air traffic controllers' timekeeping practices (Dec. 15, 2026)",
+        "url": "https://www.oig.dot.gov/sites/default/files/library-items/DOT%20OIG%20Audit%20Announcement%20Memo%20-%20ATO%20Timecards.pdf"
+      },
+      { "label": "NTSB: Jazz Aviation, Air Canada Express Flight 8646 collides with fire truck on LaGuardia runway (DCA26MA161)", "url": "https://www.ntsb.gov/investigations/Pages/DCA26MA161.aspx" },
+      {
+        "label": "ABC7 New York: LaGuardia crash probe, 6 workers fired including 2 air traffic controllers (Dec. 15, 2026)",
+        "url": "https://abc7ny.com/post/laguardia-airport-crash-probe-6-workers-fired-timecard-fraud/20166885/"
+      },
+      { "label": "AvWeb: Six fired for timecard fraud after LaGuardia accident (Dec. 16, 2026)", "url": "https://avweb.com/aviation-news/dot-fires-six-controllers-timecard-fraud" },
+      {
+        "label": "Simple Flying: 2 LaGuardia controllers fired for timecard fraud on night of deadly Air Canada crash (Dec. 16, 2026)",
+        "url": "https://simpleflying.com/laguardia-controllers-fired-timecard-fraud-air-canada-crash/"
+      },
+      {
+        "label": "AP via PBS NewsHour: NTSB says firefighter heard 'stop, stop' before LaGuardia collision (April 23, 2026)",
+        "url": "https://www.pbs.org/newshour/nation/ntsb-says-firefighter-heard-stop-stop-before-laguardia-collision-but-didnt-know-who-it-was-for"
+      },
+      {
+        "label": "NY1: Two air traffic controllers left early before deadly LaGuardia collision (Aug. 28, 2026)",
+        "url": "https://ny1.com/nyc/all-boroughs/news/2026/08/28/two-air-traffic-controllers-left-early-deadly-laguardia-collision"
+      }
+    ],
+    "imageCredit": { "author": "Epicgenius", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:LGA_Apr_2018_11.jpg" }
+  },
+  {
+    "slug": "delta-jet-with-199-passengers-diverts-to-jacksonville-after-oxygen-masks-drop",
+    "title": "Delta Jet With 199 Passengers Diverts to Jacksonville After Oxygen Masks Drop",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-16T15:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-jet-with-199-passengers-diverts-to-jacksonville-after-oxygen-masks-drop.jpg",
+    "imageAlt": "Delta Air Lines Boeing 757-200 N685DA, the aircraft reported on Flight 2063, taxiing at Atlanta Hartsfield-Jackson in 2012",
+    "excerpt": "Delta Air Lines Flight 2063 from Fort Lauderdale to Atlanta diverted to Jacksonville on Tuesday, Dec. 15, after a cabin pressurization issue deployed the oxygen masks, Delta said. The jet landed safely with 199 customers and six crew, and the FAA said it will investigate.",
+    "keyTakeaways": [
+      "Delta Flight 2063, Fort Lauderdale to Atlanta, diverted to Jacksonville International Airport on Dec. 15 after a cabin pressurization issue that deployed the oxygen masks, Delta said in a statement to FOX 5 Atlanta.",
+      "Delta confirmed 199 customers, two pilots and four flight attendants were aboard. The jet landed around 5 p.m. local time and taxied to the gate, FOX 5 reported.",
+      "Flight-tracking coverage by AirLive identified the aircraft as Boeing 757-200 N685DA and said it descended more than 23,000 feet in about six minutes from 36,000 feet.",
+      "The FAA said it will investigate. Delta has not said what caused the pressurization issue."
+    ],
+    "body": [
+      "A Delta Air Lines flight from Fort Lauderdale to Atlanta diverted to Jacksonville, Florida, on Tuesday, Dec. 15, 2026, after a problem with cabin pressure caused the oxygen masks to drop. \"Delta flight 2063 from Fort Lauderdale to Atlanta diverted to Jacksonville after experiencing a cabin pressurization issue that resulted in the deployment of oxygen masks,\" Delta said in a statement reported by FOX 5 Atlanta. \"The aircraft landed safely and taxied to the gate.\"",
+      "Delta confirmed that 199 customers, two pilots and four flight attendants were on the flight, FOX 5 reported. The plane landed at Jacksonville International Airport around 5 p.m. local time and taxied to the gate without incident, according to the station. Delta also apologized for the disruption to customers' travels.",
+      "The aviation news site AirLive, citing flight-tracking data, identified the aircraft as a Boeing 757-200 registered N685DA and about 31 years old. AirLive said the jet was cruising at 36,000 feet over Florida when the crew reported the loss of cabin pressure and declared a general emergency, and that it was at 12,800 feet about six minutes later, a descent of more than 23,000 feet.",
+      "AirLive reported that passengers continued to Atlanta later on Tuesday evening on a replacement aircraft. The original jet was expected to undergo a maintenance inspection, according to AirLive.",
+      "The FAA said it will investigate the incident, FOX 5 reported. Delta has not said what caused the pressurization issue, and the station reported that Delta had not said whether anyone was hurt."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "The safety of our customers and crew is always our top priority, and we apologize for the disruption to their travels.",
+          "attribution": "Delta Air Lines",
+          "role": "Statement on Flight 2063, as reported by FOX 5 Atlanta"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FOX 5 Atlanta: Atlanta-bound Delta flight diverts after oxygen masks deploy (Dec. 15, 2026)",
+        "url": "https://www.fox5atlanta.com/news/atlanta-bound-delta-flight-diverts-after-oxygen-masks-deploy"
+      },
+      {
+        "label": "AirLive: Delta DL2063 declared an emergency and diverted to JAX following cabin depressurization (Dec. 15, 2026)",
+        "url": "https://airlive.net/emergency/2026/12/15/delta-dl2063-declared-an-emergency-and-just-diverted-to-jax-following-mid-air-cabin-depressurization/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Colin Brown from St Ann, MO, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N685DA_-_Boeing_757-232_-_Delta_Air_Lines_(36726171210).jpg"
+    }
+  },
+  {
+    "slug": "uk-regulator-proposes-29-32-heathrow-passenger-charge-cap-for-2027-to-2031",
+    "title": "UK Regulator Proposes £29.32 Heathrow Passenger Charge Cap for 2027 to 2031",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-16T15:16:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/uk-regulator-proposes-29-32-heathrow-passenger-charge-cap-for-2027-to-2031.jpg",
+    "imageAlt": "Passengers in the departures hall of Heathrow Terminal 5, London, in October 2025",
+    "excerpt": "The UK Civil Aviation Authority on Dec. 16 proposed capping Heathrow's average airline charge at £29.32 per passenger from 2027 through 2031, above the £28.80 it floated in March and the £28.40 average of the current period. Virgin Atlantic said the plan fails to protect passengers, while Heathrow said it won't fund everything it wanted.",
+    "keyTakeaways": [
+      "The CAA's H8 Final Proposals set an average charge of £29.32 per passenger for January 2027 to December 2031, in 2024 prices. That is £0.52 (2%) above the £28.80 midpoint of its March Initial Proposals.",
+      "Average charges over the current H7 period were £28.40, so the proposal is £0.92 (3.2%) higher, by FlightQuant's calculation.",
+      "The cap is 14% (£4.86) below Heathrow's business plan forecast and 20% (£4.84) above the cap proposed by airlines. It allows about £6.6 billion of capital spending, against £9.4 billion Heathrow asked for and £5.4 billion airlines proposed.",
+      "Consultation closes Feb. 24, 2027. The CAA plans its final decision in summer 2027."
+    ],
+    "body": [
+      "Heathrow's charges to airlines are set to rise in its next five-year price control after the UK Civil Aviation Authority (CAA) on Wednesday, Dec. 16, 2026, published its Final Proposals for the period known as H8, which runs from January 2027 to December 2031. The regulator proposed an average airport charge of £29.32 per passenger across the period, up from the £28.80 it proposed in its Initial Proposals in March 2026. Charges are paid to Heathrow by airlines but are generally passed on to passengers in fares, PA Media reported.",
+      "The CAA's summary document says the £29.32 figure, stated in 2024 prices adjusted by the CPIH inflation index, compares with average charges of £28.40 over the current H7 period. That makes the proposal £0.92, or 3.2%, higher than the H7 average, by FlightQuant's calculation. The CAA said the £0.52 (2%) increase from March was driven by a higher allowed return for Heathrow's investors, partly offset by higher projected commercial revenues and lower regulatory depreciation. Its estimate of Heathrow's cost of capital rose to 4.99% in real terms, from 4.06% for the H7 decision, largely because of higher debt costs.",
+      "The proposal sits between the two sides. The CAA said it is 14%, or £4.86, below Heathrow's business plan forecast and 20%, or £4.84, above the cap airlines proposed in their response to the March consultation. That implies about £34.18 for Heathrow's plan and £24.48 for the airlines' figure (FlightQuant's calculation from the CAA's numbers). The CAA's base forecast assumes 438.9 million passengers over the five years, rising from 85.2 million in 2027 to 90.0 million in 2031.",
+      "The settlement would let Heathrow invest about £6.6 billion over the period in baggage systems, security, airfield infrastructure and operational resilience, the CAA said. Heathrow had submitted a capital plan of about £9.4 billion, roughly double expected H7 spending, while airlines proposed £5.4 billion. The package also adds new service-quality incentives for baggage performance, passenger satisfaction and support for passengers with reduced mobility. \"Our core duty in setting a price control for Heathrow is to protect the interests of consumers,\" said Tim Johnson, the CAA's director of consumers and markets.",
+      "Airlines were not satisfied. A Virgin Atlantic spokeswoman said the CAA had \"missed an opportunity to ensure Heathrow delivers fair value for passengers rather than excessive returns for its shareholders,\" PA Media reported. \"Heathrow is already the world's most expensive airport, and these proposals fail to strike the right balance between protecting consumers from unjustified charges and ensuring investment delivers meaningful improvements,\" she added. British Airways owner IAG and other airlines have pushed for lower fees, The National reported.",
+      "Heathrow was not satisfied either. A spokesman said the CAA's figure would \"enable us to deliver much of our plan\" but \"it won't allow us to deliver all that we wanted for passengers and our airline customers,\" and that the airport would respond to the consultation. Heathrow also said it still needs clarity on the regulatory framework for its expansion, according to Travel Weekly. The CAA said the H8 price control is separate from its work on capacity expansion at Heathrow.",
+      "The consultation closes on Feb. 24, 2027. The CAA intends to publish its final decision and the licence changes in summer 2027, with the licence changes taking effect six weeks later."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Heathrow average charge per passenger, 2024 CPIH prices. Source: CAA CAP3301 H8 Final Proposals summary (Dec. 16, 2026). Heathrow plan and airline figures are FlightQuant's calculation from the CAA's stated gaps.",
+          "headers": ["Figure", "Period", "£ per passenger"],
+          "rows": [
+            ["H7 average charges", "2022-2026", "28.40"],
+            ["CAA Initial Proposals (midpoint)", "2027-2031", "28.80"],
+            ["CAA Final Proposals", "2027-2031", "29.32"],
+            ["Heathrow business plan", "2027-2031", "34.18"],
+            ["Airlines' proposed cap", "2027-2031", "24.48"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "UK Civil Aviation Authority: Aviation regulator consults on Heathrow H8 Final Proposals (Dec. 16, 2026)",
+        "url": "https://www.caa.co.uk/newsroom/news/aviation-regulator-consults-on-heathrow-h8-final-proposals/"
+      },
+      { "label": "UK Civil Aviation Authority: CAP3301 H8 Final Proposals summary (Dec. 2026)", "url": "https://www.caa.co.uk/media/vpkdlg1k/cap3301-h8-final-proposals-summary.pdf" },
+      {
+        "label": "RTE (PA Media): Heathrow Airport's fees to increase above expected level (Dec. 16, 2026)",
+        "url": "https://www.rte.ie/news/business/2026/1216/1603079-heathrow-airports-fees-to-increase-above-expected-level/"
+      },
+      {
+        "label": "Travel Weekly: Heathrow seeks expansion clarity as CAA issues five-year airline charges proposals (Dec. 16, 2026)",
+        "url": "https://travelweekly.co.uk/news/-heathrow-seeks-expansion-clarity-as-caa-issues-five-year-airline-charges-proposals"
+      },
+      {
+        "label": "The National: Blow for airlines as regulator proposes higher Heathrow charge cap (Dec. 16, 2026)",
+        "url": "https://www.thenationalnews.com/business/aviation/2026/12/16/blow-for-airlines-as-regulator-proposes-higher-heathrow-charge-cap/"
+      }
+    ],
+    "imageCredit": {
+      "author": "CedarGlen86",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heathrow_Airport_Terminal_5.jpg"
     }
   }
 ]

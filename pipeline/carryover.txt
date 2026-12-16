@@ -1,5 +1,5 @@
 2026-12-14 08:45 ET | FAA AD 2026-25-07 (FR 2026-25320, A320-family MLG rib 5 lug inspection, 29 US jets, eff. Dec 29) | short Fleet & Orders brief only if paired with a stronger A320-family item (e.g. NPRM 2026-25142, 526 US jets)
-2026-12-14 | DOT Dec 11 enforcement notice on Nov 13 ground-stop tarmac-delay reporting | write only if it appears on regulations.gov or Federal Register (transportation.gov is 403)
+2026-12-14 | [WRITTEN 2026-12-16] DOT Dec 11 enforcement notice on Nov 13 ground-stop tarmac-delay reporting | write only if it appears on regulations.gov or Federal Register (transportation.gov is 403)
 2026-12-14 | Ryanair/APEXX ~500k passenger data breach | write only if Ryanair, APEXX or Irish DPC posts a statement
 2026-12-14 | ROTOR Act (H.R. 7613): if House passes Senate version or it lands in year-end package, add update to 2031-ads-b-in-mandate story
 2026-12-14 | [WRITTEN 2026-12-14 as delta-sued-by-8-customers...; only update now] Delta/Fetcherr/Sabre surveillance-pricing class action (Forman v. Delta, 1:26-cv-07320, N.D. Ga., filed Dec 1) | write if complaint reachable via a sanctioned source (CourtListener 403/401) or Delta posts a statement; context: FTC personalized pricing inquiry (Oct 2026), Delta Pallone letter (Sept 2026)
@@ -11,4 +11,5 @@
 2026-12-15 | DOT ATCR (Dec release, October flights): WFAA-only (403), bts.gov 403, transtats PREZIP resets | write when a readable outlet (AP/Reuters/USA Today/DMN/BTN) or BTS data (PREZIP 2026_10) is reachable; then also refresh /on-time/ with Sep+Oct 2026
 2026-12-16 | Aer Lingus 12-hour strike Wed Dec 23 5am-5pm (Forsa) | update aer-lingus-cabin-crew... story on cancellations list, talks, WRC/Labour Court, or call-off
 2026-12-16 | AI171 final report expected 2nd week Jan 2027, filed under seal to Supreme Court | update indias-supreme-court... story if released or court rules on publication
-2026-12-16 | Delta DL2063 FLL-ATL 757 depressurization diversion to JAX (Dec 15) | write only if Delta/FAA statement or credible named outlet
+2026-12-16 | [WRITTEN 2026-12-16] Delta DL2063 FLL-ATL 757 depressurization diversion to JAX (Dec 15) | write only if Delta/FAA statement or credible named outlet
+2026-12-16 | AAdvantage 2027: watch for AA official program-change page/terms (news.aa.com 403) and Citi card details for Silverbird | update american-raises-executive-platinum story
