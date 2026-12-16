@@ -1,0 +1,110 @@
+{
+ "_doc": "FlightQuant desk rotation (owner 2026-12-16: 'add MLQ hits desk style to rotation'; modelled on AerospaceQuant/DataCenterQuant rotation.json, read only). Times are CET (machine clock; ET = CET-6). Mon-Fri CET use weekday_slots; Sat/Sun use slots. Every slot runs the hits desk (pipeline/desks/HITS.md), the official layer and the what-others-shipped check. FULL = all desks.",
+ "desks": {
+  "routes": "Airlines & Routes: new/cut routes and schedule filings (AeroRoutes, airline newsrooms), airline strategy, strikes and labor, leadership, international carriers with a US angle",
+  "airports": "Airports & Operations: FAA delay programs and ground stops (real delays only), ATC staffing, incidents and diversions, NTSB, airport projects and fees, outages",
+  "fleet": "Fleet & Orders: Boeing/Airbus orders and deliveries, certification (MAX 7/10, 777X), FAA ADs, engines (GE, Pratt, CFM), A321XLR/787 milestones",
+  "tsa": "TSA & Demand: TSA daily checkpoint numbers (posted ~09:00 ET), holiday forecasts (A4A, AAA), REAL ID, screening rules, fares and demand data",
+  "finance": "Airline Finance: SEC 8-K/10-Q/10-K for DAL UAL AAL LUV JBLU ALK ULCC SKYW ALGT BA, guidance, earnings, mergers, loyalty and co-brand revenue",
+  "rights": "Passenger Rights & Loyalty: DOT rules, refunds and enforcement, Air Travel Consumer Report, EU261/UK261, Congress letters, loyalty program changes, fees"
+ },
+ "weekday_slots": {
+  "00:07": {
+   "label": "FULL:us-evening",
+   "desks": "all",
+   "why": "18:07 ET: FAA evening delay programs, late airline news, wires"
+  },
+  "08:07": {
+   "label": "FULL:europe-asia",
+   "desks": "all",
+   "why": "02:07 ET: European/Asian airlines, Airbus, EU strikes and EU261, Asia incidents"
+  },
+  "12:07": {
+   "label": "FULL:us-morning",
+   "desks": "all",
+   "why": "06:07 ET: Federal Register daily issue, overnight wires, early ground stops"
+  },
+  "13:37": {
+   "label": "finance+fleet",
+   "desks": [
+    "finance",
+    "fleet"
+   ],
+   "why": "07:37 ET: pre-market 8-Ks and earnings, Boeing/Airbus releases"
+  },
+  "14:41": {
+   "label": "FULL:us-830",
+   "desks": "all",
+   "why": "08:41 ET: company releases (PRN/BusinessWire 08:00-08:30 ET), airline newsrooms"
+  },
+  "15:37": {
+   "label": "tsa+airports",
+   "desks": [
+    "tsa",
+    "airports"
+   ],
+   "why": "09:37 ET: TSA daily numbers (posted ~09:00 ET), FAA morning programs"
+  },
+  "16:37": {
+   "label": "routes+rights",
+   "desks": [
+    "routes",
+    "rights"
+   ],
+   "why": "10:37 ET: schedule filings, DOT releases, hearings start"
+  },
+  "18:13": {
+   "label": "FULL:us-noon",
+   "desks": "all",
+   "why": "12:13 ET: midday releases, NTSB/FAA statements, court rulings"
+  },
+  "19:37": {
+   "label": "airports+fleet",
+   "desks": [
+    "airports",
+    "fleet"
+   ],
+   "why": "13:37 ET: FAA/NTSB afternoon, Boeing/Airbus, ADs on Federal Register"
+  },
+  "20:37": {
+   "label": "FULL:us-2pm",
+   "desks": "all",
+   "why": "14:37 ET: afternoon releases, trending"
+  },
+  "21:37": {
+   "label": "routes+rights",
+   "desks": [
+    "routes",
+    "rights"
+   ],
+   "why": "15:37 ET: Congress letters, loyalty changes, route announcements"
+  },
+  "23:13": {
+   "label": "FULL:us-close",
+   "desks": "all",
+   "why": "17:13 ET: after-close 8-Ks, FAA afternoon delays and ground stops"
+  }
+ },
+ "slots": {
+  "00:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "18:17 ET Fri/Sat: US evening, FAA delays"
+  },
+  "10:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "04:17 ET: Europe/Asia, overnight incidents"
+  },
+  "16:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "10:17 ET: TSA numbers, FAA status, morning wires"
+  },
+  "21:17": {
+   "label": "FULL:weekend",
+   "desks": "all",
+   "why": "15:17 ET: US afternoon, weekend disruptions"
+  }
+ }
+}

@@ -1,14 +1,14 @@
 # FlightQuant newsroom slot (adapted from DollarQuant's pipeline/AUTORUN.md, read-only there)
 
-Each run is one slot. The cron prompt names it. Times are CET (machine time); ET = CET - 6h.
+Each run is one slot of `pipeline/desks/rotation.json` (MLQ-style desk rotation plus a hits desk; owner 2026-12-16).
+The cron prompt names the slot (CET time, label, desks). If it doesn't, pick it yourself: Mon-Fri CET use the latest
+`weekday_slots` time at or before now (12 slots); Sat/Sun use `slots` (00:17, 10:17, 16:17, 21:17 CET). Times are CET
+(machine time); ET = CET - 6h. Desk keys: routes, airports, fleet, tsa, finance, rights (FULL = all six desks).
 
-| Days | CET | ET | Label | Focus |
-|---|---|---|---|---|
-| Mon-Fri | 15:37 | 09:37 | Morning | TSA daily numbers (posted ~9am ET), overnight FAA programs, Federal Register (posts 8:45 ET), airline releases |
-| Mon-Fri | 19:07 | 13:07 | Midday | DOT/FAA/NTSB newsrooms, SEC 8-K/10-Q filings, Airbus/Boeing, routes and loyalty |
-| Mon-Fri | 23:37 | 17:37 | Evening | FAA afternoon delay programs and ground stops (real delays only), after-close filings, late airline news |
-| Sat-Sun | 16:07 | 10:07 | Weekend AM | TSA numbers, FAA status, anything official |
-| Sat-Sun | 23:07 | 17:07 | Weekend PM | FAA delays, airline releases |
+**Every slot:** hits desk (`pipeline/desks/HITS.md`), official layer (FAA status, Federal Register, DOT/FAA/NTSB/TSA,
+SEC 8-Ks, airline/Airbus/Boeing newsrooms) and the what-others-shipped check. **Desk research** goes deeper only on the
+slot's desks (rotation.json `desks`; FULL = all). A quiet desk slot can publish 0; a weekday FULL slot that publishes
+0-1 says why in the log. TSA numbers (posted ~09:00 ET) are picked up in the 15:37 slot (16:17 on weekends).
 
 Calendar: Boeing orders and deliveries post on the 2nd Tuesday of the month (investors.boeing.com); Airbus
 orders and deliveries around the 5th-8th of the month (airbus.com press); airline 10-Q/10-K season mid-Jan,
@@ -27,12 +27,10 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
 3. **Gather.** Federal Register (DOT/FAA, last 2 days, skip routine airspace/SIAP), DOT/FAA/NTSB/TSA
    newsrooms, SEC EDGAR 8-Ks for DAL UAL AAL LUV JBLU ALK ULCC SKYW ALGT BA, airline/Airbus/Boeing
    newsrooms.
-   **Hits desk (required, every slot):** `W=data/desk-runs/$(date +%m%d-%H%M); python3 pipeline/hitscan.py $W --hours <since last slot, 3-10>`.
-   It scans travel Discover sites, Google News air-travel packs and Google Trends, clusters by story (xN = sources)
-   and marks new/maybe/COVERED against news.json. Pick every `new` row people would read: a big name (TSA, FAA,
-   the big airlines, Boeing) or an everyday flyer stake (fees, refunds, delays, outages, miles, lounges, safety),
-   ONE striking number, surprise or conflict. Skip deals, card-bonus posts, trip reports and stock-move chatter.
-   Write from the best source available: official document first; credible named reporting is fine, attributed.
+   **Hits desk (required, every slot):** follow `pipeline/desks/HITS.md`
+   (`W=data/desk-runs/$(date +%m%d-%H%M); python3 pipeline/hitscan.py $W --hours <since last slot, 3-12> --top 40`).
+   Pick every `new` row people would read, write from the best source available (official first; credible named
+   reporting is fine, attributed). Then desk research (WebSearch) for the slot's desks, plus carryover and earlier skips.
    Log the picks as `hits: ...` in the log line. A research subagent may do the sweep (read-only).
 4. **What others shipped.** `git log --since="6 hours ago" --oneline` and the newest slugs in news.json.
    Check outlets for the same item: a covered item needs a new angle from the primary source or an UPDATE
@@ -67,9 +65,11 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    message `newsroom: <label> <YYYY-MM-DD HH:MM> (N new, M updated)` + Co-Authored-By trailer. Never push.
 9. **Log.** One line in `pipeline/news_log.md`:
    `- YYYY-MM-DD HH:MM CET <label> | published N: <slugs> | updated M | covers fixed K | skipped: <reasons>`.
-10. **Schedule check.** CronList should show 5 recurring slot jobs (one per row of the table above) with prompt
-   `FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
-   Recreate any that are missing (recurring; they die on logout and expire after 30 days). Never duplicate.
+10. **Schedule check.** CronList should show 16 recurring slot jobs, one per rotation.json slot: 12 weekday
+   (`M H * * 1-5`) and 4 weekend (`M H * * 0,6`), prompt
+   `FlightQuant newsroom slot <HH:MM CET> <label> (desks: <keys or all>): read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
+   Recreate any that are missing (recurring; they die on logout and expire after 30 days). Never duplicate. If a slot
+   is still running when the next fires, finish it, then run the next with a window covering both.
    The Codex LaunchAgents (pipeline/tools/newsroom_schedule.py) are OFF since 2026-12-15 19:00: don't re-enable
    them; only one scheduler runs the newsroom (owner moved it back to the Claude session).
    Ask the owner questions in plain chat text, never in pop-up dialogs.

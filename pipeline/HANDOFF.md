@@ -18,11 +18,10 @@ Google "scaled content" rules are the main risk.
   (leads waiting on a trigger), `pipeline/evergreen/CATEGORY_KING.md` (data-asset plan, only when asked).
 
 ## Schedule
-Runs in the Claude Code session as 5 recurring CronCreate jobs (weekdays 37 15, 7 19, 37 23; weekends 7 16,
-7 23; CET), prompt `FlightQuant newsroom slot <HH:MM> <label>: read /Users/peterfoy/code/flightquant/pipeline/AUTORUN.md and follow it exactly.`
-Session-only: they die on logout/restart and expire after 30 days; recreate when the owner says to run it,
-then catch up from the last news_log line. The Codex LaunchAgents (newsroom_schedule.py) were used 18:48-19:00
-on 2026-12-15 and are now removed; never run both schedulers.
+Runs in the Claude Code session as 16 recurring CronCreate jobs, one per slot in `pipeline/desks/rotation.json`
+(MLQ-style rotation since 2026-12-16: 12 weekday slots, 4 weekend; hits desk every slot, see pipeline/desks/HITS.md).
+Crons die on logout and expire after 30 days: AUTORUN step 10 recreates them. The Codex LaunchAgents are off; never
+run both schedulers.
 
 ## Owner rules (standing)
 - Short, plain-language reports. Ask questions in plain chat text, never pop-up dialogs.
