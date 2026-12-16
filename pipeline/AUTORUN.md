@@ -59,7 +59,8 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
 7. **Build + deploy.** Build from this working tree: production includes product pages that exist only here
    (e.g. /aircraft/, /weekly/), so a clean build from HEAD would delete them. Never revert or stage other
    sessions' files. `npm run build && pipeline/tools/predeploy_check.sh && npx wrangler pages deploy dist --project-name flightquant --branch main`
-   (the check stops the deploy if any live sitemap page is missing from dist/), then
+   (the check stops the deploy if any live sitemap page is missing from dist/; if npx fails with ETARGET on a just-published
+   wrangler, pin the cached one: `npx wrangler@4.174.0 pages deploy ...`), then
    `curl -s -o /dev/null -w "%{http_code}" https://flightquant.com/news/<slug>/` = 200 for each.
 8. **Commit.** `GIT_AUTHOR_NAME="Peter Foy" GIT_AUTHOR_EMAIL="peterfoy@Peters-MacBook-Pro.local"
    GIT_COMMITTER_NAME="Peter Foy" GIT_COMMITTER_EMAIL="peterfoy@Peters-MacBook-Pro.local" git commit ...`,
