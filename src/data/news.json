@@ -2260,14 +2260,26 @@
         "url": "https://democrats-transportation.house.gov/news/press-releases/key-house-and-senate-committee-leaders-agree-on-aviation-safety-legislation-framework"
       },
       { "label": "Congressional Record Daily Digest (Dec. 11, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-11/pdf/CREC-2026-12-11-dailydigest.pdf" },
-      { "label": "AvWeb: Congress Reaches Deal On ROTOR Act, Expanding ADS-B In Requirements", "url": "https://avweb.com/aviation-news/congress-reaches-deal-rotor-act-ads-b-in/" }
+      { "label": "AvWeb: Congress Reaches Deal On ROTOR Act, Expanding ADS-B In Requirements", "url": "https://avweb.com/aviation-news/congress-reaches-deal-rotor-act-ads-b-in/" },
+      { "label": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613 (Dec. 16, 2026)", "url": "https://clerk.house.gov/Votes/2026367" },
+      { "label": "Office of the Clerk, U.S. House: Roll Call 72, S. 2503 (Feb. 24, 2026)", "url": "https://clerk.house.gov/Votes/202672" },
+      {
+        "label": "WJLA: House passes aviation safety bill pushed by NTSB and midair collision victims' families (Dec. 16, 2026)",
+        "url": "https://wjla.com/news/local/washington-aviation-safety-bill-rotor-act-senate-amendment-congress-house-late-vote-dca-midair-collision-military-planes-flights-consumer-safety-dc"
+      }
     ],
     "imageCredit": {
       "author": "dbking",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ronald_Reagan_Washington_National_Airport_-_entrance_and_control_tower.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-17",
+        "text": "The House approved the bill on Wednesday night, Dec. 16, voting 413-9 at 10:41 p.m. ET on a motion to suspend the rules and concur in the Senate amendment to H.R. 7613 (roll call 367), according to the House Clerk. That clears the ROTOR Act for President Trump's signature; it becomes law when he signs it. All 9 no votes were Republicans, and 10 members (4 Republicans, 6 Democrats) did not vote. The suspension procedure needs a two-thirds majority, the bar the Senate's original ROTOR Act, S. 2503, missed on Feb. 24, 2026 with a 264-133 vote."
+      }
+    ]
   },
   {
     "slug": "indigo-cancels-about-282-flights-in-india-after-microsoft-azure-outage",
@@ -3159,6 +3171,14 @@
       {
         "label": "Global News: Porter says no flights cancelled on Tuesday after pilots give strike notice (Dec. 15, 2026)",
         "url": "https://globalnews.ca/news/12193154/porter-pilots-strike-flights-tuesday/"
+      },
+      {
+        "label": "Global News: Porter Airlines pilots reach tentative agreement with company, averting possible strike (Dec. 16, 2026)",
+        "url": "https://globalnews.ca/news/12195956/porter-airlines-pilots-tentative-agreement-strike-averted/"
+      },
+      {
+        "label": "Open Jaw: Porter, Pilots Reach Tentative Deal, Averting Holiday Strike (Dec. 16, 2026)",
+        "url": "https://openjaw.com/newsroom/airline/2026/12/16/porter-pilots-reach-tentative-deal-averting-holiday-strike/"
       }
     ],
     "imageCredit": {
@@ -3171,6 +3191,10 @@
       {
         "date": "2026-12-15",
         "text": "On Tuesday, Dec. 15, Porter said there would be no flight cancellations that day and that \"both sides remain in active negotiations and we anticipate reaching an agreement that avoids disrupting travel plans,\" Global News reported. Thomas Hebb, secretary-treasurer of the Porter ALPA Master Executive Council, told Global News the union would \"stay at the table\" and that \"our goal is not to disrupt our passengers.\" The notice has not been withdrawn, and the earliest a strike could start is still about 7 p.m. ET on Thursday, Dec. 17."
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Strike averted. Porter and the Air Line Pilots Association reached a tentative agreement on the evening of Wednesday, Dec. 16, after days of round-the-clock bargaining in downtown Toronto, Global News reported, so the walkout that could have started at 7 p.m. ET on Thursday, Dec. 17 will not happen. Porter said the deal was finalized with help from the Federal Mediation and Conciliation Service, that no flights were cancelled during the talks and that all upcoming flights will operate as scheduled. The deal would be the first collective agreement for Porter's roughly 920 pilots. Terms have not been released: ALPA said pilots will attend information sessions and vote on ratification in the coming weeks, and no vote date has been announced. \"It's now time for the Porter pilots to decide whether this agreement becomes our first collective agreement,\" said Capt. Brian Smith, chair of the Porter ALPA Master Executive Council. \"Our immediate focus is now on supporting travel for everyone flying with Porter during the holidays,\" CEO Michael Deluce said in a statement, according to Global News."
       }
     ]
   },
@@ -5127,6 +5151,266 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-8_MAX_N8704Q_rotated.jpg"
+    }
+  },
+  {
+    "slug": "european-airlines-and-airports-warn-of-3-hour-eu-border-waits-before-holidays",
+    "title": "European Airlines and Airports Warn of 3-Hour EU Border Waits Before Holidays",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-17T07:41:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/european-airlines-and-airports-warn-of-3-hour-eu-border-waits-before-holidays.jpg",
+    "imageAlt": "Self-service Entry/Exit System kiosks with step-by-step instruction signs at a European airport border control area",
+    "excerpt": "Four aviation trade groups said on Dec. 17 that the EU's biometric Entry/Exit System still leaves passengers waiting 60 to 90 minutes or more at many large airports, and they warned of missed flights over the holidays. Americans are among the non-EU travelers who must give fingerprints and a facial image at the border.",
+    "keyTakeaways": [
+      "ACI EUROPE, Airlines for Europe, ERAA and IATA said border waits at many hubs routinely exceed 60 to 90 minutes and top 3 hours at some airports.",
+      "The groups expect close to 25,000 daily flights between Dec. 21 and Jan. 10, up 3.5% from the same period a year earlier.",
+      "They asked for permanent flexibility for EU countries to partially suspend Entry/Exit System checks when waits get too long.",
+      "The system registers fingerprints and facial images of non-EU short-stay visitors, including U.S. citizens, at the external borders of 29 countries."
+    ],
+    "body": [
+      "Europe's main airport and airline trade groups warned on Dec. 17 that the European Union's Entry/Exit System (EES) could cause long border waits and missed flights during the year-end travel rush. In a joint release, ACI EUROPE, Airlines for Europe (A4E), the European Regions Airline Association (ERAA) and the International Air Transport Association (IATA) said the system's \"structural shortcomings\" remain \"largely unaddressed.\"",
+      "The groups expect an average of close to 25,000 daily flights in Europe between Dec. 21 and Jan. 10, an increase of 3.5% from the same period a year earlier. They blamed persistent technology and design problems and too few border officers for what they called \"unacceptable waiting times.\"",
+      "Waits have eased somewhat in recent weeks, according to the release, because November traffic at Europe's airports was 36% below the peak summer months. Even so, the groups said waits at many hubs and large airports routinely exceed 60 to 90 minutes and reach more than three hours at some locations.",
+      "The EES is the EU's automated border system for non-EU nationals on short stays, which includes U.S. citizens visiting Europe. According to the European Commission, it records a traveler's name, travel document data, fingerprints, facial images and the date and place of each entry and exit at the external borders of 29 European countries. It replaced passport stamping when it became fully operational on April 10, 2026, after a phased start on Oct. 12, 2025.",
+      "Euronews reported in April that travelers do not need to register in advance because registration happens at the border on arrival, and that the data is stored for three years to speed up later checks. Children under 12 do not give fingerprints but still have a photo taken, Euronews said. Ireland and Cyprus do not use the system.",
+      "The industry groups asked national governments and the European Commission to give member states permanent flexibility to partially suspend EES processes whenever waits risk reaching unacceptable levels. They also called for wider rollout of the \"Travel to Europe\" pre-registration app, border staffing that matches passenger traffic at every airport crossing point, and more stable and faster EES IT systems. Euronews reported in April that the app lets travelers submit a photo and passport data up to 72 hours before arrival, but it does not replace the border interview and was available only in some countries, such as Portugal and Sweden.",
+      "The groups said the problems now threaten flight capacity itself. They pointed to Italian authorities' decision to reduce capacity at Milan Malpensa Airport for summer 2027 because of EES shortcomings, a decision that has since been suspended. Without structural fixes before summer 2027, they warned, the return of peak traffic will bring \"widespread and severe operational disruptions.\" Citing the European Tourism Manifesto and World Travel & Tourism Council research, they said EES delays could put up to 41 million international visitor arrivals and $45.4 billion in visitor spending at risk.",
+      "The Commission has not changed course. Beate Gminder, the EU's director-general for migration and home affairs, ruled out new system-wide suspensions, the Majorca Daily Bulletin reported on Dec. 1, as relayed by TravelersToday. The groups said airports and airlines have adapted their operations but cannot make up for border processes and systems that are \"ultimately the responsibility of public authorities.\""
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "What the industry groups reported about EES border waits. Source: joint ACI EUROPE, A4E, ERAA and IATA release, Dec. 17, 2026.",
+          "headers": ["Measure", "Figure"],
+          "rows": [
+            ["Routine border waits at many hubs", "60 to 90 minutes or more"],
+            ["Longest waits at some airports", "More than 3 hours"],
+            ["Daily flights expected, Dec. 21 to Jan. 10", "Close to 25,000"],
+            ["Change from a year earlier", "+3.5%"],
+            ["November traffic vs. summer peak", "36% lower"]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "quote": {
+          "text": "Every excessive delay at border control sends the wrong message about Europe as a destination. Missed flights and connections not only disrupt the lives of travellers but also undermine the air connectivity upon which Europe's tourism, trade and investment depend.",
+          "attribution": "Olivier Jankovec, Ourania Georgoutsakou, Montserrat Barriga and Thomas Reynaert",
+          "role": "Leaders of ACI EUROPE, A4E, ERAA and IATA, joint statement"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ACI EUROPE, A4E, ERAA and IATA: Urgent action needed to address Schengen border control delays (Dec. 17, 2026)",
+        "url": "https://www.aci-europe.org/media-room/631-26-12-17-urgent-action-needed-to-address-schengen-border-control-delays-and-avert-further-economic-and-reputational-damage-press-release.html"
+      },
+      { "label": "European Commission, Migration and Home Affairs: Entry/Exit System (EES)", "url": "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en" },
+      {
+        "label": "Euronews: Europe's Entry/Exit System, what travellers need to know (Apr. 6, 2026)",
+        "url": "https://www.euronews.com/travel/2026/04/06/europes-entryexit-system-ees-what-travellers-need-to-know-before-10-april-rollout"
+      },
+      {
+        "label": "TravelersToday: EU says no new EES suspensions (Dec. 2, 2026)",
+        "url": "https://www.travelerstoday.com/articles/61567/20261202/european-travel-groups-want-ees-border-checks-paused-peak-times-eu-says-no-new-suspensions.htm"
+      }
+    ],
+    "imageCredit": { "author": "U.S. Army USAG-V by Randall Jackson", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:EES_(Entry_Exit_System)_Europe_(9689975).jpg" }
+  },
+  {
+    "slug": "house-votes-413-9-to-send-dca-crash-safety-bill-to-trump-ads-b-in-by-2031",
+    "title": "House Votes 413-9 to Send DCA Crash Safety Bill to Trump, ADS-B In by 2031",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-17T07:41:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/house-votes-413-9-to-send-dca-crash-safety-bill-to-trump-ads-b-in-by-2031.jpg",
+    "imageAlt": "The west front of the U.S. Capitol in Washington, D.C.",
+    "imageCredit": {
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG"
+    },
+    "excerpt": "The House voted 413-9 late on December 16 to approve the ROTOR Act, the safety bill written after the January 2025 midair collision near Reagan National, sending it to President Trump. Once signed, it requires ADS-B In on every aircraft that must carry ADS-B Out by December 31, 2031.",
+    "keyTakeaways": [
+      "The House voted 413-9 at 10:41 p.m. ET on December 16 to concur in the Senate amendment to H.R. 7613, the ROTOR Act, according to the House Clerk. The Senate passed that text by unanimous consent on December 10.",
+      "All 9 no votes were Republicans. In February the House had voted 264-133 for the Senate's original ROTOR Act, S. 2503, short of the two-thirds majority the fast-track procedure requires.",
+      "Aircraft required to carry ADS-B Out must be equipped with and operating ADS-B In by December 31, 2031. The FAA has 1 year to propose the rule and 28 months to finalize it.",
+      "The bill goes to President Trump. It becomes law when he signs it; no signing had been announced as of Thursday, December 17."
+    ],
+    "body": [
+      "The House on Wednesday night, Dec. 16, voted 413-9 to pass the ROTOR Act, the aviation safety bill Congress wrote after the Jan. 29, 2025 midair collision near Ronald Reagan Washington National Airport (DCA), and sent it to President Trump. The vote, roll call 367 at 10:41 p.m. ET, was on a motion to suspend the rules and concur in the Senate amendment to H.R. 7613, according to the House Clerk. The Senate had passed that version by unanimous consent on Dec. 10. The bill becomes law once the President signs it. No signing had been announced as of Thursday, Dec. 17.",
+      "Support crossed party lines. According to the Clerk, 205 Republicans, 207 Democrats and 1 independent voted yes. All 9 no votes came from Republicans: Biggs and Crane of Arizona, Brecheen of Oklahoma, Downing of Montana, Harshbarger of Tennessee, Higgins of Louisiana, Obernolte of California, Perry of Pennsylvania and Roy of Texas. Ten members, 4 Republicans and 6 Democrats, did not vote. The House took the bill up as a standalone measure after it had first been considered alongside the defense authorization bill, WJLA reported.",
+      "The vote reverses a February setback. On Feb. 24, 2026, the House voted 264-133 on the Senate's original ROTOR Act, S. 2503, under the same suspension procedure, which needs a two-thirds majority. With 397 members voting, two-thirds was 264.67, so the bill needed 265 votes and fell one short (FlightQuant's calculation from the Clerk's tally). Committee leaders then merged the Senate bill with the House's ALERT Act, H.R. 7613, and announced the compromise on Dec. 7.",
+      "The core of the bill is an ADS-B In mandate. ADS-B Out broadcasts an aircraft's position; ADS-B In lets the cockpit receive those broadcasts and show nearby traffic. Under the text the Senate passed, every aircraft that must carry ADS-B Out has to be equipped with and operating ADS-B In, with aural traffic alerts, by Dec. 31, 2031. The FAA must propose the rule within 1 year of enactment and publish the final rule within 28 months. Nonmilitary turbine-powered fixed-wing aircraft over 12,500 pounds, plus aircraft that must carry collision avoidance systems, need an integrated system tied into the cockpit displays rather than a portable receiver.",
+      "The bill also limits when government aircraft can fly without broadcasting their position. From enactment, the exception for sensitive government missions no longer covers routine flights, proficiency flights or transport of officials other than the President, Vice President, Cabinet secretaries, members of the Joint Chiefs of Staff and combatant commanders. Training flights like the Army helicopter's flight in the 2025 crash would not qualify for the exemption, WJLA noted.",
+      "Several deadlines are aimed at Reagan National. Within 30 days of enactment the FAA must set up an Office of FAA-DOD Coordination and start reassessing DCA's arrival rate. Within 90 days it must start a safety review of military, law enforcement and civilian flight routes in the National Capital Region, including charted helicopter routes near DCA. The bill states that the segment of Helicopter Route 4 between Hains Point and the Woodrow Wilson Memorial Bridge, as it existed on the day of the crash, \"presented unacceptable operational risk\" near the airport. The FAA must also set time-on-position limits for air traffic operations supervisors within 1 year.",
+      "For travelers nothing changes on the day of signing: the equipment mandate runs through FAA rulemaking and a 2031 deadline. The collision killed 67 people when American Eagle Flight 5342, a regional jet, struck an Army Black Hawk operating as PAT 25 over the Potomac River. \"Every American deserves to feel safe when they fly,\" Rep. Suhas Subramanyam of Virginia said, according to WJLA. Transportation Secretary Sean Duffy said \"our airspace is safer with the passage of the ROTOR Act,\" Paddle Your Own Kanoo reported, and the Air Line Pilots Association called it \"one of the most significant safety advancements in recent aviation history.\""
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "House vote on the ROTOR Act (H.R. 7613, motion to suspend the rules and concur in the Senate amendment), roll call 367, Dec. 16, 2026. Source: Office of the Clerk, U.S. House of Representatives.",
+          "headers": ["Party", "Yes", "No", "Not voting"],
+          "rows": [
+            ["Republican", "205", "9", "4"],
+            ["Democratic", "207", "0", "6"],
+            ["Independent", "1", "0", "0"],
+            ["Total", "413", "9", "10"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "This is historic legislation only made possible by people who refused to allow our loved ones to be forgotten.",
+          "attribution": "Sara Nelson",
+          "role": "President, Association of Flight Attendants-CWA"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613 (Dec. 16, 2026)", "url": "https://clerk.house.gov/Votes/2026367" },
+      { "label": "Office of the Clerk, U.S. House: Roll Call 72, S. 2503 (Feb. 24, 2026)", "url": "https://clerk.house.gov/Votes/202672" },
+      {
+        "label": "Congressional Record: Text of Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026), pages S6328-S6346",
+        "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm"
+      },
+      { "label": "Association of Flight Attendants-CWA: Flight Attendants Cheer ROTOR Act Passage (Dec. 16, 2026)", "url": "https://afacwa.org/rotor_passage/" },
+      {
+        "label": "WJLA: House passes aviation safety bill pushed by NTSB and midair collision victims' families (Dec. 16, 2026)",
+        "url": "https://wjla.com/news/local/washington-aviation-safety-bill-rotor-act-senate-amendment-congress-house-late-vote-dca-midair-collision-military-planes-flights-consumer-safety-dc"
+      },
+      {
+        "label": "Paddle Your Own Kanoo: Congress Passes Key Aviation Safety Bill Stemming From Fatal Mid-Air Crash at DCA (Dec. 17, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/17/congress-passes-key-aviation-safety-bill-stemming-from-fatal-mid-air-crash-at-dca/"
+      }
+    ]
+  },
+  {
+    "slug": "southwest-to-fly-150-seat-max-7-on-4-hawaii-interisland-routes-from-april-6",
+    "title": "Southwest to Fly 150-Seat MAX 7 on 4 Hawaii Interisland Routes From April 6",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-17T07:45:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/southwest-to-fly-150-seat-max-7-on-4-hawaii-interisland-routes-from-april-6.jpg",
+    "imageAlt": "A Southwest Airlines Boeing 737 MAX 8, the 175-seat type the MAX 7 will replace on many Hawaii flights, at Honolulu's Daniel K. Inouye International Airport",
+    "excerpt": "Southwest's filed 2027 schedule puts its smaller Boeing 737 MAX 7 on four Hawaii interisland routes, starting with Honolulu-Kona on April 6. The jet seats 150, 25 fewer than the 175-seat jets Southwest flies in Hawaii now.",
+    "keyTakeaways": [
+      "Honolulu-Kona switches to the MAX 7 on April 6, 2027, Honolulu-Lihue on June 3, and Honolulu-Hilo and Honolulu-Kahului on August 3, according to the schedule published by AeroRoutes on December 14.",
+      "The filing covers 15 Hawaii city pairs: the 4 interisland routes plus 11 to the mainland, 5 of them from Las Vegas (FlightQuant's count of the AeroRoutes list).",
+      "Simple Flying counts 3,296 interisland MAX 7 flights out of 4,892 Hawaii MAX 7 flights from April to September, about 67% (FlightQuant's calculation), including 1,416 on Honolulu-Kona.",
+      "The MAX 7 has 150 seats versus 175, one in seven fewer per flight. Beat of Hawaii reports Hawaiian plans to replace its 128-seat 717s with 161-seat 737-800s from 2028."
+    ],
+    "body": [
+      "Southwest Airlines plans to fly its smaller Boeing 737 MAX 7 on four Hawaii interisland routes in 2027, starting with Honolulu to Kona on April 6, according to the schedule Southwest filed and the route-tracking site AeroRoutes published on December 14. Honolulu to Lihue follows on June 3, and Honolulu to Hilo and Honolulu to Kahului on August 3. Beat of Hawaii reported the Hawaii portion of the plan the same day.",
+      "Interisland flying is where most of the Hawaii MAX 7 flights land. Simple Flying, counting the same filed schedule from April through September 2027, found 4,892 MAX 7 flights touching Hawaii, of which 3,296 are interisland, or about 67% by FlightQuant's calculation. Honolulu-Kona alone has 1,416 flights, which Simple Flying describes as four daily round trips, followed by Honolulu-Lihue with 952 and Honolulu-Hilo and Honolulu-Kahului with 464 each. Simple Flying said Hawaii accounts for about 3% of the planned MAX 7 routes but about 21% of its flights.",
+      "For travelers, the change means fewer seats on each flight. The MAX 7 seats 150, according to Southwest's schedule data and Simple Flying, while the jets it replaces in Hawaii seat 175, Beat of Hawaii reported. That is 25 fewer seats per departure, or one in seven. Beat of Hawaii said standard economy legroom stays at 31 to 32 inches, the same as on Southwest's larger Hawaii aircraft, with 34 inches in extra-legroom seats. Simple Flying said the smaller jet lets Southwest match supply to demand while keeping the frequencies it needs to compete with Hawaiian Airlines.",
+      "Hawaiian is moving the other way. Its interisland fleet of 128-seat Boeing 717s is slated to be replaced from 2028 by 737-800s with 161 seats, 11 more than the MAX 7, according to Beat of Hawaii.",
+      "The filing also moves 11 routes between Hawaii and the mainland to the MAX 7, by FlightQuant's count of the AeroRoutes list. Las Vegas to Honolulu starts on April 6. On June 3, the MAX 7 is listed on Honolulu flights to Los Angeles, Sacramento and San Diego and on Las Vegas flights to Kahului, Kona and Lihue. Phoenix to Honolulu and Honolulu to Ontario, California are listed in one direction only, from June 6 to August 1. Kahului to San Diego follows on August 3 and Las Vegas to Hilo on August 7. Some listings are short windows: Honolulu to Las Vegas shows the MAX 7 only from April 6 to June 2, and Kahului to Las Vegas only from June 3 to August 2.",
+      "Southwest has said for years that the MAX 7 was meant for Hawaii. \"When we get the MAX 7 certified, we'll be using that interisland as well as to the mainland,\" Andrew Watterson, now Southwest's chief operating officer, told Beat of Hawaii in Honolulu in 2023. Boeing delivered the first 737-7 to Southwest on December 15, 2026, and said Southwest expects to put it into revenue service in the first quarter of 2027. Southwest has more than 240 of the model on order, according to Boeing.",
+      "The dates can still move. Beat of Hawaii said the Hawaii rollout depends on aircraft deliveries, operating approvals and further schedule changes, and AeroRoutes said further changes to the filing are likely. Southwest's first MAX 7 passenger flights elsewhere in its network are scheduled from March 11, 2027, out of Dallas Love Field."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Southwest's planned 737 MAX 7 interisland routes in 2027. Start dates from Southwest's filed schedule via AeroRoutes (Dec. 14, 2026); flight counts for April to September 2027 from Simple Flying (Dec. 15, 2026).",
+          "headers": ["Route", "MAX 7 from", "Scheduled MAX 7 flights"],
+          "rows": [
+            ["Honolulu-Kona", "April 6", "1,416"],
+            ["Honolulu-Lihue", "June 3", "952"],
+            ["Honolulu-Hilo", "Aug. 3", "464"],
+            ["Honolulu-Kahului", "Aug. 3", "464"],
+            ["Total interisland", "", "3,296"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AeroRoutes: Southwest Outlines Mar - Sep 2027 737 MAX 7 Network (Dec. 14, 2026)", "url": "https://www.aeroroutes.com/eng/261214-wnns277m7" },
+      {
+        "label": "Simple Flying: Southwest Airlines confirms world's 1st Boeing 737 MAX 7 flights (Dec. 15, 2026)",
+        "url": "https://simpleflying.com/southwest-launches-worlds-1st-boeing-737-max-7-flights/"
+      },
+      {
+        "label": "Beat of Hawaii: 25 fewer seats on these Hawaii flights, zero extra legroom (Dec. 14, 2026)",
+        "url": "https://beatofhawaii.com/25-fewer-seats-on-these-hawaii-flights-zero-extra-legroom/"
+      },
+      { "label": "Boeing: Boeing delivers first 737-7 to Southwest Airlines (Dec. 15, 2026)", "url": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines" }
+    ],
+    "imageCredit": {
+      "author": "SugarDaddyDelight",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Airlines_Boeing_737_MAX_8_HNL_8-15-2025.jpg"
+    }
+  },
+  {
+    "slug": "avelo-adds-6-mckinney-nonstops-taking-the-new-texas-airport-to-11-cities",
+    "title": "Avelo Adds 6 McKinney Nonstops, Taking the New Texas Airport to 11 Cities",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-17T07:46:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/avelo-adds-6-mckinney-nonstops-taking-the-new-texas-airport-to-11-cities.jpg",
+    "imageAlt": "An Avelo Airlines Boeing 737-800, registration N808VL, on approach to Tweed New Haven Airport in March 2025",
+    "excerpt": "Avelo Airlines began flights from McKinney National Airport, north of Dallas, to Atlanta, Denver and Sarasota/Bradenton on December 16, with Nashville, New Orleans and West Palm Beach set for December 17. The six routes take the airline's network from the month-old terminal to 11 cities.",
+    "keyTakeaways": [
+      "Atlanta, Denver and Sarasota/Bradenton started December 16; Nashville, New Orleans and West Palm Beach start December 17, according to Avelo's route page and FOX 4.",
+      "Avelo is the only airline at McKinney (DTX), which opened to commercial flights on November 11 with routes to Fort Myers, Las Vegas, Orlando, Fort Lauderdale and Tampa.",
+      "Atlanta and Denver were announced at four flights a week; Nashville, New Orleans, Sarasota and West Palm Beach at two a week, according to Community Impact and AirlineGeeks.",
+      "Airport officials expect 40,000 passengers through McKinney over the holidays, FOX 4 reported. The $79 million terminal is built for up to 1 million a year."
+    ],
+    "body": [
+      "Avelo Airlines added six nonstop routes from McKinney National Airport (DTX) in Collin County, north of Dallas, this week. Flights to Atlanta, Denver and Sarasota/Bradenton, Florida began on Wednesday, December 16, and service to Nashville, New Orleans and West Palm Beach, Florida starts on Thursday, December 17, according to Avelo's route listings and FOX 4. The additions take Avelo's network from McKinney to 11 nonstop destinations. CBS Texas reported that all six routes began on December 16, but Avelo's own listing, FOX 4 and AirlineGeeks give December 17 for Nashville, New Orleans and West Palm Beach.",
+      "Most of the new routes are not daily. When Avelo announced Atlanta, Denver, Nashville and New Orleans on September 24, Community Impact reported Atlanta at four flights a week (Mondays, Wednesdays, Fridays and Saturdays), Denver at four a week (Mondays, Wednesdays, Fridays and Sundays), and Nashville and New Orleans at two a week each, on Thursdays and Sundays. Sarasota/Bradenton and West Palm Beach, added in October, are twice weekly, according to AirlineGeeks. One-way fares started at $99 when the first four routes went on sale, Community Impact reported. Schedules can change, so travelers should check current days on Avelo's site.",
+      "McKinney was a general aviation-only airport until November 11, when it made the transition to commercial flights and Avelo opened a crew base there, according to AirlineGeeks. Avelo's first commercial flight from McKinney went to Fort Myers, Florida, CBS Texas reported. Las Vegas, Orlando, Fort Lauderdale and Tampa followed by November 19, according to Avelo's route page. Avelo is so far the only airline serving the airport, which AirlineGeeks describes as the third in the Dallas/Fort Worth region to offer commercial service.",
+      "The airport is Avelo's fifth main base, after New Haven, Connecticut; Concord, North Carolina; Wilmington, Delaware; and Lakeland, Florida, according to CBS Texas. Before this month's expansion, the airline's only other North Texas service was a twice-weekly flight between DFW and New Haven, CBS Texas reported. With the four routes announced in September, Avelo said it expected to base a third 184-seat Boeing 737 Next Generation jet at McKinney, Community Impact reported. \"The response from North Texas has been extraordinary, and the bookings back that up,\" Avelo founder and CEO Andrew Levy said at the time.",
+      "The airport's commercial terminal and related infrastructure cost $79 million, and the terminal is designed to handle up to 1 million passengers a year, airport director Ken Carley said, according to Community Impact. Airport officials expect 40,000 passengers to pass through over the holidays, FOX 4 reported."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Avelo's new McKinney (DTX) routes. Start dates from Avelo's route page; weekly frequencies as announced, per Community Impact (Sept. 24, 2026) and AirlineGeeks (Oct. 15, 2026).",
+          "headers": ["Destination", "First flight", "Flights per week", "Days"],
+          "rows": [
+            ["Atlanta (ATL)", "Dec. 16", "4", "Mon, Wed, Fri, Sat"],
+            ["Denver (DEN)", "Dec. 16", "4", "Mon, Wed, Fri, Sun"],
+            ["Sarasota/Bradenton (SRQ)", "Dec. 16", "2", "n/a"],
+            ["Nashville (BNA)", "Dec. 17", "2", "Thu, Sun"],
+            ["New Orleans (MSY)", "Dec. 17", "2", "Thu, Sun"],
+            ["West Palm Beach", "Dec. 17", "2", "n/a"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Avelo Airlines: New routes (Dallas/McKinney listings)", "url": "https://www.aveloair.com/new-routes" },
+      {
+        "label": "FOX 4: Avelo Airlines adds 6 new nonstop destinations out of McKinney airport (Dec. 16, 2026)",
+        "url": "https://www.fox4news.com/news/avelo-airlines-adds-6-new-nonstop-destinations-out-mckinney-airport"
+      },
+      { "label": "CBS Texas: Avelo Airlines launches new routes from McKinney National Airport (Dec. 16, 2026)", "url": "https://www.cbsnews.com/texas/news/avelo-new-routes-mckinney-12-16-2026/" },
+      { "label": "AirlineGeeks: Avelo launches new routes from McKinney (Dec. 16, 2026)", "url": "https://airlinegeeks.com/2026/12/16/avelo-launches-new-routes-from-mckinney/" },
+      { "label": "AirlineGeeks: Avelo adds new routes, flights at McKinney (Oct. 15, 2026)", "url": "https://airlinegeeks.com/2026/10/15/avelo-adds-new-routes-flights-at-mckinney/" },
+      {
+        "label": "Community Impact: Avelo Airlines adds 4 destinations from McKinney National Airport (Sept. 24, 2026)",
+        "url": "https://communityimpact.com/mckinney/transportation/avelo-airlines-adds-4-destinations-from-mckinney-national-airport-as-commercial-terminal-opening-nears/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Timothy Powaleny",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avelo_Airlines_737-800_arriving_at_New_Haven.jpg"
     }
   }
 ]
