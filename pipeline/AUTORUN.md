@@ -37,6 +37,24 @@ invent a figure. Quality beats volume; Google's scaled-content rules are the mai
    (`updates` entry) to our own story, never a duplicate.
 5. **Write.** Writer agents (1-3 items each) follow `pipeline/WRITER_BRIEF.md`. Give desk, primary URL,
    facts, suggested visual. Never the owner's Chrome; never work around a 403.
+5b. **Enrich (every slot, MLQ-style; owner 2026-12-17: "tables/cover photos are table stakes").** After merging, go
+   through each new or updated story and add the visual that fits, not a quota: a table alone is not enrichment.
+   - **Source visuals first (MLQ's main enrichment; blockdecode .claude/skills/newsroom-batch/SKILL.md "source
+     visuals", read-only):** 1-3 credited visuals from the company's or agency's own release: the cabin/aircraft/product
+     photo in the airline's, Airbus's or Boeing's press release, the chart or slide from an 8-K EX-99 or investor deck,
+     the official data chart. Pending `figure` with `fetch` on the official host, caption attributed ("as published by
+     United"), then `news_figures.py <slug>`. Every launch, product, cabin, delivery and earnings story with an official
+     visual gets one. No browser (Chrome is for Gemini covers only); skip hosts that block us.
+   - `agenda` for dates and deadlines (strike windows, rule effective dates, route start dates).
+   - Official document (NTSB prelim, FAA AD/order, DOT/OIG memo, CAA/court ruling, filing PDF): its key page as a
+     `figure` (`news_figures.py --pdf ... --page P`), never a cover page.
+   - Fleet, delivery, cabin, route-launch story: an in-article Commons photo of the actual type in the actual livery
+     (or the cabin/terminal), different from the cover (`news_figures.py --commons`).
+   - The news is an official X post or video (FAA, airline, NTSB, Secretary, CEO): `embed` it (oembed check).
+   - Numbers over time: a `chart` (TSA from tsa_daily.json, jobs/fares/delays from the source data).
+   - Rows to compare: `table`; a strong on-record line: `quote`.
+   Writers report "visuals: <type/source>" or "none (why)" per story; act on every `NOTE ... visual:` line from
+   news_qa.py (add it, or log why not). Log `enriched: <slug>=<type>` in the slot's log line.
 6. **Covers/visuals/QA.** `python3 pipeline/news_figures.py --cover ...`, then
    `python3 pipeline/news_qa.py <new slugs>` (and `--update <slugs>` for updated stories); fix every FAIL, act on NOTEs.
    publishedAt is the time we publish (merge tool stamps it; QA fails a new story dated over 3h ago). Never backdate to when the news broke. Also replace 1-2 uncredited

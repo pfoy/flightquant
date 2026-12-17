@@ -4338,6 +4338,16 @@
           "attribution": "Marshall E. Jackson",
           "role": "Assistant Inspector General for Aviation Audits, U.S. DOT Office of Inspector General (Dec. 15, 2026 audit announcement)"
         }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "First page of the DOT Office of Inspector General memorandum announcing an audit of FAA air traffic controllers' timekeeping practices",
+          "caption": "The DOT inspector general's Dec. 15, 2026 audit memo: only 2 of 4 scheduled controllers were in the LaGuardia tower at the time of the collision, and the department has fired 4 other people for timecard fraud.",
+          "source": "DOT Office of Inspector General, Project No. 27A3004A000",
+          "sourceUrl": "https://www.oig.dot.gov/sites/default/files/library-items/DOT%20OIG%20Audit%20Announcement%20Memo%20-%20ATO%20Timecards.pdf",
+          "src": "/images/news/fig/dot-fires-2-laguardia-controllers-who-left-early-before-fatal-air-canada-crash-2.jpg"
+        }
       }
     ],
     "sources": [
@@ -4454,6 +4464,16 @@
             ["Heathrow business plan", "2027-2031", "34.18"],
             ["Airlines' proposed cap", "2027-2031", "24.48"]
           ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Page 7 of CAA document CAP3301, paragraphs 13 and 14 setting out the £29.32 per-passenger charge proposal",
+          "caption": "Page 7 of the CAA's H8 Final Proposals summary (CAP3301): a charge of £29.32 per passenger in 2024 prices, against £28.40 over H7, 14% below Heathrow's plan and 20% above the airlines' proposed cap.",
+          "source": "UK CAA CAP3301 H8 Final Proposals summary",
+          "sourceUrl": "https://www.caa.co.uk/newsroom/news/aviation-regulator-consults-on-heathrow-h8-final-proposals/",
+          "src": "/images/news/fig/uk-regulator-proposes-29-32-heathrow-passenger-charge-cap-for-2027-to-2031-2.jpg"
         }
       }
     ],
@@ -4641,6 +4661,16 @@
             ["Doha-Abu Dhabi", "QR1054/1055", "Jan. 5, 2027", "Through May 16, 2027"],
             ["Doha-Zurich", "QR093/094", "Feb. 17, 2027", "Was Jan. 16, 2027"]
           ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Qatar Airways Airbus A321neo A7-AJH on the ramp in Toulouse behind a '1st A321neo' sign",
+          "caption": "Qatar Airways' first A321neo, registration A7-AJH, at Airbus in Toulouse (photo as published by Airbus, Dec. 16, 2026).",
+          "source": "Airbus",
+          "sourceUrl": "https://www.airbus.com/en/newsroom/press-releases/2026-12-qatar-airways-takes-delivery-of-its-first-airbus-a321neo",
+          "src": "/images/news/fig/qatar-airways-takes-first-of-50-airbus-a321neos-with-16-flat-bed-seats-2.jpg"
         }
       }
     ],
@@ -4858,6 +4888,16 @@
           "attribution": "Patrick Quayle",
           "role": "Senior Vice President of Global Network Planning and Alliances, United Airlines"
         }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "United CRJ450 United First cabin with a floor-to-ceiling luggage closet in place of overhead bins beside single leather seats",
+          "caption": "The CRJ450's United First cabin, with a luggage closet in place of overhead bins (photo as published by United, Dec. 16, 2026).",
+          "source": "United Airlines",
+          "sourceUrl": "https://united.mediaroom.com/2026-12-16-Uniteds-Most-Premium-Regional-Jet-Takes-Flight-This-Month",
+          "src": "/images/news/fig/united-launches-41-seat-crj450-with-first-class-from-chicago-on-dec-18-2.jpg"
+        }
       }
     ],
     "sources": [
@@ -4921,6 +4961,16 @@
             ["12:49:03", "Descending", "Airplane in a 60-degree bank"],
             ["12:49:42", "325 ft", "Last ADS-B point, over 50,000 ft per minute"]
           ]
+        }
+      },
+      {
+        "after": 7,
+        "figure": {
+          "alt": "NTSB preliminary report page 4 showing a three-dimensional ADS-B flight path of the Learjet over Palm Beach County annotated with the crew's mayday calls and the accident site",
+          "caption": "Page 4 of the NTSB preliminary report: the ADS-B track of Learjet 60 N722BD from the 12:48:29 mayday call to the accident site in Greenacres, with the crew's last reports of a 10,000- then 20,000-foot-per-minute descent and a 60° bank.",
+          "source": "NTSB preliminary report ERA27MA026",
+          "sourceUrl": "https://www.ntsb.gov/investigations/Pages/ERA27MA026.aspx",
+          "src": "/images/news/fig/ntsb-says-learjet-fell-over-50-000-feet-a-minute-before-crash-that-killed-9-2.jpg"
         }
       }
     ],
@@ -5279,6 +5329,16 @@
           "attribution": "Sara Nelson",
           "role": "President, Association of Flight Attendants-CWA"
         }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Congressional Record page S6330 with the text of Sec. 101, ADS-B In requirements, adding section 44749 to title 49",
+          "caption": "Section 101 of the Senate amendment the House passed, as printed in the Congressional Record (page S6330): aircraft required to carry ADS-B Out must be equipped with and operating ADS-B In no later than Dec. 31, 2031.",
+          "source": "Congressional Record, Dec. 10, 2026, page S6330",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm",
+          "src": "/images/news/fig/house-votes-413-9-to-send-dca-crash-safety-bill-to-trump-ads-b-in-by-2031-3.jpg"
+        }
       }
     ],
     "sources": [
@@ -5337,6 +5397,16 @@
             ["Honolulu-Kahului", "Aug. 3", "464"],
             ["Total interisland", "", "3,296"]
           ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Southwest Airlines Boeing 737-7 with a red bow at a jet bridge at Boeing Field",
+          "caption": "Southwest's first Boeing 737-7 (MAX 7), the 150-seat type planned for its Hawaii interisland flights, at its Dec. 15, 2026 delivery (photo as published by Boeing).",
+          "source": "Boeing",
+          "sourceUrl": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines",
+          "src": "/images/news/fig/southwest-to-fly-150-seat-max-7-on-4-hawaii-interisland-routes-from-april-6-2.jpg"
         }
       }
     ],
@@ -5443,13 +5513,23 @@
       "What the crew saw is not known. Simple Flying listed a drone, a balloon or a bird as possibilities, noting that a balloon's size and shape are hard to judge at night and that a bird was less likely. Citing FAA data, it said the agency receives more than 100 reports of drone sightings near aircraft every month. Simple Flying noted that drones are especially hazardous to airliners during approach and departure.",
       "The Southwest call came a day after another crew report drew attention online. On Tuesday night, December 15, the crew of Delta flight 500, an Airbus A350 from Atlanta to Los Angeles, reported red and white lights well above their altitude moving in circles near Elk City in western Oklahoma, according to Simple Flying. A user of the Metabunk forum who reconstructed the flight suggested the plane was heading toward flares from Starlink satellites, which happen when sunlight reflects off a satellite. Neither sighting has been explained by the FAA or the airlines."
     ],
-    "visuals": [],
+    "visuals": [
+      {
+        "after": 1,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/flightdrama/status/2133367841445290230",
+          "caption": "The FlightDrama post of Dec. 17, 2026 that first spread the Southwest 247 radio call. The post says the jet was approaching O'Hare; the reports agree it was landing at Midway."
+        }
+      }
+    ],
     "sources": [
       {
         "label": "Simple Flying: Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago (Dec. 17, 2026)",
         "url": "https://simpleflying.com/southwest-airlines-boeing-737-pilots-mystery-object-landing-lights-chicago/"
       },
-      { "label": "The Contrail: Southwest Flight 247 object report near Chicago Midway (Dec. 17, 2026)", "url": "https://www.thecontrail.org/southwest-flight-247-object-chicago-midway/" }
+      { "label": "The Contrail: Southwest Flight 247 object report near Chicago Midway (Dec. 17, 2026)", "url": "https://www.thecontrail.org/southwest-flight-247-object-chicago-midway/" },
+      { "label": "FlightDrama on X: Southwest WN247 crew radio call (Dec. 17, 2026)", "url": "https://x.com/flightdrama/status/2133367841445290230" }
     ],
     "imageCredit": { "author": "Rui", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_taking_off_over_Clearing_Yard_in_Chicago,_May_2026.jpg" }
   },

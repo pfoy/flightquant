@@ -203,9 +203,15 @@ def notes(a: dict) -> list[str]:
     blob = (json.dumps(a.get('sources', [])) + ' ' + a['title'] + ' ' + ' '.join(a['body'])).lower()
     if re.search(r'(x|twitter)\.com/[^/]+/status/', blob) and 'embed' not in kinds:
         out.append('visual: cites an X post but has no embed')
-    if re.search(r'airworthiness directive|emergency ad\b|ntsb preliminary|final rule|federal register', blob) and \
-            not kinds & {'figure', 'table'}:
-        out.append('visual: cites an FAA/NTSB/DOT document: show the key page as a figure (news_figures.py --pdf)')
+    # MLQ-style enrichment (owner 2026-12-17): a table does not stand in for the document itself.
+    if re.search(r'airworthiness directive|emergency ad\b|ntsb preliminary|preliminary report|final rule|federal register|'
+                 r'roll call|inspector general|consent order|8-k|\.pdf', blob) and 'figure' not in kinds:
+        out.append('visual: cites an official document: show its key page as a figure (news_figures.py --pdf)')
+    if a['category'] in ('Fleet & Orders', 'Airlines & Routes') and re.search(
+            r'deliver|\border|cabin|seat|first flight|debut|launch|retire|fleet', blob) and 'figure' not in kinds:
+        out.append('visual: aircraft/cabin story with no in-article photo (news_figures.py --commons, actual type + livery)')
+    if not vis and len(a['body']) >= 5:
+        out.append('visual: none at all on a full story: add the one that fits (figure, embed, chart, table, quote) or say why not')
     if a['category'] == 'TSA & Demand' and not kinds & {'chart', 'table'}:
         out.append('visual: TSA story with no chart (build one from src/data/tsa_daily.json)')
     if a['category'] == 'Airline Finance' and re.search(r'10-k|revenue|net income', blob) and not kinds & {'chart', 'table'}:
