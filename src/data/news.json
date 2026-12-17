@@ -46,6 +46,18 @@
         "date": "2026-12-13",
         "text": "Corrected: an earlier version gave a 14 to 17 hour flight time, a one-third premium cabin share and a twice-daily United SFO-SIN 787-9 schedule that could not be sourced, and said Delta exited Tokyo-Narita in 2019; Delta ended its Narita-Singapore flights in 2019. The new route is subject to government approval."
       }
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Delta Air Lines map of transpacific routes from its US hubs, including Seattle to Singapore",
+          "caption": "Delta's transpacific network as published with the Seattle-Singapore announcement. Seattle is the US gateway for the Singapore flight.",
+          "source": "Delta Air Lines",
+          "sourceUrl": "https://news.delta.com/sea-you-singapore-delta-expands-pacific-new-nonstop-service",
+          "src": "/images/news/fig/delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop-1.jpg"
+        }
+      }
     ]
   },
   {
@@ -6226,5 +6238,279 @@
     },
     "slug": "united-expects-over-11-million-holiday-flyers-busiest-day-dec-26-at-605-000",
     "image": "/images/news/united-expects-over-11-million-holiday-flyers-busiest-day-dec-26-at-605-000.jpg"
+  },
+  {
+    "slug": "faa-halts-flights-to-fort-lauderdale-and-miami-as-5-47-inches-of-rain-floods-fll",
+    "title": "FAA Halts Flights to Fort Lauderdale and Miami as 5.47 Inches of Rain Floods FLL",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-17T19:12:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-halts-flights-to-fort-lauderdale-and-miami-as-5-47-inches-of-rain-floods-fll.jpg",
+    "imageAlt": "Rain-soaked departures roadway at Fort Lauderdale-Hollywood International Airport's Terminal 2 under dark storm clouds, with cars and a shuttle bus at the Delta curb",
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminal_Two_Rainy_Sunrise_(13298024164).jpg"
+    },
+    "excerpt": "The FAA held flights bound for Fort Lauderdale-Hollywood and Miami on the ground Thursday as thunderstorms parked over Broward County. FLL's weather station logged 5.47 inches of rain in six hours, and both ground stops now run until at least 3:30 p.m. EST.",
+    "keyTakeaways": [
+      "As of 2:10 p.m. EST on Dec. 17, the FAA's NAS status page listed thunderstorm ground stops at FLL and MIA, both until 3:30 p.m. EST. The MIA stop had been set to end at 2:15 p.m. minutes earlier.",
+      "FLL's automated weather station recorded 5.47 inches of rain in the six hours to 12:53 p.m., including 2.71 inches in the single hour to 11:53 a.m.",
+      "An FAA advisory quoted by NBC 6 said: \"Airport is flooded. Expect stop to extend.\" WSVN reported video of flooding in an FLL parking garage.",
+      "AirLive counted at least 53 diverted flights bound for Fort Lauderdale and 16 bound for Miami by 1:45 p.m. EST."
+    ],
+    "body": [
+      "The FAA stopped flights headed to Fort Lauderdale-Hollywood International Airport (FLL) and Miami International Airport (MIA) from taking off on Thursday, Dec. 17, as thunderstorms crawling northeast at about 5 mph dumped more than 5 inches of rain on the Fort Lauderdale airport and set off a flash flood warning for central Broward County.",
+      "FlightQuant's snapshot of the FAA's National Airspace System status page, taken at 2:10 p.m. EST, listed a ground stop at FLL for thunderstorms until 3:30 p.m. EST and a ground stop at MIA for thunderstorms, also until 3:30 p.m. EST. Three minutes earlier, the MIA stop had been set to end at 2:15 p.m. The same page showed MIA departures delayed 45 to 59 minutes under weather-related miles-in-trail restrictions, a figure it marked as decreasing, and thunderstorm departure delays of 16 to 30 minutes at Southwest Florida International (RSW) in Fort Myers, marked as increasing.",
+      "A ground stop holds flights bound for the affected airport at their departure airports, so travelers far from South Florida can be stuck at the gate. WSVN reported that the FLL ground stop was issued late Thursday morning. An FAA advisory comment quoted by NBC 6 said: \"Airport is flooded. Expect stop to extend.\" CBS12 reported the FAA's estimate of average delays at 82 minutes for Miami and 83 minutes for Fort Lauderdale, and said the Miami stop was tied to thunderstorms and high international arrival volume.",
+      "The rain fell hardest at the airport itself. The National Weather Service in Miami issued a flash flood warning at 11:52 a.m. after radar and rain gauges showed thunderstorms producing heavy rain over Fort Lauderdale-Hollywood International Airport, with 3 to 4 inches already fallen. The NWS extended the warning at 1 p.m. and again at 1:30 p.m., when it said 5 to 6 inches had fallen and another 1 to 2 inches were possible. The warning runs until 3 p.m. and names FLL, Fort Lauderdale, Hollywood, Dania Beach and Port Everglades among the places at risk of flash flooding.",
+      "FLL's own automated weather station shows the same picture. It recorded 5.47 inches of rain in the six hours ending at 12:53 p.m., with 2.71 inches in the hour to 11:53 a.m. alone, and another 0.35 inches in the following hour. Visibility at the airport fell to three quarters of a mile in heavy rain at 11:02 a.m. Miami's station recorded far less, 0.70 inches in the hour to 1:53 p.m.",
+      "On the ground, WSVN reported cellphone video of flooding in a parking garage at FLL. Fort Lauderdale Fire Rescue said heavy rainfall was causing flooding throughout the city and urged drivers to stay off flooded roads. FlightQuant found no statement from the airport on terminal or runway flooding by publication time.",
+      "Inbound flights that were already airborne went elsewhere. AirLive, an aviation news site that tracked diversions through the day, counted at least 53 flights bound for Fort Lauderdale and 16 bound for Miami diverted by 1:45 p.m. EST, with most of the early Fort Lauderdale diversions landing in Orlando. No airline or airport had published a cancellation total by publication time.",
+      "NBC 6 said travelers departing from FLL should check with their airlines to see whether their flights are affected. Ground stops can be extended or lifted on short notice, and the FAA's status page at nasstatus.faa.gov shows the current end time for each airport."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FAA programs at South Florida airports as of 2:10 p.m. EST, Dec. 17, 2026. Source: FAA NAS Status (nasstatus.faa.gov), FlightQuant snapshot.",
+          "headers": ["Airport", "Program", "Reason", "Until / delay", "Trend"],
+          "rows": [
+            ["FLL", "Ground stop", "Thunderstorms", "3:30 p.m. EST", "n/a"],
+            ["MIA", "Ground stop", "Thunderstorms", "3:30 p.m. EST", "n/a"],
+            ["MIA", "Departure delay", "Weather miles-in-trail", "45-59 min", "Decreasing"],
+            ["RSW", "Departure delay", "Thunderstorms", "16-30 min", "Increasing"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "bar",
+          "title": "Hourly rainfall at Fort Lauderdale-Hollywood International (inches), Dec. 17, 2026",
+          "categories": ["8:53 a.m.", "9:53 a.m.", "10:53 a.m.", "11:53 a.m.", "12:53 p.m.", "1:53 p.m."],
+          "series": [
+            {
+              "name": "Rain in the hour ending (in.)",
+              "data": [0.01, 0.13, 1.17, 2.71, 1.37, 0.35]
+            }
+          ],
+          "footnote": "Source: NOAA Aviation Weather Center, KFLL hourly METAR precipitation groups (hour ending at time shown, EST). FlightQuant reading of the reports."
+        }
+      },
+      {
+        "after": 5,
+        "embed": { "type": "x", "url": "https://x.com/FLFR411/status/2133609480524800283", "caption": "Fort Lauderdale Fire Rescue warned of flooding across the city on Dec. 17, 2026." }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "FAA: National Airspace System Status (FLL and MIA ground stops, snapshot 2:10 p.m. EST Dec. 17, 2026)", "url": "https://nasstatus.faa.gov/" },
+      {
+        "label": "National Weather Service Miami: Flash Flood Warning for central Broward County, issued 11:52 a.m. EST and extended at 1:30 p.m. EST, Dec. 17, 2026",
+        "url": "https://api.weather.gov/products/268903ae-d73e-4425-9b84-37fef6192353"
+      },
+      { "label": "National Weather Service Miami: original Flash Flood Warning, 11:52 a.m. EST Dec. 17, 2026", "url": "https://api.weather.gov/products/5677a4b9-dce7-4fc8-a1c4-38d624720006" },
+      { "label": "NOAA Aviation Weather Center: KFLL and KMIA METAR reports", "url": "https://aviationweather.gov/api/data/metar?ids=KFLL,KMIA&hours=6&format=raw" },
+      {
+        "label": "NBC 6 South Florida: Ground stop at FLL: Inbound flights can't take off due to storms, flooded airport",
+        "url": "https://www.nbcmiami.com/news/local/ground-stop-at-fll-inbound-flights-cant-take-off-due-to-storms-flooded-airport/3901890/"
+      },
+      {
+        "label": "WSVN 7News: FAA: Ground stop issued at FLL due to thunderstorms; flash flood warning issued for parts of Broward",
+        "url": "https://wsvn.com/news/local/miami-dade/fort-lauderdale-airport-ground-stop/"
+      },
+      {
+        "label": "CBS12: Severe weather, flooding trigger ground stops at Miami and Fort Lauderdale airports",
+        "url": "https://cbs12.com/news/local/ground-stop-fort-lauderdale-international-airport-miami-international-airport-thunderstorms-severe-weather-flooding-expect-delays-florida-news"
+      },
+      {
+        "label": "AirLive: Low visibility in South Florida forces flights to divert from Fort Lauderdale and Miami",
+        "url": "https://airlive.net/tracking/2026/12/17/low-visibility-in-south-florida-forces-flights-to-divert-from-fort-lauderdale-and-miami/"
+      },
+      { "label": "Fort Lauderdale Fire Rescue on X (Dec. 17, 2026)", "url": "https://x.com/FLFR411/status/2133609480524800283" }
+    ]
+  },
+  {
+    "slug": "united-debuts-161-seat-coastliner-a321-with-lie-flat-polaris-seats-on-jan-7",
+    "title": "United Debuts 161-Seat Coastliner A321 With Lie-Flat Polaris Seats on Jan. 7",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-17T19:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/united-debuts-161-seat-coastliner-a321-with-lie-flat-polaris-seats-on-jan-7.jpg",
+    "imageAlt": "United Airlines Airbus A321neo N14564 departing Boston in July 2026, in United's standard livery; the Coastliner is a premium-configured A321neo with its own livery bands",
+    "excerpt": "United will put its 'Coastliner' Airbus A321, a transcontinental-only version with 20 lie-flat United Polaris seats, into full service on Jan. 7 between Newark and Los Angeles or San Francisco. Tickets went on sale Dec. 17, and United expects 7 of the jets at the start of 2027 and 50 by 2029.",
+    "keyTakeaways": [
+      "United said on Dec. 17 that the Coastliner A321 begins its full schedule on Jan. 7, 2027, with three inaugural flights: from Los Angeles at 2:40 p.m. PT, Newark at 6 p.m. ET and San Francisco at 11:05 p.m. PT. A few earlier flights may be scheduled in early January.",
+      "The cabin has 161 seats by FlightQuant's count: 20 United Polaris lie-flat seats with direct aisle access, 12 United Premium Plus and 129 economy (36 Economy Plus and 93 standard).",
+      "Polaris customers on these domestic flights get United Polaris lounge access. Economy gets a self-serve snack bar, 13-inch 4K OLED screens and six power outlets per row; Starlink Wi-Fi is free for MileagePlus members.",
+      "United expects 7 Coastliners at the start of 2027 and 50 by 2029. In March it had said the plane would start flying later in summer 2026."
+    ],
+    "body": [
+      "United Airlines will officially debut its new 'Coastliner' Airbus A321 on January 7, 2027, the airline said in a December 17 press release. The plane, first announced in March 2026, was designed only for transcontinental flights between Newark/New York and Los Angeles or San Francisco. Tickets went on sale on December 17 at united.com and in the United app.",
+      "United said the Coastliner may be scheduled for a small number of initial flights in early January before it begins its full schedule on January 7. Three inaugural flights are set that day: departing Los Angeles at 2:40 p.m. PT, Newark at 6 p.m. ET and San Francisco at 11:05 p.m. PT. The release did not name the destination of the Newark departure. The Points Guy, which first reported the date, listed the Los Angeles flight as bound for Newark and the San Francisco flight as a red-eye to Newark.",
+      "The cabin seats 161 people by FlightQuant's count of United's figures: 20 United Polaris business class seats, 12 United Premium Plus premium economy seats and 129 economy seats, of which 36 are Economy Plus and 93 are standard economy. That puts 32 seats, or 19.9%, in the two premium cabins (FlightQuant's calculation). The Polaris seats are fully lie-flat with direct aisle access, and for the first time United Polaris customers on these domestic routes can use the United Polaris lounge, United said.",
+      "Screens grow by cabin: 19-inch 4K OLED in Polaris, 16-inch in Premium Plus and 13-inch in economy, all with Bluetooth connectivity. Polaris comes with Saks Fifth Avenue bedding, Perricone MD amenity kits and Meridian noise-canceling headphones. Premium Plus seats get privacy dividers and a built-in reading light. Economy has a self-serve snack bar, six power outlets per row and meals that can be pre-ordered in the United app. United said every customer gets bigger overhead bins, and Starlink Wi-Fi is free for MileagePlus members.",
+      "The jet is easy to tell apart from United's other A321neos: bands in bright shades of blue wrap around the back third of the fuselage, and United's name is painted on the underside, the airline said. United said it operates more flights between the New York City area and California than any other airline, carrying more than 10,000 people a day on average.",
+      "United expects to have 7 Coastliners at the start of 2027 and 50 by 2029. The debut comes later than first planned: when United announced the Coastliner on March 24, 2026, it said the plane would fly between its West Coast hubs and Newark starting later that summer. In the same March release, United said the Coastliner and the A321XLR are its first narrowbodies with the Elevated interior, that it has 100 of these airplanes coming, and that they will replace 40 older Boeing 757s. The Coastliner follows the Elevated 787-9 in April, the A321XLR this month and the CRJ450 regional jet, which makes its first passenger flight on December 18."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "figure": {
+          "alt": "United Airbus A321 Coastliner in flight over Southern California, with blue bands around the rear fuselage and the word Coastliner near the tail",
+          "caption": "The Coastliner livery: blue bands around the rear third of the A321 (photo as published by United, Dec. 17, 2026).",
+          "source": "United Airlines",
+          "sourceUrl": "https://united.mediaroom.com/2026-12-17-Uniteds-New-and-Exclusive-Transcontinental-Aircraft-Takes-Off-January-7-Tickets-for-Coastliner-On-Sale-Today",
+          "src": "/images/news/fig/united-debuts-161-seat-coastliner-a321-with-lie-flat-polaris-seats-on-jan-7-1.jpg"
+        }
+      },
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Coastliner launch, Jan. 7, 2027 (United release)",
+          "items": [
+            { "date": "Dec. 17, 2026", "title": "Tickets on sale", "detail": "united.com and the United app" },
+            { "date": "Early Jan. 2027", "title": "Possible initial flights", "detail": "United said a small number may be scheduled before the full schedule" },
+            { "date": "Jan. 7, 2:40 p.m. PT", "title": "Inaugural from Los Angeles (LAX)" },
+            { "date": "Jan. 7, 6 p.m. ET", "title": "Inaugural from Newark (EWR)", "detail": "Destination not named in the release" },
+            { "date": "Jan. 7, 11:05 p.m. PT", "title": "Inaugural from San Francisco (SFO)" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Coastliner A321 cabins. Source: United Airlines release, Dec. 17, 2026; total is FlightQuant's sum.",
+          "headers": ["Cabin", "Seats", "Seatback screen"],
+          "rows": [
+            ["United Polaris (lie-flat)", "20", "19-inch 4K OLED"],
+            ["United Premium Plus", "12", "16-inch 4K OLED"],
+            ["Economy Plus", "36", "13-inch 4K OLED"],
+            ["Economy", "93", "13-inch 4K OLED"],
+            ["Total", "161", ""]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Looking down the aisle of United's Coastliner A321 cabin, with premium seats in the foreground and economy rows behind",
+          "caption": "The Coastliner cabin looking aft (image as published by United in its Dec. 17, 2026 media kit).",
+          "source": "United Airlines",
+          "sourceUrl": "https://united.mediaroom.com/2026-12-17-Uniteds-New-and-Exclusive-Transcontinental-Aircraft-Takes-Off-January-7-Tickets-for-Coastliner-On-Sale-Today",
+          "src": "/images/news/fig/united-debuts-161-seat-coastliner-a321-with-lie-flat-polaris-seats-on-jan-7-4.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Open self-serve snack bar cabinet stocked with drinks next to economy seats with seatback screens on United's Coastliner",
+          "caption": "The self-serve snack bar in Coastliner economy (image as published by United in its Dec. 17, 2026 media kit).",
+          "source": "United Airlines",
+          "sourceUrl": "https://united.mediaroom.com/2026-12-17-Uniteds-New-and-Exclusive-Transcontinental-Aircraft-Takes-Off-January-7-Tickets-for-Coastliner-On-Sale-Today",
+          "src": "/images/news/fig/united-debuts-161-seat-coastliner-a321-with-lie-flat-polaris-seats-on-jan-7-5.jpg"
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "This plane will let us deliver a consistent, high-value experience travelers can count on and look forward to.",
+          "attribution": "Andrew Nocella",
+          "role": "EVP and Chief Commercial Officer, United Airlines"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "United Airlines: United's New and Exclusive Transcontinental Aircraft Takes Off January 7; Tickets for 'Coastliner' On Sale Today (Dec. 17, 2026)",
+        "url": "https://united.mediaroom.com/2026-12-17-Uniteds-New-and-Exclusive-Transcontinental-Aircraft-Takes-Off-January-7-Tickets-for-Coastliner-On-Sale-Today"
+      },
+      {
+        "label": "United Airlines: United to Add 250 Planes in Next Two Years (March 24, 2026)",
+        "url": "https://united.mediaroom.com/2026-03-24-United-to-Add-250-Planes-in-Next-Two-Years-Most-by-Any-Airline-Includes-New,-Premium-Customer-Experiences,-Aircraft-Variants,-Subfleet,-Seats-and-Amenities"
+      },
+      {
+        "label": "The Points Guy: United Airlines to debut luxe new 'Coastliner' plane just after the holidays (Dec. 17, 2026)",
+        "url": "https://thepointsguy.com/news/united-airlines-airbus-a321-coastliner-plane-debut-set/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Airbus_A321neo_N14564_departing_Boston_July_2026.jpg"
+    }
+  },
+  {
+    "slug": "copa-adds-4-weekly-phoenix-panama-city-flights-from-may-12-its-18th-us-city",
+    "title": "Copa Adds 4 Weekly Phoenix-Panama City Flights From May 12, Its 18th US City",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-17T19:13:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/copa-adds-4-weekly-phoenix-panama-city-flights-from-may-12-its-18th-us-city.jpg",
+    "imageAlt": "Copa Airlines Boeing 737-800 HP-1855CMP at Guatemala City La Aurora airport, the type Copa plans for Phoenix",
+    "excerpt": "Copa Airlines will fly nonstop between Phoenix Sky Harbor and its Panama City hub four times a week from May 12, 2027, the first nonstop link between Phoenix and Panama. Phoenix becomes Copa's 18th U.S. destination and 89th overall.",
+    "keyTakeaways": [
+      "Copa announced on Dec. 17, 2026 that it will fly Phoenix (PHX) to Panama City Tocumen (PTY) nonstop from May 12, 2027, with tickets on sale the same day, according to Airline Geeks and Arizona's Family.",
+      "Flights run four times a week, on Mondays, Wednesdays, Fridays and Sundays: CM895 leaves Panama City at 4 p.m. and lands in Phoenix at 8:31 p.m.; CM896 leaves Phoenix at 10:01 p.m. and reaches Panama City at 5:58 a.m. the next day.",
+      "Copa will use a Boeing 737-800, Arizona's Family reported. Phoenix is Copa's 18th U.S. destination and 89th overall.",
+      "Arizona's Family reported it is the first nonstop service between Phoenix and Panama."
+    ],
+    "body": [
+      "Copa Airlines will start nonstop flights between Phoenix Sky Harbor International Airport (PHX) and its hub at Tocumen International Airport (PTY) in Panama City on May 12, 2027, the Panamanian airline announced on Thursday, December 17, according to Airline Geeks, Arizona's Family (KTVK/KPHO) and Aviacionline. Tickets went on sale the same day, Airline Geeks reported. Arizona's Family said it will be the first nonstop service between Phoenix and Panama.",
+      "Phoenix becomes Copa's 18th destination in the United States and its 89th overall. Aviacionline named Las Vegas, Los Angeles, San Francisco and San Diego among the U.S. cities already on Copa's network.",
+      "The route will run four times a week, on Mondays, Wednesdays, Fridays and Sundays. Flight CM895 leaves Panama City at 4 p.m. and lands in Phoenix at 8:31 p.m.; the return, CM896, leaves Phoenix at 10:01 p.m. and arrives in Panama City at 5:58 a.m. the next day, all local times. Copa will fly the route with a Boeing 737-800, Arizona's Family reported. Panama City is two hours ahead of Phoenix, so the southbound red-eye is scheduled at just under 6 hours and the northbound flight at about 6.5 hours (FlightQuant's calculation from the published times).",
+      "The schedule is built around connections. Copa says international connecting passengers do not need to clear immigration or customs or recheck their bags in Panama City, Airline Geeks reported. Copa CEO Pedro Heilbron said in the airline's release that Arizona travelers will get \"convenient and efficient connections throughout the Americas,\" according to Arizona's Family, and said he hopes the route brings more investment and tourism to Panama, pointing to Copa's Panama Stopover program.",
+      "Phoenix Mayor Kate Gallego said in a statement that \"Copa's new Phoenix-to-Panama City flight will open up new opportunities for our residents and local businesses,\" according to Airline Geeks. Sky Harbor said the route also creates a link between the Southwest and Latin America, Arizona's Family reported, adding that international flights bring more than $3.4 billion a year to the local economy according to the airport's latest economic impact study. The announcement follows new Sky Harbor service to Munich and Tokyo; earlier this month Japan Airlines and American said they would add a daily Phoenix-Tokyo nonstop from September 2027."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Copa Phoenix-Panama City launch",
+          "items": [
+            { "date": "Dec. 17, 2026", "title": "Route announced, tickets on sale" },
+            { "date": "May 12, 2027", "title": "First flights, 4 per week", "detail": "Mondays, Wednesdays, Fridays and Sundays; Boeing 737-800" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Copa PHX-PTY schedule from May 12, 2027, local times. Source: Copa schedule as reported by Airline Geeks, Aviacionline and Arizona's Family, Dec. 17, 2026.",
+          "headers": ["Flight", "Departs", "Arrives", "Days"],
+          "rows": [
+            ["CM895", "Panama City 4:00 p.m.", "Phoenix 8:31 p.m.", "Mon, Wed, Fri, Sun"],
+            ["CM896", "Phoenix 10:01 p.m.", "Panama City 5:58 a.m. (+1)", "Mon, Wed, Fri, Sun"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": { "text": "Copa's new Phoenix-to-Panama City flight will open up new opportunities for our residents and local businesses.", "attribution": "Kate Gallego", "role": "Mayor of Phoenix" }
+      }
+    ],
+    "sources": [
+      { "label": "Airline Geeks: Copa Airlines Adds 18th U.S. Destination (Dec. 17, 2026)", "url": "https://airlinegeeks.com/2026/12/17/copa-airlines-adds-18th-u-s-destination/" },
+      {
+        "label": "Arizona's Family: Copa Airlines announces first-ever nonstop flights between Phoenix, Panama (Dec. 17, 2026)",
+        "url": "https://www.azfamily.com/2026/12/17/copa-airlines-announces-first-ever-nonstop-flights-between-phoenix-panama/"
+      },
+      {
+        "label": "Aviacionline: Copa Airlines to add Phoenix as its 18th destination in the United States (Dec. 17, 2026)",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/panama/copa-airlines-to-add-phoenix-as-its-18th-destination-in-the-united-states_a6b240b9baac3bf613569a3ce"
+      }
+    ],
+    "imageCredit": {
+      "author": "Rene Hernandez2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-8V3_-_HP-1855CMP_-_Copa_Airlines_-_Guatemala_City_La_Aurora_-_MGGT_Guatemala.jpg"
+    }
   }
 ]

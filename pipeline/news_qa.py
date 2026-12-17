@@ -89,9 +89,12 @@ def visual_errors(a: dict) -> list[str]:
     for i, v in enumerate(a.get('visuals') or [], 1):
         if not isinstance(v.get('after'), int) or not 0 <= v['after'] < max(n, 1):
             errs.append(f'visual {i}: "after" must be a body paragraph index 0..{n - 1}')
-        kinds = [k for k in ('figure', 'embed', 'quote', 'chart', 'table') if v.get(k)]
+        kinds = [k for k in ('figure', 'embed', 'quote', 'chart', 'table', 'agenda') if v.get(k)]
         if len(kinds) != 1:
-            errs.append(f'visual {i}: needs exactly one of figure|embed|quote|chart|table (has {kinds})')
+            errs.append(f'visual {i}: needs exactly one of figure|embed|quote|chart|table|agenda (has {kinds})')
+        ag = v.get('agenda')
+        if ag and not (isinstance(ag.get('items'), list) and ag['items'] and all(it.get('title') for it in ag['items'])):
+            errs.append(f'visual {i}: agenda needs items with a title each')
         fg = v.get('figure')
         if fg:
             if fg.get('fetch') and not fg.get('src'):
@@ -199,7 +202,7 @@ def tsa_numbers() -> set[int]:
 def notes(a: dict) -> list[str]:
     out = []
     vis = a.get('visuals') or []
-    kinds = {k for v in vis for k in ('figure', 'embed', 'chart', 'table', 'quote') if v.get(k)}
+    kinds = {k for v in vis for k in ('figure', 'embed', 'chart', 'table', 'quote', 'agenda') if v.get(k)}
     blob = (json.dumps(a.get('sources', [])) + ' ' + a['title'] + ' ' + ' '.join(a['body'])).lower()
     if re.search(r'(x|twitter)\.com/[^/]+/status/', blob) and 'embed' not in kinds:
         out.append('visual: cites an X post but has no embed')
