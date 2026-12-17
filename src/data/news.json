@@ -6309,6 +6309,10 @@
       {
         "date": "2026-12-17",
         "text": "3:11 p.m. EST: the FAA extended the Fort Lauderdale ground stop again, to 4:00 p.m. EST. Miami's ground stop was still listed until 3:30 p.m., with Miami departures delayed 30 to 44 minutes under weather-related spacing (FAA NAS status, FlightQuant snapshot at 20:11 UTC)."
+      },
+      {
+        "date": "2026-12-17",
+        "text": "4:07 p.m. EST: the Fort Lauderdale ground stop has ended, and the FAA replaced it with a ground delay program for thunderstorms. Flights to FLL are being held at their origin airports for an average of 3 hours 36 minutes, and up to 9 hours. Miami's ground stop is no longer listed, but Miami departures are still delayed about 44 minutes under weather-related spacing (FAA NAS status, FlightQuant snapshot at 21:07 UTC). No airline or the airport had published a cancellation total."
       }
     ],
     "sources": [
