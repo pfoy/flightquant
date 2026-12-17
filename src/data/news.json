@@ -5994,5 +5994,220 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_UPS_Airlines_Boeing_747-8F_N605UP_@_RJAA_2026-06-13.jpg"
     }
+  },
+  {
+    "slug": "flyer-sues-5-airlines-over-american-fares-but-not-american-itself",
+    "title": "Flyer Sues 5 Airlines Over American Fares, but Not American Itself",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-17T16:12:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/flyer-sues-5-airlines-over-american-fares-but-not-american-itself.jpg",
+    "imageAlt": "An American Airlines Boeing 737-8 MAX, registration N316SE, departing Boston Logan as flight 2837 to Chicago in August 2025.",
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_737-8_MAX_N316SE_departing_Boston_August_2025.jpg"
+    },
+    "excerpt": "A Michigan flyer filed a proposed antitrust class action in Seattle on December 9 on behalf of everyone who bought American Airlines domestic tickets in the past four years. American is named only as a co-conspirator; the defendants are fare clearinghouse ATPCO, its unit 3Victors, and five rival airline groups.",
+    "keyTakeaways": [
+      "Frank Novak of Farmington Hills, Michigan, filed Novak v. Airline Tariff Publishing Company (No. 2:26-cv-04908) in U.S. District Court in Seattle on December 9, 2026.",
+      "The proposed class is every person who bought a U.S. domestic ticket from American in the past four years, but American Airlines Group is listed as a co-conspirator, not a defendant.",
+      "Defendants are ATPCO, 3Victors, Delta, United, Southwest, JetBlue, Alaska Air Group and Hawaiian Holdings. The suit brings two Sherman Act Section 1 counts and seeks treble damages and an injunction.",
+      "The same law firm sued the same companies, including American, on November 4 for Southwest, Alaska, JetBlue and United ticket buyers. American denied those claims."
+    ],
+    "body": [
+      "A Michigan traveler who says he overpaid for American Airlines tickets has sued nearly every big U.S. airline except American. Frank Novak, of Farmington Hills, filed a proposed class action on December 9, 2026 in the U.S. District Court for the Western District of Washington in Seattle, case No. 2:26-cv-04908. He wants to represent an \"American Airlines Purchaser Class\": everyone who, within the past four years, bought one or more tickets from American for U.S. domestic travel.",
+      "The defendants are Airline Tariff Publishing Company (ATPCO), the airline-owned clearinghouse that distributes fare data, its subsidiary 3Victors, and five airline groups: Delta, United, Southwest, JetBlue and Alaska Air Group with its unit Hawaiian Holdings. American Airlines Group appears in the 92-page complaint only as a co-conspirator, one of the \"persons, firms, and corporations not named as defendants\" that the complaint says took part in the scheme. Novak says he bought domestic tickets from American and Delta during the class period and paid more than he would have without the alleged conduct. The complaint does not say what he paid or where he flew.",
+      "The core allegation is an information exchange. According to the complaint, ATPCO convened a Dynamic Pricing Working Group of major carriers in 2016 after airlines began moving from filed fares to dynamically generated prices that rivals could not see. In July 2023, it says, ATPCO's board approved a cloud-based program for airlines to analyze their collective shopping data, and about five months later ATPCO bought 3Victors. 3Victors now runs a data pool called Iris and a dashboard called PriceEye, which the complaint says work on a \"give-to-get\" basis, quoting 3Victors: \"the more you contribute, the more you receive.\"",
+      "The suit argues that this revives conduct the Justice Department stopped in the 1990s, when consent decrees limited ATPCO to sharing fare data already available to the ticket-buying public. Novak brings two counts under Section 1 of the Sherman Act: one over setting up the exchange and one over using it. He asks for damages trebled under antitrust law, with the defendants jointly and severally liable for overcharges paid to members of the alleged conspiracy, \"including co-conspirator American,\" plus an order stopping the data sharing. The complaint puts the amount in controversy above $5 million.",
+      "Why leave American out? The complaint does not say. View from the Wing, which first flagged the case, points to American's conditions of carriage, which require claims \"against us\" to be brought \"only in your individual capacity\", in effect a class action waiver. Because antitrust co-conspirators can be held jointly and severally liable, the blog notes, American's customers can seek the full amount from the other airlines without suing American and running into that waiver. View from the Wing also questioned whether American actually joined the alleged scheme.",
+      "This is the second such suit in the same courthouse. On November 4, the same firm, Hagens Berman Sobol Shapiro, filed Ward v. Airline Tariff Publishing Company (No. 2:26-cv-04289) for two plaintiffs who bought tickets from Southwest and United. That complaint names American Airlines Group as a defendant and proposes classes of Southwest, Alaska and JetBlue ticket buyers and of United ticket buyers. A spokesperson for American denied the claims in that suit, The Seattle Times reported in a story republished by the Alaska Journal of Commerce. Hagens Berman's Steve Berman told the paper he expects to amend that complaint to include Delta ticket holders.",
+      "For American customers, nothing changes yet. Both Seattle cases are proposed class actions at the complaint stage: no class has been certified and the allegations have not been tested in court. If a class is certified, buyers of American domestic tickets in the four years before the filing would be the ones covered."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "The airlines call this a “race to the bottom.” The antitrust laws call it competition.",
+          "attribution": "Novak v. Airline Tariff Publishing Company",
+          "role": "Class action complaint, U.S. District Court, W.D. Washington, Dec. 9, 2026"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "The two Hagens Berman fare-data suits in federal court in Seattle. Source: complaints in Ward v. ATPCO (No. 2:26-cv-04289) and Novak v. ATPCO (No. 2:26-cv-04908), W.D. Wash.",
+          "headers": ["", "Ward v. ATPCO", "Novak v. ATPCO"],
+          "rows": [
+            ["Filed", "Nov. 4, 2026", "Dec. 9, 2026"],
+            ["Plaintiffs bought from", "Southwest; United", "American; Delta"],
+            ["Proposed classes", "Southwest, Alaska, JetBlue buyers; United buyers", "American buyers"],
+            ["American's role", "Defendant", "Co-conspirator, not sued"],
+            ["Claims", "Sherman Act Section 1", "Two Sherman Act Section 1 counts"]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Paragraph 21 of the Novak complaint names American Airlines Group as a co-conspirator rather than a defendant.",
+          "caption": "Paragraph 21 of the Novak complaint names American Airlines Group as a co-conspirator rather than a defendant.",
+          "source": "Novak v. Airline Tariff Publishing Co., W.D. Wash. No. 2:26-cv-04908, complaint",
+          "sourceUrl": "https://www.litnews.ai/new-suits/suit/13579/complaint.pdf",
+          "src": "/images/news/fig/flyer-sues-5-airlines-over-american-fares-but-not-american-itself-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Novak v. Airline Tariff Publishing Co., No. 2:26-cv-04908 (W.D. Wash.): class action complaint, filed Dec. 9, 2026",
+        "url": "https://www.litnews.ai/new-suits/suit/13579/complaint.pdf"
+      },
+      {
+        "label": "Ward v. Airline Tariff Publishing Co., No. 2:26-cv-04289 (W.D. Wash.): complaint, filed Nov. 4, 2026 (CourtListener)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.371402/gov.uscourts.wawd.371402.1.0.pdf"
+      },
+      {
+        "label": "The Seattle Times via Alaska Journal of Commerce: Seattle lawsuit alleges airlines shared fare data, inflating prices",
+        "url": "https://www.adn.com/alaska-journal/news/2026/11/23/seattle-lawsuit-alleges-airlines-shared-fare-data-inflating-prices/"
+      },
+      {
+        "label": "View from the Wing: American Airlines Flyer Says He Was Overcharged, And Suing Everyone For It (Dec. 17, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-flyer-says-he-was-overcharged-and-suing-everyone-for-it-but-american-is-brilliant-lawyering/"
+      }
+    ]
+  },
+  {
+    "title": "WestJet to Cut 4.5% of Flights From January Over Fuel Costs and Rivals' Loans",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-17T16:16:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "imageAlt": "WestJet Boeing 737 MAX 8 C-FZWS pushing back from the international terminal at Calgary International Airport on a June 2023 flight to Phoenix",
+    "excerpt": "WestJet will fly 4.5% fewer flights from Jan. 11 to April 24, 2027 than a year earlier, Reuters reported Thursday, according to Open Jaw. The airline blamed much higher fuel costs and C$626 million in federal loans to Air Transat, Porter and Flair. It has not said which routes will lose flights.",
+    "keyTakeaways": [
+      "WestJet will cut 4.5% of its flights between Jan. 11 and April 24, 2027 versus the same period a year earlier, equal to 3.3% fewer available seat miles, Reuters reported, according to Open Jaw.",
+      "WestJet pointed to much higher fuel costs and said government funding for certain airlines \"continues to create an uneven playing field.\" Ottawa has lent a combined C$626 million this year to Air Transat, Porter and Flair.",
+      "WestJet has not named the routes. Already announced: Kelowna-Phoenix ends Jan. 6 and Kelowna-Seattle Jan. 10; Open Jaw says it is unclear whether those count toward the 4.5%.",
+      "Porter is set to grow capacity 20% and Flair 11% in the first quarter of 2027, according to Cirium data cited by Reuters."
+    ],
+    "body": [
+      "WestJet will cut 4.5% of its flights between Jan. 11 and April 24, 2027, compared with the same period a year earlier, Reuters reported Thursday, Dec. 17, according to the Canadian travel trade outlet Open Jaw. The reduction works out to 3.3% fewer available seat miles. WestJet told Reuters it is trimming marginal routes to focus on markets where it can compete more effectively, Open Jaw reported. The report did not say which routes will be affected.",
+      "The Calgary-based airline gave two reasons. In a statement to Reuters, WestJet pointed to much higher fuel costs and said government funding for certain airlines \"continues to create an uneven playing field,\" according to Open Jaw. Ottawa has lent a combined C$626 million this year to Air Transat, Porter Airlines and Flair Airlines through two programs, launched as jet fuel prices rose during the war in Iran. WestJet and Air Canada declined similar offers, which came with limits on dividends, share buybacks and executive pay.",
+      "WestJet has opposed the loans before. When Porter's and Transat's funding was confirmed in September, the airline called the loans \"market-distorting,\" Open Jaw reported. In its response to the federal support announcement, posted on its own newsroom, WestJet said Canada \"should stay away from distorting markets, both within our country and across the border to the US.\"",
+      "The rivals disagree. Porter CEO Michael Deluce rejected the idea that taxpayers are behind Porter's growth and suggested WestJet declined the loans because the terms would have capped CEO pay at C$1.5 million, according to Open Jaw's account of the Reuters report. A WestJet spokesperson told Reuters the cap was not an issue and that the airline had enough liquidity without a loan. A finance department official told Reuters the program launched in June is meant to keep the airline sector competitive and help carriers manage fuel costs.",
+      "The competitors are moving in different directions. According to Cirium data cited by Reuters, Porter's capacity is set to grow 20% in the first quarter of 2027 and Flair's 11% compared with a year earlier, while Air Canada's is up 3%. Deluce said Porter's growth is slowing after three years of faster expansion. Air Transat's parent has used all C$400 million of its federal financing, expects capacity to fall 4% to 6% in fiscal 2027, and has flagged a \"material uncertainty\" about its ability to continue as a going concern, Open Jaw reported.",
+      "For travelers, the route-level cuts known so far come from earlier reports. WestJet's seasonal Kelowna flights to Phoenix and Seattle end early, with the last Phoenix flight on Jan. 6 and the last Seattle flight on Jan. 10, Open Jaw said. Travelweek reported on Dec. 8 that WestJet has suspended Calgary-Merida as well as the two Kelowna routes from mid-January through April 2027, has reportedly taken its planned Toronto-Nashville flights, due to start in April 2027, off its schedules, and has moved the seasonal start of Halifax-Edinburgh to May 4, 2027. WestJet is also ending its Tulum flights from Calgary, Montreal and Toronto in January. Open Jaw said it is unclear whether these changes are part of the 4.5% reduction.",
+      "This is WestJet's second fuel-driven pullback this year. Last spring the airline cut capacity by about 1% in April, 3% in May and 5.5% in June, mostly on domestic routes, according to Open Jaw. Passengers booked between Jan. 11 and April 24 should watch for schedule-change notices, since WestJet has not yet said which flights it will remove."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "Canada should stay away from distorting markets, both within our country and across the border to the US.",
+          "attribution": "WestJet",
+          "role": "Statement responding to Ottawa's airline support program, westjet.com"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "WestJet route changes reported so far for early 2027. Not confirmed as part of the 4.5% cut. Sources: Open Jaw (Dec. 17, 2026), Travelweek (Dec. 8, 2026).",
+          "headers": ["Route", "Change", "Timing"],
+          "rows": [
+            ["Kelowna-Phoenix", "Seasonal service ends early", "Last flight Jan. 6, 2027"],
+            ["Kelowna-Seattle", "Seasonal service ends early", "Last flight Jan. 10, 2027"],
+            ["Calgary-Merida", "Suspended", "Mid-January to April 2027"],
+            ["Toronto-Nashville", "Reportedly removed before launch", "Was due April 2027"],
+            ["Calgary, Montreal, Toronto-Tulum", "Service ends", "January 2027"],
+            ["Halifax-Edinburgh", "Seasonal start delayed", "Now May 4, 2027"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Open Jaw: WestJet Cutting Flights by 4.5% to Reduce Financial Pressures (Dec. 17, 2026), citing Reuters",
+        "url": "https://openjaw.com/newsroom/airline/2026/12/17/westjet-cutting-flights-by-4-5-to-reduce-financial-pressures"
+      },
+      {
+        "label": "Travelweek: Network retooling for Porter Airlines and WestJet: report (Dec. 8, 2026)",
+        "url": "https://www.travelweek.ca/news/airlines/network-retooling-for-porter-airlines-and-westjet-report/"
+      },
+      {
+        "label": "WestJet: Response to federal government's announcement to offer targeted support to airlines",
+        "url": "https://www.westjet.com/en-ca/news/2026/westjet-response-to-federal-government-s-announcement-to-offer-t"
+      }
+    ],
+    "imageCredit": {
+      "author": "FlyingJay Photography",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WestJet_Boeing_737_MAX_8_pushing_back_for_Calgary_International_Airport%E2%80%99s_international_terminal_on_a_sunny_June_evening.jpg"
+    },
+    "slug": "westjet-to-cut-4-5-of-flights-from-january-over-fuel-costs-and-rivals-loans",
+    "image": "/images/news/westjet-to-cut-4-5-of-flights-from-january-over-fuel-costs-and-rivals-loans.jpg"
+  },
+  {
+    "title": "United Expects Over 11 Million Holiday Flyers, Busiest Day Dec. 26 at 605,000",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-17T16:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "imageAlt": "United Airlines jets lined up at the Concourse B west ramp at Denver International Airport, a United hub, in July 2018",
+    "excerpt": "United Airlines expects to fly more than 11 million passengers from Dec. 17 through Jan. 5, about 500,000 more than last winter, according to ABC7. Its busiest day is forecast for Dec. 26, with 605,000 passengers, even as TSA checkpoint counts run below last year.",
+    "keyTakeaways": [
+      "United expects more than 11 million passengers between Dec. 17 and Jan. 5, about 500,000 more than last year's winter holiday season, ABC7 reported on Dec. 17.",
+      "United's busiest day is expected to be Dec. 26, the day after Christmas, at 605,000 passengers.",
+      "ABC7 quotes United as saying 550,000 passengers will fly on around 5,000 flights; 11 million over the 20-day window averages 550,000 a day (FlightQuant calculation).",
+      "TSA screened 15.75 million people from Dec. 10 to 16, 2026, 6.2% fewer than on the same weekdays in 2025 (FlightQuant calculation from TSA data)."
+    ],
+    "body": [
+      "United Airlines expects to fly more than 11 million passengers between Thursday, Dec. 17 and Tuesday, Jan. 5, about 500,000 more than it carried over last year's winter holiday travel season, ABC7 reported on Dec. 17. United has not posted a holiday forecast release on its newsroom, so the figures here are as United gave them to ABC7.",
+      "The airline expects its busiest day to come after Christmas. United expects to fly 605,000 passengers on Saturday, Dec. 26, according to ABC7. The station also quoted United as saying 550,000 passengers will be flying on around 5,000 flights during its holiday period. That matches a daily average: 11 million passengers over the 20 days from Dec. 17 to Jan. 5 is 550,000 a day, a FlightQuant calculation, so the Dec. 26 peak would be about 10% above an average day.",
+      "The forecast points the other way from the national checkpoint numbers. TSA screened 15,754,364 people from Thursday, Dec. 10 to Wednesday, Dec. 16, 2026, down 6.2% from 16,803,513 on the same weekdays a year earlier, according to TSA's daily counts (FlightQuant calculation, comparing each day with the same weekday 364 days earlier). The gap was widest on Sunday, Dec. 13, at 12.7%, and narrowest on Tuesday, Dec. 15, at 1.4%.",
+      "AAA, which counts all U.S. travelers rather than one airline's passengers, expects nearly 8 million people to fly domestically over the year-end holidays, ABC7 reported. Last year's TSA counts show how the season usually peaks: on the same Dec. 17 to Jan. 5 window a year ago, TSA's busiest day was Sunday, Dec. 28, 2025, at 2,924,593 people screened, and Dec. 26, 2025 drew 2,716,278.",
+      "For travelers, the days right after Christmas are the ones to plan around, with Dec. 26 at the top of United's forecast. Christmas Eve and Christmas Day were the lightest days of last year's window at TSA, at 2,236,205 and 2,066,118 screenings."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "TSA checkpoint screenings, Dec. 10-16, 2026 vs. same weekday 2025 (millions)",
+          "categories": ["Thu Dec 10", "Fri Dec 11", "Sat Dec 12", "Sun Dec 13", "Mon Dec 14", "Tue Dec 15", "Wed Dec 16"],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.48, 2.47, 2.04, 2.26, 2.28, 2.02, 2.2]
+            },
+            {
+              "name": "2025 (same weekday)",
+              "data": [2.58, 2.65, 2.16, 2.59, 2.5, 2.05, 2.27]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA checkpoint travel numbers (tsa.gov/travel/passenger-volumes and the 2025 archive). Daily passengers screened; 2025 is the same weekday 364 days earlier."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ABC7 San Francisco: Holiday travel 2026: Everything to know before you fly or drive for the holidays (Dec. 17, 2026)",
+        "url": "https://abc7news.com/story/holiday-travel-2026-everything-know-before-fly-drive-holidays/20136523/"
+      },
+      { "label": "TSA: Checkpoint travel numbers (2026)", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "TSA: Checkpoint travel numbers (2025 archive)", "url": "https://www.tsa.gov/travel/passenger-volumes/2025" }
+    ],
+    "imageCredit": {
+      "author": "airbus777 from Washington, DC, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Denver_concourse_B_west_ramp_(29657388588).jpg"
+    },
+    "slug": "united-expects-over-11-million-holiday-flyers-busiest-day-dec-26-at-605-000",
+    "image": "/images/news/united-expects-over-11-million-holiday-flyers-busiest-day-dec-26-at-605-000.jpg"
   }
 ]
