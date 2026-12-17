@@ -20,3 +20,4 @@
 2026-12-17 | [WRITTEN 2026-12-17 via Open Jaw] WestJet winter cuts (Reuters exclusive Dec 16: ~4.5% fewer flights Jan 11-Apr 24, C$626M loans to Transat/Porter/Flair) | reuters 401, only Reuters copies so far; write when a Canadian outlet reports independently or WestJet posts a statement
 2026-12-17 | Christmas storm Dec 21-24 (WPC: West trough, Rockies/High Plains wind, SE heavy rain, uncertain winter wx) | re-check airline waivers + NWS Dec 19-20
 2026-12-17 | S. 1759 supersonic bill cleared Congress Dec 14, awaiting signature | update senate-passes-supersonic... story when signed (whitehouse.gov / BILLSTATUS 'Became Public Law')
+2026-12-17 | FLL/MIA ground stops (Dec 17, 5.47in rain at FLL) | update faa-halts-flights... story with cancellation/diversion totals once a named outlet or airport publishes them

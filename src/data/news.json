@@ -6305,7 +6305,12 @@
         "embed": { "type": "x", "url": "https://x.com/FLFR411/status/2133609480524800283", "caption": "Fort Lauderdale Fire Rescue warned of flooding across the city on Dec. 17, 2026." }
       }
     ],
-    "updates": [],
+    "updates": [
+      {
+        "date": "2026-12-17",
+        "text": "3:11 p.m. EST: the FAA extended the Fort Lauderdale ground stop again, to 4:00 p.m. EST. Miami's ground stop was still listed until 3:30 p.m., with Miami departures delayed 30 to 44 minutes under weather-related spacing (FAA NAS status, FlightQuant snapshot at 20:11 UTC)."
+      }
+    ],
     "sources": [
       { "label": "FAA: National Airspace System Status (FLL and MIA ground stops, snapshot 2:10 p.m. EST Dec. 17, 2026)", "url": "https://nasstatus.faa.gov/" },
       {
@@ -6512,5 +6517,81 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-8V3_-_HP-1855CMP_-_Copa_Airlines_-_Guatemala_City_La_Aurora_-_MGGT_Guatemala.jpg"
     }
+  },
+  {
+    "slug": "ntsb-says-cessna-banked-past-90-degrees-in-rain-before-crash-that-killed-6",
+    "title": "NTSB Says Cessna Banked Past 90 Degrees in Rain Before Crash That Killed 6",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-17T20:11:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/ntsb-says-cessna-banked-past-90-degrees-in-rain-before-crash-that-killed-6.jpg",
+    "imageAlt": "A Cessna 210L Centurion, registration N1794X, parked at Lakeland Linder International Airport during Sun 'n Fun 2024; the same model as the airplane in the crash, not the accident aircraft.",
+    "imageCredit": {
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cessna_210L_Centurion_(N1794X,_cn_21060814)_(4-13-2024).jpg"
+    },
+    "excerpt": "The NTSB's preliminary report says the Fort Myers-bound Cessna 210L entered a rain shower off Pascagoula, Mississippi, banked past 90 degrees and was descending up to 24,000 feet per minute when its data ended on November 24. All six aboard died. The report gives no cause.",
+    "keyTakeaways": [
+      "The Cessna 210L, N29002, left New Orleans Lakefront about 2:02 p.m. CST on November 24 on an IFR flight plan to Page Field in Fort Myers and crashed into the Gulf about 2:38 p.m., killing all 6 aboard.",
+      "Controllers approved a deviation around rain showers, then cleared the airplane direct to a fix about 92 nm east; the report says neither the Gulfport nor the Mobile controller gave weather information after that clearance.",
+      "In the last 28 seconds of data the bank passed 90 degrees, the nose reached about 60 degrees down and the descent rate hit about 23,000 to 24,000 feet per minute.",
+      "All fracture surfaces examined showed overstress with no preexisting cracks; the engine, propeller and parts of both wings were not recovered. The report does not state a cause."
+    ],
+    "body": [
+      "A Cessna 210L bound for Fort Myers rolled into a steep right bank and dived toward the Gulf as it flew into a rain shower off the Mississippi coast on November 24, 2026, according to the National Transportation Safety Board's preliminary report on the crash, which killed all six people aboard. The report, for accident CEN27FA053, describes the airplane's final 28 seconds from data recorded by a portable ADS-B receiver carried on board. It does not give a cause; that will come in the NTSB's final report.",
+      "The airplane, registration N29002, left Lakefront Airport (NEW) in New Orleans about 2:02 p.m. central standard time on an instrument flight rules flight plan to Page Field (FMY) in Fort Myers, Florida. It was a Part 91 personal flight. By about 2:25 p.m. it had leveled at about 9,200 feet GPS altitude and was heading east at a groundspeed of about 150 to 165 knots, according to the report.",
+      "Between 2:30 and 2:33 p.m. the airplane changed track several times between about 065 and 095 degrees and then held about 066 degrees between two areas of rain showers. The Gulfport approach controller told the pilot about precipitation showing on the controller's radar, and the pilot asked for and received approval to deviate around the weather. At 2:36:23 p.m. the Gulfport controller cleared the airplane direct to VARRE, an en route fix about 92 nautical miles east, and by 2:37:20 p.m. it was on a track of about 088 degrees, toward VARRE and a rain shower cell south of Pascagoula. The report says the Gulfport controller gave the pilot no weather information after that clearance.",
+      "The pilot checked in with Mobile approach control at 2:37:43 p.m., reporting 9,000 feet, and at 2:37:53 p.m. confirmed the airplane was proceeding direct to VARRE. That was the last transmission received. The report says the Mobile controller did not give the pilot any weather information either. No distress call was recorded.",
+      "About 2:38:00 p.m., as the airplane entered rain shower echoes on weather radar, it began a gradual right turn. The bank angle passed 30 degrees about 2:38:10 p.m. and 60 degrees about 2:38:15 p.m., and the airplane began to descend. At 2:38:19 p.m. it was passing about 8,400 feet at 10,000 feet per minute, and by 2:38:24 p.m. the bank exceeded 90 degrees with the nose about 44 degrees down. The last data point, at 2:38:28 p.m., showed the airplane at 6,300 feet, descending about 23,000 to 24,000 feet per minute at about 130 knots, banked about 100 degrees right with the nose about 60 degrees down. Over the last 18 seconds the track swung about 180 degrees to the right, and vertical acceleration ranged from about -1.8 g to about +4 g. The last point was about 12 nautical miles south-southwest of Trent Lott International Airport in Pascagoula.",
+      "An engine monitor recovered from the wreckage showed rpm, manifold pressure, fuel flow and engine temperatures steady during cruise. During the descent, rpm rose from about 2,480 to 2,560 and manifold pressure from about 22 to 25 inches of mercury. The weather observation at Trent Lott International, 12 nautical miles from the site, at 2:53 p.m. reported an overcast ceiling at 2,300 feet, 10 miles visibility and wind from 350 degrees at 7 knots. The NTSB lists instrument meteorological conditions at the accident site.",
+      "The airplane hit the water where it was about 10 feet deep, near the final ADS-B point. Most of the wreckage was recovered on November 28. The NTSB found the upper cabin structure, including the main carry-thru spar, separated from the lower cabin and still with the right wing, and the left wing's spar fittings fractured and bent upward. Both horizontal stabilizer spars fractured near the fuselage centerline. The report says every fracture surface examined showed features consistent with overstress separation, with no preexisting cracks, and that the carry-thru spar had been painted green in accordance with FAA Airworthiness Directive 2020-03-16. The engine, propeller, the left wing outboard of its attach fittings, the outboard right wing, the left half of the horizontal stabilizer and the elevators were not recovered.",
+      "What the report does not say is why the airplane rolled and descended. It states that the investigation is reviewing the weather information displayed at the Gulfport and Mobile air traffic control facilities, and the wreckage has been kept for further examination. The NTSB lists the pilot, a pilot-rated passenger and four passengers as fatally injured but does not name them.",
+      "The six were members of two Fort Myers families returning from a fishing trip, WAFB reported on November 25. Wyman Stokes, speaking for the families, named them as his son Brent Stokes, 50, and daughter Arlyn Knox, 43; Brent's son Hunter, 16; Arlyn's husband Michael Knox, 43; and the Knoxes' sons Charles Holden Knox, 12, and Truett Knox, 10. \"They died doing what they loved, celebrating the start of a wonderful holiday season with a fishing trip together,\" he said, according to WAFB."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Last minutes of N29002, November 24, 2026 (central standard time, approximate). Source: NTSB preliminary report CEN27FA053.",
+          "headers": ["Time (CST)", "What happened"],
+          "rows": [
+            ["2:02 p.m.", "Departs New Orleans Lakefront (NEW) for Fort Myers (FMY)"],
+            ["2:25 p.m.", "Levels at about 9,200 ft, 150 to 165 knots"],
+            ["2:30 to 2:33 p.m.", "Track changes between rain showers; deviation approved"],
+            ["2:36:23 p.m.", "Cleared direct to VARRE, about 92 nm east"],
+            ["2:37:43 p.m.", "Checks in with Mobile approach at 9,000 ft"],
+            ["2:37:53 p.m.", "Last transmission: confirms direct VARRE"],
+            ["2:38:00 p.m.", "Enters rain shower echoes, begins right turn"],
+            ["2:38:15 p.m.", "Bank passes 60 degrees, descent begins"],
+            ["2:38:19 p.m.", "About 8,400 ft, descending 10,000 ft/min"],
+            ["2:38:24 p.m.", "Bank past 90 degrees, nose about 44 degrees down"],
+            ["2:38:28 p.m.", "Last data: 6,300 ft, 23,000 to 24,000 ft/min"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "The NTSB's Figure 1: the Cessna 210's track off the Mississippi coast, marking the last radio transmission, the start of the right turn, the end of the data and the wreckage location.",
+          "caption": "The NTSB's Figure 1: the Cessna 210's track off the Mississippi coast, marking the last radio transmission, the start of the right turn, the end of the data and the wreckage location.",
+          "source": "NTSB preliminary report CEN27FA053",
+          "sourceUrl": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/204234/pdf",
+          "src": "/images/news/fig/ntsb-says-cessna-banked-past-90-degrees-in-rain-before-crash-that-killed-6-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NTSB: Aviation Investigation Preliminary Report CEN27FA053 (Cessna 210L, N29002)",
+        "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/204234/pdf"
+      },
+      {
+        "label": "WAFB: Family members killed in plane crash off Mississippi Gulf Coast were heading home for Thanksgiving",
+        "url": "https://www.wafb.com/2026/11/25/family-members-killed-plane-crash-off-mississippi-gulf-coast-were-heading-home-thanksgiving/"
+      }
+    ]
   }
 ]
