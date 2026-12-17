@@ -2030,6 +2030,16 @@
             ["Consult NASA", "Yes", "Not stated"]
           ]
         }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "The Senate's substitute text of S. 1759, the version the House passed on Dec. 14. It gives the FAA 2 years after enactment to issue a noise-based certification standard for civil supersonic aircraft.",
+          "caption": "The Senate's substitute text of S. 1759, the version the House passed on Dec. 14. It gives the FAA 2 years after enactment to issue a noise-based certification standard for civil supersonic aircraft.",
+          "source": "Congressional Record, Dec. 10, 2026, S6150-S6151",
+          "sourceUrl": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/pdf/CREC-2026-12-10-pt1-PgS6150-3.pdf",
+          "src": "/images/news/fig/senate-passes-supersonic-bill-giving-faa-2-years-to-set-a-noise-standard-2.jpg"
+        }
       }
     ],
     "sources": [
@@ -2044,13 +2054,20 @@
         "label": "Federal Register: FAA proposed rule, Enabling Supersonic Overland Flight (91 FR 40470)",
         "url": "https://www.federalregister.gov/documents/2026/07/02/2026-13440/enabling-supersonic-overland-flight"
       },
-      { "label": "AVweb: Senate Passes Supersonic Aviation Modernization Act", "url": "https://avweb.com/aviation-news/senate-supersonic-aviation-modernizati-act/" }
+      { "label": "AVweb: Senate Passes Supersonic Aviation Modernization Act", "url": "https://avweb.com/aviation-news/senate-supersonic-aviation-modernizati-act/" },
+      { "label": "Roll Call: Bill to allow supersonic flights heads to Trump's desk (Dec 14, 2026)", "url": "https://rollcall.com/2026/12/14/bill-to-allow-supersonic-flights-heads-to-trumps-desk" }
     ],
     "imageCredit": {
       "author": "NASA/Jim Ross",
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_X-59_Continues_Supersonic_Flight_Testing_(nasas-x-59-continues-supersonic-flight-testing-2).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-17",
+        "text": "The House passed the Senate's version of S. 1759 by voice vote on Monday, Dec. 14, under a suspension of the rules. That completes congressional approval and sends the bill to President Trump. As of Dec. 17, Congress's bill record listed no further action, so the bill has not yet been signed. It keeps the Senate's two-year deadline for the FAA to issue a final rule setting a noise-based certification standard, written with NASA, not the one-year deadline in Rep. Troy Nehls's House bill. Nehls backed the Senate text on the floor. Roll Call reported that House leaders did not schedule a stand-alone vote the same week on the ROTOR Act, the collision-avoidance bill written after the January 2025 crash near Reagan National. A family member of Flight 5342 victims criticized that on X. The House has since passed ROTOR as well."
+      }
+    ]
   },
   {
     "slug": "2-alaska-air-executives-promoted-as-chief-lawyer-kyle-levine-retires-feb-1",
