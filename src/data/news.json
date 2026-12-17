@@ -4005,14 +4005,21 @@
         "label": "Fox Weather: Flight makes emergency return to Newark after pilots report ice buildup and anti-icing system malfunction (Dec. 15, 2026)",
         "url": "https://www.foxweather.com/weather-news/flight-makes-emergency-return-to-newark-after-pilots-report-ice-buildup-and-anti-icing-system-malfunction"
       },
-      { "label": "GoJet Airlines: company website", "url": "https://www.gojetairlines.com/" }
+      { "label": "GoJet Airlines: company website", "url": "https://www.gojetairlines.com/" },
+      { "label": "The Daily Beast: United Airlines Flight Declares Double Emergency (Dec. 17, 2026)", "url": "https://www.thedailybeast.com/united-airlines-flight-declares-double-emergency" }
     ],
     "imageCredit": {
       "author": "Colin Brown",
       "license": "CC BY 2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N562GJ_-_Bombardier_CRJ-550_-_United_Express.jpg",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-17",
+        "text": "A second emergency the same day. The Daily Beast, citing People, reported on Dec. 17 that the same aircraft declared another anti-icing emergency later on Tuesday, Dec. 15. It left New Jersey again just before 4:15 p.m. local time as United Express Flight 4457 and, approaching the Washington area, the pilots declared a second anti-icing emergency and diverted to Virginia, touching down at 5:18 p.m. local time with three people on board. \"This is our second issue, same issue, with the airplane and a different airport,\" a pilot told emergency crews, according to the report. The Daily Beast said the morning flight left just before 10:30 a.m., returned safely around 11 a.m., and that the FAA confirmed it would investigate. It identified the jet as a CRJ-700; GoJet's website lists the CRJ-550, a version of the CRJ-700. No injuries were reported, and no United or GoJet statement had been published."
+      }
+    ]
   },
   {
     "slug": "indias-supreme-court-orders-air-india-171-crash-report-filed-under-seal",
@@ -5511,6 +5518,153 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:SpaceX_IFT-5_Launch_(54063581561).jpg"
+    }
+  },
+  {
+    "slug": "broward-county-airline-jobs-fall-50-to-5800-a-year-after-spirit-shut-down",
+    "title": "Broward County Airline Jobs Fall 50% to 5,800 a Year After Spirit Shut Down",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-17T13:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/broward-county-airline-jobs-fall-50-to-5800-a-year-after-spirit-shut-down.jpg",
+    "imageAlt": "A Spirit Airlines Airbus A319, registration N503NK, landing at Fort Lauderdale-Hollywood International Airport in 2015",
+    "excerpt": "Air transportation employment in Broward County, Florida fell from 11,635 jobs in June 2025 to 5,800 in June 2026, according to Florida Atlantic University's South Florida Economic Outlook Report, which ties most of the drop to the May 2026 shutdown of Spirit Airlines. Federal wage records show the steepest monthly fall came in May, when Spirit stopped flying.",
+    "keyTakeaways": [
+      "Broward air transportation jobs fell by 5,835, or about 50%, from 11,635 in June 2025 to 5,800 in June 2026, per Bureau of Labor Statistics data analyzed by Florida Atlantic University (FAU).",
+      "The biggest one-month drop came in May 2026, when Spirit ceased operations: 8,463 jobs in April to 5,745 in May, a loss of 2,718 (BLS QCEW).",
+      "Broward's total employment fell 0.9% to 847,484 jobs in the second quarter. Leaving out air transportation, the county lost about 0.2% of its jobs over the year (FlightQuant's calculation), which FAU economist Bryan Cutsinger calls basically flat.",
+      "Spirit's layoff notice listed about 3,100 positions at Fort Lauderdale-Hollywood International Airport and its Dania Beach headquarters, according to FAU."
+    ],
+    "body": [
+      "Half of Broward County's airline jobs disappeared in the year Spirit Airlines went out of business. Air transportation employment in the Florida county fell from 11,635 jobs in June 2025 to 5,800 in June 2026, a loss of 5,835 jobs or about 50%, according to the latest update of Florida Atlantic University's South Florida Economic Outlook Report, released on December 16. The report is based on Bureau of Labor Statistics data.",
+      "Spirit, which was headquartered in Dania Beach and had a large operation at Fort Lauderdale-Hollywood International Airport (FLL), stopped flying on May 2, 2026. \"A big part of the employment fall-off in Broward does appear to be related to the Spirit Airlines closure,\" said Bryan Cutsinger, an assistant professor of economics in FAU's College of Business. \"If you take out the change in airline workers, overall Broward employment is basically flat.\"",
+      "The month-by-month figures in the BLS Quarterly Census of Employment and Wages (QCEW), which FlightQuant pulled for Broward's air transportation industry, show the decline came in two steps. Employment eased from 12,061 in April 2025 to 11,033 by December 2025, then dropped by 2,155 jobs to 8,878 in January 2026 and slid to 8,588 by March. The larger step came in May, when the count fell from 8,463 to 5,745, a loss of 2,718 jobs. FAU's release puts the May drop at about 2,700 and notes that it was the month Spirit ceased operations. The release does not explain the January decline.",
+      "Spirit's layoff notice listed about 3,100 positions at FLL and the Dania Beach headquarters, according to FAU. WLRN reported on May 5 that just over 2,500 of the eliminated jobs were based at FLL and another 550 at the Dania Beach headquarters, with 180 more at Miami International Airport. WLRN said those cuts came on top of 1,600 Spirit jobs based in Orlando.",
+      "The airline losses explain most of Broward's weak year. Total employment in the county was 847,484 in June 2026, down 0.9% from 855,291 a year earlier, a loss of 7,807 jobs. Leaving out air transportation, Broward had 841,684 jobs in June 2026 against 843,656 a year earlier, a decline of 1,972 or about 0.2%, by FlightQuant's calculation from the same QCEW data. Air transportation's share of all Broward jobs fell from about 1.4% to about 0.7%.",
+      "Elsewhere in South Florida, FAU found that second-quarter employment fell 0.4% in Miami-Dade County, to 1,259,037 jobs, and rose 0.3% in Palm Beach County, to 666,461. Average salaries rose 5.8% in Miami-Dade, 3.7% in Broward and 3.1% in Palm Beach. With Miami-area consumer prices up about 3.6%, FAU said that left Miami-Dade workers with an inflation-adjusted gain of about 2% while real wages in Broward and Palm Beach were essentially flat.",
+      "Cutsinger expects the regional job market to stay largely flat into early 2027. \"Everyone seems to be taking a wait-and-see approach,\" he said. \"Uncertainty surrounding tariffs and other policy decisions has made it harder for businesses to anticipate costs and plan for expansion or hiring.\""
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "line",
+          "title": "Air transportation jobs in Broward County, Fla., April 2025 to June 2026",
+          "categories": [
+            "Apr 2025",
+            "May 2025",
+            "Jun 2025",
+            "Jul 2025",
+            "Aug 2025",
+            "Sep 2025",
+            "Oct 2025",
+            "Nov 2025",
+            "Dec 2025",
+            "Jan 2026",
+            "Feb 2026",
+            "Mar 2026",
+            "Apr 2026",
+            "May 2026",
+            "Jun 2026"
+          ],
+          "series": [
+            {
+              "name": "Air transportation jobs (NAICS 481)",
+              "data": [12061, 11832, 11635, 11320, 11187, 11057, 11170, 11182, 11033, 8878, 8775, 8588, 8463, 5745, 5800]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages, Broward County (FIPS 12011), private air transportation (NAICS 481), monthly employment. Spirit Airlines stopped flying May 2, 2026."
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "Spirit was a non-trivial part of the Broward economy, so unsurprisingly, when Spirit Airlines went out of business, there was a large decrease in the number of workers employed in the airline industry.",
+          "attribution": "Bryan Cutsinger",
+          "role": "Assistant Professor of Economics, Florida Atlantic University"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Florida Atlantic University: FAU Data Shows Broward County Airline Jobs Fell by Half in a Year (Dec. 16, 2026)",
+        "url": "https://www.fau.edu/news/2026/broward-county-airline-jobs-drop-fifty-percent-south-florida-spirit/"
+      },
+      { "label": "U.S. Bureau of Labor Statistics: QCEW data, Broward County, Q2 2026", "url": "https://data.bls.gov/cew/data/api/2026/2/area/12011.csv" },
+      { "label": "U.S. Bureau of Labor Statistics: QCEW data, Broward County, Q1 2026", "url": "https://data.bls.gov/cew/data/api/2026/1/area/12011.csv" },
+      { "label": "U.S. Bureau of Labor Statistics: QCEW data, Broward County, Q2 2025", "url": "https://data.bls.gov/cew/data/api/2025/2/area/12011.csv" },
+      {
+        "label": "WLRN: More than 3,200 South Florida jobs lost after Spirit Airlines shutdown (May 5, 2026)",
+        "url": "https://www.wlrn.org/news-in-brief/2026-05-05/jobs-lost-in-south-florida-after-spirit-shutdown"
+      }
+    ],
+    "imageCredit": {
+      "author": "JT Occhialini",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spirit_Airlines_Airbus_A319_(N503NK)_landing_at_FLL.jpg"
+    }
+  },
+  {
+    "slug": "american-airlines-executive-sees-us-ownership-limits-loosening-within-10-years",
+    "title": "American Airlines Executive Sees US Ownership Limits Loosening Within 10 Years",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-17T13:13:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/american-airlines-executive-sees-us-ownership-limits-loosening-within-10-years.jpg",
+    "imageAlt": "American Airlines Boeing 777-300ER, registration N732AN, at London Heathrow Airport in February 2023",
+    "excerpt": "American Airlines Vice Chair and Chief Strategy Officer Steve Johnson told an industry summit in Milan that he expects the rules blocking cross-border airline mergers to start loosening within a decade, probably first through deals such as UK-US or EU-US, Air Transport World reported. US law requires at least 75% of a US airline's voting interest to be held by US citizens.",
+    "keyTakeaways": [
+      "Steve Johnson, American's vice chair and chief strategy officer, said at CAPA Airline Leader Summit World in Milan (Dec. 10-11) that within 10 years the industry will have started to \"chip away\" at rules that prevent cross-border airline mergers, Air Transport World reported on Dec. 15.",
+      "He expects any change to come bilaterally first, naming the UK and the US, Canada and the US, and the EU and the US as examples.",
+      "Federal law (49 U.S.C. 40102(a)(15)) requires a US airline's president and at least two-thirds of its board and managing officers to be US citizens, the company to be under the actual control of US citizens, and at least 75% of its voting interest to be held by US citizens.",
+      "Johnson did not name British Airways or any other airline in the remarks Air Transport World reported. American disclosed in June that he will retire at the end of 2026."
+    ],
+    "body": [
+      "A senior American Airlines executive expects the US limits on foreign ownership of airlines to start loosening within a decade. \"I believe that 10 years from now we will have started to chip away at the ubiquitous national merger rules that prevent cross-border mergers and consolidations,\" Steve Johnson, American's vice chair and chief strategy officer, told delegates at CAPA Airline Leader Summit World in Milan, according to Air Transport World, which published his remarks on December 15. The summit ran December 10 and 11.",
+      "Johnson said he expects the change to start with agreements between pairs of countries. \"I think that it's probably going to happen bilaterally to begin with. You know, maybe the UK and the United States; Canada and the United States; the EU and the United States. I think that will allow for consolidation among airlines, to create truly global airlines,\" he said, according to Air Transport World. He argued that this could improve shareholder value and the experience of frequent global travelers.",
+      "He also predicted a shakeout. \"I think the best and biggest airlines will be bigger. There are a lot of airlines in the world right now that probably won't be financially successful and will disappear, either by disappearing or through consolidation,\" Johnson said.",
+      "The current limits are written into federal law. To count as a US airline, a company must have a president and at least two-thirds of its board and other managing officers who are US citizens, must be under the actual control of US citizens, and must have at least 75% of its voting interest owned or controlled by US citizens, under 49 U.S.C. 40102(a)(15). That caps foreign voting interest at 25%. Air Transport World adds that foreign investors can hold up to 49.9% of total equity as long as the voting limit is met and control stays in US hands. Because the 75% voting requirement is in the statute, changing it would take an act of Congress.",
+      "Johnson did not name British Airways or any other airline in the remarks Air Transport World reported. American already cooperates closely with British Airways' parent: International Consolidated Airlines Group (IAG), American and Finnair are parties to the Atlantic Joint Business Agreement on transatlantic flights, according to a March 28, 2025 notice from the UK Competition and Markets Authority, which reviewed the arrangement.",
+      "Johnson is leaving American. In a June 16, 2026 filing with the Securities and Exchange Commission, American said Johnson had elected to retire at the end of the year. The filing said he stepped in to lead American's commercial organization for 18 months while serving as vice chair, and that he first joined America West Airlines in 1995."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "I think that it's probably going to happen bilaterally to begin with. You know, maybe the UK and the United States; Canada and the United States; the EU and the United States.",
+          "attribution": "Steve Johnson",
+          "role": "Vice Chair and Chief Strategy Officer, American Airlines (via Air Transport World)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Transport World (Aviation Week): American Airlines Sees Eventual Relaxation Of US Ownership Rules (Dec. 15, 2026)",
+        "url": "https://aviationweek.com/air-transport/airlines-lessors/american-airlines-sees-eventual-relaxation-us-ownership-rules"
+      },
+      { "label": "49 U.S.C. 40102(a)(15): definition of citizen of the United States", "url": "https://www.law.cornell.edu/uscode/text/49/40102" },
+      {
+        "label": "American Airlines Group: Form 8-K Exhibit 99.1, Steve Johnson to retire at end of year (June 16, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/0000006201/000000620126000044/a8-k06142026exhibit991.htm"
+      },
+      {
+        "label": "UK Competition and Markets Authority: Notice of intention to accept commitments, Atlantic Joint Business Agreement (Mar. 28, 2025)",
+        "url": "https://assets.publishing.service.gov.uk/media/67e6a1f9b79d8c9841eaddde/Notice_of_intention_to_accept_commitments.pdf"
+      },
+      {
+        "label": "CAPA: CAPA, GAD and ATW announce joint global aviation events in Milan for December 2026",
+        "url": "https://centreforaviation.com/about/press-releases/capa-gad-and-atw-announce-joint-global-aviation-events-in-milan-italy-for-december-2026-734271"
+      }
+    ],
+    "imageCredit": {
+      "author": "Mitchul Hope",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_N732AN_Boeing_777-323(ER)_London_Heathrow_Airport_(LHR_EGLL)_(52677682144).jpg"
     }
   }
 ]
