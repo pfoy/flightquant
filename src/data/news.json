@@ -3291,6 +3291,10 @@
       {
         "date": "2026-12-16",
         "text": "TSA screened 2,019,973 people on Tuesday, Dec. 15, 1.4% fewer than the 2,047,653 on the same weekday last year (Dec. 16, 2025), the narrowest daily gap this month so far. Over the seven days through Dec. 15, checkpoints handled 15,638,494 travelers, 6.3% below the 16,692,547 a year earlier; December 1-15 is down 5.5% (33,071,978 vs. 34,979,546), per FlightQuant's sums of TSA daily data."
+      },
+      {
+        "date": "2026-12-17",
+        "text": "Wednesday, Dec. 16: TSA screened 2,200,528 people, down 3.1% from 2,271,960 on the same weekday a year earlier (Wednesday, Dec. 17, 2025). For the seven days through Dec. 16, checkpoints handled 15,754,364 travelers versus 16,803,513 a year earlier (-6.2%), and Dec. 1-16 totals 35,272,506 versus 37,251,506 (-5.3%), FlightQuant calculated from TSA's daily figures."
       }
     ]
   },
@@ -5833,6 +5837,162 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N66893_B737-900ER,_United,_IAH_12-10-25_(55094826885).jpg"
+    }
+  },
+  {
+    "slug": "delta-diverts-seoul-flight-to-anchorage-over-couple-in-lavatory-a-26-hour-delay",
+    "title": "Delta Diverts Seoul Flight to Anchorage Over Couple in Lavatory, a 26-Hour Delay",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-17T15:19:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-diverts-seoul-flight-to-anchorage-over-couple-in-lavatory-a-26-hour-delay.jpg",
+    "imageAlt": "Delta Air Lines Airbus A350-900 N570DZ, the aircraft that operated Flight 173, taking off from Atlanta in April 2025",
+    "excerpt": "Delta Flight 173 from Salt Lake City to Seoul diverted to Anchorage on Dec. 14 after Delta dispatch messages said a passenger and his wife were locked in a lavatory. Delta confirmed the diversion and said the crew was dealing with a possible medical issue. No arrests have been reported.",
+    "keyTakeaways": [
+      "Delta Flight 173, an Airbus A350-900 bound for Seoul Incheon, left Salt Lake City at 11:06 a.m. on Monday, Dec. 14 and landed in Anchorage at 6:51 p.m. Alaska time, according to KUTV and Simple Flying.",
+      "Delta dispatch messages, picked up by hobbyist receivers, asked the pilots at 4:59 p.m. whether the passenger and his wife were still locked in the lavatory, according to AeroCorner and View from the Wing.",
+      "Delta confirmed the diversion to KUTV. Law enforcement and emergency medical personnel met the aircraft; Delta referred questions about arrests to law enforcement, and no police agency has commented.",
+      "The same aircraft was scheduled to continue as DL9893 to Seoul, arriving at 6:29 p.m. Wednesday, about 26 hours after the original 4:20 p.m. Tuesday arrival, by AeroCorner's count."
+    ],
+    "body": [
+      "A Delta Air Lines flight from Salt Lake City to Seoul diverted to Anchorage, Alaska on Monday, Dec. 14, after a passenger and his wife were reportedly locked in one of the aircraft's lavatories. Delta confirmed to KUTV, the Salt Lake City TV station, that Flight 173 was diverted to Ted Stevens Anchorage International Airport, and KUTV reported that the incident involved a passenger and his wife in an airplane bathroom.",
+      "Delta told ABC4 in Salt Lake City that the crew was potentially dealing with a medical issue, and the passenger was reported to be exhibiting unruly behavior, according to The Washington Times. A Delta spokesperson told Simple Flying that \"the safety of our customers and crew always comes first\" and apologized for the delay. Delta said it gave passengers hotel and meal accommodations for the overnight stop, according to The Washington Times.",
+      "The aircraft was an Airbus A350-900, registration N570DZ, according to Simple Flying and AeroCorner. It left Salt Lake City at 11:06 a.m. Mountain time, according to KUTV, and landed in Anchorage at 6:51 p.m. Alaska time (8:51 p.m. Mountain), after 9 hours and 22 minutes in the air, according to AeroCorner.",
+      "Much of what is known about the flight comes from Delta's own dispatch messages to the cockpit, sent over the ACARS datalink, picked up by hobbyist receivers and posted online. At 3:24 p.m. Alaska time, a dispatcher listed Shemya Island in the Aleutians, Anchorage and Tokyo Narita as landing options, preferring Anchorage for its commercial service and Delta staff, KUTV and AeroCorner reported. A dispatcher also suggested the crew contact MedAire, a ground-based medical advice service, noting \"even if they recommend some meds he may not be cooperative,\" according to AeroCorner.",
+      "By 4:30 p.m. the flight had a new plan to Anchorage. At 4:59 p.m. a dispatcher asked, \"ARE PASSENGER AND WIFE STILL LOCKED IN THE LAV?\" according to View from the Wing, and at 5:26 p.m. dispatch asked whether the pilots would declare an emergency. AeroCorner said flight tracking data showed the transponder never set the 7700 emergency code, and View from the Wing's Gary Leff said he did not hear an emergency declaration on archived air traffic control audio.",
+      "Law enforcement and emergency medical personnel met the aircraft in Anchorage, according to KUTV. Delta referred questions about arrests or hospitalizations to law enforcement. KUTV asked Anchorage Airport Police and Fire whether anyone was arrested or hospitalized; as of Dec. 17 no police agency had said publicly what happened in the lavatory or whether anyone was detained or charged, and the couple has not been identified.",
+      "Passengers lost more than a day. The same A350 was scheduled to continue to Seoul as Flight 9893, leaving Anchorage at about 4:35 p.m. on Tuesday, Dec. 15 and arriving at Incheon at 6:29 p.m. Wednesday. Flight 173 had been due in Seoul at 4:20 p.m. Tuesday, a delay of about 26 hours, according to AeroCorner.",
+      "Anchorage is a common diversion point for trans-Pacific flights in trouble. On March 14, 2026, Delta Flight 69 from Seattle to Taiwan diverted there after a passenger allegedly grabbed a flight attendant near a galley restroom; police detained him at the gate and he was charged in a federal complaint with interfering with flight crew members, allegations that are unproven, according to Alaska's News Source. On Sept. 29, the Anchorage Daily News reported that a passenger who locked himself in a bathroom and pounded on the cockpit door on a Delta Atlanta-Seoul flight that diverted to Anchorage was sentenced to two years in prison."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "table": {
+          "caption": "Delta Flight 173 timeline, Dec. 14, 2026 (Alaska time unless noted). Sources: KUTV, AeroCorner, View from the Wing, Simple Flying.",
+          "headers": ["Time", "Event"],
+          "rows": [
+            ["11:06 a.m. MST", "Departs Salt Lake City for Seoul"],
+            ["3:24 p.m.", "Dispatch lists Shemya, Anchorage, Tokyo"],
+            ["4:30 p.m.", "Revised flight plan to Anchorage"],
+            ["4:59 p.m.", "Dispatch asks if couple still in lavatory"],
+            ["5:26 p.m.", "Dispatch asks about emergency declaration"],
+            ["6:51 p.m.", "Lands in Anchorage"],
+            ["Dec. 16, 6:29 p.m. KST", "Scheduled Seoul arrival as DL9893"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "KUTV: Delta flight from Salt Lake City to Seoul diverts to Alaska after onboard incident (Dec. 15, updated Dec. 16)",
+        "url": "https://kutv.com/news/local/delta-flight-from-salt-lake-city-to-seoul-diverts-to-alaska-after-onboard-incident"
+      },
+      {
+        "label": "The Washington Times: Korea-bound Delta flight diverted to Alaska after 'unruly' passenger behavior (Dec. 16)",
+        "url": "https://www.washingtontimes.com/news/2026/dec/16/korea-bound-delta-flight-diverted-alaska-unruly-passenger-behavior/"
+      },
+      {
+        "label": "Simple Flying: Seoul-Bound Delta A350 Diverts After Passenger Locks Himself In Lavatory With Wife (Dec. 15)",
+        "url": "https://simpleflying.com/seoul-delta-a350-diverts-passenger-locks-lavatory-wife/"
+      },
+      {
+        "label": "AeroCorner: Delta DL173 Salt Lake-Seoul A350 Anchorage lavatory diversion (Dec. 15)",
+        "url": "https://aerocorner.com/news/delta-dl173-salt-lake-seoul-a350-anchorage-lavatory-diversion"
+      },
+      {
+        "label": "View from the Wing: Delta Flight Diverts To Alaska After Couple Locked Themselves In The Lavatory (Dec. 15)",
+        "url": "https://viewfromthewing.com/delta-flight-diverts-to-alaska-after-couple-locked-themselves-in-the-lavatory/"
+      },
+      {
+        "label": "Alaska's News Source: FBI says threats, slurs diverted Taiwan-bound flight to Anchorage (Mar. 18, 2026)",
+        "url": "https://www.alaskasnewssource.com/2026/03/18/interfering-with-crew-fbi-says-threats-slurs-diverted-taiwan-bound-flight-anchorage/"
+      },
+      {
+        "label": "Anchorage Daily News: Unruly passenger who diverted flight to Anchorage gets 2-year prison sentence (Sept. 29, 2026)",
+        "url": "https://www.adn.com/alaska-news/aviation/2026/09/29/unruly-passenger-who-diverted-flight-to-anchorage-gets-2-year-prison-sentence/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Adolch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A350-900_N570DZ_Atlanta.jpg"
+    }
+  },
+  {
+    "slug": "ups-orders-20-boeing-777-freighters-including-12-next-generation-777-8fs",
+    "title": "UPS Orders 20 Boeing 777 Freighters, Including 12 Next-Generation 777-8Fs",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-17T15:20:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/ups-orders-20-boeing-777-freighters-including-12-next-generation-777-8fs.jpg",
+    "imageAlt": "UPS Airlines Boeing 747-8F N605UP taxiing at Tokyo Narita Airport; UPS does not yet fly the 777",
+    "excerpt": "UPS has placed its first order for Boeing 777s: 12 next-generation 777-8 Freighters with options for eight more, plus eight current 777 Freighters. Neither company disclosed delivery dates or the price.",
+    "keyTakeaways": [
+      "Boeing and UPS announced on Dec. 17, 2026 a firm order for 20 freighters: 12 777-8Fs and eight 777Fs, plus options for eight more 777-8Fs.",
+      "It is UPS's first 777 order. Neither company disclosed the delivery schedule or the price.",
+      "UPS retired its remaining 26 MD-11 freighters at the end of 2025 after a fatal crash in Louisville that November, according to Air Data News.",
+      "The order follows FedEx's Dec. 1 order for eight 777Fs and eight 777-8Fs. Boeing says it now has more than 100 firm 777-8F orders."
+    ],
+    "body": [
+      "UPS is buying 20 Boeing freighters, its first order for the 777 family, Boeing and UPS announced on Dec. 17, 2026. The deal covers 12 777-8 Freighters, the cargo version of the 777X that Boeing has not yet delivered, with options for eight more, plus eight current-production 777 Freighters. Boeing said the jets will expand UPS's long-range cargo capacity and global reach.",
+      "Boeing's release did not give a delivery schedule or a price, and Air Data News reported that neither was disclosed. UPS had not filed an 8-K about the order with the SEC as of Dec. 17; its most recent 8-K is dated Nov. 5.",
+      "The aircraft add to a widebody fleet that lost a type last year. UPS retired its remaining 26 MD-11 freighters at the end of 2025, after a fatal accident in Louisville in November 2025, according to Air Data News. Boeing said UPS's Boeing fleet includes the 757, 767 and 747 families, and that UPS was the launch customer for the 767 Freighter, which entered service with the carrier in 1995.",
+      "Boeing says the 777F can fly 5,000 nautical miles (9,260 kilometers) with 107 tonnes of payload. The 777-8F has a structural payload of 118 tonnes, and Boeing says it cuts fuel use and emissions per tonne by 30% compared with the airplanes it will replace. Its 235-foot-2-inch (72-meter) wingspan uses folding wingtips so it fits the same taxiways and ramps as the 777F. Both types use the same containers, loading equipment and ground procedures, which Boeing said lets UPS run them alongside its 747s.",
+      "The 777-8F is still in development. Boeing said on Dec. 1 that it is building the 777-8F and advancing engineering work on it, and Air Data News reports the type is not expected to enter commercial service before 2029.",
+      "UPS's order comes 16 days after FedEx's. On Dec. 1, Boeing announced that FedEx will acquire eight 777-8Fs and eight 777Fs, making it the first US-based operator to order the 777-8F. FedEx expects the 777Fs through 2029 and the 777-8Fs between 2032 and 2034 as it retires its MD-11s by 2032. Boeing said that with UPS's order, each of the world's three largest cargo carriers by cargo tonne-kilometers has ordered the 777-8F, and that it holds more than 100 firm orders for the type from more than 10 operators."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "figure": {
+          "alt": "Boeing rendering of a UPS 777-8 Freighter and a UPS 777 Freighter in flight above clouds",
+          "caption": "Boeing's rendering of the 777-8F (front) and 777F in UPS livery, released with the Dec. 17, 2026 order announcement. UPS does not yet operate either type.",
+          "source": "Boeing",
+          "sourceUrl": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters",
+          "src": "/images/news/fig/ups-orders-20-boeing-777-freighters-including-12-next-generation-777-8fs-1.jpg"
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "These aircraft add long-range capacity that keeps our service resilient, so our customers can plan for the future with confidence.",
+          "attribution": "Nando Cesarone",
+          "role": "EVP and Chief Global Operations Officer, UPS"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "UPS and FedEx 777 freighter orders, December 2026. Sources: Boeing releases Dec. 1 and Dec. 17, 2026; FedEx delivery timing from FreightWaves.",
+          "headers": ["", "UPS (Dec. 17)", "FedEx (Dec. 1)"],
+          "rows": [
+            ["777-8F firm", "12", "8"],
+            ["777-8F options", "8", "None announced"],
+            ["777F firm", "8", "8"],
+            ["777F deliveries", "Not disclosed", "Through 2029"],
+            ["777-8F deliveries", "Not disclosed", "2032 to 2034"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Boeing: UPS Orders 20 Boeing 777 and 777-8 Freighters (Dec. 17, 2026)", "url": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters" },
+      {
+        "label": "Boeing: Boeing Announces New Orders for Eight 777 and Eight 777-8 Freighters (Dec. 1, 2026)",
+        "url": "https://boeing.mediaroom.com/2026-12-01-Boeing-Announces-New-Orders-for-Eight-777-and-Eight-777-8-Freighters"
+      },
+      { "label": "SEC EDGAR: United Parcel Service filings (CIK 1090727)", "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1090727&type=8-K" },
+      { "label": "Air Data News: After FedEx, UPS orders Boeing 777X freighters (Dec. 17, 2026)", "url": "https://www.airdatanews.com/after-fed-ex-ups-orders-boeing-777-x-freighters/" },
+      { "label": "FreightWaves: FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s", "url": "https://freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing" }
+    ],
+    "imageCredit": {
+      "author": "S5A-0043",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(JPN-Chiba)_UPS_Airlines_Boeing_747-8F_N605UP_@_RJAA_2026-06-13.jpg"
     }
   }
 ]
