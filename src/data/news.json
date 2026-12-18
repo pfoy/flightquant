@@ -1,5 +1,181 @@
 [
   {
+    "slug": "faa-whistleblower-warns-congress-that-smart-ai-tool-risks-flight-safety",
+    "title": "FAA Whistleblower Warns Congress That SMART AI Tool Risks Flight Safety",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-18T21:13:24Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-whistleblower-warns-congress-that-smart-ai-tool-risks-flight-safety.jpg",
+    "imageAlt": "FAA air traffic controllers working at radar consoles inside the Washington Air Route Traffic Control Center (ARTCC)",
+    "excerpt": "A 20-year FAA air traffic management specialist filed a formal whistleblower disclosure to Congress on December 18 warning that the nationwide SMART AI routing tool is confusing controllers and conflicting with weather advisories.",
+    "keyTakeaways": [
+      "Michael Rejent, a 20-year FAA air traffic management specialist, filed a formal whistleblower disclosure to Congress on December 18 through the Government Accountability Project, CBS News reported.",
+      "The complaint alleges the FAA's nationwide rollout of SMART (Strategic Management of Airspace, Routes and Trajectories) across all 22 regional control centers in November 2026 has confused controllers and recommended routes conflicting with weather advisories.",
+      "Transportation Secretary Sean Duffy defended SMART as an advisory-only tool leaving human controllers in charge, while the FAA said it thoroughly investigates every voluntary safety report."
+    ],
+    "body": [
+      "A 20-year Federal Aviation Administration veteran formally warned Congress on December 18, 2026, that the agency's rapid nationwide deployment of a new artificial intelligence routing tool poses a safety threat to US commercial flights, according to a disclosure filed through the Government Accountability Project and reported by CBS News.",
+      "Air traffic management specialist Michael Rejent alleged that SMART (Strategic Management of Airspace, Routes and Trajectories), developed by startup Air Space Intelligence, was rolled out across all 22 FAA regional control centers in November 2026 without sufficient operational clarity. In his filing, Rejent cited controller confusion over managing route changes and pointed to a November 29 incident in which the software allegedly recommended flight paths that contradicted active weather advisories and standard communication protocols.",
+      "SMART ingests roughly 200 data feeds, including weather patterns, wind, flight schedules, airport capacity, and staffing, to forecast bottlenecks and suggest trajectory adjustments. After an earlier trial in the Washington, D.C. airspace, the system expanded nationwide in November and drew scrutiny following a separate airspace outage that prompted a Department of Homeland Security inquiry.",
+      "Transportation Secretary Sean Duffy pushed back during a holiday travel briefing, describing SMART as advisory software that offers recommendations rather than controlling aircraft directly, while emphasizing that human controllers remain in command and that the agency takes the whistleblower's report seriously. The FAA said voluntary safety reporting is vital and that all disclosures are thoroughly investigated."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Substantial and specific danger to the safety of the flying public.",
+          "attribution": "Michael Rejent",
+          "role": "FAA air traffic management specialist, Dec. 18 whistleblower disclosure via Government Accountability Project"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "FAA SMART Airspace AI System Overview",
+          "headers": ["Attribute", "Verified Detail"],
+          "rows": [
+            [
+              "System name",
+              "SMART (Strategic Management of Airspace, Routes and Trajectories)"
+            ],
+            ["Developer", "Air Space Intelligence (ASI)"],
+            ["Deployment scope", "All 22 FAA regional control centers (Nov. 2026)"],
+            ["Data inputs", "~200 feeds (weather, wind, schedules, capacity, staffing)"],
+            [
+              "DOT position",
+              "Secretary Sean Duffy calls tool advisory only; humans remain in charge"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "CBS News: FAA Whistleblower Disclosure on SMART AI System", "url": "https://www.cbsnews.com/" },
+      { "label": "Government Accountability Project: Aviation Safety Disclosures", "url": "https://whistleblower.org/" },
+      { "label": "Federal Aviation Administration (FAA) Air Traffic Modernization", "url": "https://www.faa.gov/" }
+    ],
+    "imageCredit": {
+      "author": "Work of the United States Federal Government under the terms of 17 U.S.C. § 105",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_traffic_controllers_at_the_Washington_ARTCC.jpg"
+    }
+  },
+  {
+    "slug": "shannon-gains-daily-american-a321xlr-flights-from-phl-for-2027-ryder-cup",
+    "title": "Shannon Gains Daily American A321XLR Flights From PHL for 2027 Ryder Cup",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-18T21:13:24Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/shannon-gains-daily-american-a321xlr-flights-from-phl-for-2027-ryder-cup.jpg",
+    "imageAlt": "Shannon Airport terminal building and air traffic control tower in County Clare, Ireland",
+    "excerpt": "American Airlines will operate daily Airbus A321XLR nonstop service between Philadelphia (PHL) and Shannon (SNN) from September 9 through October 6, 2027, for the centennial Ryder Cup at Adare Manor.",
+    "keyTakeaways": [
+      "American Airlines announced daily nonstop Airbus A321XLR service linking Philadelphia (PHL) and Shannon, Ireland (SNN) from September 9 through October 6, 2027, timed for the Ryder Cup at Adare Manor (September 13-19).",
+      "Flight numbers AA 1927 (PHL-SNN) and AA 2027 (SNN-PHL) commemorate the Ryder Cup's 100th year and deploy American's Flagship Suite lie-flat cabin with privacy doors.",
+      "Returning US travelers benefit from Shannon Airport's US Customs and Border Protection preclearance facility, allowing arrivals in Philadelphia as domestic passengers."
+    ],
+    "body": [
+      "American Airlines is returning to Shannon, Ireland (SNN) for a four-week transatlantic run in fall 2027, scheduling daily nonstop Airbus A321XLR flights from its Philadelphia hub (PHL) to serve travelers heading to the 2027 Ryder Cup at Adare Manor in County Limerick.",
+      "Operating as the Official Airline of Ryder Cup USA, American assigned ceremonial flight numbers honoring the tournament's centennial. Eastbound Flight AA 1927 will depart Philadelphia daily at 8:00 PM from September 9 through October 5, 2027, arriving in Shannon at 7:35 AM the next morning. Westbound Flight AA 2027 will depart Shannon at 10:45 AM from September 10 through October 6, 2027, landing in Philadelphia at 1:25 PM.",
+      "The temporary link highlights how the long-range narrowbody Airbus A321XLR lets legacy carriers profitably launch thinner, event-driven European routes without committing a widebody jet. American's A321XLR cabin features Flagship Suite lie-flat business seats with privacy doors alongside upgraded dining.",
+      "Passengers flying westbound from Shannon also clear US Customs and Border Protection before boarding through SNN's preclearance facility, speeding onward domestic connections through American's Philadelphia bank."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "American Airlines PHL-SNN Ryder Cup 2027 Schedule",
+          "headers": ["Flight", "Route", "Times (Local)", "Operating Dates"],
+          "rows": [
+            ["AA 1927", "PHL to SNN", "20:00 -> 07:35 (+1)", "Sept. 9 - Oct. 5, 2027"],
+            ["AA 2027", "SNN to PHL", "10:45 -> 13:25", "Sept. 10 - Oct. 6, 2027"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "PHL-Shannon Ryder Cup 2027 Calendar",
+          "items": [
+            { "date": "Sept. 9, 2027", "title": "Inaugural eastbound AA 1927", "detail": "Daily Airbus A321XLR service launches from Philadelphia to Shannon." },
+            { "date": "Sept. 13-19, 2027", "title": "2027 Ryder Cup at Adare Manor", "detail": "Centennial tournament in County Limerick drives peak US-Ireland traffic." },
+            { "date": "Oct. 6, 2027", "title": "Final westbound AA 2027", "detail": "Last seasonal return flight with US CBP preclearance at Shannon." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "American Airlines Newsroom: 2027 Ryder Cup Shannon Flights", "url": "https://news.aa.com/" },
+      { "label": "Shannon Airport Official Route & US Preclearance Information", "url": "https://www.shannonairport.ie/" }
+    ],
+    "imageCredit": {
+      "author": "Joseph Mischyshyn",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shannon_Airport_-_Terminal_and_control_tower_-_geograph.org.uk_-_1637715.jpg"
+    }
+  },
+  {
+    "slug": "frontier-a320neo-makes-low-pass-at-msp-after-dual-gear-computer-fault",
+    "title": "Frontier A320neo Makes Low Pass at MSP After Dual Gear Computer Fault",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-18T21:13:24Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/frontier-a320neo-makes-low-pass-at-msp-after-dual-gear-computer-fault.jpg",
+    "imageAlt": "Frontier Airlines Airbus A320neo (N354FR), sister ship of N335FR which flew a low pass over Minneapolis",
+    "excerpt": "Frontier Airlines Flight 3046 (Airbus A320neo N335FR) carrying 149 people halted its climb at 4,000 feet out of Minneapolis and flew a Runway 30L low pass for ATC visual gear verification before landing safely.",
+    "keyTakeaways": [
+      "Frontier Airlines Flight 3046 (Minneapolis-Saint Paul to Atlanta), operated by Airbus A320neo N335FR with 149 people aboard, reported a dual landing gear computer fault shortly after departing Runway 17 on December 13.",
+      "The crew leveled off near 4,000 feet, declared an emergency (squawk 7700), and flew a low pass over MSP Runway 30L so controllers could visually confirm the landing gear was down and locked.",
+      "After tower confirmation, the aircraft looped back and landed safely at Minneapolis roughly 40 minutes after takeoff with emergency crews standing by and zero injuries."
+    ],
+    "body": [
+      "A Frontier Airlines Airbus A320neo carrying 149 people executed a coordinated low pass over Minneapolis-Saint Paul International Airport (MSP) so air traffic controllers could visually inspect its landing gear following a dual gear-computer fault after departure, according to aviation incident reports from AirLive and AeroSillage.",
+      "Frontier Flight 3046, operated by registration N335FR bound for Atlanta (ATL) on December 13, 2026, departed MSP Runway 17 before pilots reported a dual failure of the landing gear computers and gear retraction trouble. The crew halted the climb near 4,000 feet, declared an emergency by squawking 7700, and requested an immediate return to Minneapolis.",
+      "Because cockpit indications left uncertainty around the gear configuration, pilots coordinated a low approach over Runway 30L. Tower controllers and ground observers visually confirmed that all landing gear assemblies appeared extended and locked, though gear doors may have remained open.",
+      "Cleared to land after the visual check, N335FR climbed away, repositioned for final approach, and touched down safely back at MSP approximately 40 minutes after liftoff with airport fire apparatus standing by and no injuries reported."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Frontier Flight 3046 (N335FR) MSP Return Summary",
+          "headers": ["Parameter", "Reported Detail"],
+          "rows": [
+            ["Flight & route", "Frontier F9 3046, MSP to ATL (Dec. 13, 2026)"],
+            ["Aircraft", "Airbus A320neo, registration N335FR"],
+            ["Occupants", "149 onboard, 0 injuries"],
+            ["Reported fault", "Dual landing gear computer failure at ~4,000 ft"],
+            ["Verification", "Low pass over Runway 30L; safe landing ~40 min post-takeoff"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Frontier Airlines Airbus A320neo (N362FR), sister ship of N335FR, showing the landing gear configuration visually inspected by MSP controllers.",
+          "caption": "Frontier Airlines Airbus A320neo (N362FR), sister ship of N335FR, showing the landing gear configuration visually inspected by MSP controllers.",
+          "source": "Acroterion; / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_Airbus_A320neo_N362FR_BWI_MD1.jpg",
+          "src": "/images/news/fig/frontier-a320neo-makes-low-pass-at-msp-after-dual-gear-computer-fault-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AirLive: Frontier Airlines Flight 3046 MSP Low Pass Report", "url": "https://airlive.net/" },
+      { "label": "Minneapolis-Saint Paul International Airport (MSP) Operations", "url": "https://www.mspairport.com/" }
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_Airbus_A320neo_N354FR_BWI_MD1.jpg"
+    }
+  },
+  {
     "slug": "american-airlines-opens-porter-award-redemptions-for-jan-1-travel",
     "title": "American Airlines Opens Porter Award Redemptions for Jan. 1 Travel",
     "category": "Passenger Rights & Loyalty",
