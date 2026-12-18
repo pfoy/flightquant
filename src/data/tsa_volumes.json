@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-13T19:57:13Z",
+  "fetchedAt": "2026-12-18T13:02:17Z",
   "source": "Transportation Security Administration (tsa.gov)",
   "sourceUrl": "https://www.tsa.gov/travel/passenger-volumes",
   "priorYearUrl": "https://www.tsa.gov/travel/passenger-volumes/2025",
   "comparison": "Prior year = same weekday 364 days earlier",
   "currentYearLabel": "2026",
   "priorYearLabel": "2025",
-  "totalDaysTracked": 344,
+  "totalDaysTracked": 350,
   "latest": {
-    "date": "12/10/2026",
-    "passengers": 2482798,
-    "priorYear": 2584914,
-    "priorYearDate": "12/11/2025",
-    "yoyPct": -3.95
+    "date": "12/16/2026",
+    "passengers": 2200528,
+    "priorYear": 2271960,
+    "priorYearDate": "12/17/2025",
+    "yoyPct": -3.14
   },
-  "avg7Day": 2198847,
-  "avg7DayPriorYear": 2319407,
-  "avg7DayYoyPct": -5.2,
-  "ytdTotal": 845576180,
-  "ytdPriorYear": 852923240,
-  "ytdYoyPct": -0.86,
+  "avg7Day": 2250623,
+  "avg7DayPriorYear": 2400502,
+  "avg7DayYoyPct": -6.24,
+  "ytdTotal": 858847746,
+  "ytdPriorYear": 867141839,
+  "ytdYoyPct": -0.96,
   "ytdPeak": {
     "date": "11/29/2026",
     "passengers": 3043874,
@@ -28,6 +28,48 @@
     "yoyPct": -2.89
   },
   "recentDays": [
+    {
+      "date": "12/16/2026",
+      "passengers": 2200528,
+      "priorYear": 2271960,
+      "priorYearDate": "12/17/2025",
+      "yoyPct": -3.14
+    },
+    {
+      "date": "12/15/2026",
+      "passengers": 2019973,
+      "priorYear": 2047653,
+      "priorYearDate": "12/16/2025",
+      "yoyPct": -1.35
+    },
+    {
+      "date": "12/14/2026",
+      "passengers": 2280950,
+      "priorYear": 2503757,
+      "priorYearDate": "12/15/2025",
+      "yoyPct": -8.9
+    },
+    {
+      "date": "12/13/2026",
+      "passengers": 2258258,
+      "priorYear": 2586427,
+      "priorYearDate": "12/14/2025",
+      "yoyPct": -12.69
+    },
+    {
+      "date": "12/12/2026",
+      "passengers": 2043097,
+      "priorYear": 2157148,
+      "priorYearDate": "12/13/2025",
+      "yoyPct": -5.29
+    },
+    {
+      "date": "12/11/2026",
+      "passengers": 2468760,
+      "priorYear": 2651654,
+      "priorYearDate": "12/12/2025",
+      "yoyPct": -6.9
+    },
     {
       "date": "12/10/2026",
       "passengers": 2482798,
@@ -132,48 +174,6 @@
       "priorYear": 1559165,
       "priorYearDate": "11/27/2025",
       "yoyPct": -10.57
-    },
-    {
-      "date": "11/25/2026",
-      "passengers": 2818714,
-      "priorYear": 2753036,
-      "priorYearDate": "11/26/2025",
-      "yoyPct": 2.39
-    },
-    {
-      "date": "11/24/2026",
-      "passengers": 2727681,
-      "priorYear": 2675261,
-      "priorYearDate": "11/25/2025",
-      "yoyPct": 1.96
-    },
-    {
-      "date": "11/23/2026",
-      "passengers": 2563673,
-      "priorYear": 2563877,
-      "priorYearDate": "11/24/2025",
-      "yoyPct": -0.01
-    },
-    {
-      "date": "11/22/2026",
-      "passengers": 2631412,
-      "priorYear": 2617142,
-      "priorYearDate": "11/23/2025",
-      "yoyPct": 0.55
-    },
-    {
-      "date": "11/21/2026",
-      "passengers": 2516596,
-      "priorYear": 2482593,
-      "priorYearDate": "11/22/2025",
-      "yoyPct": 1.37
-    },
-    {
-      "date": "11/20/2026",
-      "passengers": 2778663,
-      "priorYear": 2792495,
-      "priorYearDate": "11/21/2025",
-      "yoyPct": -0.5
     }
   ]
 }

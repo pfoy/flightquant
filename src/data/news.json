@@ -1,5 +1,187 @@
 [
   {
+    "slug": "jetblue-runs-154-daily-flights-from-fort-lauderdale-in-record-push",
+    "title": "JetBlue Runs 154 Daily Flights From Fort Lauderdale in Record Push",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-18T13:03:46Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/jetblue-runs-154-daily-flights-from-fort-lauderdale-in-record-push.jpg",
+    "imageAlt": "JetBlue Airbus A321-231 (N965JT) operating Fort Lauderdale service",
+    "excerpt": "JetBlue averages 154 daily Fort Lauderdale departures from December 17 through January 4, lifting outbound seats 40% year-over-year and doubling daily Mint flights to 17.",
+    "keyTakeaways": [
+      "JetBlue is averaging 154 daily departures at Fort Lauderdale-Hollywood International Airport (FLL) from December 17 through January 4, up 37.5% from 112 daily flights a year earlier (FlightQuant calculation).",
+      "Peak holiday volume reaches up to 158 departures on Monday, December 21, supplying nearly 25,000 outbound seats per day (+40% year-over-year).",
+      "JetBlue serves 61 nonstop destinations from FLL this winter, including 17 routes added or resumed since December 2025, alongside 17 daily Mint flights and its BlueFirst domestic first-class rollout."
+    ],
+    "body": [
+      "JetBlue Airways has launched its largest-ever holiday schedule at Fort Lauderdale-Hollywood International Airport (FLL), averaging 154 scheduled daily departures between December 17 and January 4 as the carrier expands its South Florida focus city.",
+      "The winter schedule represents a 37.5% increase in daily flights over the 112 daily departures JetBlue operated at FLL during the same holiday period a year earlier (FlightQuant calculation). Daily outbound seat capacity is up 40% year-over-year to nearly 25,000 seats, with peak holiday operations hitting up to 158 departures on Monday, December 21.",
+      "JetBlue surpassed 150 daily FLL departures on November 20 and now flies nonstop to 61 destinations from the airport, including 17 routes added or resumed since December 2025. Domestic additions span Baltimore, Charlotte, Chicago, Cleveland, Columbus, Dallas/Fort Worth, Detroit, Houston, Indianapolis, Jacksonville, Nashville, Orlando, San Diego, and Syracuse, paired with international links to Ponce, Puerto Rico, and Barranquilla and Cali, Colombia.",
+      "The carrier is also tilting its Fort Lauderdale mix sharply toward higher-yielding cabins. JetBlue doubled its FLL premium seat capacity year-over-year, averaging 17 daily lie-flat Mint departures, including new daily nonstop Mint service to San Diego, while rolling out its BlueFirst domestic first-class cabin. Expanded bank timing creates 441 unique one-stop connecting itineraries through FLL, nearly 300 more connection options than last winter.",
+      "Building scale and premium yield in South Florida is central to JetBlue's turnaround after audited SEC Form 10-K filings showed a -$0.60 billion net loss on $9.06 billion in FY2025 revenue (-6.6% net margin)."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "JetBlue Fort Lauderdale (FLL) Holiday Daily Departures",
+          "categories": ["Dec 2025 Avg", "Dec 2026 Avg", "Dec 21 Peak"],
+          "series": [
+            {
+              "name": "Daily Departures",
+              "data": [112, 154, 158]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: JetBlue holiday schedule release (Dec 17 to Jan 4 window)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "JetBlue Fort Lauderdale (FLL) Winter Holiday Scale",
+          "headers": ["Metric", "Holiday 2025", "Holiday 2026", "Change"],
+          "rows": [
+            ["Avg daily departures", "112", "154", "+37.5%"],
+            ["Peak-day departures", "n/a", "158 (Dec 21)", "Record"],
+            ["Outbound seats / day", "~17,850", "~25,000", "+40% YoY"],
+            ["Nonstop destinations", "44", "61", "+17 routes"],
+            ["Daily Mint departures", "~8-9", "17", "2x YoY"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "JetBlue Airbus A321-200 (N954JB), part of the carrier's Mint-equipped narrowbody fleet supporting 17 daily Mint flights from Fort Lauderdale.",
+          "caption": "JetBlue Airbus A321-200 (N954JB), part of the carrier's Mint-equipped narrowbody fleet supporting 17 daily Mint flights from Fort Lauderdale.",
+          "source": "Tim / Wikimedia Commons, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_A321-200_(N954JB)_at_Boston.jpg",
+          "src": "/images/news/fig/jetblue-runs-154-daily-flights-from-fort-lauderdale-in-record-push-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "JetBlue Airways Newsroom: Fort Lauderdale Holiday Expansion", "url": "https://news.jetblue.com/" },
+      { "label": "SEC EDGAR Form 10-K Filings: JetBlue Airways (CIK 0001158463)", "url": "https://www.sec.gov/edgar/browse/?CIK=0001158463" }
+    ],
+    "imageCredit": {
+      "author": "Unknown",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Commercial_flight_B6201_JFK_to_FLL_airplane_N965JT_Airbus_A321-231.jpg"
+    }
+  },
+  {
+    "slug": "european-airports-warn-of-3-hour-schengen-border-queues-before-dec-21",
+    "title": "European Airports Warn of 3-Hour Schengen Border Queues Before Dec 21",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-18T13:03:46Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/european-airports-warn-of-3-hour-schengen-border-queues-before-dec-21.jpg",
+    "imageAlt": "International air passengers waiting in passport control queues inside a modern European airport border hall",
+    "excerpt": "ACI EUROPE, IATA, A4E, and ERAA warn that Schengen Entry/Exit System glitches and staffing gaps are stretching passport waits past three hours ahead of nearly 25,000 daily holiday flights.",
+    "keyTakeaways": [
+      "ACI EUROPE, IATA, Airlines for Europe (A4E), and ERAA issued a joint warning that Schengen Entry/Exit System (EES) bottlenecks are pushing routine passport waits to 60 to 90 minutes and peak waits past three hours.",
+      "European airspace is projected to average nearly 25,000 daily flights (+3.5% year-over-year) during the December 21 to January 10 holiday surge.",
+      "The coalition urged the European Commission to stabilize EES IT systems, boost border staffing, and grant permanent authority to suspend biometric checks during severe terminal congestion."
+    ],
+    "body": [
+      "Four major European aviation associations issued a joint warning ahead of the peak Christmas travel surge, cautioning that technical failures and staffing shortfalls in the Schengen Entry/Exit System (EES) are already pushing airport passport queues past three hours.",
+      "ACI EUROPE, the International Air Transport Association (IATA), Airlines for Europe (A4E), and the European Regions Airline Association (ERAA) said routine border control waits for non-EU passengers have reached 60 to 90 minutes even before winter peak volumes arrive. Between December 21 and January 10, European airspace is projected to handle nearly 25,000 daily flights, a 3.5% increase over last year.",
+      "First-time non-EU travelers, including US and UK citizens entering the Schengen Zone, face the longest bottlenecks while completing mandatory biometric fingerprinting and facial scans at airport border kiosks. Aviation groups warned that persistent EES software glitches and understaffed passport booths are causing missed onward connections across major European hubs.",
+      "Citing World Travel & Tourism Council (WTTC) estimates circulated through the European Tourism Manifesto, the coalition warned that sustained border friction could put up to 41 million international visitor arrivals at risk. The groups pressed the European Commission and member states to stabilize EES IT infrastructure, accelerate pre-registration apps such as Travel to Europe, expand border police staffing, and grant permanent operational flexibility to temporarily suspend biometric processing when queues back up.",
+      "US travelers connecting through Schengen hubs between December 21 and January 10 should build at least three hours of buffer time on international-to-Schengen transfers and check EU261 rebooking rights if missed connections occur on a single ticket."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Schengen EES Holiday Bottleneck Timeline",
+          "items": [
+            { "date": "Now", "title": "60-90 min routine queues", "detail": "Peak airport border waits already exceeding 3 hours for first-time non-EU biometric registration." },
+            { "date": "Dec 21", "title": "Holiday peak window opens", "detail": "European airspace ramps to nearly 25,000 daily flights (+3.5% YoY)." },
+            { "date": "Jan 10", "title": "Peak holiday window closes", "detail": "Three-week surge tests EES kiosk stability and border police staffing across Schengen hubs." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Schengen EES Holiday Travel Risk Indicators",
+          "headers": ["Indicator", "Reported Level", "Source"],
+          "rows": [
+            ["Routine EES passport wait", "60 to 90 min", "ACI EUROPE / IATA"],
+            ["Peak hub wait time", "Over 3 hours", "ACI EUROPE / IATA"],
+            ["Daily flights (Dec 21-Jan 10)", "~25,000 (+3.5% YoY)", "ACI EUROPE / A4E"],
+            ["International arrivals at risk", "Up to 41 million", "WTTC / Tourism Manifesto"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "ACI EUROPE Press Releases: Joint Industry EES Warning", "url": "https://www.aci-europe.org/media-room.html" },
+      { "label": "European Union Entry/Exit System (EES) Official Portal", "url": "https://travel-europe.europa.eu/ees_en" }
+    ],
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+  },
+  {
+    "slug": "boeings-two-air-force-one-jets-slip-to-mid-2028-as-costs-pass-5b",
+    "title": "Boeing's Two Air Force One Jets Slip to Mid-2028 as Costs Pass $5B",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-18T13:03:46Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/boeings-two-air-force-one-jets-slip-to-mid-2028-as-costs-pass-5b.jpg",
+    "imageAlt": "US Air Force Boeing VC-25A Air Force One aircraft in flight, predecessor to the delayed VC-25B 747-8 fleet",
+    "excerpt": "Wiring redesigns, supplier bankruptcies, and structural stringer rework have pushed Boeing's first VC-25B Air Force One handover from late 2024 to mid-2028, with total program costs topping $5 billion.",
+    "keyTakeaways": [
+      "Boeing and the US Air Force now target mid-2028 for delivery of the first VC-25B Air Force One jet and mid-2029 for the second, nearly four years behind the original late-2024 schedule.",
+      "Total program expenses have climbed past $5 billion against Boeing's original $3.9 billion fixed-price contract, driving multi-billion-dollar charges on the company's defense ledger.",
+      "GAO and Pentagon reviews cite miles of EMP-hardened wire-bundle fabrication, sub-tier supplier bankruptcies, security-clearance workforce shortages, and structural stringer cracks on the stored 747-8 airframes."
+    ],
+    "body": [
+      "Boeing's program to deliver two next-generation VC-25B Air Force One jets has slipped to mid-2028 for the first aircraft and mid-2029 for the second, pushing the presidential fleet replacement nearly four years behind its original late-2024 target.",
+      "Built on two previously stored Boeing 747-8 airframes, the conversion has grown into one of Boeing's costliest fixed-price defense contracts. Total expenses have surpassed $5 billion against the original $3.9 billion fixed-price baseline, forcing Boeing to absorb billions of dollars in charges while the US Air Force arranges interim bridge lift, including a modified Boeing 747-8 BBJ and second-hand 747-8 aircraft for training and spare parts.",
+      "Government Accountability Office (GAO) and Pentagon schedule assessments point to four compounding bottlenecks: redesigning and fabricating miles of shielded wire bundles hardened against electromagnetic pulses, bankruptcies among specialized sub-tier suppliers requiring vendor requalification, security-clearance bottlenecks for specialized mechanics, and structural stringer cracks discovered on the pre-built 747-8 fuselages.",
+      "Each issue requires sequential inspection and rework before final interior outfitting and flight-test certification can wrap up in San Antonio. The VC-25B delays arrive alongside Boeing's broader commercial certification workload on the 737 MAX 7, 737 MAX 10, and 777X as the planemaker works to stabilize both its commercial and defense delivery schedules heading into 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Boeing VC-25B Air Force One Schedule and Cost Shift",
+          "headers": ["Program Metric", "Original Plan", "Current Target"],
+          "rows": [
+            ["First VC-25B delivery", "Late 2024", "Mid-2028"],
+            ["Second VC-25B delivery", "2025", "Mid-2029"],
+            ["Contract / total cost", "$3.9B fixed-price", "Over $5B"],
+            ["Interim Air Force bridge", "None", "Modified 747-8 BBJ"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "VC-25B Delivery Milestones",
+          "items": [
+            { "date": "Late 2024", "title": "Original baseline delivery", "detail": "Missed following supplier insolvencies, clearance shortages, and EMP wiring redesigns." },
+            { "date": "Mid-2028", "title": "First VC-25B target handover", "detail": "Aligned US Air Force and Boeing target after structural stringer rework and flight test." },
+            { "date": "Mid-2029", "title": "Second VC-25B target handover", "detail": "Completes two-aircraft presidential replacement fleet." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "US Government Accountability Office (GAO): Weapon Systems Annual Assessment", "url": "https://www.gao.gov/" },
+      { "label": "Boeing Commercial & Defense Programs", "url": "https://www.boeing.com/" }
+    ],
+    "imageCredit": { "author": "U.S. Air Force File Photo.", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Force_One_over_Mt._Rushmore.jpg" }
+  },
+  {
     "slug": "delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop",
     "title": "Delta Returns to Singapore With Daily 8,000-Mile SEA-SIN A350 Nonstop",
     "category": "Airlines & Routes",
