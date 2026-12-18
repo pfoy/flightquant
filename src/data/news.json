@@ -1,5 +1,193 @@
 [
   {
+    "slug": "carnival-posts-record-27-7b-revenue-and-lifts-dividend-33-for-2027",
+    "title": "Carnival Posts Record $27.7B Revenue and Lifts Dividend 33% for 2027",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-18T15:13:26Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/carnival-posts-record-27-7b-revenue-and-lifts-dividend-33-for-2027.jpg",
+    "imageAlt": "Carnival Celebration cruise ship departing PortMiami",
+    "excerpt": "Carnival Corporation posted record $27.7 billion FY2026 revenue and $3.1 billion adjusted net income on December 18, cut debt by $3.6 billion, and raised its quarterly dividend to $0.20 per share.",
+    "keyTakeaways": [
+      "Carnival Corporation reported record full-year 2026 revenue of $27.7 billion (up from $26.6 billion in FY2025) and record adjusted net income of $3.1 billion ($3.0 billion GAAP).",
+      "Fourth-quarter revenue rose to $6.46 billion with adjusted EPS of $0.24, beating Carnival's September guidance by 20% as constant-currency net yields climbed 2.4% for a 14th consecutive record quarter.",
+      "Management cut total debt by $3.6 billion to $23 billion (3.1x net debt to adjusted EBITDA), raised the quarterly dividend 33% from $0.15 to $0.20 starting Q1 2027, and guided FY2027 adjusted EPS to roughly $2.50."
+    ],
+    "body": [
+      "Carnival Corporation closed fiscal 2026 with record revenue and profits on December 18, reporting $27.7 billion in full-year revenue and an all-time high $3.1 billion in adjusted net income as cruise pricing power held firm into the winter holiday peak.",
+      "Fourth-quarter revenue reached $6.46 billion, up from $6.33 billion in Q4 2025, while adjusted net income totaled $320 million, or $0.24 per diluted share, beating Carnival's own September guidance by 20% on close-in demand and cost discipline. GAAP fourth-quarter net income came in at $257 million ($0.19 per share), down from $422 million ($0.31 per share) a year earlier largely because of higher fuel expenses. Constant-currency net yields rose 2.4% year-over-year, marking Carnival's 14th consecutive quarter of record yields.",
+      "Strong cash generation accelerated balance-sheet repair. Carnival reduced total debt by $3.6 billion during fiscal 2026 down to $23 billion, lowering its net debt-to-adjusted EBITDA ratio to 3.1x, while returning $2.2 billion to shareholders. Backed by that cushion, the board raised the quarterly dividend 33% from $0.15 to $0.20 per share starting in the first quarter of 2027.",
+      "Looking ahead, Carnival guided Q1 2027 adjusted EPS to approximately $0.07 and full-year 2027 adjusted EPS to about $2.50, implying roughly $3.37 billion in adjusted net income and $7.43 billion in adjusted EBITDA. Management expects constant-currency net yields to rise 2.8% in 2027 (3.2% excluding a loyalty-program accounting impact) against 1.8% unit-cost growth excluding fuel, with nearly two-thirds of 2027 capacity already booked at historically high prices."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Carnival Corporation Net Income Trajectory ($B)",
+          "categories": ["FY2025 GAAP", "FY2026 Adj.", "FY2027E Guide"],
+          "series": [
+            {
+              "name": "Net Income ($B)",
+              "data": [2.76, 3.1, 3.37]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Source: Carnival Corporation FY2025 SEC 10-K ($2.76B GAAP) and Dec. 18, 2026 Q4/FY2026 earnings release ($3.10B FY2026 adjusted; ~$3.37B FY2027 guidance)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Carnival Corporation (CCL) Q4 2026 Results and FY2027 Guidance",
+          "headers": ["Metric", "Q4 2026", "FY 2026", "FY 2027 Guide"],
+          "rows": [
+            ["Revenue", "$6.46B", "$27.7B", "2/3 booked"],
+            ["Adjusted net income", "$320M", "$3.10B", "~$3.37B"],
+            ["Adjusted EPS", "$0.24", "Record", "~$2.50"],
+            ["Net yield growth (cc)", "+2.4%", "Record", "+2.8%"],
+            ["Quarterly dividend", "$0.15", "$0.15", "$0.20 (+33%)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Carnival Corporation Q4 and Full-Year 2026 Earnings Release (PR Newswire)", "url": "https://www.carnivalcorp.com/" },
+      { "label": "SEC EDGAR Form 10-K Filings: Carnival Corporation (CIK 0000815097)", "url": "https://www.sec.gov/edgar/browse/?CIK=0000815097" }
+    ],
+    "imageCredit": {
+      "author": "Jack Adamenko",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnival_Celebration_(ship,_2022)_Departs_Miami_(February_2026).jpg"
+    }
+  },
+  {
+    "slug": "tsa-screens-2-58-million-holiday-flyers-on-dec-17-trailing-2025-2-1",
+    "title": "TSA Screens 2.58 Million Holiday Flyers on Dec 17, Trailing 2025 2.1%",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-18T15:13:26Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-2-58-million-holiday-flyers-on-dec-17-trailing-2025-2-1.jpg",
+    "imageAlt": "Passenger terminal corridor at Los Angeles International Airport (LAX), which projects over 4.1 million winter holiday travelers",
+    "excerpt": "Official TSA checkpoint logs show 2,580,921 passengers screened on Thursday, December 17, up 17.3% from Wednesday yet 2.13% below the same weekday in 2025 as Friday delays hit ASE, MDW, and DCA.",
+    "keyTakeaways": [
+      "TSA screened 2,580,921 passengers across US checkpoints on Thursday, December 17, jumping 17.3% over Wednesday's 2,200,528 (FlightQuant calculation) as Christmas travel ramped up.",
+      "Thursday's tally remained 2.13% below the comparable Thursday a year earlier (2,637,016 on December 18, 2025), while the 7-day rolling average (2,264,641) trailed 2025 (2,407,945) by 5.95%.",
+      "Los Angeles International (LAX) projects over 4.1 million flyers from December 17 to January 3 (+6% YoY), while live FAA NAS telemetry at 15:11 UTC on December 18 flags volume delays at Aspen (ASE), Chicago Midway (MDW), and Reagan National (DCA)."
+    ],
+    "body": [
+      "US airport security checkpoints hit their first major Christmas-week surge on Thursday, December 17, 2026, with the Transportation Security Administration screening 2,580,921 travelers nationwide. That daily total jumped 17.3% from Wednesday's 2,200,528 screened flyers (FlightQuant calculation), marking the busiest day at US checkpoints since the Thanksgiving return wave.",
+      "Even with the steep pre-holiday ramp, nationwide checkpoint demand continues to pace slightly below last December's benchmark. Thursday's volume came in 2.13% under the 2,637,016 flyers screened on the comparable weekday a year earlier (December 18, 2025). Across the past seven days (December 11 through December 17), TSA's rolling daily average stood at 2,264,641 passengers, down 5.95% from 2,407,945 over the same seven-weekday stretch in 2025 (FlightQuant calculation).",
+      "Major gateway airports are still preparing for localized peak crushes. Los Angeles International Airport (LAX) projected more than 4.1 million passengers between December 17 and January 3, an increase of nearly 6% year-over-year, while American Airlines scheduled nearly 6,850 flights for Friday, December 18 alone.",
+      "Live FAA National Airspace System telemetry at 15:11 UTC on Friday, December 18 shows three active volume-driven delay programs already building across US hubs: a Ground Delay Program at Aspen-Pitkin County (ASE) averaging 1 hour 27 minutes (max 3 hours 5 minutes), increasing 31 to 45 minute arrival delays into Chicago Midway (MDW) due to compacted demand, and increasing 16 to 30 minute departure delays at Washington Reagan National (DCA)."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "TSA Daily Checkpoint Volume: Dec 11-17, 2026 vs. Prior Year (Millions)",
+          "categories": ["Dec 11", "Dec 12", "Dec 13", "Dec 14", "Dec 15", "Dec 16", "Dec 17"],
+          "series": [
+            {
+              "name": "2026 (M)",
+              "data": [2.47, 2.04, 2.26, 2.28, 2.02, 2.2, 2.58]
+            },
+            {
+              "name": "2025 Same Weekday (M)",
+              "data": [2.65, 2.16, 2.59, 2.5, 2.05, 2.27, 2.64]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA daily checkpoint passenger volumes via FlightQuant tsa_volumes.json (2025 aligned to same weekday 364 days earlier)."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Active FAA NAS Delay Programs (Dec 18, 2026 at 15:11 UTC)",
+          "headers": ["Airport", "Program", "Reason", "Delay Range"],
+          "rows": [
+            ["ASE", "Ground Delay", "Airport volume", "Avg 1h 27m / Max 3h 5m"],
+            ["MDW", "Arrival Delay", "Compacted demand", "31-45 min (increasing)"],
+            ["DCA", "Departure Delay", "Volume", "16-30 min (increasing)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "Los Angeles World Airports (LAX) Holiday Travel Forecast", "url": "https://www.flylax.com/" }
+    ],
+    "imageCredit": {
+      "author": "Benoît Prieur",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminal_corridor_at_Los_Angeles_International_Airport_(July_2022).jpg"
+    }
+  },
+  {
+    "slug": "heathrow-inspects-runway-after-jetblue-flight-b67-squawks-7700-from-jfk",
+    "title": "Heathrow Inspects Runway After JetBlue Flight B67 Squawks 7700 From JFK",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-18T15:13:26Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/heathrow-inspects-runway-after-jetblue-flight-b67-squawks-7700-from-jfk.jpg",
+    "imageAlt": "Runway 09R at London Heathrow Airport (LHR)",
+    "excerpt": "JetBlue Flight B67 from New York JFK declared an emergency squawk 7700 on approach to London Heathrow on December 18 before landing safely ahead of 9:00 AM GMT.",
+    "keyTakeaways": [
+      "JetBlue Flight B67, operated by an Airbus A321LR/neo from New York JFK to London Heathrow (LHR), transmitted emergency transponder code 7700 while descending into UK airspace on December 18, 2026.",
+      "The aircraft landed safely at London Heathrow shortly before 9:00 AM local time (GMT) with no reported injuries.",
+      "Airport operations conducted a brief precautionary runway inspection following touchdown before resuming normal arrival flow during the busy pre-Christmas morning bank."
+    ],
+    "body": [
+      "JetBlue Flight B67 from New York JFK to London Heathrow (LHR) declared an in-flight emergency on Friday morning, December 18, 2026, transmitting squawk code 7700 as the Airbus A321LR entered UK airspace on final approach, according to UK aviation tracking reports including AirLive and the Daily Mirror.",
+      "Air traffic controllers granted the transatlantic narrowbody priority routing into London Heathrow, where the aircraft touched down safely shortly before 9:00 AM local time (GMT). Heathrow operations carried out a brief standard precautionary inspection of the arrival runway before clearing subsequent inbound traffic.",
+      "Squawk 7700 alerts controllers to a general emergency requiring immediate priority handling, which can cover technical, hydraulic, medical, or fuel-related advisories. Neither JetBlue nor Heathrow immediately published a formal technical cause for the alert, and FlightQuant will update this report if the airline or UK aviation authorities release an official statement.",
+      "Transatlantic narrowbody operations into Heathrow run on tight slot and runway-capacity margins during the December 18 holiday peak, meaning even brief precautionary runway inspections can ripple across early-morning North American arrival banks."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JetBlue Flight B67 (JFK-LHR) Emergency Approach Summary",
+          "headers": ["Detail", "Reported Information"],
+          "rows": [
+            ["Flight & Route", "JetBlue B67, New York JFK to London Heathrow (LHR)"],
+            ["Aircraft Type", "Airbus A321LR / A321neo"],
+            ["Transponder Alert", "Squawk 7700 on UK airspace approach"],
+            ["Outcome", "Safe landing before 09:00 GMT, Dec 18; brief runway check"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "JetBlue Airbus A321neo (N2038J) taxiing at New York JFK, the same narrowbody family that operates JetBlue's JFK-London Heathrow flights.",
+          "caption": "JetBlue Airbus A321neo (N2038J) taxiing at New York JFK, the same narrowbody family that operates JetBlue's JFK-London Heathrow flights.",
+          "source": "Adam Moreira (AEMoreira042281) / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321neo_N2038J_taxiing_at_JFK_Airport.jpg",
+          "src": "/images/news/fig/heathrow-inspects-runway-after-jetblue-flight-b67-squawks-7700-from-jfk-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AirLive: JetBlue B67 Squawk 7700 Approach Report", "url": "https://airlive.net/" },
+      { "label": "London Heathrow Airport Live Operations", "url": "https://www.heathrow.com/" }
+    ],
+    "imageCredit": {
+      "author": "M J Richardson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runway_09R_at_Heathrow_-_geograph.org.uk_-_3013299.jpg"
+    }
+  },
+  {
     "slug": "jetblue-runs-154-daily-flights-from-fort-lauderdale-in-record-push",
     "title": "JetBlue Runs 154 Daily Flights From Fort Lauderdale in Record Push",
     "category": "Airlines & Routes",

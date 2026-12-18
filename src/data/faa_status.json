@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-18T13:02:16Z",
-  "faaUpdateTime": "Fri Dec 18 13:01:51 2026 GMT",
-  "observedAt": "2026-12-18T13:01:51Z",
+  "fetchedAt": "2026-12-18T15:12:05Z",
+  "faaUpdateTime": "Fri Dec 18 15:11:16 2026 GMT",
+  "observedAt": "2026-12-18T15:11:16Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,19 +21,37 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 0,
+  "activeCount": 8,
+  "delayProgramCount": 3,
   "closureCount": 0,
-  "restrictionCount": 6,
+  "restrictionCount": 5,
   "events": [
     {
-      "airport": "SNA",
-      "type": "Airport Closure",
-      "reason": "!SNA 12/044 SNA AD AP CLSD DLY 0730-1415 2612160730-2612181415",
-      "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 18 at 14:15 UTC.",
-      "trend": "Closed",
-      "kind": "scheduled"
+      "airport": "ASE",
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 1 hour and 27 minutes",
+      "maxDelay": "Max 3 hours and 5 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "DCA",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "MDW",
+      "type": "Arrival Delay",
+      "reason": "C90 / VOL:Compacted Demand",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
     },
     {
       "airport": "LAX",
