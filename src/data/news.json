@@ -1,5 +1,195 @@
 [
   {
+    "slug": "american-airlines-opens-porter-award-redemptions-for-jan-1-travel",
+    "title": "American Airlines Opens Porter Award Redemptions for Jan. 1 Travel",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-18T18:16:34Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/american-airlines-opens-porter-award-redemptions-for-jan-1-travel.jpg",
+    "imageAlt": "Porter Airlines Embraer E195-E2 (C-GKQO) taxiing at Boston Logan International Airport",
+    "excerpt": "AAdvantage members can now book PorterClassic and PorterReserve awards on Porter Airlines through AA.com for flights starting January 1, 2027, with dynamic pricing and free pre-departure cancellations.",
+    "keyTakeaways": [
+      "American Airlines opened AAdvantage mileage redemptions on Canadian partner Porter Airlines on December 17, 2026, covering transborder and Canadian flights starting January 1, 2027.",
+      "Pure Porter itineraries allow redemptions in both economy (PorterClassic) and premium economy (PorterReserve) directly on AA.com and the American app, while mixed American-Porter or Alaska-Porter awards are restricted to coach.",
+      "Dynamic partner award pricing can occasionally price PorterReserve lower than coach on select routes, while changes require canceling for a free mile redeposit and rebooking."
+    ],
+    "body": [
+      "American Airlines expanded its Canadian transborder partnership with Porter Airlines on December 17, 2026, opening AAdvantage mileage redemptions for travel beginning January 1, 2027, according to booking terms live on AA.com and reporting by View from the Wing.",
+      "AAdvantage members can search and ticket Porter awards directly through AA.com and the American Airlines mobile app without calling reservations. On itineraries operated solely by Porter Airlines, travelers can redeem miles for both standard economy (PorterClassic) and Porter's extra-legroom premium economy cabin (PorterReserve), which includes priority boarding, two checked bags, and upgraded dining.",
+      "Mixed-carrier award tickets carry stricter cabin rules. Itineraries combining Porter Airlines flights with American Airlines or Alaska Airlines segments on a single award reservation are restricted to economy class.",
+      "Award pricing is dynamic rather than tied to a fixed partner award chart, which has produced early pricing quirks in which PorterReserve premium economy occasionally prices below PorterClassic coach on certain transborder routes. Standard government taxes and fees apply, starting at $5.60 for US-originating departures. Partner award reservations cannot be modified directly; travelers needing schedule changes must cancel the ticket prior to departure (with miles refunded free of charge within one year of ticketing) and book a new itinerary."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "AAdvantage Porter Airlines Award Redemption Rules",
+          "headers": ["Feature", "Porter-Only Award", "Mixed AA / AS + Porter"],
+          "rows": [
+            ["Travel start date", "Jan. 1, 2027", "Jan. 1, 2027"],
+            ["Eligible cabins", "PorterClassic & PorterReserve", "Economy only"],
+            ["Booking channel", "AA.com & AA mobile app", "AA.com & AA mobile app"],
+            ["Pricing model", "Dynamic (variable)", "Dynamic (variable)"],
+            ["Changes / cancels", "Cancel & rebook (free redeposit)", "Cancel & rebook (free redeposit)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "American-Porter Redemption Rollout",
+          "items": [
+            { "date": "Dec. 17, 2026", "title": "AAdvantage bookings open", "detail": "Porter award inventory goes live on AA.com and the American Airlines mobile app." },
+            { "date": "Jan. 1, 2027", "title": "First eligible travel date", "detail": "Redemptions begin for PorterClassic and PorterReserve transborder and domestic Canadian flights." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "American Airlines AAdvantage Partner Airlines", "url": "https://www.aa.com/i18n/aadvantage-program/miles/partners/partner-airlines.jsp" },
+      { "label": "View from the Wing: American Airlines Opens Porter Award Redemptions", "url": "https://viewfromthewing.com/" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Porter_Airlines_Embraer_195_E2_C-GKQO_taxiing_at_Boston_July_2026.jpg"
+    }
+  },
+  {
+    "slug": "us-agency-air-ticket-sales-jump-20-to-8-5b-in-november-at-687-avg",
+    "title": "US Agency Air Ticket Sales Jump 20% to $8.5B in November at $687 Avg",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-18T18:16:34Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/us-agency-air-ticket-sales-jump-20-to-8-5b-in-november-at-687-avg.jpg",
+    "imageAlt": "Aerial view of Hartsfield-Jackson Atlanta International Airport Concourse A with commercial jets at gates",
+    "excerpt": "Airlines Reporting Corporation data shows US travel agency air ticket sales reached $8.5 billion in November 2026, up 20% year-over-year, as passenger trips climbed 5% to 21 million and average fares hit $687.",
+    "keyTakeaways": [
+      "US-based travel agency air ticket sales settled by the Airlines Reporting Corporation (ARC) totaled $8.5 billion in November 2026, a 20% increase from November 2025.",
+      "Total agency-settled passenger trips rose 5% year-over-year to 21 million, led by an 8% jump in US domestic trips.",
+      "The overall average US agency ticket price reached $687 in November, underscoring resilient holiday and corporate fare pricing despite slightly softer December TSA checkpoint comparisons."
+    ],
+    "body": [
+      "US travel agency air ticket sales climbed 20% year-over-year to $8.5 billion in November 2026, according to monthly settlement data released by the Airlines Reporting Corporation (ARC).",
+      "The sharp revenue gain outpaced volume growth as higher ticket prices lifted airline yields heading into the winter holiday period. Total passenger trips settled through US-based travel agencies increased 5% from November 2025 to 21 million trips, anchored by an 8% year-over-year rise in US domestic travel. The overall average ticket price settled through ARC reached $687.",
+      "Because ARC processes tickets sold by corporate travel management companies and retail agencies, the 20% dollar surge points to firmer late-year corporate and premium leisure fare capture even as raw TSA airport checkpoint counts in mid-December have trailed 2025 by 2% to 6%.",
+      "Stronger ticket-price realization helps offset elevated cockpit labor costs and winter weather disruptions for network carriers including Delta Air Lines ($63.36 billion FY2025 SEC 10-K revenue), United Airlines ($59.07 billion), and American Airlines ($54.63 billion) as they close out the fourth quarter."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "ARC November 2026 US Travel Agency Air Travel Growth (YoY %)",
+          "categories": ["Total Ticket Sales ($8.5B)", "US Domestic Trips", "Total Trips (21M)"],
+          "series": [
+            {
+              "name": "YoY Change (%)",
+              "data": [20, 8, 5]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Source: Airlines Reporting Corporation (ARC) November 2026 monthly US travel agency settlement release."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "ARC November 2026 US Air Ticket Settlement Snapshot",
+          "headers": ["Metric", "November 2026", "YoY Change"],
+          "rows": [
+            ["Total ticket sales", "$8.5 billion", "+20%"],
+            ["Total passenger trips", "21 million", "+5%"],
+            ["US domestic trips", "Led growth", "+8%"],
+            ["Average ticket price", "$687", "Higher yields"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Airlines Reporting Corporation (ARC) Monthly Travel Agency Sales Data", "url": "https://www2.arccorp.com/articles-trends/sales-statistics/" },
+      { "label": "SEC EDGAR Form 10-K Filings: US Legacy Carriers (DAL, UAL, AAL)", "url": "https://www.sec.gov/edgar/searchedgar/companysearch" }
+    ],
+    "imageCredit": {
+      "author": "formulanone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlanta_Hartsfield-Jackson_Airport_Concourse_A_aerial_(49054916886).jpg"
+    }
+  },
+  {
+    "slug": "aircalin-takes-delivery-of-first-325-seat-airbus-a350-900-in-toulouse",
+    "title": "Aircalin Takes Delivery of First 325-Seat Airbus A350-900 in Toulouse",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-18T18:16:34Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/aircalin-takes-delivery-of-first-325-seat-airbus-a350-900-in-toulouse.jpg",
+    "imageAlt": "Aircalin Airbus A330-200 (F-OJSE), predecessor widebody to Aircalin's newly delivered Airbus A350-900",
+    "excerpt": "New Caledonia's Aircalin received its first 325-seat Airbus A350-900 in Toulouse on December 18 ahead of regional Pacific debuts and its 26-hour Noumea-Bangkok-Paris flagship route.",
+    "keyTakeaways": [
+      "Aircalin took delivery of its first Airbus A350-900 at Airbus's Toulouse delivery center on December 18, 2026, adding to the European planemaker's year-end handover sprint.",
+      "The aircraft is configured with 325 seats across three cabins: Hibiscus Business, Premium Economy, and Economy, wearing Aircalin's refreshed livery.",
+      "After initial crew-familiarization flights to Sydney, Brisbane, and Auckland, the A350-900 will take over Aircalin's flagship long-haul route linking Noumea to Paris via Bangkok."
+    ],
+    "body": [
+      "New Caledonia's international carrier Aircalin took delivery of its first Airbus A350-900 in Toulouse on December 18, 2026, modernizing its South Pacific long-haul fleet while adding another widebody handover to Airbus's busy December delivery push.",
+      "Configured in a 325-seat, three-class layout featuring Hibiscus Business, Premium Economy, and Economy cabins, the A350-900 introduces updated cabin interiors and refreshed exterior branding. Compared with older widebodies, the carbon-fiber twinjet cuts fuel burn and extends payload range on ultra-long-haul sectors connecting the South Pacific with Europe.",
+      "Aircalin plans to deploy the new A350-900 first on regional shakedown routes from Noumea (NOU) to Sydney (SYD), Brisbane (BNE), and Auckland (AKL) before assigning the aircraft to its flagship 26-hour corridor linking Noumea to Paris Charles de Gaulle (CDG) via Bangkok (BKK).",
+      "For Airbus, every widebody handover in the second half of December counts as the manufacturer races to close the gap from its 709 cumulative deliveries through November toward its roughly 870-aircraft full-year delivery goal."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Aircalin Airbus A350-900 Configuration and Deployment",
+          "headers": ["Detail", "Specification"],
+          "rows": [
+            ["Aircraft type", "Airbus A350-900 (first for Aircalin)"],
+            ["Delivery date & site", "Dec. 18, 2026, Toulouse (TLS)"],
+            ["Total capacity", "325 seats (3 cabins)"],
+            ["Cabin classes", "Hibiscus Business, Premium Economy, Economy"],
+            ["Flagship mission", "Noumea (NOU) to Paris (CDG) via Bangkok (BKK)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Aircalin A350-900 Entry-Into-Service Plan",
+          "items": [
+            { "date": "Dec. 18, 2026", "title": "Toulouse delivery handover", "detail": "Aircalin receives its first 325-seat A350-900 in refreshed livery." },
+            { "date": "Phase 1", "title": "Regional Pacific shakedown", "detail": "Initial commercial flights linking Noumea with Sydney, Brisbane, and Auckland." },
+            { "date": "Phase 2", "title": "Noumea-Bangkok-Paris takeover", "detail": "A350-900 assumes Aircalin's flagship long-haul corridor to Europe." }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Aircalin Airbus A320 (F-OJSB); Aircalin's new 325-seat A350-900 will debut on regional Pacific links before taking over Noumea-Bangkok-Paris.",
+          "caption": "Aircalin Airbus A320 (F-OJSB); Aircalin's new 325-seat A350-900 will debut on regional Pacific links before taking over Noumea-Bangkok-Paris.",
+          "source": "Aeroprints.com / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-OJSB_Airbus_A320_Aircalin_(8392075658).jpg",
+          "src": "/images/news/fig/aircalin-takes-delivery-of-first-325-seat-airbus-a350-900-in-toulouse-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Airbus Commercial Press Releases: Aircalin First A350-900 Delivery", "url": "https://www.airbus.com/en/newsroom" },
+      { "label": "Aircalin Official Fleet and Network", "url": "https://www.aircalin.com/" }
+    ],
+    "imageCredit": {
+      "author": "Masakatsu Ukon",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AirCalin,_Airbus_A330-200_F-OJSE_NRT_(20046678302).jpg"
+    }
+  },
+  {
     "slug": "carnival-posts-record-27-7b-revenue-and-lifts-dividend-33-for-2027",
     "title": "Carnival Posts Record $27.7B Revenue and Lifts Dividend 33% for 2027",
     "category": "Airline Finance",
@@ -4777,7 +4967,13 @@
         "url": "https://ny1.com/nyc/all-boroughs/news/2026/08/28/two-air-traffic-controllers-left-early-deadly-laguardia-collision"
       }
     ],
-    "imageCredit": { "author": "Epicgenius", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:LGA_Apr_2018_11.jpg" }
+    "imageCredit": { "author": "Epicgenius", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:LGA_Apr_2018_11.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-18",
+        "text": "Clarification: The National Air Traffic Controllers Association (NATCA) and a source cited by the Associated Press said the FAA suspended, rather than fired, the two LaGuardia tower controllers through the collective bargaining disciplinary process, correcting the earlier DOT Inspector General memo characterization. A tower supervisor facing termination retired."
+      }
+    ]
   },
   {
     "slug": "delta-jet-with-199-passengers-diverts-to-jacksonville-after-oxygen-masks-drop",

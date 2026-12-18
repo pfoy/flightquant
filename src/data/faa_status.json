@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-18T15:12:05Z",
-  "faaUpdateTime": "Fri Dec 18 15:11:16 2026 GMT",
-  "observedAt": "2026-12-18T15:11:16Z",
+  "fetchedAt": "2026-12-18T18:14:54Z",
+  "faaUpdateTime": "Fri Dec 18 18:14:45 2026 GMT",
+  "observedAt": "2026-12-18T18:14:45Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
-  "delayProgramCount": 3,
+  "activeCount": 9,
+  "delayProgramCount": 4,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -36,20 +36,29 @@
       "kind": "delay"
     },
     {
-      "airport": "DCA",
+      "airport": "EGE",
       "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
+      "reason": "OTHER:PROCEDURAL COMPLIANCE",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
     {
-      "airport": "MDW",
-      "type": "Arrival Delay",
-      "reason": "C90 / VOL:Compacted Demand",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
+      "airport": "MIA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:ESP:VOL",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "TEB",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "1 hour and 1 minute",
+      "maxDelay": "1 hour and 15 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
