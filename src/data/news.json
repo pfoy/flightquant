@@ -1,5 +1,154 @@
 [
   {
+    "slug": "los-angeles-airport-hits-ground-stop-over-equipment-outage-on-dec-18",
+    "title": "Los Angeles Airport Hits Ground Stop Over Equipment Outage on Dec 18",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T03:13:22Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/los-angeles-airport-hits-ground-stop-over-equipment-outage-on-dec-18.jpg",
+    "imageAlt": "View of ramp operations from inside Los Angeles International Airport (LAX)",
+    "excerpt": "Live FAA NAS telemetry at 03:11 UTC on December 19 shows an active equipment-outage Ground Stop at Los Angeles International (LAX) through 7:30 pm PST while rain slows Miami departures 45 to 59 minutes.",
+    "keyTakeaways": [
+      "The FAA issued a Ground Stop for Los Angeles International Airport (LAX) on Friday evening, December 18, citing an equipment outage scheduled through 7:30 pm PST.",
+      "The ground stop hits LAX at the start of its projected 4.1-million-passenger winter holiday surge (December 17 through January 3, up nearly 6% year-over-year).",
+      "Simultaneously at 03:11 UTC, Miami (MIA) logged 45 to 59 minute weather departure delays under 3-mile-visibility rain (MVFR), while Denver (DEN) recorded 19-knot winds gusting to 29 knots (peak 32 kt)."
+    ],
+    "body": [
+      "Los Angeles International Airport (LAX) entered an active FAA Ground Stop on Friday evening, December 18, 2026, after air traffic controllers flagged an equipment outage halting inbound departures through 7:30 pm PST, according to live FAA National Airspace System telemetry at 03:11 UTC.",
+      "The equipment-driven halt strikes one of America's busiest international gateways right at the launch of its peak winter holiday rush. Los Angeles World Airports projects more than 4.1 million travelers moving through LAX between December 17 and January 3, nearly 6% above last year's holiday pace.",
+      "Across the country, lingering South Florida weather continued to slow operations at Miami International Airport (MIA). Live FAA NAS status showed 45 to 59 minute decreasing weather departure delays under miles-in-trail traffic management initiatives (TM Initiatives:MIT:WX), while a 03:06 UTC special NOAA METAR (SPECI KMIA) reported Marginal VFR conditions with rain, mist, and 3 statute miles visibility.",
+      "Elsewhere among the 15 major US hubs tracked by FlightQuant's NOAA METAR feed, 14 operated in clear VFR conditions, led in wind speed by Denver International (DEN) at 19 knots gusting 29 knots with peak gusts reaching 32 knots."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Live FAA NAS & NOAA Hub Conditions (Dec 19, 2026 at 03:11 UTC)",
+          "headers": ["Airport", "Status / Category", "Observed Detail"],
+          "rows": [
+            ["LAX", "FAA Ground Stop", "Equipment outage; listed through 7:30 pm PST"],
+            ["MIA", "Departure Delay / MVFR", "45-59 min (decreasing); 3SM rain & mist (03:06Z)"],
+            ["DEN", "VFR (Windiest Hub)", "19 kt gusting 29 kt, peak 32 kt (02:53Z)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" },
+      { "label": "Los Angeles World Airports (LAX) Operations", "url": "https://www.flylax.com/" }
+    ],
+    "imageCredit": {
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-10-05_16_45_17_View_outside_from_inside_Los_Angeles_International_Airport_in_Los_Angeles,_Los_Angeles_County,_California.jpg"
+    }
+  },
+  {
+    "slug": "third-party-ai-agents-barred-from-booking-flights-under-new-united-rule",
+    "title": "Third-Party AI Agents Barred From Booking Flights Under New United Rule",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-19T03:13:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/third-party-ai-agents-barred-from-booking-flights-under-new-united-rule.jpg",
+    "imageAlt": "Forward view inside a United Airlines Boeing 737 MAX passenger cabin",
+    "excerpt": "United Airlines banned unauthorized third-party AI agents from booking, changing, or managing flights and MileagePlus accounts, warning that AI-made reservations risk cancellation while still allowing fare search.",
+    "keyTakeaways": [
+      "United Airlines implemented a policy barring unauthorized third-party personal AI agents from booking, modifying, checking in, or managing flights across United's channels and indirect agency feeds.",
+      "AI assistants remain allowed to 'window-shop' by searching and displaying United schedules and fares, but cannot complete transactions; United warned that unauthorized AI-booked tickets risk cancellation.",
+      "United cited account credential privacy risks, unintended MileagePlus point redemptions or purchases, and FAA/DOT rules requiring a human traveler to confirm hazardous-materials check-in disclosures."
+    ],
+    "body": [
+      "United Airlines has barred unauthorized third-party artificial intelligence agents from booking, modifying, or managing passenger flights on its digital platforms and through indirect travel agency channels, drawing one of the clearest commercial boundaries yet between airlines and autonomous shopping bots.",
+      "Under United's updated policy terms, personal AI assistants may still search and display flight schedules and fare options for travelers, but they are prohibited from completing ticket purchases, altering itineraries, checking in passengers, or accessing MileagePlus accounts to make changes. United cautioned that reservations created or modified by unauthorized AI agents face potential cancellation.",
+      "The carrier outlined three core reasons for the ban. First, handing MileagePlus login credentials and payment details to third-party AI tools exposes flyers to account-security and data-privacy vulnerabilities. Second, autonomous software can mistakenly execute unwanted purchases or drain frequent-flyer miles without clear human authorization.",
+      "Third, United pointed to federal aviation compliance requirements under FAA and Department of Transportation regulations, noting that check-in and baggage security rules legally require a human passenger to explicitly acknowledge that luggage does not contain prohibited explosives or hazardous materials."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United Airlines Third-Party AI Agent Policy Breakdown",
+          "headers": ["Action", "Allowed?", "Policy Detail"],
+          "rows": [
+            ["Search & display fares", "Yes", "AI tools may window-shop schedules and prices"],
+            ["Book or change flights", "No", "Blocked directly and via agency/aggregator feeds"],
+            ["MileagePlus management", "No", "Credential sharing and automated redemptions barred"],
+            ["Automated check-in", "No", "Human hazmat acknowledgment required by FAA/DOT"],
+            ["Enforcement risk", "Cancellation", "Unauthorized AI-booked reservations may be canceled"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "United Airlines Official Terms and Digital Policies", "url": "https://www.united.com/" },
+      { "label": "Quartz: United Airlines Restricts AI Agents From Booking Flights", "url": "https://qz.com/" }
+    ],
+    "imageCredit": {
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-10-13_05_54_50_View_forward_within_the_passenger_cabin_of_a_United_Airlines_Boeing_737_MAX_late_at_night_while_approaching_Washington_Dulles_International_Airport_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg"
+    }
+  },
+  {
+    "slug": "ntsb-sets-may-18-2027-louisville-vote-on-fatal-ups-md-11f-crash-cause",
+    "title": "NTSB Sets May 18, 2027 Louisville Vote on Fatal UPS MD-11F Crash Cause",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-19T03:13:22Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/ntsb-sets-may-18-2027-louisville-vote-on-fatal-ups-md-11f-crash-cause.jpg",
+    "imageAlt": "UPS Airlines widebody cargo freighter parked on an international ramp",
+    "excerpt": "A December Federal Register Sunshine Act notice schedules the NTSB's public probable-cause vote on the fatal November 4, 2025 UPS Flight 2976 MD-11F crash for May 18, 2027 in Louisville.",
+    "keyTakeaways": [
+      "The National Transportation Safety Board (NTSB) filed a Federal Register Sunshine Act notice setting Tuesday, May 18, 2027 at 9:30 a.m. ET for its public board vote on the fatal UPS Flight 2976 crash.",
+      "The meeting will take place in Louisville, Kentucky, with a public livestream on the NTSB's official YouTube channel.",
+      "Board members will vote on final findings, safety recommendations, and probable cause for the November 4, 2025 McDonnell Douglas MD-11F accident involving left engine and pylon separation after takeoff."
+    ],
+    "body": [
+      "The National Transportation Safety Board (NTSB) has scheduled its public board meeting to determine the probable cause of the fatal UPS Flight 2976 cargo crash for Tuesday, May 18, 2027, according to a Sunshine Act notice published in the Federal Register in December 2026.",
+      "The public proceeding will convene at 9:30 a.m. Eastern Time in Louisville, Kentucky, the site of UPS's Worldport air hub and the November 4, 2025 accident, and will be livestreamed on the NTSB's official YouTube channel.",
+      "UPS Flight 2976, operated by a McDonnell Douglas MD-11F freighter, crashed shortly after takeoff from Louisville following the separation of its left engine and pylon. During the May 2027 board session, NTSB investigators will present the completed factual and analytical record before board members vote on the formal probable cause and issue safety recommendations for cargo operators, maintenance organizations, and the Federal Aviation Administration."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "NTSB UPS Flight 2976 Investigation Timeline",
+          "items": [
+            { "date": "Nov. 4, 2025", "title": "UPS Flight 2976 MD-11F crash", "detail": "Left engine and pylon separated shortly after takeoff in Louisville, Kentucky." },
+            { "date": "Dec. 2026", "title": "Federal Register Sunshine Act notice", "detail": "NTSB formally schedules its final probable-cause board meeting." },
+            { "date": "May 18, 2027", "title": "Public board vote (9:30 a.m. ET)", "detail": "Board meets in Louisville and livestreams final findings and safety recommendations." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "UPS Airlines cargo freighter in flight; the NTSB will vote on May 18, 2027 on the probable cause of the fatal UPS Flight 2976 MD-11F accident.",
+          "caption": "UPS Airlines cargo freighter in flight; the NTSB will vote on May 18, 2027 on the probable cause of the fatal UPS Flight 2976 MD-11F accident.",
+          "source": "LN9267 / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:UPS_plane_26-09-2023.jpg",
+          "src": "/images/news/fig/ntsb-sets-may-18-2027-louisville-vote-on-fatal-ups-md-11f-crash-cause-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "National Transportation Safety Board (NTSB) Board Meetings & Investigations", "url": "https://www.ntsb.gov/" },
+      { "label": "Federal Register: NTSB Sunshine Act Meeting Notices", "url": "https://www.federalregister.gov/" }
+    ],
+    "imageCredit": {
+      "author": "SBS6577P",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N372UP_@_Singapore_Changi.jpg"
+    }
+  },
+  {
     "slug": "emirates-drops-boeing-777-9-from-2027-schedule-after-ge9x-seal-delay",
     "title": "Emirates Drops Boeing 777-9 From 2027 Schedule After GE9X Seal Delay",
     "category": "Fleet & Orders",

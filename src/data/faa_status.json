@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-19T00:12:06Z",
-  "faaUpdateTime": "Sat Dec 19 00:11:51 2026 GMT",
-  "observedAt": "2026-12-19T00:11:51Z",
+  "fetchedAt": "2026-12-19T03:12:07Z",
+  "faaUpdateTime": "Sat Dec 19 03:11:39 2026 GMT",
+  "observedAt": "2026-12-19T03:11:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -27,21 +27,21 @@
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "DFW",
-      "type": "Ground Delay",
-      "reason": "other",
-      "minDelay": "Avg 28 minutes",
-      "maxDelay": "Max 1 hour and 33 minutes",
+      "airport": "LAX",
+      "type": "Ground Stop",
+      "reason": "equipment outage",
+      "minDelay": "Ground Stop",
+      "maxDelay": "7:30 pm PST",
       "trend": "Listed",
       "kind": "delay"
     },
     {
-      "airport": "YVR",
-      "type": "Ground Delay",
-      "reason": "other",
-      "minDelay": "Avg 30 minutes",
-      "maxDelay": "Max 58 minutes",
-      "trend": "Listed",
+      "airport": "MIA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:WX",
+      "minDelay": "45 minutes",
+      "maxDelay": "59 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
