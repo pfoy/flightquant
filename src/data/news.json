@@ -1,5 +1,199 @@
 [
   {
+    "slug": "tsa-suspends-precheck-gateside-pass-that-let-non-flyers-reach-gates",
+    "title": "TSA Suspends PreCheck Gateside Pass That Let Non-Flyers Reach Gates",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-19T18:15:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/tsa-suspends-precheck-gateside-pass-that-let-non-flyers-reach-gates.jpg",
+    "imageAlt": "Travelers pass through a Transportation Security Administration checkpoint at a U.S. airport",
+    "excerpt": "The TSA has halted its 13-airport Gateside by TSA PreCheck pilot just three months after launch, a Salt Lake City airport spokesperson confirmed, leaving friends and family unable to clear security without a ticket.",
+    "keyTakeaways": [
+      "Salt Lake City International Airport (SLC) spokesperson Nancy Volmer confirmed to Nexstar News that the TSA has put the entire Gateside by TSA PreCheck service on hold.",
+      "Launched in September 2026 at 13 pilot airports including DFW, LAX, LAS, DTW, SLC, and SAN, the program let PreCheck members request free non-ticketed gate passes 24 hours in advance.",
+      "The TSA has not issued a public explanation for the halt, and its online application page at tsa.gov remained live on Dec. 19."
+    ],
+    "body": [
+      "The Transportation Security Administration has suspended Gateside by TSA PreCheck, the 13-airport pilot program that allowed non-ticketed friends and family to clear security checkpoints and meet or see off travelers at the gate, according to reporting by Nexstar News and Paddle Your Own Kanoo on Dec. 19.",
+      "Nancy Volmer, a spokesperson for Salt Lake City International Airport (SLC), one of the original pilot locations, confirmed to Nexstar that the entire service has been put on hold. The agency had previously rolled out Gateside in September 2026 as the first nationwide TSA-run framework since Sept. 11, 2001, allowing vetted non-passengers past federal screening checkpoints without a boarding pass.",
+      "Under the pilot rules published on TSA.gov, eligibility was limited to active TSA PreCheck members and other Known Traveler Number holders. Applicants had to submit an online request at least 24 hours ahead of a visit, subject to daily airport capacity caps during peak travel windows, with approved passes valid for one calendar day.",
+      "The initial 13-airport roster covered major hubs and mid-sized markets alike: Dallas Fort Worth (DFW), Los Angeles (LAX), Las Vegas (LAS), Detroit (DTW), Salt Lake City (SLC), San Diego (SAN), Indianapolis (IND), Columbus (CMH), Omaha (OMA), Little Rock (LIT), Oklahoma City (OKC), Wichita (ICT), and Phoenix-Mesa Gateway (AZA). Earlier plans to expand Gateside to additional U.S. airports had already stalled before the mid-December halt.",
+      "The suspension arrives during the peak December holiday travel rush, when TSA checkpoint volumes climbed to 2,580,921 passengers on Dec. 17, according to live TSA throughput data tracked by FlightQuant. The agency has not publicly stated why Gateside was paused or when applications might resume, and its Gateside information page remained accessible online on Dec. 19."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Gateside by TSA PreCheck: Pilot Rules and Status",
+          "headers": ["Program Element", "Verified Detail"],
+          "rows": [
+            ["Launch Date", "September 2026 (13-airport pilot)"],
+            ["Current Status (Dec. 19)", "Suspended across pilot locations (confirmed by SLC)"],
+            ["Eligibility", "TSA PreCheck members / Known Traveler Number holders"],
+            ["Application Window", "Online request at least 24 hours before visit; 1-day pass"],
+            ["Major Pilot Hubs", "DFW, LAX, LAS, DTW, SLC, SAN"],
+            ["Mid-Size Pilot Airports", "IND, CMH, OMA, LIT, OKC, ICT, AZA"]
+          ],
+          "footnote": "Sources: TSA.gov Gateside program page, SLC Airport confirmation via Nexstar News, and Paddle Your Own Kanoo (Dec. 19, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "US TSA Daily Checkpoint Throughput Leading Into Holiday Peak (Millions)",
+          "categories": ["12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17"],
+          "series": [
+            {
+              "name": "Passengers (M)",
+              "data": [2.47, 2.04, 2.26, 2.28, 2.02, 2.2, 2.58]
+            }
+          ],
+          "footnote": "Source: TSA daily passenger volumes (tsa.gov) via FlightQuant live data, Dec. 11-17, 2026."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA: Gateside by TSA PreCheck", "url": "https://www.tsa.gov/precheck/gateside-tsa-precheck" },
+      {
+        "label": "Paddle Your Own Kanoo: TSA Suspends Gateside Program",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/19/tsa-reportedly-suspends-program-that-allows-friends-family-through-airport-security-without-a-ticket/"
+      }
+    ],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250507_TSA_Security_Checkpoint.jpg" }
+  },
+  {
+    "slug": "smuggler-balloons-carrying-3000-cigarette-packs-hit-parked-ryanair-jet",
+    "title": "Smuggler Balloons Carrying 3,000 Cigarette Packs Hit Parked Ryanair Jet",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T18:15:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/smuggler-balloons-carrying-3000-cigarette-packs-hit-parked-ryanair-jet.jpg",
+    "imageAlt": "A Ryanair Boeing 737-800 parked on a wet airport apron",
+    "excerpt": "Weather balloons launched from Belarus carrying two crates of contraband cigarettes struck a parked Ryanair aircraft at Lithuania's Kaunas Airport at 2:10 a.m. on Dec. 19, forcing a one-hour airspace shutdown.",
+    "keyTakeaways": [
+      "Two contraband crates suspended from weather balloons launched from Belarus hit a parked Ryanair jet at Kaunas Airport (KUN) at 2:10 a.m. local time on Dec. 19.",
+      "Lithuania's Public Security Service head Gen. Viktoras Grabauskas told LRT the aircraft sustained no damage and police seized 3,000 packs of Belarusian cigarettes from the tarmac.",
+      "Twelve contraband balloons were detected in Lithuanian airspace overnight, shutting Kaunas Airport for one hour and exposing the lack of balloon-monitoring equipment at KUN."
+    ],
+    "body": [
+      "Weather balloons carrying two crates of smuggled Belarusian cigarettes struck a parked Ryanair passenger aircraft at Lithuania's Kaunas Airport (KUN) at 2:10 a.m. local time on Saturday, Dec. 19, according to Lithuania's public broadcaster LRT and AFP.",
+      "General Viktoras Grabauskas, head of Lithuania's Public Security Service, told LRT that the parked jet suffered no structural damage when the cargo boxes struck the aircraft and fell to the tarmac. Police recovered approximately 3,000 packs of contraband cigarettes from the two crates, and the Ryanair aircraft was cleared after inspection.",
+      "Grabauskas said roughly a dozen contraband-carrying balloons were detected in Lithuanian airspace between Friday night and Saturday morning. Their arrival forced Kaunas Airport to suspend operations for one hour overnight, requiring an incoming flight from Sweden to circle before landing.",
+      "Located in central Lithuania about 107 kilometers (66 miles) from the Belarus border, Kaunas is further inland than Vilnius Airport (VNO), which has absorbed most previous cross-border smuggling balloon disruptions. Unlike Vilnius, Kaunas Airport does not have dedicated balloon-monitoring equipment due to cost constraints, leaving officials with a detection gap as Lithuania prepares to assume the rotating six-month EU presidency in January.",
+      "Lithuanian authorities have repeatedly described the Belarus-originating weather balloons as part of a broader hybrid disruption campaign, while noting that shooting down airborne balloons over populated or airport zones carries safety risks if a payload contains explosives rather than tobacco."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Kaunas Airport (KUN) Dec. 19 Balloon Strike: Key Facts",
+          "headers": ["Item", "Verified Detail"],
+          "rows": [
+            ["Time & Location", "2:10 a.m. local time, Dec. 19, 2026 at Kaunas Airport (KUN)"],
+            ["Distance to Belarus Border", "107 km (66 miles)"],
+            ["Affected Aircraft", "Parked overnight Ryanair jet (no structural damage)"],
+            [
+              "Recovered Contraband",
+              "2 cargo crates holding ~3,000 packs of Belarusian cigarettes"
+            ],
+            [
+              "Airspace Impact",
+              "12 balloons detected overnight; 1-hour KUN closure; 1 Sweden arrival held"
+            ],
+            [
+              "Detection Gap",
+              "Vilnius (VNO) monitors balloons; Kaunas (KUN) lacks balloon radar"
+            ]
+          ],
+          "footnote": "Sources: Lithuanian Public Security Service via LRT, AFP / TheJournal.ie, and Kyiv Independent (Dec. 19, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TheJournal.ie (AFP): Ryanair Plane Hit by Smuggled Goods in Lithuania", "url": "https://www.thejournal.ie/ryanair-plane-hit-by-smuggled-goods-lithuania-7264585-Dec2026/" },
+      { "label": "Kyiv Independent: Belarus Smuggler Balloon Hits Ryanair Plane in Lithuania", "url": "https://kyivindependent.com/belarus-smuggler-balloon-hits-ryanair-plane-in-lithuania-airport/" }
+    ],
+    "imageCredit": {
+      "author": "RHL Images from England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Very_Wet_Ryanair_(9169015038)_(2).jpg"
+    }
+  },
+  {
+    "slug": "delta-scales-back-seattle-tokyo-narita-route-to-summer-only-for-2027",
+    "title": "Delta Scales Back Seattle-Tokyo Narita Route to Summer-Only for 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-19T18:15:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/delta-scales-back-seattle-tokyo-narita-route-to-summer-only-for-2027.jpg",
+    "imageAlt": "A Delta Air Lines Airbus A330-900neo widebody aircraft in flight",
+    "excerpt": "Cirium schedule filings show Delta Air Lines will operate its upcoming Seattle-Tokyo Narita Airbus A330-900 route only from March 27 through Oct. 29, 2027, rather than continuing into next winter.",
+    "keyTakeaways": [
+      "Delta's returning Seattle (SEA) to Tokyo Narita (NRT) daily Airbus A330-900 route will now run seasonally from March 27 through Oct. 29, 2027, Cirium schedule data shows.",
+      "The carrier had previously marketed the route through November 2027; a Delta spokesperson confirmed the updated schedule without elaborating on the pullback.",
+      "Delta retains year-round daily Seattle-Tokyo Haneda (HND) service alongside five other U.S.-Haneda gateways, while Alaska Airlines, JAL, and ANA maintain year-round Seattle-Tokyo flights."
+    ],
+    "body": [
+      "Delta Air Lines has converted its upcoming Seattle-Tacoma (SEA) to Tokyo Narita (NRT) route into a summer-seasonal service before its first flight even departs, according to Cirium schedule data reported by The Points Guy on Dec. 19.",
+      "The daily Airbus A330-900 flight is now scheduled to operate from March 27, 2027, through Oct. 29, 2027, aligning with the end of the international aviation summer season. Delta had previously listed the route for sale through November 2027. A Delta spokesperson confirmed the loaded schedule but declined to comment on the reason for trimming winter service.",
+      "Delta exited Tokyo Narita in 2020, closing a 70-year hub inherited from Northwest Airlines so it could consolidate Tokyo operations at slot-restricted Haneda Airport (HND) and route connecting Asia traffic through Korean Air's Seoul Incheon (ICN) hub. In August 2026, strong Japan leisure demand and Haneda slot limits prompted Delta to announce a return to Narita from Seattle, directly challenging hometown rival Alaska Airlines.",
+      "Pulling Narita for the off-peak winter months allows Delta to protect yields on its year-round daily Seattle-Haneda flight during a period when Seattle-Tokyo load factors historically dip. Cirium data cited by The Points Guy shows heavy year-round capacity in the corridor, with Alaska Airlines and Japan Airlines both serving SEA-NRT and All Nippon Airways operating SEA-HND alongside Delta's daily Haneda departure."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Seattle (SEA) to Tokyo Nonstop Competition (2027 Schedule)",
+          "headers": ["Airline", "Tokyo Airport", "2027 Pattern", "Notes"],
+          "rows": [
+            ["Delta Air Lines", "Narita (NRT)", "Summer-only (Mar 27-Oct 29)", "Daily Airbus A330-900; winter cut"],
+            ["Delta Air Lines", "Haneda (HND)", "Year-round daily", "Part of 6 U.S.-HND Delta gateways"],
+            ["Alaska Airlines", "Narita (NRT)", "Year-round", "Seattle hub rival; launched 2025"],
+            ["Japan Airlines", "Narita (NRT)", "Year-round", "Oneworld partner with Alaska"],
+            ["All Nippon Airways", "Haneda (HND)", "Year-round", "Star Alliance carrier"]
+          ],
+          "footnote": "Source: Cirium schedule data via The Points Guy (Dec. 19, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Delta's Tokyo Narita Timeline",
+          "items": [
+            { "date": "2020", "title": "Delta exits Narita hub", "detail": "Consolidates Tokyo flying at Haneda (HND) and Seoul (ICN) via Korean Air." },
+            { "date": "Aug. 2026", "title": "SEA-NRT return announced", "detail": "Delta adds Narita from Seattle amid Haneda slot caps and Alaska competition." },
+            { "date": "Mar. 27, 2027", "title": "Daily A330-900 launch", "detail": "Inaugural seasonal flight departs Seattle-Tacoma for Tokyo Narita." },
+            { "date": "Oct. 29, 2027", "title": "Seasonal service ends", "detail": "Route pauses at end of IATA summer season; SEA-HND continues year-round." }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "Delta Air Lines Airbus A330-900neo, the widebody assigned to the seasonal Seattle-Tokyo Narita route starting March 27, 2027.",
+          "caption": "Delta Air Lines Airbus A330-900neo, the widebody assigned to the seasonal Seattle-Tokyo Narita route starting March 27, 2027.",
+          "source": "Kars Lamper / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A339_Delta.jpg",
+          "src": "/images/news/fig/delta-scales-back-seattle-tokyo-narita-route-to-summer-only-for-2027-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "The Points Guy: Delta Cuts Seattle-Tokyo Narita to Seasonal", "url": "https://thepointsguy.com/news/delta-pulls-back-new-tokyo-narita-flight" }
+    ],
+    "imageCredit": {
+      "author": "Didier Duforest",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A330_Utah_2024.jpg"
+    }
+  },
+  {
     "slug": "skywest-pilots-sue-over-80000-quitting-fee-that-exempts-united-delta",
     "title": "SkyWest Pilots Sue Over $80,000 Quitting Fee That Exempts United, Delta",
     "category": "Airlines & Routes",
@@ -5861,6 +6055,7 @@
       "Aer Lingus proposed in July to cut up to 500 jobs alongside a 6% capacity cut: 290 head office, 140 cabin crew and 70 pilot roles."
     ],
     "body": [
+      "Update (Dec. 18, 2026): Fórsa suspended all planned Christmas strikes at Aer Lingus, including the 12-hour stoppage set for Dec. 23, a 14-hour stoppage planned for Dec. 26, and the work-to-rule action, following overnight mediation at Ireland's Workplace Relations Commission (WRC), TheJournal.ie reported. Aer Lingus agreed to withdraw notices of risk of compulsory redundancy for 34 affected staff and instead offer retraining and redeployment on no less favourable terms under a WRC-supervised career transition framework.",
       "Aer Lingus cabin crew and office staff represented by the Fórsa union will strike for 12 hours on Wednesday, Dec. 23, from 5 a.m. to 5 p.m. Irish time, RTE reported on Dec. 15. A work-to-rule will start the same day. The union served notice after a ballot that closed at midday on Dec. 15, in which members voted in favour by a margin of almost 98%, according to RTE. Business Plus reported that about 2,000 staff were balloted.",
       "The strike falls in the last days before Christmas. Aer Lingus management told the Irish Times that up to 24,000 people planning to fly on Dec. 23 could be affected, AirlineGeeks reported. The airline had not announced any cancellations as of Dec. 15. AirlineGeeks noted that the airline flies to 18 U.S. destinations, including New York JFK, Newark, Chicago O'Hare, Boston and Los Angeles, so transatlantic travelers could be caught up too. The notice covers cabin crew and office staff, not pilots.",
       "The dispute is over compulsory redundancies. In July, Aer Lingus said up to 500 jobs could go as part of a planned 6% reduction in flight capacity: 290 head office roles, 140 cabin roles and 70 pilot positions, according to the BBC and RTE. The airline has about 6,000 employees, the BBC said. Donal Moriarty, Aer Lingus's chief corporate affairs officer, told RTE that 47 head office staff faced compulsory redundancy the previous week, that the figure has since fallen to 34, and that he expects it to fall further. He said 180 head office staff had been offered voluntary severance or a new role.",
@@ -5898,14 +6093,16 @@
         "url": "https://airlinegeeks.com/2026/12/15/aer-lingus-cabin-crew-office-workers-to-strike-ahead-of-christmas/"
       },
       { "label": "Business Plus: Aer Lingus staff ballot for industrial action (Dec. 10, 2026)", "url": "https://businessplus.ie/news/aer-lingus-christmas-strike" },
-      { "label": "European Commission, Your Europe: Air passenger rights", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+      { "label": "European Commission, Your Europe: Air passenger rights", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" },
+      { "label": "TheJournal.ie: Fórsa Suspends Aer Lingus Christmas Strikes After WRC Talks", "url": "https://www.thejournal.ie/forsa-aer-lingus-strikes-suspended-after-wrc-talks-7262752-Dec2026/" }
     ],
     "imageCredit": {
       "author": "瑞丽江的河水",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aer_Lingus,_EI-DVG,_Airbus_A320_-_2024-05-18.jpg"
-    }
+    },
+    "updatedAt": "2026-12-19T18:15:00Z"
   },
   {
     "slug": "american-raises-executive-platinum-bar-to-225-000-points-adds-silverbird-tier",
