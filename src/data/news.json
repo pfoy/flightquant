@@ -1,5 +1,150 @@
 [
   {
+    "slug": "air-france-777-with-309-flyers-diverts-to-iceland-on-flight-to-miami",
+    "title": "Air France 777 With 309 Flyers Diverts to Iceland on Flight to Miami",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T06:13:18Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/air-france-777-with-309-flyers-diverts-to-iceland-on-flight-to-miami.jpg",
+    "imageAlt": "Air France Boeing 777-300ER cruising over the North Atlantic, sister ship of F-GSQC which diverted to Iceland",
+    "excerpt": "Air France Flight AF92 from Paris CDG to Miami squawked 7700 over the North Atlantic on December 18 and landed safely at Keflavik Airport in Iceland with all 309 passengers uninjured.",
+    "keyTakeaways": [
+      "Air France Flight AF92 (Paris CDG to Miami), operated by Boeing 777-300ER registration F-GSQC, declared a general emergency (squawk 7700) over the North Atlantic on December 18, 2026.",
+      "The aircraft diverted north to Keflavik International Airport (KEF) in Iceland, landing safely at roughly 8:12 p.m. GMT about 4.5 hours after takeoff.",
+      "Emergency services escorted the jet to a remote stand where all 309 passengers disembarked safely with zero injuries; local police and aviation trackers cited a fire indication while Air France described the cause as a technical issue."
+    ],
+    "body": [
+      "An Air France Boeing 777-300ER carrying 309 passengers from Paris Charles de Gaulle (CDG) to Miami (MIA) diverted to Iceland on Friday, December 18, 2026, after declaring an emergency over the North Atlantic, according to flight-tracking records and local Icelandic emergency reports.",
+      "Air France Flight AF92, operated by 2004-built Boeing 777-300ER registration F-GSQC, transmitted transponder code 7700 while mid-crossing following a reported cargo-hold fire indication. The crew turned north toward Iceland as Keflavik International Airport (KEF) activated its emergency response plan.",
+      "The widebody touched down safely at Keflavik at approximately 8:12 p.m. GMT, roughly 4.5 hours after departing Paris. Fire and rescue units met F-GSQC and escorted the jet to a remote stand, where all 309 passengers disembarked without injury.",
+      "While local police and aviation outlets noted the fire warning, Air France officially attributed the diversion to a technical issue pending inspection of the aircraft on the ground in Iceland."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Air France Flight AF92 (F-GSQC) Iceland Diversion Summary",
+          "headers": ["Detail", "Reported Information"],
+          "rows": [
+            ["Flight & route", "Air France AF92, Paris CDG to Miami MIA"],
+            ["Aircraft", "Boeing 777-300ER (registration F-GSQC, built 2004)"],
+            ["Passengers", "309 onboard, 0 injuries"],
+            ["Emergency alert", "Squawk 7700 over North Atlantic; reported fire indication"],
+            ["Diversion landing", "Keflavik (KEF), ~20:12 GMT (~4.5 hours after takeoff)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Air France Boeing 777-300ER; sister ship F-GSQC operating AF92 from Paris CDG to Miami diverted safely to Keflavik on Dec. 18.",
+          "caption": "Air France Boeing 777-300ER; sister ship F-GSQC operating AF92 from Paris CDG to Miami diverted safely to Keflavik on Dec. 18.",
+          "source": "Cory Barnes from Vancouver, WA, United States / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_Boeing_777-300ER_(572891563).jpg",
+          "src": "/images/news/fig/air-france-777-with-309-flyers-diverts-to-iceland-on-flight-to-miami-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Flightradar24: Air France AF92 Track History (F-GSQC)", "url": "https://www.flightradar24.com/" },
+      { "label": "Keflavik International Airport (KEF) Operations", "url": "https://www.isavia.is/en/keflavik-airport" }
+    ],
+    "imageCredit": {
+      "author": "Didier Duforest",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_Boeing_777-300ER_Greenland_2022.jpg"
+    }
+  },
+  {
+    "slug": "tsa-ends-15-year-known-crewmember-program-across-112-us-airports",
+    "title": "TSA Ends 15-Year Known Crewmember Program Across 112 US Airports",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-19T06:13:18Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-ends-15-year-known-crewmember-program-across-112-us-airports.jpg",
+    "imageAlt": "Transportation Security Administration (TSA) airport security checkpoint lanes",
+    "excerpt": "TSA completed the retirement of the industry-run Known Crewmember barcode program in December 2026, replacing it across 112 US airports with biometric Crewmember Access Point kiosks and a $19 annual airline fee.",
+    "keyTakeaways": [
+      "The Transportation Security Administration completed its nationwide shutdown of the 15-year-old Known Crewmember (KCM) program in December 2026 across all 112 US airports and roughly 200 crew lanes.",
+      "Direct federal oversight replaces the industry-run A4A/ALPA barcode system with Crewmember Access Point (CMAP) facial verification kiosks linked to CBP's Traveler Verification System.",
+      "Pilots and flight attendants must opt in to biometric screening or use public checkpoints, while participating airlines face a $19 per enrolled crew member annual federal fee starting January 1, 2027."
+    ],
+    "body": [
+      "The Transportation Security Administration has formally retired the 15-year-old Known Crewmember (KCM) program, completing a nationwide transition in December 2026 to a federally operated biometric screening system called Crewmember Access Point (CMAP) across all 112 participating US airports and roughly 200 dedicated crew lanes.",
+      "Launched in 2011 as an industry-managed initiative by Airlines for America (A4A) and the Air Line Pilots Association (ALPA), KCM allowed pilots and flight attendants to bypass passenger security lines by scanning a barcode badge alongside physical identification. Following the expiration of the legacy contract and federal reviews citing insider-threat and database vulnerabilities, TSA brought crew screening directly under federal administration.",
+      "Under CMAP, opted-in crew members clear dedicated lanes at facial verification kiosks that match a live photograph against US Customs and Border Protection's Traveler Verification System. Flight attendant and pilot unions including AFA and ALPA instructed members to shred obsolete KCM barcode cards after legacy scanners were deactivated.",
+      "Participation remains voluntary, though crew members who decline biometric consent must clear standard public passenger checkpoints. To fund federal administration of the program, participating aircraft operators will pay TSA a $19 annual fee per enrolled crew member beginning January 1, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "TSA Crew Security Transition: Legacy KCM vs. New CMAP",
+          "headers": ["Feature", "Legacy KCM (2011-2026)", "New CMAP (Dec. 2026+)"],
+          "rows": [
+            ["Program operator", "Industry (A4A & ALPA)", "Direct TSA federal control"],
+            ["Identity check", "Barcode badge + physical ID", "Facial biometrics (CBP TVS)"],
+            ["Airport footprint", "112 US airports (~200 lanes)", "112 US airports (~200 lanes)"],
+            ["Opt-out path", "Public checkpoint", "Public checkpoint"],
+            ["Carrier fee", "Industry dues", "$19/crewmember/yr (from Jan. 1, 2027)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Transportation Security Administration (TSA): Crewmember Access Point", "url": "https://www.tsa.gov/" },
+      { "label": "Federal Register: TSA Crewmember Access Point Fee Notice", "url": "https://www.federalregister.gov/" }
+    ],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250507_TSA_Security_Checkpoint.jpg" }
+  },
+  {
+    "slug": "detroit-gets-first-ever-nonstop-delta-flight-to-aruba-on-dec-19",
+    "title": "Detroit Gets First-Ever Nonstop Delta Flight to Aruba on Dec. 19",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-19T06:13:18Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/detroit-gets-first-ever-nonstop-delta-flight-to-aruba-on-dec-19.jpg",
+    "imageAlt": "Delta Air Lines aircraft operating at Detroit Metropolitan Wayne County Airport (DTW)",
+    "excerpt": "Delta Air Lines inaugurates its first-ever nonstop service between Detroit Metropolitan Airport (DTW) and Aruba (AUA) on Saturday, December 19, operating weekly winter flights alongside expanded Boston and Minneapolis capacity.",
+    "keyTakeaways": [
+      "Delta Air Lines launches its first-ever nonstop route between Detroit (DTW) and Aruba's Queen Beatrix International Airport (AUA) on Saturday, December 19, 2026.",
+      "Weekly Saturday outbound Flight DL2705 departs Detroit at 7:35 a.m. and arrives in Aruba at 1:45 p.m. local time (~5 hours 15 minutes), with return Flight DL2688 departing Aruba at 3:00 p.m.",
+      "The Detroit link anchors Delta's broader winter Aruba expansion alongside additional seasonal frequencies from Boston (BOS) and Minneapolis-Saint Paul (MSP)."
+    ],
+    "body": [
+      "Delta Air Lines inaugurated its first-ever nonstop service between Detroit Metropolitan Wayne County Airport (DTW) and Aruba (AUA) on Saturday, December 19, 2026, adding a new Midwest warm-weather gateway right as peak Christmas leisure travel ramps up.",
+      "Operating weekly on Saturdays through the winter season, outbound Flight DL2705 departs Detroit at 7:35 a.m. and reaches Queen Beatrix International Airport (AUA) at 1:45 p.m. local time, a roughly five-hour, 15-minute flight. Return Flight DL2688 departs Aruba at 3:00 p.m. local time, allowing Midwest passengers to clear US Customs and Border Protection at Aruba's preclearance facility before arrival in Detroit.",
+      "The Detroit inauguration pairs with expanded winter Aruba frequencies from Delta's Boston (BOS) and Minneapolis-Saint Paul (MSP) hubs as US legacy carriers deploy narrowbody hours toward high-yield Caribbean leisure markets through early spring."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Delta Air Lines Detroit (DTW) to Aruba (AUA) Winter Schedule",
+          "headers": ["Flight", "Route", "Departure / Arrival (Local)", "Frequency"],
+          "rows": [
+            ["DL2705", "DTW to AUA", "07:35 -> 13:45 (~5h 15m)", "Saturdays (from Dec. 19)"],
+            ["DL2688", "AUA to DTW", "15:00 departure", "Saturdays (winter season)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Delta Air Lines News Hub: Winter Caribbean Network", "url": "https://news.delta.com/" },
+      { "label": "Caribbean Journal: Delta Launches First Detroit-Aruba Nonstop", "url": "https://www.caribjournal.com/" }
+    ],
+    "imageCredit": {
+      "author": "formulanone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_N914XJ_Bombardier_CRJ900_DTW0613_(52927003001).jpg"
+    }
+  },
+  {
     "slug": "los-angeles-airport-hits-ground-stop-over-equipment-outage-on-dec-18",
     "title": "Los Angeles Airport Hits Ground Stop Over Equipment Outage on Dec 18",
     "category": "Airports & Operations",
@@ -44,7 +189,13 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-10-05_16_45_17_View_outside_from_inside_Los_Angeles_International_Airport_in_Los_Angeles,_Los_Angeles_County,_California.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-19",
+        "text": "Update (06:11 UTC): FAA and Los Angeles Times confirmed the brief partial ground stop stemmed from a partial radar outage at Southern California TRACON (SCT), primarily restricting unscheduled/general aviation arrivals while scheduled airline service avoided systemic cancellations. The ground stop was lifted around 7:30 p.m. PST and live FAA NAS telemetry confirms normal LAX operations have resumed."
+      }
+    ]
   },
   {
     "slug": "third-party-ai-agents-barred-from-booking-flights-under-new-united-rule",

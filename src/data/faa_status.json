@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-19T03:12:07Z",
-  "faaUpdateTime": "Sat Dec 19 03:11:39 2026 GMT",
-  "observedAt": "2026-12-19T03:11:39Z",
+  "fetchedAt": "2026-12-19T06:12:07Z",
+  "faaUpdateTime": "Sat Dec 19 06:11:39 2026 GMT",
+  "observedAt": "2026-12-19T06:11:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,20 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 2,
+  "activeCount": 6,
+  "delayProgramCount": 1,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "LAX",
-      "type": "Ground Stop",
-      "reason": "equipment outage",
-      "minDelay": "Ground Stop",
-      "maxDelay": "7:30 pm PST",
-      "trend": "Listed",
-      "kind": "delay"
-    },
     {
       "airport": "MIA",
       "type": "Departure Delay",
