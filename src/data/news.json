@@ -1,5 +1,207 @@
 [
   {
+    "slug": "asiana-airlines-ends-38-year-run-as-korean-air-completes-single-aoc-merger",
+    "title": "Asiana Airlines Ends 38-Year Run as Korean Air Completes Single-AOC Merger",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-19T21:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/asiana-airlines-ends-38-year-run-as-korean-air-completes-single-aoc-merger.jpg",
+    "imageAlt": "An Asiana Airlines Airbus A380 widebody aircraft on final approach",
+    "excerpt": "Asiana Airlines flew its final commercial flight OZ1073 from Tokyo Narita to Seoul Incheon on Dec. 16 as Korean Air completed its six-year integration under a single Air Operator Certificate.",
+    "keyTakeaways": [
+      "Asiana Airlines ended nearly 38 years of independent service on Dec. 16, 2026 with final flight OZ1073 from Tokyo Narita (NRT) to Seoul Incheon (ICN).",
+      "South Korea's Ministry of Land, Infrastructure and Transport (MOLIT) issued a unified Air Operator Certificate on Dec. 16, bringing the combined Korean Air operation live on Dec. 17.",
+      "Asiana's OZ flight codes and Star Alliance membership have ended; existing tickets automatically shift to Korean Air KE flight numbers under SkyTeam, while Asiana Club miles can convert to SKYPASS or remain separate for up to 10 years."
+    ],
+    "body": [
+      "Asiana Airlines has ceased independent operations after nearly 38 years, concluding one of Asia's longest-running airline mergers as Korean Air activated a single Air Operator Certificate (AOC) on Dec. 17, 2026, Aviation24.be reported.",
+      "Asiana's final commercial flight, OZ1073 from Tokyo Narita (NRT) to Seoul Incheon (ICN), landed late on Dec. 16 after South Korea's Ministry of Land, Infrastructure and Transport (MOLIT) approved the unified certificate. The milestone caps a six-year integration process that began when Korean Air announced the takeover in November 2020 and acquired a 63.88% controlling stake in Asiana on Dec. 12, 2024.",
+      "For travelers, the transition retires the Asiana brand, its OZ flight designator, and its Star Alliance membership in favor of Korean Air's KE flight numbers and the SkyTeam alliance. Existing Asiana reservations automatically transferred into Korean Air's reservation system without requiring passengers to rebook, though some international terminal check-in counters have shifted to align with Korean Air operations.",
+      "Frequent flyers holding Asiana Club balances have options to transition miles into Korean Air's SKYPASS program or maintain them separately for up to 10 years under the approved integration framework. The combined carrier now operates roughly 230 aircraft serving more than 120 destinations worldwide, consolidating South Korea's two legacy full-service airlines into a single global network."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Korean Air-Asiana Merger: What Changes for Passengers",
+          "headers": ["Travel Element", "Previous (Asiana)", "Unified Operation (Dec. 17+)"],
+          "rows": [
+            ["Flight Code", "OZ (retired after OZ1073)", "KE (Korean Air)"],
+            ["Global Alliance", "Star Alliance", "SkyTeam"],
+            ["Existing Bookings", "Booked on Asiana", "Auto-transferred to KE; no rebooking needed"],
+            ["Loyalty Miles", "Asiana Club", "Convert to SKYPASS or keep separate up to 10 years"],
+            ["Combined Scale", "2 separate full-service carriers", "~230 aircraft across 120+ destinations"]
+          ],
+          "footnote": "Sources: Aviation24.be, MOLIT single-AOC approval, and Korean Air / Asiana passenger transition notices (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Korean Air-Asiana Six-Year Integration Timeline",
+          "items": [
+            { "date": "Nov. 2020", "title": "Acquisition announced", "detail": "Korean Air unveils plan to acquire rival Asiana Airlines." },
+            { "date": "Dec. 12, 2024", "title": "63.88% stake closes", "detail": "Korean Air completes majority equity acquisition after global antitrust reviews." },
+            { "date": "Dec. 16, 2026", "title": "Final flight OZ1073 & single AOC", "detail": "Final Asiana flight lands at ICN from NRT; MOLIT approves unified AOC." },
+            { "date": "Dec. 17, 2026", "title": "Unified Korean Air launch", "detail": "Combined SkyTeam mega-carrier operates under KE codes." }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "An Asiana Airlines Airbus A330 at Seoul Incheon International Airport (ICN), the hub where final flight OZ1073 arrived on Dec. 16, 2026.",
+          "caption": "An Asiana Airlines Airbus A330 at Seoul Incheon International Airport (ICN), the hub where final flight OZ1073 arrived on Dec. 16, 2026.",
+          "source": "G B_NZ / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asiana_A330_HL8293_at_ICN_(28417013196).jpg",
+          "src": "/images/news/fig/asiana-airlines-ends-38-year-run-as-korean-air-completes-single-aoc-merger-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviation24.be: Asiana Airlines Bids Farewell After 38 Years",
+        "url": "https://www.aviation24.be/airlines/asiana-airlines/asiana-airlines-bids-farewell-after-38-years-as-korean-air-completes-merger/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Liam Thompson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Asiana_Airlines_Airbus_A380_HL7635_on_final_approach_at_LAX.jpg"
+    }
+  },
+  {
+    "slug": "fire-hits-safran-landing-systems-plant-in-france-injuring-five-people",
+    "title": "Fire Hits Safran Landing Systems Plant in France, Injuring Five People",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-19T21:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/fire-hits-safran-landing-systems-plant-in-france-injuring-five-people.jpg",
+    "imageAlt": "Main landing gear assembly engineered by Safran Landing Systems for a commercial widebody jet",
+    "excerpt": "A morning fire in a 150-square-meter chemical storage area at Safran's Seveso-classified Molsheim landing-gear and carbon-brake facility injured five people before 71 firefighters contained the blaze.",
+    "keyTakeaways": [
+      "A fire broke out on the morning of Dec. 19, 2026 in a 150-square-meter storage area holding oils, paints, and acids at Safran's Molsheim plant in eastern France.",
+      "Seventy-one firefighters, 35 fire trucks, and roughly 40 police officers contained the blaze; five people, including first responders, suffered minor injuries.",
+      "The high-threshold Seveso facility manufactures aircraft wheels, carbon brakes, hydraulic equipment, and landing gear components for commercial and military programs."
+    ],
+    "body": [
+      "A fire broke out on the morning of Saturday, Dec. 19, 2026, at a high-risk Safran aerospace manufacturing plant in Molsheim, near Strasbourg in eastern France, local officials and Agence France-Presse reported.",
+      "The blaze started in a roughly 150-square-meter storage area containing oils, paints, and acids used in industrial operations, Molsheim Mayor Laurent Furst told AFP. Because the site holds a European Union high-threshold Seveso designation for storing hazardous materials, authorities triggered an emergency response plan and issued an automated shelter-in-place alert for nearby residents.",
+      "Emergency services deployed 71 firefighters, 35 fire trucks, and about 40 police officers to bring the fire under control by late morning, allowing the shelter-in-place order to be lifted. Authorities reported that five people, including first responders, sustained minor injuries, while on-site air monitoring detected no dangerous toxic emissions beyond standard fire residue.",
+      "According to Safran Group, the Molsheim site produces aircraft wheels, carbon brakes, hydraulic equipment, and landing gear components, and performs maintenance for commercial and military platforms including France's Mirage and Rafale fighter jets. French authorities have opened an investigation into the cause of the fire as aerospace suppliers face tight year-end delivery schedules across commercial jet programs."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Safran Molsheim Aerospace Plant Fire (Dec. 19, 2026)",
+          "headers": ["Detail", "Verified Information"],
+          "rows": [
+            ["Facility & Site", "Safran Landing Systems, Molsheim (Alsace, France)"],
+            ["EU Classification", "High-threshold Seveso hazardous-materials site"],
+            ["Origin Area", "~150 sq. m. storage zone with oils, paints, and acids"],
+            ["Products Manufactured", "Aircraft wheels, carbon brakes, hydraulics, landing gear"],
+            ["Emergency Response", "71 firefighters, 35 fire trucks, ~40 police; fire contained"],
+            ["Injuries & Air Quality", "5 minor injuries; no dangerous toxic emissions detected"]
+          ],
+          "footnote": "Sources: Agence France-Presse via Kyiv Independent and Associated Press via KSAT (Dec. 19, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Carbon aircraft brake manufactured by Safran Landing Systems, one of the core components produced at the company's Molsheim plant.",
+          "caption": "Carbon aircraft brake manufactured by Safran Landing Systems, one of the core components produced at the company's Molsheim plant.",
+          "source": "Christel Sasso / CAPA Pictures / Safran / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frein_carbone_du_Boeing_777X.jpg",
+          "src": "/images/news/fig/fire-hits-safran-landing-systems-plant-in-france-injuring-five-people-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Associated Press (via KSAT): Fire Contained at Safran Plant in Eastern France",
+        "url": "https://www.ksat.com/news/2026/12/19/fire-contained-at-a-major-aviation-and-defense-company-in-eastern-france/"
+      },
+      { "label": "Kyiv Independent (via AFP): Fire Breaks Out at Safran Facility in Molsheim", "url": "https://kyivindependent.com/fire-breaks-out-at-major-aviation-defense-company-in-france/" }
+    ],
+    "imageCredit": {
+      "author": "Christel Sasso / CAPA Pictures / Safran",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Train_d%27atterrissage_principal_de_l%27Airbus_A350-900.jpg"
+    }
+  },
+  {
+    "slug": "united-ends-flight-count-path-to-premier-status-and-lifts-1k-to-32000-pqp",
+    "title": "United Ends Flight-Count Path to Premier Status and Lifts 1K to 32,000 PQP",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-19T21:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/united-ends-flight-count-path-to-premier-status-and-lifts-1k-to-32000-pqp.jpg",
+    "imageAlt": "A United Airlines Boeing 787-9 Dreamliner departing San Francisco International Airport",
+    "excerpt": "Starting Jan. 1, 2027, United MileagePlus drops Premier Qualifying Flights entirely, raises Premier 1K to 32,000 PQPs, and limits annual Starter PQP bonuses to co-branded cardholders held by Dec. 31.",
+    "keyTakeaways": [
+      "Effective Jan. 1, 2027, United Airlines eliminates Premier Qualifying Flights (PQFs), making dollar-based Premier Qualifying Points (PQPs) the sole qualification metric alongside a 4-flight United minimum.",
+      "Top-tier Premier 1K jumps from 28,000 PQPs (or 60 flights plus 22,000 PQPs) to a flat 32,000 PQPs, while Silver (6,000), Gold (12,000), and Platinum (18,000) keep their PQP-only thresholds.",
+      "Starter PQP deposits (300 to 1,600 PQPs by tier) will be restricted to elites holding an eligible United co-branded credit card by Dec. 31, 2026."
+    ],
+    "body": [
+      "United Airlines' sweeping overhaul of its MileagePlus frequent flyer program takes effect on Jan. 1, 2027, eliminating flight-segment counts as a path to elite status and raising the spending bar for top-tier Premier 1K flyers, according to program rules reviewed by AFAR and United.",
+      "Under the 2027 qualification rules for 2028 status, United is scrapping Premier Qualifying Flights (PQFs) completely. Previously, frequent short-haul travelers could qualify at lower spending levels by flying 15 to 60 segments a year. Starting in January, Premier status depends solely on Premier Qualifying Points (PQPs) earned through airfare spending, eligible award redemptions, and co-branded credit card spend, plus a minimum of four United or United Express flight segments.",
+      "While Premier Silver (6,000 PQPs), Premier Gold (12,000 PQPs), and Premier Platinum (18,000 PQPs) retain their existing PQP-only thresholds, top-tier Premier 1K rises by 14.3% from 28,000 PQPs to 32,000 PQPs. Road warriors who previously qualified for 1K via the 60-flight and 22,000-PQP hybrid path face a 10,000-PQP jump in required annual spend.",
+      "United is also tightening its annual Starter PQP boost and upgrade pricing. Beginning in 2027, Starter PQP deposits of 300 (Silver), 600 (Gold), 900 (Platinum), and 1,600 (1K) will be granted only to elites who hold an eligible co-branded United credit card by Dec. 31, 2026. Separately, United has moved PlusPoints upgrades for Platinum and 1K members away from fixed charts toward dynamic pricing based on route demand and fare class."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United MileagePlus Premier Qualification: 2026 vs. 2027 Rules",
+          "headers": ["Premier Tier", "2026 Rules (Status for 2027)", "2027 Rules (Effective Jan. 1)", "2027 Starter PQP (Cardholders Only)"],
+          "rows": [
+            ["Premier Silver", "6,000 PQP or 15 PQF + 5,000 PQP", "6,000 PQP only", "300 PQP"],
+            ["Premier Gold", "12,000 PQP or 30 PQF + 10,000 PQP", "12,000 PQP only", "600 PQP"],
+            ["Premier Platinum", "18,000 PQP or 45 PQF + 15,000 PQP", "18,000 PQP only", "900 PQP"],
+            ["Premier 1K", "28,000 PQP or 60 PQF + 22,000 PQP", "32,000 PQP only (+14.3%)", "1,600 PQP"]
+          ],
+          "footnote": "All tiers still require at least 4 United or United Express flight segments. Starter PQP requires holding an eligible United credit card by Dec. 31, 2026. Source: United MileagePlus / AFAR."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "United MileagePlus 2027 PQP-Only Thresholds by Elite Tier",
+          "categories": ["Premier Silver", "Premier Gold", "Premier Platinum", "Premier 1K"],
+          "series": [
+            {
+              "name": "2026 PQP-Only",
+              "data": [6000, 12000, 18000, 28000]
+            },
+            {
+              "name": "2027 PQP-Only",
+              "data": [6000, 12000, 18000, 32000]
+            }
+          ],
+          "footnote": "Source: United Airlines MileagePlus 2027 qualification rules (effective Jan. 1, 2027)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AFAR: United Drops Flight-Based Status and New MileagePlus Math", "url": "https://www.afar.com/magazine/united-drops-flight-based-status-new-mileageplus-math" }
+    ],
+    "imageCredit": {
+      "author": "Bill Abbott",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Boeing_787-9_Dreamliner_departing_SFO_(26804192250).jpg"
+    }
+  },
+  {
     "slug": "tsa-suspends-precheck-gateside-pass-that-let-non-flyers-reach-gates",
     "title": "TSA Suspends PreCheck Gateside Pass That Let Non-Flyers Reach Gates",
     "category": "TSA & Demand",

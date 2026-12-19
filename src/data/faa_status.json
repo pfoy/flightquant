@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-19T18:12:03Z",
-  "faaUpdateTime": "Sat Dec 19 18:11:07 2026 GMT",
-  "observedAt": "2026-12-19T18:11:07Z",
+  "fetchedAt": "2026-12-19T21:12:04Z",
+  "faaUpdateTime": "Sat Dec 19 21:11:43 2026 GMT",
+  "observedAt": "2026-12-19T21:11:43Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,20 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 12,
-  "delayProgramCount": 7,
+  "activeCount": 7,
+  "delayProgramCount": 2,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "RIL",
-      "type": "Ground Stop",
-      "reason": "airport volume",
-      "minDelay": "Ground Stop",
-      "maxDelay": "11:45 am MST",
-      "trend": "Listed",
-      "kind": "delay"
-    },
     {
       "airport": "ASE",
       "type": "Ground Delay",
@@ -45,47 +36,11 @@
       "kind": "delay"
     },
     {
-      "airport": "FLL",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
       "airport": "MIA",
       "type": "Departure Delay",
       "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "OPF",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "RSW",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "TEB",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "1 hour and 31 minutes",
-      "maxDelay": "1 hour and 45 minutes",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
