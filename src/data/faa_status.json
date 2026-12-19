@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-19T12:12:09Z",
-  "faaUpdateTime": "Sat Dec 19 12:11:39 2026 GMT",
-  "observedAt": "2026-12-19T12:11:39Z",
+  "fetchedAt": "2026-12-19T15:12:11Z",
+  "faaUpdateTime": "Sat Dec 19 15:11:17 2026 GMT",
+  "observedAt": "2026-12-19T15:11:17Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,19 +21,37 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 0,
-  "closureCount": 1,
+  "activeCount": 8,
+  "delayProgramCount": 3,
+  "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "SNA",
-      "type": "Airport Closure",
-      "reason": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
-      "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 19 at 14:15 UTC.",
-      "trend": "Closed",
-      "kind": "closure"
+      "airport": "ASE",
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 2 hours and 10 minutes",
+      "maxDelay": "Max 4 hours and 39 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "CLT",
+      "type": "Departure Delay",
+      "reason": "WX:Snow/Ice",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "TEB",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
     },
     {
       "airport": "LAX",
