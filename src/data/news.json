@@ -45,24 +45,38 @@
       {
         "after": 3,
         "figure": {
-          "alt": "Emirates Boeing 777 cabin interior; ongoing 777-9 delays have forced Emirates to extend and retrofit its existing 777 and A380 fleets.",
-          "caption": "Emirates Boeing 777 cabin interior; ongoing 777-9 delays have forced Emirates to extend and retrofit its existing 777 and A380 fleets.",
-          "source": "Mrcool240 / Wikimedia Commons, CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emirates_777_Economy_Sept_2016.jpg",
+          "alt": "Boeing's seventh 777-9 flight-test aircraft taking off on its first flight",
+          "caption": "The seventh 777-9, the jet Boeing uses for extended-operations (ETOPS) and function and reliability testing, on its first flight in July 2026. Boeing said then it aimed to complete certification and deliver the first 777-9 in 2027.",
+          "source": "Boeing (Marian Lockhart photo)",
+          "sourceUrl": "https://www.boeing.com/features/2026/07/seventh-777-9-completes-first-flight",
           "src": "/images/news/fig/emirates-drops-boeing-777-9-from-2027-schedule-after-ge9x-seal-delay-3.jpg"
         }
       }
     ],
     "sources": [
-      { "label": "The Air Current: Emirates Removes Boeing 777-9 From 2027 Schedule", "url": "https://theaircurrent.com/" },
-      { "label": "Boeing 777X Commercial Program Overview", "url": "https://www.boeing.com/commercial/777x" }
+      {
+        "label": "The Air Current: Emirates removes 777-9 from its 2027 planning with Boeing jet's debut shrouded in uncertainty (Dec. 18, 2026)",
+        "url": "https://theaircurrent.com/airlines/emirates-removes-777-9-from-2027-planning-boeing-uncertainty/"
+      },
+      { "label": "Boeing 777X Commercial Program Overview", "url": "https://www.boeing.com/commercial/777x" },
+      {
+        "label": "Paddle Your Own Kanoo: Emirates Gives Up Hope of Receiving Long-Delayed Boeing 777X Airplanes Next Year (Dec. 18, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/18/emirates-gives-up-hope-of-receiving-long-delayed-boeing-777x-airplanes-next-year/"
+      },
+      { "label": "Boeing: Seventh 777-9 completes first flight (July 29, 2026)", "url": "https://www.boeing.com/features/2026/07/seventh-777-9-completes-first-flight" }
     ],
     "imageCredit": {
       "author": "AlexanderCraker",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_777-9_front_view.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-19",
+        "text": "Sourcing clarified: The Air Current's report, by Jon Ostrower and Julie Johnsson, was published Dec. 18, 2026. In his email to The Air Current, Emirates President Sir Tim Clark also wrote: \"We continue to be patient with our friends in Boeing and GE,\" despite \"the multiple bumps in the road to certification.\" The Air Current reported that GE informed US regulators and Boeing the previous week, and confirmed on Sunday, Dec. 13, that a simpler modification of the current seal design did not fix the durability problem. Paddle Your Own Kanoo, which relayed The Air Current's report, noted Emirates has ordered 270 777X aircraft. Boeing's last stated target, in its Oct. 27 quarterly filing, remains a first 777-9 delivery in 2027; neither Boeing nor GE has given a new date."
+      }
+    ]
   },
   {
     "slug": "miami-airport-network-outage-slows-baggage-handling-amid-holiday-rain",
@@ -73,19 +87,27 @@
     "author": "FlightQuant Airports & Operations Desk",
     "image": "/images/news/miami-airport-network-outage-slows-baggage-handling-amid-holiday-rain.jpg",
     "imageAlt": "Miami International Airport (MIA) terminal concourse and ramp operations",
-    "excerpt": "A facility-wide network outage at Miami International Airport on December 18 slowed baggage handling and check-in queues during heavy holiday rain as FAA delays also hit DFW and Vancouver.",
+    "excerpt": "A network outage at Miami International Airport on December 18 knocked out baggage check-in and claim units, worst at American Airlines' counters, during heavy holiday rain.",
     "keyTakeaways": [
-      "Miami International Airport (MIA) officials reported a facility-wide network outage on the afternoon of December 18 affecting terminal infrastructure and baggage handling systems.",
+      "Miami International Airport said a network outage on the afternoon of December 18 was affecting operations, including its baggage handling system; American Airlines' counters were hit hardest (NBC 6, WSVN).",
       "The technical failure collided with South Florida rain and thunderstorms that dropped MIA into IFR and MVFR ceilings (8 miles visibility, light rain at 23:53 UTC) and triggered FAA departure queues.",
       "Separate FAA NAS telemetry at 00:11 UTC on December 19 showed active Ground Delay Programs at Dallas/Fort Worth (DFW, avg 28 min / max 93 min) and Vancouver (YVR, avg 30 min / max 58 min)."
     ],
     "body": [
-      "Holiday travelers moving through Miami International Airport (MIA) ran into compounding disruptions on Friday afternoon, December 18, 2026, after a facility-wide network outage slowed baggage handling systems and stretched terminal check-in lines, according to airport advisories and local reporting by NBC 6.",
-      "Airport officials warned passengers to expect longer queues and delayed luggage processing while technicians worked to restore terminal network infrastructure during one of the busiest pre-Christmas travel days of the year.",
+      "Holiday travelers at Miami International Airport (MIA) ran into long lines on Friday afternoon, December 18, 2026, after a network outage hit the airport's baggage handling system. MIA's travel advisory on X said \"a network outage is currently affecting operations, including our baggage handling system\" and asked travelers to allow extra time.",
+      "The worst of it was at American Airlines, MIA's largest carrier. NBC 6 reported that the main bag belt behind American's check-in counters stopped, leaving only the belt in Zone 5 working, so passengers from both sides of the terminal dropped bags there while American staff carried bags by hand. WSVN reported that some baggage check-in and claim units went down, that flights were not delayed because of it, and later that the system had been repaired. Neither the airport nor American has given a cause or an exact restoration time.",
       "Weather compounded the operational strain across South Florida. Heavy afternoon rain and thunderstorms briefly pushed MIA into Instrument Flight Rules (IFR) ceilings before easing to Marginal VFR (MVFR) with light rain and 1,100-foot broken clouds at 23:53 UTC, according to NOAA Aviation Weather Center METAR telemetry. Earlier Friday evening, FAA air traffic managers held MIA departures under 31 to 45 minute volume and traffic-management delays.",
       "Elsewhere across North America as of 00:11 UTC on Saturday, December 19, live FAA NAS telemetry showed two active Ground Delay Programs: Dallas/Fort Worth International (DFW) averaging 28 minutes (maximum 1 hour 33 minutes) and Vancouver International (YVR) averaging 30 minutes (maximum 58 minutes)."
     ],
     "visuals": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/iflymia/status/2133987997385142591",
+          "caption": "Miami International Airport's Dec. 18 travel advisory on the network outage. Verified via publish.twitter.com/oembed (author: Miami Int'l Airport, @iflymia)."
+        }
+      },
       {
         "after": 2,
         "table": {
@@ -100,7 +122,16 @@
       }
     ],
     "sources": [
-      { "label": "Miami International Airport (MIA) Operations & Travel Advisories", "url": "https://www.miami-airport.com/" },
+      { "label": "Miami International Airport (@iflymia) on X: travel advisory, Dec. 18, 2026", "url": "https://x.com/iflymia/status/2133987997385142591" },
+      {
+        "label": "NBC 6 South Florida: Network outage causes issues checking in bags at American Airlines counter at MIA",
+        "url": "https://www.nbcmiami.com/news/local/apparent-issue-checking-in-bags-at-american-airlines-counter-at-mia-its-a-pain/3902270/"
+      },
+      {
+        "label": "WSVN 7News: Miami International Airport experiences baggage check-in, claim system outage",
+        "url": "https://wsvn.com/news/local/miami-dade/miami-international-airport-experiences-baggage-check-in-claim-system-outage/"
+      },
+      { "label": "The Contrail: A network outage knocked out Miami airport's baggage system on a huge travel day", "url": "https://www.thecontrail.org/miami-airport-outage-baggage-system/" },
       { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
       { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
     ],
@@ -109,7 +140,13 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miami_International_Airport_(MIA)_June_2024_(9).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-19",
+        "text": "Corrected and updated Dec. 19: the story now cites Miami International Airport's Dec. 18 advisory on X (about 1:09 p.m. ET) and reporting by NBC 6 and WSVN. An earlier version called the outage facility-wide, which no source said. WSVN reported the system was later repaired; The Contrail reported the FAA had no delay program at Miami as of 1:30 p.m. ET."
+      }
+    ]
   },
   {
     "slug": "travelers-buying-jetblues-79-bluehouse-pass-face-strict-no-refund-rule",
@@ -993,6 +1030,14 @@
       {
         "label": "VisaVerge: Washington governor asks 11 airlines to urge ICE to end airport enforcement",
         "url": "https://www.visaverge.com/airlines/washington-governor-asks-11-airlines-urge-ice-end-airport/"
+      },
+      {
+        "label": "KUOW: Father wins release after Sea-Tac ICE arrest, reluctant to leave daughter still in detention (Dec. 16, 2026)",
+        "url": "https://kuow.org/immigration/2026-12-16/father-arrested-by-ice-at-sea-tac-to-be-released-daughter-remains-in-custody"
+      },
+      {
+        "label": "Complaint: Venezuelan Association of Massachusetts et al. v. TSA et al., D. Mass. No. 1:26-cv-15574 (Dec. 18, 2026)",
+        "url": "https://cdn.craft.cloud/5cd1c590-65ba-4ad2-a52c-b55e67f8f04b/assets/media/Programs/Immigrant-Rights/VAM-et-al-v-TSA-et-al-261218_IR.pdf"
       }
     ],
     "imageCredit": {
@@ -1005,6 +1050,14 @@
       {
         "date": "2026-12-13",
         "text": "Corrected: an earlier version described the two people detained as Washington residents and said Ferguson's letter acknowledged the state lacks authority over federal officers. Neither is supported by the sources; the no-jurisdiction statement came from the governor's office. The headline now says Ferguson asked airlines to press federal officials, not to halt ICE themselves."
+      },
+      {
+        "date": "2026-12-16",
+        "text": "On Wednesday, Dec. 16, a judge in the courtroom at the Tacoma detention center granted Ricardo Larrondo Mendoza, 56, release on a $15,000 bond, KUOW reported; his attorney, Olia Catala, said the family would pay it. Immigration Judge Traci Winder denied bond for his daughter, Sofia Larrondo Hernandez Mejia, 25, finding her a flight risk, and she remains in custody. Both have pending habeas corpus petitions in federal court. DHS alleges both overstayed visas; their lawyers say both are pursuing legal status and neither has a criminal record."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "The SEA arrest is one of the cases cited in a federal lawsuit filed Dec. 18 in Boston by six unions and immigrant groups, including the Association of Flight Attendants-CWA, against TSA, ICE and DHS (Venezuelan Association of Massachusetts et al. v. TSA et al., No. 1:26-cv-15574). The suit asks the court to stop TSA from sharing Secure Flight passenger data with ICE for airport arrests. FlightQuant covers it in a separate story."
       }
     ]
   },
@@ -4220,6 +4273,10 @@
       {
         "date": "2026-12-17",
         "text": "Wednesday, Dec. 16: TSA screened 2,200,528 people, down 3.1% from 2,271,960 on the same weekday a year earlier (Wednesday, Dec. 17, 2025). For the seven days through Dec. 16, checkpoints handled 15,754,364 travelers versus 16,803,513 a year earlier (-6.2%), and Dec. 1-16 totals 35,272,506 versus 37,251,506 (-5.3%), FlightQuant calculated from TSA's daily figures."
+      },
+      {
+        "date": "2026-12-19",
+        "text": "Thursday, Dec. 17: TSA screened 2,580,921 people, December's busiest day so far, but still 2.1% fewer than the 2,637,016 on the same weekday a year earlier (Thursday, Dec. 18, 2025). The seven days through Dec. 17 total 15,852,487 vs 16,855,615 a year earlier (-6.0%), and Dec. 1-17 totals 37,853,427 vs 39,888,522 (-5.1%), by FlightQuant's sums of TSA daily data."
       }
     ]
   },
@@ -5151,7 +5208,15 @@
         "label": "View from the Wing: American Airlines overhauls AAdvantage for 2027 (Dec. 16, 2026)",
         "url": "https://viewfromthewing.com/american-airlines-overhauls-aadvantage-for-2027-credit-cards-get-you-status-non-elites-earn-40-fewer-miles/"
       },
-      { "label": "One Mile at a Time: Oneworld Cracks Down On Lounge Access: No More \"Double Dipping\" (Dec. 16, 2026)", "url": "https://onemileatatime.com/news/oneworld-cracks-down-lounge-access/" }
+      { "label": "One Mile at a Time: Oneworld Cracks Down On Lounge Access: No More \"Double Dipping\" (Dec. 16, 2026)", "url": "https://onemileatatime.com/news/oneworld-cracks-down-lounge-access/" },
+      {
+        "label": "View from the Wing: American Airlines Is Giving Away Elite Status (Dec. 18, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-is-giving-away-elite-status-will-you-soon-need-it-to-book-business-class-with-miles/"
+      },
+      {
+        "label": "Points Insider: American Airlines Is Overhauling AAdvantage in 2027 (Dec. 16, 2026)",
+        "url": "https://www.pointsyeah.com/insider/news/american-airlines-aadvantage-program-changes-2027"
+      }
     ],
     "imageCredit": {
       "author": "4300streetcar",
@@ -5163,6 +5228,10 @@
       {
         "date": "2026-12-16",
         "text": "American also changed how elite members get into its lounges. From January 2027, members using elite status for lounge entry must have their AAdvantage number or eligible oneworld frequent flyer number on the reservation so it shows on the boarding pass, and physical or digital status cards will no longer be accepted, according to One Mile at a Time. In practice, a traveler can no longer credit a flight to one program while using status in another program to enter the lounge. Eligible credit cardholders and Admirals Club members keep access as before. American told One Mile at a Time the change aligns with practices already in place at some oneworld member airlines."
+      },
+      {
+        "date": "2026-12-18",
+        "text": "American confirmed to View from the Wing on Dec. 18 that every primary AAdvantage co-branded cardmember, including holders of the no-annual-fee Citi AAdvantage MileUp card, gets at least Silverbird status as long as the card account stays open. Silverbird will not carry oneworld Ruby status, American told Points Insider; Gold remains the lowest AAdvantage tier with oneworld status and its partner benefits. Some commentators have speculated that airlines could eventually require elite status to book business-class awards, but View from the Wing noted American has announced no status requirement for awards."
       }
     ]
   },
@@ -7499,5 +7568,531 @@
         "url": "https://www.wafb.com/2026/11/25/family-members-killed-plane-crash-off-mississippi-gulf-coast-were-heading-home-thanksgiving/"
       }
     ]
+  },
+  {
+    "slug": "investigators-urge-airbus-fire-switch-swap-as-faa-rule-for-1-996-us-jets-waits",
+    "title": "Investigators Urge Airbus Fire Switch Swap as FAA Rule for 1,996 US Jets Waits",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-19T01:12:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/investigators-urge-airbus-fire-switch-swap-as-faa-rule-for-1-996-us-jets-waits.jpg",
+    "imageAlt": "Frontier Airlines Airbus A320neo N389FR on final approach at Baltimore-Washington International Airport",
+    "excerpt": "New Zealand's accident investigators say a faulty Airbus engine fire switch can release by itself and shut down an engine with no fire, and that current inspections can miss damaged switches. In the US, an FAA airworthiness directive that would cover 1,996 A320-family jets was proposed in September and has not been finalized.",
+    "keyTakeaways": [
+      "New Zealand's Transport Accident Investigation Commission (TAIC) published its final report on Dec. 10, 2026, finding it \"virtually certain\" that a fire switch released by itself and shut down an engine on Air New Zealand flight NZ249 on Dec. 1, 2024.",
+      "TAIC says the same switch design is fitted to 13,651 Airbus aircraft across the A320, A330, A340, A350 and A380 families, and that the number of switches at risk is unknown. It asked EASA to find and replace them and Airbus to finish a redesign.",
+      "The FAA's proposed rule of Sept. 3, 2026 would cover all A318, A319, A320 and A321 jets on the US register, which it estimated at 1,996: 125 needing a fire panel replacement and 1,871 needing an inspection. No final rule had been published in the Federal Register as of Dec. 19.",
+      "Frontier's whole fleet of 164 A320-family jets falls under the proposal, as does every other US-registered A320-family jet. Neither TAIC nor the FAA has said how many Frontier aircraft carry affected panels."
+    ],
+    "body": [
+      "New Zealand's Transport Accident Investigation Commission (TAIC) says engine fire switches on Airbus jets can release by themselves and shut down an engine when there is no fire, and that the inspections regulators have ordered so far can miss damaged switches. In its final report, published Dec. 10, 2026, TAIC recommended that the European Union Aviation Safety Agency (EASA) identify the switches at risk and require their replacement as soon as practicable. In the United States, the FAA proposed its own airworthiness directive for the A320 family on Sept. 3, 2026; as of Dec. 19 the Federal Register showed no final rule.",
+      "The inquiry began with Air New Zealand flight NZ249 from Wellington to Sydney on Dec. 1, 2024. The Airbus A320neo, registration ZK-NHA, had been cruising at 36,000 feet for about 15 minutes when engine 2 began rolling back, according to the report. The crew ran the engine shutdown checklist, declared an emergency and diverted to Auckland, where they landed safely with 142 passengers and six crew. After landing, maintenance staff found the engine 2 fire switch in the released position. Neither pilot recalled pushing it, and none of the checklists the crew used called for it.",
+      "TAIC found it \"virtually certain\" that the switch released by itself, a term the commission defines as more than 99% probability. It could not determine what triggered the release, but it found four features of the switch design that increased the risk: low torsional resistance of the latch, variation in latch position, a retention pin susceptible to chamfer, and a lack of redundancy. Airbus told the commission that releasing the fire push button \"isolates the electrical, bleed and hydraulic systems, as well as the fuel supply to the engine.\"",
+      "The report says the current fix does not reach every bad switch. EASA's directive, now AD 2025-0274R1, required replacement of 125 fire panels identified by serial number within six months of Nov. 6, 2025, and an external inspection of all other A320-family fire panels within 24 months. The listed panels had been repaired at one workshop, Zodiac Aero Electric in Niort, France. TAIC said panels repaired elsewhere, or with no outward damage, could still hold damaged switches. On Feb. 19, 2026, an Airbus A350-1000, G-XWBR, had an engine roll back after a fire switch released; the retention pin was bent 4.5 degrees from its nominal position, but the panel showed no visible damage.",
+      "TAIC also examined the chance of both engine switches releasing at once. Airbus told the commission on May 27, 2026 that a dual shutdown from this issue is \"considered extremely improbable.\" But of 82 panels returned to switch maker Safran Electronics & Defense and inspected as of June 8, 2026, four had more than one of their three switches out of tolerance, and TAIC concluded that the self-release of two engine fire switches in one panel could occur. Airbus issued a Flight Operations Transmission on July 22, 2026 telling crews what to do if an engine shuts down with no sign of a malfunction, and TAIC said that guidance addressed the pilot-procedure gap.",
+      "TAIC issued two recommendations on Nov. 25, 2026: that EASA take all necessary action to identify the switches at risk and require their replacement as soon as practicable, and that Airbus work with Safran to complete the review and improvement of the switch design. Airbus told TAIC in July that a redesigned switch with a stronger pin and a guard that holds a released button in place is expected to be certified by the end of 2026 and to be available in service and on new aircraft during 2027. EASA told the commission on Oct. 30 that it is assessing whether to mandate replacing the old design with the new one.",
+      "In the US, the FAA's proposed directive (Docket FAA-2026-8795) would apply to all Airbus A318, A319, A320 and A321 models certificated by the FAA and would require operators to comply with EASA AD 2025-0274R1. The FAA estimated it would affect 1,996 US-registered airplanes: 125 needing a fire panel replacement, at $13,097 in parts plus 3 work-hours each, and 1,871 needing a panel inspection of up to 7 work-hours plus a report of the results. Under the proposal, the compliance clocks would run from the FAA rule's own effective date, not from EASA's. Comments closed on Oct. 19. TAIC's list of earlier self-release events includes a US-registered A320, N517JB, on Aug. 2, 2016, where the panel could not be retrieved for examination.",
+      "A Dec. 18 TheTravel article said all Frontier Airlines passengers fly on planes at risk of the glitch. Frontier operates only A320-family jets, 164 as of Sept. 30, 2026 according to its third-quarter earnings release (6 A320ceo, 68 A320neo, 21 A321ceo and 69 A321neo), so every Frontier aircraft is within the scope of the FAA proposal. The same is true of every A320-family jet on the US register, whichever airline flies it. Neither TAIC nor the FAA has said which, or how many, Frontier aircraft carry one of the affected panels, and none of the events in TAIC's report involved Frontier. TheTravel reported that Frontier has not announced any cancellations or delays tied to the issue."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Findings page of TAIC final report AO-2024-007 on the ZK-NHA engine shutdown",
+          "caption": "TAIC's findings (report page 33): the engine 2 shutdown on ZK-NHA was virtually certainly caused by the fire switch releasing by itself, EASA's directive did not capture all switches with damaged pins, and two switches in one panel could release.",
+          "source": "Transport Accident Investigation Commission, final report AO-2024-007 (Dec. 10, 2026)",
+          "sourceUrl": "https://taic.org.nz/inquiry/ao-2024-007",
+          "src": "/images/news/fig/investigators-urge-airbus-fire-switch-swap-as-faa-rule-for-1-996-us-jets-waits-1.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The number of aircraft fitted with this design is known. The number of switches at risk is not. This matters because mandated inspections can miss damaged fire switches, leaving the risk of uncommanded release unmitigated.",
+          "attribution": "Louise Cook",
+          "role": "Chief Investigator of Accidents, Transport Accident Investigation Commission"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Fire switch self-release events listed by TAIC. Source: TAIC final report AO-2024-007, Table 1 (Dec. 10, 2026).",
+          "headers": ["Date", "Aircraft", "Registration", "Finding"],
+          "rows": [
+            ["May 27, 2016", "Airbus A320", "JY-AYW", "Pin damaged by unapproved tool"],
+            ["Aug. 2, 2016", "Airbus A320", "N517JB", "Panel not retrieved; damage suspected"],
+            ["June 23, 2021", "Airbus A320", "F-HBNL", "Bent retention pin, panel damaged"],
+            ["Oct. 23, 2023", "Airbus A321", "CS-TJL", "Bent retention pin, panel damaged"],
+            ["Oct. 29, 2024", "Airbus A320", "HZ-NS67", "Bent retention pin, panel damaged"],
+            ["Dec. 1, 2024", "Airbus A320neo", "ZK-NHA", "Self-release virtually certain"],
+            ["Feb. 19, 2026", "Airbus A350-1000", "G-XWBR", "Pin bent 4.5 degrees, no visible damage"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "What happens next. Sources: TAIC final report AO-2024-007 (paras 3.33, 5.12-5.13, 6.3-6.4); FAA proposed AD, 91 FR 56601 (Sept. 3, 2026).",
+          "headers": ["Step", "Who", "Timing"],
+          "rows": [
+            ["Replace 125 listed A320-family fire panels", "EASA AD operators", "Within 6 months of Nov. 6, 2025"],
+            ["Inspect all other A320-family fire panels", "EASA AD operators", "Within 24 months of Nov. 6, 2025"],
+            ["US directive for 1,996 jets", "FAA", "Proposed Sept. 3, 2026; final rule not yet published"],
+            ["Redesigned switch certified", "Airbus and Safran", "Expected by end of 2026"],
+            ["New switch in service and on new jets", "Airbus", "During 2027"],
+            ["Decide on mandatory switch replacement", "EASA", "Under assessment (Oct. 30, 2026)"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "figure": {
+          "alt": "Federal Register page with the FAA's proposed Airbus A318-A321 fire switch airworthiness directive text",
+          "caption": "The FAA's proposed directive applies to all A318, A319, A320 and A321 models it certificates and says a self-releasing engine fire switch could cause an in-flight engine shutdown and reduce airplane controllability.",
+          "source": "FAA proposed AD, Docket FAA-2026-8795, 91 FR 56601 (Sept. 3, 2026)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/09/03/2026-18072/airworthiness-directives-airbus-sas-airplanes",
+          "src": "/images/news/fig/investigators-urge-airbus-fire-switch-swap-as-faa-rule-for-1-996-us-jets-waits-5.jpg"
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Air New Zealand A320neo ZK-NHA, the jet whose engine shut down in cruise on flight NZ249 on Dec. 1, 2024",
+          "caption": "Air New Zealand A320neo ZK-NHA, the jet whose engine shut down in cruise on flight NZ249 on Dec. 1, 2024",
+          "source": "Bidgee / Wikimedia Commons, CC BY-SA 3.0 au",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_(ZK-NHA)_Airbus_A320-271N_taxiing_at_Sydney_Airport.jpg",
+          "src": "/images/news/fig/investigators-urge-airbus-fire-switch-swap-as-faa-rule-for-1-996-us-jets-waits-6.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TAIC: Final report AO-2024-007, Airbus A320-271N neo ZK-NHA uncommanded engine shutdown (Dec. 10, 2026)",
+        "url": "https://taic.org.nz/sites/default/files/reports/2026-12/AO-2024-007%20Final%20Report_0.pdf"
+      },
+      { "label": "TAIC: Inquiry AO-2024-007 page and safety recommendations 036/26 and 037/26", "url": "https://taic.org.nz/inquiry/ao-2024-007" },
+      {
+        "label": "TAIC: Identify and replace Airbus fire switches at risk of causing uncommanded engine shutdown (media release, Dec. 10, 2026)",
+        "url": "https://taic.org.nz/news/identify-and-replace-airbus-fire-switches-risk-causing-uncommanded-engine-shutdown-taic-urges"
+      },
+      {
+        "label": "Federal Register: FAA proposed AD for Airbus SAS airplanes, Docket FAA-2026-8795 (Sept. 3, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/09/03/2026-18072/airworthiness-directives-airbus-sas-airplanes"
+      },
+      { "label": "EASA: AD 2025-0274R1", "url": "https://ad.easa.europa.eu/ad/2025-0274R1" },
+      {
+        "label": "Frontier Group Holdings: Third-quarter 2026 earnings release (Oct. 28, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1670076/000167007626000102/frontier_earningsreleasexq.htm"
+      },
+      {
+        "label": "TheTravel: All Frontier Airlines passengers fly on planes investigators now say are at risk of an engine shutdown glitch (Dec. 18, 2026)",
+        "url": "https://www.thetravel.com/all-frontier-airlines-passengers-fly-on-planes-investigators-now-say-are-at-risk-of-an-engine-shutdown-glitch/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_Airlines_Airbus_A320neo_N389FR_BWI_MD1.jpg"
+    }
+  },
+  {
+    "slug": "man-without-boarding-pass-delays-hawaiian-honolulu-la-flight-by-5-hours",
+    "title": "Man Without Boarding Pass Delays Hawaiian Honolulu-LA Flight by 5 Hours",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T01:13:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/man-without-boarding-pass-delays-hawaiian-honolulu-la-flight-by-5-hours.jpg",
+    "imageAlt": "Hawaiian Airlines Airbus A330-200 N396HA taxiing at Los Angeles International Airport after a flight from Honolulu, December 2024. File photo, not the aircraft involved.",
+    "excerpt": "Hawaiian Airlines Flight 810 from Honolulu to Los Angeles went back to the gate on Dec. 16 after a passenger reported a man hiding in a lavatory who had apparently boarded without a boarding pass. The man was arrested on an outstanding bench warrant and the flight left about five hours late.",
+    "keyTakeaways": [
+      "Flight 810, scheduled to leave Honolulu at 8:05 a.m. on Wednesday, Dec. 16, returned to the gate while taxiing, according to Alaska Airlines' flight status page.",
+      "A passenger told a flight attendant a man had been in a lavatory for 10 to 15 minutes; she says he walked past the agent scanning boarding passes at the gate, View from the Wing reported.",
+      "The aircraft was searched, the crew was changed and the man was arrested on an outstanding bench warrant. The flight was delayed about five hours.",
+      "The same plane's return trip, Flight 809 from Los Angeles, was due in Honolulu at 9:12 p.m. and landed at about 1:34 a.m. Thursday, roughly 4 hours 22 minutes late."
+    ],
+    "body": [
+      "A Hawaiian Airlines flight from Honolulu to Los Angeles returned to the gate on the morning of Wednesday, Dec. 16, after a passenger alerted the crew to a man who had apparently boarded without a boarding pass and was hiding in a lavatory. Flight 810 was scheduled to depart Honolulu at 8:05 a.m., and Alaska Airlines' flight status page lists it as \"Returned to gate,\" with the delay put down to \"operational difficulties.\"",
+      "The passenger, Lynette Smith Atuaia, said a man who had been walking the aisle went into a lavatory and stayed there for 10 to 15 minutes, according to View from the Wing, the travel site run by Gary Leff, which drew on her social media posts and a report by Honolulu station KHON2. She told a flight attendant as the plane began to taxi. A flight attendant knocked and told the man to come out, and he walked to the front of the aircraft.",
+      "The plane went back to the gate and everyone got off. Crews searched the aircraft and flushed the lavatory system, the airline brought in a new crew, and the man was arrested on an outstanding bench warrant, View from the Wing reported. The flight then left for Los Angeles about five hours late. Atuaia said she received a $12 food voucher for the delay, and that meals she had preordered were taken off the plane without notice.",
+      "How the man got on board has not been explained. Atuaia wrote that at the gate he simply walked past the agent scanning boarding passes. Leff noted that TSA checkpoints check ID against a reservation, and suggested the man may have held a ticket for a different flight and cleared screening normally. That is a theory, not a finding: neither the airline nor the TSA has said whether he had any ticket or which check failed, and FlightQuant found no statement on Alaska Airlines' newsroom as of Dec. 19. Who made the arrest and what charges, if any, he faces beyond the warrant have not been confirmed in the sources FlightQuant could read.",
+      "The delay carried over to the evening. The aircraft was due to operate Flight 809 from Los Angeles back to Honolulu at 5:10 p.m., scheduled to arrive at 9:12 p.m. Alaska's status page shows that flight \"Arrived delayed\" because of \"a late inbound aircraft,\" and View from the Wing reported it landed at about 1:34 a.m. Thursday. That is roughly 4 hours 22 minutes behind schedule, by FlightQuant's calculation.",
+      "Under the Department of Transportation's refund rule, a departure or arrival delay of 3 hours or more on a domestic flight counts as a significant change, and a passenger who chooses not to fly is owed a refund, within 7 business days for card payments. Meal vouchers such as the $12 one Atuaia received are set by the airline's own policy."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Hawaiian Airlines Flight 810 and the return Flight 809, Dec. 16-17, 2026 (local times). Sources: Alaska Airlines flight status pages for flights 810 and 809 on Dec. 16, 2026; View from the Wing (actual arrival, delay length, voucher).",
+          "headers": ["When", "Flight", "What happened"],
+          "rows": [
+            ["Wed. 8:05 a.m. HST (scheduled)", "810 Honolulu-Los Angeles", "Scheduled departure"],
+            ["Wed. morning, during taxi", "810", "Passenger reports man in lavatory; jet returns to gate"],
+            [
+              "Wed. morning",
+              "810",
+              "Aircraft searched, crew changed, man arrested on bench warrant"
+            ],
+            ["Wed., about 5 hours late", "810", "Departs for Los Angeles"],
+            ["Wed. 5:10 p.m. PST (scheduled)", "809 Los Angeles-Honolulu", "Scheduled departure on the same aircraft"],
+            ["Wed. 9:12 p.m. HST (scheduled)", "809", "Scheduled arrival"],
+            ["Thu. about 1:34 a.m. HST", "809", "Actual arrival, about 4 h 22 min late"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: Passenger helps catch Hawaiian Airlines stowaway in lavatory (Dec. 18, 2026)",
+        "url": "https://viewfromthewing.com/passenger-helps-catch-hawaiian-airlines-stowaway-in-lavatory-gets-5-hour-delay-and-a-12-food-voucher/"
+      },
+      { "label": "Alaska Airlines: Flight 810 status, Honolulu to Los Angeles, Dec. 16, 2026", "url": "https://www.alaskaair.com/status/810/2026-12-16" },
+      { "label": "Alaska Airlines: Flight 809 status, Los Angeles to Honolulu, Dec. 16, 2026", "url": "https://www.alaskaair.com/status/809/2026-12-16" },
+      { "label": "U.S. DOT: Automatic refund rule, 14 CFR Part 260", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawaiian_Airlines_A330-243,_N396HA,_MSN_1488_(01_2014),_as_HA_10_Honolulu_(HNL)_-_Los_Angeles_(LAX),_Flight_time_4_49_(54205757792).jpg"
+    }
+  },
+  {
+    "slug": "flight-attendants-and-5-other-groups-sue-tsa-and-ice-over-passenger-data-sharing",
+    "title": "Flight Attendants and 5 Other Groups Sue TSA and ICE Over Passenger Data Sharing",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-19T01:16:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/flight-attendants-and-5-other-groups-sue-tsa-and-ice-over-passenger-data-sharing.jpg",
+    "imageAlt": "Illustration: travelers queue at a busy US airport security checkpoint",
+    "excerpt": "Six unions and immigrant groups, including the Association of Flight Attendants-CWA, sued TSA, ICE and DHS in Boston federal court on Dec. 18, asking a judge to stop TSA from sharing Secure Flight passenger data with ICE for arrests at airports and to set aside ICE's policy of arresting lawfully present travelers at airports.",
+    "keyTakeaways": [
+      "The suit, Venezuelan Association of Massachusetts et al. v. Transportation Security Administration et al., No. 1:26-cv-15574, was filed Dec. 18, 2026 in the US District Court for the District of Massachusetts.",
+      "Plaintiffs: the Venezuelan Association of Massachusetts, UndocuBlack Network, Make the Road New York, the Association of Flight Attendants-CWA, the American Federation of Teachers and the Service Employees International Union.",
+      "The complaint says ICE and TSA signed a data-sharing agreement on May 29, 2025, and that the redacted agreement states \"ICE will store information obtained from TSA in its data repository.\"",
+      "The plaintiffs ask the court to bar the use of Secure Flight Passenger Data for civil immigration enforcement. FlightQuant found no public response to the suit from TSA, ICE or DHS as of Dec. 19."
+    ],
+    "body": [
+      "Six unions and immigrant rights groups sued the Transportation Security Administration, Immigration and Customs Enforcement and the Department of Homeland Security on Friday, Dec. 18, 2026, over the government's use of airline passenger data to arrest people at airports. The complaint, filed in the US District Court for the District of Massachusetts in Boston, is Venezuelan Association of Massachusetts et al. v. Transportation Security Administration et al., case No. 1:26-cv-15574.",
+      "The plaintiffs are the Venezuelan Association of Massachusetts, UndocuBlack Network, Make the Road New York, the Association of Flight Attendants-CWA (AFA), the American Federation of Teachers and the Service Employees International Union. They are represented by the Asian Law Caucus, American Oversight and the law firm Covington & Burling. The defendants include TSA Administrator David P. Cummins, ICE Acting Director David J. Venturella and DHS Secretary Markwayne Mullin, each sued in an official capacity.",
+      "The case turns on Secure Flight, the TSA program that checks every domestic air traveler against terrorism watch lists. Under federal rules (49 CFR 1560), airlines must send TSA each passenger's full name, date of birth, sex, redress or Known Traveler Number, passport information and itinerary before departure. The itinerary covers the departure and arrival airports, the airline, the flight number and the scheduled times. TSA compares that data against the No Fly and Selectee lists. The complaint argues the rules limit the data to flight safety and counterterrorism.",
+      "According to the complaint, ICE entered a data-sharing arrangement with TSA on May 29, 2025, to obtain air travelers' itinerary data. The public learned of it from New York Times reporting in December 2025, the complaint says, and a redacted copy of the Memorandum of Agreement was produced in July 2026 in a separate records lawsuit that American Oversight filed in January 2026. The complaint quotes the agreement as saying \"ICE will store information obtained from TSA in its data repository,\" and contrasts that with January 2026 testimony by then-acting TSA Administrator Ha Nguyen McNeill, who told a House committee, \"We don't send the information to ICE. We help ICE check against information.\"",
+      "The suit also challenges what it calls ICE's Airport Arrest Policy. Starting around July 2026, the complaint says, ICE began targeting people at airports who first entered the country on a valid visa that has since expired, including people with pending asylum claims, applications to adjust status or other forms of lawful presence. The Asian Law Caucus said in its announcement that ICE airport arrests rose \"by as much as 800% in a single month\" after the policy took effect. That is the plaintiffs' figure; the complaint cites Deportation Data Project numbers that it says run only through early August 2026.",
+      "The legal claims are brought under the Administrative Procedure Act. The complaint argues the data sharing is arbitrary and capricious, exceeds the authority Congress gave TSA for Secure Flight, and is contrary to the Privacy Act and DHS's own policy for handling personal information. It argues the arrest policy breaks with past practice and conflicts with the Immigration and Nationality Act and DHS regulations. The plaintiffs ask the court to vacate both policies and to bar the agencies from using Secure Flight Passenger Data for civil immigration enforcement.",
+      "Flight attendants are in the suit because their data is in the system too. The complaint says crew listed on a flight manifest are not in Secure Flight data, but flight attendants are when they deadhead to or from a trip or fly non-revenue on personal travel. AFA, which the complaint says represents nearly 50,000 flight attendants at 19 airlines, names Paula Isla-McGill, president of the local council for Alaska Airlines flight attendants based in Seattle, as a member whose data is exposed each time she flies. Among the arrests the complaint lists is a Southwest Airlines flight attendant with a pending asylum application and a valid work permit who was arrested while traveling for work.",
+      "The complaint also cites the Nov. 21, 2026 arrest at Seattle-Tacoma International Airport (SEA), in which masked, plainclothes ICE officers removed Ricardo Larrondo Mendoza and his daughter from the jet bridge as they boarded an Alaska Airlines flight to California. That arrest led Washington Gov. Bob Ferguson to write to 11 airlines on Dec. 7, as FlightQuant reported.",
+      "FlightQuant found no public response to the lawsuit from TSA, ICE or DHS as of Dec. 19. Nothing changes for travelers until a judge rules: airlines still must send Secure Flight data for every passenger. The Asian Law Caucus said it will hold a rally at San Francisco International Airport on Monday, Dec. 21, as part of a national day of action called \"ICE Out of Our Skies.\""
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Page 4 of the complaint in Venezuelan Association of Massachusetts v. TSA, paragraphs 8 and 9",
+          "caption": "Paragraphs 8 and 9 of the complaint: ICE's May 29, 2025 data-sharing arrangement with TSA and the Secure Flight Program's stated purpose.",
+          "source": "Complaint, D. Mass. No. 1:26-cv-15574",
+          "sourceUrl": "https://www.asianlawcaucus.org/news-resources/news/tsa-ice-airport-arrest-lawsuit",
+          "src": "/images/news/fig/flight-attendants-and-5-other-groups-sue-tsa-and-ice-over-passenger-data-sharing-1.jpg"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "What airlines send TSA for each passenger under Secure Flight (49 CFR 1560.3), as listed in the complaint. Source: Venezuelan Association of Massachusetts v. TSA complaint, D. Mass. No. 1:26-cv-15574, PDF pages 16-17.",
+          "headers": ["Data group", "Fields"],
+          "rows": [
+            ["Identity", "Full name, date of birth, sex"],
+            ["Travel documents", "Redress or Known Traveler Number, passport information"],
+            [
+              "Booking",
+              "Reservation control number, record sequence number, record type, passenger update indicator, traveler reference number"
+            ],
+            [
+              "Itinerary",
+              "Departure and arrival airports, airline, flight number, scheduled departure and arrival date and time"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "The government is violating the tenets of aviation security to target people who have a legal right to freedom of movement in our country.",
+          "attribution": "Sara Nelson",
+          "role": "President, Association of Flight Attendants-CWA, Asian Law Caucus announcement, Dec. 18, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Complaint: Venezuelan Association of Massachusetts et al. v. TSA et al., D. Mass. No. 1:26-cv-15574 (filed Dec. 18, 2026; PDF hosted by Asian Law Caucus)",
+        "url": "https://cdn.craft.cloud/5cd1c590-65ba-4ad2-a52c-b55e67f8f04b/assets/media/Programs/Immigrant-Rights/VAM-et-al-v-TSA-et-al-261218_IR.pdf"
+      },
+      {
+        "label": "Asian Law Caucus: Groups sue TSA, ICE for unlawful use of passenger information to aid in airport arrests (Dec. 18, 2026)",
+        "url": "https://www.asianlawcaucus.org/news-resources/news/tsa-ice-airport-arrest-lawsuit"
+      },
+      {
+        "label": "ABC News: Washington state officials condemn ICE after 2 arrested boarding flight at Seattle airport (Nov. 22, 2026)",
+        "url": "https://abcnews.com/US/washington-state-officials-condemn-ice-after-2-arrested/story?id=138349974"
+      },
+      {
+        "label": "FlightQuant: WA Governor Asks 11 Airlines to Press ICE to End Airport Arrests After SEA Case",
+        "url": "https://flightquant.com/news/wa-governor-asks-11-airlines-to-press-ice-to-end-airport-arrests-after-sea-case/"
+      }
+    ],
+    "imagePrompt": "Wide news photograph of a busy US airport security checkpoint seen from behind the queue: rows of gray bins on X-ray conveyor belts, walk-through metal detectors and a long line of travelers with roller bags under bright terminal lighting, shot from a distance so no faces are recognisable. Natural colour, realistic, 16:9, one clear focal subject (the checkpoint lanes). No text, no logos, no signage, no uniforms badges, no recognisable people.",
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+  },
+  {
+    "slug": "delta-flyer-indicted-over-galley-urination-on-dfw-diversion-faces-20-year-max",
+    "title": "Delta Flyer Indicted Over Galley Urination on DFW Diversion, Faces 20-Year Max",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T01:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-flyer-indicted-over-galley-urination-on-dfw-diversion-faces-20-year-max.jpg",
+    "imageAlt": "Delta Air Lines Boeing 737-900 N820DN at Atlanta, a file photo; the indictment does not name the aircraft on flight 2197",
+    "excerpt": "Federal prosecutors in Dallas say a California man has been indicted on a charge of interfering with flight crew after he allegedly urinated in the forward galley of Delta Flight 2197 in front of a flight attendant, forcing a diversion to DFW on Dec. 23, 2025. He faces up to 20 years in prison if convicted.",
+    "keyTakeaways": [
+      "Daniel Benjamin Linkletter, 56, of Big Pine, California, is charged with interfering with flight crew members and attendants, according to the US Attorney's Office for the Northern District of Texas, CBS News Texas reported on Dec. 18, 2026.",
+      "The incident was on Delta Air Lines Flight 2197 from New Orleans to Salt Lake City on Dec. 23, 2025. The captain diverted to Dallas Fort Worth International Airport (DFW), where he was removed before the flight continued.",
+      "He was first charged by criminal complaint on Oct. 13 and now faces up to 20 years in federal prison if convicted. An indictment is an allegation, not a finding of guilt."
+    ],
+    "body": [
+      "A passenger accused of urinating in a Delta Air Lines galley in front of a flight attendant has been indicted, prosecutors in Dallas said on Thursday, Dec. 18, 2026. Daniel Benjamin Linkletter, 56, of Big Pine, California, is charged with interfering with flight crew members and attendants, according to the US Attorney's Office for the Northern District of Texas, CBS News Texas reported.",
+      "The incident took place on Dec. 23, 2025, aboard Delta Flight 2197 from New Orleans to Salt Lake City. According to the criminal complaint, as reported by CBS News Texas, Linkletter repeatedly disregarded crew instructions and became increasingly erratic. He allegedly tried to force open an occupied lavatory door, then urinated in the forward galley in front of a flight attendant and made a lewd gesture toward her. A passenger reported that he cursed at other passengers and made lewd comments. A second flight attendant reported feeling a hand touch her buttocks and turning to see Linkletter; she later said she believed the contact was intentional.",
+      "The captain diverted the flight to Dallas Fort Worth International Airport (DFW). Linkletter was removed there, and the aircraft continued to Salt Lake City.",
+      "Linkletter was first charged by criminal complaint on Oct. 13, nearly ten months after the flight. The indictment was announced on Dec. 18. If convicted, he faces up to 20 years in federal prison. The FBI investigated with help from the Federal Air Marshal Service and DFW Airport police.",
+      "US Attorney Ryan Raybould tied the case to costs for other flyers: \"When disruptive behavior pulls crew members away from their critical safety duties, and especially when it forces a flight to divert, it endangers everyone on board and drives up costs for everyday travelers.\" FBI Dallas Special Agent in Charge R. Joseph Rothrock said interfering with crew \"can put passengers and crew at risk.\"",
+      "An indictment is a formal accusation, not a conviction, and Linkletter is presumed innocent unless proven guilty. CBS News Texas did not include a statement from Delta or from Linkletter's lawyer. It is the second Delta diversion over onboard conduct FlightQuant has covered this month: on Dec. 14, Delta Flight 173 from Salt Lake City to Seoul diverted to Anchorage after a couple were reportedly locked in a lavatory."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Case timeline",
+          "items": [
+            { "date": "Dec. 23, 2025", "title": "Delta Flight 2197 diverts to DFW", "detail": "New Orleans to Salt Lake City; passenger removed at DFW" },
+            { "date": "Oct. 13, 2026", "title": "Charged by criminal complaint", "detail": "Interfering with flight crew members and attendants" },
+            { "date": "Dec. 18, 2026", "title": "Indictment announced", "detail": "US Attorney's Office, Northern District of Texas; up to 20 years if convicted" }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Passengers and crew on commercial flights have a right to a safe environment from takeoff to landing.",
+          "attribution": "Ryan Raybould",
+          "role": "US Attorney, Northern District of Texas, as quoted by CBS News Texas, Dec. 18, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBS News Texas: Unruly Delta passenger indicted after urinating in galley on flight diverted to DFW, feds say (Dec. 18, 2026)",
+        "url": "https://www.cbsnews.com/texas/news/delta-flight-passenger-urinating-dfw-airport-indictment-december-2026/"
+      },
+      {
+        "label": "FlightQuant: Delta Diverts Seoul Flight to Anchorage Over Couple in Lavatory, a 26-Hour Delay",
+        "url": "https://flightquant.com/news/delta-diverts-seoul-flight-to-anchorage-over-couple-in-lavatory-a-26-hour-delay/"
+      }
+    ],
+    "imagePrompt": "Wide news photograph of the empty forward galley of a narrow-body passenger jet in flight: stainless-steel carts stowed in their bays, latched compartments, a coffee maker and a closed lavatory door beside it, under cool cabin lighting. Natural colour, realistic, 16:9, one clear focal subject (the galley). No text, no logos, no airline branding, no people.",
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_N820DN_Boeing_737-900_Atlanta_-_February_2019_(47472902622).jpg"
+    }
+  },
+  {
+    "slug": "united-adds-5-regional-routes-including-4-dulles-north-carolina-flights",
+    "title": "United Adds 5 Regional Routes Including 4 Dulles-North Carolina Flights",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-19T01:17:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/united-adds-5-regional-routes-including-4-dulles-north-carolina-flights.jpg",
+    "imageAlt": "United Express Bombardier CRJ200 N941SW at Denver International Airport in 2007, the 50-seat type planned for the new Dulles routes",
+    "excerpt": "United Express will add five regional routes in spring 2027: San Francisco to Idaho Falls from April 29, and Washington Dulles to Fayetteville, Asheville, New Bern and Wilmington in North Carolina. Four of the airports announced their flights on Dec. 17 and 18.",
+    "keyTakeaways": [
+      "United announced daily nonstop San Francisco-Idaho Falls flights on an Embraer E175 at a news conference on Thursday, Dec. 17, starting April 29, 2027, EastIdahoNews.com reported.",
+      "Fayetteville Regional Airport said on Dec. 18 that United will fly two daily round trips to Washington Dulles from April 29, 2027.",
+      "New Bern's Coastal Carolina Regional Airport and Wilmington International announced twice-daily Dulles flights from May 27, 2027, flown by SkyWest as United Express.",
+      "Simple Flying lists a fifth route, Dulles-Asheville, from May 27, and says all four Dulles routes use 50-seat CRJ200s. New Bern, it says, has had no Dulles nonstop since 1991."
+    ],
+    "body": [
+      "United Airlines is adding five regional routes for spring 2027, four of them from its Washington Dulles hub to North Carolina and one from San Francisco to Idaho Falls, Idaho. SkyWest Airlines will fly them as United Express. Four of the five were announced by United or the local airport on Thursday, Dec. 17, and Friday, Dec. 18. Simple Flying, which first reported all five together on Dec. 18, said the flights were already bookable on United's website before any formal announcement and that start dates are subject to change.",
+      "Idaho Falls was the first to go public. Dallas Degn, United's manager of network and fleet strategy, announced the San Francisco route at a news conference on Thursday afternoon, according to EastIdahoNews.com. Flights start April 29, 2027 on an Embraer E175, with tickets going on sale that night. \"This will open up connections for east Idaho travelers to connect beyond San Francisco,\" Degn said, naming Hawaii, Japan and Australia as examples. Simple Flying says the route will run once a day and that United last served it in 2012. Airport director Ian Turner told EastIdahoNews.com the airport had San Francisco flights about 15 years ago. Idaho Falls had nonstop service to 10 destinations on five airlines as of December, the outlet said.",
+      "On Friday, three North Carolina airports followed. Fayetteville Regional Airport announced two daily nonstop round trips to Dulles from April 29, 2027, according to the Greater Fayetteville Business Journal. Flights leave Fayetteville at 6:00 a.m. and 2:50 p.m. and leave Dulles at 12:35 p.m. and 10:10 p.m. \"This is an important addition to the travel options available to our region,\" airport director Andrew LaGala said. Simple Flying says United Express flew the route from 2013 to 2019 and it has been unserved since.",
+      "New Bern's Coastal Carolina Regional Airport announced two daily United Express flights to Dulles starting May 27, 2027, on 50-seat jets, with tickets already on sale through United, WCTI-TV reported. Airport director Andrew Shorter noted that Dulles is a United hub \"serving over 135 destinations.\" American Airlines and Breeze Airways already serve New Bern. Simple Flying says the route has been unserved since 1991, when WestAir Commuter Airlines pulled out. It also reports the airport pursued a $750,000 federal Small Community Air Service Development grant to back the flights, and that total local support, including marketing and fee waivers, tops $1.8 million.",
+      "Wilmington International Airport announced twice-daily Dulles nonstops from May 27, 2027, also by SkyWest as United Express, WECT reported. Airport officials said the Dulles hub connects to at least 135 destinations. \"The twice-daily service offers our community greater flexibility, convenient access to the Washington, D.C. region,\" airport director Jeff Bourk said. According to Simple Flying, United Express flew Wilmington-Dulles from 2018 to 2022, and Avelo flew it briefly in 2025.",
+      "The fifth route, Dulles-Asheville, has so far been reported only by Simple Flying, which lists two daily flights from May 27, 2027. We did not find an announcement from Asheville Regional Airport. United Express last flew the route from 2019 to 2022, Simple Flying said, and Allegiant, which has flown it since 2025, plans to pull out in January 2027.",
+      "All four Dulles routes use the Bombardier CRJ200, a 50-seat, economy-only regional jet, rather than the CRJ450 with first class that United launched this week, according to Simple Flying. The flights cover 233 to 322 nautical miles. United already flies from Dulles to Charlotte, Greensboro and Raleigh/Durham, so the additions would give it seven North Carolina destinations from Dulles, by FlightQuant's count of the cities Simple Flying lists."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "United Express routes starting spring 2027, all flown by SkyWest. Sources: EastIdahoNews.com (Dec. 17, 2026), Greater Fayetteville Business Journal, WCTI-TV and WECT (Dec. 18, 2026), Simple Flying (Dec. 18, 2026) for Asheville, aircraft on the Dulles routes and last service.",
+          "headers": ["Route", "First flight", "Daily flights", "Aircraft", "Last served"],
+          "rows": [
+            ["San Francisco - Idaho Falls", "Apr 29, 2027", "1", "Embraer E175", "2012 (United)"],
+            ["Dulles - Fayetteville, NC", "Apr 29, 2027", "2", "CRJ200", "2019"],
+            ["Dulles - New Bern, NC", "May 27, 2027", "2", "CRJ200", "1991"],
+            ["Dulles - Wilmington, NC", "May 27, 2027", "2", "CRJ200", "2025 (Avelo)"],
+            ["Dulles - Asheville, NC", "May 27, 2027", "2", "CRJ200", "2022 (United Express)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Fayetteville-Dulles schedule from April 29, 2027, local times. Source: Fayetteville Regional Airport via Greater Fayetteville Business Journal (Dec. 18, 2026).",
+          "headers": ["From", "Departures"],
+          "rows": [
+            ["Fayetteville (FAY)", "6:00 a.m., 2:50 p.m."],
+            ["Washington Dulles (IAD)", "12:35 p.m., 10:10 p.m."]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "United's spring 2027 regional additions",
+          "items": [
+            { "date": "Dec. 17, 2026", "title": "United announces San Francisco-Idaho Falls", "detail": "Tickets on sale the same night" },
+            { "date": "Dec. 18, 2026", "title": "Fayetteville, New Bern and Wilmington announce Dulles flights" },
+            { "date": "Apr. 29, 2027", "title": "San Francisco-Idaho Falls and Dulles-Fayetteville start" },
+            { "date": "May 27, 2027", "title": "Dulles-New Bern, Dulles-Wilmington and Dulles-Asheville start", "detail": "Asheville per Simple Flying; no airport announcement found" }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "This will open up connections for east Idaho travelers to connect beyond San Francisco",
+          "attribution": "Dallas Degn",
+          "role": "Manager of network and fleet strategy, United Airlines (via EastIdahoNews.com)"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "EastIdahoNews.com: The City by the Bay is just a flight away with new nonstop service from Idaho Falls (Dec. 17, 2026)",
+        "url": "https://www.eastidahonews.com/2026/12/the-city-by-the-bay-is-just-a-flight-away-with-new-nonstop-service-from-idaho-falls/"
+      },
+      {
+        "label": "Greater Fayetteville Business Journal: Fay Regional Airport announces two daily nonstop routes to Washington, D.C. through United Airlines (Dec. 18, 2026)",
+        "url": "https://bizfayetteville.com/more-news/2026/12/18/new-skies-ahead-fay-regional-airport-announces-two-daily-nonstop-routes-to-washington-d-c-through-united-airlines/6183"
+      },
+      {
+        "label": "WCTI-TV: New Bern airport announces daily flights to Washington Dulles starting May 2027 (Dec. 18, 2026)",
+        "url": "https://wcti12.com/news/local/new-bern-airport-announces-daily-flights-to-washington-dulles-starting-may-2027"
+      },
+      {
+        "label": "WECT: Wilmington airport to add nonstop flights to Washington Dulles (Dec. 18, 2026)",
+        "url": "https://www.wect.com/2026/12/18/wilmington-airport-add-nonstop-flights-washington-dulles/"
+      },
+      {
+        "label": "Simple Flying: United Airlines Adds 5 Routes, 1 Returning After 35+ Years (Dec. 18, 2026)",
+        "url": "https://simpleflying.com/united-airlines-adds-5-routesincluding-1-returning-after-35-years/"
+      }
+    ],
+    "imageCredit": { "author": "Rschider", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Express_CRJ200_N941SW.jpg" }
+  },
+  {
+    "slug": "cdc-extends-congo-ebola-attestation-for-all-us-bound-flyers-to-march-18-2027",
+    "title": "CDC Extends Congo Ebola Attestation for All US-Bound Flyers to March 18, 2027",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-19T01:17:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/cdc-extends-congo-ebola-attestation-for-all-us-bound-flyers-to-march-18-2027.jpg",
+    "imageAlt": "A CBP officer screens arriving international baggage at Baltimore-Washington International Airport, file photo from February 2025",
+    "excerpt": "Everyone flying to the United States from abroad, crew included, must keep signing a form saying they have not been in the Democratic Republic of the Congo in the past 21 days. The CDC renewed the requirement, due to lapse on Dec. 18, through March 18, 2027.",
+    "keyTakeaways": [
+      "The CDC renewed its attestation order before it expired at 11:59 p.m. Eastern on Dec. 18, 2026. The new order took effect at that minute and runs until March 18, 2027, unless rescinded or changed sooner.",
+      "Every person on a flight to the U.S. from a foreign country, including connecting passengers and crew, must sign that they were not in the DRC in the 21 days before boarding. Airlines may not board anyone who has not.",
+      "The order cites 12,346 confirmed cases and 6,678 deaths in the DRC's Bundibugyo virus outbreak as of Dec. 15, across 69 health zones in eight provinces.",
+      "Airlines must keep each form for at least 42 days. A separate CDC entry suspension for non-U.S. nationals recently in the DRC, Uganda or South Sudan was renewed on Dec. 10 for 30 days."
+    ],
+    "body": [
+      "Travelers flying to the United States will keep filling out an Ebola attestation into the spring. The Centers for Disease Control and Prevention renewed its order requiring every person on a U.S.-bound flight from a foreign country to sign that they have not been in the Democratic Republic of the Congo (DRC) in the previous 21 days. The old order was set to expire at 11:59 p.m. Eastern on Friday, Dec. 18, 2026. The renewal takes effect at that same minute and \"shall remain in effect until rescinded or modified based on specific public health or other considerations, or until March 18, 2027, whichever occurs first.\"",
+      "The renewed order was signed by Brian Christine, the Assistant Secretary for Health at the Department of Health and Human Services. CDC first posted a version dated Dec. 16 that gave the end date as March 18, 2026, a date already in the past. A version signed on Dec. 17 corrects it to March 18, 2027 and is the one CDC's attestation page now links, alongside a note that the page was updated on Dec. 17. CDC says the order will be published in the Federal Register. The two versions are otherwise identical, by FlightQuant's comparison of the text.",
+      "The rules have not changed. The order applies to any flight landing in the United States from a foreign country, including flights connecting through the U.S. to another country, but not to overflights. It covers passengers and crew, including deadheading crew. Being \"present\" in the DRC includes connecting through a DRC airport, even without leaving the plane. A parent or authorized representative can sign for a child under 18 or for others in the traveling party. Someone who was in the DRC can board a U.S.-bound flight on day 22 after leaving.",
+      "Airlines carry most of the work. Before boarding, they must check that each person's form is complete and signed, refuse to board anyone without one, keep the forms for at least 42 days and hand them over to the government on request. An airline that cannot confirm every form will not get clearance to unload passengers at a U.S. airport. Violations can bring criminal penalties, which the order describes as fines of up to $100,000 for individuals and $200,000 for organizations, and up to one year in prison. Travelers who lie on the form can be prosecuted for a false statement, and those who skip it face delays or denied boarding, including on future trips.",
+      "The order says the outbreak \"continues to escalate in intensity.\" As of Dec. 15, the DRC reported 12,346 confirmed cases and 6,678 deaths in 69 health zones across eight provinces, the order says, with the outbreak centered in Ituri Province. It cites the World Health Organization as saying only about 20 percent of cases were found by following up listed contacts and about 40 percent were ultimately linked to a known chain of transmission. CDC also notes that Kenya had confirmed nine cases and two deaths as of Oct. 23.",
+      "The attestation sits on top of a separate CDC order that bars entry to non-U.S. nationals, including lawful permanent residents, who were in the DRC, Uganda or South Sudan in the past 21 days. CDC renewed that order on Dec. 10 for 30 days, through 4:59 p.m. Eastern on Saturday, Jan. 9, according to its Federal Register notice of Dec. 14. JetBlue's travel alerts page, last updated Dec. 18, carries a notice on Ebola-related travel restrictions and entry requirements.",
+      "The Transportation Security Administration ordered airlines to comply in a security directive on Nov. 16, and the Department of Transportation issued its own enforcement notice on Oct. 28, according to the order. For most travelers, that means the same form at check-in for three more months."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What the renewed order requires. Source: CDC attestation order signed Dec. 17, 2026.",
+          "headers": ["Who", "Requirement"],
+          "rows": [
+            ["Every person on a U.S.-bound flight", "Sign that you were not in the DRC in the past 21 days"],
+            ["Passengers under 18", "Parent or authorized representative signs"],
+            ["Airlines", "Check each form before boarding; board no one without it"],
+            ["Airlines", "Keep forms at least 42 days"],
+            ["Airline penalty", "Fines up to $200,000 per organization"],
+            ["Traveler penalty", "Delay, denied boarding, false-statement prosecution"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "CDC Ebola travel orders",
+          "items": [
+            { "date": "Nov. 3, 2026", "title": "Attestation requirement starts, 11:59 p.m. EST" },
+            { "date": "Dec. 10, 2026", "title": "Entry suspension for DRC, Uganda, South Sudan renewed for 30 days" },
+            { "date": "Dec. 17, 2026", "title": "Renewed attestation order signed and posted" },
+            { "date": "Dec. 18, 2026", "title": "Old attestation order ends, new one starts at 11:59 p.m. EST" },
+            { "date": "Jan. 9, 2027", "title": "Entry suspension ends unless renewed, 4:59 p.m. EST" },
+            { "date": "Mar. 18, 2027", "title": "Attestation order ends unless renewed or changed" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Page 9 of CDC's Dec. 17 order: the attestation requirement now runs until March 18, 2027, and sets the boarding rules for airlines.",
+          "caption": "Page 9 of CDC's Dec. 17 order: the attestation requirement now runs until March 18, 2027, and sets the boarding rules for airlines.",
+          "source": "CDC attestation order, Dec. 17, 2026",
+          "sourceUrl": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html",
+          "src": "/images/news/fig/cdc-extends-congo-ebola-attestation-for-all-us-bound-flyers-to-march-18-2027-3.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "CDC: Requirement for Attestation (renewed order, signed Dec. 17, 2026)",
+        "url": "https://www.cdc.gov/port-health/media/pdfs/2026/12/CDC-Ebola-Attestation-Order_17December2026signed2.pdf"
+      },
+      { "label": "CDC: Attestation Order page (updated Dec. 17, 2026)", "url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html" },
+      {
+        "label": "Federal Register: Notice of Amended Order, Requirement for Attestation (Oct. 30, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22211/notice-of-amended-order-requirement-for-attestation-by-all-persons-arriving-in-the-united-states"
+      },
+      {
+        "label": "Federal Register: Order continuing the suspension of entry (Dec. 14, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25288/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the"
+      },
+      { "label": "JetBlue: Travel Alerts (updated Dec. 18, 2026)", "url": "https://www.jetblue.com/travel-alerts" }
+    ],
+    "imagePrompt": "Wide news photo of an international airline check-in hall at a large US airport in the early morning, travelers with rolling suitcases queuing at check-in counters while an agent reviews a passenger's paperwork, natural colour, realistic, 16:9, no readable text, no logos, no airline liveries, no recognizable faces",
+    "imageCredit": {
+      "author": "CBP Photography",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_U.S._Customs_and_Border_Protection_operations_related_to_international_travelers_and_luggage_arriving_at_Baltimore-Washington_International_Thurgood_Marshall_Airport_on_February_27,_2025_-_1.jpg"
+    }
   }
 ]
