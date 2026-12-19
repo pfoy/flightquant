@@ -231,6 +231,16 @@
             { "date": "End of April 2027", "title": "16 aircraft in fleet", "detail": "Target pre-summer intake ahead of peak European leisure demand." }
           ]
         }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Boeing's 737 MAX 10 demonstrator N27752 at London Stansted, Ryanair's main base, in December 2022",
+          "caption": "Boeing's 737 MAX 10 demonstrator N27752 at London Stansted, Ryanair's main base, in December 2022",
+          "source": "Steve Knight from Halstead, United Kingdom / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:N27752_Boeing_737-MAX_10_demonstrator_STN_081222_(52551302821)_(cropped).jpg",
+          "src": "/images/news/fig/ryanair-plans-march-28-debut-for-228-seat-boeing-737-max-10-fleet-2.jpg"
+        }
       }
     ],
     "sources": [
