@@ -1,5 +1,164 @@
 [
   {
+    "slug": "faa-expects-over-305000-flights-in-busiest-us-christmas-in-20-years",
+    "title": "FAA Expects Over 305,000 Flights in Busiest US Christmas in 20 Years",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-19T12:13:28Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/faa-expects-over-305000-flights-in-busiest-us-christmas-in-20-years.jpg",
+    "imageAlt": "Commercial airliner climbing over roadway approaches at Chicago O'Hare International Airport (ORD)",
+    "excerpt": "The FAA and Transportation Secretary Sean P. Duffy project more than 305,000 flights over the core seven-day Christmas travel period (+4% YoY), peaking Wednesday, December 23 near 50,000 flights.",
+    "keyTakeaways": [
+      "The Federal Aviation Administration (FAA) projects more than 305,000 US flights during the core seven-day Christmas travel window, up roughly 4% year-over-year and the busiest Christmas air travel period in 20 years.",
+      "Wednesday, December 23 is forecast as the peak operating day with nearly 50,000 scheduled flights, closely followed by Tuesday, December 22, as roughly 4.2 million daily airline seats depart US airports from December 20 to 23.",
+      "The Transportation Security Administration expects to screen more than 18 million holiday travelers across the period, with lighter volume on December 24 and 25 before a heavy Sunday, December 27 return wave."
+    ],
+    "body": [
+      "The Federal Aviation Administration (FAA) and US Transportation Secretary Sean P. Duffy projected that the 2026 Christmas air travel season will be the busiest in 20 years, with more than 305,000 flights scheduled across the core seven-day holiday travel window.",
+      "That schedule represents an approximately 4% increase in flight volume over last year. FAA air traffic forecasters pinpoint Wednesday, December 23 as the single busiest day of the stretch at nearly 50,000 flights, trailed closely by Tuesday, December 22. Seat-capacity tracking from Hopper indicates roughly 4.2 million airline seats are scheduled to depart US airports each day between December 20 and December 23.",
+      "On the security side, the Transportation Security Administration (TSA) projects screening more than 18 million travelers across the holiday period, building on Thursday, December 17's 2,580,921 checkpoint tally tracked by FlightQuant's live TSA feed. Congestion is expected to ease briefly on Christmas Eve and Christmas Day before rebounding sharply for the Sunday, December 27 post-holiday return rush.",
+      "Transport officials noted that record seasonal flight volume places heightened pressure on aging air traffic control infrastructure, advising holiday flyers to build extra airport buffer time and monitor real-time hub weather and FAA delay programs."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "FAA Christmas 2026 Peak Travel Calendar",
+          "items": [
+            { "date": "Dec. 20-23", "title": "4.2M daily outbound seats", "detail": "Sustained pre-Christmas departure wave across US hubs (Hopper)." },
+            { "date": "Dec. 23", "title": "Peak day (~50,000 flights)", "detail": "Forecast busiest single operating day of the 20-year-high holiday window." },
+            { "date": "Dec. 24-25", "title": "Brief holiday lull", "detail": "Lower schedule density on Christmas Eve and Christmas Day." },
+            { "date": "Dec. 27", "title": "Post-Christmas return surge", "detail": "Heavy Sunday return traffic kicks off the New Year travel week." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "FAA & TSA Christmas 2026 Holiday Forecast Snapshot",
+          "headers": ["Metric", "2026 Projection", "Context"],
+          "rows": [
+            ["Core 7-day US flights", "Over 305,000", "+4% YoY; busiest in 20 years"],
+            ["Peak single day", "Nearly 50,000 flights", "Wednesday, Dec. 23"],
+            ["Daily seats (Dec. 20-23)", "~4.2 million / day", "Hopper schedule tracking"],
+            ["Holiday TSA screenings", "Over 18 million", "Following 2.58M on Dec. 17"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Federal Aviation Administration (FAA): 2026 Holiday Air Traffic Forecast", "url": "https://www.faa.gov/" },
+      { "label": "TSA Official Daily Checkpoint Passenger Volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ],
+    "imageCredit": {
+      "author": "Epinheiro",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airplane_passing_above_railroad_and_road_in_Chicago_O%27Hare_Airport.jpg"
+    }
+  },
+  {
+    "slug": "ryanair-plans-march-28-debut-for-228-seat-boeing-737-max-10-fleet",
+    "title": "Ryanair Plans March 28 Debut for 228-Seat Boeing 737 MAX 10 Fleet",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-19T12:13:28Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/ryanair-plans-march-28-debut-for-228-seat-boeing-737-max-10-fleet.jpg",
+    "imageAlt": "Ryanair Boeing 737-800 narrowbody aircraft, sister type to the carrier's incoming 228-seat Boeing 737 MAX 10",
+    "excerpt": "Ryanair Group CEO Michael O'Leary expects the carrier's first Boeing 737 MAX 10 delivery in January 2027, 16 jets by April, and a March 28 commercial debut across 87 summer routes.",
+    "keyTakeaways": [
+      "Ryanair Group CEO Michael O'Leary said the airline expects delivery of its first Boeing 737 MAX 10 in January 2027, with minor European certification checks potentially nudging handover into early February.",
+      "Ryanair plans to receive 16 MAX 10 aircraft by the end of April 2027 ahead of the peak European summer travel season.",
+      "Commercial service on the 228-seat narrowbody is scheduled to begin March 28, 2027 across 87 summer routes anchored at Dublin and London Stansted, including Flight FR7062 (Dublin-Alicante)."
+    ],
+    "body": [
+      "Ryanair is preparing to become the first airline worldwide to put the stretched 228-seat Boeing 737 MAX 10 into commercial passenger service, targeting a March 28, 2027 launch across 87 European summer routes, according to fleet updates from Group CEO Michael O'Leary reported by Air Data News.",
+      "O'Leary said Europe's largest budget carrier expects to receive its first 737 MAX 10 from Boeing in January 2027, while acknowledging that final European regulatory checks could nudge the initial handover into early February. Following that lead jet, Ryanair expects a rapid ramp to 16 delivered MAX 10 aircraft by the end of April 2027.",
+      "The initial summer 2027 MAX 10 network is anchored at Ryanair's flagship bases in Dublin (DUB) and London Stansted (STN), headlined by Flight FR7062 from Dublin to Alicante on March 28. Packing 228 seats into a single-aisle airframe lowers seat-mile costs further than Ryanair's 197-seat 737 MAX 8200 fleet, giving Boeing a high-visibility commercial debut for its largest 737 variant."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Ryanair Boeing 737 MAX 10 Rollout Schedule",
+          "items": [
+            { "date": "Jan. 2027", "title": "First MAX 10 delivery target", "detail": "Initial handover from Boeing (early February possible pending final EU checks)." },
+            { "date": "March 28, 2027", "title": "Commercial passenger debut", "detail": "228-seat narrowbody enters service across 87 summer routes from Dublin and Stansted." },
+            { "date": "End of April 2027", "title": "16 aircraft in fleet", "detail": "Target pre-summer intake ahead of peak European leisure demand." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Air Data News: Ryanair Sets January Delivery and March 28 MAX 10 Debut", "url": "https://www.airdatanews.com/" },
+      { "label": "Boeing 737 MAX Commercial Aircraft Program", "url": "https://www.boeing.com/commercial/737max" }
+    ],
+    "imageCredit": {
+      "author": "RHL Images from England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Very_Wet_Ryanair_(9169015038)_(2).jpg"
+    }
+  },
+  {
+    "slug": "brussels-bound-united-787-10-diverts-to-bangor-over-medical-emergency",
+    "title": "Brussels-Bound United 787-10 Diverts to Bangor Over Medical Emergency",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T12:13:28Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/brussels-bound-united-787-10-diverts-to-bangor-over-medical-emergency.jpg",
+    "imageAlt": "Bangor International Airport (BGR) in Maine, a primary transatlantic diversion gateway",
+    "excerpt": "United Airlines Flight UA994 (Boeing 787-10 N17017) from Newark to Brussels squawked 7700 over Labrador and diverted safely to Bangor, Maine on December 18 before resuming four hours late.",
+    "keyTakeaways": [
+      "United Airlines Flight UA994 from Newark Liberty (EWR) to Brussels (BRU), operated by Boeing 787-10 Dreamliner N17017, declared a medical emergency (squawk 7700) roughly 3.5 hours after takeoff on December 18.",
+      "The widebody turned south over Labrador, Canada, and landed safely at Bangor International Airport (BGR) in Maine at 10:46 p.m. EST.",
+      "After spending roughly one hour on the ground in Bangor to attend to the passenger, UA994 resumed its transatlantic crossing and arrived in Brussels about four hours behind schedule."
+    ],
+    "body": [
+      "United Airlines Flight UA994 bound for Brussels (BRU) diverted to Bangor International Airport (BGR) in Maine late Friday, December 18, 2026, after declaring an onboard medical emergency roughly three and a half hours into its transatlantic crossing from Newark Liberty (EWR), according to aviation tracking reports from AirLive and AeroCorner.",
+      "Operated by Boeing 787-10 Dreamliner registration N17017, the widebody was cruising over Labrador, Canada, when the flight crew transmitted general emergency transponder code 7700 and reversed course southward toward Maine. UA994 touched down safely at Bangor at 10:46 p.m. EST.",
+      "Bangor International Airport routinely serves as a primary East Coast medical and technical diversion hub for North Atlantic flights thanks to its 11,440-foot runway and 24-hour customs and emergency response capabilities. After approximately one hour on the ground in Maine, N17017 departed again for Belgium, completing the flight roughly four hours behind schedule."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United Flight UA994 (N17017) Bangor Diversion Timeline",
+          "headers": ["Event", "Detail"],
+          "rows": [
+            ["Flight & aircraft", "United UA994 (EWR-BRU), Boeing 787-10 (N17017)"],
+            ["Emergency alert", "Squawk 7700 ~3.5 hours after takeoff over Labrador"],
+            ["Diversion landing", "Bangor, Maine (BGR) at 10:46 p.m. EST, Dec. 18"],
+            ["Onward recovery", "~1 hour ground stop; arrived Brussels ~4 hours late"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "United Airlines Boeing 787 Dreamliner in Europe; sister ship N17017 diverted to Bangor on Dec. 18 before continuing to Brussels.",
+          "caption": "United Airlines Boeing 787 Dreamliner in Europe; sister ship N17017 diverted to Bangor on Dec. 18 before continuing to Brussels.",
+          "source": "Olivier CABARET / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spotting_Paris_Roissy_CDG_14.05.2019_-_32903350617.jpg",
+          "src": "/images/news/fig/brussels-bound-united-787-10-diverts-to-bangor-over-medical-emergency-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AirLive: United Flight UA994 Bangor Medical Diversion Report", "url": "https://airlive.net/" },
+      { "label": "Bangor International Airport (BGR) Transatlantic Operations", "url": "https://flybangor.com/" }
+    ],
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bangor_International_Airport_1_(35145747821).jpg"
+    }
+  },
+  {
     "slug": "fedex-md-11f-rolled-600-feet-off-ungrooved-miami-runway-before-notam",
     "title": "FedEx MD-11F Rolled 600 Feet Off Ungrooved Miami Runway Before NOTAM",
     "category": "Airports & Operations",
