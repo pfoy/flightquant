@@ -1,5 +1,166 @@
 [
   {
+    "slug": "fedex-md-11f-rolled-600-feet-off-ungrooved-miami-runway-before-notam",
+    "title": "FedEx MD-11F Rolled 600 Feet Off Ungrooved Miami Runway Before NOTAM",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T09:13:37Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/fedex-md-11f-rolled-600-feet-off-ungrooved-miami-runway-before-notam.jpg",
+    "imageAlt": "FedEx Express McDonnell Douglas MD-11F cargo freighter, same aircraft type involved in the Miami Runway 26R overrun",
+    "excerpt": "An NTSB preliminary report on FedEx Flight 910's November 25 Miami overrun found Runway 26R had been resurfaced October 29 without braking grooves, and no FAA NOTAM warned pilots until two days later.",
+    "keyTakeaways": [
+      "The NTSB's preliminary report on FedEx Express Flight 910 (Memphis to Miami, November 25, 2026) found the McDonnell Douglas MD-11F rolled roughly 600 feet past the end of Runway 26R.",
+      "Investigators found Runway 26R had been resurfaced with asphalt on October 29 but had not yet been grooved to channel rainwater; the FAA did not issue a NOTAM warning pilots until two days after the overrun.",
+      "The freighter touched down more than a third of the way down the 8,600-foot runway at 176 to 186 mph, with pilots reporting a 'sliding' sensation despite medium autobrakes, max manual braking, and reverse thrust; both crew members were uninjured."
+    ],
+    "body": [
+      "A FedEx Express McDonnell Douglas MD-11F freighter that rolled roughly 600 feet off the end of Runway 26R at Miami International Airport (MIA) on November 25, 2026, landed on newly laid asphalt that had not yet been grooved to channel water, and pilots had no FAA warning notice until two days after the incident, according to a National Transportation Safety Board (NTSB) preliminary report.",
+      "FedEx Express Flight 910 from Memphis touched down more than a third of the way along the 8,600-foot runway at roughly 176 to 186 mph. Both the captain and first officer told investigators that despite setting autobrakes to medium and applying maximum manual braking and reverse thrust, the aircraft failed to decelerate effectively, producing what the crew described as a 'sliding' sensation.",
+      "NTSB investigators determined that Runway 26R had been resurfaced with new asphalt on October 29, less than four weeks before the accident, and was still awaiting runway grooving, a standard surface treatment that improves tire traction and drainage during wet landings. The report noted that the Federal Aviation Administration did not publish a Notice to Air Missions (NOTAM) alerting flight crews to the ungrooved surface until two days after the overrun.",
+      "Neither of the two pilots on board was injured, and the MD-11F sustained only minor damage. The NTSB's factual investigation remains ongoing ahead of a final probable-cause determination."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "NTSB Preliminary Findings: FedEx Flight 910 Miami Overrun",
+          "headers": ["Factor", "Preliminary Finding"],
+          "rows": [
+            ["Flight & date", "FedEx Express 910 (MEM-MIA), Nov. 25, 2026"],
+            ["Aircraft", "McDonnell Douglas MD-11F (2 crew, 0 injuries)"],
+            [
+              "Touchdown & overrun",
+              ">1/3 down 8,600-ft Runway 26R at 176-186 mph; ~600 ft overrun"
+            ],
+            ["Runway surface", "Resurfaced Oct. 29; not yet grooved for water drainage"],
+            ["FAA NOTAM timing", "Ungrooved-surface warning issued 2 days after the overrun"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "FedEx Express McDonnell Douglas MD-11F (N573FE), same freighter type operated on Flight 910 in the Nov. 25 Miami overrun.",
+          "caption": "FedEx Express McDonnell Douglas MD-11F (N573FE), same freighter type operated on Flight 910 in the Nov. 25 Miami overrun.",
+          "source": "Tomás Del Coro from Las Vegas, Nevada, USA / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:FedEx_Express_McDonnell_Douglas_MD-11(F)_N573FE_-_573_(cn_48769-603)_(6265842894).jpg",
+          "src": "/images/news/fig/fedex-md-11f-rolled-600-feet-off-ungrooved-miami-runway-before-notam-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "National Transportation Safety Board (NTSB) Preliminary Report: FedEx Flight 910", "url": "https://www.ntsb.gov/" },
+      { "label": "CBS News: NTSB Preliminary Findings on Miami FedEx MD-11F Overrun", "url": "https://www.cbsnews.com/" }
+    ],
+    "imageCredit": {
+      "author": "lkarasawa",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:FedEx_McDonnell_Douglas_MD-11F_at_Narita_International_Airport.jpg"
+    }
+  },
+  {
+    "slug": "vietjet-settles-lease-fight-under-200m-and-readies-14-new-aircraft",
+    "title": "Vietjet Settles Lease Fight Under $200M and Readies 14 New Aircraft",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-19T09:13:37Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/vietjet-settles-lease-fight-under-200m-and-readies-14-new-aircraft.jpg",
+    "imageAlt": "VietJet Air narrowbody aircraft parked on an international airport ramp",
+    "excerpt": "Vietjet settled its UK court lease dispute with FW Aviation for under $200 million, lifting worldwide asset-freezing orders and clearing 14 Airbus and Boeing deliveries including its first A330neo.",
+    "keyTakeaways": [
+      "Vietjet settled its multi-year UK court lease battle with FW Aviation (FitzWalter Capital) for under $200 million, below the roughly $250 million in debt and legal costs the carrier had been preparing to pay.",
+      "The deal discharges worldwide freezing and receivership orders over Vietjet's non-Vietnam assets stemming from four COVID-era Airbus A321 leases.",
+      "With legal barriers cleared, Vietjet lined up 14 new aircraft deliveries within two weeks, led by its first Rolls-Royce Trent 7000-powered Airbus A330neo (part of a 40-jet order) alongside A321neo ACFs and Boeing 737-8s."
+    ],
+    "body": [
+      "Vietnamese low-cost carrier Vietjet has settled its prolonged UK court dispute with aircraft lessor FW Aviation for under $200 million, discharging worldwide asset-freezing orders and unlocking a rapid 14-aircraft delivery wave across both Airbus and Boeing.",
+      "The legal clash with FW Aviation, a unit of London investment firm FitzWalter Capital, originated from unpaid rent on four grounded Airbus A321 jets whose leases were terminated during the COVID-19 pandemic. Earlier UK court rulings had imposed worldwide freezing and receivership orders on Vietjet assets outside Vietnam, complicating international expansion and fleet financing. The final settlement lands below the roughly $250 million in debt and legal costs Vietjet had previously braced to pay.",
+      "Clearing the court orders immediately opened the tap on Vietjet's order book. The carrier lined up 14 new aircraft handovers within a two-week window, headlined by its very first widebody Airbus A330neo powered by Rolls-Royce Trent 7000 engines, the lead delivery from a 40-aircraft A330neo commitment aimed at long-haul routes into Europe and Asia-Pacific.",
+      "Alongside the debut A330neo, the 14-jet intake includes Airbus A321neo ACF narrowbodies and Boeing 737-8 aircraft, marking one of the fastest short-term fleet expansions in Southeast Asian aviation this year."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Vietjet Lease Settlement and 14-Jet Delivery Wave",
+          "headers": ["Item", "Verified Detail"],
+          "rows": [
+            ["Settlement value", "Under $200M (vs. ~$250M previously anticipated)"],
+            ["Lessor counterparty", "FW Aviation (FitzWalter Capital)"],
+            ["Legal outcome", "UK worldwide asset-freezing orders discharged"],
+            ["2-week delivery batch", "14 jets: first A330neo (40-jet order), A321neo ACFs, 737-8s"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Aerospace Global News: Vietjet Lease Settlement and 14-Aircraft Expansion", "url": "https://aerospaceglobalnews.com/" },
+      { "label": "Airbus A330neo Commercial Aircraft Program", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a330-family" }
+    ],
+    "imageCredit": {
+      "author": "Chau1988 at Vietnamese Wikipedia",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aircraft_of_VietjetAir,_Vietnam_Airlines_and_Cambodia_Angkor_Air.jpg"
+    }
+  },
+  {
+    "slug": "american-airlines-leaves-8300-mile-dallas-brisbane-flight-off-roster",
+    "title": "American Airlines Leaves 8,300-Mile Dallas-Brisbane Flight Off Roster",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-19T09:13:37Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-airlines-leaves-8300-mile-dallas-brisbane-flight-off-roster.jpg",
+    "imageAlt": "American Airlines Boeing 787-9 Dreamliner, the widebody aircraft type operating Dallas/Fort Worth to Brisbane",
+    "excerpt": "Schedule filings show American Airlines omitted its 8,300-mile seasonal Dallas/Fort Worth to Brisbane route from next northern winter's lineup as its three-year Queensland subsidy package nears its October 2027 end.",
+    "keyTakeaways": [
+      "American Airlines has left its seasonal Dallas/Fort Worth (DFW) to Brisbane (BNE) nonstop off next northern winter's schedule filings, signaling a likely end to its longest route.",
+      "Spanning more than 8,300 miles, DFW-BNE launched in October 2024 backed by a three-year financial support package from the Queensland Government's Attracting Aviation Investment Fund and Brisbane Airport.",
+      "With initial subsidy support structured to wrap up around October 2027 and widebody Boeing 787-9 capacity tight across American's network, analysts have questioned the route's unsubsidized commercial viability."
+    ],
+    "body": [
+      "American Airlines' longest nonstop flight appears headed for the exit once government support expires, after schedule analysts spotted that the carrier left its seasonal Dallas/Fort Worth (DFW) to Brisbane (BNE) service off next northern winter's timetable, according to reporting by One Mile at a Time and DJ's Aviation.",
+      "Measuring more than 8,300 statute miles, DFW to Brisbane has served as the flagship ultra-long-haul sector in American's network since debuting in October 2024. The route launched with a three-year financial support package backed by the Queensland Government's Attracting Aviation Investment Fund and Brisbane Airport, an arrangement structured to conclude around October 2027.",
+      "Without renewed public funding, ultra-long-haul routes of that length carry steep widebody opportunity costs. American Airlines has faced ongoing Boeing 787 delivery constraints while simultaneously evaluating a 65-jet widebody fleet renewal campaign for 2030 and beyond, pushing network planners to redeploy scarce long-range Dreamliners onto higher-yielding unsubsidized transatlantic and South Pacific hubs."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "American Airlines DFW-Brisbane (BNE) Route Timeline",
+          "items": [
+            { "date": "Oct. 2024", "title": "8,300-mile seasonal launch", "detail": "Debuted with 3-year Queensland Attracting Aviation Investment Fund and Brisbane Airport backing." },
+            { "date": "Dec. 2026", "title": "Omitted from next winter schedule", "detail": "Schedule filings show DFW-BNE absent from American's upcoming northern winter roster." },
+            { "date": "Oct. 2027", "title": "Initial 3-year subsidy window ends", "detail": "Original Queensland and Brisbane Airport funding agreement concludes." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "American Airlines Boeing 787-9 Dreamliner; scarce long-range widebody capacity has heightened scrutiny of subsidized seasonal routes.",
+          "caption": "American Airlines Boeing 787-9 Dreamliner; scarce long-range widebody capacity has heightened scrutiny of subsidized seasonal routes.",
+          "source": "Zakarie Faibis / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_American_Airlines_02.jpg",
+          "src": "/images/news/fig/american-airlines-leaves-8300-mile-dallas-brisbane-flight-off-roster-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "One Mile at a Time: American Airlines DFW-Brisbane Schedule Omission", "url": "https://onemileatatime.com/" },
+      { "label": "American Airlines Newsroom", "url": "https://news.aa.com/" }
+    ],
+    "imageCredit": {
+      "author": "Zakarie Faibis",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_American_Airlines_01.jpg"
+    }
+  },
+  {
     "slug": "air-france-777-with-309-flyers-diverts-to-iceland-on-flight-to-miami",
     "title": "Air France 777 With 309 Flyers Diverts to Iceland on Flight to Miami",
     "category": "Airports & Operations",

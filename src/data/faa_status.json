@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-19T06:12:07Z",
-  "faaUpdateTime": "Sat Dec 19 06:11:39 2026 GMT",
-  "observedAt": "2026-12-19T06:11:39Z",
+  "fetchedAt": "2026-12-19T09:12:10Z",
+  "faaUpdateTime": "Sat Dec 19 09:11:39 2026 GMT",
+  "observedAt": "2026-12-19T09:11:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -22,18 +22,18 @@
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
   "activeCount": 6,
-  "delayProgramCount": 1,
-  "closureCount": 0,
+  "delayProgramCount": 0,
+  "closureCount": 1,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "MIA",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:WX",
-      "minDelay": "45 minutes",
-      "maxDelay": "59 minutes",
-      "trend": "Decreasing",
-      "kind": "delay"
+      "airport": "SNA",
+      "type": "Airport Closure",
+      "reason": "!SNA 12/045 SNA AD AP CLSD 2612190700-2612191415",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 19 at 14:15 UTC.",
+      "trend": "Closed",
+      "kind": "closure"
     },
     {
       "airport": "LAX",
