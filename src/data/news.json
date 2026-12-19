@@ -1,5 +1,165 @@
 [
   {
+    "slug": "emirates-drops-boeing-777-9-from-2027-schedule-after-ge9x-seal-delay",
+    "title": "Emirates Drops Boeing 777-9 From 2027 Schedule After GE9X Seal Delay",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-19T00:13:31Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/emirates-drops-boeing-777-9-from-2027-schedule-after-ge9x-seal-delay.jpg",
+    "imageAlt": "Boeing 777-9 flight-test aircraft with GE9X turbofan engines",
+    "excerpt": "Emirates President Sir Tim Clark confirmed to The Air Current that the airline has removed the Boeing 777-9 from its 2027 flying program after GE Aerospace's initial GE9X seal fix failed.",
+    "keyTakeaways": [
+      "Emirates has formally struck the Boeing 777-9 from its 2027 flying schedule, reversing President Sir Tim Clark's November hope of receiving 3 to 5 initial jets late next year.",
+      "The decision follows GE Aerospace's mid-December shift to a more comprehensive 'Plan B' high-pressure turbine mid-seal redesign after a simpler durability fix failed.",
+      "With the 777X program now running roughly seven years behind its original 2020 commercial debut, Emirates is leaning further on A380 and Boeing 777-300ER fleet extensions and cabin retrofits."
+    ],
+    "body": [
+      "Emirates has removed the Boeing 777-9 from its 2027 flying program, dealing a high-profile setback to Boeing's flagship widebody after fresh engine durability delays eliminated firm delivery dates for the jet's largest customer.",
+      "In an email to The Air Current, Emirates President Sir Tim Clark confirmed the schedule removal following GE Aerospace's mid-December confirmation that a simpler modification to a complex structural seal in the GE9X high-pressure turbine had failed, forcing GE to pivot to a broader 'Plan B' redesign.",
+      "The move marks a sharp reversal in just weeks. As recently as November 2026, Clark had expressed cautious optimism that Emirates might still take delivery of an initial batch of three to five 777-9 aircraft late in 2027. Without firm regulatory or delivery milestones following the latest GE9X setback, Emirates opted to clear the type from its 2027 operational planning altogether.",
+      "Now roughly seven years past its original 2020 target entry into service, the 777X delay leaves Emirates continuing to invest heavily in life extensions and multi-billion-dollar cabin retrofits across its existing Airbus A380 and Boeing 777-300ER fleets to sustain long-haul capacity."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "With the latest mid-seal hiatus we have struck out the 777-9 from our flying program in 2027 given the absence of any firm delivery dates.",
+          "attribution": "Sir Tim Clark",
+          "role": "President, Emirates (email to The Air Current)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Emirates Boeing 777-9 Delivery Expectations",
+          "headers": ["Milestone", "Schedule / Status"],
+          "rows": [
+            ["Original 777X debut target", "2020 (~7 years delayed)"],
+            ["Emirates Nov. 2026 hope", "3 to 5 jets in late 2027"],
+            ["Emirates Dec. 2026 plan", "0 jets in 2027 flying program"],
+            ["Latest technical setback", "GE9X HPT mid-seal 'Plan B' redesign"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Emirates Boeing 777 cabin interior; ongoing 777-9 delays have forced Emirates to extend and retrofit its existing 777 and A380 fleets.",
+          "caption": "Emirates Boeing 777 cabin interior; ongoing 777-9 delays have forced Emirates to extend and retrofit its existing 777 and A380 fleets.",
+          "source": "Mrcool240 / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emirates_777_Economy_Sept_2016.jpg",
+          "src": "/images/news/fig/emirates-drops-boeing-777-9-from-2027-schedule-after-ge9x-seal-delay-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "The Air Current: Emirates Removes Boeing 777-9 From 2027 Schedule", "url": "https://theaircurrent.com/" },
+      { "label": "Boeing 777X Commercial Program Overview", "url": "https://www.boeing.com/commercial/777x" }
+    ],
+    "imageCredit": {
+      "author": "AlexanderCraker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_777-9_front_view.jpg"
+    }
+  },
+  {
+    "slug": "miami-airport-network-outage-slows-baggage-handling-amid-holiday-rain",
+    "title": "Miami Airport Network Outage Slows Baggage Handling Amid Holiday Rain",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-19T00:13:31Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/miami-airport-network-outage-slows-baggage-handling-amid-holiday-rain.jpg",
+    "imageAlt": "Miami International Airport (MIA) terminal concourse and ramp operations",
+    "excerpt": "A facility-wide network outage at Miami International Airport on December 18 slowed baggage handling and check-in queues during heavy holiday rain as FAA delays also hit DFW and Vancouver.",
+    "keyTakeaways": [
+      "Miami International Airport (MIA) officials reported a facility-wide network outage on the afternoon of December 18 affecting terminal infrastructure and baggage handling systems.",
+      "The technical failure collided with South Florida rain and thunderstorms that dropped MIA into IFR and MVFR ceilings (8 miles visibility, light rain at 23:53 UTC) and triggered FAA departure queues.",
+      "Separate FAA NAS telemetry at 00:11 UTC on December 19 showed active Ground Delay Programs at Dallas/Fort Worth (DFW, avg 28 min / max 93 min) and Vancouver (YVR, avg 30 min / max 58 min)."
+    ],
+    "body": [
+      "Holiday travelers moving through Miami International Airport (MIA) ran into compounding disruptions on Friday afternoon, December 18, 2026, after a facility-wide network outage slowed baggage handling systems and stretched terminal check-in lines, according to airport advisories and local reporting by NBC 6.",
+      "Airport officials warned passengers to expect longer queues and delayed luggage processing while technicians worked to restore terminal network infrastructure during one of the busiest pre-Christmas travel days of the year.",
+      "Weather compounded the operational strain across South Florida. Heavy afternoon rain and thunderstorms briefly pushed MIA into Instrument Flight Rules (IFR) ceilings before easing to Marginal VFR (MVFR) with light rain and 1,100-foot broken clouds at 23:53 UTC, according to NOAA Aviation Weather Center METAR telemetry. Earlier Friday evening, FAA air traffic managers held MIA departures under 31 to 45 minute volume and traffic-management delays.",
+      "Elsewhere across North America as of 00:11 UTC on Saturday, December 19, live FAA NAS telemetry showed two active Ground Delay Programs: Dallas/Fort Worth International (DFW) averaging 28 minutes (maximum 1 hour 33 minutes) and Vancouver International (YVR) averaging 30 minutes (maximum 58 minutes)."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Live US & North American Hub Disruptions (Dec 18-19, 2026)",
+          "headers": ["Airport", "Status / Program", "Observed Condition"],
+          "rows": [
+            ["MIA", "Network & baggage outage", "MVFR light rain (23:53Z); earlier 31-45m dep delays"],
+            ["DFW", "FAA Ground Delay", "Avg 28 min / Max 1h 33m (00:11Z)"],
+            ["YVR", "FAA Ground Delay", "Avg 30 min / Max 58m (00:11Z)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Miami International Airport (MIA) Operations & Travel Advisories", "url": "https://www.miami-airport.com/" },
+      { "label": "FAA National Airspace System Status API", "url": "https://nasstatus.faa.gov/api/airport-status-information" },
+      { "label": "NOAA Aviation Weather Center METAR Feed", "url": "https://aviationweather.gov/" }
+    ],
+    "imageCredit": {
+      "author": "FunctioningMemberOfSociety",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Miami_International_Airport_(MIA)_June_2024_(9).jpg"
+    }
+  },
+  {
+    "slug": "travelers-buying-jetblues-79-bluehouse-pass-face-strict-no-refund-rule",
+    "title": "Travelers Buying JetBlue's $79 BlueHouse Pass Face Strict No-Refund Rule",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-19T00:13:31Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/travelers-buying-jetblues-79-bluehouse-pass-face-strict-no-refund-rule.jpg",
+    "imageAlt": "Aerial view of JetBlue's Terminal 5 hub at New York John F. Kennedy International Airport (JFK)",
+    "excerpt": "JetBlue's published BlueHouse lounge terms make $79 one-time day and guest passes non-refundable even during crowding or amenity changes, while excluding Blue Basic fares entirely.",
+    "keyTakeaways": [
+      "JetBlue's published BlueHouse Terms and Conditions make $79 one-time day and guest passes strictly non-refundable except when required by law or in a full force majeure lounge shutdown.",
+      "Lounge crowding, capacity waits, or changes to food and beverage amenities do not qualify pass buyers for a refund or credit.",
+      "Blue Basic tickets remain ineligible for BlueHouse entry altogether, and passes purchased for ineligible itineraries are not refunded."
+    ],
+    "body": [
+      "Holiday flyers purchasing $79 one-time day or guest passes to JetBlue's BlueHouse lounge face strict non-refundable terms that leave little recourse if crowding or itinerary rules block entry, according to JetBlue's published BlueHouse Terms and Conditions and loyalty reporting by One Mile at a Time and The Points Guy.",
+      "Under JetBlue's access framework, $79 passes are available to eligible Mosaic 1 and Mosaic 2 elites as well as JetBlue Plus and Business cardmembers. However, the carrier's official terms specify that all lounge pass charges, guest fees, and related lounge fees are non-refundable except where expressly required by law.",
+      "The sole operational exception is a complete shutdown of the BlueHouse lounge during a traveler's intended access window caused by a force majeure event. Routine peak-hour crowding, entry waitlists, or adjustments to onboard lounge amenities do not trigger a refund or travel credit.",
+      "Flyers booked on JetBlue's entry-level Blue Basic fares face an additional pitfall: Basic tickets are strictly excluded from BlueHouse lounge access, and passes bought against ineligible bookings remain non-refundable. Travelers planning to buy a $79 pass during the December holiday rush should verify both fare class eligibility and lounge wait conditions before paying."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JetBlue BlueHouse $79 Pass Policy Summary",
+          "headers": ["Policy Term", "Published Rule"],
+          "rows": [
+            ["One-time / guest pass fee", "$79 (eligible Mosaic 1-2 & Plus/Business cardmembers)"],
+            ["Standard refund rule", "Strictly non-refundable"],
+            ["Crowding or amenity cuts", "No refund or credit"],
+            ["Force majeure closure", "Eligible for refund or credit"],
+            ["Blue Basic fares", "Excluded from entry; passes non-refundable"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "JetBlue Airways: BlueHouse Lounge Terms and Conditions", "url": "https://www.jetblue.com/" },
+      { "label": "One Mile at a Time: JetBlue BlueHouse Lounge Access Rules", "url": "https://onemileatatime.com/" }
+    ],
+    "imageCredit": {
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Terminal_5_aerial_view.jpg"
+    }
+  },
+  {
     "slug": "faa-whistleblower-warns-congress-that-smart-ai-tool-risks-flight-safety",
     "title": "FAA Whistleblower Warns Congress That SMART AI Tool Risks Flight Safety",
     "category": "Airports & Operations",

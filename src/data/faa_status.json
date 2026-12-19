@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-18T21:12:11Z",
-  "faaUpdateTime": "Fri Dec 18 21:11:55 2026 GMT",
-  "observedAt": "2026-12-18T21:11:55Z",
+  "fetchedAt": "2026-12-19T00:12:06Z",
+  "faaUpdateTime": "Sat Dec 19 00:11:51 2026 GMT",
+  "observedAt": "2026-12-19T00:11:51Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
-  "delayProgramCount": 3,
+  "activeCount": 7,
+  "delayProgramCount": 2,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -36,21 +36,12 @@
       "kind": "delay"
     },
     {
-      "airport": "ASE",
+      "airport": "YVR",
       "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 1 hour and 27 minutes",
-      "maxDelay": "Max 3 hours and 5 minutes",
+      "reason": "other",
+      "minDelay": "Avg 30 minutes",
+      "maxDelay": "Max 58 minutes",
       "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "MIA",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:ESP:VOL",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
       "kind": "delay"
     },
     {
