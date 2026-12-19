@@ -124,76 +124,6 @@
     }
   },
   {
-    "slug": "delta-scales-back-seattle-tokyo-narita-route-to-summer-only-for-2027",
-    "title": "Delta Scales Back Seattle-Tokyo Narita Route to Summer-Only for 2027",
-    "category": "Airlines & Routes",
-    "publishedAt": "2026-12-19T18:15:00Z",
-    "readTime": "3 min read",
-    "author": "FlightQuant News Desk",
-    "image": "/images/news/delta-scales-back-seattle-tokyo-narita-route-to-summer-only-for-2027.jpg",
-    "imageAlt": "A Delta Air Lines Airbus A330-900neo widebody aircraft in flight",
-    "excerpt": "Cirium schedule filings show Delta Air Lines will operate its upcoming Seattle-Tokyo Narita Airbus A330-900 route only from March 27 through Oct. 29, 2027, rather than continuing into next winter.",
-    "keyTakeaways": [
-      "Delta's returning Seattle (SEA) to Tokyo Narita (NRT) daily Airbus A330-900 route will now run seasonally from March 27 through Oct. 29, 2027, Cirium schedule data shows.",
-      "The carrier had previously marketed the route through November 2027; a Delta spokesperson confirmed the updated schedule without elaborating on the pullback.",
-      "Delta retains year-round daily Seattle-Tokyo Haneda (HND) service alongside five other U.S.-Haneda gateways, while Alaska Airlines, JAL, and ANA maintain year-round Seattle-Tokyo flights."
-    ],
-    "body": [
-      "Delta Air Lines has converted its upcoming Seattle-Tacoma (SEA) to Tokyo Narita (NRT) route into a summer-seasonal service before its first flight even departs, according to Cirium schedule data reported by The Points Guy on Dec. 19.",
-      "The daily Airbus A330-900 flight is now scheduled to operate from March 27, 2027, through Oct. 29, 2027, aligning with the end of the international aviation summer season. Delta had previously listed the route for sale through November 2027. A Delta spokesperson confirmed the loaded schedule but declined to comment on the reason for trimming winter service.",
-      "Delta exited Tokyo Narita in 2020, closing a 70-year hub inherited from Northwest Airlines so it could consolidate Tokyo operations at slot-restricted Haneda Airport (HND) and route connecting Asia traffic through Korean Air's Seoul Incheon (ICN) hub. In August 2026, strong Japan leisure demand and Haneda slot limits prompted Delta to announce a return to Narita from Seattle, directly challenging hometown rival Alaska Airlines.",
-      "Pulling Narita for the off-peak winter months allows Delta to protect yields on its year-round daily Seattle-Haneda flight during a period when Seattle-Tokyo load factors historically dip. Cirium data cited by The Points Guy shows heavy year-round capacity in the corridor, with Alaska Airlines and Japan Airlines both serving SEA-NRT and All Nippon Airways operating SEA-HND alongside Delta's daily Haneda departure."
-    ],
-    "visuals": [
-      {
-        "after": 1,
-        "table": {
-          "caption": "Seattle (SEA) to Tokyo Nonstop Competition (2027 Schedule)",
-          "headers": ["Airline", "Tokyo Airport", "2027 Pattern", "Notes"],
-          "rows": [
-            ["Delta Air Lines", "Narita (NRT)", "Summer-only (Mar 27-Oct 29)", "Daily Airbus A330-900; winter cut"],
-            ["Delta Air Lines", "Haneda (HND)", "Year-round daily", "Part of 6 U.S.-HND Delta gateways"],
-            ["Alaska Airlines", "Narita (NRT)", "Year-round", "Seattle hub rival; launched 2025"],
-            ["Japan Airlines", "Narita (NRT)", "Year-round", "Oneworld partner with Alaska"],
-            ["All Nippon Airways", "Haneda (HND)", "Year-round", "Star Alliance carrier"]
-          ],
-          "footnote": "Source: Cirium schedule data via The Points Guy (Dec. 19, 2026)."
-        }
-      },
-      {
-        "after": 2,
-        "agenda": {
-          "title": "Delta's Tokyo Narita Timeline",
-          "items": [
-            { "date": "2020", "title": "Delta exits Narita hub", "detail": "Consolidates Tokyo flying at Haneda (HND) and Seoul (ICN) via Korean Air." },
-            { "date": "Aug. 2026", "title": "SEA-NRT return announced", "detail": "Delta adds Narita from Seattle amid Haneda slot caps and Alaska competition." },
-            { "date": "Mar. 27, 2027", "title": "Daily A330-900 launch", "detail": "Inaugural seasonal flight departs Seattle-Tacoma for Tokyo Narita." },
-            { "date": "Oct. 29, 2027", "title": "Seasonal service ends", "detail": "Route pauses at end of IATA summer season; SEA-HND continues year-round." }
-          ]
-        }
-      },
-      {
-        "after": 0,
-        "figure": {
-          "alt": "Delta Air Lines Airbus A330-900neo, the widebody assigned to the seasonal Seattle-Tokyo Narita route starting March 27, 2027.",
-          "caption": "Delta Air Lines Airbus A330-900neo, the widebody assigned to the seasonal Seattle-Tokyo Narita route starting March 27, 2027.",
-          "source": "Kars Lamper / Wikimedia Commons, CC BY-SA 4.0",
-          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A339_Delta.jpg",
-          "src": "/images/news/fig/delta-scales-back-seattle-tokyo-narita-route-to-summer-only-for-2027-3.jpg"
-        }
-      }
-    ],
-    "sources": [
-      { "label": "The Points Guy: Delta Cuts Seattle-Tokyo Narita to Seasonal", "url": "https://thepointsguy.com/news/delta-pulls-back-new-tokyo-narita-flight" }
-    ],
-    "imageCredit": {
-      "author": "Didier Duforest",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A330_Utah_2024.jpg"
-    }
-  },
-  {
     "slug": "skywest-pilots-sue-over-80000-quitting-fee-that-exempts-united-delta",
     "title": "SkyWest Pilots Sue Over $80,000 Quitting Fee That Exempts United, Delta",
     "category": "Airlines & Routes",
@@ -5789,14 +5719,45 @@
     "sources": [
       { "label": "Delta Air Lines, Seattle to Narita launch and aircraft", "url": "https://news.delta.com/new-way-tokyo-delta-launch-new-seattle-tokyo-narita-service-march-2027" },
       { "label": "One Mile at a Time, December 14 schedule review", "url": "https://onemileatatime.com/news/delta-axing-tokyo-narita-flights-before-route-lauches/" },
-      { "label": "The Aviation Hub, December 15 booking update", "url": "https://theaviationhub.co.uk/delta-narita-flights-from-seattle-look-summer-only/" }
+      { "label": "The Aviation Hub, December 15 booking update", "url": "https://theaviationhub.co.uk/delta-narita-flights-from-seattle-look-summer-only/" },
+      { "label": "The Points Guy: Delta pulls back new Tokyo Narita flight", "url": "https://thepointsguy.com/news/delta-pulls-back-new-tokyo-narita-flight" }
     ],
     "imageCredit": {
       "author": "4300streetcar",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Airbus_A330-900_N402DX_departing_Boston_June_2025_2.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-19",
+        "text": "Cirium schedule data reported by The Points Guy on Dec. 19 puts the last Seattle-Narita flight on Oct. 29, 2027, so the route runs March 27 to Oct. 29. A Delta spokesperson confirmed that schedule to The Points Guy but did not say why winter flights were dropped."
+      }
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "figure": {
+          "src": "/images/news/fig/delta-drops-seattle-to-tokyo-narita-flights-from-winter-2027-schedule-1.jpg",
+          "alt": "Delta Air Lines Airbus A330-900neo taking off at Amsterdam Schiphol",
+          "caption": "A Delta Airbus A330-900neo, the type Delta says it will fly daily between Seattle and Tokyo Narita",
+          "source": "Kars Lamper / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A339_Delta.jpg"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Delta's Seattle-Narita timeline",
+          "items": [
+            { "date": "Aug. 7, 2026", "title": "Route announced", "detail": "Daily A330-900neo flights from March 27, 2027." },
+            { "date": "Dec. 14, 2026", "title": "Winter dates pulled", "detail": "Schedule shows flights only through late October." },
+            { "date": "Mar. 27, 2027", "title": "First flight", "detail": "Seattle to Tokyo Narita, daily." },
+            { "date": "Oct. 29, 2027", "title": "Last scheduled flight", "detail": "Per Cirium data reported by The Points Guy; Seattle-Haneda continues." }
+          ]
+        }
+      }
+    ]
   },
   {
     "slug": "united-brings-fresh-first-class-meals-to-chicago-new-york-flights-on-dec-17",
