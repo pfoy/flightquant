@@ -1,5 +1,148 @@
 [
   {
+    "slug": "faa-bans-airbus-a220-takeoffs-in-dense-freezing-fog-on-228-us-jets",
+    "title": "FAA Bans Airbus A220 Takeoffs in Dense Freezing Fog on 228 US Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-20T03:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/faa-bans-airbus-a220-takeoffs-in-dense-freezing-fog-on-228-us-jets.jpg",
+    "imageAlt": "A Delta Air Lines Airbus A220 parked at an airport terminal gate",
+    "excerpt": "FAA Airworthiness Directive 2026-24-07 bars flight crews on roughly 228 U.S.-registered Airbus A220-100 and A220-300 jets from taking off in freezing fog below 500 feet visibility ahead of the Dec. 21 manual compliance deadline.",
+    "keyTakeaways": [
+      "FAA Airworthiness Directive 2026-24-07 (Federal Register 2026-24137) prohibits Airbus A220-100 and A220-300 takeoffs in ground freezing fog (FZFG) when visibility falls below 150 meters (500 feet).",
+      "The directive took effect Dec. 14 with Airplane Flight Manual revisions required by Dec. 21, 2026, affecting roughly 228 U.S.-registered A220s operated by Delta, JetBlue, and Breeze.",
+      "The precautionary rule follows Transport Canada's lead after ground freezing-fog engine stalls on Pratt & Whitney geared turbofan engines, with FAA public comments open through Jan. 11, 2027."
+    ],
+    "body": [
+      "U.S. airlines operating the Airbus A220 face a Monday, Dec. 21 compliance deadline to update flight manuals under Federal Aviation Administration Airworthiness Directive 2026-24-07, which bars takeoffs in dense ground freezing fog across roughly 228 U.S.-registered jets.",
+      "Published in the Federal Register as Document 2026-24137 and effective Dec. 14, 2026, the directive covers all Airbus Canada Limited Partnership Model BD-500-1A10 (A220-100) and BD-500-1A11 (A220-300) aircraft. Operators must revise the Ice and Rain Protection section of the Airplane Flight Manual to prohibit flight crews from initiating takeoff in freezing fog (FZFG) when visibility is less than 150 meters, or 500 feet.",
+      "The FAA issued the rule after reports of engine stall events during ground acceleration to takeoff thrust or during takeoff in freezing fog on Airbus A320neo-family aircraft powered by Pratt & Whitney PW1100G-JM engines. Following Transport Canada's earlier action, U.S. regulators concluded that design similarities with the A220's Pratt & Whitney PW1500G geared turbofan engines meant a risk of thrust loss or dual-engine shutdown could not be ruled out.",
+      "The directive is an operational weather restriction rather than a fleet grounding, leaving Delta Air Lines, JetBlue Airways, and Breeze Airways free to fly A220s normally outside extreme freezing-fog conditions. Still, the rule adds a new winter dispatch constraint at cold-weather hubs during the peak Christmas week, with FAA public comments remaining open until Jan. 11, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FAA Airworthiness Directive 2026-24-07 (Airbus A220 Freezing Fog)",
+          "headers": ["Directive Element", "Official Requirement"],
+          "rows": [
+            ["FAA Reference", "AD 2026-24-07 / Federal Register Doc. 2026-24137"],
+            ["Covered Models", "Airbus A220-100 (BD-500-1A10) & A220-300 (BD-500-1A11)"],
+            ["Estimated U.S. Fleet", "~228 aircraft (Delta, JetBlue, Breeze)"],
+            [
+              "Takeoff Prohibition",
+              "No takeoff in ground freezing fog (FZFG) with visibility < 150 m (500 ft)"
+            ],
+            [
+              "Key Dates",
+              "Effective Dec. 14, 2026; AFM compliance Dec. 21; comments close Jan. 11, 2027"
+            ]
+          ],
+          "footnote": "Source: Federal Register Document 2026-24137 (FAA Airworthiness Directive 2026-24-07)."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "A JetBlue Airways Airbus A220-300; JetBlue, Delta, and Breeze operate the roughly 228 U.S.-registered A220 jets covered by AD 2026-24-07.",
+          "caption": "A JetBlue Airways Airbus A220-300; JetBlue, Delta, and Breeze operate the roughly 228 U.S.-registered A220 jets covered by AD 2026-24-07.",
+          "source": "Tankerwolf2022 / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_A220_At_BNA.jpg",
+          "src": "/images/news/fig/faa-bans-airbus-a220-takeoffs-in-dense-freezing-fog-on-228-us-jets-2.jpg"
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Page 1 of FAA Airworthiness Directive 2026-24-07 (Federal Register Doc. 2026-24137) establishing freezing-fog takeoff prohibitions for Airbus A220 fleets.",
+          "caption": "Page 1 of FAA Airworthiness Directive 2026-24-07 (Federal Register Doc. 2026-24137) establishing freezing-fog takeoff prohibitions for Airbus A220 fleets.",
+          "source": "Federal Register / FAA AD 2026-24-07",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/11/27/2026-24137/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c",
+          "src": "/images/news/fig/faa-bans-airbus-a220-takeoffs-in-dense-freezing-fog-on-228-us-jets-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: FAA AD 2026-24-07 (Doc. 2026-24137)",
+        "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24137/airworthiness-directives-airbus-canada-limited-partnership-type-certificate-previously-held-by-c"
+      }
+    ],
+    "imageCredit": {
+      "author": "MackenzieKram",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Airlines_A220_at_Terminal_E.jpg"
+    }
+  },
+  {
+    "slug": "china-eastern-launches-first-scheduled-comac-c919-flights-to-macao",
+    "title": "China Eastern Launches First Scheduled COMAC C919 Flights to Macao",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-20T03:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/china-eastern-launches-first-scheduled-comac-c919-flights-to-macao.jpg",
+    "imageAlt": "A COMAC C919 narrowbody passenger jet flying over Hong Kong Victoria Harbour",
+    "excerpt": "China Eastern Airlines launched daily Shanghai Pudong to Macao service on Dec. 19 using its first Wi-Fi-equipped COMAC C919, expanding the carrier's 20-jet C919 network to 36 routes and over 5 million passenger trips.",
+    "keyTakeaways": [
+      "China Eastern Airlines operated the first scheduled COMAC C919 passenger flight from Shanghai Pudong (PVG) to Macao (MFM) on Dec. 19, 2026, launching daily service (MU2007/MU2008).",
+      "The route debuted on China Eastern's first C919 fitted with a domestically developed phased-array satellite Wi-Fi system, which joined the fleet on Dec. 11.",
+      "China Eastern's 20 C919 jets have now flown more than 35,000 commercial flights and carried over 5 million passengers across 36 routes, 19 airports, and 17 cities, covering both Hong Kong and Macao."
+    ],
+    "body": [
+      "China Eastern Airlines launched the first scheduled passenger service to Macao using China's domestically built COMAC C919 narrowbody jet on Saturday, Dec. 19, 2026, Xinhua and China Daily reported.",
+      "The inaugural flight departed Shanghai Pudong International Airport (PVG) and received a water-salute welcome upon landing at Macao International Airport (MFM), one day before the 27th anniversary of Macao's 1999 handover. China Eastern will operate the route daily as flights MU2007 (departing Shanghai at 12:50 p.m.) and MU2008 (departing Macao at 4:30 p.m.), completing C919 scheduled coverage of both Chinese Special Administrative Regions after regular Shanghai-Hong Kong flights began on Jan. 1, 2025.",
+      "The Macao debut also marked the commercial launch of in-flight Wi-Fi on the C919. The flight was operated by the first C919 equipped with a domestically developed phased-array airborne satellite communications system, which entered China Eastern's fleet on Dec. 11 and provides passengers with cruising-altitude internet access.",
+      "According to Gong Picai, deputy general manager of China Eastern's marketing department, the airline's fleet of 20 C919 aircraft has now operated more than 35,000 commercial flights and carried over 5 million passenger trips. With Macao added, China Eastern's C919 network spans 36 routes connecting 19 airports across 17 cities."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "China Eastern COMAC C919 Macao Launch & Fleet Milestones",
+          "headers": ["Metric", "Verified Figure"],
+          "rows": [
+            ["New Daily Route", "Shanghai Pudong (PVG) to Macao (MFM) (MU2007 / MU2008)"],
+            ["Inaugural Date", "Dec. 19, 2026 (daily service)"],
+            [
+              "Connectivity Milestone",
+              "First C919 with domestic satellite Wi-Fi (delivered Dec. 11)"
+            ],
+            ["China Eastern C919 Fleet", "20 aircraft in commercial service"],
+            ["Cumulative Operations", "35,000+ flights and 5 million+ passenger trips"],
+            [
+              "Network Footprint",
+              "36 routes serving 19 airports in 17 cities (incl. HKG & MFM)"
+            ]
+          ],
+          "footnote": "Source: China Eastern Airlines / COMAC figures via Xinhua and China Daily (Dec. 20, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "COMAC C919 Cross-Border SAR Expansion",
+          "items": [
+            { "date": "Jan. 1, 2025", "title": "Hong Kong regular service", "detail": "China Eastern begins scheduled C919 flights between Shanghai and Hong Kong." },
+            { "date": "Dec. 11, 2026", "title": "First Wi-Fi C919 delivered", "detail": "Jet equipped with domestic phased-array satellite comms joins China Eastern fleet." },
+            { "date": "Dec. 19, 2026", "title": "Macao inaugural flight", "detail": "Daily PVG-MFM C919 service begins, completing coverage of both Chinese SARs." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "China Daily (Xinhua): China's C919 Begins First Scheduled Service to Macao", "url": "https://www.chinadaily.com.cn/a/202612/20/WS6b271230e4b03ebf851a35ad.html" }
+    ],
+    "imageCredit": {
+      "author": "Jadenlai19",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C919_Victoria_Harbour_Air_Show.jpg"
+    }
+  },
+  {
     "slug": "qantaslink-a220-pilots-begin-christmas-strike-after-talks-collapse",
     "title": "QantasLink A220 Pilots Begin Christmas Strike After Talks Collapse",
     "category": "Airlines & Routes",

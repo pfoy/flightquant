@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T00:12:05Z",
-  "faaUpdateTime": "Sun Dec 20 00:11:39 2026 GMT",
-  "observedAt": "2026-12-20T00:11:39Z",
+  "fetchedAt": "2026-12-20T03:12:05Z",
+  "faaUpdateTime": "Sun Dec 20 03:11:39 2026 GMT",
+  "observedAt": "2026-12-20T03:11:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,45 +21,18 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 9,
-  "delayProgramCount": 4,
+  "activeCount": 6,
+  "delayProgramCount": 1,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "FLL",
+      "airport": "DFW",
       "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "MCO",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "MIA",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "SAN",
-      "type": "Departure Delay",
-      "reason": "OTHER:Military OPS",
-      "minDelay": "46 minutes",
-      "maxDelay": "1 hour",
-      "trend": "Increasing",
+      "reason": "RWY:Disabled Aircraft",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
