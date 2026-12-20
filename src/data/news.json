@@ -9938,5 +9938,79 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A330-343X_Air_Canada_C-GHKW_(10761579776).jpg"
     }
+  },
+  {
+    "slug": "delta-resumes-atlanta-tel-aviv-nonstops-with-3-weekly-a350-flights",
+    "title": "Delta Resumes Atlanta-Tel Aviv Nonstops With 3 Weekly A350 Flights",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-20T09:54:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/delta-resumes-atlanta-tel-aviv-nonstops-with-3-weekly-a350-flights.jpg",
+    "imageAlt": "Delta Air Lines Airbus A350-900 N571DZ on the runway at Atlanta Hartsfield-Jackson International Airport",
+    "excerpt": "Delta restarted nonstop flights between Atlanta and Tel Aviv on Saturday, Dec. 19, with three Airbus A350-900 flights a week, eight months after the route's planned April 15 return was called off. Its Boston-Tel Aviv launch is still on hold.",
+    "keyTakeaways": [
+      "Delta resumed Atlanta (ATL) to Tel Aviv (TLV) nonstops on Saturday, Dec. 19, 2026, according to JNS, three times a week on an Airbus A350-900.",
+      "Winter flights run Tuesdays, Thursdays and Saturdays from Atlanta, shifting to Wednesdays, Fridays and Sundays for summer 2027. The first flight from Tel Aviv back to Atlanta was scheduled for Sunday, Dec. 20, according to Ynet.",
+      "Delta had planned the route for April 15, 2026, then paused it four times in 2026, last through Dec. 18.",
+      "New York JFK-Tel Aviv goes from daily to twice daily for the winter holidays. Delta's planned daily Boston-Tel Aviv service, once set for Oct. 24, 2026, remains delayed until further notice."
+    ],
+    "body": [
+      "Delta Air Lines resumed nonstop flights between Atlanta and Tel Aviv on Saturday, Dec. 19, 2026, JNS reported on Dec. 20, restoring nonstop service between Hartsfield-Jackson Atlanta International Airport (ATL) and Ben Gurion Airport (TLV). Ynet described Delta as the only airline flying the city pair nonstop. The route runs three times a week on Delta's Airbus A350-900, and Ynet reported that the first return flight from Tel Aviv to Atlanta was scheduled to leave on Sunday, Dec. 20.",
+      "For the winter 2026-2027 season, flights operate on Tuesdays, Thursdays and Saturdays, according to Fox 5 Atlanta, citing details released by the Israel Ministry of Tourism, and Ynet. For summer 2027 the schedule moves to Wednesdays, Fridays and Sundays. Fox 5 reported that flight times and fares were not included in the announcement. Lorin Maugery, Consul Director for the Israel Ministry of Tourism's U.S. Southern Region, told Fox 5 that \"Having this direct service restored makes traveling to Israel more accessible and convenient.\"",
+      "The restart comes eight months later than Delta first planned. In an Oct. 31, 2025 release, Delta said Atlanta-Tel Aviv would launch on April 15, 2026, with three weekly A350-900 flights on Wednesdays, Fridays and Sundays. Delta's Tel Aviv updates page shows the airline then pushed the date back four times: on March 12, 2026 it paused the route through Aug. 4, on March 25 through Sept. 5, on April 29 through Nov. 30, and on May 20 through Dec. 18. Dec. 19 is the first day after that last pause.",
+      "Delta is adding capacity from New York at the same time. The airline restarted daily JFK-Tel Aviv flights on Sept. 6, 2026 on an Airbus A330-900neo, citing a review of the security environment in the region in its Aug. 26 release. JNS reported that the JFK flight is increasing this month to twice daily for the winter holiday season, and Ynet reported that the added flight also uses an A330-900neo.",
+      "Boston is still off the map. Delta's October 2025 release had promised daily Boston-Tel Aviv flights from Oct. 24, 2026 on an A330-900neo. On March 25, 2026, Delta said the Boston launch was delayed \"until further notice,\" and its May 20 update said that still stood. Delta has not posted a newer Boston date on its newsroom, and none of the December reports on the Atlanta restart mention Boston.",
+      "Among other U.S. carriers, United restored Newark-Tel Aviv flights in September and added Chicago O'Hare and Washington Dulles in October, according to Fox 5. American Airlines plans to resume daily JFK-Tel Aviv flights on March 27, 2027 with Boeing 777-200ERs, as FlightQuant reported in November, when it also signed a codeshare with Israeli carrier Israir."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Delta's Atlanta-Tel Aviv restart, from plan to first flight",
+          "items": [
+            { "date": "Apr. 15, 2026", "title": "Original planned launch", "detail": "Announced Oct. 31, 2025: 3 weekly A350-900 flights on Wed/Fri/Sun. Paused before it started." },
+            { "date": "May 20, 2026", "title": "Last pause extension", "detail": "Delta suspends ATL-TLV through Dec. 18 and keeps Boston delayed until further notice." },
+            { "date": "Sept. 6, 2026", "title": "JFK-Tel Aviv returns", "detail": "Daily A330-900neo service restarts." },
+            { "date": "Dec. 19, 2026", "title": "Atlanta-Tel Aviv restarts", "detail": "First A350-900 departure from ATL; winter days Tue/Thu/Sat." },
+            { "date": "Dec. 20, 2026", "title": "First return from Tel Aviv", "detail": "Scheduled first TLV-ATL flight, per Ynet." },
+            { "date": "Dec. 2026", "title": "JFK goes twice daily", "detail": "Second daily JFK-TLV flight for the winter holiday season, per JNS and Ynet." }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "A Delta Air Lines Airbus A330-900neo in flight against a blue sky",
+          "caption": "A Delta Airbus A330-900neo, the type on its JFK-Tel Aviv flights, as published by Delta with its Aug. 26, 2026 release on the JFK restart.",
+          "source": "Delta Air Lines",
+          "sourceUrl": "https://news.delta.com/delta-restart-new-york-jfk-tel-aviv-service-beginning-sept-6",
+          "src": "/images/news/fig/delta-resumes-atlanta-tel-aviv-nonstops-with-3-weekly-a350-flights-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "JNS: Delta resumes flights between Atlanta and Tel Aviv (Dec. 20, 2026)", "url": "https://www.jns.org/news/u-s-news/delta-resumes-flights-between-atlanta-and-tel-aviv" },
+      {
+        "label": "Fox 5 Atlanta: Delta to resume nonstop flights between Atlanta and Tel Aviv (Dec. 14, 2026)",
+        "url": "https://www.fox5atlanta.com/news/delta-resume-nonstop-flights-between-atlanta-tel-aviv"
+      },
+      { "label": "Ynet: Delta expands flights to Israel, resumes Atlanta-Tel Aviv route and doubles New York service", "url": "https://www.ynetnews.com/article/rjomp7v17l" },
+      { "label": "Delta: Tel Aviv flight updates (latest May 20, 2026)", "url": "https://news.delta.com/delta-telaviv-flight-updates" },
+      {
+        "label": "Delta: Delta to restart New York-JFK to Tel Aviv service beginning Sept. 6 (Aug. 26, 2026)",
+        "url": "https://news.delta.com/delta-restart-new-york-jfk-tel-aviv-service-beginning-sept-6"
+      },
+      {
+        "label": "Delta: Delta restarts Tel Aviv service from Atlanta and Boston, following JFK resumption (Oct. 31, 2025)",
+        "url": "https://news.delta.com/delta-restarts-tel-aviv-service-atlanta-and-boston-following-jfk-resumption"
+      }
+    ],
+    "imageCredit": {
+      "author": "Colin Brown from St Ann, MO, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N571DZ_-_Airbus_A350-941_-_Delta_Air_Lines_(52837747345).jpg"
+    }
   }
 ]
