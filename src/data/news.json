@@ -1,5 +1,96 @@
 [
   {
+    "slug": "southwest-overhauls-rapid-rewards-on-jan-1-with-platinum-tier-lower-earn",
+    "title": "Southwest Overhauls Rapid Rewards on Jan. 1 With Platinum Tier, Lower Earn",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-20T12:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/southwest-overhauls-rapid-rewards-on-jan-1-with-platinum-tier-lower-earn.jpg",
+    "imageAlt": "A Southwest Airlines Boeing 737-800 aircraft at Miami International Airport",
+    "excerpt": "Southwest Airlines retires A-List tiers on Jan. 1, 2027 for Silver, Gold, and Platinum status, cuts top-fare point multipliers from 14x to 10x, phases out CPQPs, and lets all co-branded cards earn 1 TQP per dollar.",
+    "keyTakeaways": [
+      "Starting Jan. 1, 2027, Southwest replaces A-List and A-List Preferred with Silver (35,000 TQPs or 25 flights), Gold (65,000 TQPs or 50 flights), and a new Platinum top tier (140,000 TQPs or 100 flights) with unlimited Companion Pass trips.",
+      "Point-earning multipliers drop on higher-tier cash fares: Choice Preferred falls from 10x to 8x points per dollar (-20%) and Choice Extra drops from 14x to 10x, cutting the incremental bonus by 43%.",
+      "Separate Companion Pass Qualifying Points (CPQPs) phase out on Dec. 31, 2026, while every Southwest co-branded credit card begins earning 1 Tier Qualifying Point per $1 spent on Jan. 1."
+    ],
+    "body": [
+      "Southwest Airlines' sweeping overhaul of its Rapid Rewards loyalty program takes effect on Jan. 1, 2027, retiring its long-running A-List status names, lowering point-earning rates on higher-priced tickets, and folding the Companion Pass directly into a new three-tier elite ladder, Travel Weekly and Upgraded Points reported.",
+      "Under the 2027 structure unveiled by Southwest executives, legacy A-List and A-List Preferred tiers are replaced by Silver (35,000 Tier Qualifying Points or 25 qualifying flights) and Gold (65,000 TQPs or 50 flights). A brand-new top tier, Platinum, requires 140,000 TQPs or 100 qualifying flights and unlocks unlimited Companion Pass trips, any-seat selection including extra-legroom seats, pre-boarding, up to three free checked bags, and Priority and Express Lane airport access.",
+      "At the same time, travelers buying Southwest's higher-tier cash fares will earn fewer base points per dollar starting Jan. 1. Choice Preferred fares drop from 10x to 8x points per dollar (a 20% cut), while Choice Extra fares fall from 14x to 10x points per dollar, trimming the incremental bonus on top fares by roughly 43%. Basic and standard Choice fare earning rates remain unchanged, and Rapid Rewards points continue to have no expiration dates or blackout dates.",
+      "The standalone Companion Pass Qualifying Points (CPQP) track sunsets on Dec. 31, 2026, replaced by Milestone Rewards and Platinum status. Flyers who reach 95,000 TQPs or 75 flights before hitting Platinum unlock three Companion Pass trip vouchers, while earlier milestones award bonus points or Preferred Seat certificates. To broaden qualification, Southwest is also allowing every co-branded Southwest credit card to earn 1 TQP per $1 spent beginning Jan. 1, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Southwest Rapid Rewards 2027 Elite Tiers & Milestones (Effective Jan. 1)",
+          "headers": ["2027 Tier / Milestone", "Qualification Bar", "Key New Benefits"],
+          "rows": [
+            [
+              "Silver (replaces A-List)",
+              "35,000 TQPs or 25 flights",
+              "Entry elite tier; pre-tier milestone awards 2,000 pts or 2 Preferred Seat certs"
+            ],
+            ["Gold (replaces A-List Pref.)", "65,000 TQPs or 50 flights", "Mid-tier elite perks across assigned-seating network"],
+            ["Milestone: 95k TQP", "95,000 TQPs or 75 flights", "Unlocks 3 Companion Pass trip vouchers"],
+            [
+              "Platinum (new top tier)",
+              "140,000 TQPs or 100 flights",
+              "Unlimited Companion Pass, extra-legroom seats, 3 free bags, pre-boarding"
+            ],
+            [
+              "Co-Branded Credit Cards",
+              "All Southwest cards",
+              "Earn 1 TQP per $1 spent starting Jan. 1, 2027 (CPQPs end Dec. 31)"
+            ]
+          ],
+          "footnote": "Sources: Southwest Airlines Media Day disclosures via Travel Weekly and Upgraded Points."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Southwest Rapid Rewards Cash-Fare Point Multipliers (2026 vs. 2027)",
+          "categories": ["Choice Preferred (pts/$)", "Choice Extra (pts/$)"],
+          "series": [
+            {
+              "name": "2026 Rate",
+              "data": [10, 14]
+            },
+            {
+              "name": "2027 Rate (Jan. 1)",
+              "data": [8, 10]
+            }
+          ],
+          "footnote": "Source: Southwest Airlines Rapid Rewards 2027 program changes (effective Jan. 1, 2027)."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Southwest Rapid Rewards Transition Dates",
+          "items": [
+            { "date": "Oct. 15, 2026", "title": "2027 overhaul unveiled", "detail": "Southwest announces Silver/Gold/Platinum tiers and Milestone Rewards at Media Day." },
+            { "date": "Dec. 31, 2026", "title": "CPQP tracking ends", "detail": "Final day of standalone Companion Pass Qualifying Points accumulation." },
+            { "date": "Jan. 1, 2027", "title": "New tiers & earn rates live", "detail": "Silver/Gold/Platinum launch, Choice Preferred/Extra drop to 8x/10x, and all cards earn 1 TQP/$1." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Travel Weekly: Southwest Revamps Rapid Rewards Loyalty Program", "url": "https://www.travelweekly.com/Travel-News/Airline-News/Southwest-revamps-Rapid-Rewards-loyalty-program" },
+      { "label": "Upgraded Points: Southwest Rapid Rewards 2027 Status & Companion Pass Changes", "url": "https://upgradedpoints.com/news/southwest-rapid-rewards-changes-2027/" }
+    ],
+    "imageCredit": {
+      "author": "Colin Cooke Photo",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N8619F_Boeing_737-8H4_Southwest_MIA_19.1.23_(52766802354).jpg"
+    }
+  },
+  {
     "slug": "air-canada-receives-first-332-seat-boeing-787-10-ahead-of-london-debut",
     "title": "Air Canada Receives First 332-Seat Boeing 787-10 Ahead of London Debut",
     "category": "Fleet & Orders",
@@ -448,6 +539,7 @@
       "Passengers on affected QantasLink A220 flight ranges (QF1250-QF1299 and QF1500-QF1599) are eligible for fee-free rebooking, credits, or full refunds while Qantas deploys spare jets."
     ],
     "body": [
+      "Update (Dec. 20, 2026): Qantas began cancelling select Christmas flights on Sunday after barring participating QantasLink A220 pilots from flying in response to union work bans, Australian Associated Press and The Guardian reported. The airline said more than 90% of Sunday customers remained unaffected while disruptions targeted scheduled A220 regional and domestic services.",
       "About 250 pilots who fly QantasLink's fleet of 17 Airbus A220 narrowbody jets are moving ahead with escalated Christmas strike action from Dec. 20 through Dec. 27 after last-ditch talks at Australia's Fair Work Commission in Sydney failed on Dec. 19, Paddle Your Own Kanoo and The Independent reported.",
       "The pilots are employed by National Jet Systems (NJS), a wholly owned Qantas Group subsidiary, and are represented by three unions: the Australian and International Pilots Association (AIPA), the Australian Federation of Air Pilots (AFAP), and the Transport Workers' Union (TWU). Unions argue NJS pilots earn significantly less than Qantas mainline crews while flying major capital-city trunk routes, and AFAP members endorsed industrial action by an average of 96% in a Dec. 3 ballot.",
       "Rather than a total walkout, the escalated Dec. 20-27 measures target QantasLink A220 operations on Australia's busy Sydney-Melbourne-Brisbane trunk corridor alongside refusals to fly aircraft with minor defects, work overtime, or take out-of-base reserve assignments. The 17-jet A220 fleet accounts for roughly 12% of Qantas domestic flying, serving capital hubs as well as regional destinations including Cairns, Townsville, Hobart, and Alice Springs.",
@@ -497,6 +589,10 @@
       {
         "label": "The Independent: QantasLink Pilots Christmas Pay Dispute",
         "url": "https://www.independent.co.uk/news/world/australasia/qantaslink-pilots-christmas-strikes-pay-dispute-australia-b3097927.html"
+      },
+      {
+        "label": "The Guardian (AAP): Christmas Flights Cancelled as Regional Pilots Battle Qantas",
+        "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute"
       }
     ],
     "imageCredit": {
@@ -504,7 +600,8 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:QantasLink_A220_%E2%80%9CMinyma_Kutjara_Tjukurpa%E2%80%9D_Livery.jpg"
-    }
+    },
+    "updatedAt": "2026-12-20T12:16:00Z"
   },
   {
     "slug": "airbus-flies-second-a350f-prototype-to-launch-410-hour-test-campaign",
