@@ -1,5 +1,149 @@
 [
   {
+    "slug": "indigo-board-clears-record-1000-engine-cfm-leap-1a-deal-for-510-jets",
+    "title": "IndiGo Board Clears Record 1,000-Engine CFM LEAP-1A Deal for 510 Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-20T21:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/indigo-board-clears-record-1000-engine-cfm-leap-1a-deal-for-510-jets.jpg",
+    "imageAlt": "An IndiGo Airbus A320 narrowbody aircraft",
+    "excerpt": "InterGlobe Aviation's board formally approved definitive agreements with CFM International on Dec. 19 to buy over 1,000 LEAP-1A engines for 510 Airbus A320neo-family jets and build a Bengaluru MRO center.",
+    "keyTakeaways": [
+      "InterGlobe Aviation, parent of Indian carrier IndiGo, disclosed in a Dec. 19 regulatory filing that its board cleared definitive agreements with CFM International for more than 1,000 LEAP-1A engines.",
+      "The order powers 510 Airbus A320neo-family narrowbody jets, spanning A320neo, A321neo, and A321XLR aircraft, formalizing a July 2026 Farnborough MoU as the largest single LEAP order in CFM history.",
+      "The agreements also cover long-term maintenance and spare-parts services plus a dedicated Maintenance, Repair, and Overhaul (MRO) facility in Bengaluru with CFM support."
+    ],
+    "body": [
+      "IndiGo parent InterGlobe Aviation has secured board approval to execute definitive agreements with CFM International to purchase more than 1,000 LEAP-1A engines and establish a dedicated maintenance facility in Bengaluru, according to a Saturday, Dec. 19 regulatory filing reported by Business Today and Press Trust of India.",
+      "The finalized agreements convert a Memorandum of Understanding first signed between IndiGo and CFM International in July 2026 into binding procurement and support pacts. The order of over 1,000 LEAP-1A powerplants is earmarked for 510 Airbus A320neo-family narrowbody aircraft, covering IndiGo's incoming A320neo, A321neo, and long-range A321XLR deliveries.",
+      "CFM International, the 50/50 joint venture between GE Aerospace and Safran Aircraft Engines, counts the IndiGo commitment as the largest single LEAP engine order in its history. Securing long-term engine supply and maintenance capacity is critical for India's largest airline as global narrowbody engine turnaround times remain stretched across the industry.",
+      "Alongside engine deliveries, InterGlobe Aviation's board approved long-term material and maintenance service agreements and plans to build a dedicated Maintenance, Repair, and Overhaul (MRO) hub in Bengaluru backed by CFM International."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "IndiGo & CFM International Definitive Engine Deal (Dec. 19, 2026 Filing)",
+          "headers": ["Deal Component", "Verified Detail"],
+          "rows": [
+            ["Engine Order", "More than 1,000 CFM International LEAP-1A engines"],
+            ["Aircraft Powered", "510 Airbus narrowbodies (A320neo, A321neo, A321XLR)"],
+            ["Supplier Joint Venture", "CFM International (GE Aerospace & Safran Aircraft Engines)"],
+            [
+              "MRO Expansion",
+              "Long-term maintenance pact + dedicated Bengaluru MRO facility"
+            ],
+            [
+              "Milestone Timeline",
+              "MoU signed July 2026; board approved definitive pacts Dec. 19, 2026"
+            ]
+          ],
+          "footnote": "Sources: InterGlobe Aviation regulatory filing via Business Today (Dec. 19, 2026) and Press Trust of India / Mathrubhumi (Dec. 20, 2026)."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "An Airbus A320neo powered by CFM International LEAP-1A engines; IndiGo's board approved purchasing over 1,000 LEAP-1A units for 510 narrowbodies.",
+          "caption": "An Airbus A320neo powered by CFM International LEAP-1A engines; IndiGo's board approved purchasing over 1,000 LEAP-1A units for 510 narrowbodies.",
+          "source": "Hugo LUC / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A320neo_-_F-GNEO_at_Malta_International_airport.jpg",
+          "src": "/images/news/fig/indigo-board-clears-record-1000-engine-cfm-leap-1a-deal-for-510-jets-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Business Today: IndiGo Board Clears Agreements for Over 1,000 CFM Engines",
+        "url": "https://www.businesstoday.in/latest/corporate/story/indigo-board-clears-agreements-for-purchase-of-over-1000-cfm-engines-bengaluru-mro-facility-574543-2026-12-19"
+      },
+      {
+        "label": "Mathrubhumi (PTI): IndiGo Board Approves Pacts to Buy Over 1,000 LEAP Engines",
+        "url": "https://english.mathrubhumi.com/news/money/indigo-board-approves-pacts-to-buy-over-1000-leap-engines-ptisniykler"
+      }
+    ],
+    "imageCredit": {
+      "author": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A320-232_-_IndiGo_-_VT-IAN.jpg"
+    }
+  },
+  {
+    "slug": "porter-airlines-launches-exclusive-hamilton-montego-bay-nonstops-dec-20",
+    "title": "Porter Airlines Launches Exclusive Hamilton-Montego Bay Nonstops Dec. 20",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-20T21:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/porter-airlines-launches-exclusive-hamilton-montego-bay-nonstops-dec-20.jpg",
+    "imageAlt": "A Porter Airlines aircraft operating at the airport",
+    "excerpt": "Porter Airlines launched twice-weekly Embraer E195-E2 flights between Hamilton, Ontario (YHM) and Montego Bay (MBJ) on Dec. 20, becoming the only nonstop carrier on the corridor as part of 800+ winter sun flights.",
+    "keyTakeaways": [
+      "Porter Airlines inaugurated twice-weekly nonstop service between John C. Munro Hamilton International Airport (YHM) and Montego Bay, Jamaica (MBJ) on Sunday, Dec. 20, 2026.",
+      "Porter is the sole carrier offering nonstop flights between Hamilton and Jamaica, allowing travelers west of Toronto to bypass Toronto Pearson (YYZ).",
+      "Flights operate on 132-seat Embraer E195-E2 jets (2-by-2 seating with no middle seats and free Wi-Fi), part of more than 800 winter warm-weather flights Porter is flying from Hamilton across six southern markets."
+    ],
+    "body": [
+      "Porter Airlines launched exclusive twice-weekly nonstop flights between John C. Munro Hamilton International Airport (YHM) and Montego Bay's Sangster International Airport (MBJ) on Sunday, Dec. 20, 2026, Caribbean Journal and Hamilton International Airport reported.",
+      "The four-hour seasonal link makes Porter the only airline flying nonstop from Hamilton to Jamaica, giving Greater Toronto and Golden Horseshoe travelers a direct winter-sun departure option without commuting to Toronto Pearson International Airport (YYZ).",
+      "Montego Bay caps a broader winter leisure buildup at Hamilton, where Porter already launched four-times-weekly Tampa (TPA) flights on Nov. 7 alongside existing service to Orlando (MCO) and Fort Lauderdale (FLL). Across six southern markets in Jamaica, Mexico, and the United States, Porter is scheduled to operate more than 800 warm-weather flights from Hamilton this winter season.",
+      "All Hamilton-Montego Bay flights are operated by Porter's 132-seat Embraer E195-E2 narrowbody jets, configured in a two-by-two layout with no middle seats, complimentary fast Wi-Fi, and free beer, wine, and snacks for economy passengers."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Porter Airlines Hamilton (YHM) to Montego Bay (MBJ) Winter Service",
+          "headers": ["Route Detail", "Verified Information"],
+          "rows": [
+            [
+              "Route & Launch Date",
+              "Hamilton, Ontario (YHM) to Montego Bay (MBJ); launched Dec. 20, 2026"
+            ],
+            [
+              "Frequency & Exclusivity",
+              "2x weekly; sole nonstop carrier between Hamilton and Jamaica"
+            ],
+            [
+              "Aircraft & Cabin",
+              "132-seat Embraer E195-E2 (2x2 layout, no middle seats, free Wi-Fi)"
+            ],
+            [
+              "Hamilton Winter Push",
+              "800+ warm-weather flights across 6 markets (Jamaica, Mexico, Florida)"
+            ]
+          ],
+          "footnote": "Sources: John C. Munro Hamilton International Airport (flyhamilton.ca) and Caribbean Journal (Dec. 20, 2026)."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "The two-by-two cabin layout of the Embraer E195-E2, the 132-seat aircraft operating Porter Airlines' exclusive Hamilton-Montego Bay nonstops.",
+          "caption": "The two-by-two cabin layout of the Embraer E195-E2, the 132-seat aircraft operating Porter Airlines' exclusive Hamilton-Montego Bay nonstops.",
+          "source": "EneasMx / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Embraer_E195-E2_Interior.jpg",
+          "src": "/images/news/fig/porter-airlines-launches-exclusive-hamilton-montego-bay-nonstops-dec-20-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Caribbean Journal: Porter Airlines Launches Nonstop Flights to Jamaica From Hamilton", "url": "https://www.caribjournal.com/2026/12/20/porter-jamaica-flights/" },
+      {
+        "label": "Hamilton International Airport: Porter Marks Start of Jamaica and Florida Flights",
+        "url": "https://flyhamilton.ca/news/porter-airlines-marks-start-of-new-jamaica-and-florida-flights-from-hamilton/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Wikipedian5122024",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-GLQX_Porter_Q400_EWR_(cropped).jpg"
+    }
+  },
+  {
     "slug": "united-starts-boeing-787-9-starlink-retrofits-with-full-fleet-due-by-june",
     "title": "United Starts Boeing 787-9 Starlink Retrofits With Full Fleet Due by June",
     "category": "Fleet & Orders",
