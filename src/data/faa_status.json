@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T06:12:05Z",
-  "faaUpdateTime": "Sun Dec 20 06:11:39 2026 GMT",
-  "observedAt": "2026-12-20T06:11:39Z",
+  "fetchedAt": "2026-12-20T09:12:08Z",
+  "faaUpdateTime": "Sun Dec 20 09:11:38 2026 GMT",
+  "observedAt": "2026-12-20T09:11:38Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,11 +21,20 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 5,
+  "activeCount": 6,
   "delayProgramCount": 0,
-  "closureCount": 0,
+  "closureCount": 1,
   "restrictionCount": 5,
   "events": [
+    {
+      "airport": "SAN",
+      "type": "Airport Closure",
+      "reason": "!SAN 12/065 SAN AD AP CLSD 2612200900-2612201400",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 20 at 14:00 UTC.",
+      "trend": "Closed",
+      "kind": "closure"
+    },
     {
       "airport": "LAX",
       "type": "Airport Closure",

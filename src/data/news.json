@@ -1,5 +1,154 @@
 [
   {
+    "slug": "air-canada-receives-first-332-seat-boeing-787-10-ahead-of-london-debut",
+    "title": "Air Canada Receives First 332-Seat Boeing 787-10 Ahead of London Debut",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-20T09:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/air-canada-receives-first-332-seat-boeing-787-10-ahead-of-london-debut.jpg",
+    "imageAlt": "An Air Canada Boeing 787 Dreamliner widebody aircraft",
+    "excerpt": "Boeing confirmed the Dec. 19 handover of Air Canada's first 787-10 Dreamliner (C-GAGC), completing the carrier's three-variant 787 lineup ahead of a Feb. 19, 2027 Toronto-London Heathrow debut.",
+    "keyTakeaways": [
+      "Boeing confirmed delivery of Air Canada's first 787-10 Dreamliner (registration C-GAGC) on Dec. 19, 2026, making Air Canada an operator of all three Dreamliner variants alongside eight 787-8s and 32 787-9s.",
+      "The jet introduces Air Canada's 332-seat long-haul cabin featuring 42 business-class seats (including four new Signature Plus suites with sliding privacy panels), 28 premium economy, and 262 economy seats.",
+      "Based out of Toronto Pearson (YYZ), the 787-10 is scheduled to launch commercial service to London Heathrow (LHR) on Feb. 19, 2027, followed by Frankfurt (FRA) on March 1, 2027."
+    ],
+    "body": [
+      "Air Canada has taken delivery of its first Boeing 787-10 Dreamliner, completing a full lineup of all three 787 variants a year behind the aircraft's original delivery timeline, Air Data News reported on Dec. 20.",
+      "Boeing confirmed the official handover of the widebody (registration C-GAGC) on Dec. 19 after the aircraft positioned from Everett, Washington, to San Antonio, Texas, on Dec. 17 for final pre-entry preparations. Air Canada originally placed a firm order for 18 787-10s in September 2023 targeting fourth-quarter 2025 deliveries, though the commitment has since been adjusted to 14 jets. The new arrival joins Air Canada's existing Dreamliner fleet of eight 787-8s and 32 787-9s.",
+      "The stretched 787-10 serves as the launch platform for Air Canada's redesigned international interior, first unveiled in April 2026. The cabin accommodates 332 passengers across three classes: 42 business-class seats, including four flagship Signature Plus suites equipped with sliding privacy panels, plus 28 premium economy seats and 262 economy seats.",
+      "Stationed primarily at Toronto Pearson International Airport (YYZ), the 787-10 is scheduled to make its commercial transatlantic debut on the Toronto-London Heathrow (LHR) corridor on Feb. 19, 2027, before adding Frankfurt (FRA) on March 1, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Air Canada Boeing 787-10 (C-GAGC): Cabin & Fleet Snapshot",
+          "headers": ["Category", "Verified Detail"],
+          "rows": [
+            ["First Aircraft & Handover", "Boeing 787-10 (C-GAGC); Boeing confirmed Dec. 19, 2026"],
+            ["Total 787-10 Order", "14 firm aircraft (adjusted from 18 ordered Sept. 2023)"],
+            ["Existing 787 Fleet", "8 Boeing 787-8s and 32 Boeing 787-9s"],
+            [
+              "Cabin Layout (332 Seats)",
+              "42 Business (incl. 4 Signature Plus suites), 28 Prem. Economy, 262 Economy"
+            ],
+            [
+              "Initial Long-Haul Routes",
+              "Toronto-London Heathrow (Feb. 19, 2027); Toronto-Frankfurt (Mar. 1)"
+            ]
+          ],
+          "footnote": "Sources: Boeing delivery confirmation via Air Data News (Dec. 20, 2026) and The Points Guy."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Air Canada Boeing 787-10 Rollout Timeline",
+          "items": [
+            { "date": "Sept. 2023", "title": "787-10 order placed", "detail": "Air Canada orders largest Dreamliner variant, initially targeting Q4 2025." },
+            { "date": "Dec. 19, 2026", "title": "First jet handed over", "detail": "Boeing confirms delivery of C-GAGC after Everett-San Antonio ferry." },
+            { "date": "Feb. 19, 2027", "title": "London Heathrow debut", "detail": "First scheduled transatlantic flight departs Toronto Pearson (YYZ) for LHR." },
+            { "date": "Mar. 1, 2027", "title": "Frankfurt service launches", "detail": "Second scheduled European 787-10 corridor enters operation." }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "An Air Canada Boeing 787-8 Dreamliner; the carrier now operates all three Dreamliner variants with the Dec. 19 handover of its first 787-10.",
+          "caption": "An Air Canada Boeing 787-8 Dreamliner; the carrier now operates all three Dreamliner variants with the Dec. 19 handover of its first 787-10.",
+          "source": "BriYYZ from Toronto, Canada / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_(Air_Canada)_(24106647324).jpg",
+          "src": "/images/news/fig/air-canada-receives-first-332-seat-boeing-787-10-ahead-of-london-debut-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Data News: Air Canada Completes Boeing Dreamliner Family With First 787-10",
+        "url": "https://www.airdatanews.com/air-canada-completes-boeing-dreamliner-family-with-first-787-10-delivery/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Hollywoodcory",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Canada_Boeing_787-9.jpg"
+    }
+  },
+  {
+    "slug": "delta-a321neo-diverts-to-raleigh-after-turbulence-triggers-overspeed",
+    "title": "Delta A321neo Diverts to Raleigh After Turbulence Triggers Overspeed",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-20T09:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/delta-a321neo-diverts-to-raleigh-after-turbulence-triggers-overspeed.jpg",
+    "imageAlt": "A Delta Air Lines Airbus A321 narrowbody aircraft taking off",
+    "excerpt": "Delta flight 1908 from New York JFK to Santo Domingo diverted safely to Raleigh-Durham on Dec. 19 after severe East Coast turbulence at 33,000 feet caused 30-knot airspeed swings and a brief overspeed.",
+    "keyTakeaways": [
+      "Delta Air Lines flight DL1908 (Airbus A321neo) from New York JFK to Santo Domingo (SDQ) diverted to Raleigh-Durham (RDU) on Saturday evening, Dec. 19, landing safely at 6:48 p.m. ET.",
+      "Cruising at 33,000 feet off the Mid-Atlantic and North Carolina coast, the crew reported severe turbulence that caused roughly 30-knot airspeed swings and briefly pushed the jet past maximum operating speed.",
+      "No injuries or structural damage were reported; at least three other East Coast flights logged rough air or holding delays along the same corridor."
+    ],
+    "body": [
+      "A Delta Air Lines Airbus A321neo bound for the Dominican Republic diverted to Raleigh-Durham International Airport (RDU) on Saturday evening, Dec. 19, after encountering severe turbulence off the East Coast that triggered a brief overspeed event, The Contrail reported.",
+      "Operating as flight DL1908 from New York's John F. Kennedy International Airport (JFK) to Santo Domingo (SDQ), the aircraft had already departed more than three hours behind schedule, pushing back at 4:20 p.m. ET and taking off at 5:06 p.m. ET. Roughly 70 minutes into the flight while cruising at 33,000 feet over the Atlantic off the Mid-Atlantic and North Carolina coast, the jet entered a pocket of severe turbulence.",
+      "According to ACARS messages sent to Delta dispatch and logged via Airframes.io, the rough air produced sharp airspeed fluctuations of roughly 30 knots in either direction, causing the A321neo to briefly exceed its maximum operating speed while the autopilot remained engaged. Rather than continuing south over open water into worsening weather, the pilots coordinated an inland turn toward North Carolina.",
+      "Flight DL1908 landed safely at Raleigh-Durham at 6:48 p.m. ET with no reported injuries or aircraft damage. At least three other flights traversing the same East Coast corridor Saturday evening reported rough air or entered holding patterns."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Delta Flight DL1908 (JFK-SDQ) Raleigh-Durham Diversion Timeline",
+          "headers": ["Time / Phase", "Operational Detail"],
+          "rows": [
+            ["4:20 p.m. ET (Dec. 19)", "Pushback from New York JFK (>3 hours behind schedule)"],
+            ["5:06 p.m. ET", "Takeoff from JFK bound for Santo Domingo (SDQ)"],
+            [
+              "Cruise (33,000 ft)",
+              "Severe turbulence off Mid-Atlantic/NC coast; ~30-knot swings & brief overspeed"
+            ],
+            [
+              "6:48 p.m. ET",
+              "Safe diversion landing at Raleigh-Durham (RDU); 0 injuries reported"
+            ],
+            [
+              "Corridor Impact",
+              "At least 3 other East Coast flights reported rough air or holding delays"
+            ]
+          ],
+          "footnote": "Source: ACARS dispatch records via Airframes.io and The Contrail (Dec. 19, 2026)."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "A Delta Air Lines Airbus A321-family jet; flight DL1908 was operated by an Airbus A321neo when severe turbulence prompted the RDU diversion.",
+          "caption": "A Delta Air Lines Airbus A321-family jet; flight DL1908 was operated by an Airbus A321neo when severe turbulence prompted the RDU diversion.",
+          "source": "Blervis / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A321_at_Airbus_Mobile.jpg",
+          "src": "/images/news/fig/delta-a321neo-diverts-to-raleigh-after-turbulence-triggers-overspeed-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Contrail: Delta Flight 1908 Diverts to RDU After Severe East Coast Turbulence",
+        "url": "https://www.thecontrail.org/delta-flight-1908-diverts-raleigh-severe-turbulence-east-coast/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A321_taking_off_from_Runway_9_in_Boston.jpg"
+    }
+  },
+  {
     "slug": "new-york-bound-delta-a330-diverts-to-dallas-after-dual-bleed-air-faults",
     "title": "New York-Bound Delta A330 Diverts to Dallas After Dual Bleed Air Faults",
     "category": "Airports & Operations",
