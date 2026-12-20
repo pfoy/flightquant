@@ -1,5 +1,146 @@
 [
   {
+    "slug": "new-york-bound-delta-a330-diverts-to-dallas-after-dual-bleed-air-faults",
+    "title": "New York-Bound Delta A330 Diverts to Dallas After Dual Bleed Air Faults",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-20T06:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/new-york-bound-delta-a330-diverts-to-dallas-after-dual-bleed-air-faults.jpg",
+    "imageAlt": "A Delta Air Lines Airbus A330-300 widebody aircraft landing",
+    "excerpt": "Delta Air Lines flight DL960 from Los Angeles to New York JFK diverted to Dallas-Fort Worth on Dec. 19 after bleed air warnings hit both engines of the 19-year-old Airbus A330-300.",
+    "keyTakeaways": [
+      "Delta flight DL960 (Airbus A330-300, registration N819NW) from Los Angeles (LAX) to New York JFK diverted to Dallas-Fort Worth (DFW), landing safely at 3:25 a.m. CST on Dec. 19.",
+      "The crew logged a high bleed air temperature warning on Engine No. 2 at 12:18 a.m. CST, followed 90 minutes later by an Engine No. 1 bleed leak with a hard pylon leak indication.",
+      "Delta rebooked passengers onto replacement Airbus A330-300 N816NW for the onward leg to JFK while N819NW remained at DFW for maintenance."
+    ],
+    "body": [
+      "A New York-bound Delta Air Lines Airbus A330-300 diverted to Dallas-Fort Worth International Airport (DFW) in the early hours of Saturday, Dec. 19, after experiencing sequential bleed air faults on both engines, AirLive reported.",
+      "Operating as flight DL960 from Los Angeles International Airport (LAX) to New York's John F. Kennedy International Airport (JFK), the 19-year-old widebody (registration N819NW) first triggered a high bleed air temperature warning on its number two engine at 12:18 a.m. CST. Ninety minutes later, at 1:48 a.m. CST, the aircraft registered a bleed leak on the number one engine accompanied by a hard pylon leak indication.",
+      "Bleed air systems tap compressed air from jet engines to power cabin pressurization, air conditioning, and wing anti-icing, making dual-engine bleed warnings a priority diversion trigger on transcontinental flights. Delta dispatch officially rerouted DL960 to Dallas-Fort Worth at 2:25 a.m. CST, and the crew requested customer service agents and a gate assignment ahead of touchdown.",
+      "The aircraft landed safely at DFW at 3:25 a.m. CST and taxied to Gate D11. Delta transferred passengers onto a replacement Airbus A330-300 (registration N816NW) to complete the trip to JFK, while N819NW remained grounded in Dallas for technical inspection and maintenance."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Delta Flight DL960 (N819NW) Dallas Diversion Timeline (Dec. 19, 2026)",
+          "headers": ["Time (CST)", "Operational Event"],
+          "rows": [
+            [
+              "12:18 a.m.",
+              "High bleed air temperature warning triggered on Engine No. 2"
+            ],
+            [
+              "1:48 a.m.",
+              "Engine No. 1 bleed leak reported with hard pylon leak indication"
+            ],
+            [
+              "2:25 a.m.",
+              "Delta dispatch changes destination from JFK to Dallas-Fort Worth (DFW)"
+            ],
+            [
+              "3:25 a.m.",
+              "Safe landing at DFW; aircraft parks at Gate D11 for maintenance"
+            ],
+            [
+              "Onward leg",
+              "Passengers rebooked onto replacement Delta A330-300 (N816NW) to JFK"
+            ]
+          ],
+          "footnote": "Source: AirLive operational tracking report (Dec. 19, 2026)."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "A Delta Air Lines Airbus A330-300; Delta operated flight DL960 with 19-year-old A330-300 N819NW before swapping passengers onto N816NW at DFW.",
+          "caption": "A Delta Air Lines Airbus A330-300; Delta operated flight DL960 with 19-year-old A330-300 N819NW before swapping passengers onto N816NW at DFW.",
+          "source": "4300streetcar / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A330-300_taking_off_from_Boston.jpg",
+          "src": "/images/news/fig/new-york-bound-delta-a330-diverts-to-dallas-after-dual-bleed-air-faults-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AirLive: Delta A330 to New York Diverts to Dallas After Bleed Air Faults",
+        "url": "https://airlive.net/tracking/2026/12/19/delta-a330-to-new-york-diverts-to-dallas-after-bleed-air-faults-on-both-engines/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Matthew Groh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A330-300_landing_in_ATL.jpg"
+    }
+  },
+  {
+    "slug": "uk-airports-brace-for-440000-sunday-flyers-on-peak-festive-travel-day",
+    "title": "UK Airports Brace for 440,000 Sunday Flyers on Peak Festive Travel Day",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-20T06:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/uk-airports-brace-for-440000-sunday-flyers-on-peak-festive-travel-day.jpg",
+    "imageAlt": "Commercial airliners lined up at London Gatwick Airport North Terminal",
+    "excerpt": "New UK Civil Aviation Authority figures project Sunday, Dec. 20 as the busiest festive departure day with over 440,000 travelers, part of more than 5 million UK departures through Jan. 1.",
+    "keyTakeaways": [
+      "The UK Civil Aviation Authority (CAA) forecasts more than 440,000 passengers departing UK airports on Sunday, Dec. 20, making it the single busiest day of the 2026 festive travel season.",
+      "More than 5 million passengers are expected to fly out of UK airports between Dec. 18, 2026 and Jan. 1, 2027, led by European hubs and long-haul winter-sun routes like Phuket, Cape Town, and Sharm El-Sheikh.",
+      "Holiday-day flying has surged over the past decade, with 150,000 departures forecast for Christmas Day (+46% vs. 10 years ago) and 330,000 on New Year's Day (+49%)."
+    ],
+    "body": [
+      "More than 440,000 passengers are expected to depart United Kingdom airports on Sunday, Dec. 20, making it the single busiest day of the Christmas travel period, according to festive traffic projections published by the UK Civil Aviation Authority (CAA).",
+      "Across the 15-day holiday window from Dec. 18, 2026 through Jan. 1, 2027, the regulator forecasts upwards of 5 million departing travelers as a record-setting year for UK aviation closes out. Demand is split between short-haul European corridors and long-haul winter-sun getaways including Phuket, Cape Town, and Sharm El-Sheikh.",
+      "CAA data also highlights a sharp decade-long shift toward flying on traditional holiday dates that were once quiet. Roughly 150,000 travelers are projected to fly on Dec. 25, a 46% increase compared with 10 years ago, while New Year's Day departures are forecast to reach 330,000, up 49% over the same span.",
+      "With terminals operating near peak capacity, the CAA urged flyers to arrive early, keep lithium-battery electronics and power banks strictly in cabin baggage, leave wrapped gifts unsealed in case of security screening, and avoid banned festive items such as party poppers."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UK Civil Aviation Authority Festive 2026-27 Departure Forecast",
+          "headers": ["Travel Window / Date", "Projected UK Departures", "Trend / Note"],
+          "rows": [
+            ["Full Festive Window (Dec. 18 - Jan. 1)", "5,000,000+", "One of the busiest festive periods on record"],
+            ["Peak Day (Sunday, Dec. 20)", "440,000+", "Single busiest departure day of the season"],
+            ["Christmas Day (Dec. 25)", "150,000", "+46% compared with 10 years ago"],
+            ["New Year's Day (Jan. 1)", "330,000", "+49% compared with 10 years ago"]
+          ],
+          "footnote": "Source: UK Civil Aviation Authority festive travel advisory (published Dec. 18, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "UK CAA Forecast Departures on Key Festive Travel Days (Thousands)",
+          "categories": ["Peak Sunday (Dec. 20)", "New Year's Day (Jan. 1)", "Christmas Day (Dec. 25)"],
+          "series": [
+            {
+              "name": "Departing Passengers (k)",
+              "data": [440, 330, 150]
+            }
+          ],
+          "footnote": "Source: UK Civil Aviation Authority (caa.co.uk), Dec. 18, 2026."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "UK Civil Aviation Authority: Festive Travel Advice and Passenger Forecast",
+        "url": "https://www.caa.co.uk/newsroom/news/uk-civil-aviation-authority-issues-festive-travel-advice-to-millions-of-christmas-travellers/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Robin Webster",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EasyJets_at_Gatwick_North_Terminal_-_geograph.org.uk_-_7951503.jpg"
+    }
+  },
+  {
     "slug": "faa-bans-airbus-a220-takeoffs-in-dense-freezing-fog-on-228-us-jets",
     "title": "FAA Bans Airbus A220 Takeoffs in Dense Freezing Fog on 228 US Jets",
     "category": "Fleet & Orders",

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T03:12:05Z",
-  "faaUpdateTime": "Sun Dec 20 03:11:39 2026 GMT",
-  "observedAt": "2026-12-20T03:11:39Z",
+  "fetchedAt": "2026-12-20T06:12:05Z",
+  "faaUpdateTime": "Sun Dec 20 06:11:39 2026 GMT",
+  "observedAt": "2026-12-20T06:11:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,20 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 1,
+  "activeCount": 5,
+  "delayProgramCount": 0,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "DFW",
-      "type": "Departure Delay",
-      "reason": "RWY:Disabled Aircraft",
-      "minDelay": "15 minutes",
-      "maxDelay": "29 minutes",
-      "trend": "Decreasing",
-      "kind": "delay"
-    },
     {
       "airport": "LAX",
       "type": "Airport Closure",
