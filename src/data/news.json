@@ -1,5 +1,198 @@
 [
   {
+    "slug": "qantaslink-a220-pilots-begin-christmas-strike-after-talks-collapse",
+    "title": "QantasLink A220 Pilots Begin Christmas Strike After Talks Collapse",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-20T00:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/qantaslink-a220-pilots-begin-christmas-strike-after-talks-collapse.jpg",
+    "imageAlt": "A QantasLink Airbus A220-300 narrowbody aircraft in Indigenous livery",
+    "excerpt": "About 250 QantasLink Airbus A220 pilots employed by National Jet Systems launched escalated Dec. 20-27 strike bans after last-ditch Fair Work Commission talks in Sydney failed on Dec. 19.",
+    "keyTakeaways": [
+      "Last-ditch mediation at Australia's Fair Work Commission in Sydney collapsed on Saturday, Dec. 19, triggering escalated strike action from Dec. 20 through Dec. 27.",
+      "About 250 National Jet Systems pilots fly QantasLink's 17 Airbus A220 jets, representing roughly 12% of Qantas domestic capacity across Sydney, Melbourne, Brisbane, and regional links.",
+      "Passengers on affected QantasLink A220 flight ranges (QF1250-QF1299 and QF1500-QF1599) are eligible for fee-free rebooking, credits, or full refunds while Qantas deploys spare jets."
+    ],
+    "body": [
+      "About 250 pilots who fly QantasLink's fleet of 17 Airbus A220 narrowbody jets are moving ahead with escalated Christmas strike action from Dec. 20 through Dec. 27 after last-ditch talks at Australia's Fair Work Commission in Sydney failed on Dec. 19, Paddle Your Own Kanoo and The Independent reported.",
+      "The pilots are employed by National Jet Systems (NJS), a wholly owned Qantas Group subsidiary, and are represented by three unions: the Australian and International Pilots Association (AIPA), the Australian Federation of Air Pilots (AFAP), and the Transport Workers' Union (TWU). Unions argue NJS pilots earn significantly less than Qantas mainline crews while flying major capital-city trunk routes, and AFAP members endorsed industrial action by an average of 96% in a Dec. 3 ballot.",
+      "Rather than a total walkout, the escalated Dec. 20-27 measures target QantasLink A220 operations on Australia's busy Sydney-Melbourne-Brisbane trunk corridor alongside refusals to fly aircraft with minor defects, work overtime, or take out-of-base reserve assignments. The 17-jet A220 fleet accounts for roughly 12% of Qantas domestic flying, serving capital hubs as well as regional destinations including Cairns, Townsville, Hobart, and Alice Springs.",
+      "Qantas, which criticized union pay demands of up to 60% over four years as unsustainable, said roughly 90% of its broader pilot group flying Boeing 737s and other fleets remains unaffected. To limit holiday cancellations, Qantas has activated contingency schedules with spare aircraft and offered travelers on affected QantasLink A220 flights (QF1250-QF1299 and QF1500-QF1599) fee-free rebooking, travel credits, or full refunds."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "QantasLink Airbus A220 Christmas Strike: Key Numbers",
+          "headers": ["Item", "Verified Detail"],
+          "rows": [
+            ["Pilots & Employer", "~250 pilots at Qantas subsidiary National Jet Systems (NJS)"],
+            ["Unions", "AIPA, AFAP (96% ballot endorsement), and TWU"],
+            ["Fleet & Share", "17 Airbus A220 jets (~12% of Qantas domestic flying)"],
+            [
+              "Escalated Window",
+              "Dec. 20 through Dec. 27, 2026 (after Dec. 19 FWC talks failed)"
+            ],
+            [
+              "Targeted Flights",
+              "Sydney-Melbourne-Brisbane A220 routes; QF1250-1299 & QF1500-1599"
+            ],
+            ["Passenger Relief", "Fee-free rebooking, flight credits, or full refunds"]
+          ],
+          "footnote": "Sources: Paddle Your Own Kanoo (Dec. 19, 2026), The Independent, and Qantas travel alerts."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "QantasLink A220 Dispute Timeline",
+          "items": [
+            { "date": "Dec. 3, 2026", "title": "96% strike mandate approved", "detail": "AFAP reports NJS A220 pilots overwhelmingly back industrial action." },
+            { "date": "Dec. 11, 2026", "title": "Initial work bans begin", "detail": "Pilots begin refusing overtime and rostered day-off call-ins." },
+            { "date": "Dec. 19, 2026", "title": "Fair Work Commission talks fail", "detail": "Last-ditch mediation in Sydney ends without an agreement." },
+            { "date": "Dec. 20-27, 2026", "title": "Christmas trunk-route bans", "detail": "A220 bans hit capital-city flights; Qantas activates contingency waivers." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Paddle Your Own Kanoo: Qantas Airbus A220 Pilots Strike After Talks Fail",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/19/qantas-airbus-a220-pilots-will-go-on-strike-after-last-ditch-talks-fail-to-avert-disruption/"
+      },
+      {
+        "label": "The Independent: QantasLink Pilots Christmas Pay Dispute",
+        "url": "https://www.independent.co.uk/news/world/australasia/qantaslink-pilots-christmas-strikes-pay-dispute-australia-b3097927.html"
+      }
+    ],
+    "imageCredit": {
+      "author": "ThatAustralianBall",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:QantasLink_A220_%E2%80%9CMinyma_Kutjara_Tjukurpa%E2%80%9D_Livery.jpg"
+    }
+  },
+  {
+    "slug": "airbus-flies-second-a350f-prototype-to-launch-410-hour-test-campaign",
+    "title": "Airbus Flies Second A350F Prototype to Launch 410-Hour Test Campaign",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-20T00:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/airbus-flies-second-a350f-prototype-to-launch-410-hour-test-campaign.jpg",
+    "imageAlt": "Airbus A350F widebody freighter prototype F-WXLD in flight near Toulouse",
+    "excerpt": "Airbus flew its second A350F freighter prototype F-WCGO (MSN701) for three hours from Toulouse on Dec. 15, joining MSN700 in a 410-hour, nine-month campaign toward EASA and FAA certification.",
+    "keyTakeaways": [
+      "The second Airbus A350F prototype, registered F-WCGO (MSN701), completed a 3-hour, 1-minute maiden flight from Toulouse-Blagnac on Dec. 15, 2026.",
+      "MSN701 joins first prototype F-WXLD (MSN700), which has already logged more than 30 flights and 120 of its planned 300 flight-test hours since Sept. 29.",
+      "Airbus plans roughly 410 total flight-test hours across both jets over a nine-month certification push as it challenges Boeing's delayed 777-8F in the large freighter market."
+    ],
+    "body": [
+      "Airbus has expanded flight testing of its new widebody A350F cargo jet after its second prototype, MSN701 (registered F-WCGO), completed a 3-hour, 1-minute maiden flight from Toulouse-Blagnac Airport on Dec. 15, 2026, Air Data News reported.",
+      "Departing at 10:26 a.m. local time exactly 11 weeks after the first prototype's Sept. 29 debut, MSN701 doubles the active A350F test fleet as Airbus executes a nine-month certification campaign targeting dual EASA and FAA approval. Across both aircraft, Airbus plans to log approximately 410 flight-test hours.",
+      "Each prototype carries a distinct test mandate. First test aircraft MSN700 (F-WXLD) has already completed more than 30 flights and 120 of its planned 300 test hours, focusing on aerodynamics, handling qualities, structural loads, and flight performance. MSN701 is dedicated to cargo-specific systems validation, including the oversized main-deck cargo door, smoke detection, water and waste systems, and hot- and cold-weather trials.",
+      "The accelerated two-aircraft test pace comes as large widebody freighter demand intensifies ahead of stricter international emissions standards, and as rival Boeing works through GE9X engine seal redesigns on its 777X family before certifying the competing 777-8F freighter."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Airbus A350F Dual-Prototype Certification Campaign",
+          "headers": ["Test Aircraft", "Maiden Flight", "Campaign Role", "Logged / Planned Hours"],
+          "rows": [
+            ["MSN700 (F-WXLD)", "Sept. 29, 2026", "Aerodynamics, handling, structures, performance", "120+ hrs logged (30+ flights) of 300 planned"],
+            ["MSN701 (F-WCGO)", "Dec. 15, 2026 (3h 01m)", "Main-deck cargo door, smoke detection, weather trials", "~110 planned hrs (balance of campaign)"],
+            ["Combined Program", "9-month roadmap", "Dual EASA and FAA type certification", "~410 total flight-test hours"]
+          ],
+          "footnote": "Source: Airbus flight-test disclosures via Air Data News (Dec. 16, 2026)."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "First Airbus A350F prototype F-WXLD (MSN700), which has logged more than 120 flight-test hours ahead of MSN701's Dec. 15 maiden flight.",
+          "caption": "First Airbus A350F prototype F-WXLD (MSN700), which has logged more than 120 flight-test hours ahead of MSN701's Dec. 15 maiden flight.",
+          "source": "Hugo LUC / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_Tarbes-Lourdes_Pyr%C3%A9n%C3%A9es_airport.jpg",
+          "src": "/images/news/fig/airbus-flies-second-a350f-prototype-to-launch-410-hour-test-campaign-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Air Data News: Second Airbus A350F Prototype Takes Flight", "url": "https://www.airdatanews.com/second-airbus-a350-f-prototype-takes-flight-as-certification-campaign-expands/" }
+    ],
+    "imageCredit": {
+      "author": "Hugo LUC",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A350F_-_F-WXLD_from_Airbus_in_flight_near_LFBT_airport.jpg"
+    }
+  },
+  {
+    "slug": "san-diego-and-florida-hubs-hit-hour-long-faa-delays-ahead-of-christmas",
+    "title": "San Diego and Florida Hubs Hit Hour-Long FAA Delays Ahead of Christmas",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-20T00:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/san-diego-and-florida-hubs-hit-hour-long-faa-delays-ahead-of-christmas.jpg",
+    "imageAlt": "Passengers wait near Gate 51 inside Terminal 2 at San Diego International Airport",
+    "excerpt": "Live FAA National Airspace System data at 00:12 UTC on Dec. 20 shows increasing departure delays up to 60 minutes at San Diego from military operations and 16 to 45 minutes across Fort Lauderdale, Miami, and Orlando.",
+    "keyTakeaways": [
+      "San Diego International Airport (SAN) logged increasing FAA departure delays of 46 minutes to 1 hour at 00:12 UTC on Dec. 20 due to military airspace operations.",
+      "Three major Florida leisure hubs posted simultaneous increasing volume delays: Fort Lauderdale (FLL) at 31 to 45 minutes, and Miami (MIA) and Orlando (MCO) at 16 to 30 minutes.",
+      "All 15 major U.S. hub airports tracked by FlightQuant reported VFR weather conditions, showing pre-Christmas traffic volume rather than storms driving the Florida bottlenecks."
+    ],
+    "body": [
+      "Departure queues built across Southern California and three major Florida holiday gateways late Saturday evening as live Federal Aviation Administration National Airspace System (NAS) advisories at 00:12 UTC on Dec. 20 flagged four simultaneous increasing departure-delay programs.",
+      "San Diego International Airport (SAN) recorded the steepest wait times, with outbound flights facing 46-minute to 1-hour departure delays attributed to military operations in nearby airspace. The FAA classified the San Diego delay trend as increasing, adding pressure to a single-runway airport handling heavy weekend holiday departures.",
+      "On the East Coast, pre-Christmas leisure demand triggered miles-in-trail (MIT) volume restrictions across South and Central Florida. Fort Lauderdale-Hollywood International Airport (FLL) posted increasing departure delays of 31 to 45 minutes, while Miami International Airport (MIA) and Orlando International Airport (MCO) both logged increasing delays of 16 to 30 minutes.",
+      "Live NOAA Aviation Weather Center METAR observations across all 15 major U.S. hubs tracked by FlightQuant showed clear VFR flying conditions at 00:12 UTC, underscoring that traffic volume and airspace routing constraints rather than winter storms were behind the evening backups as TSA checkpoint throughput climbed past 2.58 million daily travelers ahead of the Dec. 23 holiday peak."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Live FAA NAS Departure Delays (Dec. 20, 2026 at 00:12 UTC)",
+          "headers": ["Airport", "Program", "Delay Range", "Trend", "FAA Reason"],
+          "rows": [
+            ["SAN (San Diego)", "Departure Delay", "46 min - 1 hr", "Increasing", "Military OPS"],
+            ["FLL (Fort Lauderdale)", "Departure Delay", "31 - 45 min", "Increasing", "TM Initiatives: MIT Volume"],
+            ["MIA (Miami)", "Departure Delay", "16 - 30 min", "Increasing", "TM Initiatives: MIT Volume"],
+            ["MCO (Orlando)", "Departure Delay", "16 - 30 min", "Increasing", "TM Initiatives: MIT Volume"]
+          ],
+          "footnote": "Source: Live FAA NAS Status feed (nasstatus.faa.gov) via FlightQuant at 2026-12-20T00:12:05Z. Routine GA/VTOL NOTAM restrictions excluded."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Maximum Listed FAA Departure Delay by Airport (Minutes, 00:12 UTC)",
+          "categories": ["San Diego (SAN)", "Fort Lauderdale (FLL)", "Miami (MIA)", "Orlando (MCO)"],
+          "series": [
+            {
+              "name": "Max Delay (min)",
+              "data": [60, 45, 30, 30]
+            }
+          ],
+          "footnote": "Source: FAA NAS Status live feed, Dec. 20, 2026 at 00:12 UTC."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      { "label": "NOAA Aviation Weather Center METARs", "url": "https://aviationweather.gov/" }
+    ],
+    "imageCredit": {
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-10-12_20_13_20_Waiting_area_near_Gate_51_within_Terminal_2_of_San_Diego_International_Airport_in_San_Diego,_San_Diego_County,_California.jpg"
+    }
+  },
+  {
     "slug": "asiana-airlines-ends-38-year-run-as-korean-air-completes-single-aoc-merger",
     "title": "Asiana Airlines Ends 38-Year Run as Korean Air Completes Single-AOC Merger",
     "category": "Airlines & Routes",
