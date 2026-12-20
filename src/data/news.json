@@ -10589,6 +10589,12 @@
       { "label": "U.S. DOT: Automatic refund rule, 14 CFR Part 260", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" },
       { "label": "The Contrail: A West Coast Storm Threatens Christmas Flights", "url": "https://www.thecontrail.org/west-coast-storm-christmas-travel-delays-2026/" }
     ],
-    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true },
+    "updates": [
+      {
+        "date": "2026-12-20",
+        "text": "The FAA put Seattle-Tacoma under a ground stop for snow and ice on Sunday afternoon, listed on its National Airspace System status page at 3:36 p.m. PST with an expected end of 5:00 p.m. PST. Flyers booked through SEA on Dec. 20-21 can use the Delta and Alaska waivers above to move to a later flight through Dec. 24."
+      }
+    ]
   }
 ]
