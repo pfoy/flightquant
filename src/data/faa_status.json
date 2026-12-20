@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T15:12:13Z",
-  "faaUpdateTime": "Sun Dec 20 15:12:03 2026 GMT",
-  "observedAt": "2026-12-20T15:12:03Z",
+  "fetchedAt": "2026-12-20T18:12:06Z",
+  "faaUpdateTime": "Sun Dec 20 18:11:56 2026 GMT",
+  "observedAt": "2026-12-20T18:11:56Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 9,
-  "delayProgramCount": 4,
+  "activeCount": 10,
+  "delayProgramCount": 5,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -38,7 +38,7 @@
     {
       "airport": "MIA",
       "type": "Departure Delay",
-      "reason": "VOL:Compacted Demand",
+      "reason": "TM Initiatives:MIT:VOL",
       "minDelay": "16 minutes",
       "maxDelay": "30 minutes",
       "trend": "Increasing",
@@ -54,11 +54,20 @@
       "kind": "delay"
     },
     {
+      "airport": "RSW",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
       "airport": "TEB",
       "type": "Departure Delay",
       "reason": "VOL:Compacted Demand",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
+      "minDelay": "1 hour and 16 minutes",
+      "maxDelay": "1 hour and 30 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },

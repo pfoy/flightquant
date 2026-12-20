@@ -1,5 +1,145 @@
 [
   {
+    "slug": "united-starts-boeing-787-9-starlink-retrofits-with-full-fleet-due-by-june",
+    "title": "United Starts Boeing 787-9 Starlink Retrofits With Full Fleet Due by June",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-20T18:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/united-starts-boeing-787-9-starlink-retrofits-with-full-fleet-due-by-june.jpg",
+    "imageAlt": "A United Airlines Boeing 787 Dreamliner awaiting departure at the gate",
+    "excerpt": "United Airlines routed its first Boeing 787-9 Dreamliner (N51104) to San Antonio on Dec. 19 for SpaceX Starlink Wi-Fi installation, kicking off retrofits across 65 long-haul jets targeted for completion by June 2027.",
+    "keyTakeaways": [
+      "United Airlines sent its first Boeing 787-9 Dreamliner (registration N51104) into San Antonio (SAT) on Dec. 19 for SpaceX Starlink installation after earlier certification delays cleared.",
+      "As of Dec. 20, 2026, four of United's 98 Boeing 787 Dreamliners (4%) are flying with Starlink (all 787-8s), while 94 remain on Panasonic Wi-Fi and two jets (N51104 and 787-8 N26909) are in modification at SAT.",
+      "United targets equipping its entire 65-jet 787-9 subfleet by June 2027 and its full widebody fleet by summer 2027, offering free Starlink Wi-Fi to MileagePlus members."
+    ],
+    "body": [
+      "United Airlines has begun retrofitting its long-haul Boeing 787-9 Dreamliner fleet with SpaceX Starlink satellite Wi-Fi, sending its first 787-9 aircraft (registration N51104) into maintenance at San Antonio (SAT) on Dec. 19, according to fleet tracking data from United Starlink Tracker and View from the Wing.",
+      "The milestone breaks a certification bottleneck that had previously limited United's widebody Starlink rollout to the smaller Boeing 787-8. Because the 787-9 operates many of United's longest ultra-long-haul transpacific and transatlantic routes, clearing the variant for installation is a pivotal step in upgrading inflight connectivity across the carrier's flagship international flying.",
+      "According to live fleet-tracking records compiled from United.com as of Dec. 20, 2026, four of United's 98 Boeing 787 Dreamliners (4%) currently fly with Starlink, all of them 787-8s (including N20904 added Dec. 13, N30913 in October, and N28912 in September). Another 787-8 (N26909) is in San Antonio alongside N51104, leaving 94 Dreamliners still operating with legacy Panasonic Wi-Fi.",
+      "United is targeting Starlink completion across its entire 65-aircraft Boeing 787-9 fleet by June 2027 and across its broader widebody fleet by summer 2027, a pace that will require roughly 10 widebody retrofits per month. Once installed, Starlink Wi-Fi is offered free to MileagePlus loyalty members."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United Airlines Boeing 787 Starlink Rollout Status (Dec. 20, 2026)",
+          "headers": ["Dreamliner Variant", "Total Fleet", "Starlink Complete", "In Install (SAT)"],
+          "rows": [
+            ["Boeing 787-8", "12", "4 (33%)", "1 (N26909)"],
+            ["Boeing 787-9", "65", "0 (0%)", "1 (N51104, entered Dec. 19)"],
+            ["Boeing 787-10", "21", "0 (0%)", "0"],
+            ["Total 787 Fleet", "98", "4 (4%)", "2 active at San Antonio"]
+          ],
+          "footnote": "Source: United Starlink Tracker (unitedstarlinktracker.com/fleet/787) and View from the Wing (Dec. 18-20, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "United Airlines Boeing 787 Fleet by Variant Awaiting Full Starlink Rollout",
+          "categories": ["Boeing 787-9 (Target: June 2027)", "Boeing 787-10", "Boeing 787-8 (4 Complete)"],
+          "series": [
+            {
+              "name": "Aircraft in Fleet",
+              "data": [65, 21, 12]
+            }
+          ],
+          "footnote": "Source: United Starlink Tracker fleet count as of Dec. 20, 2026."
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "Inside a United Airlines Boeing 787 Dreamliner cabin; Starlink Wi-Fi will be free for MileagePlus members as retrofits expand across all 65 Boeing 787-9s.",
+          "caption": "Inside a United Airlines Boeing 787 Dreamliner cabin; Starlink Wi-Fi will be free for MileagePlus members as retrofits expand across all 65 Boeing 787-9s.",
+          "source": "ItsMeDigital / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Premium_Plus.jpg",
+          "src": "/images/news/fig/united-starts-boeing-787-9-starlink-retrofits-with-full-fleet-due-by-june-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "United Starlink Tracker: Boeing 787 Fleet Rollout", "url": "https://unitedstarlinktracker.com/fleet/787" },
+      {
+        "label": "View from the Wing: United Bringing Starlink to Boeing 787-9 Fleet by June",
+        "url": "https://viewfromthewing.com/united-airlines-is-finally-bringing-starlink-to-its-longest-flights-every-boeing-787-9-by-june-roundup/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Peter Rood",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Awaiting_Departure_(8194430704).jpg"
+    }
+  },
+  {
+    "slug": "holiday-volume-triggers-faa-delays-at-aspen-teterboro-philly-and-miami",
+    "title": "Holiday Volume Triggers FAA Delays at Aspen, Teterboro, Philly, and Miami",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-20T18:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/holiday-volume-triggers-faa-delays-at-aspen-teterboro-philly-and-miami.jpg",
+    "imageAlt": "Aerial view of runways and terminals at Miami International Airport",
+    "excerpt": "Live FAA NAS advisories at 18:12 UTC on Sunday, Dec. 20 show five U.S. airports hit by holiday volume delays, led by 1-hour-50-minute waits at Aspen and 90-minute departure backups at Teterboro.",
+    "keyTakeaways": [
+      "Live FAA National Airspace System data at 18:12 UTC on Sunday, Dec. 20 logged five active volume-driven delay programs across Colorado, the Northeast, and Florida.",
+      "Aspen-Pitkin County Airport (ASE) posted a Ground Delay Program averaging 33 minutes (max 1 hour 50 minutes), while New York-area business hub Teterboro (TEB) saw increasing departure delays of 1 hour 16 minutes to 1 hour 30 minutes.",
+      "Commercial hubs Miami (MIA), Philadelphia (PHL), and Fort Myers (RSW) all recorded increasing 16-to-30-minute departure delays despite VFR weather across all 15 major U.S. hub METARs."
+    ],
+    "body": [
+      "Pre-Christmas holiday traffic volume triggered five simultaneous Federal Aviation Administration delay programs across ski-resort, Northeast, and Florida gateways on Sunday afternoon, Dec. 20, according to live FAA National Airspace System (NAS) data captured by FlightQuant at 18:12 UTC.",
+      "Aspen-Pitkin County Airport (ASE) recorded the longest maximum wait times under a Ground Delay Program driven by airport volume, averaging 33 minutes with maximum delays reaching 1 hour and 50 minutes. In the New York metro area, Teterboro Airport (TEB) logged increasing departure delays of 1 hour and 16 minutes to 1 hour and 30 minutes due to compacted holiday demand.",
+      "Three major commercial leisure and connecting hubs also moved into increasing departure delays: Miami International Airport (MIA), Philadelphia International Airport (PHL), and Southwest Florida International Airport in Fort Myers (RSW) each posted 16-to-30-minute outbound waits driven by traffic volume and miles-in-trail (MIT) spacing.",
+      "Live NOAA Aviation Weather Center METAR reports confirmed clear VFR flying conditions at all 15 major U.S. hub airports tracked by FlightQuant at 18:12 UTC, highlighting how heavy Sunday holiday departures alone are straining runway and airspace capacity ahead of the FAA's projected Dec. 23 peak of nearly 50,000 daily flights."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Live FAA NAS Holiday Volume Delays (Dec. 20, 2026 at 18:12 UTC)",
+          "headers": ["Airport", "FAA Program", "Delay Range", "Trend", "Reason"],
+          "rows": [
+            ["ASE (Aspen)", "Ground Delay", "Avg 33 min / Max 1h 50m", "Listed", "Airport volume"],
+            ["TEB (Teterboro)", "Departure Delay", "1h 16m - 1h 30m", "Increasing", "Compacted demand"],
+            ["MIA (Miami)", "Departure Delay", "16 - 30 min", "Increasing", "TM Initiatives: MIT Volume"],
+            ["PHL (Philadelphia)", "Departure Delay", "16 - 30 min", "Increasing", "Volume"],
+            ["RSW (Fort Myers)", "Departure Delay", "16 - 30 min", "Increasing", "Volume"]
+          ],
+          "footnote": "Source: Live FAA NAS Status feed (nasstatus.faa.gov) via FlightQuant at 2026-12-20T18:12:06Z. Routine GA/VTOL NOTAM restrictions excluded."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Maximum Listed FAA Delay by Airport (Minutes, Dec. 20 at 18:12 UTC)",
+          "categories": ["Aspen (ASE)", "Teterboro (TEB)", "Miami (MIA)", "Philadelphia (PHL)", "Fort Myers (RSW)"],
+          "series": [
+            {
+              "name": "Max Delay (min)",
+              "data": [110, 90, 30, 30, 30]
+            }
+          ],
+          "footnote": "Source: Live FAA NAS Status feed, Dec. 20, 2026 at 18:12 UTC."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      { "label": "NOAA Aviation Weather Center METARs", "url": "https://aviationweather.gov/" }
+    ],
+    "imageCredit": {
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Miami_International_Airport_in_2026.jpg"
+    }
+  },
+  {
     "slug": "delhi-police-probe-air-india-staff-ring-accused-of-stealing-jet-parts",
     "title": "Delhi Police Probe Air India Staff Ring Accused of Stealing Jet Parts",
     "category": "Fleet & Orders",
