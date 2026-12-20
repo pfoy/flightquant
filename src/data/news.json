@@ -1,5 +1,119 @@
 [
   {
+    "slug": "delhi-police-probe-air-india-staff-ring-accused-of-stealing-jet-parts",
+    "title": "Delhi Police Probe Air India Staff Ring Accused of Stealing Jet Parts",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-20T15:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/delhi-police-probe-air-india-staff-ring-accused-of-stealing-jet-parts.jpg",
+    "imageAlt": "An Air India Boeing 777-300ER widebody aircraft",
+    "excerpt": "Air India lodged a Dec. 18 criminal complaint with Delhi Police naming 15 people and two firms after an internal probe uncovered roughly 25 million rupees in stolen aircraft parts and faked AMOS maintenance logs.",
+    "keyTakeaways": [
+      "Delhi Police registered a First Information Report (FIR) at Indira Gandhi International (IGI) Airport following Air India's Dec. 18 complaint naming nine current or former staff, one contractor, five dealer-linked individuals, and two spare-parts companies.",
+      "Air India's internal audit estimated missing safety-critical components at roughly 25 million rupees (2.5 crore rupees), warning the total could rise as its investigation widens.",
+      "Suspects allegedly used compromised credentials in Air India's AMOS maintenance system to fabricate Aircraft on Ground (AOG) requests and false part installations, diverting components to buyers in India, the Middle East, and Asia-Pacific."
+    ],
+    "body": [
+      "Delhi Police have opened a criminal investigation after Air India filed a Dec. 18 complaint accusing an internal ring of stealing safety-critical aircraft components from its engineering stores at Indira Gandhi International (IGI) Airport and falsifying maintenance records to cover the losses, The Straits Times and Reuters reported on Dec. 20.",
+      "According to the First Information Report (FIR) lodged at the IGI Airport police station, Air India named 15 individuals, including nine current or former employees, one contractor worker, and five external dealer-linked suspects, alongside two spare-parts firms. The carrier described the year-long operation as a well-organized and continuing criminal conspiracy that gravely endangered aviation safety.",
+      "Investigators allege that external dealers sent requested part numbers via WhatsApp to warehouse insiders, who then used compromised logins in Air India's Aircraft Maintenance and Operations System (AMOS) to generate fabricated Aircraft on Ground (AOG) emergencies, log false part installations, and conceal missing stock. Stolen components were allegedly handed off outside the airport and offered to unauthorized buyers across India, the Middle East, and the Asia-Pacific region.",
+      "Air India's preliminary audit placed the value of the diverted parts at approximately 25 million rupees (2.5 crore rupees), though executives cautioned the tally could climb. The airline has begun termination proceedings against implicated employees and expanded internal audits across its engineering, procurement, and supply-chain units."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Air India Delhi IGI Airport Parts-Theft FIR: Key Allegations",
+          "headers": ["Case Element", "Reported Detail"],
+          "rows": [
+            ["Complaint & Police Station", "Dec. 18, 2026 FIR at Delhi IGI Airport police station"],
+            [
+              "Named Suspects",
+              "15 individuals (9 current/former staff, 1 contractor, 5 dealer-linked) + 2 firms"
+            ],
+            [
+              "Estimated Loss",
+              "~25 million rupees (2.5 crore rupees) in initial audit; could rise"
+            ],
+            [
+              "Alleged Method",
+              "Compromised AMOS logins, fake AOG orders, falsified part installations"
+            ],
+            [
+              "Alleged Resale Markets",
+              "Unauthorized buyers in India, the Middle East, and Asia-Pacific"
+            ]
+          ],
+          "footnote": "Source: Air India criminal complaint via Reuters and The Straits Times (Dec. 20, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Straits Times (Reuters): Air India Files Police Complaint Over Stolen Plane Parts",
+        "url": "https://www.straitstimes.com/asia/south-asia/air-india-files-police-complaint-against-staff-over-theft-of-safety-critical-plane-parts"
+      }
+    ],
+    "imageCredit": {
+      "author": "Cory W. Watts from Madison, Wisconsin, United States of America",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_India_777-300ER_(3332711627).jpg"
+    }
+  },
+  {
+    "slug": "booking-com-warns-travelers-of-vendor-breach-exposing-passports-and-ids",
+    "title": "Booking.com Warns Travelers of Vendor Breach Exposing Passports and IDs",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-20T15:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/booking-com-warns-travelers-of-vendor-breach-exposing-passports-and-ids.jpg",
+    "imageAlt": "Booking.com offices at Rembrandtplein in Amsterdam",
+    "excerpt": "Booking.com is notifying customers after a breach at an external identity-verification provider potentially exposed passport details, national ID cards, and verification selfies ahead of peak holiday travel.",
+    "keyTakeaways": [
+      "Booking.com began alerting affected users that an external identity-verification provider suffered a security breach potentially exposing identification documents submitted during user checks.",
+      "A company spokesperson confirmed to Dutch news agency ANP that passport and national ID card details, verification images, and check outcomes may have been accessed, though the total number of affected travelers has not been disclosed.",
+      "Booking.com said its own core booking infrastructure was not compromised, while security researchers warned that exposed passport data heightens the risk of targeted travel phishing and identity theft."
+    ],
+    "body": [
+      "Booking.com is notifying travelers of a security breach at an external identity-verification provider that may have exposed sensitive passport and national ID data submitted during account verification checks, Bitdefender and BleepingComputer reported.",
+      "In customer notifications reported starting Dec. 17, the Booking Holdings travel platform disclosed that an unauthorized party may have accessed records collected by the third-party verification vendor. A Booking.com spokesperson confirmed to Dutch news agency ANP that potentially compromised records include details from passports and national identity cards, verification selfies or images, and the outcome of those checks.",
+      "Booking.com emphasized that its own internal systems were unaffected by the incident and did not disclose how many customers were impacted. Because passport numbers and government ID scans cannot be rotated like a compromised password, cybersecurity analysts at Bitdefender warned that affected holiday travelers face elevated risks of identity fraud and hyper-targeted phishing messages impersonating hotels or customer support.",
+      "Travelers who receive breach notices or payment requests tied to upcoming holiday reservations are advised to verify communications directly inside the official Booking.com app or website rather than following links in unsolicited emails or text messages."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Booking.com Third-Party Identity-Verification Breach: Verified Facts",
+          "headers": ["Item", "Confirmed Detail"],
+          "rows": [
+            ["Breach Source", "External third-party identity-verification provider"],
+            ["Booking.com Core Systems", "Unaffected, according to Booking.com"],
+            [
+              "Potentially Exposed Data",
+              "Passport & national ID details, verification images, check outcomes"
+            ],
+            ["Affected User Count", "Not publicly disclosed"],
+            ["Primary Traveler Risk", "Targeted hotel/booking phishing and identity theft"]
+          ],
+          "footnote": "Sources: Booking.com customer notices via BleepingComputer, ANP, and Bitdefender (Dec. 17-18, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Bitdefender: Booking.com Data Breach May Have Exposed Passports and IDs", "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/booking-com-data-breach-december-2026" }
+    ],
+    "imageCredit": {
+      "author": "Romaine",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amsterdam-Booking.com_aan_Rembrandtplein_(1).jpg"
+    }
+  },
+  {
     "slug": "southwest-overhauls-rapid-rewards-on-jan-1-with-platinum-tier-lower-earn",
     "title": "Southwest Overhauls Rapid Rewards on Jan. 1 With Platinum Tier, Lower Earn",
     "category": "Passenger Rights & Loyalty",
