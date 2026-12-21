@@ -11690,5 +11690,84 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indigo_aircraft_at_Delhi_Airport_Terminal_1.jpg"
     }
+  },
+  {
+    "slug": "tsa-screens-8-06-million-over-pre-christmas-weekend-down-3-4-from-2025",
+    "title": "TSA Screens 8.06 Million Over Pre-Christmas Weekend, Down 3.4% From 2025",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-21T15:08:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-8-06-million-over-pre-christmas-weekend-down-3-4-from-2025.jpg",
+    "imageAlt": "TSA security checkpoint at John Glenn Columbus International Airport",
+    "excerpt": "TSA screened 8,059,189 people from Friday, Dec. 18 through Sunday, Dec. 20, 3.4% fewer than the same weekend in 2025. Friday's 2.77 million was the busiest day since the Sunday after Thanksgiving.",
+    "keyTakeaways": [
+      "TSA screened 2,772,677 people on Friday, Dec. 18, 2,656,931 on Saturday and 2,629,581 on Sunday, according to its daily checkpoint figures.",
+      "The three days totaled 8,059,189, down 3.4% from 8,342,864 on the same weekdays in 2025 (FlightQuant calculation). Sunday's gap was the widest at 5.0%.",
+      "Friday was the busiest checkpoint day since Nov. 29, the Sunday after Thanksgiving, when TSA screened 3,043,874.",
+      "TSA's site had stopped at Dec. 17 for several days; the Dec. 18 to 20 figures appeared on Monday, Dec. 21."
+    ],
+    "body": [
+      "The Transportation Security Administration screened 8,059,189 people at U.S. airport checkpoints over the weekend before Christmas, from Friday, Dec. 18 through Sunday, Dec. 20, according to TSA's daily passenger volume figures. That is 3.4% below the 8,342,864 screened on the matching Friday through Sunday a year earlier, Dec. 19 to 21, 2025 (FlightQuant calculation).",
+      "Friday was the peak. TSA screened 2,772,677 people on Dec. 18, up 7.4% from Thursday's 2,580,921 and the most on any day since Sunday, Nov. 29, when 3,043,874 people went through checkpoints on the return from Thanksgiving. It was still 1.8% below the 2,824,905 screened on the same Friday in 2025.",
+      "The gap with last year widened through the weekend. Saturday's 2,656,931 was 3.3% below the matching 2025 Saturday (2,748,731), and Sunday's 2,629,581 was 5.0% below the 2,769,228 screened on Dec. 21, 2025 (FlightQuant calculations).",
+      "Sunday's count came as a snow and ice storm closed runways at Seattle-Tacoma International Airport. The Port of Seattle said all three runways were unavailable for a period on Sunday evening, and hundreds of flights there were canceled, as FlightQuant reported. TSA's national figures do not break out individual airports, so the storm's share of Sunday's shortfall can't be measured from this data.",
+      "Over the full seven days from Dec. 14 to 20, TSA screened 17,141,561 people, a daily average of about 2.45 million, down 3.7% from 17,803,250 in the matching week of 2025 (FlightQuant calculation). Checkpoint volumes have run below 2025 on every day of that week.",
+      "The figures arrived late. TSA's passenger volume page showed Dec. 17 as its latest day from Dec. 18 until Monday, Dec. 21, when the Friday through Sunday numbers were posted together.",
+      "The heaviest days are still ahead. Last year, TSA screened 2,795,090 people on Monday, Dec. 22, 2025 and 2,822,653 on Tuesday, Dec. 23, 2025. The FAA has said it expects more than 305,000 flights over the Christmas period, the most in 20 years, as FlightQuant reported."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "TSA daily checkpoint volume, Dec. 14-20, 2026 vs. same weekdays in 2025 (millions)",
+          "categories": ["Mon 14", "Tue 15", "Wed 16", "Thu 17", "Fri 18", "Sat 19", "Sun 20"],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.28, 2.02, 2.2, 2.58, 2.77, 2.66, 2.63]
+            },
+            {
+              "name": "2025, same weekday",
+              "data": [2.5, 2.05, 2.27, 2.64, 2.82, 2.75, 2.77]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA daily checkpoint passenger volumes. 2025 aligned to the same weekday 364 days earlier."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "TSA checkpoint volume, pre-Christmas weekend (source: TSA; % change is FlightQuant calculation)",
+          "headers": ["Day", "2026", "2025 same weekday", "Change"],
+          "rows": [
+            ["Fri, Dec. 18", "2,772,677", "2,824,905", "-1.8%"],
+            ["Sat, Dec. 19", "2,656,931", "2,748,731", "-3.3%"],
+            ["Sun, Dec. 20", "2,629,581", "2,769,228", "-5.0%"],
+            ["Total", "8,059,189", "8,342,864", "-3.4%"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA: Passenger volumes", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "Port of Seattle: SEA operations recovering after winter weather event (Dec. 20)", "url": "https://www.portseattle.org/news/sea-operations-recovering-after-winter-weather-event" },
+      {
+        "label": "FlightQuant: Alaska apologizes after holding Sea-Tac flyers on planes for over 6 hours",
+        "url": "https://flightquant.com/news/alaska-apologizes-after-holding-sea-tac-flyers-on-planes-for-over-6-hours/"
+      },
+      {
+        "label": "FlightQuant: FAA expects over 305,000 flights in busiest US Christmas in 20 years",
+        "url": "https://flightquant.com/news/faa-expects-over-305000-flights-in-busiest-us-christmas-in-20-years/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Michael Ball",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transportation_Security_Administration_Checkpoint_at_John_Glenn_Columbus_International_Airport.jpg"
+    }
   }
 ]
