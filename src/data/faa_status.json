@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-21T06:12:21Z",
-  "faaUpdateTime": "Mon Dec 21 06:11:34 2026 GMT",
-  "observedAt": "2026-12-21T06:11:34Z",
+  "fetchedAt": "2026-12-21T09:12:12Z",
+  "faaUpdateTime": "Mon Dec 21 09:11:36 2026 GMT",
+  "observedAt": "2026-12-21T09:11:36Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,29 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 2,
+  "activeCount": 5,
+  "delayProgramCount": 0,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "SEA",
-      "type": "Ground Stop",
-      "reason": "snow or ice",
-      "minDelay": "Ground Stop",
-      "maxDelay": "11:00 pm PST",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "SFO",
-      "type": "Ground Delay",
-      "reason": "low ceilings",
-      "minDelay": "Avg 1 hour and 20 minutes",
-      "maxDelay": "Max 2 hours and 37 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
     {
       "airport": "LAX",
       "type": "Airport Closure",
