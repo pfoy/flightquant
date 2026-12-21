@@ -1,5 +1,133 @@
 [
   {
+    "slug": "southwest-cuts-last-atlanta-international-route-after-jan-2-flight",
+    "title": "Southwest Cuts Last Atlanta International Route After Jan. 2 Flight",
+    "excerpt": "Southwest Airlines will operate its final Atlanta-Cancun round-trip on Jan. 2, 2027 aboard a 137-seat Boeing 737-700, ending its sole remaining international route from Hartsfield-Jackson.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-21T18:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/southwest-cuts-last-atlanta-international-route-after-jan-2-flight.jpg",
+    "imageAlt": "Southwest Airlines Boeing 737-700 aircraft with winglets",
+    "keyTakeaways": [
+      "Southwest Airlines is ending nonstop service between Atlanta (ATL) and Cancun (CUN) after one final round-trip on Saturday, Jan. 2, 2027.",
+      "Weekend OAG and Cirium schedule filings removed nine previously planned summer 2027 weekly departures in June and July.",
+      "Cancun has been Southwest's only international route from Atlanta since 2023; the airline first launched international flights from ATL in 2014.",
+      "Southwest confirmed the cut reflects its multi-year shift of Atlanta flying into Nashville (BNA), a growing focus city."
+    ],
+    "body": [
+      "Southwest Airlines is ending its sole remaining international route from Hartsfield-Jackson Atlanta International Airport (ATL), trimming its 2027 Atlanta-Cancun (CUN) schedule down to a single final round-trip on Saturday, Jan. 2, 2027, according to weekend OAG and Cirium Diio filings reported by Simple Flying.",
+      "Just one week earlier, Southwest had scheduled 10 Atlanta-Cancun departures across 2027: one final winter-holiday rotation in early January followed by weekly Saturday flights throughout June and July for peak summer vacation demand. The updated filing removes all summer departures, leaving Jan. 2 as the final day of service in both directions.",
+      "Both final legs on Jan. 2 will be operated by Southwest's smallest aircraft, the 137-seat Boeing 737-700, rather than its 175-seat 737-800 or 737 MAX 8 variants. Southwest first launched international flights from Atlanta in 2014, but Cancun has stood as its lone international destination out of Delta's mega-hub since 2023.",
+      "In a statement confirming the exit, Southwest tied the Cancun cancellation directly to its broader network restructuring in the Southeast, where the carrier has steadily scaled back Atlanta crew bases and frequencies in favor of Nashville International Airport (BNA).",
+      "For Atlanta leisure travelers, the exit leaves Delta Air Lines and competing leisure carriers holding the nonstop Atlanta-Cancun corridor heading into spring break and summer 2027, while Southwest concentrates its international beach flying at larger focus cities including Nashville, Baltimore, Houston Hobby, and Orlando."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Southwest Airlines Atlanta (ATL) to Cancun (CUN) Schedule Cut",
+          "headers": ["Detail", "Prior 2027 Plan", "Updated Filing (Dec. 2026)"],
+          "rows": [
+            ["2027 Scheduled Departures", "10 (Jan. 2 + weekly June-July)", "1 final round-trip only"],
+            ["Final Operating Date", "Late July 2027", "Saturday, Jan. 2, 2027"],
+            ["Aircraft Assigned", "Boeing 737 family", "137-seat Boeing 737-700"],
+            ["ATL International Network", "1 route (Cancun only since 2023)", "0 international routes after Jan. 2"]
+          ],
+          "footnote": "Source: OAG and Cirium Diio schedule filings via Simple Flying (Dec. 21, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We've shifted a significant portion of our Atlanta capacity to Nashville, one of our key focus cities and where we enjoy strong demand, over the past couple years and this route is following that trend.",
+          "attribution": "Southwest Airlines spokesperson, statement to Simple Flying (Dec. 21, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Southwest Ends Only International Route From Atlanta After Just 1 Flight in 2027 (Dec. 21, 2026)",
+        "url": "https://simpleflying.com/southwest-ends-only-international-route-from-atlanta-after-just-1-flight-2027/"
+      }
+    ],
+    "tags": ["Southwest Airlines", "Atlanta", "ATL", "Cancun", "CUN", "Route Cuts", "Boeing 737-700"],
+    "imageCredit": {
+      "author": "Bill Abbott",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-700,_Southwest_Airlines,_canyon_blue_w_winglets_(6302738804).jpg"
+    }
+  },
+  {
+    "slug": "delta-adds-indianapolis-barcelona-a330-900-and-767-400er-race-flights",
+    "title": "Delta Adds Indianapolis-Barcelona A330-900 and 767-400ER Race Flights",
+    "excerpt": "Delta Air Lines scheduled two special widebody round-trips from Indianapolis to Barcelona in July 2027 for the inaugural INDYCAR Grand Prix of Barcelona, deploying an A330-900 and a 767-400ER.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-21T18:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/delta-adds-indianapolis-barcelona-a330-900-and-767-400er-race-flights.jpg",
+    "imageAlt": "Delta Air Lines Airbus A330-900 widebody jet",
+    "keyTakeaways": [
+      "Delta scheduled two nonstop Indianapolis (IND) to Barcelona (BCN) flights outbound July 14, 2027, returning July 19, 2027.",
+      "The 10-hour transatlantic flights serve the inaugural INDYCAR Grand Prix of Barcelona, running July 16-18 at Circuit de Barcelona-Catalunya.",
+      "Delta is deploying two different widebodies totaling 519 outbound seats: a 281-seat Airbus A330-900 and a 238-seat Boeing 767-400ER.",
+      "Barcelona becomes only the second transatlantic destination from Indianapolis alongside Aer Lingus's regular Dublin (DUB) service."
+    ],
+    "body": [
+      "Delta Air Lines has filed two special widebody transatlantic round-trips linking Indianapolis International Airport (IND) and Barcelona-El Prat Airport (BCN) in July 2027 to capture racing-team, sponsor, and fan demand for the inaugural INDYCAR Grand Prix of Barcelona, according to weekend schedule updates reported by Simple Flying.",
+      "Rather than launching a regular seasonal route, Delta scheduled two outbound departures from Indianapolis on Wednesday, July 14, 2027, ahead of the July 16-18 race weekend at Circuit de Barcelona-Catalunya, with both return flights operating back to Indiana on Monday, July 19.",
+      "To match the one-off surge, Delta is pairing two distinct long-haul widebody aircraft totaling 519 seats in each direction. One flight will use a 281-seat Airbus A330-900 configured with 29 Delta One business-class suites, 28 Premium Select seats, and 224 economy seats, while the second will fly a 238-seat Boeing 767-400ER carrying 34 Delta One seats, 20 Premium Select seats, and 184 economy seats.",
+      "Indianapolis, the 41st-busiest U.S. airport by scheduled December 2026 departures, serves as the headquarters of IndyCar and home base for most of its teams and core corporate sponsors. Outside of these special flights, IND's sole regular transatlantic passenger link is Aer Lingus's nonstop service to Dublin (DUB).",
+      "Event-driven pop-up widebody routes have become a recurring high-yield playbook for U.S. network carriers in 2027, letting airlines temporarily redeploy long-haul jets onto non-hub point-to-point corridors where corporate and motorsport travelers pay premium fares without committing to year-round transatlantic flying."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Delta Indianapolis (IND) - Barcelona (BCN) Widebody Seat Breakdown",
+          "headers": ["Aircraft Type", "Delta One", "Premium Select", "Economy", "Total Seats"],
+          "rows": [
+            ["Airbus A330-900", "29", "28", "224", "281"],
+            ["Boeing 767-400ER", "34", "20", "184", "238"],
+            ["Combined Outbound (July 14)", "63", "48", "408", "519"]
+          ],
+          "footnote": "Source: Delta weekend schedule filing via Simple Flying (Dec. 21, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Delta IND-BCN Event Flight Schedule (July 2027)",
+          "items": [
+            { "date": "July 14, 2027", "title": "Two Outbound Widebodies Depart IND for BCN", "detail": "One 281-seat A330-900 and one 238-seat 767-400ER operate the 10-hour transatlantic hop." },
+            { "date": "July 16-18, 2027", "title": "Inaugural INDYCAR Grand Prix of Barcelona", "detail": "Race weekend held at Circuit de Barcelona-Catalunya." },
+            { "date": "July 19, 2027", "title": "Return Flights Operate BCN to IND", "detail": "Both widebody aircraft return teams, sponsors, and fans nonstop to Indianapolis." }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Delta Air Lines Boeing 767-400ER (N843MH). Delta will pair a 238-seat 767-400ER with a 281-seat A330-900 for its special Indianapolis-Barcelona flights in July 2027.",
+          "caption": "Delta Air Lines Boeing 767-400ER (N843MH). Delta will pair a 238-seat 767-400ER with a 281-seat A330-900 for its special Indianapolis-Barcelona flights in July 2027.",
+          "source": "Piemags Aviation / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_767-400ER_N843MH_of_Delta_Air_Lines_landing_at_Los_Angeles_International_Airport,_September_2023.jpg",
+          "src": "/images/news/fig/delta-adds-indianapolis-barcelona-a330-900-and-767-400er-race-flights-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Delta Launches 10-Hour Nonstop Route From US's 41st-Busiest Airport (Dec. 21, 2026)",
+        "url": "https://simpleflying.com/delta-launches-10-hour-nonstop-route-from-us-41st-busiest-airport/"
+      }
+    ],
+    "tags": ["Delta Air Lines", "Airbus A330-900", "Boeing 767-400ER", "Indianapolis", "Barcelona", "IndyCar"],
+    "imageCredit": { "author": "Kars Lamper", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:A339_Delta.jpg" }
+  },
+  {
     "slug": "american-and-british-airways-open-shared-first-check-in-at-heathrow-t3",
     "title": "American and British Airways Open Shared First Check-In at Heathrow T3",
     "excerpt": "American Airlines and British Airways opened a joint First and Premium check-in lounge between zones D and E at London Heathrow Terminal 3, with access for oneworld Emerald flyers in any cabin.",
