@@ -1,5 +1,194 @@
 [
   {
+    "slug": "japan-airlines-ends-cabin-seatbelt-checks-during-sudden-turbulence",
+    "title": "Japan Airlines Ends Cabin Seatbelt Checks During Sudden Turbulence",
+    "excerpt": "Japan Airlines now tells flight attendants to strap in immediately when the seatbelt sign switches on during sudden turbulence instead of walking the aisle to check passengers and lavatories.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-21T12:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/japan-airlines-ends-cabin-seatbelt-checks-during-sudden-turbulence.jpg",
+    "imageAlt": "Japan Airlines Boeing 787-9 widebody aircraft on approach",
+    "keyTakeaways": [
+      "Japan Airlines revised its turbulence protocol so cabin crew take jumpseats immediately when the seatbelt sign switches on during unexpected rough air.",
+      "Flight attendants will no longer walk the aisle to verify buckled seatbelts or check whether lavatories are occupied during sudden turbulence.",
+      "Passengers inside lavatories when the sign illuminates are told via PA callouts to stay inside and grip the handrail rather than walk back to their seats.",
+      "The change follows an official investigation into a Dec. 22, 2025 San Francisco to Tokyo Narita Boeing 787-9 flight where a flight attendant fractured her foot."
+    ],
+    "body": [
+      "Japan Airlines has overhauled its inflight turbulence procedures so flight attendants no longer walk the cabin to verify that passengers are buckled in when the seatbelt sign switches on during unexpected rough air, according to reporting by Paddle Your Own Kanoo and One Mile at a Time.",
+      "Under the updated policy, crew members are instructed to take immediate protective action by strapping into their jumpseats as soon as the seatbelt sign illuminates in sudden turbulence, securing the cabin through public address announcements and verbal callouts instead of physical aisle checks.",
+      "Flight attendants are also no longer required to check whether lavatories are occupied when rough air begins abruptly. If occupancy is unknown, crews instruct anyone inside a lavatory over the PA system to remain there and hold onto the handrail until the aircraft exits turbulence, rather than risking a fall in the aisle.",
+      "The procedural shift stems from a formal aircraft accident investigation into Japan Airlines Flight 57, a Boeing 787-9 flying from San Francisco (SFO) to Tokyo Narita (NRT) on Dec. 22, 2025. While cruising at 38,000 feet over the Pacific, the jet encountered sudden severe turbulence as a flight attendant moved through the cabin checking passenger seatbelts and lavatories.",
+      "The aircraft dropped abruptly, throwing the crew member upward toward the ceiling before she fell to the cabin floor and fractured her right medial cuneiform bone in her foot. Japanese transport authorities classified the injury as an aircraft accident, highlighting cabin movement during turbulence onset as a primary injury risk.",
+      "Physical cabin walkthroughs remain part of normal operations when flight crews receive advance notice of rough air and have time to secure the cabin before turbulence starts. For travelers flying JAL on long-haul transpacific routes, the update puts more responsibility on passengers to keep seatbelts loosely fastened whenever seated, even while the sign is off."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Japan Airlines Sudden Turbulence Protocol: Previous vs. Updated Rules",
+          "headers": ["Cabin Action", "Previous Procedure", "Updated Procedure (Dec. 2026)"],
+          "rows": [
+            ["Seatbelt sign turns on abruptly", "Crew walks aisle to check every passenger belt", "Crew immediately straps into jumpseats"],
+            ["Passenger notification", "Visual inspection plus verbal reminders", "PA announcements and verbal callouts only"],
+            ["Lavatory checks", "Crew walks to check if lavatories are occupied", "No physical check; PA tells occupants to stay put"],
+            ["Passengers in lavatory", "Typically asked to return to seats", "Instructed to remain inside and grip handrail"],
+            ["Forecasted turbulence", "Physical cabin walkthrough before onset", "Unchanged when advance warning allows"]
+          ],
+          "footnote": "Source: Japan Airlines safety protocol reporting via Paddle Your Own Kanoo and One Mile at a Time (Dec. 21, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Paddle Your Own Kanoo: Japan Airlines Flight Attendants Will Now Secure the Cabin On Trust When Turbulence Strikes (Dec. 21, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/21/japan-airlines-flight-attendants-will-now-secure-the-cabin-on-trust-when-turbulence-strikes-due-to-injury-fears/"
+      },
+      {
+        "label": "One Mile at a Time: Japan Airlines Ends Cabin Checks When Seatbelt Sign Goes On (Dec. 21, 2026)",
+        "url": "https://onemileatatime.com/news/japan-airlines-ends-cabin-checks-seatbelt-sign-on/"
+      }
+    ],
+    "tags": ["Japan Airlines", "Turbulence", "Cabin Safety", "Boeing 787-9", "SFO", "NRT"],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JAL_Boeing_787-9_JA865J_on_approach_to_Boston_October_2024_1.jpg"
+    }
+  },
+  {
+    "slug": "emirates-restores-10-daily-australia-flights-with-sydney-a380-return",
+    "title": "Emirates Restores 10 Daily Australia Flights With Sydney A380 Return",
+    "excerpt": "Emirates will bring back its third daily Dubai-Melbourne flight on May 1, 2027 and restore an all-A380 three-daily Sydney schedule on June 1, returning to 10 daily Australia departures.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-21T12:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/emirates-restores-10-daily-australia-flights-with-sydney-a380-return.jpg",
+    "imageAlt": "Emirates Airbus A380 departing Sydney Airport",
+    "keyTakeaways": [
+      "Emirates restarts its third daily Dubai (DXB) to Melbourne (MEL) nonstop, EK404/EK405 on a 324-seat Boeing 777-300ER, on May 1, 2027.",
+      "On June 1, 2027, Emirates upgauges Sydney flight EK416/EK417 from a 324-seat 777-300ER to a 489-seat Airbus A380, restoring an all-A380 three-daily Sydney operation.",
+      "The Sydney A380 switch lifts monthly seats for sale by 9% to 43,710 in June, expanding first-class capacity by 20% and business class by 16%.",
+      "Across five Australian gateways, Emirates returns to 10 daily departures in June 2027, matching pre-disruption early-2026 frequency levels."
+    ],
+    "body": [
+      "Emirates is rebuilding its Australian long-haul network to 10 daily departures for the northern summer 2027 season, restoring a third daily Melbourne nonstop on May 1 and returning its Sydney schedule to an all-Airbus A380 operation on June 1, according to OAG schedule data analyzed by Simple Flying.",
+      "The Melbourne expansion brings back flights EK404 and EK405 using a 324-seat Boeing 777-300ER alongside Emirates' two existing daily 484-seat A380 frequencies (EK408/EK409 and EK406/EK407). The third daily Melbourne flight last operated on Feb. 27, 2026 before regional airspace disruptions forced schedule reductions.",
+      "Melbourne represents a major European and Middle Eastern connecting market for the Dubai hub: booking data for the 12 months through October 2026 shows more than 400,000 round-trip passengers, roughly 1,100 per day, connected in Dubai to or from Melbourne, with about 87% traveling to Europe and the Middle East led by London, Dublin, Rome, Paris, and Athens.",
+      "One month later, on June 1, 2027, Emirates will replace the 324-seat Boeing 777-300ER currently assigned to Sydney flights EK416 and EK417 with a 489-seat Airbus A380. That restores all three daily Dubai-Sydney departures to double-decker superjumbos for the first time since May 2026.",
+      "Swapping in the larger A380 boosts total Sydney capacity by 9% to 43,710 seats in June 2027. Premium inventory grows even faster: first-class seats rise 20% and business-class seats increase 16%, bringing combined first and business inventory to 8,100 seats (19% of total capacity), while economy seats rise 12% and premium economy declines 20%.",
+      "With 10 daily flights across Sydney, Melbourne, Brisbane, Perth, and Adelaide in June 2027, Emirates regains parity with the joint Qatar Airways and Virgin Australia Doha network (nine to 10 daily nonstop flights) and Malaysia Airlines (10 daily), though it remains behind Singapore Airlines (21 to 22 daily) and Cathay Pacific (11 daily)."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Emirates 2027 Melbourne and Sydney Schedule Restorations",
+          "headers": ["Route & Effective Date", "Flight Numbers", "Equipment Change", "Key Capacity Impact"],
+          "rows": [
+            ["Dubai (DXB) - Melbourne (MEL), May 1, 2027", "EK404 / EK405", "Restores 3rd daily (324-seat 777-300ER)", "Joins 2 daily 484-seat A380s"],
+            ["Dubai (DXB) - Sydney (SYD), June 1, 2027", "EK416 / EK417", "324-seat 777-300ER -> 489-seat A380", "+9% total June seats (43,710)"],
+            ["Sydney Premium Mix, June 2027", "All 3 daily (EK412-417)", "All-A380 (two 484-seat, one 489-seat)", "First +20%, Business +16% (8,100 seats)"]
+          ],
+          "footnote": "Source: OAG schedule filings via Simple Flying (Dec. 21, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "June 2027 Daily Nonstop Flights to Australia by Major Connecting Hub",
+          "categories": ["Singapore Airlines (SIN)", "Cathay Pacific (HKG)", "Emirates (DXB)", "Malaysia Airlines (KUL)", "Qatar + Virgin Australia (DOH)"],
+          "series": [
+            {
+              "name": "Daily Nonstop Departures",
+              "data": [21, 11, 10, 10, 9]
+            }
+          ],
+          "footnote": "Minimum scheduled daily nonstop frequencies in June 2027 (Singapore 21-22 daily; Qatar + Virgin Australia 9-10 daily). Source: OAG via Simple Flying."
+        }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "Emirates Boeing 777-300ER at Melbourne Airport (MEL). Emirates restores a third daily Dubai-Melbourne nonstop on May 1, 2027 using a 324-seat 777-300ER.",
+          "caption": "Emirates Boeing 777-300ER at Melbourne Airport (MEL). Emirates restores a third daily Dubai-Melbourne nonstop on May 1, 2027 using a 324-seat 777-300ER.",
+          "source": "Mitchul Hope / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emirates_A6-EPV_Boeing_777-315(ER)_Melbourne_International_Airport_(MEL_YMML)_(50941125633).jpg",
+          "src": "/images/news/fig/emirates-restores-10-daily-australia-flights-with-sydney-a380-return-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Emirates Shakes Up Sydney & Melbourne Flights In 2027 (Dec. 21, 2026)",
+        "url": "https://simpleflying.com/emirates-shakes-up-sydney-melbourne-flights-in-2027-whats-changing/"
+      }
+    ],
+    "tags": ["Emirates", "Airbus A380", "Boeing 777-300ER", "Sydney", "Melbourne", "Australia"],
+    "imageCredit": {
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emirates_(A6-EUF)_Airbus_A380-861_departing_Sydney_Airport.jpg"
+    }
+  },
+  {
+    "slug": "air-canada-ancillary-fee-revenue-climbs-8-percent-to-record-3-8-billion",
+    "title": "Air Canada Ancillary Fee Revenue Climbs 8% to Record C$3.8 Billion",
+    "excerpt": "An IdeaWorksCompany study finds Air Canada generated a record C$3.8 billion from baggage fees, seat selection, Aeroplan loyalty, and partner commissions in 2025, reaching 17% of total revenue.",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-21T12:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/air-canada-ancillary-fee-revenue-climbs-8-percent-to-record-3-8-billion.jpg",
+    "imageAlt": "Air Canada Boeing 787-9 Dreamliner on final approach",
+    "keyTakeaways": [
+      "Air Canada generated a record C$3.8 billion in ancillary revenue in 2025, an 8% increase over the prior year, according to IdeaWorksCompany.",
+      "Non-ticket fees and loyalty sales accounted for 17% of Air Canada's total revenue, up two percentage points from 15% four years earlier.",
+      "IdeaWorksCompany breaks the total into three buckets: a la carte travel fees (bags, seats, meals), Aeroplan frequent-flyer revenue, and hotel/car commissions.",
+      "Air Canada says diversifying beyond base airfares cushions earnings against fare swings, even as consumer advocates scrutinize unbundled fees."
+    ],
+    "body": [
+      "Air Canada collected a record C$3.8 billion in ancillary revenue in 2025, an 8% increase from the prior year, according to an annual airline fee analysis by aviation consultancy IdeaWorksCompany reported by Global News.",
+      "Report author Jay Sorensen calculated that non-ticket revenue streams now represent 17% of Air Canada's total top line, up from 15% four years earlier. The climb reflects a broader shift across North American and global legacy carriers toward unbundled basic economy fares and high-margin loyalty partnerships.",
+      "IdeaWorksCompany divides ancillary revenue into three categories: a la carte travel charges such as checked baggage, seat selection, and onboard meals; frequent-flyer program sales led by Air Canada's Aeroplan loyalty ecosystem; and commission-based travel extras including hotel and rental car bookings.",
+      "Even with the 8% annual jump, Global News noted that ancillary revenue has grown even faster at several global peers, as airline executives treat fee and loyalty income as a steadier earnings buffer than cyclical base ticket prices or corporate premium demand.",
+      "Air Canada defended the unbundled model by stating that diversifying revenue streams makes the carrier more resilient to economic shifts, while airlines broadly argue that stripping extras out of basic economy keeps headline fares lower for price-sensitive travelers.",
+      "For passengers, however, the C$3.8 billion milestone underscores how much of a modern trip's real cost sits outside the advertised base fare, making co-branded credit card perks, elite status fee waivers, and total-trip price comparisons essential before booking."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Air Canada 2025 Ancillary Revenue Snapshot (IdeaWorksCompany)",
+          "headers": ["Metric / Category", "2025 Figure / Detail", "Context"],
+          "rows": [
+            ["Total Ancillary Revenue", "C$3.8 billion", "+8% year over year (record high)"],
+            ["Share of Total Revenue", "17%", "Up from 15% four years earlier"],
+            ["Bucket 1: A La Carte Fees", "Checked bags, seats, meals", "Core unbundled basic-economy extras"],
+            ["Bucket 2: Frequent Flyer", "Aeroplan loyalty program", "Co-branded cards and mileage sales"],
+            ["Bucket 3: Commissions", "Hotels and rental cars", "Third-party travel partner bookings"]
+          ],
+          "footnote": "Source: IdeaWorksCompany 2025 ancillary revenue analysis via Global News (Dec. 18, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Global News: Air Canada's fee revenue hits record level at $3.8B, report finds (Dec. 18, 2026)", "url": "https://globalnews.ca/news/12198088/air-canada-fee-revenue/" }
+    ],
+    "tags": ["Air Canada", "Ancillary Revenue", "Aeroplan", "Airline Finance", "Baggage Fees"],
+    "imageCredit": {
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20251024_Boeing_787-9_of_Air_Canada_(C-FGHZ)_on_final_approach_at_HKG.jpg"
+    }
+  },
+  {
     "slug": "airbus-delivers-first-389-seat-a330-900-widebody-to-vietjet-air",
     "title": "Airbus Delivers First 389-Seat A330-900 Widebody to Vietjet Air",
     "category": "Fleet & Orders",
@@ -7695,6 +7884,7 @@
       "The Boeing 787-8 crashed shortly after takeoff from Ahmedabad on June 12, 2025, killing 241 of the 242 people on board and 19 people on the ground."
     ],
     "body": [
+      "Update (Dec. 21, 2026): India's Minister of State for Civil Aviation Murlidhar Mohol told the Rajya Sabha in Parliament that the final Air India Flight 171 crash report will be made public and published on the Aircraft Accident Investigation Bureau (AAIB) website once the inquiry is completed. Responding to a question from MP A.A. Rahim over publication delays, Mohol said the probe remains underway under ICAO Annex 13 procedures and did not provide a specific release date, leaving unresolved how public posting will interact with the Supreme Court's Dec. 15 sealed-cover review order.",
       "India's Supreme Court on Tuesday, Dec. 15, 2026 ordered the government to submit the final report on the crash of Air India Flight 171 to the court in a sealed cover. A three-judge bench of Chief Justice Surya Kant and Justices Joymalya Bagchi and V Mohana said it would read the Aircraft Accident Investigation Bureau's report first and then decide whether to make it public, according to Simple Flying. Euronews, citing AFP, reported the same order and said the court is hearing a batch of petitions on the crash.",
       "The sealed-cover request came from the father of Captain Sumeet Sabharwal, who commanded the flight. A lawyer for the petitioners asked that the report stay confidential, citing speculation, fuelled by last year's preliminary report, that one pilot may have deliberately crashed the aircraft, Euronews reported. Simple Flying said the request followed concerns from the petitioners' lawyers about earlier leaks of investigation details to the media. The court had first accepted the father's request at a July 28 hearing, when the Solicitor General said the government would file the report in a sealed cover once it was finalised, according to LawBeat.",
       "The petitioners want more than a sealed file. Simple Flying said the father and the Federation of Indian Pilots are seeking an independent inquiry headed by a retired Supreme Court judge. Oneindia, citing ANI, said the other petition before the bench was filed by the NGO Safety Matters Foundation, and that its lawyer, Prashant Bhushan, opposed further delay. Simple Flying noted the court has previously said nothing in the initial findings suggested the captain was at fault.",
@@ -7720,6 +7910,10 @@
     ],
     "sources": [
       {
+        "label": "The Hindu: AI 171 crash report to be made public after probe, Centre tells Rajya Sabha (Dec. 21, 2026)",
+        "url": "https://www.thehindu.com/news/national/ai-171-crash-report-to-be-made-public-after-probe-centre/article71840897.ece"
+      },
+      {
         "label": "Simple Flying: London-Bound Boeing 787 Crash Report May Never Be Made Public, India's Supreme Court Signals (Dec. 15, 2026)",
         "url": "https://simpleflying.com/air-india-171-crash-report-may-never-be-made-public-supreme-court/"
       },
@@ -7741,7 +7935,8 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_%E2%80%98VT-ANM%E2%80%99_Air_India.jpg"
-    }
+    },
+    "updatedAt": "2026-12-21T12:18:00Z"
   },
   {
     "slug": "aer-lingus-cabin-crew-and-office-staff-call-12-hour-strike-for-dec-23",
