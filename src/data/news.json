@@ -10852,5 +10852,94 @@
       }
     ],
     "updatedAt": "2026-12-21T06:16:00Z"
+  },
+  {
+    "slug": "berkshire-hathaway-crosses-10-of-delta-and-buys-308-million-more-stock",
+    "title": "Berkshire Hathaway Crosses 10% of Delta and Buys $308 Million More Stock",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-21T07:40:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/berkshire-hathaway-crosses-10-of-delta-and-buys-308-million-more-stock.jpg",
+    "imageAlt": "Delta Air Lines Airbus A350-900 N507DN taxiing for departure at Taiwan Taoyuan International Airport, February 2026",
+    "excerpt": "Berkshire Hathaway told the SEC on Dec. 18 that it had become a 10% owner of Delta Air Lines, and a second filing shows it bought 3,815,762 more Delta shares from Dec. 16 to 18. Its holding now stands at 69,607,000 shares, about 10.6% of Delta's stock by FlightQuant's count.",
+    "keyTakeaways": [
+      "Berkshire Hathaway filed a Form 3 on Dec. 18, 2026 reporting that it became a 10% owner of Delta common stock on Dec. 16, listing 65,791,238 shares held through its subsidiary National Indemnity Company.",
+      "A Form 4 filed the same day lists six open-market purchases on Dec. 16, 17 and 18 totaling 3,815,762 shares at weighted average prices of $79.3953 to $81.9691, about $308.4 million in all by FlightQuant's calculation.",
+      "Berkshire now holds 69,607,000 Delta shares, about 10.6% of the 657,912,380 shares Delta reported outstanding on Sept. 30 (FlightQuant calculation).",
+      "The stake first became public on May 15, 2026, when Berkshire's first-quarter 13F listed 39,809,456 Delta shares. Berkshire had sold all of its U.S. airline stocks in 2020."
+    ],
+    "body": [
+      "Berkshire Hathaway is now a 10% owner of Delta Air Lines, and it kept buying after it crossed that line. In a Form 3 filed with the SEC on Dec. 18, 2026, Berkshire reported that it became a 10% owner of Delta common stock on Dec. 16. The filing lists 65,791,238 shares held indirectly through National Indemnity Company, a Berkshire subsidiary. A Form 4 filed the same day shows Berkshire bought 3,815,762 more Delta shares over Dec. 16, 17 and 18, lifting its holding to 69,607,000 shares.",
+      "The Form 4 lists six purchases, each coded \"P\", at weighted average prices. Berkshire bought 740,290 shares on Dec. 16 at $79.3953, two lots totaling 665,654 shares on Dec. 17, and three lots totaling 2,409,818 shares on Dec. 18. The largest single line was 1,961,061 shares on Dec. 18 at $81.6324. The footnotes put the individual trades between $78.77 and $82.20 a share. Multiplying each lot by its weighted average price gives about $308.4 million in total, or about $80.83 a share on average, by FlightQuant's calculation.",
+      "To put the 10% line in context: Delta's third-quarter 10-Q, filed Oct. 9, reported 657,912,380 common shares outstanding as of Sept. 30, 2026. The 65,791,238 shares on Berkshire's Form 3 are exactly one-tenth of that figure. The 69,607,000 shares Berkshire held after the Dec. 18 purchases equal about 10.6% of the Sept. 30 count, a FlightQuant calculation. Delta's actual share count on Dec. 18 may differ from the Sept. 30 figure.",
+      "Crossing 10% changes how quickly the public learns about Berkshire's Delta trades. Under federal securities law, holders of more than 10% of a class of a company's securities are treated as insiders, according to an SEC investor bulletin. An insider must file a Form 3 within 10 days of becoming one, and a Form 4 within two business days after most transactions. Until now, Berkshire's Delta buying showed up mainly in its quarterly 13F reports, filed weeks after each quarter ended.",
+      "Those 13F reports trace how the stake was built. Berkshire's first-quarter 13F, filed May 15, 2026, listed 39,809,456 Delta shares valued at $2,646,532,635 as of March 31. The second-quarter report, filed Aug. 14, listed 57,320,000 shares worth $5,368,591,200 at June 30. The third-quarter report, filed Nov. 16, listed 64,450,000 shares worth $5,378,997,000 at Sept. 30. Bloomberg News reported at the time that the third-quarter stake equaled 9.8% of Delta's shares. Comparing the filings, Berkshire added 1,341,238 shares between Sept. 30 and the Form 3, and 29,797,544 shares between March 31 and Dec. 18, by FlightQuant's calculation.",
+      "The Delta position marks a return to airlines for Berkshire. At Berkshire's annual meeting on May 2, 2020, Warren Buffett said the company had sold its entire stakes in United, American, Southwest and Delta, according to CNBC, which reported that the holdings had been worth more than $4 billion the previous December. \"The world has changed for the airlines,\" Buffett said, as quoted by CNBC.",
+      "The filings do not explain why Berkshire is buying, and they do not say whether it plans further purchases. Any further trades by Berkshire in Delta stock now have to be reported on Form 4 within two business days."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Berkshire Hathaway's open-market purchases of Delta common stock, Dec. 16 to 18, 2026. Prices are weighted averages; shares held through National Indemnity Company. Source: Berkshire Hathaway Form 4, filed Dec. 18, 2026 (SEC EDGAR).",
+          "headers": ["Date", "Shares bought", "Weighted avg. price", "Shares held after"],
+          "rows": [
+            ["Dec. 16", "740,290", "$79.3953", "66,531,528"],
+            ["Dec. 17", "288,396", "$79.3968", "66,819,924"],
+            ["Dec. 17", "377,258", "$79.9921", "67,197,182"],
+            ["Dec. 18", "174,381", "$80.2218", "67,371,563"],
+            ["Dec. 18", "1,961,061", "$81.6324", "69,332,624"],
+            ["Dec. 18", "274,376", "$81.9691", "69,607,000"],
+            ["Total", "3,815,762", "about $80.83", "69,607,000"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "bar",
+          "title": "Berkshire Hathaway's Delta Air Lines shares, 2026 (millions)",
+          "categories": ["Mar. 31", "Jun. 30", "Sep. 30", "Dec. 16 (Form 3)", "Dec. 18 (Form 4)"],
+          "series": [
+            {
+              "name": "Delta shares held",
+              "data": [39.81, 57.32, 64.45, 65.79, 69.61]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: Berkshire Hathaway 13F-HR filings for Q1, Q2 and Q3 2026; Form 3 and Form 4 filed Dec. 18, 2026 (SEC EDGAR). Shares of Delta common stock, in millions."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: Berkshire Hathaway Form 3 for Delta Air Lines (filed Dec. 18, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503583/0001193125-26-503583-index.html"
+      },
+      {
+        "label": "SEC EDGAR: Berkshire Hathaway Form 4 for Delta Air Lines (filed Dec. 18, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/0001193125-26-503585-index.html"
+      },
+      { "label": "SEC EDGAR: Delta Air Lines Form 10-Q for the quarter ended Sept. 30, 2026", "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm" },
+      { "label": "SEC EDGAR: Berkshire Hathaway 13F-HR for Q1 2026 (filed May 15, 2026)", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526226661/" },
+      { "label": "SEC EDGAR: Berkshire Hathaway 13F-HR for Q2 2026 (filed Aug. 14, 2026)", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526352200/" },
+      { "label": "SEC EDGAR: Berkshire Hathaway 13F-HR for Q3 2026 (filed Nov. 16, 2026)", "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526463399/" },
+      { "label": "SEC Investor Bulletin: Insider Transactions and Forms 3, 4, and 5", "url": "https://www.sec.gov/files/forms-3-4-5.pdf" },
+      {
+        "label": "Bloomberg News (via Bloomberg Government): Berkshire Boosts Delta Stake to Almost 10% of Outstanding Shares (Nov. 16, 2026)",
+        "url": "https://news.bgov.com/mergers-and-acquisitions/berkshire-boosts-delta-stake-to-almost-10-of-outstanding-shares"
+      },
+      {
+        "label": "CNBC: Warren Buffett says Berkshire sold its entire position in airlines (May 2, 2020)",
+        "url": "https://www.cnbc.com/2020/05/02/warren-buffett-says-berkshire-sold-its-entire-position-in-airlines-because-of-the-coronavirus.html"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A350-900_N507DN_at_Taoyuan_February_2026_1.jpg"
+    }
   }
 ]
