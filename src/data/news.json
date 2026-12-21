@@ -1,5 +1,67 @@
 [
   {
+    "slug": "australia-lifts-worlds-priciest-passport-fee-to-a439-starting-jan-1",
+    "title": "Australia Lifts World's Priciest Passport Fee to A$439 Starting Jan. 1",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-21T06:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/australia-lifts-worlds-priciest-passport-fee-to-a439-starting-jan-1.jpg",
+    "imageAlt": "Australian P Series passport and official travel documents",
+    "excerpt": "Australia's 10-year adult passport rises 4.1% on Jan. 1, 2027 from A$422 to about A$439 under annual CPI indexation, keeping it far ahead of U.S., U.K., New Zealand, and Singapore renewal costs.",
+    "keyTakeaways": [
+      "Starting Jan. 1, 2027, Australia's standard 10-year adult passport increases by 4.1% under annual Consumer Price Index (CPI) indexation, rising from A$422 to roughly A$439.",
+      "Expedited processing surcharges climb by the same 4.1% rate: Fast Track (5 business days) increases from A$107 to about A$111, and Priority processing (2 business days) rises from A$308 to about A$321.",
+      "Applications lodged and paid before midnight on Dec. 31 lock in the 2026 A$422 fee, as Australia remains the world's most expensive passport compared with the U.S. (~A$255), U.K. (~A$202), and Singapore (~A$83)."
+    ],
+    "body": [
+      "Australian international travelers face another jump in document costs on Jan. 1, 2027, as annual inflation indexation lifts the price of a standard 10-year adult passport from A$422 to roughly A$439, Executive Traveller reported.",
+      "Under federal policy in place since 2011, Australian passport fees adjust automatically every Jan. 1 in line with the Consumer Price Index. The 2027 increase reflects a 4.1% CPI adjustment, following smaller annual rises of 3.6% in 2025 and 2.4% in 2026. Travelers who lodge and pay for renewals before midnight on Dec. 31 will still be billed at the outgoing A$422 rate.",
+      "Optional expedited processing surcharges are rising by the same 4.1% margin on Jan. 1. Five-business-day Fast Track service moves from A$107 to approximately A$111, while two-business-day Priority processing climbs from A$308 to roughly A$321, pushing an urgent adult renewal above A$750.",
+      "Even before the latest hike, Australia held the title of the world's most expensive 10-year passport by a wide margin. By comparison, Executive Traveller notes that a 10-year U.S. passport costs US$165 (about A$255), Mexico charges roughly A$238, New Zealand charges NZ$247 (about A$205), the U.K. charges £102 online (about A$202), and Singapore charges S$70 (about A$83)."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Australian Passport Fee Schedule: 2026 vs. Jan. 1, 2027 (+4.1% CPI)",
+          "headers": ["Passport Service", "2026 Fee (AUD)", "Est. 2027 Fee (AUD)", "Notes"],
+          "rows": [
+            ["10-Year Adult Passport", "A$422", "~A$439", "Works out to ~A$44/year over 10 years"],
+            ["Fast Track Surcharge", "A$107", "~A$111", "5-business-day expedited processing"],
+            ["Priority Surcharge", "A$308", "~A$321", "2-business-day urgent processing"],
+            ["Cutoff for 2026 Rate", "Dec. 31, 2026", "Midnight local", "Fee is based on lodgement & payment date"]
+          ],
+          "footnote": "Source: Executive Traveller 2027 Australian passport CPI indexation report (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "10-Year Adult Passport Cost Comparison (Approximate AUD Equivalent)",
+          "categories": ["Australia (2027)", "United States (US$165)", "Mexico", "New Zealand (NZ$247)", "United Kingdom (£102)", "Singapore (S$70)"],
+          "series": [
+            {
+              "name": "Cost (AUD)",
+              "data": [439, 255, 238, 205, 202, 83]
+            }
+          ],
+          "footnote": "Source: Executive Traveller global 10-year adult passport comparison (Dec. 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Executive Traveller: Australian Passport Fees Rise Again From 1 January 2027", "url": "https://www.executivetraveller.com/australian-passport-fee-rise-2027" }
+    ],
+    "imageCredit": {
+      "author": "DFAT/Alan Walsh",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Australian_Passport_and_Travel_Documents_(P_Series).jpg"
+    }
+  },
+  {
     "slug": "eu-signs-us-border-data-pact-to-protect-visa-free-esta-travel-past-dec-31",
     "title": "EU Signs US Border Data Pact to Protect Visa-Free ESTA Travel Past Dec. 31",
     "category": "Passenger Rights & Loyalty",
@@ -10713,6 +10775,7 @@
       "Cancelling for a credit under a waiver is voluntary. If the airline cancels the flight and you turn down the rebooking, DOT rules require a cash refund within 7 business days on a credit card or 20 calendar days otherwise."
     ],
     "body": [
+      "Update (Dec. 21, 06:12 UTC): The FAA extended Seattle-Tacoma's (SEA) snow-and-ice Ground Stop through 11:00 p.m. PST as heavy wet snow forced hundreds of cancellations and knocked out power to hundreds of thousands across Western Washington, LiveNOW from FOX reported, while San Francisco (SFO) remained under a Ground Delay Program averaging 1 hour 20 minutes (max 2 hours 37 minutes).",
       "Update (Dec. 21, 03:12 UTC): Live FAA NAS advisories show the snow-and-ice Ground Stop at Seattle-Tacoma (SEA) extended through 8:00 p.m. PST, while San Francisco International Airport (SFO) entered a Ground Delay Program averaging 1 hour and 20 minutes (max 2 hours and 37 minutes) due to low ceilings.",
       "Delta Air Lines and Alaska Airlines are letting customers move Seattle trips off the first day of a Pacific storm without paying a change fee or, within limits, a fare difference. Both waivers cover travel on Sunday, December 20 and Monday, December 21, and both let travelers rebook into the same cabin with no fare difference as long as the new trip happens by Thursday, December 24. As of about 12:50 p.m. Pacific on Sunday, Southwest Airlines' travel advisory page said there were no current advisories. United and American had no West Coast weather waiver as of Sunday afternoon, according to The Contrail, which reported that American's only active alert covered Tel Aviv.",
       "Delta's \"Seattle Weather Flexibility\" advisory on delta.com covers flights to, from or through Seattle-Tacoma (SEA) on December 20 and 21, 2026, for tickets issued on or before December 19. The fare difference is waived when the rebooked travel occurs on or before December 24 in the same cabin as originally booked. Delta says a fare difference may apply if the original booking class is sold out or if the new travel is after December 24. Travelers who would rather not fly can cancel and keep the value as an eCredit toward a new ticket within one year of the original issue date.",
@@ -10775,7 +10838,11 @@
       { "label": "National Weather Service San Francisco: Wind Advisory and Coastal Flood Watch, Dec. 20", "url": "https://alerts.weather.gov/search?area=CA" },
       { "label": "NOAA Aviation Weather Center: KSEA METAR", "url": "https://aviationweather.gov/data/metar/?ids=KSEA" },
       { "label": "U.S. DOT: Automatic refund rule, 14 CFR Part 260", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" },
-      { "label": "The Contrail: A West Coast Storm Threatens Christmas Flights", "url": "https://www.thecontrail.org/west-coast-storm-christmas-travel-delays-2026/" }
+      { "label": "The Contrail: A West Coast Storm Threatens Christmas Flights", "url": "https://www.thecontrail.org/west-coast-storm-christmas-travel-delays-2026/" },
+      {
+        "label": "LiveNOW from FOX: Seattle Airport Ground Stop and Power Outages",
+        "url": "https://www.livenowfox.com/news/christmas-week-winter-weather-begins-major-delays-seattle-airport-widespread-power-outages"
+      }
     ],
     "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true },
     "updates": [
@@ -10784,6 +10851,6 @@
         "text": "The FAA put Seattle-Tacoma under a ground stop for snow and ice on Sunday afternoon, listed on its National Airspace System status page at 3:36 p.m. PST with an expected end of 5:00 p.m. PST. Flyers booked through SEA on Dec. 20-21 can use the Delta and Alaska waivers above to move to a later flight through Dec. 24."
       }
     ],
-    "updatedAt": "2026-12-21T03:16:00Z"
+    "updatedAt": "2026-12-21T06:16:00Z"
   }
 ]
