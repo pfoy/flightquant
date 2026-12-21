@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-20T21:12:08Z",
-  "faaUpdateTime": "Sun Dec 20 21:12:01 2026 GMT",
-  "observedAt": "2026-12-20T21:12:01Z",
+  "fetchedAt": "2026-12-21T00:12:09Z",
+  "faaUpdateTime": "Mon Dec 21 00:11:58 2026 GMT",
+  "observedAt": "2026-12-21T00:11:58Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,18 +21,45 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 2,
+  "activeCount": 10,
+  "delayProgramCount": 5,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "ASE",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 33 minutes",
-      "maxDelay": "Max 1 hour and 50 minutes",
+      "airport": "SEA",
+      "type": "Ground Stop",
+      "reason": "snow or ice",
+      "minDelay": "Ground Stop",
+      "maxDelay": "6:00 pm PST",
       "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "ASE",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "ASE",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "MIA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
       "kind": "delay"
     },
     {

@@ -1,5 +1,59 @@
 [
   {
+    "slug": "mumbai-air-india-international-flyers-face-new-75-minute-check-in-cutoff",
+    "title": "Mumbai Air India International Flyers Face New 75-Minute Check-In Cutoff",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-21T00:16:00Z",
+    "readTime": "2 min read",
+    "author": "FlightQuant News Desk",
+    "image": "/images/news/mumbai-air-india-international-flyers-face-new-75-minute-check-in-cutoff.jpg",
+    "imageAlt": "Terminal 2 at Chhatrapati Shivaji Maharaj International Airport in Mumbai",
+    "excerpt": "Effective Dec. 21, 2026, Air India closes international check-in and baggage-drop counters at Mumbai's CSMIA 75 minutes before departure instead of 60 minutes ahead of the Christmas and New Year rush.",
+    "keyTakeaways": [
+      "Starting Monday, Dec. 21, 2026, Air India closes check-in counters for all international flights departing Mumbai's Chhatrapati Shivaji Maharaj International Airport (CSMIA) 75 minutes before scheduled departure, advancing the cutoff by 15 minutes from 60 minutes.",
+      "International passengers who complete online check-in still face the 75-minute cutoff if they must drop checked bags, verify travel documents, or collect physical boarding passes at Terminal 2.",
+      "Air India said the earlier deadline gives holiday travelers additional buffer to clear security and immigration amid peak Christmas and New Year departures."
+    ],
+    "body": [
+      "Air India has tightened its international check-in deadline at Mumbai's Chhatrapati Shivaji Maharaj International Airport (CSMIA), closing counters 75 minutes before scheduled departure starting Monday, Dec. 21, 2026, The Indian Express and The Financial Express reported.",
+      "Previously, international travelers departing Mumbai on Air India had until 60 minutes before departure to complete counter check-in. In an official travel advisory posted on X, the airline said advancing the closure by 15 minutes is designed to ensure a smoother travel experience by giving passengers sufficient time to clear Terminal 2 security and immigration queues during the Christmas and New Year peak.",
+      "While web check-in remains open ahead of arrival, the strict 75-minute counter cutoff still applies to international passengers who need to drop luggage, complete passport and visa verification, or pick up physical boarding passes. Travelers missing the revised window risk denied boarding under airline check-in rules.",
+      "Air India urged overseas passengers departing CSMIA to plan earlier airport arrivals, generally at least three hours before scheduled departure, as peak year-end international traffic builds across Mumbai."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Air India Mumbai (BOM) International Check-In Rule Change (Effective Dec. 21)",
+          "headers": ["Policy Item", "Previous Rule", "New Rule (From Dec. 21, 2026)"],
+          "rows": [
+            ["Counter & Bag-Drop Closure", "60 minutes before departure", "75 minutes before departure (-15 min)"],
+            ["Scope", "Air India int'l flights at BOM", "All Air India int'l departures at Mumbai CSMIA"],
+            ["Online Check-In Flyers", "Subject to 60-min bag/doc cutoff", "Must finish bag drop & doc checks by 75-min cutoff"],
+            ["Recommended Arrival", "Standard int'l buffer", "At least 3 hours before scheduled departure"]
+          ],
+          "footnote": "Sources: Air India travel advisory via The Indian Express and The Financial Express (Dec. 20, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Indian Express: Air India Revises Mumbai International Check-In Cutoff to 75 Minutes",
+        "url": "https://indianexpress.com/article/india/air-india-mumbai-international-flights-check-in-rules-deadline-75-minutes-december-21-2026-shivaji-maharaj-airport-11013298/"
+      },
+      {
+        "label": "The Financial Express: Air India Advances Mumbai International Check-In Closure",
+        "url": "https://www.financialexpress.com/business/airlines-aviation/air-india-revises-check-in-timings-mumbai-international-flights-passengers-should-know/4415230/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Av9",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Airport_T2.jpg"
+    }
+  },
+  {
     "slug": "indigo-board-clears-record-1000-engine-cfm-leap-1a-deal-for-510-jets",
     "title": "IndiGo Board Clears Record 1,000-Engine CFM LEAP-1A Deal for 510 Jets",
     "category": "Fleet & Orders",
