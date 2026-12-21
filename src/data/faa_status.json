@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-21T00:12:09Z",
-  "faaUpdateTime": "Mon Dec 21 00:11:58 2026 GMT",
-  "observedAt": "2026-12-21T00:11:58Z",
+  "fetchedAt": "2026-12-21T03:12:04Z",
+  "faaUpdateTime": "Mon Dec 21 03:11:34 2026 GMT",
+  "observedAt": "2026-12-21T03:11:34Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 10,
-  "delayProgramCount": 5,
+  "activeCount": 8,
+  "delayProgramCount": 3,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -31,7 +31,16 @@
       "type": "Ground Stop",
       "reason": "snow or ice",
       "minDelay": "Ground Stop",
-      "maxDelay": "6:00 pm PST",
+      "maxDelay": "8:00 pm PST",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "SFO",
+      "type": "Ground Delay",
+      "reason": "low ceilings",
+      "minDelay": "Avg 1 hour and 20 minutes",
+      "maxDelay": "Max 2 hours and 37 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
@@ -42,33 +51,6 @@
       "minDelay": "15 minutes",
       "maxDelay": "29 minutes",
       "trend": "Decreasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "ASE",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "15 minutes",
-      "maxDelay": "29 minutes",
-      "trend": "Decreasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "MIA",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "SRQ",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
       "kind": "delay"
     },
     {
