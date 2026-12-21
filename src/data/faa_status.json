@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-21T18:12:02Z",
-  "faaUpdateTime": "Mon Dec 21 18:11:31 2026 GMT",
-  "observedAt": "2026-12-21T18:11:31Z",
+  "fetchedAt": "2026-12-21T21:12:03Z",
+  "faaUpdateTime": "Mon Dec 21 21:11:19 2026 GMT",
+  "observedAt": "2026-12-21T21:11:19Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,35 +21,17 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
-  "delayProgramCount": 3,
+  "activeCount": 6,
+  "delayProgramCount": 1,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "ASE",
-      "type": "Ground Delay",
-      "reason": "wind",
-      "minDelay": "Avg 1 hour and 47 minutes",
-      "maxDelay": "Max 5 hours and 41 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "RIL",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 49 minutes",
-      "maxDelay": "Max 1 hour and 41 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "FLL",
+      "airport": "PHX",
       "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
+      "reason": "TM Initiatives:ESP:VOL",
+      "minDelay": "46 minutes",
+      "maxDelay": "1 hour",
       "trend": "Increasing",
       "kind": "delay"
     },
