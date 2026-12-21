@@ -1,5 +1,221 @@
 [
   {
+    "slug": "american-and-british-airways-open-shared-first-check-in-at-heathrow-t3",
+    "title": "American and British Airways Open Shared First Check-In at Heathrow T3",
+    "excerpt": "American Airlines and British Airways opened a joint First and Premium check-in lounge between zones D and E at London Heathrow Terminal 3, with access for oneworld Emerald flyers in any cabin.",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-21T15:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/american-and-british-airways-open-shared-first-check-in-at-heathrow-t3.jpg",
+    "imageAlt": "London Heathrow Airport Terminal 3 hall",
+    "keyTakeaways": [
+      "American Airlines and British Airways opened a dedicated joint check-in space at Heathrow Terminal 3 on Dec. 10 between zones D and E.",
+      "The facility operates from 5 a.m. until check-in closes for the final daily departure on either carrier and features six staffed counters plus armchairs and complimentary drinks.",
+      "oneworld Emerald members, including AAdvantage Platinum Pro, Executive Platinum, ConciergeKey, and BA Gold flyers, qualify regardless of cabin class.",
+      "Standard Flagship Business, Club World, and Club Europe passengers without Emerald status are excluded unless booked in AA Flagship Business Plus or First."
+    ],
+    "body": [
+      "American Airlines and British Airways have opened a shared First and Premium check-in facility at London Heathrow Terminal 3, giving top-tier oneworld elites and first-class travelers a dedicated entrance and seated waiting space modeled after their joint check-in at New York JFK Terminal 8, according to a Dec. 21 report by View from the Wing.",
+      "The space, which opened Dec. 10, sits behind a separate curbside entrance between check-in zones D and E before entering the main Terminal 3 hall. American brands its side as Premium check-in while British Airways calls it First, and the facility opens daily at 5 a.m. through the final departure cutoff for either airline.",
+      "Inside, British Airways operates four burgundy desks topped in red marble styled after its Terminal 5 First Wing, while American staffs two black-and-walnut counters. Opposite the desks are armchairs, a flight information display, and refrigerators stocked with complimentary beverages so families and groups can sit while bags are processed, including hand-accepted slightly oversized items.",
+      "Access rules draw a sharp line between top-tier loyalty status and paid business class. Eligible travelers flying American or British Airways out of Terminal 3 include AA Flagship First and BA First passengers, AA Flagship Business Plus ticket holders, oneworld Emerald elites traveling in any cabin (AAdvantage Platinum Pro, Executive Platinum, ConciergeKey, BA Gold, and Gold Guest List), and American Five Star Service customers ($350 for the first passenger in first or business class).",
+      "Passengers booked in standard American Flagship Business, British Airways Club World, or Club Europe without oneworld Emerald status do not qualify for the new space, nor do oneworld Sapphire members such as AAdvantage Platinum. That creates an unusual split where an AAdvantage Platinum Pro flyer in BA short-haul economy gets in, while a non-status business-class passenger does not.",
+      "Unlike British Airways' First Wing at Terminal 5, the Terminal 3 facility does not have its own private security lane directly into the lounges. Instead, departing passengers exit through a lighted archway into the terminal, make two quick right turns, and take the escalator up to Heathrow Terminal 3 Fast Track security."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Heathrow Terminal 3 Joint AA / BA First Check-In: Who Qualifies",
+          "headers": ["Traveler Category (Flying AA or BA from LHR T3)", "Access Allowed?", "Notes"],
+          "rows": [
+            ["AA Flagship First / BA First", "Yes", "Full access regardless of elite status"],
+            ["AA Flagship Business Plus", "Yes", "Bundled fare tier includes First check-in"],
+            ["oneworld Emerald (Any Cabin)", "Yes", "AA Platinum Pro, Exec Plat, ConciergeKey; BA Gold / GGL"],
+            ["AA Five Star Service ($350+)", "Yes", "Must be booked in First or Business"],
+            ["Standard Business (Flagship / Club World / Club Europe)", "No", "Requires oneworld Emerald status to enter"],
+            ["oneworld Sapphire (e.g. AA Platinum / BA Silver)", "No", "Uses standard priority check-in lanes"]
+          ],
+          "footnote": "Facility sits between zones D and E at LHR Terminal 3; open 5 a.m. to last AA/BA departure check-in. Source: View from the Wing (Dec. 21, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: Inside American Airlines and British Airways' New First Class Check-In at Heathrow Terminal 3 (Dec. 21, 2026)",
+        "url": "https://viewfromthewing.com/inside-american-airlines-and-british-airways-new-first-class-check-in-at-heathrow-terminal-3/"
+      }
+    ],
+    "tags": ["American Airlines", "British Airways", "Heathrow", "LHR", "oneworld", "Airport Lounges"],
+    "imageCredit": {
+      "author": "Derek Harper",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arrivals_hall,_Heathrow_Terminal_3_-_geograph.org.uk_-_5762696.jpg"
+    }
+  },
+  {
+    "slug": "walt-disney-world-adds-delta-to-free-orlando-airport-luggage-transfer",
+    "title": "Walt Disney World Adds Delta to Free Orlando Airport Luggage Transfer",
+    "excerpt": "Delta Air Lines now joins American, United, Southwest, and JetBlue in Walt Disney World's complimentary BagCheck luggage transfer pilot between Orlando International Airport and nine Disney resorts.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-21T15:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/walt-disney-world-adds-delta-to-free-orlando-airport-luggage-transfer.jpg",
+    "imageAlt": "Orlando International Airport automated people mover connecting terminals",
+    "keyTakeaways": [
+      "Delta Air Lines has joined Walt Disney World's free Airport Luggage Transfer pilot operated by BagCheck at Orlando International Airport (MCO).",
+      "Five major U.S. carriers now participate: Delta, American, United, Southwest, and JetBlue on domestic flights only.",
+      "Nine Disney Value and Moderate resorts qualify for both arrival and departure bag transfers, while Deluxe resorts remain excluded from the pilot.",
+      "Arriving flyers must register online 30 days to 24 hours before departure and can bypass MCO baggage claim, with bags reaching resort Bell Services within roughly four hours."
+    ],
+    "body": [
+      "Walt Disney World has added Delta Air Lines to its complimentary Airport Luggage Transfer pilot at Orlando International Airport (MCO), bringing the largest U.S. carrier by revenue into the BagCheck-operated program alongside American Airlines, United Airlines, Southwest Airlines, and JetBlue, according to Disney's official service terms and travel reporting from Rope Drop Hero.",
+      "The service covers domestic flights into and out of Orlando International Airport for guests staying at nine participating Disney Resorts Collection hotels. Eligible properties include all five Disney Value Resorts (Art of Animation, Pop Century, All-Star Movies, All-Star Music, and All-Star Sports) and four Moderate Resorts (Caribbean Beach, Coronado Springs, Port Orleans French Quarter, and Port Orleans Riverside); Disney Deluxe resorts remain excluded from the pilot.",
+      "For arriving travelers, registration opens 30 days before the flight and closes 24 hours prior to departure. Guests who register more than seven days in advance receive luggage tags by mail; travelers drop checked bags at their origin airport as usual, skip MCO baggage claim entirely upon landing, and head straight to ground transportation while BagCheck delivers bags to resort Bell Services within approximately four hours.",
+      "The program also works in reverse on departure day, allowing eligible hotel guests to check their luggage directly at their Disney resort before heading to MCO. That lets families bypass airline check-in queues at Orlando and proceed directly to TSA security checkpoints, using the service for arrival, departure, or both legs.",
+      "While the luggage transfer itself carries no Disney fee, standard airline checked-baggage charges, size and weight limits, and hotel bell-service gratuities still apply. Airport-to-hotel passenger transportation such as Mears Connect, rideshares, or rental cars is not included, and Disney advises travelers to keep medications, valuables, and gate-checked items like strollers and car seats in carry-on luggage."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Walt Disney World MCO Airport Luggage Transfer Pilot: Key Rules",
+          "headers": ["Program Detail", "Current Rule (Dec. 2026)"],
+          "rows": [
+            [
+              "Participating Airlines",
+              "Delta, American, United, Southwest, JetBlue (domestic MCO flights)"
+            ],
+            [
+              "Eligible Hotels (9 Total)",
+              "All 5 Value Resorts + 4 Moderate Resorts (Deluxe resorts excluded)"
+            ],
+            [
+              "Registration Window",
+              "30 days to 24 hours before flight (tags mailed if >7 days ahead)"
+            ],
+            [
+              "Arrival Delivery Time",
+              "Skip MCO baggage claim; bags reach resort Bell Services in ~4 hours"
+            ],
+            [
+              "Departure Option",
+              "Drop bags at Disney resort; skip airline check-in counters at MCO"
+            ],
+            [
+              "Fees Excluded",
+              "Transfer is free; airline bag fees and bell gratuities still apply"
+            ]
+          ],
+          "footnote": "Source: Walt Disney World Airport Luggage Transfer FAQ and Rope Drop Hero (Dec. 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Walt Disney World Official FAQ: Airport Luggage Transfer at Disney", "url": "https://www.disneyworld.eu/guest-services/airport-luggage-transfer/" },
+      {
+        "label": "Rope Drop Hero: Delta Joins Disney World Free Airport Luggage Transfer Pilot (Dec. 17, 2026)",
+        "url": "https://ropedrophero.com/blog/delta-disney-world-airport-luggage-transfer-december-2026/"
+      }
+    ],
+    "tags": ["Orlando Airport", "MCO", "Delta Air Lines", "Walt Disney World", "Baggage", "Airport Operations"],
+    "imageCredit": { "author": "Keiteay", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "sourceUrl": "https://commons.wikimedia.org/wiki/File:OIA_People_Mover.jpg" }
+  },
+  {
+    "slug": "azul-adds-381-extra-flights-and-57000-seats-for-brazil-carnival-2027",
+    "title": "Azul Adds 381 Extra Flights and 57,000 Seats for Brazil Carnival 2027",
+    "excerpt": "Brazil's Azul Linhas Aereas scheduled 381 extra flights and 57,000 additional seats across 34 destinations from Feb. 5 to Feb. 14, 2027, led by the Southeast and Northeast.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-21T15:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/azul-adds-381-extra-flights-and-57000-seats-for-brazil-carnival-2027.jpg",
+    "imageAlt": "Azul Linhas Aereas jet parked on the ramp at Santa Genoveva Airport in Brazil",
+    "keyTakeaways": [
+      "Azul scheduled 381 extra Carnival flights totaling roughly 57,000 additional seats (counting arrivals and departures) between Feb. 5 and Feb. 14, 2027.",
+      "The extra capacity spans 34 Brazilian destinations, heavily weighted toward the Southeast (183 flights) and Northeast (171 flights).",
+      "Key gateways receiving extra service include Sao Paulo (CGH, GRU, VCP), Rio de Janeiro (GIG), Belo Horizonte (CNF), Salvador, Recife, Fortaleza, and Maceio.",
+      "Regional line items published by Azul total 404 flights, 23 above its 381 headline figure, an unexplained discrepancy in the carrier's initial planning release."
+    ],
+    "body": [
+      "Brazilian carrier Azul Linhas Aereas has scheduled 381 extra domestic flights and approximately 57,000 additional seats for the 2027 Carnival travel peak, operating from Friday, Feb. 5 through Sunday, Feb. 14 across 34 destinations, according to schedule details reported by Aviacionline.",
+      "The capacity push focuses heavily on Brazil's two largest holiday corridors. The Southeast accounts for 183 extra flights across Sao Paulo (Congonhas, Guarulhos, and Viracopos/Campinas), Rio de Janeiro (Galeao), Minas Gerais (Confins), and Espirito Santo, while the Northeast receives 171 extra flights serving major beach and festival gateways including Salvador, Recife, Fortaleza, Maceio, Natal, Porto Seguro, and Ilheus.",
+      "Smaller additions cover the South with 32 extra flights to Porto Alegre, Florianopolis, Curitiba, and Foz do Iguacu, and the Center-West with 18 extra flights touching Brasilia, Cuiaba, and Goiania. Aviacionline noted that Azul's four regional figures sum to 404 flights rather than the 381 headline total, with no explanation for the 23-flight gap and no extra flights listed for the North region.",
+      "Beatriz Barbi, Azul's senior manager of Network Planning, Distribution and Alliances, said Carnival travel demand spans both festivalgoers and travelers seeking quieter beach breaks or family visits, prompting the broad 34-city spread.",
+      "Direct year-over-year comparisons remain partial because Azul expanded its 2026 Carnival schedule in stages: an initial 2026 plan listed 431 extra flights and 58,600 seats across 26 destinations before a January update lifted the total to 530 extra flights and 72,400 seats across 32 cities. Azul has not indicated whether it will add further frequencies before February 2027."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Azul Linhas Aereas Carnival 2027 Capacity Boost (Feb. 5-14, 2027)",
+          "headers": ["Region", "Reported Extra Flights", "Key Airports Served"],
+          "rows": [
+            [
+              "Southeast",
+              "183",
+              "Congonhas (CGH), Guarulhos (GRU), Viracopos (VCP), Galeao (GIG), Confins (CNF)"
+            ],
+            [
+              "Northeast",
+              "171",
+              "Salvador, Recife, Fortaleza, Maceio, Natal, Porto Seguro, Ilheus"
+            ],
+            ["South", "32", "Porto Alegre, Florianopolis, Curitiba, Foz do Iguacu"],
+            ["Center-West", "18", "Brasilia, Cuiaba, Goiania"],
+            [
+              "Headline Total (Note)",
+              "381 (57,000 seats)",
+              "34 destinations; regional subtotals sum to 404 (unexplained 23-flight gap)"
+            ]
+          ],
+          "footnote": "Source: Azul Carnival 2027 planning data via Aviacionline (Dec. 21, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Azul Carnival 2027 Extra Flights by Brazilian Region",
+          "categories": ["Southeast", "Northeast", "South", "Center-West"],
+          "series": [
+            {
+              "name": "Extra Flights",
+              "data": [183, 171, 32, 18]
+            }
+          ],
+          "footnote": "Regional counts reported by Azul sum to 404 vs. 381 headline total. Source: Aviacionline."
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "An Azul Linhas Aereas Airbus A320neo. Azul is adding 381 extra Carnival flights across 34 Brazilian destinations from Feb. 5 to Feb. 14, 2027.",
+          "caption": "An Azul Linhas Aereas Airbus A320neo. Azul is adding 381 extra Carnival flights across 34 Brazilian destinations from Feb. 5 to Feb. 14, 2027.",
+          "source": "Alexandro Dias / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A320-251N_Azul_Linhas_A%C3%A9reas_Brasileiras.jpg",
+          "src": "/images/news/fig/azul-adds-381-extra-flights-and-57000-seats-for-brazil-carnival-2027-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviacionline: Azul schedules 381 extra flights for Carnival in Brazil, with 57,000 more seats from Feb. 5 to 14 (Dec. 21, 2026)",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/brazil/azul-schedules-381-extra-flights-for-carnival-in-brazil-with-57-000-more-seats-from-february-5-to-14_a6b28762faac3bf61355312b5"
+      }
+    ],
+    "tags": ["Azul", "Brazil", "Carnival 2027", "Airlines & Routes", "Capacity"],
+    "imageCredit": {
+      "author": "Boaventuravinicius",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Avi%C3%A3o_Azul_no_Aeroporto_Santa_Genoveva.jpg"
+    }
+  },
+  {
     "slug": "japan-airlines-ends-cabin-seatbelt-checks-during-sudden-turbulence",
     "title": "Japan Airlines Ends Cabin Seatbelt Checks During Sudden Turbulence",
     "excerpt": "Japan Airlines now tells flight attendants to strap in immediately when the seatbelt sign switches on during sudden turbulence instead of walking the aisle to check passengers and lavatories.",
@@ -11326,6 +11542,7 @@
       "Under 14 CFR 259.4, domestic flights must offer deplaning before 3 hours, food and water by 2 hours, and working lavatories, and every domestic delay over 3 hours must be reported to DOT within 30 days."
     ],
     "body": [
+      "Update (Dec. 21, 2026): New details from Federal Aviation Administration advisories reported by KVI and Paddle Your Own Kanoo indicate that Seattle-Tacoma International Airport was down to just one operational snowplow across the entire airfield during the peak of Sunday's snowstorm, despite the Port of Seattle advertising more than 50 pieces of winter snow-removal equipment. With all three runways rendered unusable, cancellations climbed past 750 flights and some stranded travelers reported tarmac waits stretching up to nine or 10 hours.",
       "Alaska Airlines has apologized to passengers who were kept on its planes at Seattle-Tacoma International Airport (SEA) for more than six hours on Sunday, Dec. 20, as snow and ice shut the airport's runways. \"We are deeply sorry to every guest who was held on the tarmac on one of our aircraft,\" the airline said in a statement published by KOMO News. Alaska said the situation had been resolved, that it was working to deplane every aircraft as soon as possible, and that it was contacting each affected guest directly to apologize.",
       "The storm hit the airport hard. The Port of Seattle, which runs SEA, said in a Dec. 20 statement that each of the airport's runways closed at various points during the day because of snow and ice, and that \"for a period this evening, conditions made all three runways unavailable for arriving and departing aircraft.\" The FAA held Seattle-bound departures at their origin airports until at or after 5 p.m. Pacific, later pushed to 6 p.m., according to KOMO. As of 9 p.m., KOMO reported, the FAA said all three runways were closed and only one snowplow was in operation. By 10 p.m., KOMO counted 538 cancellations and 209 delays at the airport. Simple Flying, citing FlightAware, put Sunday's toll at 310 canceled departures and 233 canceled arrivals.",
       "Passengers on the ground described long waits. A traveler identified as Kelly on Alaska flight AS2 to Washington, D.C. told KOMO she was stuck on the airfield for nearly seven hours and held on the tarmac for more than six hours without being allowed to leave. She said passengers were told the plane's deicing equipment was not working and no gates were open, that she asked to get off by mobile stairs about an hour before the crew asked for a gate and was told that was not possible, and that the crew did not request a return to the gate until about 8 p.m.",
@@ -11372,6 +11589,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "KVI: FAA reports only one operational snowplow at Sea-Tac as hundreds of flights canceled (Dec. 21, 2026)",
+        "url": "https://www.kvi.com/2026/12/21/faa-reports-only-one-operational-snowplow-at-sea-tac-as-hundreds-of-flights-canceled-passengers-trapped-for-hours/"
+      },
       { "label": "eCFR: 14 CFR 259.4, Contingency plan for lengthy tarmac delays", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.4" },
       { "label": "eCFR: 14 CFR 259.3, Definitions (tarmac delay)", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-259/section-259.3" },
       { "label": "eCFR: 14 CFR 383.2, Civil penalties", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-D/part-383/section-383.2" },
@@ -11405,7 +11626,8 @@
       }
     ],
     "imagePrompt": "News photograph at dusk of several narrowbody passenger jets in plain white paint without markings parked nose-to-tail on a snow-covered airport taxiway, heavy snow falling, cabin window lights glowing, a single yellow snowplow working in the foreground, a distant terminal with lit jet bridges in the background, natural colour, 16:9, no text, no logos, no people visible",
-    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true },
+    "updatedAt": "2026-12-21T15:18:00Z"
   },
   {
     "slug": "lufthansa-drops-boeing-777-9-from-2027-plans-and-leans-on-27-year-old-a340s",

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-21T12:12:37Z",
-  "faaUpdateTime": "Mon Dec 21 12:11:38 2026 GMT",
-  "observedAt": "2026-12-21T12:11:38Z",
+  "fetchedAt": "2026-12-21T15:12:02Z",
+  "faaUpdateTime": "Mon Dec 21 15:11:34 2026 GMT",
+  "observedAt": "2026-12-21T15:11:34Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,18 +21,36 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 1,
+  "activeCount": 8,
+  "delayProgramCount": 3,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
       "airport": "ASE",
       "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 25 minutes",
-      "maxDelay": "Max 2 hours and 34 minutes",
+      "reason": "wind",
+      "minDelay": "Avg 1 hour and 47 minutes",
+      "maxDelay": "Max 5 hours and 41 minutes",
       "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "RIL",
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 49 minutes",
+      "maxDelay": "Max 1 hour and 41 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "DCA",
+      "type": "Departure Delay",
+      "reason": "VOL:Compacted Demand",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
       "kind": "delay"
     },
     {
