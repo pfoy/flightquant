@@ -11751,11 +11751,21 @@
       {
         "label": "FlightQuant: Delta and Alaska Waive Fare Differences for Seattle Flyers Through Dec. 24",
         "url": "https://flightquant.com/news/delta-and-alaska-waive-fare-differences-for-seattle-flyers-through-dec-24/"
+      },
+      {
+        "label": "Port of Seattle: All SEA runways open as airport continues recovery from winter storm (Dec. 21)",
+        "url": "https://www.portseattle.org/news/all-sea-runways-open-airport-continues-recovery-winter-storm"
       }
     ],
     "imagePrompt": "News photograph at dusk of several narrowbody passenger jets in plain white paint without markings parked nose-to-tail on a snow-covered airport taxiway, heavy snow falling, cabin window lights glowing, a single yellow snowplow working in the foreground, a distant terminal with lit jet bridges in the background, natural colour, 16:9, no text, no logos, no people visible",
     "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true },
-    "updatedAt": "2026-12-21T15:18:00Z"
+    "updatedAt": "2026-12-21T15:18:00Z",
+    "updates": [
+      {
+        "date": "2026-12-21",
+        "text": "The Port of Seattle disputed reports that Sea-Tac had only one snowplow working during the storm, a figure KOMO had attributed to the FAA. In a Monday statement, the Port said \"at no time was the airport relying on a single snowplow,\" that each airfield snow team runs at least four combi-plows and a sweeper truck, and that 14 pieces of equipment were in service at peak. The Port said all three runways and all taxiways were open on Monday, though schedules were still affected; KOMO counted 215 cancellations at Sea-Tac as of 5 a.m."
+      }
+    ]
   },
   {
     "slug": "lufthansa-drops-boeing-777-9-from-2027-plans-and-leans-on-27-year-old-a340s",
