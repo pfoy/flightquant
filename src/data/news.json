@@ -11991,5 +11991,81 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transportation_Security_Administration_Checkpoint_at_John_Glenn_Columbus_International_Airport.jpg"
     }
+  },
+  {
+    "slug": "alaskas-atmos-reportedly-blocks-american-award-seats-on-4-new-york-routes",
+    "title": "Alaska's Atmos Reportedly Blocks American Award Seats on 4 New York Routes",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-21T16:11:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/alaskas-atmos-reportedly-blocks-american-award-seats-on-4-new-york-routes.jpg",
+    "imageAlt": "American Airlines Airbus A321 N101NN rolling out after landing at New York JFK on a flight from Los Angeles, March 2016",
+    "excerpt": "Alaska Airlines' Atmos Rewards program has stopped showing any American Airlines award seats between Miami or Dallas and New York's JFK and LaGuardia, according to One Mile at a Time. Neither airline has publicly confirmed the change, and a forum post claims more New York routes could follow.",
+    "keyTakeaways": [
+      "According to One Mile at a Time, which reported it on Dec. 18, Atmos Rewards shows no American award seats between Miami (MIA) or Dallas-Fort Worth (DFW) and New York's JFK or LaGuardia (LGA). Flights to and from Newark (EWR) are still bookable.",
+      "The block covers economy and business class, nonstop and connecting itineraries, and searches from 1 day to 11 months out, per the report. British Airways Club still shows American award space on the same routes.",
+      "Neither Alaska nor American has commented publicly. A FlyerTalk post citing an Alaska contact claims the block is intentional and that New York to Charlotte, Washington National, Chicago O'Hare, Los Angeles and Phoenix could be next.",
+      "It follows American's own limits on partner awards: since May it has withheld nonstop domestic saver awards from partners within 144 hours (6 days) of departure, and on Nov. 24 that was reported to extend to domestic connections."
+    ],
+    "body": [
+      "Members of Alaska Airlines' Atmos Rewards program can no longer book any American Airlines award seats on several busy routes into New York, according to One Mile at a Time. In a December 18 post labeled as developing, the site's Ben Schlappig wrote that \"Atmos Rewards is blocking all American award seats in select markets,\" naming trips between Miami (MIA) or Dallas-Fort Worth (DFW) and New York's JFK and LaGuardia (LGA). Flights to and from Newark (EWR) remain fully available, he wrote.",
+      "The block is broad on the affected routes, per the report. It covers economy and business class, nonstop and connecting itineraries, and applies whether the trip is 1 day or 11 months away. One Mile at a Time showed Atmos searches coming up empty while British Airways Club, another oneworld program, still displayed American award seats on the same flights. InsideFlyer, which picked up the story the same day, said American itself still shows \"substantial award availability in these markets.\"",
+      "Neither Alaska nor American has publicly confirmed the change or explained it. The most detailed claim comes from a FlyerTalk forum post that relays what an internal Alaska contact said: that the restriction is intentional, was applied in Alaska's booking system, and \"cannot be overridden\" by agents. The post said \"too many reps were filing bug reports so they have confirmed it was intentional.\" Schlappig wrote that he could not confirm all of the post's claims, though they matched what he would expect, and that the block appears to be on Alaska's end.",
+      "Why it happened is unclear. One Mile at a Time listed three possibilities: Alaska limiting what it pays for redemptions on a partner, American singling out Atmos, or a deal between the two airlines to limit award availability. The FlyerTalk post pointed to cost, claiming that American awards to and from JFK and LGA carry an extra reciprocal payment for Alaska. That claim is also unverified.",
+      "The same forum post described the current block as \"just the first tranche.\" It claims a next phase would cut off New York (JFK and/or LGA) to and from Charlotte (CLT), Washington National (DCA), Chicago O'Hare (ORD), Los Angeles (LAX) and Phoenix (PHX), which the poster called \"Basically NYC to all AA Hubs.\" InsideFlyer reported those markets could be added next month. Schlappig wrote that he worries \"this is only the beginning,\" and that losing access to American awards would be \"a serious downgrade to the program.\"",
+      "It is the latest of several changes this year for Atmos members using miles on American. In May, American began withholding nonstop domestic saver awards from partner programs when departure is within 144 hours, or 6 days, according to InsideFlyer. On November 24, InsideFlyer reported that American had extended that six-day blackout to wholly domestic itineraries with a connection, in economy and premium cabins, affecting Atmos Rewards and British Airways Avios. Live and Let's Fly separately reported on May 30 that Alaska had raised prices on some American domestic awards without notice, with one Chicago to Palm Springs trip via Phoenix going from 15,000 to 22,500 miles in economy.",
+      "For now, Atmos members flying American between Miami or Dallas and New York can still look at Newark flights, per One Mile at a Time. InsideFlyer reported that American AAdvantage and British Airways Club members still have access to the seats Atmos no longer shows."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "American award seats in Atmos Rewards on the reported routes, as of Dec. 18, 2026. Source: One Mile at a Time and InsideFlyer, Dec. 18, 2026; possible next phase is an unconfirmed FlyerTalk claim. Neither airline has confirmed.",
+          "headers": ["Route (both directions)", "Atmos Rewards", "British Airways Club"],
+          "rows": [
+            ["Miami (MIA) to JFK", "Blocked", "Bookable"],
+            ["Miami (MIA) to LaGuardia (LGA)", "Blocked", "Bookable"],
+            ["Dallas-Fort Worth (DFW) to JFK", "Blocked", "Bookable"],
+            ["Dallas-Fort Worth (DFW) to LaGuardia (LGA)", "Blocked", "Bookable"],
+            ["Miami or Dallas to Newark (EWR)", "Bookable", "Bookable"],
+            ["JFK/LGA to CLT, DCA, ORD, LAX, PHX", "Claimed next phase", "Not reported"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "Limits on Atmos members booking American awards in 2026",
+          "items": [
+            { "date": "May 2026", "title": "American withholds nonstop domestic saver awards from partners", "detail": "Within 144 hours (6 days) of departure, per InsideFlyer" },
+            { "date": "May 30, 2026", "title": "Alaska raises some American award prices", "detail": "ORD-PSP via PHX economy 15,000 to 22,500 miles, per Live and Let's Fly" },
+            { "date": "Nov. 24, 2026", "title": "Six-day partner blackout extended to domestic connections", "detail": "Economy and premium cabins; Atmos and BA Avios, per InsideFlyer" },
+            { "date": "Dec. 18, 2026", "title": "Atmos shows no American award seats MIA/DFW to JFK/LGA", "detail": "All dates, both cabins, per One Mile at a Time; unconfirmed by the airlines" }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "One Mile at a Time: Ouch: Alaska Atmos Rewards Blocks All American Award Seats In Some Markets (Dec. 18, 2026)",
+        "url": "https://onemileatatime.com/news/alaska-atmos-rewards-blocks-american-award-seats/"
+      },
+      {
+        "label": "InsideFlyer: Alaska restricts American award seats on select routes (Dec. 18, 2026)",
+        "url": "https://www.insideflyer.com/posts/alaska-restricts-american-award-seats-on-select-routes/"
+      },
+      {
+        "label": "InsideFlyer: American extends close-in restrictions on partner awards (Nov. 24, 2026)",
+        "url": "https://www.insideflyer.com/posts/american-extends-close-in-restrictions-on-partner-awards/"
+      },
+      { "label": "Live and Let's Fly: Alaska pricing changes on American Airlines awards (May 30, 2026)", "url": "https://liveandletsfly.com/alaska-airlines-atmos-american-airlines-awards/" }
+    ],
+    "imageCredit": {
+      "author": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A321-231(w)_%E2%80%98N101NN%E2%80%99_American_Airlines_(30651898581).jpg"
+    }
   }
 ]
