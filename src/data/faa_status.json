@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-22T06:12:03Z",
-  "faaUpdateTime": "Tue Dec 22 06:11:54 2026 GMT",
-  "observedAt": "2026-12-22T06:11:54Z",
+  "fetchedAt": "2026-12-22T07:37:05Z",
+  "faaUpdateTime": "Tue Dec 22 07:36:32 2026 GMT",
+  "observedAt": "2026-12-22T07:36:32Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,11 +21,20 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 5,
+  "activeCount": 6,
   "delayProgramCount": 0,
   "closureCount": 0,
-  "restrictionCount": 5,
+  "restrictionCount": 6,
   "events": [
+    {
+      "airport": "SNA",
+      "type": "Airport Closure",
+      "reason": "!SNA 12/050 SNA AD AP CLSD DLY 0700-1415 2612220700-2612241415",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 24 at 14:15 UTC.",
+      "trend": "Closed",
+      "kind": "scheduled"
+    },
     {
       "airport": "LAX",
       "type": "Airport Closure",
