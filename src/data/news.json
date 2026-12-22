@@ -13231,17 +13231,23 @@
       {
         "after": 7,
         "table": {
-          "caption": "Waivers posted for the Dec. 23-24 Midwest and Southeast storm, as of Dec. 21, 2026. Sources: airline advisory pages; Travel Market Report for United and American.",
+          "caption": "Waivers posted for the Dec. 23-24 storm, as of Dec. 22, 2026. Sources: Delta, Southwest and JetBlue advisory pages; The Contrail for American and Frontier.",
           "headers": ["Airline", "Waiver for this storm", "Where checked"],
           "rows": [
-            ["Delta", "Yes, 37 airports, Dec. 23-24", "delta.com advisory"],
-            ["United", "None reported", "Travel Market Report"],
-            ["American", "None reported", "Travel Market Report"],
-            ["JetBlue", "None posted", "jetblue.com travel alerts"],
-            ["Southwest", "Not confirmed", "Page did not load"],
-            ["Alaska", "Not confirmed", "Page did not load"],
-            ["Frontier", "Not confirmed", "Page did not load"],
-            ["Spirit", "Not confirmed", "Page did not load"]
+            [
+              "Delta",
+              "Yes, 61 airports (37 Southeast/Midwest + 24 Northeast), Dec. 23-24",
+              "delta.com advisories"
+            ],
+            ["Southwest", "Yes, 20 airports, Dec. 22-24, rebook within 14 days", "southwest.com travel advisory"],
+            [
+              "JetBlue",
+              "Yes, 9 East Coast airports, Dec. 24 only, rebook through Dec. 30",
+              "jetblue.com travel alerts"
+            ],
+            ["American", "Reported: 12 East Coast airports, Dec. 23-24", "The Contrail (aa.com not checked)"],
+            ["Frontier", "Reported: 16 airports, change fee only", "The Contrail"],
+            ["United", "None confirmed", "The Contrail, Dec. 22"]
           ]
         }
       }
@@ -13265,6 +13271,12 @@
       {
         "label": "FlightQuant: Delta and Alaska Waive Fare Differences for Seattle Flyers Through Dec. 24",
         "url": "https://flightquant.com/news/delta-and-alaska-waive-fare-differences-for-seattle-flyers-through-dec-24/"
+      },
+      { "label": "Delta: Northeast and Mid-Atlantic severe weather advisory", "url": "https://www.delta.com/us/en/advisories/weather-alerts/northeast-mid-atlantic-severe-weather" },
+      { "label": "Southwest Airlines travel advisories", "url": "https://www.southwest.com/travel-advisory/" },
+      {
+        "label": "The Contrail: Four Big Airlines Waive Change Fees Ahead of Christmas Storm (updated Dec. 22, 2026)",
+        "url": "https://www.thecontrail.org/four-big-airlines-waive-change-fees-ahead-of-christmas-storm/"
       }
     ],
     "imageCredit": {
@@ -13272,7 +13284,13 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N129DL_(24384563993).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-22",
+        "text": "Delta has added a second waiver for 24 Northeast and Mid-Atlantic airports, including JFK, LaGuardia, Newark, Boston, Philadelphia, Washington Dulles and Reagan National, Charlotte and Toronto, on the same terms (Dec. 23-24 travel, tickets issued by Dec. 21, rebook in the same cabin by Dec. 27). That brings Delta to 61 airports. Southwest's travel advisory now covers Dec. 22-24 at 5 Midwest airports (Des Moines, Kansas City, Minneapolis, Omaha, Wichita) and 15 Northeast airports, with free rebooking or standby within 14 days on the same city pair. JetBlue waives change fees and fare differences for Dec. 24 travel at 9 East Coast airports, for trips booked before Dec. 21, with rebooking through Dec. 30. The Contrail reports American has a waiver for 12 East Coast airports for Dec. 23-24 and Frontier one for 16 airports that waives only the change fee; we could not check either on the airlines' own sites. As of Tuesday morning no United waiver for this storm had been confirmed."
+      }
+    ]
   },
   {
     "slug": "tsb-canada-says-g100-medevac-crew-reported-electrical-issue-before-6-were-lost",

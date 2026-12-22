@@ -21,4 +21,4 @@
 2026-12-17 | S. 1759 supersonic bill cleared Congress Dec 14, awaiting signature | update senate-passes-supersonic... story when signed (whitehouse.gov / BILLSTATUS 'Became Public Law')
 2026-12-17 | FLL/MIA ground stops (Dec 17, 5.47in rain at FLL) | update faa-halts-flights... story with cancellation/diversion totals once a named outlet or airport publishes them
 2026-12-19 | Southwest Rapid Rewards/Companion Pass overhaul effective Jan 1 2027 (announced ~Oct 15) | evergreen 'what changes Jan 1' explainer ~Dec 28-30 from Southwest FAQ (old vs new table + agenda)
-- Christmas storm Dec 23-24: Delta waiver published Dec 21 (delta-waives-fare-differences-at-37-airports...); add United/American/Southwest waivers as updates if they post
+- Christmas storm Dec 23-24: Delta story updated Dec 22 with DL 61, WN, B6, AA, F9 waivers; add United if it posts; storm-day cancellations (FlightAware via named outlet) Dec 23-24
