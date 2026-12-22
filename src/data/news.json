@@ -6505,9 +6505,20 @@
       {
         "label": "Al Jazeera: FAA chief tells US lawmakers ground stop caused by bad installation",
         "url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation"
-      }
+      },
+      {
+        "label": "CNBC: U.S. making \"significant oversight changes\" after aviation telecom outage (Dec. 18, 2026)",
+        "url": "https://www.cnbc.com/2026/12/18/us-making-significant-oversight-changes-after-aviation-telecom-outage.html"
+      },
+      { "label": "AVweb: Duffy Tightens FAA Network Oversight (Dec. 18, 2026)", "url": "https://avweb.com/aviation-news/duffy-tightens-faa-network-oversight/" }
     ],
-    "imageCredit": { "author": "Federal Aviation Administration", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg" }
+    "imageCredit": { "author": "Federal Aviation Administration", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:FAA_Administrator_Bryan_Bedford.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-18",
+        "text": "At a Dec. 18 press conference at Phoenix Sky Harbor, Transportation Secretary Sean Duffy said the department is making \"significant oversight changes\" to the FAA's telecom network and that the FAA is \"bringing online better tools to monitor our network\" while it builds a newer network to replace the old one, CNBC and AVweb reported. He gave no timeline and did not list the tools. Duffy repeated that the router L3Harris installed \"was not configured correctly\" and that network monitoring was insufficient, and said he has asked the DOT Inspector General to investigate L3Harris's management of the network and the FAA's oversight of the contractor. L3Harris has said it gave the FAA full access to its logs."
+      }
+    ]
   },
   {
     "slug": "4-2b-jfk-terminal-6-opens-first-5-of-10-gates-and-closes-terminal-7",
@@ -13431,6 +13442,72 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N24993_NRT_2026-05-24.jpg"
-    }
+    },
+    "updates": [
+      { "date": "2026-12-22", "text": "UA168 arrived at Newark at 2:45 a.m. EST on Dec. 22, 20 hours and 50 minutes behind schedule, according to FlightStats." }
+    ]
+  },
+  {
+    "slug": "american-reverses-flight-attendant-holiday-accessory-ban-after-3-days",
+    "title": "American Reverses Flight Attendant Holiday Accessory Ban After 3 Days",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-22T11:40:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-reverses-flight-attendant-holiday-accessory-ban-after-3-days.jpg",
+    "imageAlt": "American Airlines Airbus A321neo N439AN landing at Dallas/Fort Worth International Airport",
+    "excerpt": "American Airlines told flight attendants on Monday, Dec. 21, that they can wear \"tasteful holiday accessories\" in uniform, according to View from the Wing. The note walked back a crew memo sent three days earlier that barred holiday-themed headbands, hats, socks and scarves.",
+    "keyTakeaways": [
+      "A crew memo that View from the Wing says went out on Friday, Dec. 18, said \"Holiday-themed headbands, hats, socks and scarves are not permitted.\"",
+      "Paddle Your Own Kanoo reported on Dec. 20 that the memo also barred holiday brooches, and that violations could lead to discipline up to termination.",
+      "On Monday, Dec. 21, a new memo said American \"missed the mark\" and that crew can wear \"tasteful holiday accessories,\" without defining tasteful.",
+      "American has not commented publicly beyond the crew memos and a social media reply; it did not respond to Paddle Your Own Kanoo's request for comment."
+    ],
+    "body": [
+      "American Airlines has reversed a crew memo that barred flight attendants from wearing holiday-themed accessories in uniform, three days after it went out. A new message to crew on Monday, Dec. 21, said the airline \"missed the mark\" and that flight attendants can \"celebrate the season with tasteful holiday accessories,\" according to the travel blog View from the Wing, which published the text on Dec. 22.",
+      "The original memo went out on Friday, Dec. 18, according to View from the Wing. It said \"Holiday-themed headbands, hats, socks and scarves are not permitted,\" and View from the Wing reported the rule applied in uniform even in layover hotel lobbies. A screenshot of the memo spread on social media over the weekend.",
+      "Paddle Your Own Kanoo, which reported the memo on Dec. 20 from that screenshot, said it also barred holiday brooches and necklaces or bracelets with dangling ornaments or charms, allowed only company-issued scarves, ties and pocket ties, and applied to any holiday, including Easter and Halloween. It said violations could lead to discipline up to termination. The outlet said the memo had not been independently verified and that American did not immediately respond to a request for comment, though sources told it the contents were accurate.",
+      "The Monday memo did not say what counts as tasteful. It said the airline trusts flight attendants' judgment to celebrate \"while representing our brand professionally and keeping safety at the forefront,\" according to View from the Wing.",
+      "American has not issued a public statement on the policy beyond the two crew memos. View from the Wing reported that the airline's social media team answered a passenger's complaint with a reply that began \"We hear you, and we understand.\" No statement from the Association of Professional Flight Attendants, the union for American's cabin crew, appeared in the coverage.",
+      "American is not the first U.S. carrier to back off holiday uniform limits. Paddle Your Own Kanoo reported that United briefly banned festive adornments for flight attendants in 2021 and reversed course after a backlash, later allowing Christmas socks, scarves, pins and head accessories that looked professional. View from the Wing noted that Southwest allows holiday socks and headbands on approved dates and that Alaska Airlines gives employees its own holiday sweater."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "How American's holiday accessory rule changed in December 2026. Sources: View from the Wing (Dec. 20 and Dec. 22, 2026), Paddle Your Own Kanoo (Dec. 20, 2026).",
+          "headers": ["Date", "What happened", "Reported by"],
+          "rows": [
+            ["Fri., Dec. 18", "Crew memo bars holiday headbands, hats, socks and scarves", "View from the Wing"],
+            ["Sat., Dec. 19", "Screenshot of the memo shared on social media", "View from the Wing"],
+            ["Sun., Dec. 20", "Memo reported; American does not respond to comment request", "Paddle Your Own Kanoo"],
+            ["Mon., Dec. 21", "New memo allows \"tasteful holiday accessories\"", "View from the Wing"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "We heard your feedback regarding our recent crew message about holiday accessories, and recognize we missed the mark.",
+          "attribution": "American Airlines",
+          "role": "Crew memo, Dec. 21, 2026, as published by View from the Wing"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: American Airlines backs down on flight attendants' holiday accessories (Dec. 22, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-backs-down-in-the-war-on-christmas-its-ban-on-flight-attendants-holiday-socks-lasted-just-3-days/"
+      },
+      {
+        "label": "Paddle Your Own Kanoo: American Airlines allegedly bans flight attendants from wearing Christmas accessories (Dec. 20, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/20/american-airlines-has-just-allegedly-banned-flight-attendants-from-wearing-christmas-accessories/"
+      },
+      {
+        "label": "View from the Wing: American Airlines holiday accessory memo and other airlines' policies (Dec. 20, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-stumbles-into-the-war-on-christmas-over-socks-even-emirates-lets-flight-attendants-wear-santa-hats/"
+      }
+    ],
+    "imageCredit": { "author": "Joseph Zadeh", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N439AN.jpg" }
   }
 ]
