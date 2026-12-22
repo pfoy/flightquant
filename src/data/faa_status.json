@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-22T03:12:03Z",
-  "faaUpdateTime": "Tue Dec 22 03:11:25 2026 GMT",
-  "observedAt": "2026-12-22T03:11:25Z",
+  "fetchedAt": "2026-12-22T06:12:03Z",
+  "faaUpdateTime": "Tue Dec 22 06:11:54 2026 GMT",
+  "observedAt": "2026-12-22T06:11:54Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,29 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 2,
+  "activeCount": 5,
+  "delayProgramCount": 0,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "SEA",
-      "type": "Ground Delay",
-      "reason": "snow or ice",
-      "minDelay": "Avg 1 hour and 52 minutes",
-      "maxDelay": "Max 4 hours and 16 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "YYC",
-      "type": "Ground Delay",
-      "reason": "snow or ice",
-      "minDelay": "Avg 31 minutes",
-      "maxDelay": "Max 2 hours and 5 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
     {
       "airport": "LAX",
       "type": "Airport Closure",
