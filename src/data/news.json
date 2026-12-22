@@ -12984,7 +12984,13 @@
       "license": "CC0",
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Transportation_Security_Administration_Checkpoint_at_John_Glenn_Columbus_International_Airport.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-22",
+        "text": "TSA screened 2,635,582 people on Monday, Dec. 21, down 5.7% from 2,795,090 on the comparable Monday last year (Dec. 22, 2025), according to TSA checkpoint data posted Tuesday. The seven-day average fell to 2,499,456, versus 2,584,940 a year earlier, about 3.3% lower."
+      }
+    ]
   },
   {
     "slug": "alaskas-atmos-reportedly-blocks-american-award-seats-on-4-new-york-routes",
@@ -13654,5 +13660,290 @@
       }
     ],
     "imageCredit": { "author": "Joseph Zadeh", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N439AN.jpg" }
+  },
+  {
+    "slug": "mexico-clears-volaris-viva-merger-if-airlines-add-45-routes-and-cap-bag-fees",
+    "title": "Mexico Clears Volaris-Viva Merger if Airlines Add 45 Routes and Cap Bag Fees",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-22T15:14:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/mexico-clears-volaris-viva-merger-if-airlines-add-45-routes-and-cap-bag-fees.jpg",
+    "imageAlt": "Viva Aerobus Airbus A321neo XA-VBS parked at a gate at Guadalajara airport at sunset",
+    "excerpt": "Mexico's National Antitrust Commission approved the merger of Volaris and Viva Aerobus into Grupo Más Vuelos on Dec. 18, but only with conditions. The airlines must add 1.4 million seats a year for five years, open at least 45 new routes and hold domestic bag fee increases to inflation for 10 years.",
+    "keyTakeaways": [
+      "Mexico's National Antitrust Commission (CNA) approved the Volaris-Viva Aerobus merger at a Dec. 18 plenary session, and Volaris said it was notified on Dec. 21. The deal was filed with the CNA on Dec. 19, 2025.",
+      "Under the CNA's conditions, the combined group must sell at least 50% of tickets on each domestic route at a base fare at or below the route's cost per seat, until a new competitor enters.",
+      "It must add at least 1.4 million seats a year for 5 years, carry 8 million more passengers and open at least 45 new routes within 5 years, and keep domestic bag fee increases to inflation for 10 years.",
+      "The two airlines carried 74.5% of Mexico's domestic passengers from January to October 2026, according to The Contrail and Airways. They have 10 business days to accept the conditions in writing and six months to close."
+    ],
+    "body": [
+      "Mexico's National Antitrust Commission (Comisión Nacional Antimonopolio, or CNA) has approved the merger of the country's two biggest low-cost airlines, Volaris and Viva Aerobus, but only with conditions on fares, seats, routes and jobs. Volaris parent Controladora Vuela (NYSE: VLRS) said on Dec. 21, 2026 that it had been notified of the resolution, which the CNA's plenary adopted at a meeting on Dec. 18. The deal had been submitted to the regulator on Dec. 19, 2025, so the review took almost exactly a year. Volaris furnished the release to the SEC on Form 6-K on Dec. 22.",
+      "Volaris did not list the conditions in its release. It said only that the CNA authorized the combination \"subject to compliance with certain conditions\" and that the merger \"remains subject to the satisfaction of the remaining closing conditions.\" The terms come from a technical note the CNA published summarizing its resolution in case file CNT-181-2025. The CNA said the deal could not go ahead on the terms originally proposed and that it found risks of higher prices and less capacity, mainly on domestic routes.",
+      "The price conditions are the strictest. The combined group must sell at least 50% of the tickets on each of its domestic routes at a base fare equal to or below the route's cost per seat, until a new competitor enters. It must have the lowest average annual ticket price among comparable airlines in the Americas, and bag fees on domestic routes may not rise by more than inflation for the next 10 years. The CNA note does not give a peso amount for any fare or fee.",
+      "The capacity conditions require growth, not only a freeze. The airlines may not cut the number of seats they offer across all routes for 10 years, and they must raise total seats by at least 1.4 million each year over the year before, for 5 years. By FlightQuant's calculation that is at least 7 million added seats over the period. They also may not drop any route and must keep a minimum number of weekly flights on every domestic route until a new competitor enters, carry 8 million new passengers within 5 years and open at least 45 new routes within 5 years. For 10 years they must offer bilateral interline agreements on nondiscriminatory terms to airlines that meet certain operating capacity requirements.",
+      "Labor terms run for 10 years too. The CNA said pilots and cabin crew today have two possible employers and would have one after the merger, giving the new company more power to offer worse pay, benefits or entry terms. The airlines must respect current working conditions for all pilots and cabin crew, keep at least the same number of pilots and flight attendants, and start hiring a replacement whenever one leaves.",
+      "The clock is short. The companies must accept all of the conditions in writing within 10 business days after the notification takes effect, and the approval gives them six months to close, with one extension of up to six more months. An independent outside auditor, proposed and paid for by the airlines but approved by the CNA, will check compliance and file reports every six months, and the airlines must also file consolidated annual reports with the CNA. If they break the terms, the CNA can impose fines of up to 12% of revenue and order the companies to be separated. Neither airline had publicly accepted the conditions as of Dec. 22, according to El CEO.",
+      "The scale of the deal explains the scrutiny. From January to October 2026, Viva carried 38.6% of Mexico's domestic passengers (20.28 million) and Volaris 35.9% (18.86 million), for a combined 74.5%, according to The Contrail, citing Aeronotas' reading of federal data. Airways Magazine, using preliminary Mexican government data, put the pair at 39.1 million of 52.6 million domestic scheduled passengers, also 74.5%, up from 73.4% a year earlier. Aeroméxico and Aeroméxico Connect had 24.2%, according to The Contrail. The airlines overlap on 85 routes, according to a Reuters analysis cited by The Contrail.",
+      "The CNA imposed no route conditions specific to flights between Mexico and the United States. It said that on overlapping international routes it took into account foreign airlines with greater scale and capacity, and with hubs that let them add flights. The two carriers hold roughly 27% of U.S.-Mexico air travel, according to The Contrail, citing Aviacionline. Airways calculated a lower figure, 18.5% of all scheduled passenger traffic to and from Mexico from January to October 2026, against 42% for U.S. airlines. Volaris said on Dec. 21 that it flies about 500 daily segments to 46 cities in Mexico and 34 in the United States, Central and South America with a fleet of 151 aircraft.",
+      "The deal was announced in December 2025 as a merger of equals. Viva merges into Volaris, Viva's shareholders receive about $1.08 billion in new Volaris shares, and each shareholder group ends up with about 50% of the holding company, Grupo Más Vuelos, according to law firm DLA Piper. Both airlines keep their brands, air operator certificates and management teams. Volaris shareholders approved the deal on March 25, 2026, with 91.8% of outstanding shares voting in favor, DLA Piper said. The combined group plans to list in Mexico and New York under a new ticker, according to El Financiero.",
+      "The CNA ruling was one of three regulatory approvals the deal needed, according to DLA Piper, along with the end of the U.S. Hart-Scott-Rodino waiting period and approval from Colombia's civil aviation authority. The U.S. Federal Trade Commission granted early termination of that waiting period, El Imparcial reported in September, citing Reforma. The Contrail, citing Aviacionline, and MVS Noticias both reported that U.S. and Colombian authorities had already approved the deal, though Volaris has not named which closing conditions remain. Airways said the merger agreement also requires stock exchange approval for the new shares. DLA Piper noted that both airlines' U.S. DOT foreign air carrier permits may need amendments after the change of control. The CNA said its approval does not exempt the companies from other permits. No closing date has been announced."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Page 2 of the CNA technical note on the Viva-Volaris resolution, showing its conclusion and the first price and capacity conditions",
+          "caption": "The CNA's technical note says the merger could not go ahead on its original terms and lists the conditions, starting with the 50% at-cost ticket rule and the 10-year cap on domestic bag fee increases.",
+          "source": "Comisión Nacional Antimonopolio, Nota técnica, file CNT-181-2025",
+          "sourceUrl": "https://www.antimonopolio.gob.mx/Micrositios/wp-content/uploads/2026/12/Nota-tecnicaComunicado-VV-022.pdf",
+          "src": "/images/news/fig/mexico-clears-volaris-viva-merger-if-airlines-add-45-routes-and-cap-bag-fees-1.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Conditions on the Volaris-Viva Aerobus merger. Source: Comisión Nacional Antimonopolio technical note on resolution CNT-181-2025, December 2026.",
+          "headers": ["Area", "Condition", "How long"],
+          "rows": [
+            [
+              "Fares",
+              "At least 50% of tickets on each domestic route at or below cost per seat",
+              "Until a new competitor enters"
+            ],
+            [
+              "Fares",
+              "Lowest average annual fare among comparable airlines in the Americas",
+              "No term given"
+            ],
+            ["Bag fees", "Domestic bag fees rise no more than inflation", "10 years"],
+            ["Seats", "No cut in total seats", "10 years"],
+            ["Seats", "Add at least 1.4 million seats a year", "5 years"],
+            ["Routes", "Drop no route; minimum weekly flights on domestic routes", "Until a new competitor enters"],
+            ["Passengers", "Carry 8 million new passengers", "Within 5 years"],
+            ["Routes", "Open at least 45 new routes", "Within 5 years"],
+            ["Interline", "Offer bilateral interline deals to qualifying airlines", "10 years"],
+            ["Labor", "Keep current pilot and cabin crew terms and headcount", "10 years"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Volaris and Viva Aerobus at a glance. Sources: Volaris Form 6-K exhibit 99.1 (Dec. 21, 2026); The Contrail citing Aeronotas (domestic share, Jan.-Oct. 2026; Viva fleet and destinations); El Financiero (Viva ownership); DLA Piper (deal terms).",
+          "headers": ["Item", "Volaris", "Viva Aerobus"],
+          "rows": [
+            ["Owner today", "Controladora Vuela (NYSE: VLRS, BMV: VOLAR)", "Grupo Viva Aerobus (privately held)"],
+            ["Domestic passenger share, Jan.-Oct. 2026", "35.9% (18.86 million)", "38.6% (20.28 million)"],
+            ["Fleet", "151 aircraft", "About 110 A320-family jets"],
+            ["Network", "46 Mexican cities, 34 abroad", "More than 60 destinations"],
+            ["Stake in Grupo Más Vuelos", "About 50%", "About 50%"]
+          ]
+        }
+      },
+      {
+        "after": 9,
+        "agenda": {
+          "title": "Volaris-Viva merger timeline",
+          "items": [
+            { "date": "Dec. 2025", "title": "Merger announced", "detail": "Merger of equals under holding company Grupo Más Vuelos (DLA Piper)." },
+            { "date": "Dec. 19, 2025", "title": "Filed with Mexico's CNA", "detail": "Case file CNT-181-2025." },
+            { "date": "Mar. 25, 2026", "title": "Volaris shareholders approve", "detail": "91.8% of outstanding shares in favor (DLA Piper)." },
+            { "date": "Aug.-Sept. 2026", "title": "U.S. HSR early termination", "detail": "FTC ended the waiting period early, El Imparcial reported Sept. 4, citing Reforma." },
+            { "date": "Dec. 18, 2026", "title": "CNA plenary approves with conditions", "detail": "Fares, seats, routes, interline and labor terms." },
+            { "date": "Dec. 21, 2026", "title": "Volaris notified", "detail": "Release furnished to the SEC on Form 6-K on Dec. 22." },
+            { "date": "Next", "title": "Written acceptance", "detail": "Within 10 business days after the notification takes effect." },
+            { "date": "Within 6 months", "title": "Deadline to close", "detail": "One extension of up to 6 more months allowed. No closing date announced." }
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "figure": {
+          "alt": "Volaris Airbus neo jet XA-VRR at a gate at Querétaro airport",
+          "caption": "A Volaris Airbus neo-family jet, registration XA-VRR, at Querétaro airport. Volaris reported a fleet of 151 aircraft on Dec. 21, 2026.",
+          "source": "Ziongarage / Wikimedia Commons, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Volaris_A321neo.jpg",
+          "src": "/images/news/fig/mexico-clears-volaris-viva-merger-if-airlines-add-45-routes-and-cap-bag-fees-5.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "Volaris: Form 6-K, Dec. 21, 2026 (SEC filing index)", "url": "https://www.sec.gov/Archives/edgar/data/1520504/000129281426005596/0001292814-26-005596-index.htm" },
+      {
+        "label": "Volaris: Exhibit 99.1, Volaris Announces Resolution Issued by the Plenary of the Mexican National Antitrust Commission",
+        "url": "https://www.sec.gov/Archives/edgar/data/1520504/000129281426005596/ex99-1.htm"
+      },
+      {
+        "label": "Comisión Nacional Antimonopolio: Nota técnica, Resolución Fusión Viva + Volaris (CNT-181-2025)",
+        "url": "https://www.antimonopolio.gob.mx/Micrositios/wp-content/uploads/2026/12/Nota-tecnicaComunicado-VV-022.pdf"
+      },
+      {
+        "label": "The Contrail: Mexico Clears Volaris-Viva Merger Controlling 74% of Its Market",
+        "url": "https://www.thecontrail.org/mexico-approves-volaris-viva-aerobus-merger-conditions-dec-2026/"
+      },
+      { "label": "Airways Magazine: Mexico Approves Volaris-Viva Merger With Conditions", "url": "https://www.airwaysmag.com/new-post/volaris-viva-merger-mexico-conditions" },
+      { "label": "El CEO: Autoridad antimonopolio autoriza con condiciones la fusión de Volaris y Viva", "url": "https://elceo.com/negocios/autoridad-antimonopolio-condiciona-fusion-volaris-viva/" },
+      {
+        "label": "El Financiero: México aprueba fusión de Viva Aerobus y Volaris con condiciones",
+        "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/mexico-aprueba-fusion-de-viva-aerobus-y-volaris-con-condiciones/"
+      },
+      {
+        "label": "MVS Noticias: Avalan fusión Viva y Volaris con condiciones",
+        "url": "https://mvsnoticias.com/economia/2026/12/22/avalan-fusion-viva-y-volaris-con-condiciones-asi-cambiaran-vuelos-757715.html"
+      },
+      {
+        "label": "El Imparcial: Volaris y Viva Aerobus superan filtro en Estados Unidos (Sept. 4, 2026)",
+        "url": "https://www.elimparcial.com/mexico/2026/09/04/volaris-y-viva-aerobus-superan-filtro-en-estados-unidos-para-su-fusion-pero-aun-esperan-decision-de-autoridades-mexicanas/"
+      },
+      { "label": "DLA Piper: Volaris and Viva Aerobus merger (Apr. 3, 2026)", "url": "https://www.dlapiper.com/en-us/insights/publications/2026/03/volaris-viva-aerobus-merger" }
+    ],
+    "imageCredit": {
+      "author": "NS777",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viva_aerobus_A321-271NX_(XA-VBS)_at_GDL.jpg"
+    }
+  },
+  {
+    "slug": "congress-sends-trump-bill-steering-650-million-a-year-of-9-11-fee-to-tsa",
+    "title": "Congress Sends Trump Bill Steering $650 Million a Year of 9/11 Fee to TSA",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-22T15:20:00Z",
+    "readTime": "6 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/congress-sends-trump-bill-steering-650-million-a-year-of-9-11-fee-to-tsa.jpg",
+    "imageAlt": "TSA screening lane with automated bins and a checkpoint scanner at Hartsfield-Jackson Atlanta International Airport during a DHS visit, Nov. 6, 2026",
+    "excerpt": "The House on Dec. 21 agreed to the Senate's version of the SAFEGUARDS Act, sending President Trump a bill that sets aside $650 million a year of the $5.60 September 11 Security Fee for airport security projects and checkpoint scanners from fiscal 2028 through 2038, once the fee's diversion to the Treasury ends.",
+    "keyTakeaways": [
+      "The Senate passed H.R. 8770 with an amendment by voice vote on Dec. 16, 2026, and the House agreed to it by voice vote on Dec. 21. The bill now goes to the President; no signature was recorded as of Dec. 22.",
+      "From fiscal 2028 through 2038, $400 million a year goes to the Aviation Security Capital Fund (up from $250 million) and $250 million a year to a new Aviation Security Checkpoint Technology Fund, for $650 million in total.",
+      "The fee stays at $5.60 per one-way trip, capped at $11.20 per round trip. Current law already ends the Treasury diversion after fiscal 2027, when $1.68 billion is scheduled to go to the general fund.",
+      "The statutory diversion adds up to $16.63 billion for fiscal 2014 through 2026 and $18.31 billion including fiscal 2027, by FlightQuant's calculation; backers cite roughly $15 billion and more than $17 billion."
+    ],
+    "body": [
+      "Congress gave final passage on Dec. 21, 2026 to H.R. 8770, the SAFEGUARDS Act, a bill that sets aside $650 million a year of the September 11 Security Fee for airport security projects and TSA checkpoint technology from fiscal 2028 through fiscal 2038. The House agreed by voice vote to the version the Senate had passed, also by voice vote, on Dec. 16, according to the bill's official status record on GovInfo. Rep. Dale Strong (R-Ala.), the sponsor, moved the final vote under suspension of the rules after 40 minutes of debate. The bill now goes to President Trump. As of Dec. 22, the status record showed no presentment or signature yet.",
+      "The fee itself does not change. TSA charges $5.60 per one-way trip that starts at a U.S. airport, capped at $11.20 per round trip, under 49 U.S.C. 44940(c). Strong said in his Dec. 21 release that the bill funds security investments \"without increasing the fees travelers already pay.\" Under the Senate text, $400 million a year would go to the existing Aviation Security Capital Fund, up from $250 million, and $250 million a year would go to a new Aviation Security Checkpoint Technology Fund.",
+      "The money that has been leaving the system goes to the Treasury. Since fiscal 2014, 49 U.S.C. 44940(i) has required that, after the Capital Fund's share, a set amount of fee revenue each year be deposited in the Treasury's general fund as offsetting receipts. The schedule in the law starts at $390 million for fiscal 2014 and reaches $1.64 billion for fiscal 2026 and $1.68 billion for fiscal 2027, the last year listed. Adding up the statutory amounts, FlightQuant calculates $14.99 billion through fiscal 2025, $16.63 billion through fiscal 2026 and $18.31 billion once fiscal 2027 is included. That range explains the two totals in circulation: Strong's office and the House Homeland Security Committee put the diversion at roughly $15 billion, while the U.S. Travel Association says more than $17 billion.",
+      "The bill does not itself repeal the diversion, which already runs out after fiscal 2027 under current law. Section 2(b) and Section 3(b) of the Senate text say the new funding levels apply only after the requirement to send fee revenue to the general fund ends. What the bill adds is a guaranteed carve-out once that happens: it orders TSA to set the fee so it collects at least $400 million for the Capital Fund and at least $250 million for the checkpoint fund in each of fiscal years 2028 through 2038. U.S. Travel described the $650 million as starting \"following the scheduled expiration of the fee diversion.\"",
+      "The new checkpoint fund, added as subsection (j) of 49 U.S.C. 44923 by Section 3 of the bill, is meant for screening hardware. Its money stays available until spent and can pay for buying, deploying and maintaining checkpoint technology, which the bill lists as computed tomography (CT) scanners, explosives trace detection equipment, liquid explosive detection systems, advanced imaging technology and credential authentication technology machines, plus exit lane technology. TSA can also make grants from it.",
+      "Section 2 rewrites the Capital Fund, which pays for airport security projects. The current law gives the fund the first $250 million of fee revenue in each of fiscal years 2004 through 2028 and requires at least $200 million of that to go to letters of intent, with up to $50 million for discretionary grants that favor small hub and nonhub airports. The Senate version keeps $250 million through fiscal 2027, raises it to $400 million for fiscal 2028 through 2038, and makes the money available for grants for security projects without the $200 million and $50 million split.",
+      "The Senate also added oversight. Under Section 4, TSA has to brief the Senate Commerce Committee and the House Homeland Security Committee and report on how the Capital Fund was used from fiscal 2004 through 2027 before it spends fiscal 2028 money, then report every year on projects and the most critical security capital needs by airport category. Under Section 5, the Department of Homeland Security inspector general must audit TSA's oversight of the grants every 2 years through fiscal 2038.",
+      "The final bill is smaller than the one the House first passed. Strong introduced H.R. 8770 on May 12, 2026, and the Homeland Security Committee approved it 26 to 3 on June 24. The House passed it by voice vote on July 13. That version gave the Capital Fund $500 million a year and the checkpoint fund $250 million a year from fiscal 2028 with no end date, $750 million in total. On Dec. 16, Sen. Jerry Moran (R-Kan.) offered a substitute, Amendment SA 7113, that cut the Capital Fund amount to $400 million, ended both funds after fiscal 2038 and added the reporting and audit sections. The Senate Commerce Committee was discharged and the Senate passed the amended bill the same day.",
+      "For scale, TSA reports collecting $4.47 billion from the fee in fiscal 2026 and $4.54 billion in fiscal 2025. The $650 million set-aside equals about 14.5% of the fiscal 2026 total, by FlightQuant's calculation. U.S. Travel said its Commission on Seamless and Secure Travel found that, at previous funding levels, TSA would not fully deploy advanced screening technology nationwide until 2049.",
+      "Industry groups that pushed for the bill urged a quick signature. American Airlines encouraged \"the President to swiftly sign the SAFEGUARDS Act into law,\" according to Strong's release. U.S. Travel President and CEO Geoff Freeman said, \"The fees travelers pay for aviation security should be used for aviation security.\" The Global Business Travel Association also backed the bill, arguing that security fees paid by travelers should fund their security rather than deficit reduction.",
+      "Nothing changes at checkpoints this holiday season. If the President signs the bill, the first deposits under the new levels would come in fiscal 2028, which starts Oct. 1, 2027, and the TSA report to Congress is due before that money is spent."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Where the 9/11 Security Fee goes: fiscal 2027 under current law vs. each year from fiscal 2028 to 2038 under the SAFEGUARDS Act. The bill's amounts apply only after the Treasury diversion ends. Source: 49 U.S.C. 44923(h), 44940(c) and 44940(i)(4) (U.S. Code, 2024 ed.); H.R. 8770 as amended by the Senate, Dec. 16, 2026, Sections 2 and 3.",
+          "headers": ["Destination", "FY2027 (current law)", "FY2028-FY2038 (bill)"],
+          "rows": [
+            ["Fee per one-way trip", "$5.60 ($11.20 round-trip cap)", "$5.60 (unchanged)"],
+            ["Aviation Security Capital Fund", "$250 million", "$400 million"],
+            ["Aviation Security Checkpoint Technology Fund", "Does not exist", "$250 million"],
+            ["Treasury general fund (deficit reduction)", "$1.68 billion", "None (diversion expired)"],
+            ["Total set aside for the two security funds", "$250 million", "$650 million"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "bar",
+          "title": "9/11 Security Fee: total collected vs. amount sent to the Treasury, by fiscal year",
+          "categories": ["FY15", "FY16", "FY17", "FY18", "FY19", "FY20", "FY21", "FY22", "FY23", "FY24", "FY25", "FY26"],
+          "series": [
+            {
+              "name": "Total fee collections",
+              "data": [3.51, 3.69, 3.88, 4.1, 4.26, 2.46, 2.51, 3.79, 4.29, 4.49, 4.54, 4.47]
+            },
+            {
+              "name": "Required deposit to Treasury general fund",
+              "data": [1.19, 1.25, 1.28, 1.32, 1.36, 1.4, 1.44, 1.48, 1.52, 0.76, 1.6, 1.64]
+            }
+          ],
+          "y_axis_format": "$B",
+          "footnote": "Source: TSA Security Fees page (annual collections); 49 U.S.C. 44940(i)(4) statutory amounts (U.S. Code 2016 and 2024 editions; FY2024 cut to $760 million by Pub. L. 118-47). Billions of dollars, rounded. Fiscal 2027's scheduled deposit is $1.68 billion."
+        }
+      },
+      {
+        "after": 7,
+        "agenda": {
+          "title": "H.R. 8770 SAFEGUARDS Act: path and key dates",
+          "items": [
+            { "date": "May 12, 2026", "title": "Introduced in the House", "detail": "Rep. Dale Strong (R-Ala.) with Reps. Kennedy, Garbarino, Guest, Evans and Mackenzie; committee release May 13." },
+            { "date": "June 24, 2026", "title": "Homeland Security Committee approves", "detail": "Ordered reported 26 to 3 (H. Rept. 119-737, July 9)." },
+            { "date": "July 13, 2026", "title": "House passes its version", "detail": "Voice vote: $500 million Capital Fund plus $250 million checkpoint fund from FY2028." },
+            { "date": "Dec. 16, 2026", "title": "Senate passes amended bill", "detail": "Voice vote on Moran substitute SA 7113: $400 million plus $250 million, FY2028 to FY2038." },
+            { "date": "Dec. 21, 2026", "title": "Final passage in the House", "detail": "House agrees to the Senate amendment by voice vote; bill goes to the President." },
+            { "date": "Oct. 1, 2027", "title": "Fiscal 2028 begins", "detail": "First year of the $650 million set-aside if signed, after the Treasury diversion ends." },
+            { "date": "FY2038", "title": "Funding provisions end", "detail": "Last year of the $400 million and $250 million deposits and of the inspector general audits." }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "quote": {
+          "text": "The SAFEGUARDS Act provides a reliable foundation for long-term aviation security investments without increasing the fees travelers already pay.",
+          "attribution": "Dale Strong",
+          "role": "U.S. Representative (R-Ala.), sponsor of H.R. 8770"
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Section 3 of H.R. 8770 as amended by the Senate creates a $250 million-a-year Aviation Security Checkpoint Technology Fund for FY2028-2038.",
+          "caption": "Section 3 of H.R. 8770 as amended by the Senate creates a $250 million-a-year Aviation Security Checkpoint Technology Fund for FY2028-2038.",
+          "source": "H.R. 8770, Senate amendment (GovInfo)",
+          "sourceUrl": "https://www.govinfo.gov/app/details/BILLS-119hr8770eas",
+          "src": "/images/news/fig/congress-sends-trump-bill-steering-650-million-a-year-of-9-11-fee-to-tsa-5.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "GovInfo: H.R. 8770 bill status (BILLSTATUS XML, all actions)", "url": "https://www.govinfo.gov/bulkdata/BILLSTATUS/119/hr/BILLSTATUS-119hr8770.xml" },
+      { "label": "GovInfo: H.R. 8770, Engrossed Amendment Senate (Dec. 16, 2026)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8770eas/html/BILLS-119hr8770eas.htm" },
+      { "label": "GovInfo: H.R. 8770, Engrossed in House (July 13, 2026)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8770eh/html/BILLS-119hr8770eh.htm" },
+      {
+        "label": "Rep. Dale Strong: Congress Sends Strong's Aviation Security Legislation to President's Desk (Dec. 21, 2026)",
+        "url": "https://strong.house.gov/media/press-releases/congress-sends-strongs-aviation-security-legislation-presidents-desk"
+      },
+      {
+        "label": "House Homeland Security Committee: Homeland Republicans Introduce SAFEGUARDS Act (May 13, 2026)",
+        "url": "https://homeland.house.gov/2026/05/13/homeland-republicans-introduce-safeguards-act-to-end-diversion-of-9-11-security-fee-push-for-tsa-modernization/"
+      },
+      {
+        "label": "U.S. Code: 49 U.S.C. 44940, security service fees (2024 ed.)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title49/html/USCODE-2024-title49-subtitleVII-partA-subpartiii-chap449-subchapII-sec44940.htm"
+      },
+      {
+        "label": "U.S. Code: 49 U.S.C. 44940 (2016 ed., FY2014-FY2017 amounts)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2016-title49/html/USCODE-2016-title49-subtitleVII-partA-subpartiii-chap449-subchapII-sec44940.htm"
+      },
+      {
+        "label": "U.S. Code: 49 U.S.C. 44923, Aviation Security Capital Fund (2024 ed.)",
+        "url": "https://www.govinfo.gov/content/pkg/USCODE-2024-title49/html/USCODE-2024-title49-subtitleVII-partA-subpartiii-chap449-subchapI-sec44923.htm"
+      },
+      { "label": "TSA: Security Fees (fee amount and annual collections)", "url": "https://www.tsa.gov/for-industry/security-fees" },
+      {
+        "label": "U.S. Travel Association via Hospitality Net: Congress Moves to End Billion-Dollar Diversion of Airport Security Fees",
+        "url": "https://www.hospitalitynet.org/news/4136204/congress-moves-to-end-billion-dollar-diversion-of-airport-security-fees-delivering-major-win-for-american-travelers"
+      },
+      { "label": "GBTA via Hospitality Net: GBTA Applauds Final U.S. Congressional Passage of SAFEGUARDS Act", "url": "https://www.hospitalitynet.org/news/4136197.html" },
+      {
+        "label": "FlightQuant: TSA Screens 8.06 Million Over Pre-Christmas Weekend, Down 3.4% From 2025",
+        "url": "https://flightquant.com/news/tsa-screens-8-06-million-over-pre-christmas-weekend-down-3-4-from-2025/"
+      },
+      {
+        "label": "FlightQuant: United Flyers From Sydney Skip Rescreening at San Francisco Under TSA One Stop",
+        "url": "https://flightquant.com/news/50-minutes-saved-united-brings-tsa-one-stop-security-to-sydney-san-francisco/"
+      }
+    ],
+    "tags": ["TSA", "SAFEGUARDS Act", "9/11 Security Fee", "Congress", "Checkpoint Technology", "CT Scanners"],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:TSA_Security_Checkpoint_in_Atlanta_(55643598651).jpg" }
   }
 ]
