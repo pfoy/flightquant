@@ -1,5 +1,136 @@
 [
   {
+    "slug": "chicago-ohare-and-midway-expect-record-5-31-million-holiday-flyers",
+    "title": "Chicago O'Hare and Midway Expect Record 5.31 Million Holiday Flyers",
+    "excerpt": "The Chicago Department of Aviation projects more than 5.31 million travelers across O'Hare and Midway from Dec. 18 through Jan. 4, led by an all-time year-end record 4.54 million flyers at O'Hare.",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-22T00:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/chicago-ohare-and-midway-expect-record-5-31-million-holiday-flyers.jpg",
+    "imageAlt": "Commercial jet arriving over roadway and rail corridor at Chicago O'Hare International Airport",
+    "keyTakeaways": [
+      "Chicago's O'Hare (ORD) and Midway (MDW) airports expect more than 5.31 million passengers across the 18-day holiday window from Dec. 18, 2026 through Jan. 4, 2027.",
+      "O'Hare is projected to handle over 4.54 million travelers, up 10.5% year over year for the busiest year-end holiday season in ORD history.",
+      "Midway is forecast to peak Tuesday, Dec. 22 with nearly 47,000 passengers, while O'Hare peaks Wednesday, Dec. 23 with more than 288,000 flyers.",
+      "The holiday surge follows O'Hare's Thanksgiving record and its 2025 global No. 1 ranking in flight operations with more than 860,000 takeoffs and landings."
+    ],
+    "body": [
+      "Chicago's two commercial airports are bracing for more than 5.31 million passengers during the 18-day year-end holiday window running from Friday, Dec. 18, 2026 through Monday, Jan. 4, 2027, according to airline schedule projections released by the Chicago Department of Aviation (CDA).",
+      "O'Hare International Airport (ORD) accounts for the overwhelming majority of the surge, with more than 4.54 million passengers expected, a 10.5% jump over the prior year. That volume puts O'Hare on track for the busiest year-end holiday travel period in its history, arriving just weeks after the hub set a new Thanksgiving passenger record.",
+      "Midway International Airport (MDW) is projected to handle more than 773,000 passengers over the same stretch, up more than 1.1% from last winter. Daily traffic peaks back to back ahead of Christmas: Midway's busiest day falls on Tuesday, Dec. 22 with nearly 47,000 travelers, followed by O'Hare's peak on Wednesday, Dec. 23 with more than 288,000 flyers.",
+      "CDA Commissioner Mike McMurray said airport staff at both hubs are preparing for sustained holiday congestion as O'Hare continues operating as the world's busiest airport by flight movements, having logged more than 860,000 takeoffs and landings in 2025 according to Airports Council International World.",
+      "The record crowds also move through O'Hare amid the $8.8 billion ORDNext terminal expansion. Chicago broke ground on the 24-gate New Concourse E on Nov. 17, ahead of the 19-gate New Concourse D opening scheduled for late 2028 and the centerpiece O'Hare Global Terminal slated for completion in 2033.",
+      "To curb terminal roadway gridlock during peak hours, CDA urged drivers to use the O'Hare Cell Phone Lot at 560 N. Bessie Coleman Dr. and Midway's lot at West 61st Street and South Cicero Avenue, warning that Illinois State Police can cite vehicles parked along airport highway shoulders."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Chicago Department of Aviation Year-End Holiday Forecast (Dec. 18, 2026 - Jan. 4, 2027)",
+          "headers": ["Airport", "Projected Passengers", "YoY Change", "Peak Travel Day & Volume"],
+          "rows": [
+            ["Chicago O'Hare (ORD)", "4.54 million+", "+10.5% (ORD record)", "Wed, Dec. 23 (288,000+)"],
+            ["Chicago Midway (MDW)", "773,000+", "+1.1%", "Tue, Dec. 22 (~47,000)"],
+            ["Combined Chicago System", "5.31 million+", "Record ORD share", "Dec. 22-23 pre-Christmas crest"]
+          ],
+          "footnote": "Source: Chicago Department of Aviation official release (Dec. 18, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "bar",
+          "title": "Chicago Projected Holiday Passengers by Airport (Millions, Dec. 18 - Jan. 4)",
+          "categories": ["Chicago O'Hare (ORD)", "Chicago Midway (MDW)"],
+          "series": [
+            {
+              "name": "Projected Passengers (Millions)",
+              "data": [4.54, 0.77]
+            }
+          ],
+          "footnote": "Source: Chicago Department of Aviation airline projections (Dec. 18, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Chicago Holiday Peak & ORDNext Expansion Milestones",
+          "items": [
+            { "date": "Dec. 22, 2026", "title": "Midway (MDW) Peak Holiday Day", "detail": "Nearly 47,000 passengers expected across Midway terminals." },
+            { "date": "Dec. 23, 2026", "title": "O'Hare (ORD) Peak Holiday Day", "detail": "More than 288,000 travelers projected at O'Hare." },
+            { "date": "Late 2028", "title": "ORDNext New Concourse D Opens", "detail": "19-gate concourse follows the Nov. 17, 2026 groundbreaking for 24-gate Concourse E." },
+            { "date": "2033", "title": "O'Hare Global Terminal Completion", "detail": "Centerpiece of Chicago's $8.8 billion ORDNext capital program." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "City of Chicago / Chicago Department of Aviation: More Than 5.31 Million Passengers Expected At Chicago's Airports Over The Holidays (Dec. 18, 2026)",
+        "url": "https://www.chicago.gov/city/en/depts/doa/provdrs/dbata/news/2026/December/12182026.html"
+      }
+    ],
+    "tags": ["Chicago O'Hare", "ORD", "Midway", "MDW", "Holiday Travel", "TSA & Demand"],
+    "imageCredit": {
+      "author": "Epinheiro",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airplane_passing_above_railroad_and_road_in_Chicago_O%27Hare_Airport.jpg"
+    }
+  },
+  {
+    "slug": "monterey-airport-welcomes-back-delta-with-lax-and-salt-lake-flights",
+    "title": "Monterey Airport Welcomes Back Delta With LAX and Salt Lake Flights",
+    "excerpt": "Delta Air Lines returned to Monterey Regional Airport on Dec. 19 after nearly two decades, launching twice-daily Los Angeles flights and daily Salt Lake City service ahead of a March 8 expansion.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-22T00:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/monterey-airport-welcomes-back-delta-with-lax-and-salt-lake-flights.jpg",
+    "imageAlt": "Delta Connection Embraer E175 regional jet",
+    "keyTakeaways": [
+      "Delta Air Lines resumed commercial service at Monterey Regional Airport (MRY) on Dec. 19, 2026, ending an absence of nearly two decades.",
+      "The launch opens twice-daily nonstop flights to Los Angeles (LAX) and daily nonstop service to Salt Lake City (SLC).",
+      "Delta will double Salt Lake City frequency from daily to twice daily starting March 8, 2027.",
+      "SkyWest Airlines operates the Delta Connection routes using Embraer E175 regional jets, giving Central Coast flyers direct access to two western Delta hubs."
+    ],
+    "body": [
+      "Delta Air Lines has officially returned to Monterey Regional Airport (MRY) after nearly two decades away from California's Central Coast, launching nonstop flights to both Los Angeles International Airport (LAX) and Salt Lake City International Airport (SLC) on Dec. 19, 2026, according to a Monterey Regional Airport press release.",
+      "The holiday-week debut starts with twice-daily nonstop service to Los Angeles and one daily round-trip to Salt Lake City. Delta has already scheduled a spring expansion on the Utah corridor, doubling MRY-SLC to twice daily beginning March 8, 2027.",
+      "Both routes are flown by Delta Connection partner SkyWest Airlines aboard Embraer E175 regional jets, giving Monterey Peninsula residents, military personnel, and leisure visitors dual-class cabin seating and one-stop hub connections across Delta's domestic and international network without driving north to San Jose or San Francisco.",
+      "Monterey Regional Airport marked the Dec. 19 launch with a gateside holiday celebration attended by U.S. Rep. Jimmy Panetta, offering passengers red-carpet boarding, local Freedom Bakery shortbread cookies, Martinelli mocktails, and commemorative ornaments.",
+      "For Monterey, adding Delta's two western hubs intensifies regional competition and restores major-carrier connectivity to two of the Central Coast's highest-demand business and tourism gateways heading into 2027."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Delta Air Lines Monterey Regional Airport (MRY) Launch & 2027 Schedule",
+          "headers": ["Route", "Launch Date", "Initial Frequency", "Planned Expansion", "Aircraft"],
+          "rows": [
+            ["Monterey (MRY) - Los Angeles (LAX)", "Dec. 19, 2026", "2x daily nonstop", "Maintained 2x daily", "Embraer E175 (SkyWest)"],
+            ["Monterey (MRY) - Salt Lake City (SLC)", "Dec. 19, 2026", "1x daily nonstop", "2x daily starting March 8, 2027", "Embraer E175 (SkyWest)"]
+          ],
+          "footnote": "Source: Monterey Regional Airport official press release (Dec. 19, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Monterey Regional Airport Press Release: MRY Celebrates the Return of Delta Air Lines to Salt Lake City and Los Angeles (Dec. 19, 2026)",
+        "url": "https://www.montereyairport.com/press-release/mry-celebrates-delta-return"
+      }
+    ],
+    "tags": ["Delta Air Lines", "Monterey", "MRY", "Los Angeles", "Salt Lake City", "Route Launches"],
+    "imageCredit": {
+      "author": "AVA Navigate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Connection_E175LR_opby_Republic_Airways_N202JQ_@IND.jpg"
+    }
+  },
+  {
     "slug": "37-delta-airports-get-free-flight-changes-ahead-of-dec-23-24-storm",
     "title": "Holiday Storm Waiver Covers 37 Delta Airports Ahead of Dec. 23-24",
     "excerpt": "Delta Air Lines issued a pre-Christmas severe weather travel waiver covering 37 Midwest and Southeast airports on Dec. 23 and 24, waiving change fees and fare differences for trips rebooked by Dec. 27.",
