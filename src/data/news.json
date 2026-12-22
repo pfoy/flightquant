@@ -14166,5 +14166,252 @@
       "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_San_Diego_airport_1.jpg"
     }
+  },
+  {
+    "slug": "american-737-to-cabo-descends-25-000-feet-and-returns-to-lax-as-masks-drop",
+    "title": "American 737 to Cabo Descends 25,000 Feet and Returns to LAX as Masks Drop",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-22T17:50:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/american-737-to-cabo-descends-25-000-feet-and-returns-to-lax-as-masks-drop.jpg",
+    "imageAlt": "American Airlines Boeing 737-800 N344PP, a sister ship of N952AA, on the runway at Los Angeles International Airport in March 2020",
+    "excerpt": "American Airlines Flight 2400 from Los Angeles to Los Cabos turned back to LAX on Sunday, Dec. 20, after the Boeing 737-800 lost cabin pressure over Tijuana. The crew declared an emergency, the oxygen masks dropped and the jet descended 25,100 feet in 10 minutes 47 seconds before landing safely, according to View from the Wing.",
+    "keyTakeaways": [
+      "American Flight 2400, a Boeing 737-800 from LAX to Los Cabos (SJD), took off at 7:51 a.m. Pacific time on Dec. 20 and was over Tijuana at 35,000 feet at 8:10, View from the Wing reported.",
+      "At about 8:15 the pilot declared an emergency with Los Angeles Center, asked for an immediate descent to 10,000 feet and reported 132 souls on board and an hour and a half of fuel, according to air traffic control audio cited by the site.",
+      "A passenger said the oxygen masks dropped at about 8:17. The jet reached 9,900 feet at 8:23:43, landed at LAX around 8:52 a.m. and was at the gate at 9:01.",
+      "American has not publicly explained the cause. View from the Wing asked, without confirming, whether the jet left LAX with one of its two automatic cabin pressure controllers out of service."
+    ],
+    "body": [
+      "An American Airlines flight from Los Angeles to Los Cabos, Mexico, turned back to LAX on Sunday, Dec. 20, 2026, after the Boeing 737-800 lost cabin pressure at cruising altitude. The crew declared an emergency, the passenger oxygen masks dropped, and the jet descended 25,100 feet in 10 minutes 47 seconds, according to a Dec. 22 report by Gary Leff of the travel site View from the Wing. Leff pieced the sequence together from air traffic control audio recorded by LiveATC, the crew's datalink messages to the airline, flight-tracking data and a passenger's account. The flight landed at LAX around 8:52 a.m. and was back at the gate at 9:01, he reported.",
+      "Flight 2400 took off at 7:51 a.m. Pacific time, View from the Wing reported. At 8:10 the plane reported its position over Tijuana at 35,000 feet. At 8:12 the crew sent the airline a message reading \"RETURNING BACK TO LAX / FOR PRESSURE FAIL LIGHT,\" according to the report.",
+      "At about 8:15, talking to Los Angeles Center on 126.775 MHz, the pilot declared an emergency and asked for an immediate descent to 10,000 feet, according to the LiveATC audio cited by View from the Wing. The controller first cleared the jet to flight level 210, about 21,000 feet: \"For now just descend and maintain flight level two one zero.\" The pilot told the controller, \"We are, uh, losing pressurization.\" Asked for fuel and souls on board, the pilot reported 132 souls, including crew, and revised the fuel estimate from two hours to an hour and a half. The controller then cleared the flight to 10,000 feet: \"American 2400, roger. Descend and maintain one zero thousand.\"",
+      "The descent was steep. At 8:17:09 the jet was already down to 30,775 feet, View from the Wing reported, and between 8:19:04 and 8:23:13 it descended 15,100 feet in 4 minutes 9 seconds. At 8:23:43 it was at 9,900 feet. A passenger who posted about the flight on Reddit, quoted by Leff, said the masks dropped at about 8:17, nearly two minutes after the emergency call: \"I knew something was going wrong and I told my sister and around 15 seconds later the masks dropped.\" The passenger described a \"hard 90 left turn\" and wrote: \"They never told us to take them off so we had them on until we landed.\"",
+      "The altitudes in the exchange follow how airliner pressurization works. As View from the Wing explains, pilots get a cabin altitude warning when the pressure inside the cabin drops to the equivalent of about 10,000 feet, and the passenger masks drop automatically at around 14,000 feet of cabin altitude. The FAA's oxygen rule for airlines uses the same two altitudes. Under 14 CFR 121.333, a jet flying above flight level 250 must carry oxygen for at least 10 percent of cabin occupants for the entire flight after a depressurization at cabin altitudes above 10,000 feet up to 14,000 feet, and not less than a 10-minute supply for all passenger cabin occupants. View from the Wing cited the 10-minute minimum as the requirement for a flight like this one.",
+      "View from the Wing identified the aircraft as N952AA. The FAA aircraft registry lists N952AA as a Boeing 737-823 registered to American Airlines, serial number 30088, with an airworthiness date of Dec. 20, 2000, so the incident fell 26 years to the day after that date, by FlightQuant's count. Leff reported that the jet had been on the ground for more than 58 hours before the flight, and that a search of FAA service difficulty reports from January 2025 onward turned up 26 reports for the aircraft, none coded to chapter 21, which covers air conditioning and pressurization.",
+      "Leff also reported that as the jet was leveling off at 10,000 feet, American's dispatch sent the pilots an amended flight release changing the destination back to LAX, and 35 seconds later a message listing minimum equipment list entries, including a partial entry reading \"21-10A 1 CBN ATO.\" He noted that the 737-800 has two automatic cabin pressure controllers, one a backup, and that the FAA's draft 737 minimum equipment list contemplates flying with one automatic controller inoperative. He asked, without answering, whether the plane left Los Angeles with one controller already out of service; the message cuts off at that point. American has not said what caused the pressure loss. View from the Wing's report included no statement from the airline, and FlightQuant could not find one. The report did not mention any injuries. FlightStats, the Cirium flight tracker, lists the Dec. 20 Los Angeles to Los Cabos flight as cancelled; American has not said how passengers continued to Mexico.",
+      "The return came five days after a similar event on another U.S. airline. On Dec. 15, Delta Flight 2063 from Fort Lauderdale to Atlanta diverted to Jacksonville after a cabin pressurization issue deployed the oxygen masks, Delta said at the time, and the FAA said it would investigate that incident."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "American Flight 2400, Dec. 20, 2026: timeline in Pacific time. Source: View from the Wing (Dec. 22, 2026), citing LiveATC audio, crew datalink messages, flight-tracking data and a passenger's Reddit account.",
+          "headers": ["Time (PT)", "Event", "Altitude"],
+          "rows": [
+            ["7:51 a.m.", "Takeoff from LAX for Los Cabos", "n/a"],
+            ["8:10 a.m.", "Position report over Tijuana", "35,000 ft"],
+            ["8:12 a.m.", "Crew message: returning to LAX for pressure fail light", "n/a"],
+            ["About 8:15 a.m.", "Emergency declared with Los Angeles Center", "Asks for 10,000 ft"],
+            ["About 8:17 a.m.", "Oxygen masks drop (passenger account)", "n/a"],
+            ["8:17:09 a.m.", "Descending", "30,775 ft"],
+            ["8:19:04 to 8:23:13", "15,100 ft lost in 4 min 9 sec", "n/a"],
+            ["8:23:43 a.m.", "25,100 ft lost in 10 min 47 sec", "9,900 ft"],
+            ["About 8:52 a.m.", "Landed at LAX", "n/a"],
+            ["9:01 a.m.", "Back at the gate", "n/a"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": { "text": "We are, uh, losing pressurization.", "attribution": "Pilot of American Airlines Flight 2400", "role": "To Los Angeles Center, in LiveATC audio cited by View from the Wing" }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Deployed yellow passenger oxygen masks hanging from the overhead panel of a Boeing 737-900",
+          "caption": "Passenger oxygen masks deployed from the overhead panel of a Delta Boeing 737-900, a sister type of the 737-800, in 2022 (an accidental deployment during boarding, not Flight 2400). The masks drop automatically at around 14,000 feet of cabin altitude.",
+          "source": "DemonDays64 / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-900_NG_emergency_oxygen_masks_1.jpeg",
+          "src": "/images/news/fig/american-737-to-cabo-descends-25-000-feet-and-returns-to-lax-as-masks-drop-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing (Gary Leff): American Airlines Flight Lost Cabin Pressure, Oxygen Masks Dropped As It Descended 25,000 Feet In Under 11 Minutes (Dec. 22, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-flight-lost-cabin-pressure-oxygen-masks-dropped-as-it-descended-25000-feet-in-under-11-minutes/"
+      },
+      { "label": "FAA Aircraft Registry: N952AA", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=952AA" },
+      { "label": "14 CFR 121.333: Supplemental oxygen for emergency descent and for first aid (Cornell LII)", "url": "https://www.law.cornell.edu/cfr/text/14/121.333" },
+      { "label": "FlightStats: American Airlines AA 2400 flight tracker, Dec. 20, 2026", "url": "https://www.flightstats.com/v2/flight-tracker/AA/2400?year=2026&month=12&date=20" },
+      {
+        "label": "FlightQuant: Delta Jet With 199 Passengers Diverts to Jacksonville After Oxygen Masks Drop",
+        "url": "https://flightquant.com/news/delta-jet-with-199-passengers-diverts-to-jacksonville-after-oxygen-masks-drop/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Pete Macklin",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N344PP_@_LAX,_2020-03-08.jpg"
+    }
+  },
+  {
+    "slug": "lufthansa-plans-to-cut-short-haul-fleet-to-105-jets-by-2030-as-long-haul-grows",
+    "title": "Lufthansa Plans to Cut Short-Haul Fleet to 105 Jets by 2030 as Long-Haul Grows",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-22T17:52:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/lufthansa-plans-to-cut-short-haul-fleet-to-105-jets-by-2030-as-long-haul-grows.jpg",
+    "imageAlt": "Lufthansa Airbus A320neo D-AIJC in the current dark blue livery on approach to Frankfurt Airport",
+    "excerpt": "Lufthansa CEO Carsten Spohr told staff on Dec. 14 that the core Lufthansa airline plans to cut its short- and medium-haul fleet from 160 to 105 jets by 2030 while growing long-haul from just over 90 to 110, Handelsblatt reported. The plan hinges on cabin crew approving a new labor deal, and about 1,000 jobs are set to go.",
+    "keyTakeaways": [
+      "At a Frankfurt staff meeting on Dec. 14, Spohr said the core Lufthansa airline plans to shrink its short-haul fleet from 160 to 105 jets by the end of the decade, according to Handelsblatt. That is 55 fewer aircraft, more than one in three.",
+      "The long-haul fleet is set to grow from just over 90 jets to 110 by 2030, flipping a mix in which short- and medium-haul jets now outnumber long-haul by about 70, aeroTELEGRAPH reported.",
+      "aeroTELEGRAPH said the plan depends on members of the cabin crew union UFO approving the collective agreement in their current ballot with at least 50%.",
+      "Lufthansa Airlines plans to cut 1,000 jobs, with details due in January. Skift reported in November that the airline lost 180 million euros at the operating level in the first nine months of 2026."
+    ],
+    "body": [
+      "Lufthansa plans to turn its core airline into a mostly long-haul operation by 2030. At a staff meeting in Frankfurt on Dec. 14, Lufthansa Group CEO Carsten Spohr laid out a fleet plan in which the long-haul fleet grows from just over 90 jets today to 110, while the short- and medium-haul fleet falls from 160 to 105 by the end of the decade, Handelsblatt reported on Dec. 21. \"On short-haul we are currently in fact planning to shrink, from 160 to 105 by the end of the decade,\" Spohr said, according to the German business paper (FlightQuant translation).",
+      "The figures apply to Lufthansa Classic, the group's core airline, the trade site aeroTELEGRAPH said in its Dec. 22 report on the plan. Today that airline flies about 70 more short- and medium-haul aircraft than long-haul jets. By 2030 the ratio would reverse: the long-haul fleet would grow by about 20 jets, or roughly a fifth, while the short-haul fleet would lose 55. That is more than one in three of the 160 short-haul jets. aeroTELEGRAPH noted that Lufthansa had previously cited about 100 aircraft in each category.",
+      "The plan comes with a condition. According to aeroTELEGRAPH, it applies only if members of the cabin crew union UFO back the collective agreement in their current ballot with at least 50% of the vote. The report did not say when the ballot closes.",
+      "Jobs are also on the line. Lufthansa Airlines, the unit that groups Lufthansa Classic with Discover Airlines, Lufthansa City Airlines and Air Dolomiti, plans to cut 1,000 positions, according to both outlets. Handelsblatt said how, where and when the cuts will happen is still open, and management plans to decide the details in January. A Lufthansa spokesperson declined to comment further on the measures, the paper reported. Some members of the group's supervisory board welcome the strategy in principle but doubt it will take effect in time, according to Handelsblatt.",
+      "The 1,000 job cuts surfaced in November. Skift, citing a management letter seen by several news outlets, reported on Nov. 20 that Lufthansa Airlines would cut 1,000 full-time jobs at its Frankfurt and Munich hubs. The letter, reportedly signed by Lufthansa Airlines CEO Jens Ritter and four other board members, described the year as \"the third year in a row of not being financially successful.\" Skift said the airline posted an operating loss of 180 million euros in the first nine months of the year, even as the wider Lufthansa Group's adjusted operating profit rose 6% to 1.4 billion euros in the third quarter. Other measures in the letter included deeper short- and medium-haul capacity cuts and a shift from Airbus A320s to A220s.",
+      "Smaller mainline flying is a long-running fight between Lufthansa and its unions. One Mile at a Time noted that Lufthansa guaranteed its pilots a minimum fleet of 325 aircraft in 2017 but ended that agreement at the end of 2021, and that more short-haul flying has since moved to Lufthansa City Airlines, the group's lower-cost subsidiary.",
+      "The long-haul growth also depends on deliveries. As FlightQuant reported on Dec. 21, Lufthansa has built its 2027 flight planning without the delayed Boeing 777-9, for which it holds 20 firm orders, and is keeping Airbus A340-300s that average about 27 years old in service longer than planned."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Lufthansa core airline (Lufthansa Classic) fleet plan presented by CEO Carsten Spohr on Dec. 14, 2026. Source: Handelsblatt (Dec. 21), aeroTELEGRAPH (Dec. 22). Totals and change are FlightQuant's calculation; plan conditional on UFO cabin crew ballot.",
+          "headers": ["Fleet", "Today", "2030 plan", "Change"],
+          "rows": [
+            ["Short- and medium-haul", "160", "105", "-55"],
+            ["Long-haul", "Just over 90", "110", "About +20"],
+            ["Total", "Just over 250", "215", "About -35"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "figure": {
+          "alt": "Lufthansa Airbus A350-900 D-AIXD in the current dark blue livery on a taxiway at Frankfurt Airport",
+          "caption": "Long-haul is where Lufthansa plans to grow: Airbus A350-900 D-AIXD at Frankfurt, April 2026.",
+          "source": "Sg1959 / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:D-AIXD_AIRCRAFT_Airbus_A350-941_-1a.jpg",
+          "src": "/images/news/fig/lufthansa-plans-to-cut-short-haul-fleet-to-105-jets-by-2030-as-long-haul-grows-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handelsblatt: Lufthansa baut die Kernmarke des Konzerns um (Dec. 21, 2026)",
+        "url": "https://www.handelsblatt.com/unternehmen/dienstleister/luftfahrt-lufthansa-baut-die-kernmarke-des-konzerns-um/100272930.html"
+      },
+      {
+        "label": "aeroTELEGRAPH: Lufthansa will mehr als jeden dritten Kurzstreckenjet loswerden (Dec. 22, 2026)",
+        "url": "https://www.aerotelegraph.com/airlines/lufthansa-will-mehr-als-jeden-dritten-kurzstreckenjet-loswerden/9hwmqre"
+      },
+      { "label": "Skift: Lufthansa to cut 1,000 jobs (Nov. 20, 2026)", "url": "https://skift.com/2026/11/20/luftahnsa-to-cut-1000-jobs/" },
+      {
+        "label": "One Mile at a Time: Lufthansa management plans to shrink airline, lay off employees (Dec. 22, 2026)",
+        "url": "https://onemileatatime.com/news/lufthansa-management-shrink-airline-lay-off-employees/"
+      }
+    ],
+    "imageCredit": {
+      "author": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_Lufthansa_Airbus_A320-271N_D-AIJC_(DSC02675).jpg"
+    }
+  },
+  {
+    "slug": "westjet-encore-flight-attendants-vote-99-4-to-strike-over-pay-and-unpaid-work",
+    "title": "WestJet Encore Flight Attendants Vote 99.4% to Strike Over Pay and Unpaid Work",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-22T17:52:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/westjet-encore-flight-attendants-vote-99-4-to-strike-over-pay-and-unpaid-work.jpg",
+    "imageAlt": "WestJet Encore De Havilland Canada Dash 8-400 C-GKWE landing at Calgary International Airport",
+    "excerpt": "More than 350 WestJet Encore flight attendants voted 99.4% in favor of a strike mandate, their union said on Dec. 22, in a dispute over wages and what it calls unpaid work. Federal conciliation and a cooling-off period still have to run before any legal strike, so holiday flights are not affected.",
+    "keyTakeaways": [
+      "CUPE Local 8125 said 99.4% of voting WestJet Encore flight attendants backed a strike mandate, with 96.1% of members casting a ballot in a vote held Dec. 17 to 22.",
+      "The union says Encore flight attendants are the lowest paid in Canada, earning as little as $25,605 a year before taxes, or $2,133 to $2,544 a month for those based in Calgary.",
+      "WestJet says Encore flight attendants earn $28.45 to $33.92 per credit hour and that its credit-hour system pays for both flight time and ground duties.",
+      "No strike can happen until a 60-day conciliation period and a 21-day cooling-off period end, and either side must then give 72 hours' notice."
+    ],
+    "body": [
+      "Flight attendants at WestJet Encore, WestJet's regional airline, have given their union a strike mandate. The Canadian Union of Public Employees (CUPE) Local 8125 said on Dec. 22 that 99.4% of voting members backed strike action, with 96.1% of members casting a ballot, according to TravelPress. The union represents more than 350 flight attendants at Encore, whose crews serve communities across western Canada.",
+      "Voting ran from Dec. 17 to Dec. 22, according to the union's post cited by Open Jaw. A strike mandate does not mean a walkout is coming. CUPE said when the vote opened that \"a strike mandate does not mean a strike will happen\" and that no strike action was planned, CJDC-TV in Fort St. John reported.",
+      "Pay and unpaid work are at the center of the dispute. CUPE says Encore flight attendants are the lowest paid in Canada, earning as little as $25,605 a year before taxes, CP24 reported. TravelPress, citing the union, said Calgary-based Encore flight attendants earn $2,133 to $2,544 a month, against an average asking rent of $1,500 for a one-bedroom apartment in the city. The union says members do dozens of hours of unpaid work every month.",
+      "WestJet disputes the unpaid-work claim. In a November bargaining update, the airline said all duty time on the ground and in the air is paid under the collective agreement negotiated with CUPE, through a credit-hour system that covers both flight time and ground duties, according to CJDC-TV. WestJet says Encore flight attendants earn $28.45 to $33.92 per credit hour. None of the Dec. 22 reports from CP24, CTV and TravelPress included a WestJet response to the vote result.",
+      "The union is pointing to the deal WestJet signed with its mainline cabin crew this year. About 4,400 mainline WestJet flight attendants voted for a strike mandate in July, the union issued 72-hour strike notice on July 30, and they walked off the job on Aug. 2, CP24 reported. WestJet ended the strike with a deal that included wage increases of more than 18% over three years and a new pay model for all ground work. BNN Bloomberg reported that 90.2% of members approved that agreement. \"WestJet already knows how to address unpaid work,\" CUPE 8125 president Alia Hussain said. \"It took meaningful steps at WestJet's mainline carrier just a few months ago.\"",
+      "Holiday travelers on Encore are not at risk from this dispute. CUPE filed a notice of dispute with the federal government on Nov. 9, moving talks into conciliation. According to WestJet, as reported by Open Jaw, conciliation runs 60 days and is followed by a 21-day cooling-off period, and no legal strike or lockout can happen until both have passed. Either side must then give 72 hours' notice. CJDC-TV said that made a strike before Christmas highly unlikely, and any stoppage would come in the new year if talks fail.",
+      "Encore's regional flights include routes between Fort St. John, B.C., and Calgary and Vancouver, and CJDC-TV said a strike could cause cancellations or delays for passengers in northeast B.C. \"WestJet can still prevent a disruption for passengers by addressing wages and unpaid work at the bargaining table,\" Hussain said, according to TravelPress."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "WestJet Encore flight attendant dispute: what has happened and what comes next",
+          "items": [
+            { "date": "Nov. 9, 2026", "title": "Notice of dispute filed", "detail": "CUPE 8125 asks the federal government for a conciliator" },
+            { "date": "Dec. 17-22", "title": "Strike vote", "detail": "More than 350 Encore flight attendants vote" },
+            { "date": "Dec. 22", "title": "Result announced", "detail": "99.4% in favor, 96.1% turnout" },
+            { "date": "Next", "title": "Conciliation", "detail": "60 days, per WestJet" },
+            { "date": "Then", "title": "Cooling-off period", "detail": "21 days; no legal strike or lockout before it ends" },
+            { "date": "Then", "title": "72-hour notice", "detail": "Required from either side before a strike or lockout" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "WestJet Encore flight attendant pay, as each side states it. Sources: CUPE via CP24 and TravelPress (Dec. 22, 2026); WestJet via CJDC-TV (Dec. 17, 2026).",
+          "headers": ["Measure", "Figure", "Who says"],
+          "rows": [
+            ["Lowest annual pay, before tax", "$25,605", "CUPE"],
+            ["Monthly pay, Calgary-based", "$2,133 to $2,544", "CUPE"],
+            ["Pay per credit hour", "$28.45 to $33.92", "WestJet"],
+            ["Avg. Calgary 1-bedroom asking rent", "$1,500 a month", "CUPE"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "It shouldn't take a strike vote for Encore flight attendants to get the same company to take the same problem seriously.",
+          "attribution": "Alia Hussain",
+          "role": "President, CUPE Local 8125"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TravelPress: WestJet Encore flight attendants vote to give union a strike mandate (Dec. 22, 2026)",
+        "url": "https://www.travelpress.com/westjet-encore-flight-attendants-vote-to-give-union-a-strike-mandate/"
+      },
+      {
+        "label": "CP24: WestJet Encore flight attendants vote to strike over 'unpaid work,' union says (Dec. 22, 2026)",
+        "url": "https://www.cp24.com/news/canada/2026/12/22/flight-attendants-with-westjet-encore-vote-to-strike/"
+      },
+      {
+        "label": "CTV News Calgary: WestJet Encore flight attendants vote to strike (Dec. 22, 2026)",
+        "url": "https://www.ctvnews.ca/calgary/article/flight-attendants-with-westjet-encore-vote-to-strike/"
+      },
+      {
+        "label": "Open Jaw: WestJet Encore flight attendants begin strike vote tomorrow (Dec. 16, 2026)",
+        "url": "https://openjaw.com/newsroom/airline/2026/12/16/westjet-encore-flight-attendants-begin-strike-vote-tomorrow/"
+      },
+      {
+        "label": "CJDC-TV: WestJet Encore strike vote could affect Fort St. John flights (Dec. 17, 2026)",
+        "url": "https://www.cjdctv.com/news/article/westjet-encore-strike-vote-could-affect-fort-st-john-flights-but-christmas-travel-not-expected-to-be-disrupted/"
+      },
+      {
+        "label": "BNN Bloomberg: WestJet Encore flight attendants engage in strike vote (Dec. 17, 2026)",
+        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/badly-exploited-westjet-encore-flight-attendants-engage-in-strike-vote/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Johnnyw3",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:WestJetEncoreDash8-Q400C-GKWE_YYCNovember2018.jpg"
+    }
   }
 ]

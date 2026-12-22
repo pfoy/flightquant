@@ -16,7 +16,6 @@
 2026-12-16 | [WRITTEN 2026-12-17 from Clifford Law account; add Boeing statement or wire report as update] held: data-staging/held/boeing-board-due-to-meet-families-of-346-killed-in-737-max-crashes.json (Boeing board met 737 MAX families Dec 16 in Arlington; Reuters/Clifford Law; Yahoo/FOX2 source removed) | publish retitled once Reuters/AP or families' lawyers report what happened at the meeting
 2026-12-16 | [CHECKED 2026-12-17: not material, Citi loyalty revolver maturity extended to Sep 2028, $220M undrawn] Frontier 8-K Dec 16
 2026-12-17 | AFA v. Norse Atlantic Airways US LLC (E.D.N.Y. 1:26-cv-08097?, filed ~Dec 15): WARN Act suit over JFK flight attendant base closure (~150 FAs per Law360 snippet, 403) | write when a readable outlet or AFA release confirms
-2026-12-17 | WestJet Encore FAs (CUPE 8125, ~360) strike vote Dec 17-22; legal strike not before late Jan | write if mandate result + strike date
 2026-12-17 | [WRITTEN 2026-12-17 via Open Jaw] WestJet winter cuts (Reuters exclusive Dec 16: ~4.5% fewer flights Jan 11-Apr 24, C$626M loans to Transat/Porter/Flair) | reuters 401, only Reuters copies so far; write when a Canadian outlet reports independently or WestJet posts a statement
 2026-12-17 | S. 1759 supersonic bill cleared Congress Dec 14, awaiting signature | update senate-passes-supersonic... story when signed (whitehouse.gov / BILLSTATUS 'Became Public Law')
 2026-12-17 | FLL/MIA ground stops (Dec 17, 5.47in rain at FLL) | update faa-halts-flights... story with cancellation/diversion totals once a named outlet or airport publishes them
@@ -24,3 +23,4 @@
 - Christmas storm Dec 23-24: Delta story updated Dec 22 with DL 61, WN, B6, AA, F9 waivers; add United if it posts; storm-day cancellations (FlightAware via named outlet) Dec 23-24
 - 2026-12-22 | UA21 Boeing 767 fuel dump + diversion to Dublin (Dec 22 ~14:30 CET): write when Irish outlet/AirLive/Simple Flying/United statement gives cause and route
 - 2026-12-22 | APA board sends AA pilots ALPA merger vote (Forbes 403, alpa.org 403): write when APA/ALPA public release or DMN/Bloomberg/Skift/AirlineGeeks report independently
+2026-12-22 | [WRITTEN 2026-12-22] WestJet Encore FAs 99.4% strike mandate | update westjet-encore story on conciliation start, strike notice or deal
