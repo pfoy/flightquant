@@ -12607,7 +12607,19 @@
         "label": "Port of Seattle: All SEA runways open as airport continues recovery from winter storm (Dec. 21)",
         "url": "https://www.portseattle.org/news/all-sea-runways-open-airport-continues-recovery-winter-storm"
       },
-      { "label": "FAA NAS Status: Seattle-Tacoma (SEA) ground stop, Dec. 21", "url": "https://nasstatus.faa.gov/" }
+      { "label": "FAA NAS Status: Seattle-Tacoma (SEA) ground stop, Dec. 21", "url": "https://nasstatus.faa.gov/" },
+      {
+        "label": "KOMO News: Sec. Duffy sends FAA safety inspector to Sea-Tac after winter storm mayhem (Dec. 21, updated Dec. 22, 2026)",
+        "url": "https://komonews.com/news/local/sec-duffy-sends-faa-safety-inspector-to-sea-tac-after-winter-storm-mayhem-seattle-tacoma-international-airport-usdot-snowstorm-flight-cancelation-delay-passengers-travel-holiday-trump-christmas-investigation"
+      },
+      {
+        "label": "Live and Let's Fly: Alaska Airlines passengers trapped on planes for up to 10 hours in Seattle, airline blames airport (Dec. 22, 2026)",
+        "url": "https://liveandletsfly.com/alaska-airlines-seattle-tarmac-delay/"
+      },
+      {
+        "label": "Alaska Airlines: Statement on Dec. 20 Seattle snowstorm (updated Dec. 21, 2026)",
+        "url": "https://news.alaskaair.com/on-the-record/alaska-airlines-statement-on-dec-20-seattle-snowstorm/"
+      }
     ],
     "imagePrompt": "News photograph at dusk of several narrowbody passenger jets in plain white paint without markings parked nose-to-tail on a snow-covered airport taxiway, heavy snow falling, cabin window lights glowing, a single yellow snowplow working in the foreground, a distant terminal with lit jet bridges in the background, natural colour, 16:9, no text, no logos, no people visible",
     "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true },
@@ -12620,6 +12632,10 @@
       {
         "date": "2026-12-21",
         "text": "The FAA put Sea-Tac under a second snow-and-ice ground stop on Monday afternoon, a day after the one that left flyers stuck on planes. The FAA's NAS Status page shows the stop began at 3:06 p.m. PST and runs to 4:15 p.m. PST, with a medium chance of being extended. It holds Seattle-bound flights at departure airports across the West, Denver, Minneapolis and western Canada. Seattle was landing on a single runway, 16R, at 20 arrivals an hour when the stop was posted."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "The FAA has sent a safety inspector to Sea-Tac to review the airport's weather response plans, Transportation Secretary Sean Duffy said in a social media post, according to KOMO, which reported that hundreds of passengers were stuck on grounded aircraft for up to 9 and a half hours. Duffy did not say whether the review could lead to enforcement. The Port of Seattle told KOMO the airport had been told to prepare for one-tenth of an inch of snow but received 5 inches; the National Weather Service said its briefings and daily calls with Sea-Tac began Dec. 14 and covered potential snow. Live and Let's Fly, citing KIRO Newsradio, reported that one passenger flying to Washington, D.C. boarded an Alaska flight at about 2 p.m. Sunday and did not get off until midnight, about 10 hours later, and that officials said snow made it unsafe for shuttle buses to reach some aircraft. Alaska's own newsroom statement said it had canceled more than 600 flights since Dec. 20 as of 6:30 p.m. Pacific on Dec. 21, and that its flexible travel policy now covers Seattle travel from Dec. 20 through Dec. 22."
       }
     ]
   },
@@ -14413,5 +14429,128 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:WestJetEncoreDash8-Q400C-GKWE_YYCNovember2018.jpg"
     }
+  },
+  {
+    "slug": "frontier-wins-appeal-as-court-voids-dots-10-reagan-national-slot-awards",
+    "title": "Frontier Wins Appeal as Court Voids DOT's 10 Reagan National Slot Awards",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-22T19:14:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/frontier-wins-appeal-as-court-voids-dots-10-reagan-national-slot-awards.jpg",
+    "imageAlt": "Alaska Airlines Boeing 737-800 N562AS taxiing at Ronald Reagan Washington National Airport in November 2016",
+    "excerpt": "A federal appeals court on Dec. 22 threw out the Transportation Department's December 2024 order handing out 10 new slot exemptions at Reagan National, ruling that Frontier qualifies as a \"limited incumbent\" and Alaska, because of its codeshare with American, does not. DOT now has to redo the allocation.",
+    "keyTakeaways": [
+      "The D.C. Circuit granted Frontier's petition in No. 25-1002 on Dec. 22, 2026, vacated DOT's Dec. 17, 2024 Final Order and sent the case back for a new allocation of all 10 slot exemptions Congress created at DCA in 2024.",
+      "Frontier held zero slots and 6 slot exemptions at DCA. Because exemptions do not count as slots under the statute, the court said, Frontier has fewer than 40 slots and is a limited incumbent eligible for the 2 exemptions reserved for that group.",
+      "Alaska cannot get those 2 exemptions as a limited incumbent, the court held: its codeshare partner American held 504 slots and exemptions at DCA and Alaska 18, far above the 20-slot cap in 49 U.S.C. 41714(k).",
+      "The court did not award the exemptions to Frontier and said Alaska may now be able to compete for the 8 exemptions reserved for larger incumbents. Alaska has flown DCA-San Diego daily since March 2025."
+    ],
+    "body": [
+      "A federal appeals court on Tuesday, Dec. 22, 2026, threw out the U.S. Department of Transportation's order that handed out 10 new slot exemptions at Ronald Reagan Washington National Airport (DCA) and sent the case back to the agency. In Frontier Airlines, Inc. v. U.S. Department of Transportation, No. 25-1002, the U.S. Court of Appeals for the D.C. Circuit held that DOT was wrong to find Frontier ineligible as a \"limited incumbent\" at DCA and wrong to find Alaska Airlines eligible. Chief Judge Srinivasan wrote the opinion for a panel that included Judges Pillard and Childs. The court said it would \"grant Frontier's petition, vacate DOT's Final Order, and remand for further proceedings consistent with this opinion.\"",
+      "The dispute goes back to the FAA Reauthorization Act of 2024, which told DOT to grant 10 more slot exemptions at DCA, all to airlines already operating there. A slot is a reservation for a single takeoff or landing. According to the opinion, Congress split the 10 exemptions in two: 8 for \"non-limited incumbents,\" airlines holding 40 or more DCA slots, and 2 for \"limited incumbents,\" airlines holding fewer than 40. DOT opened the proceeding on June 24, 2024, issued tentative awards on Oct. 16, 2024 and adopted them in a Final Order on Dec. 17, 2024 (docket DOT-OST-2024-0065).",
+      "That order gave 2 exemptions each to 5 airlines, according to The Bulkhead Seat, which listed the same 5 routes AirlineGeeks reported: Alaska to San Diego, American to San Antonio, Delta to Seattle, Southwest to Las Vegas and United for a second daily flight to San Francisco. Both limited-incumbent exemptions went to Alaska for San Diego, the court said. Frontier had applied in that category with a proposal to fly to San Juan, Puerto Rico. Frontier, JetBlue and Spirit were not selected, AirlineGeeks reported at the time.",
+      "On Frontier, the court's reasoning turned on arithmetic. When the 2024 law was enacted, Frontier held no slots at DCA but operated 6 slot exemptions there. DOT agreed Frontier was an incumbent but said that, with zero slots, it was a \"new entrant\" rather than a limited incumbent. The court disagreed. For the limited-incumbent test, the statute says slot exemptions do not count as slots, so Frontier's 6 exemptions \"drop out, leaving it with zero slots at DCA,\" the opinion said. \"And because zero slots are fewer than 40 slots, Frontier is a limited incumbent.\" The court added that an airline can be both a new entrant and a limited incumbent, and that Congress meant slot exemptions to help smaller carriers compete.",
+      "DOT and Alaska had argued that zero is not really \"fewer than\" 40. The court answered with an airline example: if all passengers with fewer than two carry-on bags may board first, a passenger with no bags plainly qualifies. In any case, the panel said, Frontier had to be either a limited or a non-limited incumbent, and \"zero cannot count as 40 or more.\"",
+      "On Alaska, the issue was its codeshare with American. Federal law bars an airline with a codeshare from getting a new slot or slot exemption as a new entrant or limited incumbent if the two carriers together hold more than 20 slots and slot exemptions at the airport. When the 2024 law took effect, American held 504 slots and slot exemptions at DCA, more than half of the airport's total, and Alaska held 18, the court said. That combined 522 is more than 25 times the cap. DOT had concluded the cap should not apply because a 2017 settlement tied to Alaska's merger with Virgin America bars American from marketing Alaska flights to or from DCA, so American does not control Alaska's flying there. The court rejected that reading: the statute \"establishes a straightforward and categorical numerical rule,\" and Congress specifically excluded it from the Secretary's general power to grant exemptions.",
+      "The win does not hand Frontier the slots. Frontier asked the court to award it the 2 limited-incumbent exemptions or order DOT to do so. Alaska, which filed its own cross-petition (No. 25-1062) on Feb. 14, 2025, and DOT asked instead for the whole order to be vacated so DOT could reconsider Alaska for the 8 larger-carrier exemptions. The court sided with Alaska and DOT. It said other carriers may be able to compete for the limited-incumbent exemptions on remand and that Alaska \"now may be able to compete\" for the other 8. \"We express no view on whether other carriers might qualify as limited or non-limited incumbents, much less which eligible carriers should ultimately be awarded the exemptions,\" the opinion said.",
+      "For travelers, the flights from the 2024 awards are already in the air. Alaska announced daily, year-round DCA-San Diego service when it won the award on Dec. 17, 2024, and said in a March 21, 2025 release that the route had launched that week. The opinion does not say what happens to flights operating under the vacated order while DOT runs a new allocation, and it sets no deadline for one. The San Diego County Regional Airport Authority filed a brief supporting DOT; Spirit filed one supporting Frontier. The case was argued on May 8, 2025, more than 19 months before the decision.",
+      "The ruling adds another open question at an airport already under review. Congress this month passed the ROTOR Act, H.R. 7613, the aviation safety bill written after the Jan. 29, 2025 midair collision near DCA; the House cleared it 413-9 on Dec. 16, sending it to President Trump. Under the bill text, the FAA must start an assessment of DCA's arrival rate within 30 days of enactment and a safety review of flight routes in the Washington region within 90 days. A new slot allocation would come on top of those reviews."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "DOT's December 2024 award of the 10 new DCA slot exemptions, now vacated. A slot exemption covers one takeoff or landing. Sources: D.C. Circuit opinion in No. 25-1002 (categories, Alaska award); The Bulkhead Seat and AirlineGeeks, Dec. 2024 (routes, 2 per carrier).",
+          "headers": ["Carrier", "Route from DCA", "Category", "Exemptions"],
+          "rows": [
+            ["Alaska", "San Diego", "Limited incumbent", "2"],
+            ["American", "San Antonio", "Non-limited incumbent", "2"],
+            ["Delta", "Seattle", "Non-limited incumbent", "2"],
+            ["Southwest", "Las Vegas", "Non-limited incumbent", "2"],
+            ["United", "San Francisco (2nd daily)", "Non-limited incumbent", "2"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "What DOT decided and what the court held. Holdings at DCA as of enactment of the FAA Reauthorization Act of 2024. Source: D.C. Circuit opinion, No. 25-1002, Dec. 22, 2026.",
+          "headers": ["Carrier", "DCA holdings", "DOT (Dec. 2024)", "Court (Dec. 2026)"],
+          "rows": [
+            ["Frontier", "0 slots, 6 slot exemptions", "Not a limited incumbent", "Limited incumbent, eligible"],
+            ["Alaska", "18 slots and exemptions; codeshare partner American 504", "Limited incumbent", "Not eligible as limited incumbent"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Suppose an airline announces that all passengers with fewer than two carry-on bags may board first. Undoubtedly, a person carrying zero bags counts as carrying “fewer than two bags” for those purposes: the evident object is to reward passengers who are bringing fewer bags on board, and zero is the fewest of all.",
+          "attribution": "Chief Judge Srinivasan",
+          "role": "U.S. Court of Appeals for the D.C. Circuit, Frontier Airlines v. DOT"
+        }
+      },
+      {
+        "after": 8,
+        "agenda": {
+          "title": "How the DCA slot case unfolded",
+          "items": [
+            { "date": "2024", "title": "FAA Reauthorization Act of 2024", "detail": "Congress authorizes 10 more DCA slot exemptions: 8 non-limited, 2 limited incumbent" },
+            { "date": "Jun 24, 2024", "title": "DOT opens the proceeding", "detail": "Alaska applies for San Diego, Frontier for San Juan" },
+            { "date": "Oct 16, 2024", "title": "Tentative awards", "detail": "DOT finds Frontier ineligible, Alaska eligible as limited incumbent" },
+            { "date": "Dec 17, 2024", "title": "DOT Final Order", "detail": "Both limited-incumbent exemptions go to Alaska for San Diego" },
+            { "date": "Feb 14, 2025", "title": "Alaska cross-petition", "detail": "No. 25-1062, alongside Frontier's No. 25-1002" },
+            { "date": "Mar 2025", "title": "Alaska launches DCA-San Diego", "detail": "Daily, year-round" },
+            { "date": "May 8, 2025", "title": "Oral argument", "detail": "D.C. Circuit" },
+            { "date": "Dec 22, 2026", "title": "Court vacates the Final Order", "detail": "Frontier is a limited incumbent; Alaska is not" },
+            { "date": "Next", "title": "DOT remand", "detail": "New allocation of all 10 exemptions; no date set" }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "Page 3 of the D.C. Circuit's Dec. 22, 2026 opinion in Frontier Airlines v. DOT, where the court vacates DOT's allocation and says it does not decide which carriers get the 2 limited-incumbent exemptions or whether Alaska may get one of the other 8.",
+          "caption": "Page 3 of the D.C. Circuit's Dec. 22, 2026 opinion in Frontier Airlines v. DOT, where the court vacates DOT's allocation and says it does not decide which carriers get the 2 limited-incumbent exemptions or whether Alaska may get one of the other 8.",
+          "source": "U.S. Court of Appeals for the D.C. Circuit, No. 25-1002",
+          "sourceUrl": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/25-1002-2209656.pdf",
+          "src": "/images/news/fig/frontier-wins-appeal-as-court-voids-dots-10-reagan-national-slot-awards-5.jpg"
+        }
+      },
+      {
+        "after": 7,
+        "figure": {
+          "alt": "A Frontier Airbus A320 in the airline's older livery landing at Reagan National in April 2013. Frontier operated 6 slot exemptions at DCA when the 2024 law passed, the court said.",
+          "caption": "A Frontier Airbus A320 in the airline's older livery landing at Reagan National in April 2013. Frontier operated 6 slot exemptions at DCA when the 2024 law passed, the court said.",
+          "source": "Ron Vandulek / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_Airlines_A320.jpg",
+          "src": "/images/news/fig/frontier-wins-appeal-as-court-voids-dots-10-reagan-national-slot-awards-6.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Court of Appeals for the D.C. Circuit: Frontier Airlines, Inc. v. DOT, No. 25-1002, opinion (Dec. 22, 2026)",
+        "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/12/25-1002-2209656.pdf"
+      },
+      { "label": "U.S. Court of Appeals for the D.C. Circuit: opinions list", "url": "https://media.cadc.uscourts.gov/opinions/" },
+      { "label": "AirlineGeeks: Five New Routes Awarded at Reagan National (Dec. 17, 2024)", "url": "https://airlinegeeks.com/2024/12/17/five-new-routes-awarded-at-reagan-national/" },
+      {
+        "label": "The Bulkhead Seat: DCA's Coveted Beyond-Perimeter Slots Awarded to Alaska, American, Delta, Southwest, and United (Dec. 19, 2024)",
+        "url": "https://thebulkheadseat.com/dcas-coveted-beyond-perimeter-slots-awarded-to-alaska-american-delta-southwest-and-united/"
+      },
+      {
+        "label": "Alaska Airlines: selected to connect San Diego and Reagan National with nonstop service (Dec. 17, 2024)",
+        "url": "https://news.alaskaair.com/company/alaska-airlines-selected-to-connect-san-dca-with-nonstop-service/"
+      },
+      {
+        "label": "Alaska Airlines: inaugurates nonstop service between San Diego and Washington, D.C. (Mar. 21, 2025)",
+        "url": "https://news.alaskaair.com/destinations/alaska-airlines-inaugurates-nonstop-service-between-san-diego-and-washington-dc/"
+      },
+      { "label": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613 (Dec. 16, 2026)", "url": "https://clerk.house.gov/Votes/2026367" },
+      { "label": "Congressional Record: Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm" }
+    ],
+    "imageCredit": { "author": "Lance Cheung", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines,_Boeing_737-890,_N562AS.jpg" }
   }
 ]
