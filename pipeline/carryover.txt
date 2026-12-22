@@ -22,3 +22,4 @@
 2026-12-17 | FLL/MIA ground stops (Dec 17, 5.47in rain at FLL) | update faa-halts-flights... story with cancellation/diversion totals once a named outlet or airport publishes them
 2026-12-19 | Southwest Rapid Rewards/Companion Pass overhaul effective Jan 1 2027 (announced ~Oct 15) | evergreen 'what changes Jan 1' explainer ~Dec 28-30 from Southwest FAQ (old vs new table + agenda)
 - Christmas storm Dec 23-24: Delta story updated Dec 22 with DL 61, WN, B6, AA, F9 waivers; add United if it posts; storm-day cancellations (FlightAware via named outlet) Dec 23-24
+- 2026-12-22 | UA21 Boeing 767 fuel dump + diversion to Dublin (Dec 22 ~14:30 CET): write when Irish outlet/AirLive/Simple Flying/United statement gives cause and route
