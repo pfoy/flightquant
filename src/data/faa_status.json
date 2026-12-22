@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-22T15:07:10Z",
-  "faaUpdateTime": "Tue Dec 22 15:06:51 2026 GMT",
-  "observedAt": "2026-12-22T15:06:51Z",
+  "fetchedAt": "2026-12-22T16:07:07Z",
+  "faaUpdateTime": "Tue Dec 22 16:07:02 2026 GMT",
+  "observedAt": "2026-12-22T16:07:02Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 1,
+  "activeCount": 8,
+  "delayProgramCount": 2,
   "closureCount": 0,
   "restrictionCount": 6,
   "events": [
@@ -33,6 +33,15 @@
       "minDelay": "Avg 31 minutes",
       "maxDelay": "Max 1 hour and 49 minutes",
       "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "ASE",
+      "type": "Arrival Delay",
+      "reason": "ASE / WX:Low Visibility",
+      "minDelay": "46 minutes",
+      "maxDelay": "1 hour",
+      "trend": "Increasing",
       "kind": "delay"
     },
     {
