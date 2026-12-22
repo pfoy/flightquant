@@ -24,5 +24,6 @@
 - 2026-12-22 | UA21 Boeing 767 fuel dump + diversion to Dublin (Dec 22 ~14:30 CET): write when Irish outlet/AirLive/Simple Flying/United statement gives cause and route
 - 2026-12-22 | APA board sends AA pilots ALPA merger vote (Forbes 403, alpa.org 403): write when APA/ALPA public release or DMN/Bloomberg/Skift/AirlineGeeks report independently
 2026-12-22 | [WRITTEN 2026-12-22] WestJet Encore FAs 99.4% strike mandate | update westjet-encore story on conciliation start, strike notice or deal
-2026-12-22 | Alaska/Hawaiian pilots (ALPA) REJECT joint contract (vote Dec 1-22; Seattle Times only, 403; ~94% turnout per snippet): write when AirlineGeeks/Aero Crew News/Beat of Hawaii/Simple Flying/Alaska statement reports it; background AirlineGeeks Nov 11, Aero Crew News Nov 10, FlightGlobal Nov
 2026-12-22 | DC Circuit vacated DOT DCA beyond-perimeter allocation (Frontier v. DOT 25-1002, written Dec 22): update frontier-wins-appeal story on DOT remand order, Frontier/Alaska statements, fate of current AS SAN/AA SAT/DL SEA/WN LAS/UA SFO flights
+2026-12-22 | [WRITTEN 2026-12-22] AS/HA pilots rejected joint TA 62-38 | update on return to bargaining/mediation, new TA, Alaska statement
+2026-12-22 | [WRITTEN 2026-12-22] Transat going-concern doubt; advisers soliciting proposals before Q1 results (March) | update on any deal/financing; newswire.ca + transat.com blocked, add official release/MD&A figure if a readable copy appears on transat.com

@@ -14585,7 +14585,7 @@
     ],
     "body": [
       "Flight attendants at Avelo Airlines have ratified their first union contract. The Association of Flight Attendants-CWA (AFA) said on December 22 that members voted 93% in favor and that 79.8% of Avelo flight attendants took part in the vote. The three-year agreement covers about 250 flight attendants based at McKinney National Airport (DTX) in Texas, Tweed-New Haven (HVN) in Connecticut, Wilmington (ILG) in Delaware, Lakeland (LAL) in Florida and Concord (USA) in North Carolina. At that turnout, roughly 200 flight attendants cast ballots, by FlightQuant's estimate from the union's two rounded figures.",
-      "AFA said the contract delivers immediate double-digit pay increases, more days off and clearer work rules, and that it was reached in mediation under the oversight of the National Mediation Board (NMB). The union did not publish pay rates or a percentage raise, and neither AFA nor Avelo has given an effective date. Avelo AFA President Noël Gibeau said the union looks forward to implementing the contract \"as we enter a New Year.\" When Avelo announced the tentative agreement on December 2, the airline said the deal would bring wage increases, additional time off and more flexible work schedules.",
+      "AFA said the contract delivers immediate double-digit pay increases, more days off and clearer work rules, and that it was reached in mediation under the oversight of the National Mediation Board (NMB). The ratification release gave no pay rates, and neither AFA nor Avelo has given an effective date. Avelo AFA President Noël Gibeau said the union looks forward to implementing the contract \"as we enter a New Year.\" When Avelo announced the tentative agreement on December 2, the airline said the deal would bring wage increases, additional time off and more flexible work schedules.",
       "\"Against all odds, Avelo Flight Attendants finally have a collective bargaining agreement,\" Gibeau said in the union's release. \"Achieving better pay and improvements at work with job security is especially sweet immediately prior to the holidays.\" AFA International President Sara Nelson said the three-year contract \"provides critical relief and stability for flight attendants\" and that the union would now look to the next round of bargaining.",
       "AFA says the flight attendants organized shortly after Avelo began flying. NMB records show AFA filed for a representation election among Avelo's flight attendants in October 2021. Avelo asked the board to move the voter eligibility cut-off date, arguing that after opening a base in New Haven only about 30% of its current flight attendants would be eligible to vote. The board found that 12 of the 32 flight attendants on the September 30, 2021 list had left the airline and that Avelo had 65 active flight attendants as of January 19, 2022, but on February 15, 2022 it kept the original cut-off date and authorized the election.",
       "The NMB certified AFA-CWA as the flight attendants' representative on April 14, 2022. Its election results show 14 eligible employees, 8 votes for AFA-CWA and 6 \"No\" votes. Avelo's December 2 release said the tentative agreement followed nearly four years of discussions between the airline and the union.",
@@ -14602,7 +14602,11 @@
             ["Ratification vote", "93% yes", "AFA-CWA"],
             ["Turnout", "79.8% of flight attendants", "AFA-CWA"],
             ["Length", "3 years", "AFA-CWA, Avelo"],
-            ["Pay", "Immediate double-digit increases (no rates published)", "AFA-CWA"],
+            [
+              "Pay",
+              "12% initial raise, more over 3 years (per tentative agreement)",
+              "FlightGlobal, citing AFA TA summary"
+            ],
             ["Time off", "More days off", "AFA-CWA, Avelo"],
             ["Scheduling and rules", "Clearer work rules, more flexible schedules", "AFA-CWA, Avelo"],
             ["Coverage", "About 250 flight attendants at DTX, HVN, ILG, LAL, USA", "AFA-CWA"],
@@ -14653,7 +14657,17 @@
         "label": "National Mediation Board: Findings Upon Investigation, Authorization of Election, 49 NMB No. 7 (Feb. 15, 2022)",
         "url": "https://nmb.gov/NMB_Application/wp-content/uploads/2022/02/49-NMB-No.-7-R-7568-Avelo-Airlines-AFA-CWA.pdf"
       },
-      { "label": "Avelo Airlines: Company news", "url": "https://www.aveloair.com/company-news" }
+      { "label": "Avelo Airlines: Company news", "url": "https://www.aveloair.com/company-news" },
+      {
+        "label": "FlightGlobal: Avelo cabin crew secure 12% pay rise in first contract (Dec. 22, 2026)",
+        "url": "https://www.flightglobal.com/airlines/2026/12/avelo-cabin-crew-secure-12-pay-rise-in-first-contract/"
+      }
+    ],
+    "updates": [
+      {
+        "date": "2026-12-22",
+        "text": "FlightGlobal reports that the tentative agreement the union published earlier this month included an initial 12% pay raise, with further increases over the three-year term, plus scheduling and leave improvements. Pay rates and an effective date still have not been published."
+      }
     ]
   },
   {
@@ -14825,5 +14839,243 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N664AW_American_Airlines_2001_Airbus_A320-232_-_cn_1621_(22281222688).jpg"
     }
+  },
+  {
+    "slug": "air-transat-parent-flags-going-concern-doubt-after-c-142-8-million-q4-loss",
+    "title": "Air Transat Parent Flags Going-Concern Doubt After C$142.8 Million Q4 Loss",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-22T22:48:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/air-transat-parent-flags-going-concern-doubt-after-c-142-8-million-q4-loss.jpg",
+    "imageAlt": "Air Transat Airbus A321LR C-GOKC in the airline's current white and blue livery on the ground at Liberia Guanacaste Airport, Costa Rica, in February 2025",
+    "excerpt": "Transat A.T., the parent of Air Transat, lost C$142.8 million in its fiscal fourth quarter and said there is significant doubt about its ability to continue as a going concern over the next 12 months. Advisers hired in November are soliciting financing and strategic proposals.",
+    "keyTakeaways": [
+      "Transat lost C$142.8 million in the quarter ended Oct. 31, 2026, versus C$12.5 million a year earlier, on revenue up 2% to C$789.3 million, The Canadian Press reported. The adjusted net loss was C$160 million versus C$19 million, according to FlightGlobal.",
+      "Its filings flag \"significant doubt about the corporation's ability to continue as a going concern over the next 12 months,\" mainly tied to the jet fuel crisis, according to The Canadian Press.",
+      "Transat ended the fiscal year with about C$149 million in cash after drawing all C$400 million of federal loans (C$150 million LASR plus C$250 million LEEFF). Customer deposits fell to C$790 million from C$823 million.",
+      "Capacity is set to fall 4% to 6% in fiscal 2027. Montreal-Paris drops from three daily flights to two next summer, and London, Athens and Lisbon also lose flights, Travel Market Report said."
+    ],
+    "body": [
+      "Transat A.T., the Montreal-based parent of Air Transat, reported its fiscal 2026 fourth-quarter results on Thursday, Dec. 17, and warned investors that it may not be able to keep operating without new money. Its regulatory filings flag \"significant doubt about the corporation's ability to continue as a going concern over the next 12 months,\" mainly because of the energy crisis linked to the war in Iran, The Canadian Press reported. FlightGlobal and Travel Market Report described the disclosure as a \"material uncertainty\" about the company's ability to continue as a going concern. A going-concern warning is not a bankruptcy filing: the financial statements are still prepared on a going-concern basis, and Air Transat flights and bookings continue as normal, executives told analysts.",
+      "The quarter, which ended Oct. 31, produced a net loss of C$142.8 million, compared with a C$12.5 million loss a year earlier, according to The Canadian Press. Revenue rose 2% to C$789.3 million from C$771.6 million (2.3% by FlightQuant's calculation), even though the suspension of Cuba flights cost about C$30 million in quarterly revenue. The adjusted net loss was C$160 million, versus C$19 million a year earlier, FlightGlobal reported, or C$3.88 per share, wider than the C$2.56 loss analysts polled by LSEG had expected, according to The Canadian Press. Adjusted EBITDA swung to minus C$57 million from C$71 million, and free cash flow was minus C$366 million versus minus C$194 million, according to a MarketBeat summary of the earnings call.",
+      "Fuel drove the loss. Fourth-quarter fuel costs rose 55% to C$272 million as the price Transat paid climbed 67% to C$4.12 per gallon, and the airline recovered only about 25% of the extra fuel cost through fares, CFO Jean-François Pruneau said on the call, according to MarketBeat. For the full year, Transat spent more than C$829 million on aircraft fuel, up 40% from fiscal 2025, The Canadian Press reported. The Cuba flights, halted in February, cut annual revenue by about C$146 million, according to TRAVEL Extra. Transat's full-year net loss was C$357.9 million, against net income of C$241.9 million in fiscal 2025.",
+      "The balance sheet is thin for the slow season. Transat ended the year with about C$149 million in cash, after receiving C$400 million in federal financing since July, MarketBeat reported: a C$150 million loan under the Liquidity for Airline Sector Resilience (LASR) program, maturing in 2030, and a C$250 million subordinated facility under the pandemic-era Large Employer Emergency Financing Facility (LEEFF), maturing in 2035. Both are fully drawn. Customer deposits for future travel, money Transat holds for trips not yet taken, fell to C$790 million from C$823 million, which Pruneau attributed to a shift toward last-minute bookings, Travel Market Report said. Total net debt rose to C$1.8 billion from C$1.6 billion, The Canadian Press reported. Pruneau said no major debt repayments are imminent.",
+      "\"We are very conscious that our liquidity reserves are quite low,\" Pruneau told analysts, according to The Canadian Press. Asked by a CIBC analyst whether he was comfortable with Transat's liquidity, he answered, \"So, am I comfortable? The answer is no,\" Travel Market Report reported. He said the company's liquidity stress testing did not assume any successful outcome from its search for financing.",
+      "That search is the next step. Transat retained external financial advisers in mid-November to evaluate financing and strategic alternatives. \"A process is underway and we are soliciting proposals,\" CEO Annick Guérard said, according to The Canadian Press. Executives declined to say what form a deal could take. TRAVEL Extra reported that the advisers are seeking financing, equity, buyout or partnership proposals ahead of the first-quarter fiscal 2027 results in March. Transat has been through a sale process before: Air Canada agreed in 2019 to buy it, cut the price from C$720 million to C$190 million in October 2020, then abandoned the deal after European Commission competition concerns, The Canadian Press noted. Transat shares fell 9% to C$1.50 by mid-afternoon on Dec. 17, lower than at any point during the pandemic, according to The Canadian Press.",
+      "For travelers, the near-term change is a smaller schedule. Transat expects capacity, measured in available seat miles, to fall 4% to 6% in fiscal 2027. This winter, seats are down 9% and available seat miles 2%, while yields are up 3.6% and load factors 1.5 points so far, Travel Market Report said. Cuba is absent from the winter program. Next summer, Montreal-Paris goes from three daily flights to two, and London, Athens and Lisbon also lose frequencies. Leases on one Airbus A330 and one A321ceo will expire without renewal. Guérard said winter bookings are ahead of last year and that the Black Friday and Cyber Monday weekend \"was a record high.\"",
+      "The warning lands in a fight over Ottawa's airline loans. On Dec. 17, the same day as Transat's results, WestJet said it will fly 4.5% fewer flights from Jan. 11 to April 24, 2027, citing fuel costs and arguing that government funding for certain airlines \"continues to create an uneven playing field,\" as FlightQuant reported. Ottawa has lent a combined C$626 million this year to Air Transat, Porter and Flair, while WestJet and Air Canada declined similar offers. Transat's next update is its first-quarter report in March."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Transat A.T. fourth quarter (three months ended Oct. 31), C$ millions. Sources: The Canadian Press (revenue, net loss), FlightGlobal (adjusted net loss), MarketBeat earnings-call summary (adjusted EBITDA, free cash flow, cash), Travel Market Report (deposits). n/a: not reported in the sources read. Percent changes are FlightQuant calculations.",
+          "headers": ["Measure", "Q4 2026", "Q4 2025", "Change"],
+          "rows": [
+            ["Revenue", "789.3", "771.6", "+2.3%"],
+            ["Net loss", "-142.8", "-12.5", "Loss widened"],
+            ["Adjusted net loss", "-160", "-19", "Loss widened"],
+            ["Adjusted EBITDA", "-57", "71", "Swung to loss"],
+            ["Free cash flow", "-366", "-194", "Larger outflow"],
+            ["Cash at Oct. 31", "149", "n/a", "After C$400M federal loans"],
+            ["Customer deposits", "790", "823", "-4.0%"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "So, am I comfortable? The answer is no.",
+          "attribution": "Jean-François Pruneau",
+          "role": "Chief Financial Officer, Transat A.T., fourth-quarter earnings call (via Travel Market Report)"
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Transat's capacity and network changes announced with fiscal 2026 results. Source: Travel Market Report (Dec. 18, 2026).",
+          "headers": ["Item", "Change"],
+          "rows": [
+            ["Fiscal 2027 capacity (ASMs)", "Down 4% to 6%"],
+            ["Winter 2026-27 seats", "Down 9%"],
+            ["Winter 2026-27 ASMs", "Down 2%"],
+            ["Winter yield / load factor", "Up 3.6% / up 1.5 points"],
+            ["Montreal-Paris, summer 2027", "Three daily flights to two"],
+            ["London, Athens, Lisbon", "Fewer flights in summer 2027"],
+            ["Cuba", "Absent from winter program"],
+            ["Fleet", "One A330 and one A321ceo lease not renewed"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "figure": {
+          "alt": "An Air Transat Airbus A321neo arriving at Toronto Pearson in December 2024. Transat plans to cut capacity 4% to 6% in fiscal 2027.",
+          "caption": "An Air Transat Airbus A321neo arriving at Toronto Pearson in December 2024. Transat plans to cut capacity 4% to 6% in fiscal 2027.",
+          "source": "Quist / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Transat_A321neo.jpg",
+          "src": "/images/news/fig/air-transat-parent-flags-going-concern-doubt-after-c-142-8-million-q4-loss-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Canadian Press via BNN Bloomberg: Transat A.T. reports $142.8M Q4 loss, says emergency federal financing fully drawn (Dec. 17, 2026)",
+        "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/17/transat-at-reports-1428m-q4-loss-says-emergency-federal-financing-fully-drawn/"
+      },
+      {
+        "label": "FlightGlobal: Air Transat warns of going-concern risk as it explores strategic alternatives (Dec. 18, 2026)",
+        "url": "https://www.flightglobal.com/airlines/2026/12/air-transat-warns-of-going-concern-risk-as-it-explores-strategic-alternatives/"
+      },
+      {
+        "label": "Travel Market Report: 'Am I Comfortable? The Answer Is No': Transat CFO on Airline's Financial Position (Dec. 18, 2026)",
+        "url": "https://www.travelmarketreport.com/canada/air/articles/am-i-comfortable-the-answer-is-no-transat-cfo-on-airlines-financial-position"
+      },
+      {
+        "label": "MarketBeat: Transat A.T. Q4 earnings call highlights (Dec. 17, 2026)",
+        "url": "https://www.marketbeat.com/instant-alerts/transcript-transat-at-q4-earnings-call-highlights-2026-12-17/"
+      },
+      {
+        "label": "TRAVEL Extra: Canada's Air Transat parent warns of significant doubt over ability to continue operating (Dec. 20, 2026)",
+        "url": "https://www.travelextra.ie/canadas-air-transat-warns-of-significant-doubt-over-ability-to-continue-operating/"
+      },
+      { "label": "Global News: Air Transat earnings and jet fuel costs (Dec. 17, 2026)", "url": "https://globalnews.ca/news/12196830/air-transat-earnings-jet-fuel-costs/" },
+      {
+        "label": "FlightQuant: WestJet to Cut 4.5% of Flights From January Over Fuel Costs and Rivals' Loans",
+        "url": "https://flightquant.com/news/westjet-to-cut-4-5-of-flights-from-january-over-fuel-costs-and-rivals-loans/"
+      }
+    ],
+    "imageCredit": {
+      "author": "kitmasterbloke",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-GOKC_-_Airbus_A321-271NX(LR)_-_Air_Transat_LIR_120225.jpg"
+    }
+  },
+  {
+    "slug": "alaska-and-hawaiian-pilots-reject-first-joint-contract-with-62-voting-no",
+    "title": "Alaska and Hawaiian Pilots Reject First Joint Contract With 62% Voting No",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-22T22:49:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/alaska-and-hawaiian-pilots-reject-first-joint-contract-with-62-voting-no.jpg",
+    "imageAlt": "Alaska Airlines Boeing 737-9 MAX N917AK on final approach to Boston Logan International Airport in June 2026",
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Boeing_737-9_MAX_N917AK_on_final_approach_to_Boston_June_2026.jpg"
+    },
+    "excerpt": "Pilots at Alaska Airlines and Hawaiian Airlines voted down their first joint contract, with about 62% of ballots against a tentative agreement their union leaders had unanimously endorsed in November. The deal goes back to the bargaining table, which could delay merging the two pilot seniority lists.",
+    "keyTakeaways": [
+      "About 62% of votes cast opposed the tentative agreement and 38% supported it, according to FlightGlobal. Roughly 94% of the 4,600 eligible ALPA pilots voted.",
+      "Both master executive councils, representing about 3,400 Alaska pilots and more than 1,200 Hawaiian pilots, had unanimously endorsed the deal in November after more than 600 days of talks.",
+      "The rejected four-year deal would have set new pay rates from Jan. 31, 2027, including $493.41 an hour for a 12-year widebody captain, plus an 18% company 401(k) contribution, according to reporting on the union's agreement guide.",
+      "Alaska says it will reconvene with ALPA. The vote may delay integrating the two seniority lists, one of the last steps in combining the airlines. Flights are not affected."
+    ],
+    "body": [
+      "Pilots at Alaska Airlines and Hawaiian Airlines have rejected their first joint contract, sending the tentative agreement back to the bargaining table. About 62% of the votes cast opposed the deal and 38% supported it, FlightGlobal reported on Dec. 22, the day the ratification vote closed. Approximately 94% of the 4,600 eligible pilots represented by the Air Line Pilots Association (ALPA) cast ballots. Voting had run from Dec. 1 to Dec. 22, according to AirlineGeeks.",
+      "The result overturns a recommendation from the union's own leaders. Both pilot master executive councils (MECs) had unanimously endorsed the deal in November, according to FlightGlobal. The councils represent about 3,400 Alaska pilots and more than 1,200 Hawaiian pilots. Beat of Hawaii reported that ALPA said the councils approved the tentative agreement on Nov. 10, and AirlineGeeks reported the two councils had been negotiating with Alaska management since February 2025. By FlightQuant's calculation, 94% turnout of 4,600 pilots is roughly 4,300 ballots, or about 2,700 against and 1,600 in favor; that is an estimate, because the published percentages are rounded.",
+      "ALPA said the message from members was clear. \"Our pilots have clearly communicated that the proposed agreement did not meet their needs and expectations,\" the union said, according to FlightGlobal. Its immediate priority is to gather feedback from members \"to better understand where the agreement fell short and develop a path forward to deliver on our pilots' goals.\" Neither ALPA nor Alaska has said publicly which provisions drove the no vote.",
+      "Alaska said it will \"assess next steps and reconvene with ALPA to reach a solution that is good for our pilots and the long-term success of the airline,\" according to FlightGlobal. As of publication, Alaska had not posted a statement on the vote on its newsroom, news.alaskaair.com. No date for new talks has been announced.",
+      "The rejected deal was a four-year contract that used Alaska's existing pilot contract as its base and added key provisions from the Hawaiian pilots' contract, according to Aero Crew News' review of the union's 76-page agreement guide, as reported by Deep Arrival. New pay rates would have started Jan. 31, 2027, with annual increases through 2030. A 12-year widebody captain on the Boeing 787 or Airbus A330 would have earned $493.41 an hour in 2027, rising to $539.16 in 2030, and a 12-year Boeing 737 captain would have gone from $401.09 to $438.28, Deep Arrival reported. Each year, rates would rise to the average paid by American, Delta, Southwest and United on similar aircraft, or by 3%, whichever is greater. Beat of Hawaii and Simple Flying reported an 18% company contribution to pilots' 401(k) accounts. The deal would also have cut the share of small regional jets flown by partner airlines from 43% to 40% of the mainline fleet and required two pilots in the cockpit at all times, according to Deep Arrival.",
+      "The vote matters for the merger. Alaska completed its $1.9 billion acquisition of Hawaiian in 2024, and the two airlines obtained a single FAA operating certificate in October 2025, according to FlightGlobal. Combining the two pilot seniority lists, one of the final hurdles to full integration, may now be delayed, FlightGlobal reported. Until that list is built, Alaska and Hawaiian pilots generally keep flying their own aircraft, Deep Arrival reported, citing FlightGlobal.",
+      "Travelers should not see any change. Deep Arrival noted that under federal labor law airline pilots cannot strike unless federal mediators release them, which rarely happens, and that if pilots rejected the deal, negotiations would resume.",
+      "Pilots are not the only group still without a joint contract. Flight attendants at both carriers are also negotiating one, FlightGlobal reported. In November, Beat of Hawaii reported that the Association of Flight Attendants and management had reached tentative agreements on seniority, retiree travel privileges and retiree health insurance, while scheduling, vacation, benefits and compensation remained under negotiation.",
+      "\"While this [tentative agreement] was not ratified, our commitment to achieving a joint contract that meets the needs of both pilot groups remains unchanged,\" ALPA said, according to FlightGlobal."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Alaska-Hawaiian joint pilot contract ratification vote, Dec. 1-22, 2026. Source: FlightGlobal, Dec. 22, 2026; ballot counts are FlightQuant estimates from rounded percentages.",
+          "headers": ["Measure", "Result"],
+          "rows": [
+            ["Voted against", "About 62%"],
+            ["Voted for", "About 38%"],
+            ["Eligible ALPA pilots", "4,600"],
+            ["Turnout", "About 94%"],
+            ["Ballots cast (FlightQuant est.)", "About 4,300"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Our pilots have clearly communicated that the proposed agreement did not meet their needs and expectations.",
+          "attribution": "Air Line Pilots Association",
+          "role": "Union for Alaska and Hawaiian pilots, as quoted by FlightGlobal"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "What the rejected tentative agreement would have offered. Source: Aero Crew News review of the ALPA agreement guide, as reported by Deep Arrival (Nov. 11, 2026), Simple Flying (Nov. 19, 2026) and Beat of Hawaii (Nov. 12, 2026).",
+          "headers": ["Term", "Rejected TA"],
+          "rows": [
+            ["Length", "4 years"],
+            ["New pay rates start", "Jan. 31, 2027"],
+            ["12-year widebody captain (787/A330)", "$493.41/hr in 2027, $539.16 in 2030"],
+            ["12-year 737 captain", "$401.09/hr in 2027, $438.28 in 2030"],
+            ["Annual adjustment", "Greater of AA/DL/WN/UA average or 3%"],
+            ["Company 401(k) contribution", "18%"],
+            ["Small regional jets vs mainline fleet", "Cap cut from 43% to 40%"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "agenda": {
+          "title": "Alaska-Hawaiian joint pilot contract",
+          "items": [
+            { "date": "Feb. 2025", "title": "Joint negotiations begin", "detail": "Alaska and Hawaiian MECs start bargaining with Alaska management." },
+            { "date": "Oct. 2025", "title": "Single operating certificate", "detail": "Alaska and Hawaiian operate under one FAA certificate." },
+            { "date": "Nov. 10, 2026", "title": "MECs approve tentative agreement", "detail": "Both councils vote unanimously after more than 600 days of talks." },
+            { "date": "Dec. 1-22, 2026", "title": "Ratification vote", "detail": "About 94% of 4,600 eligible pilots cast ballots." },
+            { "date": "Dec. 22, 2026", "title": "Pilots reject the deal", "detail": "About 62% against, 38% for." },
+            { "date": "Next (no date set)", "title": "Back to bargaining", "detail": "ALPA gathers member feedback; Alaska says it will reconvene with ALPA." }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "Hawaiian Airlines Airbus A321neo N226HA departing Honolulu on an interisland flight to Kahului. Hawaiian's more than 1,200 pilots vote alongside Alaska's 3,400 under ALPA.",
+          "caption": "Hawaiian Airlines Airbus A321neo N226HA departing Honolulu on an interisland flight to Kahului. Hawaiian's more than 1,200 pilots vote alongside Alaska's 3,400 under ALPA.",
+          "source": "Bryan S / Wikimedia Commons, Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawaiian_Airlines_Airbus_A321neo_N226HA.jpg",
+          "src": "/images/news/fig/alaska-and-hawaiian-pilots-reject-first-joint-contract-with-62-voting-no-5.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "FlightGlobal: Alaska and Hawaiian pilots reject joint contract (Dec. 22, 2026)",
+        "url": "https://www.flightglobal.com/airlines/2026/12/alaska-and-hawaiian-pilots-reject-joint-contract/"
+      },
+      {
+        "label": "AirlineGeeks: Alaska, Hawaiian Pilot MECs Approve Tentative Joint Contract (Nov. 11, 2026)",
+        "url": "https://airlinegeeks.com/2026/11/11/alaska-hawaiian-pilot-mecs-approve-tentative-joint-contract/"
+      },
+      {
+        "label": "FlightGlobal: Alaska and Hawaiian pilots agree to joint contract (Nov. 2026)",
+        "url": "https://www.flightglobal.com/airlines/2026/11/alaska-and-hawaiian-pilots-agree-to-joint-contract/"
+      },
+      {
+        "label": "Deep Arrival: Alaska Airlines Pilot Deal Vote Starts Dec. 1 (Nov. 11, 2026)",
+        "url": "https://deeparrival.com/news/alaska-airlines-hawaiian-pilots-joint-contract-vote-december-2026/"
+      },
+      {
+        "label": "Simple Flying: Would Alaska-Hawaiian 12-Year Widebody Captains Really Earn $493.41 An Hour? (Nov. 19, 2026)",
+        "url": "https://simpleflying.com/alaska-hawaiian-12-year-widebody-captains-earn-493-hour-under-tentative-pilot-contract/"
+      },
+      {
+        "label": "Beat of Hawaii: Hawaiian Airlines Workers Warn Of AI Threat Amid Pilot Breakthrough (Nov. 12, 2026)",
+        "url": "https://beatofhawaii.com/hawaiian-airlines-workers-warn-of-ai-threat-amid-pilot-breakthrough/"
+      }
+    ]
   }
 ]
