@@ -13253,7 +13253,7 @@
       {
         "after": 7,
         "table": {
-          "caption": "Waivers posted for the Dec. 23-24 storm, as of Dec. 22, 2026. Sources: Delta, Southwest and JetBlue advisory pages; The Contrail for American and Frontier.",
+          "caption": "Waivers posted for the Dec. 23-24 storm, as of Dec. 22, 2026 (evening). Sources: Delta, Southwest and JetBlue advisory pages; The Contrail for American, Frontier and United.",
           "headers": ["Airline", "Waiver for this storm", "Where checked"],
           "rows": [
             [
@@ -13269,7 +13269,11 @@
             ],
             ["American", "Reported: 12 East Coast airports, Dec. 23-24", "The Contrail (aa.com not checked)"],
             ["Frontier", "Reported: 16 airports, change fee only", "The Contrail"],
-            ["United", "None confirmed", "The Contrail, Dec. 22"]
+            [
+              "United",
+              "Reported: 7 Northeast airports (EWR, JFK, LGA, BOS, PHL, BDL, PVD), Dec. 24 only, rebook Dec. 22-25",
+              "The Contrail (united.com not checked)"
+            ]
           ]
         }
       }
@@ -13311,6 +13315,10 @@
       {
         "date": "2026-12-22",
         "text": "Delta has added a second waiver for 24 Northeast and Mid-Atlantic airports, including JFK, LaGuardia, Newark, Boston, Philadelphia, Washington Dulles and Reagan National, Charlotte and Toronto, on the same terms (Dec. 23-24 travel, tickets issued by Dec. 21, rebook in the same cabin by Dec. 27). That brings Delta to 61 airports. Southwest's travel advisory now covers Dec. 22-24 at 5 Midwest airports (Des Moines, Kansas City, Minneapolis, Omaha, Wichita) and 15 Northeast airports, with free rebooking or standby within 14 days on the same city pair. JetBlue waives change fees and fare differences for Dec. 24 travel at 9 East Coast airports, for trips booked before Dec. 21, with rebooking through Dec. 30. The Contrail reports American has a waiver for 12 East Coast airports for Dec. 23-24 and Frontier one for 16 airports that waives only the change fee; we could not check either on the airlines' own sites. As of Tuesday morning no United waiver for this storm had been confirmed."
+      },
+      {
+        "date": "2026-12-22",
+        "text": "United has now posted a waiver too, The Contrail reports: an East Coast severe-weather alert for 7 Northeast airports (Newark, JFK, LaGuardia, Boston, Philadelphia, Hartford and Providence) covering Thursday, Dec. 24 travel on tickets bought by Dec. 21. United waives change fees and fare differences for a new United flight in the same cabin between the same cities departing Dec. 22-25. It is narrower than its rivals' waivers: it leaves out Wednesday, Dec. 23 and its Chicago O'Hare hub, and the free rebooking window ends on Christmas Day. We could not check United's own page (united.com times out for us)."
       }
     ]
   },
@@ -14733,5 +14741,89 @@
         "url": "https://thebulkheadseat.com/southwest-airlines-adds-12th-international-airline-partner-french-bee/"
       }
     ]
+  },
+  {
+    "slug": "american-flight-1733-declares-emergency-over-navigation-loss-approaching-dfw",
+    "title": "American Flight 1733 Declares Emergency Over Navigation Loss Approaching DFW",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-22T21:11:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/american-flight-1733-declares-emergency-over-navigation-loss-approaching-dfw.jpg",
+    "imageAlt": "American Airlines Airbus A320-232 N664AW in the current silver livery on the runway at Las Vegas, a sister aircraft of N663AW, the A320 that operated Flight 1733",
+    "excerpt": "The crew of American Airlines Flight 1733 from Milwaukee declared an emergency on approach to Dallas/Fort Worth on the night of December 21, telling air traffic control they were losing their navigation systems, including the runway localizer. The Airbus A320 drifted left of course under a 1,700-foot cloud layer before the pilots spotted the airport and landed. No cause has been given.",
+    "keyTakeaways": [
+      "American Flight 1733, an Airbus A320 (N663AW) from Milwaukee, declared an emergency at about 10:28 p.m. Central on December 21 while approaching DFW, according to air traffic control audio transcribed by View from the Wing.",
+      "The pilot told the approach controller, \"We're losing our, uh, navigation systems and the localizer and everything.\" The controller canceled the approach clearance; the crew asked to go straight in and landed on Runway 17 Center.",
+      "View from the Wing's analysis of flight tracking data put the jet 2,670 feet left of the Runway 17 Center centerline 7.35 nautical miles out. It was lined up by 3.2 nautical miles.",
+      "The flight reached gate A21 at 10:44 p.m., 93 minutes late, according to FlightStats. American and the FAA have not said what caused the problem, and no injuries were reported."
+    ],
+    "body": [
+      "An American Airlines Airbus A320 declared an emergency while approaching Dallas/Fort Worth International Airport (DFW) on the night of Monday, December 21, after the pilots told air traffic control they were losing their navigation systems. American Flight 1733 from Milwaukee Mitchell International Airport landed safely on Runway 17 Center minutes later. View from the Wing first reported the incident on December 22, based on air traffic control audio posted online and FlightAware tracking data. Simple Flying reported no injuries.",
+      "The exchange with DFW approach control unfolded quickly, according to View from the Wing's transcript of the recording. The controller told the crew it looked like they were deviating and asked whether they wanted to continue the approach or come back around. The pilot said they would continue \"for now\" and then declared an emergency. Asked the nature of the emergency, the pilot said they were losing their navigation systems \"and the localizer and everything,\" and that the jet was showing \"a little left of course.\" The localizer is the part of the instrument landing system (ILS) that keeps an aircraft lined up left to right with the runway.",
+      "The controller confirmed the deviation and said that if the flight did not get established on the approach it would have to come back around, because it was next to an aircraft arriving on Runway 18 Right. The controller then canceled the approach clearance and assigned a left turn to a heading of 070 at 3,000 feet. The pilot replied that they needed to \"go straight in right now\" and that the controller could break off the other aircraft if needed. Asked whether they had the field in sight, the pilot said \"Working on it,\" then reported the airport in sight seconds later. The controller cleared the flight for a visual approach to Runway 17 Center.",
+      "\"A little left\" was more than that, according to View from the Wing's analysis of the FlightAware position reports. At 10:28 p.m. the A320 was at 3,400 feet, 7.35 nautical miles from the runway and 2,670 feet left of the Runway 17 Center extended centerline. Because the centerlines of 17 Center and 17 Left are 5,000 feet apart, the jet was about 2,330 feet from the 17 Left centerline, closer to the neighboring runway than its own. It descended 800 feet in 32 seconds, a rate of 1,500 feet per minute. At 6 nautical miles out it was still nearly 1,800 feet left, and at 3.2 nautical miles out it was lined up with 17 Center and stayed there. View from the Wing found no sign of a near collision: the other American flight, AA2809 from Des Moines on Runway 18 Right, was to the west, and Flight 1733 was drifting east, away from it. The crew never made the assigned left turn, and the Des Moines flight was not sent around.",
+      "The weather explains why the crew could not simply look for the runway. The official DFW observations at 9:53 p.m. and 10:53 p.m. Central showed 10 miles visibility below a broken cloud layer at 1,700 and 1,800 feet above the airport, with south winds of 14 to 17 knots gusting to 22 to 25 knots. View from the Wing, citing reports at 10:25, 10:30 and 10:35 p.m., said the cloud deck was overcast at 1,700 feet. With DFW at 607 feet elevation, that put the cloud base at about 2,300 feet above sea level, so a jet at 3,000 to 4,000 feet would have been in or above the clouds. View from the Wing suggested the crew may not have known what navigation equipment would still be working if they had to fly a second approach.",
+      "No cause has been made public. The pilot did not mention the glideslope, the ILS signal that guides an aircraft's descent, and View from the Wing noted that a GPS loss alone would not explain losing the localizer. The outlet said it found no published outage notice for the localizer or glideslope on Runway 17 Center; Simple Flying, citing View from the Wing, said only the runway's inner marker had been listed out of service. Another aircraft or a vehicle on the ground near the antennas can distort ILS signals, and View from the Wing noted that controllers generally do not keep traffic out of those sensitive areas when the ceiling is at least 800 feet and visibility at least two miles. American flight 813, an A321neo from Los Angeles, landed on the same runway three minutes earlier, flying almost straight down the centerline. Simple Flying said American had not responded to a request for comment, and the FAA has not issued a statement on the flight.",
+      "The aircraft was an Airbus A320-232 registered N663AW, serial number 1419, built in 2001 and delivered new to America West Airlines, according to the FAA aircraft registry and View from the Wing. The flight had been scheduled to leave Milwaukee at 6:28 p.m. and arrive at 9:11 p.m. It pushed back at 8:17 p.m., 109 minutes late, and reached gate A21 at DFW at 10:44 p.m., 93 minutes behind schedule, according to FlightStats. The number of passengers on board has not been reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "We’re losing our, uh, navigation systems and the localizer and everything on ours, uh… As of right now, I’m showing a little left of course. Is that what you’re seeing?",
+          "attribution": "Pilot of American Flight 1733",
+          "role": "To DFW approach control, Dec. 21, 2026, as transcribed by View from the Wing"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Timeline of American Flight 1733, Milwaukee to Dallas/Fort Worth, Dec. 21, 2026 (Central time). Sources: FlightStats (gate times), View from the Wing analysis of FlightAware data and ATC audio (airborne events).",
+          "headers": ["Time (CST)", "Event"],
+          "rows": [
+            ["6:28 p.m.", "Scheduled departure from Milwaukee"],
+            ["8:17 p.m.", "Pushback from gate, 109 minutes late"],
+            ["8:31 p.m.", "Takeoff"],
+            [
+              "About 10:28 p.m.",
+              "Emergency declared; 2,670 feet left of 17C centerline, 7.35 nm out"
+            ],
+            ["10:31 p.m.", "Lined up with Runway 17C, 3.2 nm out"],
+            ["10:33 p.m.", "Landing on Runway 17C"],
+            ["10:44 p.m.", "At gate A21, 93 minutes late"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "figure": {
+          "alt": "N663AW, the A320-232 that operated Flight 1733, in its earlier US Airways livery at Phoenix in 2013",
+          "caption": "N663AW, the A320-232 that operated Flight 1733, in its earlier US Airways livery at Phoenix in 2013",
+          "source": "Aeroprints.com / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:N663AW_Airbus_A320_US_Airways_(8910653395).jpg",
+          "src": "/images/news/fig/american-flight-1733-declares-emergency-over-navigation-loss-approaching-dfw-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: American Airlines pilots were losing navigation systems and needed to land right away (Dec. 22, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-pilots-were-losing-navigation-systems-and-needed-to-land-right-away-they-couldnt-even-see-the-airport/"
+      },
+      {
+        "label": "Simple Flying: American Airlines A320 declares emergency after navigation failure (Dec. 22, 2026)",
+        "url": "https://simpleflying.com/american-airlines-a320-emergency-navigation-failure-pilots-off-course-airport/"
+      },
+      { "label": "FlightStats: AA 1733 flight tracker, Dec. 21, 2026", "url": "https://www.flightstats.com/v2/flight-tracker/AA/1733?year=2026&month=12&date=21" },
+      { "label": "FAA aircraft registry: N663AW", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=663AW" },
+      { "label": "NOAA Aviation Weather Center: KDFW METAR observations", "url": "https://aviationweather.gov/api/data/metar?ids=KDFW&format=raw&hours=72" }
+    ],
+    "imageCredit": {
+      "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N664AW_American_Airlines_2001_Airbus_A320-232_-_cn_1621_(22281222688).jpg"
+    }
   }
 ]
