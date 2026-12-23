@@ -16058,5 +16058,101 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:DTW_McNamara_terminal_interior_(29559579673).jpg"
     }
+  },
+  {
+    "slug": "boeing-nears-faa-approval-of-737-max-engine-smoke-fix-covering-612-us-jets",
+    "title": "Boeing Nears FAA Approval of 737 MAX Engine Smoke Fix Covering 612 US Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-23T19:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/boeing-nears-faa-approval-of-737-max-engine-smoke-fix-covering-612-us-jets.jpg",
+    "imageAlt": "Southwest Airlines Boeing 737 MAX 8 N8781Q at Orlando International Airport, with its CFM LEAP-1B engine visible under the wing",
+    "excerpt": "Boeing is closing in on FAA approval of engine software meant to keep smoke out of 737 MAX cockpits and cabins after a severe engine failure, and expects to release it in early 2027, Aviation Week reported on Dec. 23. A DOT watchdog counted 612 US-registered MAX 8 and MAX 9 jets with the affected CFM LEAP-1B engines.",
+    "keyTakeaways": [
+      "Boeing expects to make the LEAP-1B electronic engine control software update available in early 2027 and is closing in on FAA approval, according to Aviation Week on Dec. 23, 2026.",
+      "The fix detects when the engine's load reduction device (LRD) activates and closes the valve that feeds that engine's air into the cockpit or cabin, per the DOT Inspector General.",
+      "As of May 2025, US airlines flew 612 Boeing 737 MAX 8 and MAX 9 jets with LEAP-1B engines, plus 197 Airbus A320neo and A321neo jets with LEAP-1A engines that also have LRDs.",
+      "In April 2026 the FAA expected airplane-level approval in the third quarter of 2026 and fleet-wide completion by mid-2028, with a 6-month compliance time in a future airworthiness directive."
+    ],
+    "body": [
+      "Boeing is closing in on FAA approval of a software change meant to stop smoke from entering 737 MAX cockpits and cabins after a severe engine failure, and expects to make the upgrade available in early 2027, Aviation Week reported on Dec. 23, 2026. According to the trade publication, the update to the electronic engine control software on the CFM International LEAP-1B engine will reduce the flow of contaminated air into the aircraft.",
+      "The problem sits in a safety feature called the load reduction device, or LRD. According to an April 21, 2026 report by the Department of Transportation's Office of Inspector General (OIG), the LRD relies on bolts at the engine's forward oil reservoir that shear off when the engine becomes badly unbalanced, for example after a large bird strike. That reduces vibration and protects the wing and engine mounts, but when it activates it can release over a quart of engine oil into the plane's environmental control systems, sending oil mist into the cockpit or cabin. On the 737 MAX, air from the left engine feeds the cockpit and air from the right engine feeds the cabin, FlightGlobal reported.",
+      "Two Southwest Airlines 737 MAX 8 flights in 2023 showed the risk. On March 5, 2023, the right engine of a Southwest MAX departing Havana ingested a turkey vulture and smoke filled the cabin, according to FlightGlobal's account of the National Transportation Safety Board (NTSB) findings. On Dec. 20, 2023, the left engine of a Southwest MAX 8 ingested a bald eagle on takeoff from New Orleans, and the pilots reported \"acrid white smoke\" in the cockpit. The OIG said the New Orleans crew's vision was reduced to the point that they used the head-up display to fly the airplane. Both aircraft returned to their departure airports and landed with no injuries reported.",
+      "The software fix targets the air supply. CFM, working with Boeing, is changing the engine software so it detects when the LRD activates and automatically closes the pressure regulating shutoff valve on that engine, limiting the flow of potentially harmful air into the cockpit or cabin, the OIG said. Until then, pilots rely on updated checklists Boeing issued starting in February 2024. Under the \"Engine Fire or Engine Severe Damage or Separation\" checklist, moving the start lever to cutout or pulling the engine fire switch closes the engine bleed air valve and cuts off the oil mist, according to the OIG.",
+      "The fix will be mandatory once it is ready. An FAA Corrective Action Review Board decided on Nov. 26, 2024 that the agency would issue an airworthiness directive (AD) when the LRD software becomes available. In the OIG report, the FAA said that once Boeing publishes its service bulletin it plans to propose the AD for public comment with a 6-month compliance time, and it expected the upgrade to be complete across the affected fleet by mid-2028. A FlightQuant search of the Federal Register found no proposed AD mentioning the LEAP-1B or the load reduction device as of Dec. 23.",
+      "The early 2027 release date is later than the schedule the FAA gave the OIG. In that update, the FAA said it expected engine-level approval in the second quarter of 2026 and airplane-level approval in the third quarter of 2026. The FAA and Boeing had agreed to about 3.6 years to reach full compliance: 2 years to develop the fix, 1.1 years for FAA rulemaking and 0.5 years for airlines to comply. The OIG recommended that the FAA notify LEAP-1B operators if certification or rulemaking runs past that agreed timeline. The FAA agreed and said it would complete that action by May 31, 2027. It is not yet clear whether the mid-2028 fleet-wide estimate still holds.",
+      "The fix covers a large and growing fleet. As of May 2025, FAA data showed US airlines flying 612 Boeing 737 MAX 8 and MAX 9 jets with LEAP-1B engines, along with 197 Airbus A320neo and A321neo jets whose LEAP-1A engines also have LRDs, the OIG said. FAA data from October 2024 counted 1,640 affected aircraft in the fleet, with another 1,525 deliveries planned from 2025 through 2027. The OIG said the 737 MAX had no further reported LRD activations as of January 2026.",
+      "The approach has drawn criticism from inside and outside the FAA. The NTSB issued urgent recommendations on June 18, 2025, asking the FAA and the European Union Aviation Safety Agency to require the software changes and the FAA to make sure airlines tell pilots about Boeing's checklist updates, FlightGlobal reported. FAA accident investigators had asked for an emergency AD imposing alternative takeoff procedures on all 737 MAX jets until a permanent fix was in place. The review board rejected that, saying modified takeoff procedures would raise pilot workload and could introduce safety risks, according to the OIG. The OIG also found that 737 MAX full flight simulators can increase vibration but do not model an LRD activation directly or simulate smoke in the flight deck."
+    ],
+    "visuals": [
+      {
+        "after": 5,
+        "table": {
+          "caption": "Timeline of the 737 MAX load reduction device issue. Sources: DOT OIG Report AV2026026 (Apr. 21, 2026); FlightGlobal (June 19, 2025); Aviation Week (Dec. 23, 2026).",
+          "headers": ["Date", "Event"],
+          "rows": [
+            [
+              "Mar. 5, 2023",
+              "Southwest MAX ingests turkey vulture leaving Havana; smoke in cabin"
+            ],
+            [
+              "Dec. 20, 2023",
+              "Southwest MAX 8 ingests bald eagle at New Orleans; smoke in cockpit"
+            ],
+            ["Feb. 2024", "Boeing begins updating pilot checklists"],
+            ["Nov. 26, 2024", "FAA review board decides to mandate software fix by AD"],
+            ["June 18, 2025", "NTSB issues urgent recommendations"],
+            [
+              "Apr. 21, 2026",
+              "DOT OIG report; FAA expects airplane-level approval in Q3 2026"
+            ],
+            ["Dec. 23, 2026", "Boeing nears FAA approval, targets early 2027 release"],
+            [
+              "Mid-2028",
+              "FAA estimate for upgrade across affected fleet (as of Apr. 2026)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "Given the lengthy approval timeline, any unforeseen adverse LRD events or delays in developing or implementing LRD activation solutions could introduce additional risk to the flying public.",
+          "attribution": "DOT Office of Inspector General",
+          "role": "Report AV2026026, April 21, 2026"
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "The DOT Inspector General's April 2026 report laid out the timeline for the LEAP-1B load-reduction-device software fix",
+          "caption": "The DOT Inspector General's April 2026 report laid out the timeline for the LEAP-1B load-reduction-device software fix",
+          "source": "DOT OIG Report AV2026026",
+          "sourceUrl": "https://www.oig.dot.gov/library-item/47267",
+          "src": "/images/news/fig/boeing-nears-faa-approval-of-737-max-engine-smoke-fix-covering-612-us-jets-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviation Week: Boeing 737 MAX Load-Reduction Device Software Nears FAA Approval (Dec. 23, 2026)",
+        "url": "https://aviationweek.com/air-transport/aircraft-propulsion/boeing-737-max-load-reduction-device-software-nears-faa-approval"
+      },
+      {
+        "label": "DOT Office of Inspector General: Report AV2026026, FAA Followed Its Policy When Responding to Fume Events in Boeing 737 MAX 8 Aircraft (Apr. 21, 2026)",
+        "url": "https://www.oig.dot.gov/sites/default/files/library-items/FAA%20LEAP-1B%20Final%20Report.pdf"
+      },
+      {
+        "label": "FlightGlobal: NTSB recommends 'urgent' steps to address 737 Max engine smoke concern (June 19, 2025)",
+        "url": "https://www.flightglobal.com/engines/ntsb-recommends-urgent-steps-to-address-737-max-engine-smoke-concern/163504.article"
+      }
+    ],
+    "imageCredit": {
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-8_MAX_8_(N8781Q,_msn_67758,_ln_8363)_(3-11-2024).jpg"
+    }
   }
 ]
