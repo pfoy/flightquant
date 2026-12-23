@@ -21,8 +21,9 @@
 2026-12-19 | Southwest Rapid Rewards/Companion Pass overhaul effective Jan 1 2027 (announced ~Oct 15) | evergreen 'what changes Jan 1' explainer ~Dec 28-30 from Southwest FAQ (old vs new table + agenda)
 - Christmas storm Dec 23-24: Delta story updated Dec 22 with DL 61, WN, B6, AA, F9, UA (7 NE, Dec 24) waivers; storm-day cancellations (FlightAware via named outlet) Dec 23-24
 - 2026-12-22 | UA21 Boeing 767 fuel dump + diversion to Dublin (Dec 22 ~14:30 CET): write when Irish outlet/AirLive/Simple Flying/United statement gives cause and route
-- 2026-12-22 | APA board sends AA pilots ALPA merger vote (Forbes 403, alpa.org 403): write when APA/ALPA public release or DMN/Bloomberg/Skift/AirlineGeeks report independently
 2026-12-22 | [WRITTEN 2026-12-22] WestJet Encore FAs 99.4% strike mandate | update westjet-encore story on conciliation start, strike notice or deal
 2026-12-22 | DC Circuit vacated DOT DCA beyond-perimeter allocation (Frontier v. DOT 25-1002, written Dec 22): update frontier-wins-appeal story on DOT remand order, Frontier/Alaska statements, fate of current AS SAN/AA SAT/DL SEA/WN LAS/UA SFO flights
 2026-12-22 | [WRITTEN 2026-12-22] AS/HA pilots rejected joint TA 62-38 | update on return to bargaining/mediation, new TA, Alaska statement
 2026-12-22 | [WRITTEN 2026-12-22] Transat going-concern doubt; advisers soliciting proposals before Q1 results (March) | update on any deal/financing; newswire.ca + transat.com blocked, add official release/MD&A figure if a readable copy appears on transat.com
+2026-12-23 | held: data-staging/held/boeing-shareholder-suit-says-737-wing-problems-were-hidden-before-10-7-drop.json (Mabrito v. Boeing, SDNY 1:26-cv-10681, filed Dec 4; complaint PDF on ksfcounsel.com p7) | publish when lead plaintiff appointed, Boeing responds, or a new 737 delivery miss revives it
+2026-12-23 | [WRITTEN 2026-12-23] AA pilots APA->ALPA merger vote (early 2027, join Mar 31) | update on ballot dates, APA/ALPA statements, result
