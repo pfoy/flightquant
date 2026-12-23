@@ -15077,5 +15077,255 @@
         "url": "https://beatofhawaii.com/hawaiian-airlines-workers-warn-of-ai-threat-amid-pilot-breakthrough/"
       }
     ]
+  },
+  {
+    "slug": "faa-moves-to-shield-airline-and-airport-safety-reports-comments-due-jan-29",
+    "title": "FAA Moves to Shield Airline and Airport Safety Reports, Comments Due Jan. 29",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-23T07:41:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-moves-to-shield-airline-and-airport-safety-reports-comments-due-jan-29.jpg",
+    "imageAlt": "The Orville Wright Federal Building, the FAA's headquarters in Washington, D.C., under a clear blue sky",
+    "excerpt": "The FAA has proposed to designate the safety reports and data that airlines, charter and air tour operators, certificated airports and aircraft manufacturers voluntarily hand over from their safety management systems as protected from public disclosure. Comments are due January 29, 2027.",
+    "keyTakeaways": [
+      "The FAA published the proposed designation in the Federal Register on December 22, 2026 (Docket FAA-2026-2732), under 49 U.S.C. 40123 and 14 CFR part 193.",
+      "It would cover safety management system (SMS) data voluntarily given to the FAA by Part 121 airlines, Part 135 operators, Section 91.147 air tour operators, Part 139 airports, certain Part 21 manufacturers and voluntary SMS participants.",
+      "Protected data would include hazard reports, risk assessments, audits, incident and accident investigations and confidential employee reports, and would stay protected indefinitely.",
+      "Data tied to possible criminal activity, substance abuse or intentional falsification, and enforcement records, would not be covered. Comments close January 29, 2027, 38 days after publication (FlightQuant's count)."
+    ],
+    "body": [
+      "The Federal Aviation Administration on December 22, 2026 proposed to keep a wide range of internal safety data from airlines, airports and aircraft makers out of public view when those companies hand it to the agency voluntarily. The notice, published in the Federal Register under Docket FAA-2026-2732, would designate reports, data and other information produced for a safety management system (SMS) as protected from disclosure under 49 U.S.C. 40123 and the FAA's part 193 rules. It was signed on December 18 by Hugh J. Thomas, executive director of the FAA's Flight Standards Service. Comments are due January 29, 2027.",
+      "An SMS is the formal process an aviation company uses to find hazards, assess risk, put controls in place and check that those controls work. Under 14 CFR part 5, the FAA says, an SMS is required for airlines and other operators flying under Part 121 or Part 135, holders of a Letter of Authorization under Section 91.147 (commercial air tour operators), certain Part 21 type and production certificate holders, and certain Part 139 certificated airports. Part 135 operators and air tour operators have until May 28, 2027 to have one in place, according to the notice.",
+      "The FAA says some protection already exists. A separate law, 49 U.S.C. 44735, bars the agency from publicly disclosing SMS information, and the notice says the FAA Reauthorization Act of 2024 extended that protection from voluntarily submitted data to all SMS-related information, including data a company is required to file. Some of the material can also be withheld under Freedom of Information Act exemptions, such as Exemption 4 for proprietary business information and Exemption 6 for personal privacy. The new designation adds a third layer: under Section 40123, the FAA and any agency or third party that receives the information from the FAA would also be barred from disclosing it. That layer covers only data a company provides voluntarily.",
+      "The FAA's reason is that companies hold back when they fear their candid internal reviews could become public. \"Aviation organizations are often uncomfortable sharing information related to a hazard if they think the FAA could be legally required to disclose to the public because it could include proprietary, confidential, or other non-public information harmful to the company's business interests,\" the notice says. It adds that such companies \"may fear that public disclosure would damage their business reputation or consumer trust in the short term.\" The agency says the data helps it spot common causes of incidents and adjust procedures, policies and regulations.",
+      "The proposed list of protected data is broad. It includes monitoring of operational processes and the operating environment, audits, SMS evaluations, investigations of incidents and accidents, confidential employee reports, investigations of hazards reported from outside the company, system analysis, identified hazards, safety risk assessments, the controls a company develops, and safety communication. Data submitted while a company participates would be protected indefinitely, even after the SMS that produced it no longer exists.",
+      "Beyond the mandatory groups, the designation would also reach companies that build an SMS voluntarily through FAA programs. The Flight Standards voluntary program is open to Part 91 subpart K fractional ownership operators, Part 125 operators, Part 133 external-load helicopter operators, Part 137 agricultural operators, Part 141 pilot schools, Part 142 training centers, Part 145 repair stations, Part 147 maintenance technician schools and Part 91 Living History Flight Experience operators. Part 21 design and production approval holders in the voluntary program would also be covered.",
+      "There are limits. The designation would not apply to SMS data involving possible criminal activity, substance abuse, improper use of controlled substances or alcohol, or intentional falsification; to records the FAA specifically requests to determine compliance with the law; or to records tied to compliance and enforcement actions. The FAA says it may still release de-identified summaries, including ones that describe a systemic problem other operators need to fix, aggregate statistics, and information it gets from an independent source even if a company also reported it through its SMS. It may also disclose information for a criminal investigation or prosecution.",
+      "For travelers, the practical effect is that the internal hazard reports and risk assessments airlines and airports share with the FAA would generally not be obtainable through public records requests, while summary and statistical findings could still be released. The FAA asks companies to mark submissions as protected under 5 U.S.C. 552, 49 U.S.C. 40123, 49 U.S.C. 44735 or 14 CFR part 193. The agency made an earlier proposal to protect voluntarily provided SMS data in an October 29, 2021 notice, whose comment period closed November 29, 2021. The FAA says it may change the new proposal based on the comments it receives."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Who the proposed SMS data designation would cover. Source: FAA notice, Federal Register, Dec. 22, 2026 (FR Doc. 2026-26084).",
+          "headers": ["Group", "Rule", "SMS status"],
+          "rows": [
+            ["Airlines and other Part 121 operators", "Part 119 / 121", "Required"],
+            ["Charter and commuter operators", "Part 119 / 135", "Required by May 28, 2027"],
+            ["Commercial air tour operators", "Section 91.147 LOA", "Required by May 28, 2027"],
+            ["Certificated airports meeting Section 139.401 criteria", "Part 139", "Required"],
+            ["Certain type and production certificate holders", "Part 21", "Required"],
+            ["Repair stations, pilot schools, training centers and others", "Parts 91K, 125, 133, 137, 141, 142, 145, 147", "Voluntary program"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Aviation organizations are often uncomfortable sharing information related to a hazard if they think the FAA could be legally required to disclose to the public because it could include proprietary, confidential, or other non-public information harmful to the company's business interests.",
+          "attribution": "Federal Aviation Administration",
+          "role": "Proposed SMS data designation, Docket FAA-2026-2732"
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "What would and would not be protected. Source: FAA notice, Federal Register, Dec. 22, 2026.",
+          "headers": ["Protected if voluntarily provided", "Not covered or may be released"],
+          "rows": [
+            ["Hazard reports and safety risk assessments", "Possible criminal activity or intentional falsification"],
+            ["Audits and SMS evaluations", "Substance abuse or misuse of drugs or alcohol"],
+            ["Incident and accident investigations", "Records the FAA requests to check compliance"],
+            ["Confidential employee reports", "Records tied to enforcement actions"],
+            ["Controls a company develops", "De-identified summaries and aggregate statistics"]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "agenda": {
+          "title": "Key dates",
+          "items": [
+            { "date": "Dec. 18, 2026", "title": "Notice signed", "detail": "Hugh J. Thomas, Executive Director, FAA Flight Standards Service" },
+            { "date": "Dec. 22, 2026", "title": "Published in the Federal Register", "detail": "FR Doc. 2026-26084, Docket FAA-2026-2732" },
+            { "date": "Jan. 29, 2027", "title": "Comments due", "detail": "Via regulations.gov, fax, mail or hand delivery" },
+            { "date": "May 28, 2027", "title": "SMS deadline for Part 135 and air tour operators", "detail": "Under 14 CFR part 5, per the notice" }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "The notice's summary of who may participate and which SMS data the proposed Part 193 designation would cover, as published in the Federal Register on Dec. 22, 2026.",
+          "caption": "The notice's summary of who may participate and which SMS data the proposed Part 193 designation would cover, as published in the Federal Register on Dec. 22, 2026.",
+          "source": "Federal Register",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data",
+          "src": "/images/news/fig/faa-moves-to-shield-airline-and-airport-safety-reports-comments-due-jan-29-5.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: FAA, Safety Management Safety Data, Designating Certain SMS Related Reports, Data, and Information Protected From Public Disclosure (Dec. 22, 2026), FR Doc. 2026-26084",
+        "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data"
+      },
+      { "label": "GovInfo: PDF of FR Doc. 2026-26084, 91 FR 84552-84556", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-22/pdf/2026-26084.pdf" },
+      {
+        "label": "Federal Register: FAA, Safety Management System Data (Oct. 29, 2021), FR Doc. 2021-23522",
+        "url": "https://www.federalregister.gov/documents/2021/10/29/2021-23522/safety-management-system-data"
+      },
+      { "label": "eCFR: 14 CFR part 193, Protection of Voluntarily Submitted Information", "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-K/part-193" }
+    ],
+    "imageCredit": {
+      "author": "ajay_suresh",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Federal_Aviation_Administration_-_Orville_Wright_Federal_Building_(53830788072).jpg"
+    }
+  },
+  {
+    "slug": "united-737-with-81-aboard-aborts-windy-las-vegas-landing-as-wing-dips-low",
+    "title": "United 737 With 81 Aboard Aborts Windy Las Vegas Landing as Wing Dips Low",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-23T07:46:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/united-737-with-81-aboard-aborts-windy-las-vegas-landing-as-wing-dips-low.jpg",
+    "imageAlt": "United Airlines Boeing 737-800 N33289, a sister ship of the 737-800 involved, on the runway at San Francisco International Airport",
+    "excerpt": "A United Airlines Boeing 737-800 arriving from Denver went around at Las Vegas Harry Reid International Airport on Tuesday, Dec. 22, after a wing dipped toward the runway in gusty northwest winds. The jet landed on its next attempt and United said its pilots responded as trained.",
+    "keyTakeaways": [
+      "United Flight 652 from Denver, a Boeing 737-800 carrying 75 passengers and 6 crew, went around at Las Vegas on Dec. 22 and landed safely on the next approach, according to FOX5 Las Vegas.",
+      "Video from the Las Vegas Airport Live 24/7 stream shows a wing dipping toward the runway before the jet climbed away. United said the video \"shows our pilots responding as trained.\"",
+      "Airport weather reports around the arrival logged northwest winds of 18 knots gusting to 28-31 knots, with a peak gust of 33 knots (about 38 mph) at 10:38 a.m. PST.",
+      "FlightStats shows the flight left Denver at 9:33 a.m. MST and reached the gate at 10:38 a.m. PST, 5 minutes ahead of schedule despite the go-around."
+    ],
+    "body": [
+      "A United Airlines Boeing 737-800 aborted its landing at Las Vegas Harry Reid International Airport (LAS) on Tuesday, Dec. 22, after strong gusts pushed the jet and one wing dipped toward the runway just above the ground. The pilots added power, climbed away and landed on the next attempt. No injuries were reported.",
+      "The aircraft was United Flight 652 from Denver, carrying 75 passengers and six crew members, according to FOX5 Las Vegas, which obtained the video from Las Vegas Airport Live 24/7. FOX5 reported that the aircraft \"went around before landing safely\" and that passengers \"deplaned normally at the gate.\" Al Jazeera, which also ran the footage on Dec. 23, said the jet touched down on a different runway after climbing back into the air at the last moment.",
+      "United said in a statement to FOX5: \"This video shows our pilots responding as trained when encountering unexpected conditions during a landing.\" The airline did not describe what the crew saw on the approach, and neither the FAA nor the NTSB had said anything publicly about the flight as of Wednesday morning.",
+      "A go-around means the crew stops the approach, adds power, climbs out and circles back for another try. United's statement framed the maneuver as trained crew procedure in the conditions the pilots met close to the ground.",
+      "Several outlets identified the aircraft as N77525. The FAA aircraft registry lists N77525 as a Boeing 737-824 built in 2010 (serial number 31659) and registered to United Airlines. FlightStats shows Flight 652 left Denver at 9:33 a.m. MST, two minutes early, and reached the gate in Las Vegas at 10:38 a.m. PST, five minutes before its scheduled 10:43 a.m. arrival, so the go-around did not make the flight late.",
+      "The weather backs up the video. The airport's official observations from the National Weather Service sensor at LAS, published by aviationweather.gov, showed northwest winds blowing steadily at 18 to 20 knots through the morning, with gusts of 28 knots in the 9:56 a.m. PST report and 31 knots in the 10:56 a.m. report. The 10:56 a.m. report also logged a peak gust of 33 knots, about 38 mph, at 10:38 a.m., the minute Flight 652 reached its gate. Gusts stayed near those levels into the afternoon, with peaks of 34 knots (about 39 mph) recorded at 11:29 a.m., 12:31 p.m. and 3:20 p.m.",
+      "The outlets did not give the exact minute of the go-around or say which runway the jet first tried to use, and the FlightQuant figures above are the airport reports bracketing the arrival rather than a reading at the moment of the go-around. Some aggregator reports put the gusts at 45 to 50 mph, a figure higher than any gust in the airport's observations that day.",
+      "The clip spread widely on Tuesday and Wednesday under headlines describing a near runway strike. None of the reports, including United's statement, said any part of the aircraft touched the runway."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "This video shows our pilots responding as trained when encountering unexpected conditions during a landing.",
+          "attribution": "United Airlines",
+          "role": "Statement to FOX5 Las Vegas, Dec. 22, 2026"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Wind at Las Vegas Harry Reid International (KLAS) around the arrival of United Flight 652, Dec. 22, 2026. Times PST. Knots; mph is FlightQuant's conversion (1 knot = 1.151 mph). Source: aviationweather.gov METAR reports.",
+          "headers": ["Report", "Wind direction", "Sustained", "Gust", "Peak gust in hour"],
+          "rows": [
+            ["7:56 a.m.", "320°", "19 kt (22 mph)", "26 kt (30 mph)", "28 kt at 7:18"],
+            ["8:56 a.m.", "330°", "20 kt (23 mph)", "28 kt (32 mph)", "28 kt at 8:55"],
+            ["9:56 a.m.", "320°", "18 kt (21 mph)", "28 kt (32 mph)", "29 kt at 9:44"],
+            ["10:56 a.m.", "320°", "18 kt (21 mph)", "31 kt (36 mph)", "33 kt (38 mph) at 10:38"],
+            ["11:56 a.m.", "340°", "17 kt (20 mph)", "28 kt (32 mph)", "34 kt (39 mph) at 11:29"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FOX5 Las Vegas: United flight lands safely after experiencing high winds in Las Vegas (Dec. 22, 2026)",
+        "url": "https://www.fox5vegas.com/2026/12/22/united-flight-lands-safely-after-experiencing-high-winds-las-vegas/"
+      },
+      { "label": "Al Jazeera: Plane's dicey landing in Las Vegas (Dec. 23, 2026)", "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas" },
+      { "label": "aviationweather.gov: KLAS METAR reports, Dec. 22, 2026", "url": "https://aviationweather.gov/api/data/metar?ids=KLAS&hours=36" },
+      { "label": "FlightStats: UA 652 Denver to Las Vegas, Dec. 22, 2026", "url": "https://www.flightstats.com/v2/flight-tracker/UA/652?year=2026&month=12&date=22" },
+      { "label": "FAA Aircraft Registry: N77525", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=77525" }
+    ],
+    "imageCredit": {
+      "author": "Bill Abbott",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_737_-800_NG_MAX_N33289_Arriving_SFO_light_ref_L1180211.jpg"
+    }
+  },
+  {
+    "slug": "delta-a220-passenger-sprayed-with-deicing-fluid-in-exit-row-second-case-in-2026",
+    "title": "Delta A220 Passenger Sprayed With Deicing Fluid in Exit Row, Second Case in 2026",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-23T07:46:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-a220-passenger-sprayed-with-deicing-fluid-in-exit-row-second-case-in-2026.jpg",
+    "imageAlt": "Delta Air Lines Airbus A220-100 N129DU, the next airframe built after N128DU, on a taxiway at Cincinnati/Northern Kentucky International Airport",
+    "excerpt": "Deicing fluid got into the cabin of a Delta Air Lines Airbus A220 at Minneapolis-St. Paul on Dec. 8 and sprayed the passenger in exit-row seat 15A. Delta told Paddle Your Own Kanoo only a small amount reached the passenger's clothing; it is the second such case on a Delta A220 this year.",
+    "keyTakeaways": [
+      "Delta Flight 1563, an Airbus A220-100 (N128DU) from Minneapolis-St. Paul to Chicago O'Hare, was being deiced on the evening of Dec. 8 when fluid sprayed the passenger in exit-row seat 15A, according to the crew's ACARS message.",
+      "Delta told Paddle Your Own Kanoo that only a \"small amount\" of fluid touched the passenger's clothing, that he chose to continue, and that maintenance inspected and cleared the jet before takeoff.",
+      "The flight was not delayed leaving Minneapolis and landed a few minutes early, according to PYOK. Delta says it offered the passenger a \"gesture of goodwill.\"",
+      "On Jan. 18, Delta Flight 1307, another A220, returned to the gate at LaGuardia after deicing fluid got inside and reached a passenger; that flight left more than 3 hours late on a different aircraft."
+    ],
+    "body": [
+      "A Delta Air Lines passenger in an exit-row window seat was sprayed with deicing fluid that got into the cabin of an Airbus A220 at Minneapolis-St. Paul International Airport (MSP) on the evening of Dec. 8, Delta has confirmed. It is the second known case this year of deicing fluid reaching a passenger inside one of Delta's A220s.",
+      "The flight was Delta 1563 from Minneapolis to Chicago O'Hare, operated by A220-100 N128DU, according to AirLive and View from the Wing, which first reported the case on Dec. 22. The cockpit sent a message to Delta's operations center over ACARS, the aircraft's datalink, that was picked up and posted on Bluesky by the ACARS Drama account at 8:39 p.m. Central time (02:39 UTC on Dec. 9, which is why some reports give that date). It read: \"DURING DEICE IN MSP PAX IN EXIT ROW 15A WAS SPRAYED WITH DEICE FLUID PAX SAID HE WAS OK TO CONTINUE. CAN WE HAVE A RED COAT MEET US 15A.\" A Red Coat is a Delta customer service agent.",
+      "A Delta spokesperson told Paddle Your Own Kanoo (PYOK) that only a \"small amount\" of deicing fluid hit the passenger, making contact with their clothing. Flight attendants immediately offered to help, and the passenger voluntarily chose to continue the flight, the spokesperson said. Delta told PYOK that maintenance inspected the aircraft before takeoff and cleared it to continue, and that on arrival it offered the passenger a \"gesture of goodwill.\" PYOK reported that the fluid came in through the door and that the flight landed in Chicago a few minutes ahead of schedule.",
+      "View from the Wing, using flight-tracking data, reported that the jet spent about 14 minutes on the deicing pad before taking off from runway 17 about five minutes later. It said the weather at MSP was 38 degrees and clear at the time. Delta has not said how the fluid got past the door.",
+      "View from the Wing's Gary Leff pointed to the difference between a parked jet and one in flight: \"You don't have cabin pressure pushing the exit tight against its seal the way you do in flight. And you've got heated water and propylene glycol being sprayed under pressure in the other direction.\" He noted that Transport Canada warns that spraying at a door or hatch seal can force fluid inside, and that the usual technique for windows is to spray above them and let the fluid run down.",
+      "The earlier case came on Sunday, Jan. 18, at New York LaGuardia. Delta Flight 1307 to Jacksonville, also an A220, returned to the gate from the deicing pad after the pilot told air traffic control of a \"bunch of deicing fluid leak inside the aircraft and soak a passenger,\" according to View from the Wing. Delta told ABC7 New York at the time that the liquid was \"not hazardous,\" and later said that passenger was seated by the wing. Passengers moved to another A220 (N126DU in place of N109DU), and the flight left at 5:22 p.m., more than three hours after its scheduled 2:10 p.m. departure, View from the Wing reported.",
+      "The two cases were handled differently. In January the crew went back to the gate and the airline swapped aircraft; in December the passenger said he was fine, maintenance cleared the jet, and the flight left on time. Delta has not said whether it has changed deicing procedures for the A220 after either event."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "DURING DEICE IN MSP PAX IN EXIT ROW 15A WAS SPRAYED WITH DEICE FLUID PAX SAID HE WAS OK TO CONTINUE. CAN WE HAVE A RED COAT MEET US 15A",
+          "attribution": "Delta Flight 1563 crew",
+          "role": "ACARS message to Delta operations, Dec. 8, 2026, as posted by ACARS Drama on Bluesky"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Two deicing-fluid cabin leaks on Delta Airbus A220s in 2026. Sources: View from the Wing, AirLive, Paddle Your Own Kanoo, ABC7 New York, ACARS Drama.",
+          "headers": ["", "January", "December"],
+          "rows": [
+            ["Date", "Sun., Jan. 18", "Tue., Dec. 8 (evening)"],
+            ["Flight", "DL1307 LaGuardia to Jacksonville", "DL1563 Minneapolis to Chicago O'Hare"],
+            ["Aircraft", "A220 N109DU", "A220-100 N128DU"],
+            ["Passenger seat", "By the wing, per Delta", "Exit row 15A"],
+            ["What crew did", "Returned to gate, aircraft swap", "Continued after maintenance check"],
+            ["Delay", "More than 3 hours", "None; landed a few minutes early"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Paddle Your Own Kanoo: Second Delta passenger in less than a year covered in deicing fluid (Dec. 23, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/23/second-delta-air-passenger-in-less-than-a-year-covered-in-deicing-fluid-after-it-leaked-through-door-of-airbus-a220/"
+      },
+      {
+        "label": "View from the Wing: Delta passenger sprayed with deicing fluid in his exit row seat (Dec. 22, 2026)",
+        "url": "https://viewfromthewing.com/delta-air-lines-passenger-sprayed-with-deicing-fluid-in-his-exit-row-seat-the-plane-took-off-anyway/"
+      },
+      {
+        "label": "AirLive: Bizarre incident leaves Delta passenger sprayed with deicing fluid in Minneapolis (Dec. 22, 2026)",
+        "url": "https://airlive.net/stories/2026/12/22/bizarre-incident-leaves-delta-passenger-sprayed-with-deicing-fluid-in-minneapolis/"
+      },
+      { "label": "ACARS Drama (Bluesky): DL1563 air-to-ground message (Dec. 9, 2026 UTC)", "url": "https://bsky.app/profile/acarsdrama.bsky.social/post/3n47djbfpq22r" },
+      {
+        "label": "ABC7 New York: Delta flight returns to LaGuardia gate after de-icing fluid gets on passenger (Jan. 22, 2026)",
+        "url": "https://abc7ny.com/post/delta-air-lines-flight-returns-laguardia-airport-gate-de-icing-fluid-gets-passenger/18445538/"
+      },
+      { "label": "FAA Aircraft Registry: N128DU", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=128DU" }
+    ],
+    "imageCredit": {
+      "author": "ZLEA",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A220-171_(N129DU,_cn_50048)_(5-23-2023).jpg"
+    }
   }
 ]
