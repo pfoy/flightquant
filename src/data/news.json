@@ -15327,5 +15327,234 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A220-171_(N129DU,_cn_50048)_(5-23-2023).jpg"
     }
+  },
+  {
+    "slug": "ryanair-says-a-10-fare-rise-would-cover-a-1-billion-jump-in-fuel-costs",
+    "title": "Ryanair Says a 10% Fare Rise Would Cover a €1 Billion Jump in Fuel Costs",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-23T11:42:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/ryanair-says-a-10-fare-rise-would-cover-a-1-billion-jump-in-fuel-costs.jpg",
+    "imageAlt": "A Ryanair Boeing 737 parked on the ramp at Dublin Airport with a refuelling vehicle alongside",
+    "excerpt": "Ryanair CEO Michael O'Leary told reporters in Dublin on December 18 that fares are now rising faster than the airline forecast in November. With oil prices easing, the extra fuel bill for the year to March 2028 could be closer to €1 billion than the €2 billion Ryanair estimated, and a 10% rise in average fares would likely cover it.",
+    "keyTakeaways": [
+      "Ryanair now expects fares in the October-December quarter to rise by mid- to high-single digits year on year, up from the low- to mid-single digits it forecast in November.",
+      "On November 2 Ryanair estimated a roughly €2 billion increase in its fuel bill for fiscal 2028 (April 2027 to March 2028). FlightGlobal reports the rise could be closer to €1 billion if it hedges the rest of its fuel at favourable rates.",
+      "O'Leary said a 10% increase in average fares would likely cover the extra fuel cost, but he did not know whether fares would rise that much. He repeated that Ryanair will not add a fuel surcharge.",
+      "As of November 2, fiscal 2027 fuel was 80% hedged at $67 a barrel and fiscal 2028 was 25% covered at about $95. Ryanair reports third-quarter results in January."
+    ],
+    "body": [
+      "Ryanair expects to pass a bigger fuel bill on to passengers through higher fares next year, and it says fares are already rising faster than it planned. Speaking at a press conference in Dublin on December 18, 2026, chief executive Michael O'Leary said fares for the October-December quarter are now heading for a mid- to high-single-digit percentage increase over last year, FlightGlobal reported. In November Ryanair had expected a low- to mid-single-digit rise.",
+      "The fuel numbers have moved too. In its first-half results on November 2, Ryanair said it faced \"an estimated c.€2bn increase (based on current forward prices) in our FY28 fuel bill.\" Ryanair's fiscal 2028 runs from April 2027 to March 2028. Oil prices have eased since then, and FlightGlobal reports the increase could be closer to €1 billion if Ryanair can hedge its remaining fuel at favourable rates.",
+      "O'Leary said a 10% increase in average fares next financial year would likely cover the extra fuel cost, but that he did not know whether fares would rise that much, according to FlightGlobal. He also repeated that Ryanair \"will not levy a fuel surcharge,\" FlightGlobal reported, meaning any increase would show up in the base fare rather than as a separate line on the booking.",
+      "Most of this year's fuel is already locked in, so the bigger exposure is next year. Ryanair's November 2 release said fiscal 2027 jet fuel, the year ending March 2027, was 80% hedged at $67 a barrel, while fiscal 2028 was 25% covered at about $95 a barrel after the group added cover on recent price dips. Ryanair has not published updated hedging figures since then.",
+      "The higher fares come after a weak start to the year on price. Ryanair reported first-half profit after tax of €2.15 billion, down 15% from €2.54 billion, as traffic grew 6% while the average fare fell 4%. FlightGlobal reports fares fell 6% year on year in the first fiscal quarter and 2% in the second. In November Ryanair said fares for the December quarter were trending modestly ahead of last year, that it had \"zero Q4 visibility,\" and that it was too early to give profit guidance for fiscal 2027.",
+      "Part of the turnaround is supply. Ryanair had planned 4% passenger growth this winter but cut its schedule in September to limit its fuel exposure, and now expects winter traffic to be broadly flat, FlightGlobal reports. \"Everybody is taking out capacity and everybody's trying to get fares up,\" O'Leary said. Ryanair expects fiscal 2027 traffic of 214 million passengers and plans more than 220 million in fiscal 2028.",
+      "Costs elsewhere are also under review. Ryanair's half-year results warned that upcoming labour agreements may require temporary pay freezes, FlightGlobal notes.",
+      "The press conference was called for Ryanair's Dublin 2027 schedule. Ryanair announced 128 Dublin routes for next year, including 8 new ones (Bilbao, Catania, Lamezia, Oslo, Preveza, Pula, Rimini and Tangier), 3 more based aircraft and a $300 million investment, which it says will add 3 million passengers. The airline reports third-quarter results, covering October to December, in January."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Ryanair fare and fuel guidance, November vs. December 2026. Sources: Ryanair H1 FY27 results (Nov. 2, 2026); FlightGlobal on the Dec. 18 Dublin press conference.",
+          "headers": ["Item", "November 2026", "Dec. 18, 2026"],
+          "rows": [
+            ["Oct-Dec quarter fares, year on year", "Low- to mid-single-digit rise", "Mid- to high-single-digit rise"],
+            ["Extra FY28 fuel bill", "About €2 billion", "Closer to €1 billion"],
+            ["Fare rise to cover it", "Not given", "About 10%, per O'Leary"],
+            ["FY27 fuel hedged", "80% at $67/bbl", "Not updated"],
+            ["FY28 fuel hedged", "25% at about $95/bbl", "Not updated"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "Everybody is taking out capacity and everybody's trying to get fares up.",
+          "attribution": "Michael O'Leary",
+          "role": "Chief Executive, Ryanair (Dublin press conference, Dec. 18, 2026, as reported by FlightGlobal)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ryanair: H1 PAT falls 15% to €2.15bn as unhedged oil doubles, traffic grows 6% at lower fares (Nov. 2, 2026)",
+        "url": "https://corporate.ryanair.com/news/ryanair-h1-pat-falls-15-to-e2-15bn-as-unhedged-oil-doubles-traffic-grows-6-at-lower-fares/"
+      },
+      {
+        "label": "Ryanair: Record growth at Dublin for 2027 (Dec. 18, 2026)",
+        "url": "https://corporate.ryanair.com/news/ryanair-delivers-record-growth-at-dublin-followingiaas-15-cut-to-daas-high-fees-for-2027/"
+      },
+      {
+        "label": "FlightGlobal: Ryanair eyes 10% fare increase to cover fuel costs (Dec. 22, 2026)",
+        "url": "https://www.flightglobal.com/airlines/2026/12/ryanair-eyes-10-fare-increase-to-cover-fuel-costs/"
+      }
+    ],
+    "imageCredit": {
+      "author": "CAPTAIN RAJU",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryanair_(Dublin_Airport)_in_2025.03.jpg"
+    }
+  },
+  {
+    "slug": "singapore-jails-scoot-flyer-for-2-months-and-5-weeks-over-reclined-seat-punch",
+    "title": "Singapore Jails Scoot Flyer for 2 Months and 5 Weeks Over Reclined-Seat Punch",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-23T11:43:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/singapore-jails-scoot-flyer-for-2-months-and-5-weeks-over-reclined-seat-punch.jpg",
+    "imageAlt": "Scoot Airbus A320-232 9V-TRL taxiing at Singapore Changi Airport in 2025; the aircraft type on flight TR758 was not reported",
+    "imageCredit": {
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scoot_Airbus_A320_9V-TRL_Singapore_2025_(01).jpg"
+    },
+    "excerpt": "A Singapore court on Dec. 22 jailed a 29-year-old passenger for two months and five weeks after he punched the man in front of him for reclining his seat on a Scoot flight to Tiruchirappalli, India. The captain turned the plane back to Changi Airport, where the passenger also attacked a police officer.",
+    "keyTakeaways": [
+      "Amirtharaj David Inbaraj, 29, an Indian national working as a chef in the US, was sentenced on Dec. 22, 2026 to two months and five weeks in jail.",
+      "He pleaded guilty to two charges: voluntarily causing hurt, and voluntarily causing hurt to a public servant. A third assault charge was taken into consideration.",
+      "About 10 minutes after take-off on Scoot flight TR758 from Singapore to Tiruchirappalli, he punched a 36-year-old passenger over the right eye and on the back of the head after the man reclined his seat.",
+      "The captain turned back, and the flight landed at Changi at about 11:40 p.m., roughly an hour after take-off. At the airport he slapped a second passenger and grabbed a police officer by the neck."
+    ],
+    "body": [
+      "A Singapore court on Tuesday, Dec. 22, 2026, sentenced Amirtharaj David Inbaraj, 29, to two months and five weeks in jail for assaulting two passengers and a police officer after an argument over a reclined seat on a Scoot flight, according to Asianet Newsable and Daily Jagran. Inbaraj, an Indian national who was working as a chef in the US, pleaded guilty to one charge of voluntarily causing hurt and one of voluntarily causing hurt to a public servant. A third assault charge was taken into consideration at sentencing.",
+      "Inbaraj had flown into Singapore from Seattle and boarded a connecting Scoot flight, TR758, to Tiruchirappalli in Tamil Nadu, according to Daily Jagran and Asianet Newsable, which put the flight on Sept. 20. About 10 minutes after take-off, Murugesan Rajesh, 36, an Indian national working in Singapore who was seated in front of Inbaraj, reclined his seat. Inbaraj asked him to put it upright. When Rajesh kept it reclined, Inbaraj shook the seat and grabbed Rajesh's arm through the gap between the seats, both outlets reported.",
+      "When Rajesh stood up to confront him, Inbaraj punched him over the right eye and on the back of the head. The captain turned the aircraft around, and it landed back at Changi Airport at about 11:40 p.m., roughly an hour after it took off, Asianet Newsable and Daily Jagran reported. Another passenger who had turned around to watch was slapped on the chin.",
+      "The assaults did not end on the plane. In a holding room at Changi, Inbaraj grabbed a police officer's lanyard and neck and pushed him against a wall until other officers stepped in. The officer was taken to Changi General Hospital with redness on his neck and a cut on his index finger. Deputy Public Prosecutor Stephen Yeo handled the case, Asianet Newsable reported.",
+      "Inbaraj told officers he had anger management and sleep deprivation issues, Asianet Newsable reported. He was assessed at Singapore's Institute of Mental Health, where he was admitted from Sept. 21 to 29, and diagnosed with an acute reaction to situational stress, a temporary condition. The court heard that it appeared to have developed from sleep deprivation during prolonged air travel, Daily Jagran reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Case facts. Sources: Asianet Newsable and Daily Jagran (Dec. 22-23, 2026).",
+          "headers": ["Item", "Detail"],
+          "rows": [
+            ["Defendant", "Amirtharaj David Inbaraj, 29, Indian national"],
+            ["Flight", "Scoot TR758, Singapore to Tiruchirappalli"],
+            ["Flight date", "Sept. 20, 2026"],
+            [
+              "Trigger",
+              "Passenger in front reclined seat about 10 min after take-off"
+            ],
+            ["Diversion", "Returned to Changi, landed about 11:40 p.m."],
+            ["Victims", "2 passengers and 1 police officer"],
+            [
+              "Charges admitted",
+              "2 counts of voluntarily causing hurt (1 against a public servant)"
+            ],
+            ["Taken into consideration", "1 further assault charge"],
+            ["Sentence (Dec. 22)", "2 months and 5 weeks in jail"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "Asianet Newsable: Singapore Jails Indian Man After Seat Reclining Dispute on Scoot Flight (Dec. 23, 2026)",
+        "url": "https://newsable.asianetnews.com/world/singapore-jails-indian-man-scoot-flight-seat-reclining-dispute-articleshow-n9b993u"
+      },
+      {
+        "label": "Daily Jagran: Indian Man Punches Passenger Over Reclined Seat On Singapore Flight, Gets 2-Month Jail Term (Dec. 22, 2026)",
+        "url": "https://www.thedailyjagran.com/world/news/indian-jailed-for-scoot-flight-assault-over-reclined-seat-10340954"
+      }
+    ]
+  },
+  {
+    "slug": "eva-air-approves-up-to-6-76-billion-boeing-order-for-16-787-9-dreamliners",
+    "title": "EVA Air Approves Up to $6.76 Billion Boeing Order for 16 787-9 Dreamliners",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-23T11:45:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/eva-air-approves-up-to-6-76-billion-boeing-order-for-16-787-9-dreamliners.jpg",
+    "imageAlt": "EVA Air Boeing 787-9 B-17882 at Taiwan Taoyuan International Airport, January 2026",
+    "excerpt": "EVA Air's board on Dec. 23 approved buying 16 Boeing 787-9 Dreamliners for no more than US$6.757 billion, the Taiwanese carrier told the Taiwan Stock Exchange. The same meeting cleared GE GEnx spare engines, taking the two deals to a combined ceiling of US$6.996 billion.",
+    "keyTakeaways": [
+      "EVA Air's board approved 16 Boeing 787-9s on Dec. 23, 2026, at a total value of no more than US$6.757 billion, or about NT$223.7 billion at NT$33.10 per dollar, according to its stock exchange filing and the United Daily News.",
+      "A second filing covers 4 GE GEnx-1B74/75 spare engines for up to US$239 million: 1 approved on Aug. 13, 2026 and 3 more approved on Dec. 23.",
+      "Together the two approvals are capped at US$6.996 billion. The filings do not give delivery dates, payment terms or a per-aircraft price.",
+      "EVA flies 23 Boeing 787s today (13 787-10s and 10 787-9s) with 11 more awaiting delivery, the Liberty Times reported. The new order would take its 787 fleet to 50."
+    ],
+    "body": [
+      "EVA Air's board of directors on Dec. 23, 2026 approved the purchase of 16 Boeing 787-9 Dreamliners, the Taiwanese carrier said in a material information filing posted to the Taiwan Stock Exchange's Market Observation Post System at 4:37 p.m. Taipei time. The filing lists the counterparty as The Boeing Company, which it says is not a related party, and puts the total transaction value at no more than US$6.757 billion. The price was negotiated with reference to market prices, the board made the decision, and the audit committee approved it the same day with no director objecting, according to the filing.",
+      "The filing says little else. Delivery and payment terms are listed only as \"according to the contract,\" and the stated purpose is operational needs. It gives no delivery schedule, no per-aircraft price and no engine choice for the jets. Spread evenly, the US$6.757 billion ceiling works out to about US$422 million per aircraft, a FlightQuant calculation on the maximum figure, not a disclosed price. Taiwan's United Daily News converted the ceiling to about NT$223.7 billion at the Dec. 23 exchange rate of NT$33.10 per U.S. dollar.",
+      "Five minutes later, at 4:42 p.m., EVA filed a second notice covering 4 GE GEnx-1B74/75 spare engines from General Electric Company, with a total value of no more than US$239 million. The filing explains that the board had already approved 1 such engine on Aug. 13, 2026, a deal too small to require disclosure on its own. Adding the 3 engines approved on Dec. 23 pushed the cumulative purchases from the same supplier within a year over the reporting threshold. The Liberty Times reported that the spares are meant to support engine rotation for the larger 787 fleet. Combined, the aircraft and engine approvals are capped at US$6.996 billion, or about NT$231.6 billion, according to the United Daily News.",
+      "The GEnx-1B is one of 2 engine options on the 787, alongside the Rolls-Royce Trent 1000. FlightGlobal has reported that EVA's existing 787 fleet uses both. EVA's filings do not say which engine the 16 new aircraft will carry.",
+      "EVA said the order is meant to strengthen its competitiveness and meet continued growth in long-haul demand, the Liberty Times reported. According to that report, EVA currently operates 80 passenger aircraft and 9 freighters. Its 787 fleet stands at 23 aircraft, made up of 13 787-10s and 10 787-9s, with 11 more 787s still awaiting delivery, which would bring the fleet to 34 by 2033. Adding the 16 new jets would take EVA to 50 787s. The paper also cited EVA's claim that the 787 burns more than 20% less fuel than older aircraft, which it tied to the airline's 2050 net-zero target.",
+      "The order is EVA's second 787-9 approval in a year. On Dec. 26, 2025, its board approved 4 787-9s valued at up to US$1.94 billion, along with lease renewals on 4 Boeing 777-300ERs and cabin upgrades for 6 777-300ERs worth up to US$152 million, FlightGlobal reported at the time. The latest filing is about 3.5 times the value of that deal by its ceiling, a FlightQuant calculation.",
+      "As of publication, Boeing's newsroom had not posted a release on the EVA deal; its most recent order announcement was UPS's order for 20 777 and 777-8 freighters on Dec. 17. A board approval disclosed in a Taiwan filing is not the same as a firm order recorded on Boeing's books, and EVA's English-language newsroom could not be reached."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "EVA Air board approvals of Dec. 23, 2026. Source: EVA Air (2618) material information filings, Taiwan Stock Exchange Market Observation Post System, Dec. 23, 2026; NT$ conversion at NT$33.10 per US$ per United Daily News.",
+          "headers": ["Item", "Supplier", "Quantity", "Ceiling (US$)", "Approx. NT$"],
+          "rows": [
+            ["Boeing 787-9 aircraft", "The Boeing Company", "16", "6.757 billion", "223.7 billion"],
+            ["GEnx-1B74/75 spare engines", "General Electric Company", "4 (1 approved Aug. 13, 3 on Dec. 23)", "239 million", "7.9 billion"],
+            ["Combined", "", "", "6.996 billion", "231.6 billion"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "EVA Air Boeing 787-9 B-17881 taking off from Taiwan Taoyuan International Airport",
+          "caption": "EVA Air Boeing 787-9 B-17881 takes off from Taiwan Taoyuan International Airport in May 2026. The board has now approved 16 more of the type.",
+          "source": "Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:EVA_Air_Boeing_787_B-17881_Taiwan_Taoyuan_2026_(01).jpg",
+          "src": "/images/news/fig/eva-air-approves-up-to-6-76-billion-boeing-order-for-16-787-9-dreamliners-2.jpg"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "EVA Air Boeing 787 fleet path. Source: Liberty Times, Dec. 23, 2026, citing EVA Air; the 50 total adds the 16-aircraft approval to the 34 and is FlightQuant's calculation.",
+          "headers": ["Stage", "787-9", "787-10", "Total 787s"],
+          "rows": [
+            ["In service, Dec. 2026", "10", "13", "23"],
+            ["Awaiting delivery (before this order)", "Not broken out", "Not broken out", "11"],
+            ["Planned fleet by 2033", "Not broken out", "Not broken out", "34"],
+            ["New order (Dec. 23 approval)", "16", "0", "16"],
+            ["Fleet after new order", "Not broken out", "Not broken out", "50"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EVA Air (2618): Material information filing on purchase of 16 787-9 aircraft, Taiwan Stock Exchange MOPS (Dec. 23, 2026, 16:37)",
+        "url": "https://mopsov.twse.com.tw/mops/web/t05st01"
+      },
+      {
+        "label": "EVA Air (2618): Material information filing on purchase of 4 GEnx-1B74/75 spare engines, Taiwan Stock Exchange MOPS (Dec. 23, 2026, 16:42)",
+        "url": "https://mopsov.twse.com.tw/mops/web/t05st01"
+      },
+      { "label": "Liberty Times: EVA Air spends NT$223.6 billion on 16 Boeing 787-9s (Dec. 23, 2026)", "url": "https://ec.ltn.com.tw/article/breakingnews/5681898" },
+      { "label": "United Daily News: EVA Air approves over NT$230 billion aircraft purchase (Dec. 23, 2026)", "url": "https://udn.com/news/story/7241/9958403" },
+      {
+        "label": "FlightGlobal: EVA Air board approves 787-9 purchase plus 777-300ER leases and upgrades (Dec. 28, 2025)",
+        "url": "https://www.flightglobal.com/airlines/eva-air-board-approves-787-9-purchase-plus-777-300er-leases-and-upgrades/165807.article"
+      },
+      {
+        "label": "AVIATOR: EVA Air approves purchase of 16 B787-9 aircraft and four GEnx spare engines (Dec. 23, 2026)",
+        "url": "https://aviator.aero/press/eva-air-approves-purchase-of-16-b787-9-aircraft-and-four-genx-spare-engines"
+      },
+      { "label": "Boeing: News releases and statements (checked Dec. 23, 2026)", "url": "https://boeing.mediaroom.com/news-releases-statements" }
+    ],
+    "imageCredit": {
+      "author": "Steven Byles from Yokohama, Japan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EVA_Air_B787-9_B-17882_l_TPE_RCTP_l_11-JAN-2026_(55053433820).jpg"
+    }
   }
 ]
