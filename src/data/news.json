@@ -2295,7 +2295,7 @@
       {
         "after": 1,
         "table": {
-          "caption": "Air Canada Boeing 787-10 (C-GAGC): Cabin & Fleet Snapshot",
+          "caption": "Air Canada Boeing 787-10 (C-GAGC): cabin and fleet snapshot. Sources: Boeing delivery confirmation via Air Data News (Dec. 20, 2026), The Points Guy; Tokyo routes per Air Canada's schedule filing as reported by Prince of Travel (Dec. 10, 2026).",
           "headers": ["Category", "Verified Detail"],
           "rows": [
             ["First Aircraft & Handover", "Boeing 787-10 (C-GAGC); Boeing confirmed Dec. 19, 2026"],
@@ -2306,11 +2306,10 @@
               "42 Business (incl. 4 Signature Plus suites), 28 Prem. Economy, 262 Economy"
             ],
             [
-              "Initial Long-Haul Routes",
-              "Toronto-London Heathrow (Feb. 19, 2027); Toronto-Frankfurt (Mar. 1)"
+              "Initial routes from Toronto",
+              "London Heathrow (Feb. 19, 2027), Frankfurt (Mar. 1), Tokyo Narita (July 1, 3x weekly), Tokyo Haneda (Sept. 7, daily)"
             ]
-          ],
-          "footnote": "Sources: Boeing delivery confirmation via Air Data News (Dec. 20, 2026) and The Points Guy."
+          ]
         }
       },
       {
@@ -2321,7 +2320,9 @@
             { "date": "Sept. 2023", "title": "787-10 order placed", "detail": "Air Canada orders largest Dreamliner variant, initially targeting Q4 2025." },
             { "date": "Dec. 19, 2026", "title": "First jet handed over", "detail": "Boeing confirms delivery of C-GAGC after Everett-San Antonio ferry." },
             { "date": "Feb. 19, 2027", "title": "London Heathrow debut", "detail": "First scheduled transatlantic flight departs Toronto Pearson (YYZ) for LHR." },
-            { "date": "Mar. 1, 2027", "title": "Frankfurt service launches", "detail": "Second scheduled European 787-10 corridor enters operation." }
+            { "date": "Mar. 1, 2027", "title": "Frankfurt service launches", "detail": "Second scheduled European 787-10 corridor enters operation." },
+            { "date": "July 1, 2027", "title": "Tokyo Narita", "detail": "Toronto-Narita three times a week (Tue, Thu, Sat from Toronto), per Air Canada's schedule filing." },
+            { "date": "Sept. 7, 2027", "title": "Tokyo Haneda", "detail": "Daily Toronto-Haneda, with the 787-10 replacing the larger Boeing 777-300ER on the route." }
           ]
         }
       },
@@ -2340,14 +2341,21 @@
       {
         "label": "Air Data News: Air Canada Completes Boeing Dreamliner Family With First 787-10",
         "url": "https://www.airdatanews.com/air-canada-completes-boeing-dreamliner-family-with-first-787-10-delivery/"
-      }
+      },
+      { "label": "Prince of Travel: Air Canada's first Boeing 787-10 routes (Dec. 10, 2026)", "url": "https://princeoftravel.com/news/air-canada-boeing-787-10-first-routes/" }
     ],
     "imageCredit": {
       "author": "Hollywoodcory",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_Canada_Boeing_787-9.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-23",
+        "text": "Air Canada's schedule filing also puts the 787-10 on two Tokyo routes from Toronto in 2027: Narita three times a week (Tuesday, Thursday and Saturday from Toronto) from July 1, and Haneda daily from Sept. 7, where it replaces the larger Boeing 777-300ER, Prince of Travel reported. The London flights run as AC854/855, switch to AC852/857 from March 28 and return to AC854/855 from Sept. 7; the Frankfurt start depends on a second 787-10 arriving in time."
+      }
+    ]
   },
   {
     "slug": "delta-a321neo-diverts-to-raleigh-after-turbulence-triggers-overspeed",
@@ -13303,6 +13311,15 @@
       {
         "label": "The Contrail: Four Big Airlines Waive Change Fees Ahead of Christmas Storm (updated Dec. 22, 2026)",
         "url": "https://www.thecontrail.org/four-big-airlines-waive-change-fees-ahead-of-christmas-storm/"
+      },
+      {
+        "label": "NBC News: Christmas storm snarls holiday travel with deadly tornadoes and blizzards (Dec. 23, 2026, updated 9:10 a.m. ET)",
+        "url": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100"
+      },
+      { "label": "The Contrail: Dec. 23 Will Be the Busiest Day to Fly This Year, With More Than 49,000 Flights", "url": "https://www.thecontrail.org/busiest-day-to-fly-christmas-2026/" },
+      {
+        "label": "ABC7 New York: Christmas Eve storm live updates, flood watch and strong winds for NYC area (Dec. 23, 2026)",
+        "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/"
       }
     ],
     "imageCredit": {
@@ -13319,6 +13336,10 @@
       {
         "date": "2026-12-22",
         "text": "United has now posted a waiver too, The Contrail reports: an East Coast severe-weather alert for 7 Northeast airports (Newark, JFK, LaGuardia, Boston, Philadelphia, Hartford and Providence) covering Thursday, Dec. 24 travel on tickets bought by Dec. 21. United waives change fees and fare differences for a new United flight in the same cabin between the same cities departing Dec. 22-25. It is narrower than its rivals' waivers: it leaves out Wednesday, Dec. 23 and its Chicago O'Hare hub, and the free rebooking window ends on Christmas Day. We could not check United's own page (united.com times out for us)."
+      },
+      {
+        "date": "2026-12-23",
+        "text": "As of 8:30 a.m. ET Wednesday, FlightAware showed 126 domestic flights canceled and 1,758 delayed, NBC News reported, on what it called the busiest day for Christmas air travel, with almost 50,000 flights scheduled; NBC listed Des Moines, Kansas City and Seattle-Tacoma among the airports hit hardest so far. The \"busiest in 20 years\" claim comes from the Transportation Department: Secretary Sean Duffy has called this one of the busiest holiday seasons for flying in 20 years, according to The Contrail, which also reported late Tuesday that the FAA confirmed it is suspending scheduled maintenance and FAA-managed construction, installation, removal and renovation projects from Dec. 23 through Dec. 28, with narrow exceptions for its new air traffic control system, and expects no copper-to-fiber telecom conversions over the two holiday weeks. At 9:12 a.m. ET, the FAA's airspace status page showed no ground stops or ground delay programs at any U.S. airport, but it did show a thunderstorm flow program across north Florida averaging 1 hour 5 minutes of delay from 10 a.m. ET. NBC News said a tornado watch covered the Florida Panhandle until 1 p.m. ET and could reach southern Alabama and Georgia, with severe storms expected in the Carolinas later Wednesday. In New York, ABC7 New York said wind advisories cover New York City, Nassau County, the Jersey Shore and coastal Connecticut, with gusts of 40 to 50 mph and the worst conditions from late Wednesday night through midday Thursday. We found no new airline storm waivers beyond those listed above as of Wednesday morning; The Contrail's waiver tracker was last updated at 11:20 p.m. ET Tuesday."
       }
     ]
   },
@@ -15836,6 +15857,81 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_777-200_at_DFW_(30191476254).jpg"
+    }
+  },
+  {
+    "slug": "border-police-outage-leaves-paris-roissy-flyers-in-90-minute-passport-lines",
+    "title": "Border Police Outage Leaves Paris Roissy Flyers in 90-Minute Passport Lines",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-23T14:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/border-police-outage-leaves-paris-roissy-flyers-in-90-minute-passport-lines.jpg",
+    "imageAlt": "Terminal 2E at Paris-Charles de Gaulle Airport, photographed in 2012",
+    "excerpt": "A nationwide failure of the French border police's passport control system on the morning of Dec. 23 knocked out automated gates at Paris-Charles de Gaulle and Orly, with waits of up to 90 minutes at Roissy. Air France said about ten of its flights left late; airport operator Groupe ADP said no airline had reported a delay to it.",
+    "keyTakeaways": [
+      "The French border police (PAF) control system failed nationwide around 6:30 a.m. on Wednesday, Dec. 23, according to Groupe ADP, and checks were back to normal by 8:30 a.m.",
+      "Passport waits reached up to 90 minutes at Paris-Charles de Gaulle (Roissy) and up to 30 minutes at Orly, according to Sortiraparis and The Local.",
+      "Air France told TF1info that about ten of its flights departed late, including a Rabat flight that waited for passengers stuck at the checks. ADP said no airline had reported an outage-related delay to it.",
+      "The cause has not been disclosed; ADP referred questions to the border police."
+    ],
+    "body": [
+      "A nationwide outage of the French border police's passport control system slowed departures and arrivals at both Paris airports on the morning of Wednesday, Dec. 23, two days before Christmas. The incident began at about 6:30 a.m. Paris time, according to Groupe ADP, which runs Paris-Charles de Gaulle (Roissy) and Paris-Orly. The Local reported that the automated passport gates failed at both airports and border officers went back to checking passports by hand.",
+      "Waits at passport control reached up to 90 minutes at Charles de Gaulle and up to 30 minutes at Orly, according to Sortiraparis and The Local. Checks resumed as normal at 8:30 a.m., about two hours after the failure began, but The Local reported that the queues took several hours to clear. Travelers posting on social media described long lines and out-of-service gates at Roissy.",
+      "The effect on flights depends on who is asked. Air France told TF1info that about ten of its flights departed late, and that its flight to Rabat waited for passengers held up at the checks, according to Sortiraparis, which cited the TF1info report. Groupe ADP said no airline had reported to it a flight delayed by the outage and that it had received no reports of passengers left behind. No count of cancellations has been published.",
+      "The cause has not been made public. ADP referred the question to the police aux frontieres (PAF), the border police that runs the system, according to Sortiraparis. The Local said it was unclear whether the failure was a cyberattack or a technical fault; neither the border police nor the Interior Ministry had given a cause in the reports we read.",
+      "Paris airports have had similar failures before. On March 4, 2023, Paris Airports described a national breakdown of the border police system that hit departure and arrival checkpoints at both airports, and the Interior Ministry told AFP the system was working again by 2 p.m., according to The Local. Sortiraparis also listed an earlier outage on June 1, 2022.",
+      "For passengers whose flights did leave late, EU Regulation 261/2004 applies to departures from Paris on any airline. Airlines owe meals and refreshments once a delay reaches 2, 3 or 4 hours depending on flight distance, and cash compensation of EUR 250, 400 or 600 when the flight arrives at least 3 hours late, unless the airline shows extraordinary circumstances. Sortiraparis noted that a missed flight caused by queues at the checks is not covered by compensation, since the flight itself was not delayed. In France, going to a mediator before taking an airline to court has been mandatory since Feb. 7, 2026, according to Sortiraparis, citing Service-Public.",
+      "These are the facts as of the afternoon of Dec. 23, Paris time. FlightQuant will update this story if ADP, the border police or the Interior Ministry give a cause or a fuller count of affected flights."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Dec. 23, 2026 border control outage at Paris airports. Times are Paris time (CET). Sources: Groupe ADP via Sortiraparis; The Local; Air France via TF1info.",
+          "headers": ["Item", "Charles de Gaulle (Roissy)", "Orly"],
+          "rows": [
+            ["Failure began", "About 6:30 a.m.", "About 6:30 a.m."],
+            ["Checks back to normal", "8:30 a.m.", "8:30 a.m."],
+            ["Peak passport wait", "Up to 90 minutes", "Up to 30 minutes"],
+            ["Automated gates", "Out of service", "Out of service"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "EU261 rights on a delayed departure from Paris, by flight distance. Compensation applies when arrival is at least 3 hours late, unless extraordinary circumstances. Source: Regulation (EC) No 261/2004, Articles 6 and 7 (EUR-Lex).",
+          "headers": ["Flight distance", "Meals and refreshments from", "Compensation"],
+          "rows": [
+            ["Up to 1,500 km", "2 hours", "EUR 250"],
+            ["1,500 to 3,500 km, or any intra-EU flight over 1,500 km", "3 hours", "EUR 400"],
+            ["Over 3,500 km, outside the EU", "4 hours", "EUR 600 (EUR 300 if arrival delay is 3 to 4 hours)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Sortiraparis: Outage at Paris airports, Roissy and Orly affected ahead of Christmas (updated Dec. 23, 2026)",
+        "url": "https://www.sortiraparis.com/en/news/in-paris/articles/362212-outage-affects-paris-s-roissy-and-orly-airports-ahead-of-christmas"
+      },
+      {
+        "label": "Sortiraparis: Panne dans les aeroports de Paris, Roissy et Orly touches avant Noel (Dec. 23, 2026)",
+        "url": "https://www.sortiraparis.com/actualites/a-paris/articles/362212-panne-dans-les-aeroports-de-paris-roissy-et-orly-touches-avant-noel"
+      },
+      {
+        "label": "The Local France: 'Massive queues' at Paris airports due to IT failure (Dec. 23, 2026)",
+        "url": "https://www.thelocal.fr/20261223/massive-queues-at-paris-airports-due-to-it-failure"
+      },
+      { "label": "The Local France: Paris airports hit by border control IT outage (March 4, 2023)", "url": "https://www.thelocal.fr/20230304/paris-airports-hit-by-border-control-it-outage" },
+      { "label": "EUR-Lex: Regulation (EC) No 261/2004", "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261" }
+    ],
+    "imageCredit": {
+      "author": "ProtoplasmaKid",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris-Charles_de_Gaulle_Airport_-_Terminal_2E.JPG"
     }
   }
 ]
