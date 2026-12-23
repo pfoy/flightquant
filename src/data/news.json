@@ -13324,7 +13324,10 @@
       {
         "label": "ABC7 New York: Christmas Eve storm live updates, flood watch and strong winds for NYC area (Dec. 23, 2026)",
         "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/"
-      }
+      },
+      { "label": "The Weather Channel live blog (weather.com)", "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates" },
+      { "label": "NBC News live blog", "url": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126" },
+      { "label": "Live and Let's Fly", "url": "https://liveandletsfly.com/jetblue-christmas-employee-incentives/" }
     ],
     "imageCredit": {
       "author": "redlegsfan21 from Vandalia, OH, United States",
@@ -13344,6 +13347,10 @@
       {
         "date": "2026-12-23",
         "text": "As of 8:30 a.m. ET Wednesday, FlightAware showed 126 domestic flights canceled and 1,758 delayed, NBC News reported, on what it called the busiest day for Christmas air travel, with almost 50,000 flights scheduled; NBC listed Des Moines, Kansas City and Seattle-Tacoma among the airports hit hardest so far. The \"busiest in 20 years\" claim comes from the Transportation Department: Secretary Sean Duffy has called this one of the busiest holiday seasons for flying in 20 years, according to The Contrail, which also reported late Tuesday that the FAA confirmed it is suspending scheduled maintenance and FAA-managed construction, installation, removal and renovation projects from Dec. 23 through Dec. 28, with narrow exceptions for its new air traffic control system, and expects no copper-to-fiber telecom conversions over the two holiday weeks. At 9:12 a.m. ET, the FAA's airspace status page showed no ground stops or ground delay programs at any U.S. airport, but it did show a thunderstorm flow program across north Florida averaging 1 hour 5 minutes of delay from 10 a.m. ET. NBC News said a tornado watch covered the Florida Panhandle until 1 p.m. ET and could reach southern Alabama and Georgia, with severe storms expected in the Carolinas later Wednesday. In New York, ABC7 New York said wind advisories cover New York City, Nassau County, the Jersey Shore and coastal Connecticut, with gusts of 40 to 50 mph and the worst conditions from late Wednesday night through midday Thursday. We found no new airline storm waivers beyond those listed above as of Wednesday morning; The Contrail's waiver tracker was last updated at 11:20 p.m. ET Tuesday."
+      },
+      {
+        "date": "2026-12-23",
+        "text": "By 12:13 p.m. ET Wednesday, more than 3,400 U.S. flights had been delayed and 166 canceled, according to FlightAware data cited by The Weather Channel, which named Iowa, Orlando and Kansas City among the hardest-hit areas (NBC News had 165 cancellations and more than 3,000 domestic delays at 11:46 a.m. ET). The Weather Channel said Chicago O'Hare and Midway, Indianapolis, Louisville and Nashville could see severe storms Wednesday night, and Charlotte, JFK, LaGuardia, Newark, Boston and Philadelphia strong winds and thunderstorms on Thursday. At 12:43 p.m. ET, the FAA's airspace status page showed a ground delay program at Minneapolis-St. Paul for snow and ice, averaging 2 hours 14 minutes and up to 4 hours 17 minutes, while the north Florida thunderstorm program was averaging 1 hour 5 minutes and Orlando and Miami departures were running 16 to 30 minutes late. The Weather Channel's waiver roundup describes United's waiver as now covering East, Southeast and Iowa locations, with travel rebooked by Dec. 25, and JetBlue's as covering Florida and East Coast flights on Dec. 23 and 24. Separately, Live and Let's Fly reports, citing posts by JonNYC on X about an internal JetBlue email, that JetBlue is offering employees a $250,000 lottery (five $10,000 prizes in each of five workgroups) for perfect attendance from Dec. 18 through Jan. 5, plus double pay for flight attendants who pick up open trips on days off; JetBlue has not confirmed it publicly."
       }
     ]
   },
@@ -15936,6 +15943,120 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris-Charles_de_Gaulle_Airport_-_Terminal_2E.JPG"
+    }
+  },
+  {
+    "slug": "detroit-airport-authority-sues-tsa-to-pull-trump-accounts-ads-within-24-hours",
+    "title": "Detroit Airport Authority Sues TSA to Pull Trump Accounts Ads Within 24 Hours",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-23T17:49:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/detroit-airport-authority-sues-tsa-to-pull-trump-accounts-ads-within-24-hours.jpg",
+    "imageAlt": "Travelers walk along Concourse A of the McNamara Terminal at Detroit Metropolitan Wayne County Airport beneath the ExpressTram, near gates A31 and A34",
+    "excerpt": "The Wayne County Airport Authority, which runs Detroit Metropolitan Wayne County Airport (DTW), sued the United States, TSA and the General Services Administration on Dec. 21, 2026 over freestanding displays promoting the federal \"Trump Accounts\" program near security checkpoints. It wants a court to order them removed within 24 hours and is not seeking money damages.",
+    "keyTakeaways": [
+      "The authority filed an 81-page lawsuit on Dec. 21, 2026 in the U.S. District Court for the Eastern District of Michigan against the United States, TSA and the GSA, according to WDIV ClickOnDetroit. About 60 pages are supporting documents and photos, according to CBS Detroit.",
+      "It argues the displays exceed the agencies' legal authority, violate the Administrative Procedure Act and TSA's lease, and create a safety hazard by inviting travelers to stop and scan QR codes near crowded checkpoints.",
+      "It seeks a temporary restraining order, then a permanent injunction, with the displays removed within 24 hours of a court order. A Dec. 18, 5 p.m. removal deadline the authority set passed without action, according to the lawsuit as reported by WDIV.",
+      "Trump Accounts carry a $1,000 federal contribution for U.S.-citizen children born from Jan. 1, 2025 through Dec. 31, 2028 with a valid Social Security number; parents must elect it on IRS Form 4547, according to the IRS."
+    ],
+    "body": [
+      "The operator of Detroit Metropolitan Wayne County Airport (DTW) has gone to federal court to get promotional displays for the government's \"Trump Accounts\" program out of its terminals. The Wayne County Airport Authority filed an 81-page lawsuit on Dec. 21, 2026 against the United States, the Transportation Security Administration and the U.S. General Services Administration, according to WDIV ClickOnDetroit. The case, Wayne County Airport Authority v. United States of America et al., is in the U.S. District Court for the Eastern District of Michigan, according to Bloomberg Law. About 60 of the 81 pages are supporting documents and photos, CBS Detroit reported.",
+      "The displays are freestanding signs that went up in walkways and thoroughfares at DTW in early December, according to WDIV. They carry a QR code that travelers can scan to open or claim an account. The authority believes TSA, the GSA, or both placed them or had them placed. View from the Wing reported that one banner reads \"Trump Accounts. Opened by us. Claimed by you. Your Child's Trump Account Has Been Created.\" The airport has since put up its own signs saying the ads \"do not reflect an endorsement\" by the authority, according to CBS Detroit.",
+      "The authority's core argument is that the agencies had no power to put the displays there. \"Congress created TSA for one purpose: transportation security,\" the complaint says, according to WDIV. It adds: \"Nothing in either agency's organic statutes or appropriations authorizes it to market a Department of the Treasury program.\" The lawsuit says the authority controls all advertising at DTW through its own advertising program, and that the space given to TSA and the GSA was only for posting federal conduct rules, after coordinating with the authority. According to CBS Detroit, it also says Treasury did not reimburse either agency, and the defendants did not coordinate with the authority, seek approval or pay a fee.",
+      "Board Chair Lisa Canada said in a written statement that the \"signage promoting Federal investment accounts violates the terms of TSA's lease agreement\" and the Administrative Procedure Act, because it has nothing to do with safety or security. The suit also says the ads \"threaten the integrity and legal defensibility\" of the authority's non-public advertising forum, according to CBS Detroit. The authority's Uniform Advertising Standards bar ads that take positions on public debates or imply the authority's endorsement.",
+      "The authority also raises security. \"The Displays remain in place during the busiest travel period of the year,\" the lawsuit says, according to WDIV. \"They invite travelers to stop and scan QR codes in crowded areas approaching the security checkpoints.\" The authority had demanded in writing that the government remove the displays by 5 p.m. on Dec. 18, and the lawsuit says that deadline passed without action.",
+      "The authority is not asking for money. It wants a temporary restraining order and then a permanent injunction barring federal officials from advertising the accounts at the airport, with the displays removed within 24 hours of a court order, according to CBS Detroit and WDIV. View from the Wing reported that the authority also wants the agencies barred from showing any other advertising or promotional content unrelated to transportation security at DTW, and that the authority is not suing over the lease itself because federal contract disputes generally belong in a different court. No ruling on the request had been reported as of Dec. 23.",
+      "The White House pushed back. Spokesperson Matthew Middleton told CBS Detroit that \"The American Dream shouldn't be something airport bureaucrats in Wayne County get to censor.\" No response from TSA, the Department of Homeland Security or the GSA was reported by the outlets FlightQuant reviewed.",
+      "The suit follows a Dec. 16 letter from Democratic Reps. Debbie Dingell, Rashida Tlaib and Shri Thanedar to Homeland Security Secretary Markwayne Mullin about Trump Accounts videos playing on checkpoint monitors in TSA-leased space at DTW. The lawmakers wrote that \"TSA advertising within airports must be legally and operationally tied to its safety and security mission,\" cited the Hatch Act, and said DHS \"should immediately remove the display of these videos from TSA checkpoints at DTW.\" They asked nine questions, including whether DHS funds paid for the ads and whether they are airing at other airports, with answers due by Jan. 4, 2027. In October 2025 the authority asked TSA to stop playing a video of then-Homeland Security Secretary Kristi Noem blaming Democrats for a government shutdown, CBS Detroit reported.",
+      "Trump Accounts were created under the 2025 One Big Beautiful Bill Act. According to the IRS, a child qualifies for the $1,000 federal contribution if the child is a U.S. citizen born between Jan. 1, 2025 and Dec. 31, 2028 with a valid Social Security number. Treasury began automatically opening accounts for eligible children on Oct. 1, 2026, but parents must still claim the account and elect the $1,000 on Form 4547, through the Trump Accounts app or website or their IRS online account. The lawsuit describes the accounts as held by Robinhood Securities, LLC as trustee and invested in ETFs sponsored by private asset managers, according to WDIV."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "quote": { "text": "signage promoting Federal investment accounts violates the terms of TSA's lease agreement", "attribution": "Lisa Canada", "role": "Board Chair, Wayne County Airport Authority" }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Wayne County Airport Authority v. United States of America et al., U.S. District Court for the Eastern District of Michigan, filed Dec. 21, 2026. Source: WDIV ClickOnDetroit, CBS Detroit and Bloomberg Law reporting on the complaint.",
+          "headers": ["Item", "Detail"],
+          "rows": [
+            ["Plaintiff", "Wayne County Airport Authority (DTW operator)"],
+            ["Defendants", "United States, TSA, General Services Administration"],
+            ["Length", "81 pages, about 60 of them exhibits and photos"],
+            [
+              "Claims",
+              "Agencies exceeded their authority; Administrative Procedure Act; TSA lease and airport ad policy; checkpoint crowding"
+            ],
+            [
+              "Relief sought",
+              "TRO, then permanent injunction; removal within 24 hours of an order"
+            ],
+            ["Money damages", "None sought"],
+            ["Removal deadline ignored", "5 p.m., Dec. 18, 2026"]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "table": {
+          "caption": "Two separate federal ad placements at DTW. Source: Dingell, Tlaib and Thanedar letter to DHS (Dec. 16, 2026); lawsuit as reported by WDIV and CBS Detroit.",
+          "headers": ["Placement", "Where", "Challenged by", "Status"],
+          "rows": [
+            [
+              "Trump Accounts videos",
+              "Checkpoint monitors in TSA-leased space",
+              "Reps. Dingell, Tlaib, Thanedar (letter to DHS)",
+              "Answers requested by Jan. 4, 2027"
+            ],
+            [
+              "Freestanding QR-code displays",
+              "Walkways approaching checkpoints",
+              "Wayne County Airport Authority (lawsuit)",
+              "Filed Dec. 21, 2026; no ruling reported"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "figure": {
+          "alt": "Page 2 of the Dec. 16 letter from Reps. Debbie Dingell, Rashida Tlaib and Shri Thanedar asking DHS to remove Trump Accounts videos from DTW checkpoint monitors",
+          "caption": "Page 2 of the Dec. 16 letter from Reps. Debbie Dingell, Rashida Tlaib and Shri Thanedar asking DHS to remove Trump Accounts videos from DTW checkpoint monitors",
+          "source": "Office of Rep. Debbie Dingell",
+          "sourceUrl": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7698",
+          "src": "/images/news/fig/detroit-airport-authority-sues-tsa-to-pull-trump-accounts-ads-within-24-hours-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "WDIV ClickOnDetroit: Wayne County Airport Authority files lawsuit over unauthorized Trump investment account ads at DTW (Dec. 22, 2026)",
+        "url": "https://www.clickondetroit.com/news/local/2026/12/22/wayne-county-airport-authority-files-lawsuit-over-unauthorized-trump-investment-account-ads-at-dtw/"
+      },
+      {
+        "label": "CBS Detroit: Wayne County Airport Authority files lawsuit over Trump Accounts ads at DTW (Dec. 22, 2026)",
+        "url": "https://www.cbsnews.com/detroit/news/detroit-metro-airport-lawsuit-trump-accounts-ads/"
+      },
+      {
+        "label": "Bloomberg Law: TSA Sued Over Trump Account Advertisements at Detroit Airport (Dec. 22, 2026)",
+        "url": "https://news.bloomberglaw.com/business-and-practice/tsa-sued-over-trump-account-advertisements-at-detroit-airport"
+      },
+      { "label": "Rep. Debbie Dingell: letter to DHS Secretary Mullin on Trump Account ads at DTW (Dec. 16, 2026)", "url": "https://debbiedingell.house.gov/uploadedfiles/12.16.2026_tsa_letter.pdf" },
+      { "label": "Rep. Debbie Dingell: press release on Trump Account ads at Detroit Metro Airport (Dec. 16, 2026)", "url": "https://debbiedingell.house.gov/news/documentsingle.aspx?DocumentID=7698" },
+      { "label": "IRS: Trump Accounts", "url": "https://www.irs.gov/trumpaccounts" },
+      {
+        "label": "View from the Wing: Detroit Airport Sues TSA To Remove Trump Account Ads",
+        "url": "https://viewfromthewing.com/detroit-airport-sues-tsa-to-remove-trump-account-ads-they-help-parents-claim-a-free-1000-for-their-kids/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Edward Russell",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:DTW_McNamara_terminal_interior_(29559579673).jpg"
     }
   }
 ]
