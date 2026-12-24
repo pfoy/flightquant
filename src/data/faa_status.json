@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-24T20:12:11Z",
-  "faaUpdateTime": "Thu Dec 24 20:11:47 2026 GMT",
-  "observedAt": "2026-12-24T20:11:47Z",
+  "fetchedAt": "2026-12-24T23:12:09Z",
+  "faaUpdateTime": "Thu Dec 24 23:11:33 2026 GMT",
+  "observedAt": "2026-12-24T23:11:33Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -27,11 +27,11 @@
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "TPA",
+      "airport": "MCO",
       "type": "Ground Stop",
       "reason": "thunderstorms",
       "minDelay": "Ground Stop",
-      "maxDelay": "4:00 pm EST",
+      "maxDelay": "6:45 pm EST",
       "trend": "Listed",
       "kind": "delay"
     },
@@ -54,12 +54,12 @@
       "kind": "delay"
     },
     {
-      "airport": "EWR",
-      "type": "Ground Delay",
-      "reason": "wind",
-      "minDelay": "Avg 3 hours and 36 minutes",
-      "maxDelay": "Max 11 hours and 25 minutes",
-      "trend": "Listed",
+      "airport": "MCO",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:WX",
+      "minDelay": "1 hour and 31 minutes",
+      "maxDelay": "1 hour and 45 minutes",
+      "trend": "Increasing",
       "kind": "delay"
     },
     {

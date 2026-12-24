@@ -1,5 +1,191 @@
 [
   {
+    "slug": "christmas-eve-storm-causes-90-cancellations-and-152-delays-at-logan",
+    "title": "Christmas Eve Storm Causes 90 Cancellations and 152 Delays at Logan",
+    "excerpt": "FlightAware tracked 90 cancellations and 152 delays at Boston Logan on Thursday afternoon as winds gusted to 53 mph and Cape Air scrubbed 92% of its schedule.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T23:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/christmas-eve-storm-causes-90-cancellations-and-152-delays-at-logan.jpg",
+    "imageAlt": "Aircraft parked at Boston Logan International Airport",
+    "keyTakeaways": [
+      "FlightAware logged 90 cancellations and 152 delays at Boston Logan International Airport (BOS) by Thursday afternoon on Christmas Eve.",
+      "Regional carrier Cape Air canceled 92% of its scheduled flights, while JetBlue recorded 13 cancellations and 51 delays.",
+      "Live NOAA Aviation Weather Center METAR data at KBOS (22:54Z) showed 29-knot sustained winds gusting to 40 knots, with a 46-knot (53 mph) peak gust at 22:35Z.",
+      "Delta and JetBlue waived change and cancellation fees for Boston and other Northeast hubs as a Flood Watch and Wind Advisory remained in effect."
+    ],
+    "body": [
+      "A Christmas Eve storm bringing heavy rain and high winds disrupted holiday travel at Boston Logan International Airport (BOS) on Thursday, with FlightAware recording 90 cancellations and 152 delays by the afternoon, CBS News Boston reported.",
+      "Regional airline Cape Air bore the sharpest schedule hit, canceling 92% of its flights, while Boston hub carrier JetBlue logged 13 cancellations and 51 delays. Forecasters warned that the heaviest rain was expected to move in around 7 p.m. local time alongside potential wind gusts up to 65 mph and at least 3 inches of rain.",
+      "Live surface observations from the NOAA Aviation Weather Center confirmed rapidly deteriorating conditions at Logan by early evening. The 22:54Z (5:54 p.m. ET) KBOS METAR recorded moderate rain and mist with 4 miles of visibility, sustained winds of 29 knots (33 mph) gusting to 40 knots (46 mph), and a peak wind of 46 knots (53 mph) at 22:35Z.",
+      "A Flood Watch remained in effect for the Boston area through Friday morning and a Wind Advisory ran until 1 a.m. Friday. Both Delta Air Lines and JetBlue issued fee waivers allowing passengers booked through Boston, New York, Philadelphia, Washington, D.C., and other Northeast airports to change or cancel flights without penalty."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Boston Logan (BOS) Christmas Eve Storm Snapshot",
+          "headers": ["Metric", "Reported Figure", "Source"],
+          "rows": [
+            ["Total BOS cancellations", "90 flights (Thu afternoon)", "FlightAware via CBS Boston"],
+            ["Total BOS delays", "152 flights (Thu afternoon)", "FlightAware via CBS Boston"],
+            ["Cape Air cancellations", "92% of schedule", "CBS Boston"],
+            ["JetBlue BOS disruptions", "13 cancellations, 51 delays", "CBS Boston"],
+            ["KBOS wind (22:54Z METAR)", "29 kt sustained, 40 kt gusts (53 mph peak)", "NOAA AWC (KBOS)"],
+            ["Weather advisories", "Flood Watch (Fri AM), Wind Advisory (1 a.m. Fri)", "NWS via CBS Boston"]
+          ],
+          "footnote": "FlightAware counts reflect Thursday afternoon totals before the heaviest evening rain band arrived."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Heavy rain and wind are expected to impact flights in and out of Boston. Passengers are encouraged to check their flight status with their airline before heading to the airport.",
+          "attribution": "Massport statement, via CBS News Boston"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "CBS News Boston", "url": "https://www.cbsnews.com/boston/news/boston-logan-airport-flight-delays-cancellations-christmas/" },
+      { "label": "NOAA Aviation Weather Center (KBOS METAR)", "url": "https://aviationweather.gov/data/metar/?ids=KBOS" }
+    ],
+    "tags": ["Boston Logan", "BOS", "Weather Delays", "Cape Air", "JetBlue", "Christmas Travel"],
+    "imageCredit": {
+      "author": "DaHuzyBru",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aer_Lingus_A330_(EI-EAV)_at_Boston_Logan_International,_October_2024.jpg"
+    }
+  },
+  {
+    "slug": "air-india-approves-6-46-million-pay-package-for-ceo-after-2-39b-loss",
+    "title": "Air India Approves $6.46 Million Pay Package for CEO After $2.39B Loss",
+    "excerpt": "Tata Sons and Singapore Airlines approved up to $6.46 million in annual pay for CEO Tewolde Gebremariam as Air India targets $646 million in cost cuts.",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-24T23:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/air-india-approves-6-46-million-pay-package-for-ceo-after-2-39b-loss.jpg",
+    "imageAlt": "Air India Boeing 777-300ER widebody aircraft",
+    "keyTakeaways": [
+      "Air India shareholders approved up to $6.46 million in annual compensation for CEO Tewolde Gebremariam, a 116% increase over predecessor Campbell Wilson's ceiling.",
+      "Fixed annual pay stands at about $2.15 million (nearly 80% higher than Wilson's prior entitlement), with up to $4.30 million tied to annual and long-term incentives.",
+      "Air India posted a consolidated net loss of about $2.39 billion in the fiscal year ended March 2026, more than double the $1.17 billion loss a year earlier.",
+      "Gebremariam is targeting roughly $646 million (Rs 6,000 crore) in restructuring savings across Air India and low-cost unit Air India Express."
+    ],
+    "body": [
+      "Air India shareholders Tata Sons and Singapore Airlines have approved a compensation package worth up to $6.46 million annually for chief executive officer and managing director Tewolde Gebremariam, according to a regulatory filing reviewed by Moneycontrol and reported on December 24 by Birr Metrics.",
+      "The package represents a 116% increase over the maximum annual remuneration previously approved for predecessor Campbell Wilson. Gebremariam's fixed annual pay of about $2.15 million is nearly 80% higher than the amount Wilson was entitled to receive from April 2025, while roughly two-thirds of the ceiling is split evenly between an annual performance bonus and long-term incentives of up to $2.15 million each.",
+      "Shareholders approved the terms at an extraordinary general meeting on November 20, 2026, covering the first three years of Gebremariam's five-year tenure, which began on September 30. The filing also includes up to about $161,600 a year in housing benefits and up to $107,700 in relocation reimbursement, while noting that the first long-term incentive grant is expected to be considered in 2027 following a performance review.",
+      "The pay structure underscores the urgency of Air India's turnaround after its consolidated net loss more than doubled to about $2.39 billion in the financial year ended March 2026, up from $1.17 billion a year earlier, as operating revenue fell 8.7% to $7.55 billion. Gebremariam, the former Ethiopian Airlines chief, is pursuing roughly $646 million (Rs 6,000 crore) in cost savings across Air India and subsidiary Air India Express, Mint reported."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Air India Net Loss vs. Turnaround Cost-Savings Target (USD Billions)",
+          "categories": ["FY2026 Net Loss", "FY2025 Net Loss", "Restructuring Savings Target"],
+          "series": [
+            {
+              "name": "USD Billions",
+              "data": [2.39, 1.17, 0.65]
+            }
+          ],
+          "footnote": "FY2026 operating revenue fell 8.7% to $7.55B; cost-savings target is roughly $646M (Rs 6,000 crore). Source: Air India filing via Birr Metrics / Mint (Dec. 24, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Tewolde Gebremariam Compensation Terms & Air India Financials",
+          "headers": ["Item", "Approved / Reported Figure", "Notes"],
+          "rows": [
+            ["Fixed annual pay", "$2.15 million", "Nearly 80% above predecessor's April 2025 level"],
+            ["Annual performance bonus", "Up to $2.15 million", "Tied to operating and individual targets"],
+            ["Long-term incentives", "Up to $2.15 million", "First grant considered in 2027"],
+            ["Maximum annual package", "Up to $6.46 million", "116% above Campbell Wilson's prior cap"],
+            ["Housing & relocation", "$161,600/yr + $107,700", "Annual housing plus one-time relocation cap"],
+            ["FY2026 net loss / revenue", "$2.39B loss / $7.55B rev", "Revenue fell 8.7%; FY2025 loss was $1.17B"]
+          ],
+          "footnote": "Approved by Tata Sons and Singapore Airlines on Nov. 20, 2026 for the first three years of a five-year term."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Birr Metrics", "url": "https://birrmetrics.com/tewolde-gebremariam-gets-80-percent-pay-premium-to-turn-around-air-indias-2-4-billion-us-dollar-annual-loss/" },
+      { "label": "Mint", "url": "https://www.livemint.com/companies/news/air-india-ceo-tewolde-targets-6-000-crore-in-savings-under-one-group-push-11795615847512.html" }
+    ],
+    "tags": ["Air India", "Tewolde Gebremariam", "Tata Group", "Singapore Airlines", "Airline Earnings", "Executive Pay"],
+    "imageCredit": {
+      "author": "Lord of the Wings© from Toronto, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_India_Boeing_777-337_ER_VT-ALN_Jammu_%26_Kashmir_(7097962775).jpg"
+    }
+  },
+  {
+    "slug": "jetsmart-secures-88-million-financing-for-airbus-a320neo-expansion",
+    "title": "JetSMART Secures $88 Million Financing for Airbus A320neo Expansion",
+    "excerpt": "South American ULCC JetSMART closed an $88 million pre-delivery payment facility with AIP Capital to fund incoming Airbus A320neo and A321neo jets.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-24T23:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/jetsmart-secures-88-million-financing-for-airbus-a320neo-expansion.jpg",
+    "imageAlt": "JetSMART Airbus A320neo family aircraft fuselage",
+    "keyTakeaways": [
+      "JetSMART closed an $88 million standalone pre-delivery payment (PDP) financing facility with alternative investment manager AIP Capital.",
+      "The facility covers milestone production payments for incoming Pratt & Whitney GTF-powered Airbus A320neo and A321neo aircraft.",
+      "JetSMART expects to finish 2026 with 62 Airbus jets, holds firm orders for 120 aircraft through 2031, and targets more than 100 planes by 2030.",
+      "The deal marks AIP Capital's first standalone PDP financing facility as it expands its aviation private credit portfolio."
+    ],
+    "body": [
+      "South American ultra-low-cost carrier JetSMART has closed an $88 million standalone pre-delivery payment (PDP) financing facility with alternative investment manager AIP Capital to fund incoming Airbus A320neo and A321neo deliveries, AIP Capital announced on December 21.",
+      "Pre-delivery payments require airlines to pay aircraft manufacturers in stages during production, often years before a jet enters revenue service. Financing those installments externally lets JetSMART meet Airbus milestone commitments while preserving operating cash for network expansion across South America, Aerospace Global News reported.",
+      "JetSMART expects to end 2026 with a fleet of 62 Airbus aircraft and aims to surpass 100 jets by 2030. The airline holds firm orders for 120 Airbus narrowbodies powered by Pratt & Whitney GTF engines, with deliveries scheduled through 2031. The exact number of aircraft covered by the facility, maturity, and interest rate were not disclosed.",
+      "Founded in 2016 and backed by Indigo Partners and American Airlines, JetSMART operates domestic networks in Chile, Argentina, Peru, and Colombia across more than 100 routes in nine countries and has carried over 66 million passengers. Its partnership with American Airlines also lets flyers earn and redeem AAdvantage miles on eligible routes."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JetSMART $88M PDP Facility & Fleet Growth Plan",
+          "headers": ["Metric", "Detail"],
+          "rows": [
+            ["Facility size & type", "$88 million standalone PDP financing"],
+            ["Lender", "AIP Capital (first standalone PDP deal)"],
+            ["Aircraft & engines", "Airbus A320neo & A321neo (Pratt & Whitney GTF)"],
+            ["End-2026 fleet", "62 Airbus aircraft"],
+            ["2030 fleet target", "More than 100 aircraft"],
+            ["Firm Airbus backlog", "120 aircraft (deliveries through 2031)"],
+            ["Domestic markets", "Chile, Argentina, Peru, Colombia (100+ routes)"]
+          ],
+          "footnote": "Commercial terms including aircraft count covered, maturity, and interest rate were not disclosed."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We are proud to support JetSMART's fleet growth with this important financing, and we look forward to growing our relationship in the years ahead.",
+          "attribution": "Colm Daly, Director, AIP Capital"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Aviator (AIP Capital release)", "url": "https://aviator.aero/press/aip-capital-closes-us88-million-pdp-financing-facility-for-jetsmart" },
+      { "label": "Aerospace Global News", "url": "https://aerospaceglobalnews.com/news/chile-jetsmart-funding-a320neo-expansion/" }
+    ],
+    "tags": ["JetSMART", "Airbus A320neo", "Airbus A321neo", "AIP Capital", "Aircraft Financing", "South America"],
+    "imageCredit": {
+      "author": "Rjcastillo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fuselaje_delantero_(JetSmart).jpg"
+    }
+  },
+  {
     "slug": "united-american-and-delta-lead-39-new-transatlantic-routes-in-2027",
     "title": "United, American, and Delta Lead 39 New Transatlantic Routes in 2027",
     "excerpt": "Twelve airlines are adding 39 new and returning transatlantic routes in 2027 totaling over one million one-way seats, with narrowbody jets led by 10 Airbus A321XLR flights driving over 40% of the growth.",
