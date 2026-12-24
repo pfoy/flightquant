@@ -13751,6 +13751,18 @@
       {
         "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us",
         "label": "Al Jazeera: Holiday travellers face delays as storms sweep across US (Dec. 24, 2026)"
+      },
+      {
+        "label": "Simple Flying: JetBlue Will Reportedly Give 25 Employees $10,000 For Not Missing A Shift Over The Holidays (Dec. 23, 2026)",
+        "url": "https://simpleflying.com/jetblue-reportedly-give-25-employees-10000-not-missing-shift-holidays/"
+      },
+      {
+        "label": "AeroTime: JetBlue offers $250K lottery to employees who don't call in sick over holidays (Dec. 23, 2026)",
+        "url": "https://www.aerotime.aero/articles/jetblue-250k-employee-lottery-holiday-attendance"
+      },
+      {
+        "label": "View from the Wing: JetBlue Offers Flight Attendants A Shot At $10,000 For Not Calling In Sick Over The Holidays (Dec. 22, 2026)",
+        "url": "https://viewfromthewing.com/jetblue-offers-flight-attendants-a-shot-at-10000-for-not-calling-in-sick-over-the-holidays/"
       }
     ],
     "imageCredit": {
@@ -13783,6 +13795,10 @@
       {
         "date": "2026-12-24",
         "text": "As of 5:26 a.m. ET Thursday, FlightAware showed 232 flights into or out of the U.S. canceled and 454 delayed, with Boston Logan and New York JFK the most affected, NBC News reported. By Wednesday night more than 10,000 U.S. flights had been delayed and over 400 canceled, the Associated Press reported; ABC News put cancellations at about 460. FlightAware showed nearly half of Minneapolis departures and more than a third of Atlanta's delayed on Wednesday, according to Al Jazeera. ABC News expects Thursday to bring the most disruptive weather for the Northeast. At 6:39 a.m. ET, the FAA's status page listed no ground stops or delay programs, and we found no new airline waivers."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "More outlets have now reported JetBlue's holiday attendance lottery, all citing JonNYC's Dec. 22 posts on X, which referred to an email from JetBlue's inflight leadership. Simple Flying and AeroTime describe 25 prizes of $10,000 ($250,000 in total), five drawn at random in each of five work groups, for perfect attendance from Dec. 18 through Jan. 5. Simple Flying says the groups include pilots, flight attendants, ground staff and customer support, and that flight attendants working holiday trips can bring a companion on a layover if a seat is for sale. None of the reports carries a JetBlue confirmation or comment."
       }
     ]
   },
@@ -17064,6 +17080,106 @@
       "license": "CC BY-SA 3.0 au",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qantas_(VH-ZNC)_Boeing_787-9_Dreamliner_at_Sydney_Airport_(3).jpg"
+    }
+  },
+  {
+    "slug": "india-says-software-flaw-affects-100-akasa-and-air-india-express-737-max-jets",
+    "title": "India Says Software Flaw Affects 100 Akasa and Air India Express 737 MAX Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-24T13:13:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/india-says-software-flaw-affects-100-akasa-and-air-india-express-737-max-jets.jpg",
+    "imageAlt": "Akasa Air Boeing 737 MAX 8 VT-YAO taxiing past the terminal at Chennai International Airport",
+    "excerpt": "India's civil aviation ministry told Parliament on Dec. 21 that a Boeing 737 MAX flight guidance software anomaly affects 53 Air India Express jets and 47 Akasa Air jets. The government did not say whether any have been fixed or flown under restrictions.",
+    "keyTakeaways": [
+      "Minister of State Murlidhar Mohol told the Rajya Sabha in a written reply on Dec. 21 that 100 Indian-operated 737 MAX jets are affected: 53 at Air India Express and 47 at Akasa Air, according to The Tribune.",
+      "The anomaly can drop the autopilot out of vertical navigation (VNAV) after a missed approach if the crew changes the programmed flight path. Pilots keep control, and the FAA ruled on Oct. 2 that it is not a safety concern.",
+      "Only flight management computer software versions 14 and 14.1 are affected. Boeing first told airlines to expect a permanent fix in 2028 and says it is trying to bring that forward.",
+      "The government did not say whether the jets have been fixed or face operating limits. SpiceJet, the third Indian MAX operator, stopped flying the type in August."
+    ],
+    "body": [
+      "Almost every Boeing 737 MAX flying for an Indian airline carries flight software with a known guidance flaw, India's government told Parliament this week. In a written reply to Congress MP Ranjeet Ranjan in the Rajya Sabha on Monday, Dec. 21, Minister of State for Civil Aviation Murlidhar Mohol said 100 aircraft operated by Indian carriers are affected: 53 at Air India Express and 47 at Akasa Air, according to The Tribune.",
+      "Mohol said the anomaly was reported in the automated flight guidance system during missed approach procedures, and that it \"may result in the disengagement of the system\" when the path for the next approach differs from the originally programmed flight plan, The Tribune reported. The reply did not say whether any of the jets have received a fix or whether the DGCA has imposed operating restrictions. Air Data News, which reported the reply on Dec. 24, said the 47 Akasa jets make up that airline's entire MAX fleet.",
+      "The flaw is in versions 14 and 14.1 of the MAX's flight management computer software, according to Airways and Air Data News. On a precision approach flown on autopilot, if the crew goes around and then changes the preprogrammed route, the flight guidance can drop out of VNAV, the mode that manages climbs and descents automatically, and fall back to a simpler pitch mode. Pilots keep control, but their workload rises at a busy moment. Earlier software versions are not affected.",
+      "Boeing was first told of the condition by an airline in November 2024 and concluded in February 2025 that it was not a safety issue, Airways reported. After more reports from operators, Boeing ran a formal safety review this year and sent its findings to the FAA in September 2026. Boeing notified operators in a late-August bulletin and initially told airlines to expect the permanent software fix in 2028; it says it is working to speed that up, according to Airways and Air Data News. The MAX 7, which the FAA certified on Aug. 3, 2026, was certified with version 14, and the MAX 10 used version 14.1 in certification testing.",
+      "The FAA referred the issue to its Corrective Action Review Board. On Oct. 2, the agency said the board found the issue is not a safety concern because pilots retain full control and the cockpit indications are clear, AvWeb and Airways reported. That means no airworthiness directive: the FAA said it would issue a Special Airworthiness Information Bulletin, a non-mandatory notice, so U.S. airlines and foreign regulators know about Boeing's guidance on recognizing and handling the condition. Boeing has given operators interim procedures while it develops the permanent software change, according to AvWeb.",
+      "U.S. airlines have largely stayed clear of the affected software. Alaska, American, Southwest and United said none of their in-service MAX jets run versions 14 or 14.1, and Southwest and United told Boeing they would not take new deliveries with it, choosing an earlier version instead, according to Airways and Air Data News.",
+      "India's exposure is concentrated in two fast-growing airlines. Akasa has firm orders for 226 MAX-family aircraft, with 179 still to be delivered through 2032, according to Air Data News. SpiceJet, previously the third Indian MAX operator, stopped flying the type in August and suspended scheduled operations in December, leaving Akasa and Air India Express as the only active Indian operators, the outlet said.",
+      "The same set of replies gave the year's safety figures. From January to November 2026, India recorded 10 aircraft accidents, 5 serious incidents, 11 in-flight engine shutdowns, 12 emergency landings and 294 significant technical snags, according to ministry data reported by The Tribune. The DGCA audited seven domestic airlines this year and found no rule violations, the minister said, so no notices, penalties or groundings followed. FlightQuant could not read the reply on the Parliament website, and neither airline has commented publicly on the figures."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Indian 737 MAX jets with the affected flight guidance software, per the government's Dec. 21 Rajya Sabha reply. Source: The Tribune, Air Data News.",
+          "headers": ["Airline", "Affected 737 MAX jets", "Status"],
+          "rows": [
+            ["Air India Express", "53", "Flying"],
+            ["Akasa Air", "47", "Flying (entire MAX fleet, per Air Data News)"],
+            ["SpiceJet", "0", "Stopped flying the MAX in August"],
+            ["Total", "100", ""]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "How the 737 MAX VNAV software issue unfolded. Source: Airways, Air Data News, AvWeb, The Tribune.",
+          "headers": ["Date", "Event"],
+          "rows": [
+            ["Nov. 2024", "An airline first reports the condition to Boeing"],
+            ["Feb. 2025", "Boeing concludes it is not a safety issue"],
+            ["Aug. 2026", "Boeing bulletin to operators; fix expected in 2028"],
+            ["Sept. 2026", "Boeing sends safety review findings to the FAA"],
+            ["Oct. 2, 2026", "FAA review board finds no safety concern"],
+            ["Dec. 21, 2026", "India reports 100 affected jets to Parliament"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "The pilots retain full control of the aircraft and the indications to the flight crew are clear and unambiguous.",
+          "attribution": "Federal Aviation Administration",
+          "role": "Statement on the 737 MAX flight computer software review, October 2026 (via AvWeb)"
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "An Air India Express Boeing 737-8 at Port Blair. The airline flies 53 of the 100 affected jets, India's government said. Photo: Z thomas, CC BY 4.0, via Wikimedia Commons.",
+          "caption": "An Air India Express Boeing 737-8 at Port Blair. The airline flies 53 of the 100 affected jets, India's government said. Photo: Z thomas, CC BY 4.0, via Wikimedia Commons.",
+          "source": "Z thomas / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VT-BXX_port_blair_20261127_1.jpg",
+          "src": "/images/news/fig/india-says-software-flaw-affects-100-akasa-and-air-india-express-737-max-jets-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Tribune: 100 Boeing 737 MAX planes hit by software issue, 294 technical snags reported in 2026 (Dec. 22, 2026)",
+        "url": "https://www.tribuneindia.com/news/india/100-boeing-737-max-planes-hit-by-software-issue-294-technical-snags-reported-in-2026/"
+      },
+      {
+        "label": "Air Data News: Software glitch affects virtually India's entire Boeing 737 MAX fleet (Dec. 24, 2026)",
+        "url": "https://www.airdatanews.com/software-glitch-affects-virtually-indias-entire-boeing-737-max-fleet/"
+      },
+      {
+        "label": "Airways: FAA reviews 737 MAX FMC software issue (Sept. 27, updated Oct. 2, 2026)",
+        "url": "https://airwaysmag.com/new-post/faa-reviews-737-max-fmc-software-issue-737-10-certification"
+      },
+      { "label": "AvWeb: FAA Clears 737 MAX Software Issue (Oct. 5, 2026)", "url": "https://avweb.com/aviation-news/faa-clears-737-max-software-issue/" },
+      {
+        "label": "Air Data News: FAA reviews Boeing 737 MAX software glitch after airlines reject affected version (Sept. 27, 2026)",
+        "url": "https://www.airdatanews.com/faa-reviews-boeing-737-max-software-glitch-after-airlines-reject-affected-version/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Timothy A. Gonsalves",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Akasa_Air_VT-YAO_Chennai_Jul25_A7CR_06029.jpg"
     }
   }
 ]
