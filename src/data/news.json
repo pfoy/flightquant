@@ -1,5 +1,199 @@
 [
   {
+    "slug": "vietjet-australia-lands-first-boeing-737-max-8-ahead-of-2027-launch",
+    "title": "VietJet Australia Lands First Boeing 737 MAX 8 Ahead of 2027 Launch",
+    "excerpt": "VietJet Australia took delivery of its first brand-new Boeing 737 MAX 8 (VH-T8A) in Brisbane on Dec. 24, advancing plans to challenge the Qantas-Virgin domestic duopoly in the first half of 2027 pending CASA certification.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-24T10:02:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/vietjet-australia-lands-first-boeing-737-max-8-ahead-of-2027-launch.jpg",
+    "imageAlt": "Boeing 737 MAX narrowbody commercial aircraft",
+    "keyTakeaways": [
+      "VietJet Australia's first Boeing 737 MAX 8, registered VH-T8A, touched down in Brisbane on Dec. 24, 2026 after ferrying from Seattle via Kona, Hawaii.",
+      "Because foreign carriers cannot fly purely domestic Australian routes, the operation is structured under local company Cherri Air using the VietJet Australia brand.",
+      "The startup has already secured Sydney Airport slots and recruited initial pilots and cabin crew ahead of a targeted first-half 2027 launch.",
+      "Commercial ticket sales and passenger flights remain contingent on receiving an Air Operator's Certificate (AOC) from Australia's Civil Aviation Safety Authority (CASA)."
+    ],
+    "body": [
+      "VietJet Australia has taken a major step toward breaking the Qantas and Virgin Australia domestic duopoly after landing its first brand-new Boeing 737 MAX 8 aircraft in Brisbane on Dec. 24, 2026, according to Paddle Your Own Kanoo.",
+      "The narrowbody jet, bearing Australian registration VH-T8A, ferried from Boeing's Seattle delivery center to Brisbane via a refueling stop in Kona, Hawaii. Additional 737 MAX deliveries are slated to follow over the coming months as the startup prepares for a planned commercial debut in the first half of 2027.",
+      "Because Australian aviation rules restrict foreign airlines from operating purely domestic flights, the carrier is structured through a locally incorporated entity, Cherri Air, operating under a brand-licensing arrangement with Vietnamese ultra-low-cost carrier VietJet Air.",
+      "VietJet Australia has already recruited an initial cadre of pilots and flight attendants and secured takeoff and landing slots at Sydney Airport, positioning itself as Australia's first new capital-city domestic challenger since Bonza collapsed and Regional Express (Rex) pulled back from major trunk jets in 2024.",
+      "One critical regulatory hurdle remains before revenue flights can begin: the carrier does not yet hold an Air Operator's Certificate (AOC) from Australia's Civil Aviation Safety Authority (CASA). Having its first physical aircraft on Australian soil allows proving flights and certification milestones to move forward into early 2027."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "VietJet Australia Launch Readiness & Certification Status (Dec. 24, 2026)",
+          "headers": ["Launch Milestone", "Current Status"],
+          "rows": [
+            [
+              "First Aircraft Delivery",
+              "Completed Dec. 24, 2026 (Boeing 737 MAX 8, VH-T8A in Brisbane)"
+            ],
+            [
+              "Operating Structure",
+              "Local Australian company Cherri Air under VietJet Australia brand"
+            ],
+            [
+              "Slots & Staffing",
+              "Sydney slots acquired; initial pilots and cabin crew recruited"
+            ],
+            ["CASA Air Operator's Certificate", "Pending (required before carrying paying passengers)"],
+            [
+              "Target Commercial Launch",
+              "First half of 2027 (challenging Qantas and Virgin Australia)"
+            ]
+          ],
+          "footnote": "Source: Paddle Your Own Kanoo (Dec. 24, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Paddle Your Own Kanoo: Australia to Get Another Domestic Airline as VietJet Australia Lands First Boeing 737 MAX 8 (Dec. 24, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/24/australia-to-get-another-domestic-airline-can-this-vietnamese-low-cost-carrier-succeed-where-many-others-have-failed/"
+      }
+    ],
+    "tags": ["VietJet Australia", "Boeing 737 MAX 8", "Brisbane", "Australia Aviation", "Fleet & Orders"],
+    "imageCredit": {
+      "author": "AlexanderCraker",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_B737_Max_Front_View.jpg"
+    }
+  },
+  {
+    "slug": "delta-trims-christmas-day-schedule-by-28-percent-and-cuts-68-routes",
+    "title": "Delta Trims Christmas Day Schedule by 28% and Cuts 68 Routes",
+    "excerpt": "Cirium Diio schedule data shows Delta Air Lines will operate 3,715 flights on Dec. 25, down 28% week over week, temporarily suspending 68 routes including three Hawaii widebody links and 16 business corridors.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-24T10:02:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/delta-trims-christmas-day-schedule-by-28-percent-and-cuts-68-routes.jpg",
+    "imageAlt": "Delta Air Lines Airbus A330-300 landing at Atlanta Hartsfield-Jackson",
+    "keyTakeaways": [
+      "Delta Air Lines scheduled 3,715 flights on Christmas Day (Dec. 25), a 28% reduction compared with Friday, Dec. 18, according to Cirium Diio data.",
+      "Delta's pullback sits between American Airlines (-32%) and United Airlines (-10%), while Breeze Airways made zero Christmas Day flight cuts.",
+      "A total of 68 Delta routes will not operate on Dec. 25 (67 domestic and one international), including three mainland-to-Hawaii widebody flights.",
+      "Sixteen suspended corridors normally run multiple daily business flights into New York LaGuardia and Washington National, with almost all resuming Dec. 26."
+    ],
+    "body": [
+      "Delta Air Lines is scaling back its network sharply for Christmas Day, operating 3,715 scheduled flights on Friday, Dec. 25, down 28% from Friday, Dec. 18, according to Cirium Diio schedule data analyzed by Simple Flying.",
+      "The holiday-day pullback places Delta in the middle of U.S. legacy carrier strategies for low-demand Dec. 25 flying: American Airlines trimmed its Christmas Day schedule by 32%, United Airlines cut just 10%, and leisure-focused Breeze Airways kept 100% of its normal Friday schedule intact.",
+      "Across Delta's network, 68 routes will see zero departures on Dec. 25, comprising 67 domestic markets and one international route. Among the notable domestic pauses are three long-haul Hawaii flights: Atlanta-Kahului (Airbus A330-300), Minneapolis-Kahului (A330-300), and New York JFK-Honolulu (Boeing 767-300ER), all scheduled to resume on Saturday, Dec. 26.",
+      "Sixteen of the suspended domestic routes typically operate multiple daily frequencies focused on corporate travelers, led by regional jet links into New York LaGuardia (LGA) and Washington National (DCA) from cities including Raleigh/Durham, Northwest Arkansas, Cincinnati, Lexington, Albany, and Huntsville, plus Boston-Newark.",
+      "Most of those business-heavy markets are also paused on Christmas Eve before restarting on Dec. 26, while select thinner routes such as Huntsville-LaGuardia remain offline until early 2027."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Christmas Day (Dec. 25) Flight Reduction vs. Dec. 18 (% Cut)",
+          "categories": ["American Airlines", "Delta Air Lines", "United Airlines", "Breeze Airways"],
+          "series": [
+            {
+              "name": "Week-over-Week Schedule Cut (%)",
+              "data": [32, 28, 10, 0]
+            }
+          ],
+          "footnote": "Source: Cirium Diio schedule comparison (Dec. 25 vs. Dec. 18, 2026) via Simple Flying."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Delta Air Lines Christmas Day (Dec. 25, 2026) Schedule Pullback Snapshot",
+          "headers": ["Category", "Dec. 25 Schedule Detail", "Resumption"],
+          "rows": [
+            ["Total Flights", "3,715 scheduled departures (-28% vs. Dec. 18)", "Rebounds Dec. 26"],
+            ["Suspended Routes", "68 routes total (67 domestic, 1 international)", "Mostly Dec. 26"],
+            ["Paused Hawaii Widebodies", "ATL-OGG (A330-300), MSP-OGG (A330-300), JFK-HNL (767-300ER)", "All return Dec. 26"],
+            ["Multi-Daily Business Cuts", "16 routes incl. RDU-DCA, XNA-LGA, BOS-EWR, CVG-DCA, ALB-LGA", "Most return Dec. 26; HSV-LGA early 2027"]
+          ],
+          "footnote": "Source: Cirium Diio data via Simple Flying (Dec. 23, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Delta Air Lines Cuts 68 Routes For Christmas Day (Dec. 23, 2026)",
+        "url": "https://simpleflying.com/delta-air-lines-cuts-68-routes-for-christmas-day-check-the-map-now/"
+      }
+    ],
+    "tags": ["Delta Air Lines", "Christmas Travel", "Schedule Cuts", "Hawaii", "LGA", "DCA"],
+    "imageCredit": {
+      "author": "Matthew Groh",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A330-300_landing_in_ATL.jpg"
+    }
+  },
+  {
+    "slug": "austrian-airlines-rules-out-lufthansa-allegris-for-2029-boeing-787s",
+    "title": "Austrian Airlines Rules Out Lufthansa Allegris for 2029 Boeing 787s",
+    "excerpt": "Austrian Airlines CEO Annette Mann confirmed that factory-new Boeing 787-9 Dreamliners arriving in 2029 and 2030 will feature a bespoke reverse-herringbone business class instead of Lufthansa's Allegris cabin.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-24T10:02:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/austrian-airlines-rules-out-lufthansa-allegris-for-2029-boeing-787s.jpg",
+    "imageAlt": "Austrian Airlines Boeing 777-200ER widebody aircraft",
+    "keyTakeaways": [
+      "Austrian Airlines CEO Annette Mann confirmed the carrier will not install Lufthansa's Allegris or SWISS Senses business class on its factory-new Boeing 787-9s.",
+      "The new Dreamliners, scheduled for delivery in 2029 and 2030, will instead introduce a bespoke reverse-herringbone business-class cabin.",
+      "The 2029-2030 deliveries will replace Austrian's aging Boeing 777 fleet and differ from the five second-hand 787-9s currently in service.",
+      "Because deliveries begin in 2029, the new cabin will not be ready for Austrian's Dec. 2, 2027 launch of nonstop Vienna-Perth flights."
+    ],
+    "body": [
+      "Austrian Airlines has formally ruled out adopting parent Lufthansa Group's complex Allegris and SWISS Senses business-class seat platform for its upcoming factory-new Boeing 787-9 Dreamliners, opting instead for a simpler bespoke reverse-herringbone cabin, according to an interview with Austrian CEO Annette Mann reported by One Mile at a Time citing aeroTELEGRAPH.",
+      "The factory-fresh 787-9 aircraft are slated to arrive in 2029 and 2030 to begin retiring Austrian's aging Boeing 777 widebody fleet, which still flies older staggered 1-2-1 and 2-2-2 business-class layouts.",
+      "Mann did not disclose the seat manufacturer, exact cabin count, or whether the seats will include sliding privacy doors, but confirmed the new reverse-herringbone product will differ from the interiors on the five 787-9s currently operating in Austrian's fleet.",
+      "Bypassing the multi-variant Allegris architecture lets Austrian avoid the certification delays and seat-pricing complexity that have slowed Lufthansa's widebody rollout, while preserving consistent all-aisle-access seating across its future long-haul flagship.",
+      "However, the 2029 delivery timeline means the new cabin will arrive more than a year after Austrian's landmark Dec. 2, 2027 inaugural nonstop between Vienna (VIE) and Perth (PER), which will launch using existing 787-9 aircraft."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Austrian Airlines Long-Haul Boeing 787-9 Cabin & Fleet Roadmap",
+          "headers": ["Fleet Segment", "Delivery / Timing", "Business-Class Layout"],
+          "rows": [
+            [
+              "Current Boeing 787-9s (5 jets)",
+              "In service now",
+              "Existing second-hand 787-9 cabin (launches VIE-PER Dec. 2, 2027)"
+            ],
+            [
+              "Factory-New Boeing 787-9s",
+              "2029-2030 deliveries",
+              "Bespoke reverse-herringbone (no Lufthansa Allegris / SWISS Senses)"
+            ],
+            ["Retiring Boeing 777s", "Phased out starting 2029", "Older staggered 1-2-1 / 2-2-2 business-class cabin"]
+          ],
+          "footnote": "Source: Austrian Airlines CEO Annette Mann interview with aeroTELEGRAPH via One Mile at a Time (Dec. 23, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "One Mile at a Time: Austrian Airlines Rules Out Allegris For New Boeing 787s (Dec. 23, 2026)",
+        "url": "https://onemileatatime.com/news/austrian-airlines-rules-out-allegris-boeing-787/"
+      }
+    ],
+    "tags": ["Austrian Airlines", "Boeing 787-9", "Lufthansa Group", "Allegris", "Business Class"],
+    "imageCredit": {
+      "author": "Liam Thompson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austrian_Airlines_Boeing_777-200ER_OE-LPD_@_LAX.jpg"
+    }
+  },
+  {
     "slug": "heathrow-rolls-out-contactless-facial-egates-across-all-four-terminals",
     "title": "Heathrow Rolls Out Contactless Facial eGates Across All Four Terminals",
     "excerpt": "UK Border Force activated contactless facial-comparison eGates across all London Heathrow terminals ahead of Christmas, cutting border clearance times by up to 25% without routine passport scanning.",
@@ -500,6 +694,7 @@
       "The holiday surge follows O'Hare's Thanksgiving record and its 2025 global No. 1 ranking in flight operations with more than 860,000 takeoffs and landings."
     ],
     "body": [
+      "Update (Dec. 24, 2026): FlightAware data reported by FOX 32 Chicago showed more than 790 flight delays and 31 cancellations at O'Hare International Airport on Wednesday, Dec. 23, the hub's projected peak holiday day with roughly 288,000 travelers. United Airlines also reported that its pre-Christmas bookings for the final days before the holiday were up 30% compared with last year.",
       "Chicago's two commercial airports are bracing for more than 5.31 million passengers during the 18-day year-end holiday window running from Friday, Dec. 18, 2026 through Monday, Jan. 4, 2027, according to airline schedule projections released by the Chicago Department of Aviation (CDA).",
       "O'Hare International Airport (ORD) accounts for the overwhelming majority of the surge, with more than 4.54 million passengers expected, a 10.5% jump over the prior year. That volume puts O'Hare on track for the busiest year-end holiday travel period in its history, arriving just weeks after the hub set a new Thanksgiving passenger record.",
       "Midway International Airport (MDW) is projected to handle more than 773,000 passengers over the same stretch, up more than 1.1% from last winter. Daily traffic peaks back to back ahead of Christmas: Midway's busiest day falls on Tuesday, Dec. 22 with nearly 47,000 travelers, followed by O'Hare's peak on Wednesday, Dec. 23 with more than 288,000 flyers.",
@@ -551,6 +746,10 @@
     ],
     "sources": [
       {
+        "label": "FOX 32 Chicago: More than 790 flights delayed at Chicago O'Hare ahead of Christmas Eve (Dec. 23, 2026)",
+        "url": "https://www.fox32chicago.com/news/more-than-790-flights-delayed-chicago-ohare-ahead-christmas-eve"
+      },
+      {
         "label": "City of Chicago / Chicago Department of Aviation: More Than 5.31 Million Passengers Expected At Chicago's Airports Over The Holidays (Dec. 18, 2026)",
         "url": "https://www.chicago.gov/city/en/depts/doa/provdrs/dbata/news/2026/December/12182026.html"
       }
@@ -561,7 +760,8 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airplane_passing_above_railroad_and_road_in_Chicago_O%27Hare_Airport.jpg"
-    }
+    },
+    "updatedAt": "2026-12-24T10:02:00Z"
   },
   {
     "slug": "monterey-airport-welcomes-back-delta-with-lax-and-salt-lake-flights",

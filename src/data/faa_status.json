@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-22T16:07:07Z",
-  "faaUpdateTime": "Tue Dec 22 16:07:02 2026 GMT",
-  "observedAt": "2026-12-22T16:07:02Z",
+  "fetchedAt": "2026-12-24T09:56:55Z",
+  "faaUpdateTime": "Thu Dec 24 09:56:12 2026 GMT",
+  "observedAt": "2026-12-24T09:56:12Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,29 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
-  "delayProgramCount": 2,
+  "activeCount": 6,
+  "delayProgramCount": 0,
   "closureCount": 0,
   "restrictionCount": 6,
   "events": [
-    {
-      "airport": "SLC",
-      "type": "Ground Delay",
-      "reason": "other",
-      "minDelay": "Avg 31 minutes",
-      "maxDelay": "Max 1 hour and 49 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "ASE",
-      "type": "Arrival Delay",
-      "reason": "ASE / WX:Low Visibility",
-      "minDelay": "46 minutes",
-      "maxDelay": "1 hour",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
     {
       "airport": "SNA",
       "type": "Airport Closure",
