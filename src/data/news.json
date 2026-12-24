@@ -1,5 +1,134 @@
 [
   {
+    "slug": "tsa-screens-2-86-million-on-dec-23-pushing-7-day-average-above-2025",
+    "title": "TSA Screens 2.86 Million on Dec. 23, Pushing 7-Day Average Above 2025",
+    "excerpt": "TSA checkpoints screened 2,855,105 passengers on Wednesday, Dec. 23, lifting the seven-day rolling average to 2.70 million and pushing pre-Christmas volume 0.34% ahead of last year's pace.",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-24T14:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/tsa-screens-2-86-million-on-dec-23-pushing-7-day-average-above-2025.jpg",
+    "imageAlt": "Travelers moving through a U.S. TSA airport security checkpoint",
+    "keyTakeaways": [
+      "TSA screened 2,855,105 travelers on Wednesday, Dec. 23, 2026, the busiest single day of the Christmas travel rush so far.",
+      "The surge lifted TSA's seven-day rolling average (Dec. 17-23) to 2,699,790 passengers per day, edging 0.34% above last year's comparable 2,690,547 average.",
+      "On a same-weekday basis, Dec. 23 jumped 27.68% over Wednesday, Dec. 24, 2025 (2,236,205) because Christmas Eve fell on Wednesday last year, while also topping Dec. 23, 2025 (2,822,653) by 1.15%.",
+      "Year-to-date TSA throughput stands at 877.75 million passengers through Dec. 23, trailing 2025 by 0.93%."
+    ],
+    "body": [
+      "U.S. airport security checkpoints screened 2,855,105 passengers on Wednesday, Dec. 23, 2026, setting the peak single-day volume of the pre-Christmas rush and pushing the Transportation Security Administration's seven-day rolling average back above 2025 levels, according to official daily throughput data published by TSA on Dec. 24.",
+      "The Wednesday crest followed 2,767,735 screenings on Tuesday, Dec. 22 and lifted the seven-day daily average from Dec. 17 through Dec. 23 to 2,699,790 travelers, up 0.34% compared with 2,690,547 during the matching seven-day window a year earlier. Earlier in the week, pre-Christmas weekend volume from Dec. 18 to Dec. 20 had trailed 2025 by 3.4%.",
+      "Calendar timing explains the headline 27.68% jump in TSA's weekday-aligned comparison: Dec. 23 fell on Wednesday this year, matching against quieter Christmas Eve Wednesday, Dec. 24, 2025 (2,236,205). Even on a strict calendar-date basis, however, Dec. 23, 2026 edged 1.15% ahead of Tuesday, Dec. 23, 2025 (2,822,653).",
+      "Across the full year through Dec. 23, TSA has screened 877,746,278 passengers in 2026, down 0.93% from 885,975,667 at the same point in 2025. The busiest day of 2026 remains post-Thanksgiving Sunday, Nov. 29 at 3,043,874 screenings, leaving post-Christmas return days between Dec. 26 and Dec. 28 as the final test for holiday demand."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "line",
+          "title": "TSA Daily Checkpoint Volumes: Dec. 17-23, 2026 vs. Matching Weekday 2025 (Millions)",
+          "categories": ["Dec 17", "Dec 18", "Dec 19", "Dec 20", "Dec 21", "Dec 22", "Dec 23"],
+          "series": [
+            {
+              "name": "2026 Daily (M)",
+              "data": [2.58, 2.77, 2.66, 2.63, 2.64, 2.77, 2.86]
+            },
+            {
+              "name": "Prior Year Weekday (M)",
+              "data": [2.64, 2.82, 2.75, 2.77, 2.8, 2.82, 2.24]
+            }
+          ],
+          "footnote": "Source: Official TSA daily passenger volumes (tsa.gov/travel/passenger-volumes, fetched Dec. 24, 2026). Note: Dec. 23, 2026 aligns against Dec. 24, 2025 (Christmas Eve) on TSA's weekday calendar."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "TSA Pre-Christmas 7-Day Checkpoint Throughput (Dec. 17-23, 2026)",
+          "headers": ["Date (2026)", "2026 Passengers", "Prior-Year Weekday", "YoY %"],
+          "rows": [
+            ["Wed, Dec. 23", "2,855,105", "2,236,205 (Dec. 24, 2025)", "+27.68%"],
+            ["Tue, Dec. 22", "2,767,735", "2,822,653 (Dec. 23, 2025)", "-1.95%"],
+            ["Mon, Dec. 21", "2,635,582", "2,795,090 (Dec. 22, 2025)", "-5.71%"],
+            ["Sun, Dec. 20", "2,629,581", "2,769,228 (Dec. 21, 2025)", "-5.04%"],
+            ["Sat, Dec. 19", "2,656,931", "2,748,731 (Dec. 20, 2025)", "-3.34%"],
+            ["Fri, Dec. 18", "2,772,677", "2,824,905 (Dec. 19, 2025)", "-1.85%"],
+            ["Thu, Dec. 17", "2,580,921", "2,637,016 (Dec. 18, 2025)", "-2.13%"],
+            ["7-Day Average", "2,699,790", "2,690,547", "+0.34%"]
+          ],
+          "footnote": "Source: Transportation Security Administration (tsa.gov/travel/passenger-volumes, updated Dec. 24, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Transportation Security Administration: Official Daily Passenger Volumes (Dec. 24, 2026)", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ],
+    "tags": ["TSA", "Holiday Travel", "Passenger Volumes", "US Airports", "TSA & Demand"],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250507_TSA_Security_Checkpoint.jpg" }
+  },
+  {
+    "slug": "british-airways-ends-15-year-london-city-rotterdam-route-after-march-19",
+    "title": "British Airways Ends 15-Year London City-Rotterdam Route After March 19",
+    "excerpt": "British Airways subsidiary BA CityFlyer is pulling its 15-year London City to Rotterdam Embraer E190 route after March 19, 2027, removing roughly 12 weekly flights from sale on BA's booking site.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-24T14:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/british-airways-ends-15-year-london-city-rotterdam-route-after-march-19.jpg",
+    "imageAlt": "London City Airport terminal and ramp",
+    "keyTakeaways": [
+      "British Airways has removed all flights between London City Airport (LCY) and Rotterdam The Hague Airport (RTM) from sale beyond March 19, 2027.",
+      "The withdrawal ends a 15-year cross-North Sea business shuttle operated by subsidiary BA CityFlyer using Embraer E190 aircraft.",
+      "Cirium schedule data shows BA currently runs roughly 12 weekly flights on LCY-RTM (two daily most days except Saturdays), peaking at up to four daily in summer.",
+      "The cut adds to a broader BA short-haul and regional network pruning across 2026 and 2027."
+    ],
+    "body": [
+      "British Airways is ending its long-running London City Airport (LCY) to Rotterdam The Hague Airport (RTM) service after 15 years, with the carrier's booking site showing zero flights available beyond Friday, March 19, 2027, according to schedule and booking checks reported by Simple Flying.",
+      "Operated by regional subsidiary BA CityFlyer using Embraer E190 jets, the short cross-North Sea route currently runs roughly 12 times per week according to Cirium data, equating to twice-daily service most days except Saturdays and expanding up to four daily flights during peak summer schedules.",
+      "While Cirium's latest schedule feed still reflects a sharp frequency reduction past March 19, BA's own direct sales channels have zeroed out inventory entirely beyond that date, signaling a full exit from the Netherlands' second-largest city.",
+      "For London financial-district and Dutch business commuters, the withdrawal pushes travelers toward Eurostar rail links between London St Pancras and Rotterdam Centraal or competing flights into Amsterdam Schiphol, while freeing up scarce BA CityFlyer Embraer E190 aircraft and LCY slots for higher-yield European routes."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "British Airways London City (LCY) - Rotterdam (RTM) Route Exit Snapshot",
+          "headers": ["Route Detail", "Status / Specification"],
+          "rows": [
+            [
+              "Route & Operator",
+              "London City (LCY) - Rotterdam (RTM), operated by BA CityFlyer"
+            ],
+            [
+              "Last Bookable Date",
+              "March 19, 2027 (zero flights on sale at ba.com past this date)"
+            ],
+            [
+              "Current Frequency",
+              "~12 weekly flights (2x daily most days excl. Saturday; up to 4x daily summer)"
+            ],
+            ["Aircraft", "Embraer E190"],
+            ["Route Tenure", "15 years of continuous London City - Rotterdam service"]
+          ],
+          "footnote": "Source: Cirium schedule data and British Airways booking site checks via Simple Flying (Dec. 24, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: British Airways Axes All Flights To Rotterdam After 15 Years (Dec. 24, 2026)",
+        "url": "https://simpleflying.com/british-airways-axes-all-flights-to-this-city-after-15-years/"
+      }
+    ],
+    "tags": ["British Airways", "BA CityFlyer", "London City Airport", "Rotterdam", "Route Cuts", "Embraer E190"],
+    "imageCredit": {
+      "author": "Alexander Baxevanis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:London_City_Airport_(December_2025).jpg"
+    }
+  },
+  {
     "slug": "air-canada-jet-strikes-air-new-zealand-plane-at-yvr-canceling-nz23",
     "title": "Air Canada Jet Strikes Air New Zealand Plane at YVR, Canceling NZ23",
     "excerpt": "A London-bound Air Canada aircraft struck an Air New Zealand jet while pushing back at Vancouver International Airport late Dec. 23, forcing the cancellation of Auckland-bound Flight NZ23 with zero injuries.",

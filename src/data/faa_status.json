@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-24T11:37:14Z",
-  "faaUpdateTime": "Thu Dec 24 11:36:25 2026 GMT",
-  "observedAt": "2026-12-24T11:36:25Z",
+  "fetchedAt": "2026-12-24T14:12:14Z",
+  "faaUpdateTime": "Thu Dec 24 14:11:39 2026 GMT",
+  "observedAt": "2026-12-24T14:11:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,11 +21,56 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 0,
+  "activeCount": 11,
+  "delayProgramCount": 5,
   "closureCount": 0,
   "restrictionCount": 6,
   "events": [
+    {
+      "airport": "LGA",
+      "type": "Ground Stop",
+      "reason": "wind",
+      "minDelay": "Ground Stop",
+      "maxDelay": "9:45 am EST",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "LGA",
+      "type": "Ground Delay",
+      "reason": "wind",
+      "minDelay": "Avg 34 minutes",
+      "maxDelay": "Max 1 hour and 38 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "JFK",
+      "type": "Arrival Delay",
+      "reason": "ZDC / WX:Wind",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "LGA",
+      "type": "Departure Delay",
+      "reason": "WX:Wind",
+      "minDelay": "1 hour and 46 minutes",
+      "maxDelay": "2 hours",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "MCO",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:WX",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
     {
       "airport": "SNA",
       "type": "Airport Closure",
