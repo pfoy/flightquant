@@ -18230,5 +18230,98 @@
       { "label": "UK CAA: Delays (UK261 compensation)", "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/" }
     ],
     "imageCredit": { "author": "VynedJ", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:PH-AXB_at_AMS_20261006.jpg" }
+  },
+  {
+    "slug": "delta-flyer-says-a-113-booking-turned-into-an-8-037-debit-card-charge",
+    "title": "Delta Flyer Says a $113 Booking Turned Into an $8,037 Debit Card Charge",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-24T23:43:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/delta-flyer-says-a-113-booking-turned-into-an-8-037-debit-card-charge.jpg",
+    "imageAlt": "Delta Air Lines Boeing 757-200 N546US taxiing on a runway at Portland International Airport, with trees behind it",
+    "excerpt": "A traveler says Delta took $8,037.50 from their checking account for a Portland to Dubai ticket on which they had agreed to pay $113 after applying a $560 Delta credit. Delta had not publicly explained the charge as of Thursday, and none of the outlets carrying the story reported a refund.",
+    "keyTakeaways": [
+      "A traveler says they booked a $673 one-way Portland-Seattle-Paris-Dubai ticket on Dec. 17, applied a $560 Delta credit and expected a $113 debit card charge.",
+      "According to the traveler's account, Delta's receipt listed an $8,226.40 \"service charge\" and a negative $188.90 price difference, and $8,037.50 left their checking account, leaving it more than $7,000 overdrawn.",
+      "Delta had not publicly explained the charge as of Thursday afternoon, according to The Contrail. None of the three outlets that reported the story said the money had been returned.",
+      "Federal Regulation E gives a bank 10 business days to investigate an incorrect debit, or up to 90 days for a point-of-sale debit card transaction if it provisionally credits the account. Credit card holders can withhold a disputed amount under Regulation Z."
+    ],
+    "body": [
+      "A Delta Air Lines customer says the airline took $8,037.50 out of their checking account for a one-way ticket on which they had agreed to pay $113, according to the traveler's account as reported on Dec. 24 by Paddle Your Own Kanoo, View from the Wing and The Contrail. The traveler first described the charge in a post on Reddit's r/DeltaAirlines forum. FlightQuant has not seen the receipt or bank records, and Delta has not confirmed the traveler's account.",
+      "According to View from the Wing, the traveler bought the ticket on Dec. 17 for a trip six days later from Portland, Oregon, to Dubai: Delta from Portland to Seattle and on to Paris, then an Air France flight to Dubai, all on one ticket. The advertised one-way coach fare was $673, booked in fare class L, which View from the Wing broke down as a $245 base fare, $10 and $350 in carrier surcharges and $68 in taxes and fees. The traveler applied an existing $560 Delta credit and agreed to pay the remaining $113 with a debit card.",
+      "Three days after the purchase, the traveler says, Delta withdrew $8,037.50. View from the Wing, which reviewed the receipt the traveler posted, says it still shows a $673 ticket, then a negative $188.90 \"ticket price difference\" and an $8,226.40 \"service charge.\" Subtract the $188.90 from the $8,226.40 and you get the $8,037.50 the traveler says came out of the account. The traveler says the service charge was never shown during booking, according to Paddle Your Own Kanoo, and that the account ended up more than $7,000 overdrawn.",
+      "The traveler pushed back on suggestions that they had been scammed or had bought the wrong ticket. \"Not at all. I logged into my Delta account and bought the ticket,\" they wrote, adding that they had done so more than 20 times in the last four years, View from the Wing reported. Answering a suggestion that they had bought first class by mistake, the traveler replied from the flight to Paris that they were seated in row 54. They also said a Delta representative on delta.com was \"trying to blame my bank\" and quoted a different price for the ticket, $816.",
+      "Delta had not publicly explained the charge as of Thursday afternoon, according to The Contrail, and none of the three outlets reported a statement from the airline or a refund. Some Reddit commenters suggested the real fare had been about $8,000 and the charge was a fare difference, Paddle Your Own Kanoo reported. View from the Wing's Gary Leff instead suggested the receipt looks like an exchange of an $861.90 ticket for a $673 one, and The Contrail called the numbers consistent with \"a haywire reissue or repricing fee.\" Those are the outlets' readings, not Delta's explanation.",
+      "View from the Wing pointed to Rule 15(B) of Delta's international contract of carriage, which it says lets a purchaser have the ticket canceled and the money refunded, \"at the purchaser's option,\" rather than simply being charged more. Separately, the Transportation Department's price rules say a seller of air transportation to or from the United States may not raise a ticket's price after purchase, except for an increase in a government-imposed tax or fee. Whether either applies here has not been established, because Delta has not said what the charge was.",
+      "What the traveler can do depends largely on the card. Because the charge went to a debit card, the money left the account immediately. Under Regulation E, the federal rule for electronic transfers, an \"incorrect electronic fund transfer\" counts as an error. The customer has 60 days after the statement showing it is sent to notify the bank, and the bank must generally decide within 10 business days whether an error occurred. If the bank needs longer, it can take up to 45 days, or 90 days for a point-of-sale debit card transaction, but only if it provisionally credits the disputed amount within those first 10 business days and lets the customer use the funds during the investigation.",
+      "A credit card works differently. Under Regulation Z, the consumer \"need not pay (and the creditor may not try to collect)\" the disputed portion while a billing error is being resolved, so the money never leaves a checking account. View from the Wing put the amount the traveler would dispute at $7,924.50, the $8,037.50 withdrawn minus the $113 they agreed to pay. The Transportation Department's refund rule, which requires refunds within 7 business days for credit card purchases, chiefly covers flights an airline cancels or significantly changes, so it does not directly address an overcharge on a flight the passenger took.",
+      "The traveler told Reddit their banker was \"literally speechless\" and that in future they plan to buy Delta gift cards first and pay for flights with those, View from the Wing reported. FlightQuant will update this story if Delta comments or the charge is reversed."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "The booking as the traveler describes it: what they expected to pay vs. what was charged. Figures are the traveler's, from their receipt and bank account, as reported by View from the Wing, Paddle Your Own Kanoo and The Contrail (Dec. 24, 2026). Not confirmed by Delta.",
+          "headers": ["Item", "Expected", "Charged or shown"],
+          "rows": [
+            ["Ticket price (fare class L)", "$673", "$673"],
+            ["Delta credit applied", "$560", "Not reported"],
+            ["Ticket price difference", "None", "-$188.90"],
+            ["Service charge", "None shown at booking", "$8,226.40"],
+            ["Taken from debit card", "$113", "$8,037.50"],
+            ["Price later quoted by a Delta agent", "Not applicable", "$816"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "It is an unfair and deceptive practice within the meaning of 49 U.S.C. 41712 for any seller of scheduled air transportation within, to or from the United States ... to increase the ticket price of that air transportation ... to a consumer after the air transportation has been purchased by the consumer, except in the case of an increase in a government-imposed tax or fee.",
+          "attribution": "U.S. Department of Transportation",
+          "role": "Prohibition on post-purchase price increase, 14 CFR 399.88(a)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: Delta Passenger Agreed To Pay $113 For A Flight, Airline Took $8,037 And Overdrew Their Bank Account Just Before Christmas (Dec. 24, 2026)",
+        "url": "https://viewfromthewing.com/delta-passenger-agreed-to-pay-113-for-a-flight-airline-took-8037-and-overdrew-their-bank-account-just-before-christmas/"
+      },
+      {
+        "label": "Paddle Your Own Kanoo: Delta Air Lines Plunges Traveler Into the Red After Adding Mystery $8,000 'Service Fee' to Flight Booking (Dec. 24, 2026)",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/24/delta-air-lines-plunges-traveler-into-the-red-after-adding-mystery-8000-service-fee-to-flight-booking/"
+      },
+      {
+        "label": "The Contrail: Flyer Paid $113 for a Delta Flight, Then $8,037 Vanished (Dec. 24, 2026)",
+        "url": "https://www.thecontrail.org/delta-passenger-113-ticket-8037-debit-service-charge-dec-2026/"
+      },
+      {
+        "label": "Code of Federal Regulations: 12 CFR 1005.11, Regulation E procedures for resolving errors (2026 edition, GovInfo)",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol8/xml/CFR-2026-title12-vol8-sec1005-11.xml"
+      },
+      {
+        "label": "Code of Federal Regulations: 12 CFR 1026.13, Regulation Z billing error resolution (2026 edition, GovInfo)",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title12-vol9/xml/CFR-2026-title12-vol9-sec1026-13.xml"
+      },
+      {
+        "label": "Code of Federal Regulations: 14 CFR 399.88, prohibition on post-purchase price increase (2026 edition, GovInfo)",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol4/xml/CFR-2026-title14-vol4-sec399-88.xml"
+      },
+      {
+        "label": "Code of Federal Regulations: 14 CFR part 260, refunds for airline fare and ancillary service fees (2026 edition, GovInfo)",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2026-title14-vol4/xml/CFR-2026-title14-vol4-part260.xml"
+      },
+      {
+        "label": "Consumer Financial Protection Bureau: How do I get my money back after I discover an unauthorized transaction or money missing from my bank account?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/"
+      }
+    ],
+    "imageCredit": {
+      "author": "redlegsfan21 from Vandalia, OH, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N546US_(6284262675).jpg"
+    }
   }
 ]
