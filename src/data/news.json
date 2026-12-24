@@ -1,5 +1,136 @@
 [
   {
+    "slug": "allegiant-drops-17-routes-in-early-2027-with-14-cut-permanently",
+    "title": "Allegiant Drops 17 Routes in Early 2027 With 14 Cut Permanently",
+    "excerpt": "Allegiant Air is cutting 17 first-quarter routes in 2027, permanently removing 14 markets representing 62,861 Q1 seats as Fort Lauderdale, Bellingham, and Las Vegas absorb over 70% of the exits.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-24T17:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/allegiant-drops-17-routes-in-early-2027-with-14-cut-permanently.jpg",
+    "imageAlt": "Allegiant Air narrowbody jet at the gate",
+    "keyTakeaways": [
+      "Allegiant Air is dropping 17 routes in Q1 2027 that each operated at least five times in Q1 2026, with 14 removed from its published network altogether.",
+      "The remaining three routes shifted to later spring seasonal schedules rather than operating during the winter quarter.",
+      "Combined, the 17 routes accounted for 379 one-way flights and 62,861 seats during the first three months of 2026.",
+      "Fort Lauderdale (4 permanent cuts), Bellingham (3), and Las Vegas (3) account for more than 70% of the 14 discontinued markets, led by Bellingham-Palm Springs."
+    ],
+    "body": [
+      "Allegiant Air is trimming 17 routes from its first-quarter 2027 schedule compared with Q1 2026, permanently removing 14 markets from its published network while shifting three others to later spring seasonal flying, according to a schedule analysis reported by Simple Flying.",
+      "Covering routes that operated at least five departures between January and March 2026, the 17 trimmed corridors represented 379 one-way flights and 62,861 seats in early 2026. Even with those exits, however, Las Vegas-based Allegiant plans slightly higher overall system departures in Q1 2027 as it redeploys aircraft into higher-yielding leisure markets.",
+      "More than 70% of the 14 permanently dropped routes cluster around three bases: Fort Lauderdale-Hollywood International Airport (FLL) loses four routes, while Washington's Bellingham International Airport (BLI) and Las Vegas Harry Reid International Airport (LAS) lose three each. Across Florida as a whole, six of the 14 discontinued markets touch the state.",
+      "By seat capacity, the single largest casualty is Bellingham-Palm Springs, which averaged four weekly flights during Q1 2026. Eight of the 14 discontinued markets last flew in May 2026, while Asheville-Las Vegas continued operating through November before exiting the schedule."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Allegiant Q1 2027 Permanent Route Exits by Focus Airport (14 Total)",
+          "categories": ["Fort Lauderdale (FLL)", "Bellingham (BLI)", "Las Vegas (LAS)", "Other Airports Combined"],
+          "series": [
+            {
+              "name": "Permanently Discontinued Routes",
+              "data": [4, 3, 3, 4]
+            }
+          ],
+          "footnote": "Three additional Q1 routes shifted to later spring seasonal service (17 total Q1 cuts). Source: Simple Flying schedule analysis (Dec. 24, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Allegiant Air Early 2027 Route Pruning Summary",
+          "headers": ["Metric", "Q1 2027 Schedule Impact"],
+          "rows": [
+            ["Total Q1 Routes Dropped", "17 routes (vs. Q1 2026 routes with 5+ departures)"],
+            ["Permanent Network Exits", "14 routes removed from published schedule"],
+            ["Shifted to Spring Seasonal", "3 routes returning later in spring 2027"],
+            ["Q1 2026 Baseline Capacity", "379 one-way flights / 62,861 seats"],
+            [
+              "Top Impacted Bases",
+              "Fort Lauderdale (4), Bellingham (3), Las Vegas (3); 6 Florida routes total"
+            ]
+          ],
+          "footnote": "Source: Simple Flying schedule analysis (Dec. 24, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Simple Flying: Allegiant Air Drops 17 Routes In Early 2027, 14 Gone for Good (Dec. 24, 2026)", "url": "https://simpleflying.com/allegiant-air-drops-17-routes-early-2027/" }
+    ],
+    "tags": ["Allegiant Air", "Route Cuts", "Fort Lauderdale", "Bellingham", "Las Vegas", "Airlines & Routes"],
+    "imageCredit": {
+      "author": "Jesselikeswx",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Allegiant_Air_N252NV_at_Pittsburgh_International_Airport.jpg"
+    }
+  },
+  {
+    "slug": "china-airlines-plans-400-million-airbus-a350-900-cabin-retrofit-in-2027",
+    "title": "China Airlines Plans $400 Million Airbus A350-900 Cabin Retrofit in 2027",
+    "excerpt": "SkyTeam carrier China Airlines will invest $400 million with Airbus to overhaul all three cabins across its 18 Airbus A350-900 jets between 2027 and late 2028, spending over $20 million per plane.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-24T17:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/china-airlines-plans-400-million-airbus-a350-900-cabin-retrofit-in-2027.jpg",
+    "imageAlt": "China Airlines widebody aircraft",
+    "keyTakeaways": [
+      "China Airlines is partnering with Airbus on a $400 million cabin retrofit covering its 18 Airbus A350-900 widebodies, averaging more than $20 million per jet.",
+      "Work is scheduled to begin in 2027 and finish before the end of 2028 across business class, premium economy, economy, and inflight entertainment.",
+      "The A350-900 subfleet averages roughly nine years old (delivered 2016-2018, including three former Sichuan Airlines jets) and already flies reverse-herringbone business seats.",
+      "The investment aligns the existing A350-900 fleet with China Airlines' incoming Airbus A350-1000 and Boeing 777-9 widebody deliveries."
+    ],
+    "body": [
+      "Taiwan's China Airlines is preparing to launch a $400 million nose-to-tail cabin retrofit across its 18 Airbus A350-900 widebodies in partnership with Airbus, with modifications scheduled to begin in 2027 and wrap up before the end of 2028, according to carrier updates reported by One Mile at a Time.",
+      "Averaging more than $20 million per aircraft, the program goes well beyond a routine soft-product refresh. China Airlines has committed to overhauling business class, premium economy, and economy seating alongside upgraded inflight entertainment systems and cabin interiors across the entire subfleet.",
+      "The timing is notable because China Airlines' A350-900s, delivered between 2016 and 2018 (including three ex-Sichuan Airlines airframes), average only about nine years old and already feature competitive reverse-herringbone business-class seats.",
+      "While the SkyTeam member has not yet unveiled the exact new seat models or whether business class will add privacy doors, the 2027-2028 retrofit schedule positions the carrier to harmonize its flagship passenger experience ahead of upcoming Airbus A350-1000 and Boeing 777-9 widebody deliveries."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "China Airlines Airbus A350-900 Cabin Retrofit Program Overview",
+          "headers": ["Program Detail", "Confirmed Specification"],
+          "rows": [
+            ["Total Investment", "$400 million (over $20 million per aircraft)"],
+            [
+              "Fleet Covered",
+              "18 Airbus A350-900s (delivered 2016-2018, avg. age ~9 years)"
+            ],
+            ["Modification Partner", "Airbus"],
+            ["Retrofit Window", "Starts in 2027; completion targeted before end of 2028"],
+            ["Scope", "All-new Business, Premium Economy, Economy cabins + new IFE"]
+          ],
+          "footnote": "Source: China Airlines company update via One Mile at a Time (Dec. 24, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "China Airlines long-haul cabin service. The carrier is spending  million to overhaul all three cabins across its 18 Airbus A350-900s in 2027-2028.",
+          "caption": "China Airlines long-haul cabin service. The carrier is spending  million to overhaul all three cabins across its 18 Airbus A350-900s in 2027-2028.",
+          "source": "watson88 / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_Airlines_Dynasty_Class_sampo.jpg",
+          "src": "/images/news/fig/china-airlines-plans-400-million-airbus-a350-900-cabin-retrofit-in-2027-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "One Mile at a Time: China Airlines Airbus A350s Getting All-New Cabins In 2027-2028 (Dec. 24, 2026)", "url": "https://onemileatatime.com/news/china-airlines-a350-new-cabins/" }
+    ],
+    "tags": ["China Airlines", "Airbus A350-900", "Cabin Retrofit", "SkyTeam", "Fleet & Orders"],
+    "imageCredit": {
+      "author": "Prayitno / Thank you for (12 millions +) view from Los Angeles, USA",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:China_Airlines_-_Return_to_the_Beauty_of_Taiwan_(34386408212).jpg"
+    }
+  },
+  {
     "slug": "tsa-screens-2-86-million-on-dec-23-pushing-7-day-average-above-2025",
     "title": "TSA Screens 2.86 Million on Dec. 23, Pushing 7-Day Average Above 2025",
     "excerpt": "TSA checkpoints screened 2,855,105 passengers on Wednesday, Dec. 23, lifting the seven-day rolling average to 2.70 million and pushing pre-Christmas volume 0.34% ahead of last year's pace.",
