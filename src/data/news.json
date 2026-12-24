@@ -17729,5 +17729,94 @@
         "text": "FAA advisories show the wind ground stops gave way to arrival delay programs by midday. Newark's stop was canceled at 10:56 a.m. ET, replaced by a program through 11:59 p.m. with an average delay of 216 minutes. JFK's stop was canceled at 11:30 a.m.; by 12:19 p.m. its program showed an average delay of 93 minutes and a maximum of 243, and CBS New York reported JFK's stop lifted. The FAA canceled LaGuardia's delay program at 11:44 a.m., and its noon operations plan said LaGuardia's ground stop had also been purged. At 11:30 a.m., ABC7 New York counted 77 cancellations at LaGuardia, 21 at JFK and eight at Newark."
       }
     ]
+  },
+  {
+    "slug": "delta-a321neo-with-196-aboard-slides-off-icy-msp-taxiway-closing-a-runway",
+    "title": "Delta A321neo With 196 Aboard Slides Off Icy MSP Taxiway, Closing a Runway",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T19:12:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-a321neo-with-196-aboard-slides-off-icy-msp-taxiway-closing-a-runway.jpg",
+    "imageAlt": "Delta Air Lines Airbus A321 N331DN, the earlier sister type of the A321neo, landing at Minneapolis-St. Paul International Airport in September 2023",
+    "excerpt": "Delta Flight 868, a Seattle-bound Airbus A321neo with 190 passengers and six crew, went off a snowy taxiway at Minneapolis-St. Paul on the morning of Dec. 24 while heading out for takeoff. No one was hurt, passengers were bused back to the terminal, and the FAA closed Runway 30R and slowed arrivals with a ground delay program averaging 63 minutes.",
+    "keyTakeaways": [
+      "Delta Flight 868 to Seattle went off the paved surface around 10:20 a.m. Central time on Dec. 24 while taxiing for takeoff at MSP. Delta said 190 passengers and six crew were aboard and no injuries were reported.",
+      "Passengers left by stairs and were bused back to Terminal 1. Delta said it was working to get them to Seattle on an alternate aircraft.",
+      "FAA advisories said the jet was in the safety area of Runway 30R, which closed. Arrivals and departures moved to Runway 30L.",
+      "The FAA's ground delay program for MSP arrivals runs 12:45 p.m. to 7:29 p.m. Central, starting at 20 arrivals an hour, with delays averaging 63 minutes and up to 2 hours 24 minutes."
+    ],
+    "body": [
+      "Delta Air Lines Flight 868, bound for Seattle, slid off a taxiway at Minneapolis-St. Paul International Airport (MSP) around 10:20 a.m. Central time on Thursday, Dec. 24, 2026, while taxiing toward the runway for takeoff, FOX 9 and KSTP reported. Delta said 190 passengers and six crew members were on board and that no injuries had been reported. Airport police and fire crews responded. Passengers left the jet by stairs and were bused back to Terminal 1, according to the two stations.",
+      "The Contrail identified the aircraft as Airbus A321neo N585DN and reported that it had pushed back from Gate C9 about 34 minutes late. The FAA aircraft registry lists N585DN as an Airbus A321-271NX built in 2024 and registered to Delta. Air traffic control audio obtained by KSTP included the transmission: \"We're off the taxiway due to some icing, and we're slightly on the runway.\" MSP told KSTP the plane is not believed to have been damaged. Neither the airport nor Delta has said what caused the jet to leave the taxiway.",
+      "Conditions were wintry. The National Weather Service observation at MSP at 10:15 a.m. Central reported light snow, visibility of 1 mile, wind from the west at 18 knots gusting to 25 knots, and a temperature of minus 10 degrees Celsius (14 degrees Fahrenheit). KSTP said the incident came a day after the start of a winter storm that left more than half a foot of snow at the airport.",
+      "The jet ended up where it blocked a runway. At 11:36 a.m. Central, an FAA Air Traffic Control System Command Center advisory proposing a ground delay program said a disabled aircraft was in the safety area of Runway 30R and that the runway was closed until a Delta crew could recover the aircraft from the taxiway. The program was issued 11 minutes later. It holds MSP-bound flights at their departure airports from 12:45 p.m. to 7:29 p.m. Central, with arrivals capped at 20 an hour for the first four hours, then 24 and finally 30. It covers departures from the entire contiguous U.S. plus Toronto, Montreal, Ottawa and Halifax. The advisory listed Runway 30L for both arrivals and departures, with an average delay of 63 minutes and a maximum of 144 minutes.",
+      "The FAA's National Airspace System Status page still showed the MSP ground delay program for \"disabled aircraft on the runway\" at 1:06 p.m. Central (2:06 p.m. Eastern), with delays averaging 1 hour 3 minutes and reaching 2 hours 24 minutes. The command center's 1 p.m. Central operations plan also listed snow and wind as constraints at Detroit, Chicago and Minneapolis.",
+      "Delta apologized. In a statement to FOX 9, the airline said it was working to get customers to Seattle on another aircraft, and it told KSTP it would help passengers find alternate flights. Delta has not said when the replacement flight left. An MSP spokesperson told KSTP officials were still assessing whether the incident caused other delays.",
+      "It is not the first time snow and ice have pushed a Delta jet off pavement at MSP. On Jan. 3, 2023, the nose gear of a Delta A320 arriving from Los Cabos, Mexico, with 147 passengers went off a taxiway and into snow about 30 feet from the pavement, CBS Minnesota reported. No one was hurt in that case either."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "Our teams are working to accommodate customers on an alternate aircraft to get them to Seattle as quickly and safely as possible. We apologize for the disruption to their travel plans.",
+          "attribution": "Delta Air Lines",
+          "role": "Statement to FOX 9, Dec. 24, 2026"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Timeline of Delta Flight 868 and the MSP runway closure, Dec. 24, 2026. Times are Central. Sources: NWS METAR KMSP; FOX 9 and KSTP; FAA ATCSCC Advisories 088 and 089; FAA National Airspace System Status.",
+          "headers": ["Time (CT)", "Event", "Source"],
+          "rows": [
+            ["10:15 a.m.", "Light snow, 1 mile visibility, gusts to 25 knots", "NWS METAR"],
+            ["About 10:20 a.m.", "Flight 868 leaves the taxiway heading for takeoff", "FOX 9, KSTP"],
+            ["11:36 a.m.", "FAA proposes ground delay program, Runway 30R closed", "ATCSCC Advisory 088"],
+            ["11:47 a.m.", "Ground delay program issued, 20 arrivals an hour", "ATCSCC Advisory 089"],
+            ["12:45 p.m.", "Program starts, arrivals and departures on Runway 30L", "ATCSCC Advisory 089"],
+            ["1:06 p.m.", "Average delay 1 h 3 min, maximum 2 h 24 min", "FAA NAS Status"],
+            ["7:29 p.m.", "Program scheduled to end", "ATCSCC Advisory 089"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "A Delta Airbus A321neo, the type involved, at Seattle-Tacoma, the flight's destination. Photo via Wikimedia Commons.",
+          "caption": "A Delta Airbus A321neo, the type involved, at Seattle-Tacoma, the flight's destination. Photo via Wikimedia Commons.",
+          "source": "4300streetcar / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Airlines_Airbus_A321neo_N572DT_at_Seattle-Tacoma_May_2026.jpg",
+          "src": "/images/news/fig/delta-a321neo-with-196-aboard-slides-off-icy-msp-taxiway-closing-a-runway-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FOX 9: Delta airplane slides off taxiway at MSP Airport amid snowy conditions (Dec. 24, 2026)",
+        "url": "https://www.fox9.com/news/delta-airplane-slides-off-taxiway-msp-airport-amid-snowy-conditions"
+      },
+      {
+        "label": "KSTP: Delta plane goes off runway at MSP amid snowy conditions (Dec. 24, 2026)",
+        "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/"
+      },
+      {
+        "label": "The Contrail: Delta jet carrying 196 slides off icy Minneapolis taxiway (Dec. 24, 2026)",
+        "url": "https://www.thecontrail.org/delta-flight-868-slides-off-icy-minneapolis-taxiway-msp-dec-2026/"
+      },
+      { "label": "FAA ATCSCC Advisory 088: MSP proposed ground delay program (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=88" },
+      { "label": "FAA ATCSCC Advisory 089: MSP ground delay program (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=89" },
+      { "label": "FAA ATCSCC Advisory 091: Operations plan (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=91" },
+      { "label": "FAA: National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      { "label": "National Weather Service: METAR observations for KMSP", "url": "https://aviationweather.gov/api/data/metar?ids=KMSP&hours=6&format=raw" },
+      { "label": "FAA Aircraft Registry: N585DN", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=585DN" },
+      { "label": "CBS Minnesota: Delta plane skids off icy taxiway at MSP Airport (Jan. 3, 2023)", "url": "https://www.cbsnews.com/minnesota/news/delta-plane-goes-of-icy-taxiway-at-msp-airport/" }
+    ],
+    "imageCredit": {
+      "author": "formulanone",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N331DN_@_MSP,_2023-09-20.jpg"
+    }
   }
 ]
