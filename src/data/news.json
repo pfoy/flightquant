@@ -17377,5 +17377,196 @@
       },
       { "label": "Isa Rivera on TikTok", "url": "https://www.tiktok.com/@theonebutnot.theonly/video/7719765018476072223" }
     ]
+  },
+  {
+    "slug": "united-787-9-returns-to-heathrow-after-80-minutes-with-multiple-system-faults",
+    "title": "United 787-9 Returns to Heathrow After 80 Minutes With Multiple System Faults",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T15:11:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/united-787-9-returns-to-heathrow-after-80-minutes-with-multiple-system-faults.jpg",
+    "imageAlt": "United Airlines Boeing 787-9 N24993, a sister ship of N21102, climbing out of London Heathrow in United's current livery",
+    "excerpt": "United Flight 949 from London Heathrow to San Francisco declared an emergency on Dec. 23 and landed back at Heathrow about 80 minutes after takeoff, after the crew saw fault messages across several aircraft systems. The Boeing 787-9 landed heavy without dumping fuel, and passengers were rebooked on a replacement flight on Dec. 24.",
+    "keyTakeaways": [
+      "United Flight 949, Boeing 787-9 N21102, took off from Heathrow runway 27R at 2:11 or 2:12 p.m. GMT on Dec. 23 and landed back on 27R at 3:31 p.m., according to Simple Flying and The Contrail.",
+      "Simple Flying reported \"multiple system failure indications\" covering air conditioning, hydraulics, electrical, fuel and anti-ice; The Contrail added avionics to the list.",
+      "The crew stopped the climb at 19,000 feet, squawked 7700, held at 8,000 feet and landed without dumping fuel, according to The Aviation Herald and The Contrail.",
+      "Passengers were booked on replacement flight UA3010 on Dec. 24, on another 787 (N81110), with departure moved to 2:50 p.m., according to Simple Flying. United had not commented."
+    ],
+    "body": [
+      "A United Airlines Boeing 787-9 bound for San Francisco returned to London Heathrow on Wednesday, Dec. 23, about 80 minutes after it took off, following what Simple Flying described as \"multiple system failure indications\" in the cockpit. The flight was United Flight 949, the daily Heathrow-San Francisco service, operated by the 787-9 registered N21102, which Simple Flying said is 11 months old. The Aviation Herald and The Contrail reported the same flight number, aircraft and date.",
+      "The flight was scheduled to leave at 1:45 p.m. GMT. It took off from runway 27R at 2:11 p.m., according to flight tracking data cited by Simple Flying; The Contrail put the departure at 2:12 p.m. local time. About 10 minutes into the climb, automated maintenance messages flagged faults in hydraulic power, electrical power, air conditioning, ice and rain protection, fuel and avionics, according to The Contrail. Simple Flying listed the affected systems as air conditioning, hydraulics, electrical, fuel and anti-ice, and The Aviation Herald reported fault messages covering the same five systems.",
+      "The crew stopped the climb at 19,000 feet and decided to return to Heathrow, The Aviation Herald reported. The Contrail said the jet turned back over the Staffordshire-Derbyshire border about 24 minutes after takeoff. Both outlets and Simple Flying said the crew squawked 7700, the general emergency transponder code. The aircraft descended to 8,000 feet and held northwest of London while the crew worked through checklists; Simple Flying said it flew three circuits of a hold near Aylesbury.",
+      "The 787 was carrying fuel for a transatlantic flight, which The Contrail put at 5,359 miles. The crew asked for landing performance figures and told dispatch they would not dump fuel before landing, according to The Contrail. The jet landed safely on runway 27R at 3:31 p.m. GMT after an approach from the east. That is 1 hour and 19 minutes after the 2:12 p.m. departure The Contrail reported, or 80 minutes after the 2:11 p.m. takeoff in Simple Flying's tracking data. The Aviation Herald put the landing at about 90 minutes after departure. Simple Flying, citing AirLive, said fire trucks met the aircraft on arrival, which it linked to the heavy landing.",
+      "No outlet reported injuries, and none gave a count of passengers or crew on board. The Aviation Herald said the aircraft was still on the ground at Heathrow about 4.5 hours after landing.",
+      "Passengers were booked on a replacement flight, UA3010, on Thursday, Dec. 24, operated by another United 787, N81110, according to Simple Flying. Its departure was moved from 2:10 p.m. to 2:50 p.m. FlightStats listed the regular Dec. 24 UA949 as canceled. Simple Flying said N21102 is scheduled to fly empty to San Francisco on Friday as UA3900.",
+      "United has not said what caused the fault messages. Simple Flying said it had contacted the airline and had not received a statement when it published on Dec. 24, and none of the other reports included a United comment."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "United Flight 949 timeline, Dec. 23-25, 2026 (times GMT). Sources: Simple Flying, The Contrail, The Aviation Herald, FlightStats.",
+          "headers": ["When", "What happened", "Source"],
+          "rows": [
+            ["1:45 p.m. Dec. 23", "Scheduled departure, Heathrow to San Francisco", "FlightStats, Simple Flying"],
+            ["2:11 to 2:12 p.m.", "Takeoff from runway 27R", "Simple Flying, The Contrail"],
+            [
+              "About 10 min after takeoff",
+              "Fault messages: hydraulics, electrical, air conditioning, anti-ice, fuel, avionics",
+              "The Contrail"
+            ],
+            ["About 24 min after takeoff", "Climb stopped at 19,000 ft; turn back; squawk 7700", "The Contrail, The Aviation Herald"],
+            [
+              "After the turn back",
+              "Descent to 8,000 ft; three circuits of a hold near Aylesbury",
+              "Simple Flying"
+            ],
+            ["3:31 p.m.", "Landed on runway 27R without dumping fuel", "Simple Flying, The Contrail"],
+            [
+              "2:50 p.m. Dec. 24",
+              "Rescheduled departure of replacement flight UA3010 (787 N81110)",
+              "Simple Flying"
+            ],
+            ["Dec. 25", "N21102 scheduled to reposition to San Francisco as UA3900", "Simple Flying"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: 80-Minute Flight To Nowhere: United 787 Diverts To London Amid System Failure Indications (Dec. 24, 2026)",
+        "url": "https://simpleflying.com/united-airlines-heathrow-diversion/"
+      },
+      { "label": "The Aviation Herald: United B789 at London on Dec 23rd 2026, multiple system failures", "url": "https://www.avherald.com/h?article=54b5ceee&opt=0" },
+      {
+        "label": "The Contrail: United Dreamliner Skips Fuel Dump in Heavy Heathrow Emergency (Dec. 23, 2026)",
+        "url": "https://www.thecontrail.org/united-ua949-heathrow-emergency-overweight-landing-dec-2026/"
+      },
+      { "label": "FlightStats: UA 949 flight status", "url": "https://www.flightstats.com/v2/flight-tracker/UA/949" }
+    ],
+    "imageCredit": {
+      "author": "Southsea_Matt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N24993,_London_Heathrow,_October_9th_2025.jpg"
+    }
+  },
+  {
+    "slug": "faa-halts-flights-to-jfk-laguardia-and-newark-as-wind-gusts-near-60-mph",
+    "title": "FAA Halts Flights to JFK, LaGuardia and Newark as Wind Gusts Near 60 MPH",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T15:17:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-halts-flights-to-jfk-laguardia-and-newark-as-wind-gusts-near-60-mph.jpg",
+    "imageAlt": "Delta Air Lines and Delta Connection jets parked at terminal gates at LaGuardia Airport at night, seen from a taxiing aircraft",
+    "excerpt": "The FAA held flights bound for all three major New York airports on Christmas Eve morning as gusts reached about 60 mph at LaGuardia. By 10:14 a.m. ET, LaGuardia's ground stop ran until noon, departures there were delayed up to 2 hours, and FlightAware counted 112 LaGuardia cancellations.",
+    "keyTakeaways": [
+      "At 10:14 a.m. ET on Dec. 24, 2026, the FAA listed wind ground stops at LaGuardia until noon, JFK until 10:45 a.m. and Newark until 11:30 a.m., plus LaGuardia departure delays of 1 hour 46 minutes to 2 hours.",
+      "LaGuardia's stop grew from nearby airports at about 8 a.m. to every departure airport in the lower 48 and six Canadian airports by 9:18 a.m. The FAA put the average delay for flights caught in it at 93 minutes, with a maximum of 175.",
+      "National Weather Service sensors recorded a 52-knot (about 60 mph) gust at LaGuardia at 9:46 a.m., 48 knots (about 55 mph) at Newark and 47 knots (about 54 mph) at JFK.",
+      "FlightAware showed 112 cancellations at LaGuardia, 43 at JFK and 14 at Newark at about 10:12 a.m. ET, and 373 cancellations and 1,760 delays for flights within, into or out of the U.S."
+    ],
+    "body": [
+      "The FAA stopped flights headed to all three major New York airports on Thursday morning, Dec. 24, 2026, as Christmas Eve winds gusted to around 60 mph. At 10:14 a.m. ET, the FAA's National Airspace System Status feed listed wind ground stops at LaGuardia until noon, at John F. Kennedy International until 10:45 a.m. and at Newark Liberty until 11:30 a.m. A ground stop holds flights bound for an airport at their departure gates until it is lifted. LaGuardia also had an all-day ground delay program for arrivals and departure delays of 1 hour 46 minutes to 2 hours, and the feed listed arrival delays of up to 45 minutes at JFK and up to 1 hour at Newark.",
+      "LaGuardia was squeezed first. FAA advisories show the Air Traffic Control System Command Center set up a ground delay program at 7:32 a.m. ET covering arrivals from 9 a.m. to 6:59 p.m., cutting LaGuardia's arrival rate to 22 flights an hour through 3:59 p.m. and 28 an hour after that, with an average assigned delay of 34 minutes and a maximum of 98. A ground stop followed just before 8 a.m. for flights from nearby air traffic centers and six airports in eastern Canada. At 8:14 a.m. the FAA added a stop for Delta and its regional partners from a wider area, and at 8:23 a.m. it widened the main stop to cover every airline from that area. At 9:18 a.m. it covered flights from every air route traffic control center in the lower 48 plus Toronto Pearson, Toronto Billy Bishop, Montreal, Ottawa, Quebec City and Halifax.",
+      "At 9:34 a.m. the Command Center extended LaGuardia's stop to 11 a.m., estimating an average delay of 93 minutes and a maximum of 175 minutes for the flights it covered. By 10:14 a.m. the status feed showed the stop running to noon. In its 9:53 a.m. operations plan, the FAA said: \"An all-scope LGA ground stop is in place due to the wind. LGA departures are limited due to the wind and surface congestion is a concern.\" It added that a revision of the delay program and a cut in the arrival rate would be evaluated once throughput improves.",
+      "JFK and Newark followed. The FAA put JFK into a ground stop at 9:27 a.m. ET for flights from the Boston and Cleveland air traffic centers, running to 10:45 a.m., with an estimated average delay of 64 minutes. Newark's first stop began at 9:01 a.m. At 9:46 a.m. the FAA warned that Newark was \"below most user minimums\" and that airlines should expect arrival holding and periodic ground stops. At 10:07 a.m. it reissued Newark's stop to run from 9:55 a.m. to 11:30 a.m., widened it to a larger area plus the six Canadian airports, and estimated an average delay of 47 minutes and a maximum of 137. The FAA rated the chance of extension as medium for all three stops. Newark also had departure delays of 46 minutes to 1 hour for thunderstorms.",
+      "The wind was strongest at LaGuardia. National Weather Service observations from the airport recorded a peak gust of 52 knots, about 60 mph, at 9:46 a.m. ET, from the southeast. JFK's sensor peaked at 47 knots, about 54 mph, at 9:49 a.m., and Newark's at 48 knots, about 55 mph, at 9:22 a.m. (FlightQuant converted knots to mph.) The weather service's Upton, N.Y., office has a wind advisory for New York City and northeast New Jersey until 7 p.m., calling for south winds of 20 to 30 mph with gusts up to 55 mph, and a high wind warning for Suffolk County on Long Island until midnight with gusts up to 60 mph.",
+      "Cancellations climbed through the morning. FlightAware showed 112 cancellations and 181 delays at LaGuardia, 43 cancellations and 104 delays at JFK, and 14 cancellations and 79 delays at Newark at about 10:12 a.m. ET. Nationally, it counted 373 cancellations and 1,760 delays for flights within, into or out of the United States. That was up from 251 cancellations and 766 delays in a FlightAware count early Thursday cited by NBC News, and about 250 cancellations and nearly 1,000 delays at 8:30 a.m. ET, according to The Points Guy. The same storm system had already caused more than 10,000 delays and over 400 cancellations nationwide by Wednesday night, according to the Associated Press.",
+      "The FAA expects more trouble later in the day. Its operations plan lists a Newark ground stop or delay program as probable after 1 p.m. ET, a JFK ground stop or delay program as possible until 7 p.m., and one at Boston as possible after 3 p.m. Boston already had arrival delays of up to 30 minutes for wind. In Florida, the plan lists a ground stop as possible at Tampa and Orlando until 7 p.m. ET because of thunderstorms over central Florida, and it flags staffing at Tampa as a constraint until 3 p.m. The plan also lists a possible ground stop or delay program at San Francisco, where strong south winds are forecast.",
+      "Most large airlines already have waivers covering the New York airports. Delta's Northeast and Mid-Atlantic advisory covers JFK, LaGuardia and Newark among 24 airports for Dec. 23 and 24, for tickets issued by Dec. 21, with no fare difference if the new flight leaves by Dec. 27 in the same cabin. JetBlue's East Coast waiver covers Dec. 24 travel to or from 18 airports, including all three New York airports, for trips booked before Dec. 21, with rebooking through Dec. 30. The Points Guy reported that United's waiver requires travel by Christmas and American's runs through Dec. 27. FlightQuant's earlier story on Delta's waiver for the wider storm has the full terms.",
+      "The Port Authority of New York and New Jersey had expected about 5.1 million passengers at JFK, Newark, LaGuardia and New York Stewart from Dec. 22 to Jan. 3, ABC7 New York reported on Dec. 22, and advised travelers to check flight status before leaving home. Winds are forecast to ease by Christmas Day. The National Weather Service forecast for JFK calls for winds to ease to 15 to 24 mph tonight, with gusts as high as 35 mph, then rain ending before 10 a.m. Friday and west winds of 18 to 24 mph with gusts up to 38 mph. ABC7 New York said Christmas Day should turn dry, breezy and colder."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "FAA delay programs at New York-area airports, from the FAA National Airspace System Status feed at 10:14 a.m. ET (15:14 UTC), Dec. 24, 2026. Times are Eastern. Source: FAA, nasstatus.faa.gov.",
+          "headers": ["Airport", "Program", "Cause", "Status"],
+          "rows": [
+            ["LaGuardia (LGA)", "Ground stop", "Wind", "Until 12:00 p.m."],
+            ["LaGuardia (LGA)", "Ground delay program", "Wind", "Avg 34 min, max 1 h 38 min"],
+            ["LaGuardia (LGA)", "Departure delays", "Wind", "1 h 46 min to 2 h, increasing"],
+            ["JFK", "Ground stop", "Wind", "Until 10:45 a.m."],
+            ["JFK", "Arrival delays", "Wind", "16 to 45 min, increasing"],
+            ["Newark (EWR)", "Ground stop", "Wind", "Until 11:30 a.m."],
+            ["Newark (EWR)", "Departure delays", "Thunderstorms", "46 min to 1 h, increasing"],
+            ["Newark (EWR)", "Arrival delays", "Wind", "16 min to 1 h, increasing"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "An all-scope LGA ground stop is in place due to the wind. LGA departures are limited due to the wind and surface congestion is a concern.",
+          "attribution": "FAA Air Traffic Control System Command Center",
+          "role": "Operations plan, Advisory 067, Dec. 24, 2026"
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Peak wind gust and flight disruptions by airport, Dec. 24, 2026. Gusts from National Weather Service airport observations (knots, converted to mph by FlightQuant). Flights from FlightAware at about 10:12 a.m. ET.",
+          "headers": ["Airport", "Peak gust (time ET)", "Cancellations", "Delays"],
+          "rows": [
+            ["LaGuardia", "52 kt / 60 mph (9:46 a.m.)", "112", "181"],
+            ["JFK", "47 kt / 54 mph (9:49 a.m.)", "43", "104"],
+            ["Newark", "48 kt / 55 mph (9:22 a.m.)", "14", "79"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA: National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      {
+        "label": "FAA ATCSCC: Advisory 067, Operations Plan (Dec. 24, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=67&adv_date=12242026&facId=ATCSCC&title=ATCSCC%20ADVZY%20067%20DCC%2012/24/2026%20OPERATIONS%20PLAN&titleDate=12/24/2026"
+      },
+      {
+        "label": "FAA ATCSCC: Advisory 063, LGA ground stop (Dec. 24, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=63&adv_date=12242026&facId=ATCSCC&title=ATCSCC%20ADVZY%20063%20LGA/ZNY%2012/24/2026%20CDM%20GROUND%20STOP&titleDate=12/24/2026"
+      },
+      {
+        "label": "FAA ATCSCC: Advisory 045, LGA ground delay program (Dec. 24, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=45&adv_date=12242026&facId=ATCSCC&title=ATCSCC%20ADVZY%20045%20LGA/ZNY%2012/24/2026%20CDM%20GROUND%20DELAY%20PROGRAM&titleDate=12/24/2026"
+      },
+      {
+        "label": "FAA ATCSCC: Advisory 065, JFK ground stop (Dec. 24, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=65&adv_date=12242026&facId=ATCSCC&title=ATCSCC%20ADVZY%20065%20JFK/ZNY%2012/24/2026%20CDM%20GROUND%20STOP&titleDate=12/24/2026"
+      },
+      {
+        "label": "FAA ATCSCC: Advisory 068, EWR ground stop (Dec. 24, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=68&adv_date=12242026&facId=ATCSCC&title=ATCSCC%20ADVZY%20068%20EWR/ZNY%2012/24/2026%20CDM%20GROUND%20STOP&titleDate=12/24/2026"
+      },
+      { "label": "National Weather Service: METAR observations for KLGA, KJFK, KEWR", "url": "https://aviationweather.gov/api/data/metar?ids=KJFK,KLGA,KEWR&hours=6&format=raw" },
+      { "label": "National Weather Service Upton, N.Y.: active alerts for Queens", "url": "https://api.weather.gov/alerts/active?zone=NYZ178" },
+      { "label": "National Weather Service: forecast for JFK Airport", "url": "https://api.weather.gov/gridpoints/OKX/42,40/forecast" },
+      { "label": "FlightAware: Flight cancellations and delays", "url": "https://www.flightaware.com/live/cancelled/" },
+      { "label": "Delta: Northeast and Mid-Atlantic Severe Weather advisory", "url": "https://www.delta.com/us/en/advisories/weather-alerts/northeast-mid-atlantic-severe-weather" },
+      { "label": "JetBlue: Travel alerts", "url": "https://www.jetblue.com/travel-alerts" },
+      { "label": "The Points Guy: Airlines issue travel waivers ahead of Christmas week storms", "url": "https://thepointsguy.com/news/holiday-travel-bad-weather-airlines-issue-flexible-waivers" },
+      {
+        "label": "NBC News: Live updates on the Christmas Eve storm",
+        "url": "https://www.nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246"
+      },
+      {
+        "label": "Associated Press via Spectrum News: U.S. flight delays pile up on Christmas Eve",
+        "url": "https://spectrumlocalnews.com/us/snplus/transportation/2026/12/24/u-s--flight-delays-christmas-eve"
+      },
+      { "label": "ABC7 New York: Christmas Eve storm live updates", "url": "https://abc7ny.com/live-updates/christmas-eve-storm-nyc-flood-watch-heavy-rain-strong-winds/20187751/" },
+      {
+        "label": "ABC7 New York: Holiday travel rush at NY, NJ airports and crossings (Dec. 22)",
+        "url": "https://abc7ny.com/post/holiday-travel-2026-busiest-days-nyc-airports-bridges-tunnels/20184157/"
+      }
+    ],
+    "imageCredit": {
+      "author": "DiscoA340",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_LaGuardia_Airport_(October_2023)_03.jpg"
+    }
   }
 ]
