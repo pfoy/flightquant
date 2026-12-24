@@ -1,0 +1,1210 @@
+{
+  "issuers": [
+    {
+      "cik": 6201,
+      "december": {
+        "2024-12-31": {
+          "accession": "0000006201-25-000006",
+          "asm": 71503,
+          "checked": "2026-12-14",
+          "cik": 6201,
+          "end": "2024-12-31",
+          "expense": 12526,
+          "filed": "2025-01-23",
+          "income": 1134,
+          "revenue": 13660,
+          "source": "https://www.sec.gov/Archives/edgar/data/4515/000000620125000006/a8kerexhibit991q4-24.htm",
+          "ticker": "AAL"
+        },
+        "2025-12-31": {
+          "accession": "0000006201-26-000008",
+          "asm": 74472,
+          "checked": "2026-12-14",
+          "cik": 6201,
+          "end": "2025-12-31",
+          "expense": 13548,
+          "filed": "2026-01-27",
+          "income": 451,
+          "revenue": 13999,
+          "source": "https://www.sec.gov/Archives/edgar/data/4515/000000620126000008/a8kerexhibit991q4-25.htm",
+          "ticker": "AAL"
+        }
+      },
+      "filings": {
+        "0000006201-24-000060": {
+          "accession": "0000006201-24-000060",
+          "end": "2024-09-30",
+          "filed": "2024-10-24",
+          "form": "10-Q",
+          "sha256": "1508d5a4d6802fc009ffd70d8d68f95ff5ac1cac87e262c8b6af1590f1b35f23",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620124000060/aal-20240930.htm"
+        },
+        "0000006201-25-000010": {
+          "accession": "0000006201-25-000010",
+          "end": "2024-12-31",
+          "filed": "2025-02-19",
+          "form": "10-K",
+          "sha256": "41a3d8891026510e371dd680fbceec3cca6bc17f5abef9466c6089fd726381b2",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620125000010/aal-20241231.htm"
+        },
+        "0000006201-25-000023": {
+          "accession": "0000006201-25-000023",
+          "end": "2025-03-31",
+          "filed": "2025-04-24",
+          "form": "10-Q",
+          "sha256": "412d62a821e0987c25bd171811281323d2269dcf0f502039f60da460660b7b79",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620125000023/aal-20250331.htm"
+        },
+        "0000006201-25-000038": {
+          "accession": "0000006201-25-000038",
+          "end": "2025-06-30",
+          "filed": "2025-07-24",
+          "form": "10-Q",
+          "sha256": "9b3fa7061bd4016058eb261fa713ffc58fc2a9e42132f1c3c65e6fa7cd106261",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620125000038/aal-20250630.htm"
+        },
+        "0000006201-25-000052": {
+          "accession": "0000006201-25-000052",
+          "end": "2025-09-30",
+          "filed": "2025-10-23",
+          "form": "10-Q",
+          "sha256": "be3f0771d9cbbf2b647404a77e2af3b5dca8a164ef8041b73e35ac6f10ec8393",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620125000052/aal-20250930.htm"
+        },
+        "0000006201-26-000014": {
+          "accession": "0000006201-26-000014",
+          "end": "2025-12-31",
+          "filed": "2026-02-18",
+          "form": "10-K",
+          "sha256": "fb44c8d0a4eb117859e66640a1553928646de71bc927ecfb0921c3a5f1fe377f",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000014/aal-20251231.htm"
+        },
+        "0000006201-26-000032": {
+          "accession": "0000006201-26-000032",
+          "end": "2026-03-31",
+          "filed": "2026-04-23",
+          "form": "10-Q",
+          "sha256": "2fa352d15bd683f35c50b0f367b0d80b4477a335f2b7fa51ef441bce61e3cae2",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000032/aal-20260331.htm"
+        },
+        "0000006201-26-000052": {
+          "accession": "0000006201-26-000052",
+          "end": "2026-06-30",
+          "filed": "2026-07-23",
+          "form": "10-Q",
+          "sha256": "050ad2420a819ffc84f08ed1e200f2259b3ce045fb2f5979a1e00bd3004c87be",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000052/aal-20260630.htm"
+        },
+        "0000006201-26-000065": {
+          "accession": "0000006201-26-000065",
+          "end": "2026-09-30",
+          "filed": "2026-10-22",
+          "form": "10-Q",
+          "sha256": "9163fc4cdb3838324a4ace6e97a05a0d1baaaaba28d2b34199594229709d6fc0",
+          "url": "https://www.sec.gov/Archives/edgar/data/6201/000000620126000065/aal-20260930.htm"
+        }
+      },
+      "name": "American Airlines Group Inc.",
+      "observations": {
+        "2024-09-30": {
+          "accession": "0000006201-24-000060",
+          "cumulativeASM": 221445,
+          "quarterASM": 75665
+        },
+        "2024-12-31": {
+          "accession": "0000006201-25-000010",
+          "cumulativeASM": 292948,
+          "quarterASM": null
+        },
+        "2025-03-31": {
+          "accession": "0000006201-25-000023",
+          "cumulativeASM": 69904,
+          "quarterASM": 69904
+        },
+        "2025-06-30": {
+          "accession": "0000006201-25-000038",
+          "cumulativeASM": 147539,
+          "quarterASM": 77636
+        },
+        "2025-09-30": {
+          "accession": "0000006201-25-000052",
+          "cumulativeASM": 224939,
+          "quarterASM": 77400
+        },
+        "2025-12-31": {
+          "accession": "0000006201-26-000014",
+          "cumulativeASM": 299411,
+          "quarterASM": null
+        },
+        "2026-03-31": {
+          "accession": "0000006201-26-000032",
+          "cumulativeASM": 72009,
+          "quarterASM": 72009
+        },
+        "2026-06-30": {
+          "accession": "0000006201-26-000052",
+          "cumulativeASM": 153852,
+          "quarterASM": 81843
+        },
+        "2026-09-30": {
+          "accession": "0000006201-26-000065",
+          "cumulativeASM": 234533,
+          "quarterASM": 80680
+        }
+      },
+      "tags": {
+        "expense": "CostsAndExpenses",
+        "income": "OperatingIncomeLoss",
+        "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "ticker": "AAL",
+      "versions": {
+        "2024-01-01/2024-09-30": {
+          "0000006201-24-000060": {
+            "expense": 39071,
+            "income": 1480,
+            "revenue": 40551
+          },
+          "0000006201-25-000052": {
+            "expense": 39071,
+            "income": 1480,
+            "revenue": 40551
+          }
+        },
+        "2024-01-01/2024-12-31": {
+          "0000006201-25-000010": {
+            "expense": 51597,
+            "income": 2614,
+            "revenue": 54211
+          },
+          "0000006201-26-000014": {
+            "expense": 51597,
+            "income": 2614,
+            "revenue": 54211
+          }
+        },
+        "2024-07-01/2024-09-30": {
+          "0000006201-24-000060": {
+            "expense": 13558,
+            "income": 89,
+            "revenue": 13647
+          },
+          "0000006201-25-000052": {
+            "expense": 13558,
+            "income": 89,
+            "revenue": 13647
+          }
+        },
+        "2025-01-01/2025-03-31": {
+          "0000006201-25-000023": {
+            "expense": 12821,
+            "income": -270,
+            "revenue": 12551
+          },
+          "0000006201-26-000032": {
+            "expense": 12821,
+            "income": -270,
+            "revenue": 12551
+          }
+        },
+        "2025-01-01/2025-06-30": {
+          "0000006201-25-000038": {
+            "expense": 26079,
+            "income": 864,
+            "revenue": 26943
+          },
+          "0000006201-26-000052": {
+            "expense": 26079,
+            "income": 864,
+            "revenue": 26943
+          }
+        },
+        "2025-01-01/2025-09-30": {
+          "0000006201-25-000052": {
+            "expense": 39619,
+            "income": 1015,
+            "revenue": 40634
+          },
+          "0000006201-26-000065": {
+            "expense": 39619,
+            "income": 1015,
+            "revenue": 40634
+          }
+        },
+        "2025-01-01/2025-12-31": {
+          "0000006201-26-000014": {
+            "expense": 53166,
+            "income": 1467,
+            "revenue": 54633
+          }
+        },
+        "2025-04-01/2025-06-30": {
+          "0000006201-25-000038": {
+            "expense": 13257,
+            "income": 1135,
+            "revenue": 14392
+          },
+          "0000006201-26-000052": {
+            "expense": 13257,
+            "income": 1135,
+            "revenue": 14392
+          }
+        },
+        "2025-07-01/2025-09-30": {
+          "0000006201-25-000052": {
+            "expense": 13540,
+            "income": 151,
+            "revenue": 13691
+          },
+          "0000006201-26-000065": {
+            "expense": 13540,
+            "income": 151,
+            "revenue": 13691
+          }
+        },
+        "2026-01-01/2026-03-31": {
+          "0000006201-26-000032": {
+            "expense": 13953,
+            "income": -41,
+            "revenue": 13912
+          }
+        },
+        "2026-01-01/2026-06-30": {
+          "0000006201-26-000052": {
+            "expense": 30242,
+            "income": 405,
+            "revenue": 30647
+          }
+        },
+        "2026-01-01/2026-09-30": {
+          "0000006201-26-000065": {
+            "expense": 46461,
+            "income": 521,
+            "revenue": 46982
+          }
+        },
+        "2026-04-01/2026-06-30": {
+          "0000006201-26-000052": {
+            "expense": 16289,
+            "income": 446,
+            "revenue": 16735
+          }
+        },
+        "2026-07-01/2026-09-30": {
+          "0000006201-26-000065": {
+            "expense": 16220,
+            "income": 115,
+            "revenue": 16335
+          }
+        }
+      }
+    },
+    {
+      "cik": 27904,
+      "december": {
+        "2024-12-31": {
+          "accession": "0001683168-25-000182",
+          "asm": 72035,
+          "checked": "2026-12-14",
+          "cik": 27904,
+          "end": "2024-12-31",
+          "expense": 13842,
+          "filed": "2025-01-10",
+          "income": 1717,
+          "revenue": 15559,
+          "source": "https://ir.delta.com/news/news-details/2025/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+          "ticker": "DAL"
+        },
+        "2025-12-31": {
+          "accession": "0000027904-26-000008",
+          "asm": 72946,
+          "checked": "2026-12-14",
+          "cik": 27904,
+          "end": "2025-12-31",
+          "expense": 14536,
+          "filed": "2026-01-13",
+          "income": 1467,
+          "revenue": 16003,
+          "source": "https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+          "ticker": "DAL"
+        }
+      },
+      "filings": {
+        "0000027904-24-000012": {
+          "accession": "0000027904-24-000012",
+          "end": "2024-09-30",
+          "filed": "2024-10-10",
+          "form": "10-Q",
+          "sha256": "3328beab67b8cf644ea31473700a4e906f82e2aa07172b19d739d84583a2b957",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790424000012/dal-20240930.htm"
+        },
+        "0000027904-25-000004": {
+          "accession": "0000027904-25-000004",
+          "end": "2024-12-31",
+          "filed": "2025-02-11",
+          "form": "10-K",
+          "sha256": "b0f955683749f1ea25d21ffd8e38df5cd1f0edb7917d5ef9caeaa475ead32357",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790425000004/dal-20241231.htm"
+        },
+        "0000027904-25-000007": {
+          "accession": "0000027904-25-000007",
+          "end": "2025-03-31",
+          "filed": "2025-04-09",
+          "form": "10-Q",
+          "sha256": "dd96e300df71b114103fdbf06897fe3a767d5c08b1905fbded18138f7f837bd5",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790425000007/dal-20250331.htm"
+        },
+        "0000027904-25-000012": {
+          "accession": "0000027904-25-000012",
+          "end": "2025-06-30",
+          "filed": "2025-07-10",
+          "form": "10-Q",
+          "sha256": "750884c8e4415a6dcaf0ff52b54f866123c36608f1d7a8c92efecec6545b89a2",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790425000012/dal-20250630.htm"
+        },
+        "0000027904-25-000020": {
+          "accession": "0000027904-25-000020",
+          "end": "2025-09-30",
+          "filed": "2025-10-09",
+          "form": "10-Q",
+          "sha256": "f9dd24dba2cca0b48eacdf3051f88d0e9fecd6b6616d5cd3bbea4525316fd51f",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790425000020/dal-20250930.htm"
+        },
+        "0000027904-26-000013": {
+          "accession": "0000027904-26-000013",
+          "end": "2025-12-31",
+          "filed": "2026-02-11",
+          "form": "10-K",
+          "sha256": "318951d81ebc23cbd6bf9975d29487769a6b2d73f32308236f628cf213df8d2b",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000013/dal-20251231.htm"
+        },
+        "0000027904-26-000022": {
+          "accession": "0000027904-26-000022",
+          "end": "2026-03-31",
+          "filed": "2026-04-08",
+          "form": "10-Q",
+          "sha256": "badfd764d72f9e06806c9df8e377f7873c02956c5c188d90f46298c3322381df",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000022/dal-20260331.htm"
+        },
+        "0000027904-26-000031": {
+          "accession": "0000027904-26-000031",
+          "end": "2026-06-30",
+          "filed": "2026-07-10",
+          "form": "10-Q",
+          "sha256": "eafbf5eb9fa8304c3cdb2b0dd4908b0065848a46651a96cb5bbff00ce67a7236",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000031/dal-20260630.htm"
+        },
+        "0000027904-26-000038": {
+          "accession": "0000027904-26-000038",
+          "end": "2026-09-30",
+          "filed": "2026-10-09",
+          "form": "10-Q",
+          "sha256": "5b38b0cbdd1c1175c613ddd2a46100299ffc4b82366c5d6ab060943c542935b9",
+          "url": "https://www.sec.gov/Archives/edgar/data/27904/000002790426000038/dal-20260930.htm"
+        }
+      },
+      "name": "DELTA AIR LINES, INC.",
+      "observations": {
+        "2024-09-30": {
+          "accession": "0000027904-24-000012",
+          "cumulativeASM": 216360,
+          "quarterASM": 76162
+        },
+        "2024-12-31": {
+          "accession": "0000027904-25-000004",
+          "cumulativeASM": 288394,
+          "quarterASM": null
+        },
+        "2025-03-31": {
+          "accession": "0000027904-25-000007",
+          "cumulativeASM": 68401,
+          "quarterASM": 68401
+        },
+        "2025-06-30": {
+          "accession": "0000027904-25-000012",
+          "cumulativeASM": 146045,
+          "quarterASM": 77645
+        },
+        "2025-09-30": {
+          "accession": "0000027904-25-000020",
+          "cumulativeASM": 225099,
+          "quarterASM": 79054
+        },
+        "2025-12-31": {
+          "accession": "0000027904-26-000013",
+          "cumulativeASM": 298045,
+          "quarterASM": null
+        },
+        "2026-03-31": {
+          "accession": "0000027904-26-000022",
+          "cumulativeASM": 69163,
+          "quarterASM": 69163
+        },
+        "2026-06-30": {
+          "accession": "0000027904-26-000031",
+          "cumulativeASM": 147857,
+          "quarterASM": 78694
+        },
+        "2026-09-30": {
+          "accession": "0000027904-26-000038",
+          "cumulativeASM": 227145,
+          "quarterASM": 79288
+        }
+      },
+      "tags": {
+        "expense": "CostsAndExpenses",
+        "income": "OperatingIncomeLoss",
+        "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "ticker": "DAL",
+      "versions": {
+        "2024-01-01/2024-09-30": {
+          "0000027904-24-000012": {
+            "expense": 41806,
+            "income": 4278,
+            "revenue": 46084
+          },
+          "0000027904-25-000020": {
+            "expense": 41806,
+            "income": 4278,
+            "revenue": 46084
+          }
+        },
+        "2024-01-01/2024-12-31": {
+          "0000027904-25-000004": {
+            "expense": 55648,
+            "income": 5995,
+            "revenue": 61643
+          },
+          "0000027904-26-000013": {
+            "expense": 55648,
+            "income": 5995,
+            "revenue": 61643
+          }
+        },
+        "2024-07-01/2024-09-30": {
+          "0000027904-24-000012": {
+            "expense": 14280,
+            "income": 1397,
+            "revenue": 15677
+          },
+          "0000027904-25-000020": {
+            "expense": 14280,
+            "income": 1397,
+            "revenue": 15677
+          }
+        },
+        "2025-01-01/2025-03-31": {
+          "0000027904-25-000007": {
+            "expense": 13471,
+            "income": 569,
+            "revenue": 14040
+          },
+          "0000027904-26-000022": {
+            "expense": 13471,
+            "income": 569,
+            "revenue": 14040
+          }
+        },
+        "2025-01-01/2025-06-30": {
+          "0000027904-25-000012": {
+            "expense": 28017,
+            "income": 2671,
+            "revenue": 30688
+          },
+          "0000027904-26-000031": {
+            "expense": 28017,
+            "income": 2671,
+            "revenue": 30688
+          }
+        },
+        "2025-01-01/2025-09-30": {
+          "0000027904-25-000020": {
+            "expense": 43006,
+            "income": 4355,
+            "revenue": 47361
+          },
+          "0000027904-26-000038": {
+            "expense": 43006,
+            "income": 4355,
+            "revenue": 47361
+          }
+        },
+        "2025-01-01/2025-12-31": {
+          "0000027904-26-000013": {
+            "expense": 57542,
+            "income": 5822,
+            "revenue": 63364
+          }
+        },
+        "2025-04-01/2025-06-30": {
+          "0000027904-25-000012": {
+            "expense": 14546,
+            "income": 2102,
+            "revenue": 16648
+          },
+          "0000027904-26-000031": {
+            "expense": 14546,
+            "income": 2102,
+            "revenue": 16648
+          }
+        },
+        "2025-07-01/2025-09-30": {
+          "0000027904-25-000020": {
+            "expense": 14989,
+            "income": 1684,
+            "revenue": 16673
+          },
+          "0000027904-26-000038": {
+            "expense": 14989,
+            "income": 1684,
+            "revenue": 16673
+          }
+        },
+        "2026-01-01/2026-03-31": {
+          "0000027904-26-000022": {
+            "expense": 15353,
+            "income": 501,
+            "revenue": 15854
+          }
+        },
+        "2026-01-01/2026-06-30": {
+          "0000027904-26-000031": {
+            "expense": 33246,
+            "income": 2365,
+            "revenue": 35611
+          }
+        },
+        "2026-01-01/2026-09-30": {
+          "0000027904-26-000038": {
+            "expense": 51978,
+            "income": 3819,
+            "revenue": 55797
+          }
+        },
+        "2026-04-01/2026-06-30": {
+          "0000027904-26-000031": {
+            "expense": 17893,
+            "income": 1864,
+            "revenue": 19757
+          }
+        },
+        "2026-07-01/2026-09-30": {
+          "0000027904-26-000038": {
+            "expense": 18732,
+            "income": 1454,
+            "revenue": 20186
+          }
+        }
+      }
+    },
+    {
+      "cik": 100517,
+      "december": {
+        "2024-12-31": {
+          "accession": "0000100517-25-000013",
+          "asm": 78298,
+          "checked": "2026-12-14",
+          "cik": 100517,
+          "end": "2024-12-31",
+          "expense": 13192,
+          "filed": "2025-01-21",
+          "income": 1503,
+          "revenue": 14695,
+          "source": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000013/ual_12312024erex991.htm",
+          "ticker": "UAL"
+        },
+        "2025-12-31": {
+          "accession": "0000100517-26-000014",
+          "asm": 83365,
+          "checked": "2026-12-14",
+          "cik": 100517,
+          "end": "2025-12-31",
+          "expense": 14011,
+          "filed": "2026-01-20",
+          "income": 1386,
+          "revenue": 15397,
+          "source": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000014/ual_12312025erex991.htm",
+          "ticker": "UAL"
+        }
+      },
+      "filings": {
+        "0000100517-24-000136": {
+          "accession": "0000100517-24-000136",
+          "end": "2024-09-30",
+          "filed": "2024-10-16",
+          "form": "10-Q",
+          "sha256": "a431e25790ba24680ea856d5dae84fce233198a5e07c6d677856877ff5601587",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051724000136/ual-20240930.htm"
+        },
+        "0000100517-25-000046": {
+          "accession": "0000100517-25-000046",
+          "end": "2024-12-31",
+          "filed": "2025-02-27",
+          "form": "10-K",
+          "sha256": "483103a57e2a5e93b51035b6ecf77842cebde3f8c40de61e65a76cddb860bd25",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000046/ual-20241231.htm"
+        },
+        "0000100517-25-000091": {
+          "accession": "0000100517-25-000091",
+          "end": "2025-03-31",
+          "filed": "2025-04-16",
+          "form": "10-Q",
+          "sha256": "77ffbe4ea6728413a15219cf5aafdcf6bda207f25767d3d9a027fb62e1550478",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000091/ual-20250331.htm"
+        },
+        "0000100517-25-000147": {
+          "accession": "0000100517-25-000147",
+          "end": "2025-06-30",
+          "filed": "2025-07-17",
+          "form": "10-Q",
+          "sha256": "42c2c050ce5943ed101e035ae16468141391b18b04e606d47424337569a22fea",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000147/ual-20250630.htm"
+        },
+        "0000100517-25-000193": {
+          "accession": "0000100517-25-000193",
+          "end": "2025-09-30",
+          "filed": "2025-10-16",
+          "form": "10-Q",
+          "sha256": "4f755d5725c00b696fdb8314bc748af4532feb674c1c29151570d9f1b933baa2",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000193/ual-20250930.htm"
+        },
+        "0000100517-26-000023": {
+          "accession": "0000100517-26-000023",
+          "end": "2025-12-31",
+          "filed": "2026-02-12",
+          "form": "10-K",
+          "sha256": "f4743db1f820aab7066058a3cde20bbbda027059fd8cbaf5a639be2e9b8ae250",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000023/ual-20251231.htm"
+        },
+        "0000100517-26-000091": {
+          "accession": "0000100517-26-000091",
+          "end": "2026-03-31",
+          "filed": "2026-04-22",
+          "form": "10-Q",
+          "sha256": "8c14dd47d14a0c20707739ba2720103a68def1a82db0615011643efb4876283d",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000091/ual-20260331.htm"
+        },
+        "0000100517-26-000139": {
+          "accession": "0000100517-26-000139",
+          "end": "2026-06-30",
+          "filed": "2026-07-16",
+          "form": "10-Q",
+          "sha256": "fbd70906d116cfaf6858a75d2273c628d75ba39f791e68fd06ef8a76ddc7bb48",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000139/ual-20260630.htm"
+        },
+        "0000100517-26-000186": {
+          "accession": "0000100517-26-000186",
+          "end": "2026-09-30",
+          "filed": "2026-10-21",
+          "form": "10-Q",
+          "sha256": "30d70127436c137d0d9fe0635c2a7b323f99855a886b348bbf39328ff07d3140",
+          "url": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000186/ual-20260930.htm"
+        }
+      },
+      "name": "United Airlines Holdings, Inc.",
+      "observations": {
+        "2024-09-30": {
+          "accession": "0000100517-24-000136",
+          "cumulativeASM": 232887,
+          "quarterASM": 81541
+        },
+        "2024-12-31": {
+          "accession": "0000100517-25-000046",
+          "cumulativeASM": 311185,
+          "quarterASM": null
+        },
+        "2025-03-31": {
+          "accession": "0000100517-25-000091",
+          "cumulativeASM": 75155,
+          "quarterASM": 75155
+        },
+        "2025-06-30": {
+          "accession": "0000100517-25-000147",
+          "cumulativeASM": 159503,
+          "quarterASM": 84347
+        },
+        "2025-09-30": {
+          "accession": "0000100517-25-000193",
+          "cumulativeASM": 246919,
+          "quarterASM": 87417
+        },
+        "2025-12-31": {
+          "accession": "0000100517-26-000023",
+          "cumulativeASM": 330284,
+          "quarterASM": null
+        },
+        "2026-03-31": {
+          "accession": "0000100517-26-000091",
+          "cumulativeASM": 77698,
+          "quarterASM": 77698
+        },
+        "2026-06-30": {
+          "accession": "0000100517-26-000139",
+          "cumulativeASM": 164977,
+          "quarterASM": 87279
+        },
+        "2026-09-30": {
+          "accession": "0000100517-26-000186",
+          "cumulativeASM": 253516,
+          "quarterASM": 88538
+        }
+      },
+      "tags": {
+        "expense": "CostsAndExpenses",
+        "income": "OperatingIncomeLoss",
+        "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "ticker": "UAL",
+      "versions": {
+        "2024-01-01/2024-09-30": {
+          "0000100517-24-000136": {
+            "expense": 38775,
+            "income": 3593,
+            "revenue": 42368
+          },
+          "0000100517-25-000193": {
+            "expense": 38775,
+            "income": 3593,
+            "revenue": 42368
+          }
+        },
+        "2024-01-01/2024-12-31": {
+          "0000100517-25-000046": {
+            "expense": 51967,
+            "income": 5096,
+            "revenue": 57063
+          },
+          "0000100517-26-000023": {
+            "expense": 51967,
+            "income": 5096,
+            "revenue": 57063
+          }
+        },
+        "2024-07-01/2024-09-30": {
+          "0000100517-24-000136": {
+            "expense": 13278,
+            "income": 1565,
+            "revenue": 14843
+          },
+          "0000100517-25-000193": {
+            "expense": 13278,
+            "income": 1565,
+            "revenue": 14843
+          }
+        },
+        "2025-01-01/2025-03-31": {
+          "0000100517-25-000091": {
+            "expense": 12605,
+            "income": 607,
+            "revenue": 13213
+          },
+          "0000100517-26-000091": {
+            "expense": 12605,
+            "income": 607,
+            "revenue": 13213
+          }
+        },
+        "2025-01-01/2025-06-30": {
+          "0000100517-25-000147": {
+            "expense": 26516,
+            "income": 1932,
+            "revenue": 28448
+          },
+          "0000100517-26-000139": {
+            "expense": 26516,
+            "income": 1932,
+            "revenue": 28448
+          }
+        },
+        "2025-01-01/2025-09-30": {
+          "0000100517-25-000193": {
+            "expense": 40345,
+            "income": 3328,
+            "revenue": 43673
+          },
+          "0000100517-26-000186": {
+            "expense": 40345,
+            "income": 3328,
+            "revenue": 43673
+          }
+        },
+        "2025-01-01/2025-12-31": {
+          "0000100517-26-000023": {
+            "expense": 54356,
+            "income": 4713,
+            "revenue": 59070
+          }
+        },
+        "2025-04-01/2025-06-30": {
+          "0000100517-25-000147": {
+            "expense": 13911,
+            "income": 1325,
+            "revenue": 15236
+          },
+          "0000100517-26-000139": {
+            "expense": 13911,
+            "income": 1325,
+            "revenue": 15236
+          }
+        },
+        "2025-07-01/2025-09-30": {
+          "0000100517-25-000193": {
+            "expense": 13830,
+            "income": 1395,
+            "revenue": 15225
+          },
+          "0000100517-26-000186": {
+            "expense": 13830,
+            "income": 1395,
+            "revenue": 15225
+          }
+        },
+        "2026-01-01/2026-03-31": {
+          "0000100517-26-000091": {
+            "expense": 13611,
+            "income": 997,
+            "revenue": 14608
+          }
+        },
+        "2026-01-01/2026-06-30": {
+          "0000100517-26-000139": {
+            "expense": 30187,
+            "income": 2093,
+            "revenue": 32280
+          }
+        },
+        "2026-01-01/2026-09-30": {
+          "0000100517-26-000186": {
+            "expense": 46617,
+            "income": 3539,
+            "revenue": 50156
+          }
+        },
+        "2026-04-01/2026-06-30": {
+          "0000100517-26-000139": {
+            "expense": 16576,
+            "income": 1096,
+            "revenue": 17672
+          }
+        },
+        "2026-07-01/2026-09-30": {
+          "0000100517-26-000186": {
+            "expense": 16429,
+            "income": 1446,
+            "revenue": 17875
+          }
+        }
+      }
+    },
+    {
+      "cik": 92380,
+      "december": {
+        "2024-12-31": {
+          "accession": "0000092380-25-000007",
+          "asm": 43533,
+          "checked": "2026-12-14",
+          "cik": 92380,
+          "end": "2024-12-31",
+          "expense": 6653,
+          "filed": "2025-01-30",
+          "income": 278,
+          "revenue": 6931,
+          "source": "https://www.sec.gov/Archives/edgar/data/92380/000009238025000007/er-12312024xerdoc.htm",
+          "ticker": "LUV"
+        },
+        "2025-12-31": {
+          "accession": "0000092380-26-000002",
+          "asm": 46052,
+          "checked": "2026-12-14",
+          "cik": 92380,
+          "end": "2025-12-31",
+          "expense": 7051,
+          "filed": "2026-01-28",
+          "income": 391,
+          "revenue": 7442,
+          "source": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000002/er-12312025xerdoc.htm",
+          "ticker": "LUV"
+        }
+      },
+      "filings": {
+        "0000092380-24-000147": {
+          "accession": "0000092380-24-000147",
+          "end": "2024-09-30",
+          "filed": "2024-10-28",
+          "form": "10-Q",
+          "sha256": "ba0c2a736b79d4eca999b19231007bad91916d50f45058079a00f31859aff283",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238024000147/luv-20240930.htm"
+        },
+        "0000092380-25-000024": {
+          "accession": "0000092380-25-000024",
+          "end": "2024-12-31",
+          "filed": "2025-02-07",
+          "form": "10-K",
+          "sha256": "6e917e6d6bf62274b0607837071ff4c1d9f20e0b786bd6472f185523c36bef97",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238025000024/luv-20241231.htm"
+        },
+        "0000092380-25-000083": {
+          "accession": "0000092380-25-000083",
+          "end": "2025-03-31",
+          "filed": "2025-04-25",
+          "form": "10-Q",
+          "sha256": "1c85223dfcc874255cd573904fa958b64841b761660a0711f81c2ad1cc96342e",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238025000083/luv-20250331.htm"
+        },
+        "0000092380-25-000134": {
+          "accession": "0000092380-25-000134",
+          "end": "2025-06-30",
+          "filed": "2025-07-24",
+          "form": "10-Q",
+          "sha256": "3f3e45649a32e43a1f5c9ea3ca72817dcd4fafd6a54734e8e2cadebf696ac2a6",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238025000134/luv-20250630.htm"
+        },
+        "0000092380-25-000140": {
+          "accession": "0000092380-25-000140",
+          "end": "2025-09-30",
+          "filed": "2025-10-23",
+          "form": "10-Q",
+          "sha256": "e7c26998785271fab214a0203c660186a72963b7b10be774aa8071023139d429",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238025000140/luv-20250930.htm"
+        },
+        "0000092380-26-000004": {
+          "accession": "0000092380-26-000004",
+          "end": "2025-12-31",
+          "filed": "2026-02-05",
+          "form": "10-K",
+          "sha256": "7889884e926340dba694d05eaba59d2ae360e45685d16e71355429cd11af4444",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000004/luv-20251231.htm"
+        },
+        "0000092380-26-000006": {
+          "accession": "0000092380-26-000006",
+          "end": "2025-12-31",
+          "filed": "2026-02-06",
+          "form": "10-K/A",
+          "note": "Exhibit 3.2 link correction only",
+          "sha256": "7ac790dff6ef31d86c1aa7ea8778b4401bd22993ac3f871837b69759d7782090",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000006/luv-20251231.htm"
+        },
+        "0000092380-26-000047": {
+          "accession": "0000092380-26-000047",
+          "end": "2026-03-31",
+          "filed": "2026-04-23",
+          "form": "10-Q",
+          "sha256": "84eefb589a31f0d18059c4411b5959cff5e8e4b38ab2f885fa10f2c133422791",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000047/luv-20260331.htm"
+        },
+        "0000092380-26-000077": {
+          "accession": "0000092380-26-000077",
+          "end": "2026-06-30",
+          "filed": "2026-07-23",
+          "form": "10-Q",
+          "sha256": "4a3a46a80d178fd52660ee5ed590dacde40a5d677f7af06d8c111bc03445a8f4",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000077/luv-20260630.htm"
+        },
+        "0000092380-26-000107": {
+          "accession": "0000092380-26-000107",
+          "end": "2026-09-30",
+          "filed": "2026-10-22",
+          "form": "10-Q",
+          "sha256": "dd3edd4e89743a82c7d4b652c70214197a480301bbc67bed9e7723eae6990f9c",
+          "url": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000107/luv-20260930.htm"
+        }
+      },
+      "name": "SOUTHWEST AIRLINES CO",
+      "observations": {
+        "2024-09-30": {
+          "accession": "0000092380-24-000147",
+          "cumulativeASM": 133717,
+          "quarterASM": 45219
+        },
+        "2024-12-31": {
+          "accession": "0000092380-25-000024",
+          "cumulativeASM": 177250,
+          "quarterASM": null
+        },
+        "2025-03-31": {
+          "accession": "0000092380-25-000083",
+          "cumulativeASM": 41432,
+          "quarterASM": 41432
+        },
+        "2025-06-30": {
+          "accession": "0000092380-25-000134",
+          "cumulativeASM": 88427,
+          "quarterASM": 46996
+        },
+        "2025-09-30": {
+          "accession": "0000092380-25-000140",
+          "cumulativeASM": 133994,
+          "quarterASM": 45567
+        },
+        "2025-12-31": {
+          "accession": "0000092380-26-000004",
+          "cumulativeASM": 180046,
+          "quarterASM": null
+        },
+        "2026-03-31": {
+          "accession": "0000092380-26-000047",
+          "cumulativeASM": 42049,
+          "quarterASM": 42049
+        },
+        "2026-06-30": {
+          "accession": "0000092380-26-000077",
+          "cumulativeASM": 89142,
+          "quarterASM": 47093
+        },
+        "2026-09-30": {
+          "accession": "0000092380-26-000107",
+          "cumulativeASM": 134535,
+          "quarterASM": 45393
+        }
+      },
+      "tags": {
+        "expense": "OperatingCostsAndExpenses",
+        "income": "OperatingIncomeLoss",
+        "revenue": "RevenueFromContractWithCustomerExcludingAssessedTax"
+      },
+      "ticker": "LUV",
+      "versions": {
+        "2024-01-01/2024-09-30": {
+          "0000092380-24-000147": {
+            "expense": 20510,
+            "income": 43,
+            "revenue": 20553
+          },
+          "0000092380-25-000140": {
+            "expense": 20510,
+            "income": 43,
+            "revenue": 20553
+          }
+        },
+        "2024-01-01/2024-12-31": {
+          "0000092380-25-000024": {
+            "expense": 27162,
+            "income": 321,
+            "revenue": 27483
+          },
+          "0000092380-26-000004": {
+            "expense": 27162,
+            "income": 321,
+            "revenue": 27483
+          }
+        },
+        "2024-07-01/2024-09-30": {
+          "0000092380-24-000147": {
+            "expense": 6832,
+            "income": 38,
+            "revenue": 6870
+          },
+          "0000092380-25-000140": {
+            "expense": 6832,
+            "income": 38,
+            "revenue": 6870
+          }
+        },
+        "2025-01-01/2025-03-31": {
+          "0000092380-25-000083": {
+            "expense": 6651,
+            "income": -223,
+            "revenue": 6428
+          },
+          "0000092380-26-000047": {
+            "expense": 6651,
+            "income": -223,
+            "revenue": 6428
+          }
+        },
+        "2025-01-01/2025-06-30": {
+          "0000092380-25-000134": {
+            "expense": 13670,
+            "income": 2,
+            "revenue": 13672
+          },
+          "0000092380-26-000077": {
+            "expense": 13670,
+            "income": 2,
+            "revenue": 13672
+          }
+        },
+        "2025-01-01/2025-09-30": {
+          "0000092380-25-000140": {
+            "expense": 20584,
+            "income": 37,
+            "revenue": 20621
+          },
+          "0000092380-26-000107": {
+            "expense": 20584,
+            "income": 37,
+            "revenue": 20621
+          }
+        },
+        "2025-01-01/2025-12-31": {
+          "0000092380-26-000004": {
+            "expense": 27635,
+            "income": 428,
+            "revenue": 28063
+          }
+        },
+        "2025-04-01/2025-06-30": {
+          "0000092380-25-000134": {
+            "expense": 7019,
+            "income": 225,
+            "revenue": 7244
+          },
+          "0000092380-26-000077": {
+            "expense": 7019,
+            "income": 225,
+            "revenue": 7244
+          }
+        },
+        "2025-07-01/2025-09-30": {
+          "0000092380-25-000140": {
+            "expense": 6914,
+            "income": 35,
+            "revenue": 6949
+          },
+          "0000092380-26-000107": {
+            "expense": 6914,
+            "income": 35,
+            "revenue": 6949
+          }
+        },
+        "2026-01-01/2026-03-31": {
+          "0000092380-26-000047": {
+            "expense": 6919,
+            "income": 330,
+            "revenue": 7249
+          }
+        },
+        "2026-01-01/2026-06-30": {
+          "0000092380-26-000077": {
+            "expense": 15067,
+            "income": 615,
+            "revenue": 15682
+          }
+        },
+        "2026-01-01/2026-09-30": {
+          "0000092380-26-000107": {
+            "expense": 23110,
+            "income": 994,
+            "revenue": 24104
+          }
+        },
+        "2026-04-01/2026-06-30": {
+          "0000092380-26-000077": {
+            "expense": 8147,
+            "income": 285,
+            "revenue": 8432
+          }
+        },
+        "2026-07-01/2026-09-30": {
+          "0000092380-26-000107": {
+            "expense": 8043,
+            "income": 379,
+            "revenue": 8422
+          }
+        }
+      }
+    }
+  ],
+  "reviewed": "2026-12-14"
+}

@@ -1,0 +1,166 @@
+---
+import {since,reviewed} from '../lib/passengerRights';
+const places=[
+  ['us','United States (50 states and DC)'],['eu','European Union (standard territory)'],
+  ['uk','United Kingdom'],['other','Other country outside EU, EEA, UK and Switzerland'],
+  ['review','Special territory, EEA outside EU, Switzerland or unsure']
+];
+const fields=[
+  ['itinerary','Booking type',[
+    ['direct','Confirmed nonstop, standard public fare'],
+    ['connection','Connecting flights on one booking'],['separate','Separate tickets'],['special','Package, special fare or unsure']]],
+  ['origin','Departure airport region',places],['destination','Arrival airport region',places],
+  ['operator','Operating airline licence',[
+    ['eu','EU carrier'],['uk','UK carrier'],['other','US or another non-EU, non-UK carrier'],['unknown','Unsure']]],
+  ['event','What happened?',[['delay','Delay or schedule change'],['cancel','Airline cancellation'],['other','Other disruption']]],
+  ['choice','What did you accept?',[
+    ['fly','Flew on the original delayed service'],['reroute','Accepted a new itinerary or rebooking'],
+    ['credit','Accepted credit or compensation instead of a refund'],['decline','Declined all alternatives and did not travel'],
+    ['noOffer','Cancellation with no alternative or credit offered, no travel'],
+    ['waiting','Still deciding, no reply or unsure']]],
+  ['silence','If you never replied and did not travel, what happened?',[
+    ['pending','Still deciding, mixed offers or unsure'],
+    ['departed','Only a changed or replacement flight was offered. It left without me.'],
+    ['voucher','Only a voucher, credit or other substitute payment was offered. The relevant departure date has passed.']]],
+  ['seller','Who charged you?',[['airline','Airline directly'],['agent','Ticket agent'],['unknown','Unsure']]],
+  ['change','Other US schedule changes',[
+    ['none','None of these'],['qualifying','Different origin or destination airport'],
+    ['stops','Extra connection'],['downgrade','Involuntary cabin downgrade'],
+    ['access','Accessibility change described below'],
+    ['unknown','Unsure']]],
+  ['notice','When did the airline notify you?',[
+    ['early','At least 14 days before departure'],['week','At least 7 but less than 14 days before departure'],['short','Less than 7 days before departure'],['unknown','Unsure']]],
+  ['cause','What did the airline establish?',[
+    ['carrier','Airline accepts responsibility'],['external','Airline cites extraordinary circumstances'],['unknown','Cause disputed or unknown']]]
+] as const;
+const numbers=[
+  ['offerEarlier','Replacement departure earlier by (minutes)','Only for a single rerouting offer. Compare with the original booking. Enter 0 if unchanged or later.'],
+  ['offerLater','Replacement arrival later by (minutes)','Use the same offer and original destination. Enter 0 if unchanged or earlier. Leave both blank for mixed offers.'],
+  ['schedule','Scheduled arrival moved later (minutes)','Compare with the original arrival. Enter 0 if unchanged or earlier.'],
+  ['earlier','Scheduled departure moved earlier (minutes)','Compare with the original departure. Enter 0 if unchanged or later.'],
+  ['departure','Expected departure delay (minutes)','Use the wait from the scheduled departure. Enter 0 for an on-time departure.'],
+  ['arrival','Actual arrival delay (minutes)','Enter 0 for an early or on-time arrival. Leave blank if you have not arrived.'],
+  ['km','Great-circle distance (km)','Use the nonstop distance between the airports.']
+];
+---
+<section id="check-rights" aria-labelledby="check-title">
+  <h2 id="check-title">Check your trip</h2>
+  <p>Use the airline that operated the aircraft, even if a different airline sold the ticket. Look for “operated by” on your confirmation. Leave uncertain details blank. The check assumes you met any applicable check-in requirements and runs on this device.</p>
+  <noscript>Use the examples and official links below. The interactive check needs JavaScript.</noscript>
+  <form hidden id="rights-form" autocomplete="off">
+    <div class="card">
+      <div class="field"><label for="date">Disruption date</label><input id="date" type="date" name="date" min={since} max={reviewed}/></div>
+      {fields.map(([name,label,options])=>(
+        <div class="field" data-input={name}>
+          <label for={name}>{label}</label>
+          <select id={name} name={name} aria-describedby={name==='silence'?'silence-hint':undefined}>
+            <option value="">Select an answer</option>
+            {options.map(([value,text])=><option value={value}>{text}</option>)}
+          </select>
+          {name==='silence' && <small id="silence-hint">For a credit offer, use the original scheduled departure date after cancellation or the day the changed flight actually left. If you still plan to fly, confirm the airline’s response deadline now.</small>}
+          {name==='change' && <small>Count a different origin or destination airport, more connections or a downgrade. For a passenger with a disability, also count changed connecting airports or a substitute aircraft missing a needed accessibility feature.</small>}
+        </div>
+      ))}
+      {numbers.map(([name,label,hint])=>(
+        <div class="field" data-input={name}>
+          <label for={name}>{label}</label>
+          <input type="number" name={name} id={name} min={name==='km'?'0.01':'0'} step={name==='km'?'any':'1'} aria-describedby={name+'-hint'}/>
+          <small id={name+'-hint'}>{hint}</small>
+        </div>
+      ))}
+    </div>
+    <div class="actions"><button type="submit">Check my options</button><button type="reset">Clear details</button></div>
+  </form>
+  <section id="rights-output" hidden tabindex="-1" aria-labelledby="result-title">
+    <h3 id="result-title">What to check with the airline</h3>
+    <div id="rights-results"></div>
+    <a href="#trip-record">Record the timeline and keep receipts</a>
+  </section>
+</section>
+<script>
+  import {assess,links} from '../lib/passengerRights';
+  const form=document.querySelector<HTMLFormElement>('#rights-form')!;
+  const output=document.getElementById('rights-output')!;
+  const results=document.getElementById('rights-results')!;
+  const values=()=>Object.fromEntries(new FormData(form)) as Record<string,string>;
+  function refresh(){
+    output.hidden=true;
+    results.replaceChildren();
+    // Read the persistent route and event controls before enabling dependent questions.
+    const x=values();
+    const us=x.origin==='us'||x.destination==='us';
+    const europe=[x.origin,x.destination].some(s=>s==='eu'||s==='uk');
+    const delay=x.event==='delay';
+    const compare=europe&&x.event==='cancel'&&(x.notice==='short'||x.notice==='week')&&
+      x.choice!=='noOffer'&&x.choice!=='fly';
+    const visibility:Record<string,boolean>={
+      silence:us&&x.seller==='airline'&&x.date>='2024-10-28'&&x.choice==='waiting'&&
+        (delay||x.event==='cancel'),
+      operator:europe, seller:us, schedule:us&&delay,earlier:us&&delay,change:us&&delay,
+      offerEarlier:compare,offerLater:compare,
+      notice:europe&&x.event==='cancel',cause:europe&&delay&&x.choice==='fly',
+      departure:europe&&delay,arrival:europe&&delay&&x.choice==='fly',km:europe&&delay
+    };
+    for(const [name,show] of Object.entries(visibility)){
+      const field=form.querySelector<HTMLElement>('[data-input="'+name+'"]')!;
+      field.hidden=!show;
+      const control=field.querySelector<HTMLInputElement|HTMLSelectElement>('input,select')!;
+      if(!show&&['silence','notice','offerEarlier','offerLater'].includes(name))control.value='';
+      control.disabled=!show;
+    }
+  }
+  form.oninput=refresh;
+  form.onchange=refresh;
+  form.onreset=()=>queueMicrotask(refresh);
+  form.onsubmit=event=>{
+    event.preventDefault();
+    const {notes,results:rows}=assess(values());
+    results.replaceChildren();
+    function add(parent:HTMLElement,tag:string,text:string){
+      const el=document.createElement(tag);
+      el.textContent=text;
+      parent.append(el);
+      return el;
+    }
+    for(const note of notes) add(results,'p',note);
+    for(const row of rows){
+      const block=add(results,'article','');
+      block.className='card';
+      add(block,'h4',row.scope);
+      const list=add(block,'dl','');
+      for(const [title,body] of [['Ticket refund',row.refund],['Care while waiting',row.care],['Fixed compensation',row.compensation]]){
+        add(list,'dt',title);
+        add(list,'dd',body);
+      }
+      const source=add(block,'a',row.source) as HTMLAnchorElement;
+      source.href=row.url;
+      if(row.scope.startsWith('US DOT')) {
+        const rule=add(add(block,'p',''),'a','DOT refund timing and exceptions · 14 CFR 260.6') as HTMLAnchorElement;
+        rule.href=links.refundRule;
+        const plans=add(add(block,'p',''),'a','Check the airline’s meal and hotel conditions') as HTMLAnchorElement;
+        plans.href='#carrier-care';
+      }
+    }
+    output.hidden=false;
+    output.focus();
+  };
+  refresh();
+  form.hidden=false;
+</script>
+<style>
+  #check-rights{scroll-margin-top:6rem}
+  [hidden]{display:none!important}
+  #check-rights{margin:2rem 0}
+  form .card{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:10px 24px}
+  .field{min-width:0}
+  input,select{min-height:44px;max-width:100%;font-family:inherit!important}
+  small{display:block;color:var(--ink-secondary);margin-top:5px}
+  .actions{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}
+  button{font:inherit;font-weight:650;padding:12px 20px;border:1px solid var(--border-strong);color:var(--ink);background:var(--surface);border-radius:8px;cursor:pointer}
+  button[type=submit]{background:#075747;color:white}
+  #rights-output{scroll-margin:6rem}
+  #rights-output :global(article){margin:12px 0;border-left:4px solid var(--green)}
+  #rights-output :global(dt){font-weight:700}
+  #rights-output :global(dd){margin:0 0 1rem}
+  :is(input,select,button,#rights-output):focus-visible{outline:3px solid var(--green);outline-offset:3px}
+</style>

@@ -1,0 +1,39 @@
+{
+  "checkedUTC": "2026-12-14T16:13:20.837090+00:00",
+  "snapshotSHA256": "395f5fa6cdce573895ee87af4bddc171b20fe333a2247fb4c1ccc82f29c08694",
+  "fetchedAt": "2026-12-14T11:05:25Z",
+  "years": {
+    "2026": {
+      "url": "https://www.tsa.gov/travel/passenger-volumes",
+      "htmlSHA256": "31fbd3a42274a2dabdd599415a08d26b84e5c06d92b947a34437aaa822a3a3b6",
+      "matched": 344,
+      "officialOnly": [
+        "2026-12-11",
+        "2026-12-12",
+        "2026-12-13"
+      ],
+      "latestMatched": "2026-12-10"
+    },
+    "2025": {
+      "url": "https://www.tsa.gov/travel/passenger-volumes/2025",
+      "htmlSHA256": "03dee6e9dae656dcaca304c422cec81ac4517044db16e41d55e0754f9a846282",
+      "matched": 365,
+      "officialOnly": [],
+      "latestMatched": "2025-12-31"
+    },
+    "2024": {
+      "url": "https://www.tsa.gov/travel/passenger-volumes/2024",
+      "htmlSHA256": "77b56b71cedfa22012474e6f341fbffcd8d03b00a5bf448d715139ca2a05e71c",
+      "matched": 366,
+      "officialOnly": [],
+      "latestMatched": "2024-12-31"
+    },
+    "2019": {
+      "url": "https://www.tsa.gov/travel/passenger-volumes/2019",
+      "htmlSHA256": "39842a5391751ec45f6de958685d8780d860697ad3d393de6c1dbb4946065618",
+      "matched": 365,
+      "officialOnly": [],
+      "latestMatched": "2019-12-31"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+---
+import {monthName} from '../lib/ontime';
+import {board,checked} from '../lib/departureBoard';
+if(!board)return;
+const total=checked.reduce((n,r)=>n+r.scheduled,0);
+
+---
+<details class="evidence" id="departure-evidence">
+  <summary>Monthly DOT departure reports</summary>
+  <p>These {checked.length} monthly reports cover {total.toLocaleString('en-US')} scheduled departures at the airports above. See Table 5 for each airport’s departure count and on-time percentage.</p>
+  <ul>{checked.map(r=><li><a href={r.url}>{monthName(r.month,true)}</a> · {r.scheduled.toLocaleString('en-US')}</li>)}</ul>
+</details>
+<style>
+  .evidence{padding:1rem;margin:1rem 0;border:1px solid var(--border);background:white;border-radius:var(--radius)}
+  summary{font-weight:650;cursor:pointer}
+  ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.6rem;list-style:none;padding:0;font-variant-numeric:tabular-nums}
+  p{max-width:80ch}
+</style>

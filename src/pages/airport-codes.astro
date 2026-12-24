@@ -1,0 +1,97 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import airports from '../data/airportCodes.json';
+import {getAllAirports} from '../lib/airports';
+import {clockCodes} from '../lib/airportClock';
+const profiles=new Set(getAllAirports().map(a=>a.iata));
+const regions=[...new Map(airports.map(a=>[a.state,a.region])).entries()].sort((a,b)=>a[1].localeCompare(b[1]));
+const readable=(s:string)=>s.toLowerCase().replace(/\b[a-z]/g,c=>c.toUpperCase()).replace(/'S\b/g,"'s");
+---
+<BaseLayout title="US Airport Codes by City and State | FAA and ICAO Lookup"
+ description="Look up US airport names, FAA codes and ICAO identifiers by city or state. Download the airport list as a CSV and open delay reports for major hubs.">
+  <header class="page-header">
+    <p class="eyebrow">Airport directory · FAA · December 24, 2026</p>
+    <h1>US airport codes</h1>
+    <p class="lead">Find an airport by city, name or code. Compare nearby airports with similar names and open delay reports for major hubs.</p>
+  </header>
+  <div id="lookup" hidden>
+    <label>City, airport or code
+      <input id="query" type="search" autocomplete="off" placeholder="Try Chicago, JFK or KLAX" aria-controls="airports" />
+    </label>
+    <label>State or territory
+      <select id="state" aria-controls="airports">
+        <option value="">All states and territories</option>
+        {regions.map(([code,name])=><option value={code}>{readable(name)} ({code})</option>)}
+      </select>
+    </label>
+    <button class="btn" type="button" id="reset">Clear</button>
+  </div>
+  <div class="summary">
+    <strong role="status" id="results">{airports.length} airports</strong>
+    <a href="/airport-codes.csv" download>Download all {airports.length} airports (CSV)</a>
+  </div>
+  <p>FAA identifiers can differ from the IATA codes on tickets. ICAO codes identify airports in aviation and weather reports. Cities and states follow FAA assignments, so Washington Dulles appears under DC.</p>
+  <noscript>Use your browser’s Find command to search this list.</noscript>
+  <div id="airports">
+    <div class="head"><span>FAA</span><span>ICAO</span><span>Airport</span><span>Associated city</span><span>Reports</span></div>
+    {airports.map(a=><div class="airport" id={'code-'+a.faa} data-state={a.state}>
+      <strong><small>FAA </small>{a.faa}</strong>
+      <span class="icao"><small>ICAO </small>{a.icao||'Unlisted'}</span>
+      <div>{a.name}</div>
+      <span>{readable(a.city)}, {a.state}</span>
+      {(profiles.has(a.faa)||clockCodes.includes(a.faa)) && <div class="reports">
+        {profiles.has(a.faa)&&<a href={'/airports/'+a.faa.toLowerCase()+'/'}>Delays</a>}
+        {clockCodes.includes(a.faa)&&<a href={'/on-time/?clock='+a.faa+'#airport-clock'}>By hour</a>}
+      </div>}
+    </div>)}
+  </div>
+  <p>Source · <a href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-12-24/">FAA airport records effective December 24, 2026</a>. Includes operational US public-use airports marked for scheduled carrier service. Check the airline for current routes and schedules.</p>
+</BaseLayout>
+<script>
+  const query=document.querySelector<HTMLInputElement>('#query')!;
+  const state=document.querySelector<HTMLSelectElement>('#state')!;
+  const clean=(s:string)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+  const records=Array.from(document.querySelectorAll<HTMLElement>('.airport'),row=>{
+    const values=Array.from(row.children).slice(0,4).map(el=>el.textContent);
+    return {row,text:clean(values.join(' ')).replace(/\bintl\b/g,'intl international').replace(/\brgnl\b/g,'rgnl regional'),code:row.id.slice(5).toLowerCase(),icao:clean(values[1]!).split(' ')[1]};
+  });
+  function filter(){
+    const term=clean(query.value), words=term.split(' ');
+    const exact=term.length>=3&&records.some(r=>r.code===term||r.icao===term);
+    let count=0;
+    for(const {row,text,code,icao} of records){
+      const match=exact ? code===term||icao===term : words.every(word=>text.includes(word));
+      row.hidden=!match||!!state.value&&row.dataset.state!==state.value;
+      if(!row.hidden) count++;
+    }
+    document.getElementById('results')!.textContent=count?count+' airport'+(count===1?'':'s'):'No matches. Try a different code or clear the filters.';
+  }
+  query.oninput=state.onchange=filter;
+  document.getElementById('reset')!.onclick=()=>{query.value=state.value='';filter();query.focus()};
+  document.getElementById('lookup')!.hidden=false;
+  window.addEventListener('pageshow',filter);
+  filter();
+</script>
+<style>
+  #lookup:not([hidden]){display:flex;align-items:end;gap:14px;flex-wrap:wrap;background:var(--navy);color:white;padding:18px;border-radius:10px}
+  label{font-weight:600;flex:1 1 235px;min-width:0}
+  label:first-child{flex-grow:2}
+  input,select{display:block;width:100%;margin-top:5px;font:inherit;font-weight:400;background:white;color:var(--navy);padding:10px;border:0;border-radius:5px;min-height:46px}
+  #reset{background:#ffbf43;color:var(--navy);min-height:46px}
+  .summary,.reports{display:flex;gap:12px;flex-wrap:wrap}
+  .summary{justify-content:space-between;margin:20px 0 8px}
+  a{text-decoration:underline;font-weight:600}
+  #airports{margin:18px 0;background:white;border:1px solid var(--border)}
+  .head,.airport:not([hidden]){display:grid;grid-template-columns:64px 84px 2fr 1.15fr 140px;gap:10px;align-items:center;padding:13px 15px;border-bottom:1px solid var(--border);font-size:14px}
+  .head{background:var(--navy);color:white;font-weight:650}
+  .airport strong,.icao{font:600 16px monospace;color:var(--navy)}
+  .airport:target,.airport:hover{background:#fff5da}
+  small{display:none}
+  @media(max-width:800px){
+    .head{display:none}
+    .airport:not([hidden]){grid-template-columns:auto 1fr}
+    .airport>:nth-child(n+3){grid-column:1/-1}
+    small{display:inline;color:#546576;font:12px sans-serif}
+    .reports a{padding:10px 0}
+  }
+</style>

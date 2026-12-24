@@ -24,7 +24,7 @@ interface Desk {
 
 // One section per fixed desk (src/lib/content.ts DESKS); categories are exactly the desk names.
 const DESKS: Desk[] = [
-  { code: 'OPS', title: 'Airports & Operations', cats: ['Airports & Operations'], link: { href: '/airports/', label: 'Live hub board' }, prefer: 'hrows', fallback: 'hrows' },
+  { code: 'OPS', title: 'Airports & Operations', cats: ['Airports & Operations'], link: { href: '/airports/', label: 'Airport reports' }, prefer: 'hrows', fallback: 'hrows' },
   { code: 'FLT', title: 'Fleet & Orders', cats: ['Fleet & Orders'], link: { href: '/airlines/', label: 'Airline 10-K profiles' }, prefer: 'feature', fallback: 'grid' },
   { code: 'TSA', title: 'TSA & Demand', cats: ['TSA & Demand'], link: { href: '/tsa/', label: 'Daily TSA checkpoint data' }, prefer: 'rail', fallback: 'overlay' },
   { code: 'FIN', title: 'Airline Finance', cats: ['Airline Finance'], link: { href: '/airlines/', label: 'SEC 10-K travel giants' }, prefer: 'band', fallback: 'band' },

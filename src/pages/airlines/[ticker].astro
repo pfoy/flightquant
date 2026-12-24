@@ -1,4 +1,5 @@
 ---
+import {operatorMap} from '../../lib/operatorQuarters';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { SITE_URL } from '../../config';
 import {
@@ -24,6 +25,7 @@ interface Props {
 }
 
 const { profile } = Astro.props;
+const mainline=operatorMap.find(row=>row.ticker===profile.ticker);
 const deep = getDeep('airlines', profile.slug);
 const fin = getLiveCompanyFinancials(profile.ticker);
 const allLive = getAllLiveCompanies();
@@ -103,6 +105,7 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
   <div class="page-header">
     <p class="eyebrow">SEC EDGAR Form 10-K Profile &middot; {profile.exchange}: {profile.ticker} &middot; CIK {fin.cik}</p>
     <h1>{profile.name} ({profile.ticker}) Financials &amp; Economics</h1>
+    {mainline && <p>Q3 2026 · <a href={'/airline-quarters/#'+profile.ticker+'-2026-q3'}>Quarterly margins and seat-mile costs</a> · <a href={'/airline-quarters/#'+mainline.code+'-2026-q3'}>{mainline.operator} domestic flight results</a></p>}
     <p class="lead">
       Audited annual SEC Form 10-K revenue, net income, profit margin, operating cash flow, and balance-sheet cash for {profile.name} (FY ended {fin.fiscalYearEnd}), ranked against {benchmarks.companyCount} global airlines, cruise lines, and travel platforms.
     </p>
@@ -153,7 +156,7 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
   </div>
 
   <div class="grid-2" style="margin-bottom:28px;">
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Business profile">
       <table>
         <tbody>
           <tr>
@@ -245,7 +248,7 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
           <h2>{sec.h}</h2>
           {sec.paras.map((p) => <p set:html={p} />)}
           {sec.table && (
-            <div class="table-wrap" style="margin:14px 0;">
+            <div class="table-wrap" role="region" tabindex="0" aria-label={sec.h} style="margin:14px 0;">
               <table>
                 {sec.table.caption && <caption>{sec.table.caption}</caption>}
                 <thead><tr>{sec.table.headers.map((h) => <th>{h}</th>)}</tr></thead>
@@ -270,7 +273,7 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
     <h2>12-Company Travel Sector Benchmark Comparison</h2>
     <a href="/airlines/" class="section-link">Full Interactive Scoreboard &rarr;</a>
   </div>
-  <div class="table-wrap" style="margin-bottom:28px;">
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Travel sector benchmark" style="margin-bottom:28px;">
     <table>
       <thead>
         <tr>
@@ -328,10 +331,10 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
       </p>
     </div>
     <div class="card">
-      <div class="eyebrow">Live Operations</div>
-      <h3><a href="/airports/">Live FAA Delays &amp; 15-Hub METARs</a></h3>
+      <div class="eyebrow">Airport Operations</div>
+      <h3><a href="/airports/">FAA Delays &amp; 15-Hub METARs</a></h3>
       <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
-        Monitor real-time FAA NAS ground stops, delays, and NOAA weather across the 15 busiest US commercial hubs.
+        Monitor dated FAA NAS ground stops, delays, and NOAA weather across 15 major US commercial hubs.
       </p>
     </div>
   </div>

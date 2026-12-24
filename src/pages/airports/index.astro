@@ -1,59 +1,62 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import faaData from '../../data/faa_status.json';
-import metarData from '../../data/metars.json';
-import { getAllAirports, isDisruption, FAA_SUMMARY, type LiveFaaEvent } from '../../lib/airports';
+import HubMap from '../../components/HubMap.astro';
+import AirportReport from '../../components/AirportReport.astro';
+import ReportTime from '../../components/ReportTime.astro';
+import { formatUTC } from '../../lib/status';
+import {hubNotices} from '../../lib/hubNotices';
+import { FAA, airportReport, hubs, oldest, measured, peak, vfr } from '../../lib/airports';
 
-const faaEvents = faaData.events as LiveFaaEvent[];
-const disruptions = faaEvents.filter(isDisruption);
-const notices = faaEvents.filter((e) => !isDisruption(e));
-
-const hubCodeSet = new Set(getAllAirports().map((a) => a.iata));
+const stations=hubs.map(h=>({...h,bulletins:hubNotices(FAA,h.iata,airportReport(h.iata).available)}));
 
 const fltCatBadge = (cat: string) => {
   if (cat === 'LIFR' || cat === 'IFR') return 'badge-red';
   if (cat === 'MVFR') return 'badge-amber';
-  return 'badge-green';
+  return cat === 'VFR' ? 'badge-green' : 'badge-navy';
 };
 
 const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
   name: 'FAA National Airspace System Status & 15-Hub NOAA Aviation METARs',
-  description: 'Live US airport ground stops, ground delay programs, arrival/departure delays, and NOAA Aviation Weather Center METAR flight categories.',
+  description: 'Dated US airport ground stops, ground delay programs, arrival/departure delays, and NOAA Aviation Weather Center METAR flight categories.',
   creator: { '@type': 'Organization', name: 'Federal Aviation Administration & NOAA AWC' },
-  dateModified: faaData.fetchedAt,
+  dateModified: FAA.available ? new Date(FAA.stamp.observed).toISOString() : undefined,
 };
 ---
 
 <BaseLayout
-  title="Live FAA Airport Delays & 15-Hub Aviation METARs"
-  description="Real-time FAA National Airspace System airport ground delays, closures, and NOAA Aviation Weather Center METAR flight conditions across 15 major US hubs."
+  title="FAA Airport Delays & 15-Hub Aviation METARs"
+  description="FAA National Airspace System airport ground delays, closures, and NOAA Aviation Weather Center METAR flight conditions across 15 major US hubs."
   jsonLd={datasetSchema}
 >
   <div class="page-header">
-    <p class="eyebrow">Live FAA NAS + NOAA Aviation Weather Center</p>
+    <p class="eyebrow">FAA NAS + NOAA Aviation Weather Center</p>
     <h1>US Airport Delays &amp; Hub METAR Board</h1>
     <p class="lead">
-      Monitoring live FAA National Airspace System traffic advisories ({faaData.faaUpdateTime || faaData.fetchedAt}) paired with official NOAA METAR flight categories across 15 major US commercial hubs.
+      Compare FAA airport notices and weather reports from 15 US hubs. <a href="/airport-codes/">Look up US airport codes</a>. Times vary by station.
+      Expired reports describe past conditions. <a href="/methodology/">How we date reports</a>
     </p>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
-      <div class="kpi-label">FAA Delays, Stops &amp; Closures</div>
-      <div class="kpi-value" style={FAA_SUMMARY.disruptions ? 'color:var(--amber);' : 'color:var(--green);'}>{FAA_SUMMARY.disruptions}</div>
-      <div class="kpi-sub">Plus {FAA_SUMMARY.notices} GA, military or curfew notice{FAA_SUMMARY.notices === 1 ? '' : 's'}</div>
+      <div class="kpi-label">FAA delays, stops &amp; closures</div>
+      <div class="kpi-value">{FAA.available ? FAA.disruptions.length : 'N/A'}</div>
+      {FAA.available && <div class="kpi-sub">{FAA.notices.length} separate notices</div>}
+      <ReportTime stamp={FAA.stamp} />
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Hubs in VFR Conditions</div>
-      <div class="kpi-value" style="color:var(--green);">{metarData.hubCount - metarData.nonVfrCount} / {metarData.hubCount}</div>
-      <div class="kpi-sub">{metarData.nonVfrCount} hub(s) in MVFR / IFR</div>
+      <div class="kpi-label">VFR in dated reports</div>
+      <div class="kpi-value">{measured.length ? `${vfr} / ${measured.length}` : 'N/A'}</div>
+      {oldest && <small>Oldest observation<ReportTime stamp={oldest.stamp} /></small>}
+        <div class="kpi-sub">{hubs.length - measured.length} categories unavailable · <a href="#weather">Station times</a></div>
     </div>
     <div class="kpi-card">
-      <div class="kpi-label">Windiest Monitored Hub</div>
-      <div class="kpi-value">{metarData.windiestHub.iata}</div>
-      <div class="kpi-sub">{metarData.windiestHub.windKt} kt sustained{metarData.windiestHub.gustKt ? ` (gust ${metarData.windiestHub.gustKt} kt)` : ''}</div>
+      <div class="kpi-label">Highest reported wind incl. gusts</div>
+      <div class="kpi-value">{peak?.iata ?? 'N/A'}</div>
+      {peak && <><div class="kpi-sub">{peak.windKt} kt sustained{peak.gustKt ? ` (gust ${peak.gustKt} kt)` : ''}</div>
+        <ReportTime stamp={peak.stamp} /></>}
     </div>
     <div class="kpi-card">
       <div class="kpi-label">Delay Compensation</div>
@@ -62,108 +65,48 @@ const datasetSchema = {
     </div>
   </div>
 
-  <div class="section-head">
-    <h2>FAA Ground Stops, Delay Programs &amp; Closures</h2>
+  <p><a href="#weather">Explore the airport map and weather for 15 hubs ↓</a></p>
+  <AirportReport />
+  <div class="section-head" id="weather">
+    <h2>Airport map and NOAA weather reports</h2>
   </div>
-  {disruptions.length > 0 ? (
-  <div class="table-wrap" style="margin-bottom:28px;">
-    <table>
-      <thead>
-        <tr>
-          <th>Airport</th>
-          <th>Type</th>
-          <th>FAA Reason / NOTAM</th>
-          <th>Delay / Status</th>
-          <th>Max / Reopen</th>
-          <th>Trend</th>
-        </tr>
-      </thead>
-      <tbody>
-        {disruptions.map((e) => (
-          <tr>
-            <td>
-              {hubCodeSet.has(e.airport) ? (
-                <a href={`/airports/${e.airport.toLowerCase()}/`} class="iata-pill">{e.airport}</a>
-              ) : (
-                <span class="iata-pill">{e.airport}</span>
-              )}
-            </td>
-            <td>
-              <span class:list={['badge', e.type.includes('Stop') || e.type.includes('Closure') ? 'badge-red' : 'badge-amber']}>{e.type}</span>
-            </td>
-            <td style="font-weight:600;">{e.reason}</td>
-            <td class="mono">{e.minDelay}</td>
-            <td class="mono" style="color:var(--ink-secondary);">{e.maxDelay || 'N/A'}</td>
-            <td><span class="badge badge-navy">{e.trend}</span></td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
+  <p>FAA listings below come from the saved report. Select a listing for its scope and reason.
+    Station weather has its own observation time. Neither source confirms an individual flight’s status.</p>
+  <div><strong>FAA report for the map and table</strong><ReportTime stamp={FAA.stamp} /></div>
+  <div id="weather-filter" hidden>
+    <div class="filter-bar">
+      <input aria-controls="hub-map metar-table" aria-label="Filter airports" id="hub-search" type="search" placeholder="Filter by IATA code (JFK, ORD, DFW, ATL, SEA) or city..." />
+      <label>FAA listing
+        <select id="notice-type" aria-controls="hub-map metar-table">
+          <option value="">All hubs</option>
+          <option value="stop">Ground stop or airport closure</option>
+          <option value="delay">Delay program</option>
+          <option value="limited">Restriction or recurring closure</option>
+          <option value="unavailable">Unavailable or prior report</option>
+        </select>
+      </label>
+      <label id="age-filter" hidden>Weather report status
+        <select id="report-age" aria-controls="hub-map metar-table">
+          <option value="">All reports</option>
+          <option value="recent">Recent</option>
+          <option value="expired">Expired</option>
+          <option value="failed">Prior report</option>
+          <option value="unavailable">Unavailable</option>
+        </select>
+      </label>
+      <button type="button" class="btn" id="clear-filter">Clear</button>
+    </div>
+    <p id="age-summary" hidden></p>
+    <p role="status" id="filter-count"></p>
   </div>
-  ) : (
-  <div class="card" style="margin-bottom:28px;border-left:4px solid var(--green);">
-    <div style="font-weight:700;color:var(--green);margin-bottom:4px;">No FAA ground stops, ground delay programs or departure/arrival delays</div>
-    <p style="margin:0;font-size:14px;color:var(--ink-secondary);">As of the FAA update at <span class="mono">{faaData.faaUpdateTime || faaData.fetchedAt}</span>. Airline-specific holds can still happen; check your carrier.</p>
-  </div>
-  )}
-
-  {notices.length > 0 && (
-  <>
-  <div class="section-head">
-    <h2>Airport Notices That Do Not Affect Airline Schedules</h2>
-  </div>
-  <p style="margin:-6px 0 12px;font-size:14px;color:var(--ink-secondary);">
-    FAA lists these NOTAM closures on the same status feed, but they apply only to non-scheduled transient general aviation (prior permission required), military VTOL aircraft, or a recurring overnight curfew. Scheduled airline flights operate normally.
-  </p>
-  <div class="table-wrap" style="margin-bottom:28px;">
-    <table>
-      <thead>
-        <tr>
-          <th>Airport</th>
-          <th>Type</th>
-          <th>FAA Reason / NOTAM</th>
-          <th>Delay / Status</th>
-          <th>Max / Reopen</th>
-          <th>Trend</th>
-        </tr>
-      </thead>
-      <tbody>
-        {notices.map((e) => (
-          <tr>
-            <td>
-              {hubCodeSet.has(e.airport) ? (
-                <a href={`/airports/${e.airport.toLowerCase()}/`} class="iata-pill">{e.airport}</a>
-              ) : (
-                <span class="iata-pill">{e.airport}</span>
-              )}
-            </td>
-            <td>
-              <span class:list={['badge', 'badge-navy']}>{e.type}</span>
-            </td>
-            <td style="font-weight:600;">{e.reason}</td>
-            <td class="mono">{e.minDelay}</td>
-            <td class="mono" style="color:var(--ink-secondary);">{e.maxDelay || 'N/A'}</td>
-            <td><span class="badge badge-navy">{e.trend}</span></td>
-          </tr>
-        ))}
-      </tbody>
-    </table>
-  </div>
-  </>
-  )}
-
-  <div class="section-head">
-    <h2>15-Hub Live NOAA Aviation METARs</h2>
-  </div>
-  <div class="filter-bar">
-    <input id="hub-search" type="search" placeholder="Filter by IATA code (JFK, ORD, DFW, ATL, SEA) or city..." />
-  </div>
-  <div class="table-wrap">
+  <HubMap stations={stations} />
+  <div id="station-list" class="table-wrap" tabindex="0" role="region" aria-label="Airport weather reports">
     <table id="metar-table">
       <thead>
         <tr>
           <th>Hub</th>
           <th>Airport</th>
+          <th>FAA listings</th>
           <th>Flight Cat</th>
           <th class="num">Temp</th>
           <th class="num">Wind</th>
@@ -172,36 +115,113 @@ const datasetSchema = {
         </tr>
       </thead>
       <tbody>
-        {metarData.hubs.map((h) => (
-          <tr data-text={`${h.iata} ${h.icao} ${h.name} ${h.state} ${h.flightCategory}`.toLowerCase()}>
+        {stations.map((h) => (
+          <tr data-text={`${h.iata} ${h.icao} ${h.name} ${h.state} ${h.flightCategory}`.toLowerCase()} data-notices={h.bulletins.tags} id={'station-'+h.iata} tabindex="-1">
             <td>
               <a href={`/airports/${h.iata.toLowerCase()}/`} class="iata-pill">{h.iata}</a>
             </td>
             <td>
               <div style="font-weight:700;">
                 <a href={`/airports/${h.iata.toLowerCase()}/`}>{h.name}</a>
+                <ReportTime stamp={h.stamp} />
+                {h.rawMetar && <small>Retrieved {formatUTC(h.stamp.fetched)}</small>}
               </div>
               <div class="mono" style="font-size:11px;color:var(--ink-muted);margin-top:2px;">{h.rawMetar.slice(0, 74)}</div>
             </td>
+            <td>
+              {h.bulletins.message}
+              {h.bulletins.links.map(link=><div><a href={'#'+link.id}>{link.label}</a></div>)}
+            </td>
             <td><span class:list={['badge', fltCatBadge(h.flightCategory)]}>{h.flightCategory}</span></td>
             <td class="num">{h.tempF !== null ? `${h.tempF.toFixed(0)}°F` : 'N/A'}</td>
-            <td class="num">{h.windKt} kt{h.gustKt ? ` G${h.gustKt}` : ''}</td>
-            <td class="num">{h.visibilitySm} SM</td>
-            <td class="num">{h.altimeterHpa.toFixed(1)} hPa</td>
+            <td class="num">{h.windKt == null ? 'N/A' : h.windKt+' kt'}{h.gustKt ? ` G${h.gustKt}` : ''}</td>
+            <td class="num">{h.visibilitySm ? h.visibilitySm+' SM' : 'N/A'}</td>
+            <td class="num">{h.altimeterHpa == null ? 'N/A' : h.altimeterHpa.toFixed(1)+' hPa'}</td>
           </tr>
         ))}
       </tbody>
     </table>
   </div>
 
+  <style is:global>
+    #metar-table tr, #station-list, #weather {scroll-margin-top:7rem}
+    #metar-table tr:target td{background:#fff1ce}
+    #weather-filter label {display:flex;flex-direction:column;gap:4px;max-width:100%;min-width:0;font-size:14px}
+    #weather-filter label[hidden] {display:none}
+    #weather-filter .filter-bar {align-items:end}
+    #weather-filter :is(input,select,button) {max-width:100%;min-height:44px}
+    #metar-table td:nth-child(3) a {display:inline-block;padding-block:10px;text-decoration:underline}
+  </style>
   <script is:inline>
     const inp = document.getElementById('hub-search');
     const rows = Array.from(document.querySelectorAll('#metar-table tbody tr'));
-    inp.addEventListener('input', () => {
-      const q = (inp.value || '').trim().toLowerCase();
-      for (const r of rows) {
-        r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+    const count = document.getElementById('filter-count');
+    const noticeType = document.getElementById('notice-type');
+    const age = document.getElementById('report-age');
+    const summary = document.getElementById('age-summary');
+    const map=document.getElementById('hub-map');
+    const markers=map ? Array.from(map.querySelectorAll('[data-hub]')) : [];
+    function choose(marker) {
+      for(const pin of markers){
+        if(pin===marker) pin.setAttribute('aria-current','location');
+        else pin.removeAttribute('aria-current');
+        map.querySelector('[data-detail="'+pin.dataset.hub+'"]').hidden=pin!==marker;
       }
+    }
+    for(const pin of markers) pin.addEventListener('focus',()=>choose(pin));
+    for(const pin of markers) pin.addEventListener('click',e=>{
+      if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey) return;
+      e.preventDefault();
+      choose(pin);
+      map.querySelector('[data-detail="'+pin.dataset.hub+'"]').scrollIntoView({block:'nearest'});
     });
+    function filterAirports() {
+      const states = rows.map(r => r.querySelector('[data-report]')?.dataset.freshness);
+      const ready = states.every(Boolean);
+      document.getElementById('age-filter').hidden = summary.hidden = !ready;
+      if (ready) {
+        const totals = Array.from(age.options).slice(1).map(o =>
+          states.filter(s => s === o.value).length + ' ' + o.textContent.toLowerCase());
+        summary.textContent = 'All stations · ' + totals.join(' · ') + '. Recent observations are under 90 minutes old.';
+      }
+      let matches = 0;
+      const q = (inp.value || '').trim().toLowerCase();
+      for (const [i,r] of rows.entries()) {
+        const matchesType = !noticeType.value || (r.dataset.notices || '').split(' ').includes(noticeType.value);
+        r.hidden = !matchesType || !r.dataset.text.includes(q) || !!(ready && age.value && age.value !== states[i]);
+        if(markers[i]){
+          const pin=markers[i];
+          pin.hidden=r.hidden;
+          map.querySelector('[data-point="'+pin.dataset.hub+'"]').toggleAttribute('hidden',r.hidden);
+        }
+        if (!r.hidden) matches++;
+      }
+      if(markers.length){
+        const selected=markers.find(pin=>!pin.hidden && pin.hasAttribute('aria-current'));
+        const first=markers.find(pin=>!pin.hidden);
+        choose(selected || first);
+        document.getElementById('map-empty').hidden=!!first;
+        if(first && (!selected || matches===1)){
+          const viewport=map.querySelector('.viewport');
+          viewport.scrollLeft=first.offsetLeft-viewport.clientWidth/2;
+        }
+      }
+      const message = matches ? `${matches} of ${rows.length} airports shown` : 'No matches. Clear filters or try another airport.';
+      if (count.textContent !== message) count.textContent = message;
+    }
+    document.addEventListener('weather-freshness', filterAirports);
+    noticeType.addEventListener('change', filterAirports);
+    age.addEventListener('change', filterAirports);
+    inp.addEventListener('input', filterAirports);
+    document.getElementById('clear-filter').addEventListener('click', () => {
+      inp.value = '';
+      age.value = '';
+      noticeType.value = '';
+      filterAirports();
+      inp.focus();
+    });
+    filterAirports();
+    window.addEventListener('pageshow', filterAirports);
+    document.getElementById('weather-filter').hidden = false;
   </script>
 </BaseLayout>

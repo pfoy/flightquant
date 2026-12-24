@@ -1,0 +1,92 @@
+---
+import DepartureMonth from './DepartureMonth.astro';
+import {board} from '../lib/departureBoard';
+import {monthName,source,btsOverview} from '../lib/ontime';
+import {movementFloor,movements,value} from '../lib/departures';
+interface Props {code:string}
+const {code}=Astro.props;
+const series=board?.airports[code];
+if (!board || !series) return;
+const [annual,...monthly]=series;
+const local:Record<string,string[]>={ORD:['MDW'],DFW:['DAL'],JFK:['LGA','EWR'],EWR:['JFK','LGA'],LGA:['JFK','EWR'],MIA:['FLL']};
+const peers=(local[code]??[]).filter(c=>board.codes.includes(c));
+const volumePeer=annual && board.codes.filter(c=>c!==code && board.airports[c][0]).sort((a,b)=>
+  Math.abs(board.airports[a][0]!.sched-annual.sched)-Math.abs(board.airports[b][0]!.sched-annual.sched))[0];
+const date=(i:number)=>monthName(board.labels[i],true);
+const ranked=monthly.map((r,i)=>({r,i})).filter(({r})=>r && !r.unknown)
+  .sort((a,b)=>a.r!.scheduledShare-b.r!.scheduledShare);
+const comparisons=board.labels.map((_,i)=>movements(board,i+1).find(r=>r.code===code));
+const recent=comparisons.at(-1);
+const points=(n:number)=> (Math.abs(n)<0.005?'0.00':(n>0?'+':'')+n.toFixed(2))+' pts';
+const low=ranked[0],high=ranked.at(-1);
+---
+<section aria-labelledby="history" class="card">
+  <div class="eyebrow">Historical departures · {date(0)} – {date(11)}</div>
+  <h2 id="history">How often did {code} flights leave on time?</h2>
+  <p><a href={'/on-time/?clock='+code+'#airport-clock'}>Explore {code} departures by local time →</a></p>
+  {annual ? <>
+    <p>Of {value(annual,'sched')} scheduled domestic flights from {code}, {value(annual,'ontime')} left the gate less than 15 minutes late.
+      Airlines cancelled {value(annual,'canc')} flights. {annual.unknown>0 && <strong>{value(annual,'unknown')} departures lack timing data.</strong>}</p>
+    <dl>
+      <div><dt>On time / scheduled</dt><dd>{value(annual,'scheduledShare')}</dd></div>
+      <div><dt>Cancelled / scheduled</dt><dd>{value(annual,'cancelShare')}</dd></div>
+      <div><dt>Mean delay for {value(annual,'late')} late departures</dt><dd>{value(annual,'severity')}</dd></div>
+    </dl>
+    {ranked.length===12 && high && high.r!.scheduledShare>low.r!.scheduledShare &&
+      <p>The on-time share ranged from {value(low.r,'scheduledShare')} in {date(low.i)} to {value(high.r,'scheduledShare')} in {date(high.i)}.</p>}
+  </> : <p>Full-year results unavailable. We have usable counts for {monthly.filter(Boolean).length} of 12 months.</p>}
+  {recent && <div class="movement" data-movement={code}>
+    <strong>{date(10)} to {date(11)} · On-time share {points(recent.change)}</strong>
+    <div>{value(recent.before,'ontime')} of {value(recent.before,'sched')} flights left on time in {date(10)}, compared with {value(recent.after,'ontime')} of {value(recent.after,'sched')} in {date(11)}.</div>
+    <div>Cancellation share moved from {value(recent.before,'cancelShare')} to {value(recent.after,'cancelShare')} ({points(recent.cancelChange)}).</div>
+    <a href="/on-time/#departure-changes">Compare changes across airports →</a>
+  </div>}
+  <details>
+    <summary>Monthly departures from {code}</summary>
+    <small>Open a linked month for the DOT Table 5 page (PDF). Check scheduled departures and the on-time percentage in the departure columns. Cancellations and delay minutes are outside this check.</small>
+    <div class="table-wrap" tabindex="0" role="region" aria-label={code+' monthly departure outcomes'}>
+      <table>
+        <thead><tr>{['Month','Scheduled','On time','On time / scheduled','15+ min late','Cancelled','Cancelled / scheduled','Unclassified','Mean when late'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{monthly.map((row,i)=><tr><th scope="row"><DepartureMonth code={code} month={board.labels[i]} /></th>
+          {(['sched','ontime','scheduledShare','late','canc','cancelShare','unknown','severity'] as const).map(k=><td>{value(row,k)}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+    <details>
+      <summary>Changes from the previous month</summary>
+      <small>Percentage points per scheduled flight, using unrounded rates. We show a change only when both months have at least {movementFloor.toLocaleString("en-US")} scheduled departures and complete classifications. Schedules and route mix can change.</small>
+      <div class="table-wrap" tabindex="0" role="region" aria-label={code+' changes from the previous month'}>
+        <table>
+          <thead><tr><th scope="col">Months</th><th scope="col">On time</th><th scope="col">Cancelled</th></tr></thead>
+          <tbody>{comparisons.slice(1).map((row,i)=><tr data-delta={i+1}>
+            <th scope="row">{date(i)} to {date(i+1)}</th>
+            <td>{row?points(row.change):'N/A'}</td>
+            <td>{row?points(row.cancelChange):'N/A'}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+    </details>
+    <small>Late means at least 15 minutes after scheduled gate departure. N/A means missing data or no qualifying flights. An on-time departure can still divert.</small>
+  </details>
+  {peers.length>0 || volumePeer ?
+    <div>{!peers.length && <span>The closest match by annual scheduled volume in this sample is {volumePeer}. </span>}
+    {(peers.length?peers:[volumePeer]).map(other=>
+      <a class="compare" href={'/on-time/?from='+code+'&vs='+other+'&month=year#compare'}>Compare {code} with {other} →</a>)}</div>
+    : <a href="/on-time/#compare">Compare departure airports →</a>}
+  <noscript>
+    <a href={`/on-time/#departures-${code}`}>Browse {code} and other airports by month without JavaScript</a>
+  </noscript>
+  <small><a href={source.sourceUrl}>BTS reporting carriers</a> · <a href={btsOverview}>Who reports to BTS?</a> · Extract dated {source.updated}. Route and airline mix vary by airport.</small>
+</section>
+<style>
+  .movement{border-left:3px solid var(--green);padding:4px 12px;line-height:1.6}
+  section{margin:2rem 0}
+  dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+  dl div{background:var(--navy-soft);padding:14px;border-radius:6px;display:flex;flex-direction:column;justify-content:space-between}
+  dt,small{font-size:14px;color:var(--ink-secondary)}
+  dd{margin:4px 0 0;font:700 24px var(--font-mono);color:var(--navy)}
+  summary,.compare{font-weight:650;cursor:pointer;padding:12px 0}
+  .compare{display:inline-block;margin-right:18px}
+  small{display:block;margin-top:8px}
+  a{text-decoration:underline}
+  td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+</style>

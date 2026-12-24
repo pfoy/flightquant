@@ -1,0 +1,128 @@
+{
+  "startedUTC": "2026-12-14T16:01:12.680869+00:00",
+  "baseline": {
+    "months": [
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08"
+    ],
+    "national": {
+      "sched": 7049869,
+      "canc": 133211,
+      "div": 20673,
+      "done": 6895985,
+      "ontime": 5327772,
+      "late": 1568212,
+      "lateMin": 114506775
+    },
+    "Chicago": {
+      "ORD": {
+        "sched": 363008,
+        "canc": 10172,
+        "div": 0,
+        "done": 352836,
+        "ontime": 257625,
+        "late": 95211,
+        "lateMin": 7747058
+      },
+      "MDW": {
+        "sched": 73750,
+        "canc": 1121,
+        "div": 0,
+        "done": 72629,
+        "ontime": 51296,
+        "late": 21333,
+        "lateMin": 1139923
+      }
+    },
+    "unclassified": {
+      "2025-09/airlines/YX": 1
+    },
+    "lateMinutesLessReportedCauses": 31630
+  },
+  "baselineSHA256": "1427a4d721f3109d34d4608866d047a09725d3a0d30bfcb290a9b7fee82b21ca",
+  "codeSHA256": {
+    "stage_bts.py": "c7d4dc7108983a1f984157735922dedb26b6a89ce91156d64b1cd4a407b0e026",
+    "bts_ontime.py": "2db793dc8545de5b0982e44eb56ebc5f71309d705d81fe75cfc355fd931bae44"
+  },
+  "archives": {
+    "2025-09": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_9.zip",
+      "retrievedUTC": null
+    },
+    "2025-10": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_10.zip",
+      "retrievedUTC": null
+    },
+    "2025-11": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_11.zip",
+      "retrievedUTC": null
+    },
+    "2025-12": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2025_12.zip",
+      "retrievedUTC": null
+    },
+    "2026-01": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_1.zip",
+      "retrievedUTC": null
+    },
+    "2026-02": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_2.zip",
+      "retrievedUTC": null
+    },
+    "2026-03": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_3.zip",
+      "retrievedUTC": null
+    },
+    "2026-04": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_4.zip",
+      "retrievedUTC": null
+    },
+    "2026-05": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_5.zip",
+      "retrievedUTC": null
+    },
+    "2026-06": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_6.zip",
+      "retrievedUTC": null
+    },
+    "2026-07": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_7.zip",
+      "retrievedUTC": null
+    },
+    "2026-08": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_8.zip",
+      "retrievedUTC": null
+    },
+    "2026-09": {
+      "url": "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_2026_9.zip",
+      "retrievedUTC": null
+    }
+  },
+  "errors": {
+    "2025-09": "[Errno 54] Connection reset by peer",
+    "2025-10": "[Errno 54] Connection reset by peer",
+    "2025-11": "[Errno 54] Connection reset by peer",
+    "2025-12": "[Errno 54] Connection reset by peer",
+    "2026-01": "[Errno 54] Connection reset by peer",
+    "2026-02": "[Errno 54] Connection reset by peer",
+    "2026-03": "[Errno 54] Connection reset by peer",
+    "2026-04": "[Errno 54] Connection reset by peer",
+    "2026-05": "[Errno 54] Connection reset by peer",
+    "2026-06": "[Errno 54] Connection reset by peer",
+    "2026-07": "[Errno 54] Connection reset by peer",
+    "2026-08": "[Errno 54] Connection reset by peer",
+    "2026-09": "[Errno 54] Connection reset by peer"
+  },
+  "status": "incomplete",
+  "verifiedMonths": []
+}

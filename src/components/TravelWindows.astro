@@ -1,0 +1,85 @@
+---
+import {HOLIDAYS,holidayYears,get,latestDate,fmtDate} from '../lib/tsa';
+import {coverage} from '../lib/tsaCalendar';
+import {compare,selection} from '../lib/travelWindows';
+const holidays=HOLIDAYS.map(h=>({
+  id:h.id,name:h.name,years:holidayYears.map(year=>{
+    const {start,days}=h.get(year);
+    return {year,days:coverage(start,days,latestDate,get).observations};
+  })
+}));
+const initial=selection(holidays,null);
+const view=compare(initial.holiday,initial.start,initial.length);
+---
+<section id="travel-windows" aria-labelledby="window-heading" data-holidays={JSON.stringify(holidays)}>
+  <h2 id="window-heading">How busy was your holiday travel window?</h2>
+  <p>Compare national TSA screenings with the busiest matching stretch in earlier years on file. The busiest day and the busiest stretch can be different. Counts run through {fmtDate(latestDate)}.</p>
+  <div id="window-controls" hidden>
+    <div class="selectors">
+      <label>Holiday<select id="travel-holiday">{holidays.map(h=><option value={h.id}>{h.name}</option>)}</select></label>
+      <label>From<select id="travel-start"></select></label>
+      <label>Through<select id="travel-end"></select></label>
+    </div>
+    <a id="travel-link" href="#travel-windows">Link to this travel window</a>
+    <span id="travel-notice" role="status"></span>
+  </div>
+  <noscript>The comparison shows Saturday through Monday after Thanksgiving. Enable JavaScript to change the travel dates.</noscript>
+  <h3 id="travel-title" aria-live="polite">{view.title}</h3>
+  <div class="board">
+    {view.rows.map(row=>(
+      <article data-period={row.year}>
+        <h4>{row.year} <span data-field="range">{row.range}</span></h4>
+        <div><small>Screenings</small><strong data-field="screenings">{row.screenings}</strong>
+          <small data-field="coverage">{row.coverage}</small></div>
+        <div><small>Earlier high</small><span data-field="benchmark">{row.benchmark}</span>
+          <strong data-field="delta">{row.delta}</strong></div>
+        <div><small>Busiest day</small><span data-field="peak">{row.peak}</span></div>
+      </article>
+    ))}
+  </div>
+  <details>
+    <summary>Check the daily counts</summary>
+    {view.rows.map(row=>(
+      <div class="ledger"><strong>{row.year}</strong>
+        <ul data-ledger={row.year}>{row.span.map(d=><li>{d.date} · {d.count?.toLocaleString('en-US') ?? d.status}</li>)}</ul>
+      </div>
+    ))}
+  </details>
+  <p>Each earlier high uses the same days of the holiday period. Year-end matches calendar dates, so weekdays can differ. January belongs to the preceding December’s window. A gap or a date beyond the snapshot rules that year out of the comparison.</p>
+  <h3 id="local-screening">Check your airport</h3>
+  <p>National traffic cannot tell you the wait in your terminal. Use the airport’s own information for your departure.</p>
+  <ul class="airports">
+    <li><a href="https://www.flychicago.com/ohare/myflight/security/Pages/TSA.aspx">Chicago O’Hare (ORD) hours by terminal</a></li>
+    <li><a href="https://www.flychicago.com/midway/myflight/security/Pages/tsa.aspx">Chicago Midway (MDW) checkpoint hours</a></li>
+    <li><a href="https://www.flysfo.com/passengers/flight-info/check-in-security">San Francisco (SFO) checkpoint wait times</a></li>
+    <li><a href="https://www.flydenver.com/security/">Denver (DEN) wait times</a></li>
+    <li><a href="https://www.dfwairport.com/security/">Dallas Fort Worth (DFW) wait times</a></li>
+    <li><a href="https://www.portseattle.org/Security">Seattle (SEA) checkpoint hours</a></li>
+    <li><a href="https://www.phl.org/flights/security-information/checkpoint-hours">Philadelphia (PHL) checkpoint hours</a></li>
+  </ul>
+  <small>Links checked December 14, 2026. Hours can change and posted waits are estimates.</small>
+</section>
+<script>
+  import {initTravelWindows} from '../lib/travelControls';
+  initTravelWindows(document,window);
+</script>
+<style>
+  section{margin:2rem 0;scroll-margin-top:6rem}
+  p{max-width:80ch}
+  .selectors{display:flex;flex-wrap:wrap;gap:12px;margin:1rem 0 .5rem}
+  label{font-size:.875rem;font-weight:650;flex:1 1 11rem;min-width:0}
+  select{display:block;width:100%;margin-top:4px;padding:8px;min-height:44px;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--ink-muted);border-radius:6px}
+  :is(a,select,summary):focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .board{border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+  article{display:grid;grid-template-columns:1fr 1fr 1.3fr 1.35fr;padding:16px;gap:12px;font-variant-numeric:tabular-nums}
+  article+article{border-top:1px solid var(--border)}
+  h4{margin:0;font-size:1.15rem}
+  h4 span,small{display:block;font-size:.84rem;font-weight:400;color:var(--ink-secondary)}
+  strong{display:block;color:var(--navy)}
+  [data-field="screenings"]{font-size:1.15rem}
+  .airports,.ledger ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:8px;padding:0;list-style:none}
+  summary{cursor:pointer;padding:12px 0;font-weight:600}
+  @media(max-width:750px){article{grid-template-columns:1fr 1fr;font-size:.92rem}}
+  @media(max-width:390px){article{grid-template-columns:1fr}}
+  @media print{#window-controls{display:none}article{break-inside:avoid}}
+</style>

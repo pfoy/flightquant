@@ -1,10 +1,11 @@
 ---
+import NewsletterBox from '../components/NewsletterBox.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FlightDesks from '../components/FlightDesks.astro';
 import { SITE_NAME, CALCULATORS } from '../config';
 import { getAllNews, getAllGuides, formatShortDate } from '../lib/content';
-import { getAllAirports, FAA_SUMMARY } from '../lib/airports';
-import metarData from '../data/metars.json';
+import { getAllAirports, FAA, hubs, oldest, measured, vfr } from '../lib/airports';
+import ReportTime from '../components/ReportTime.astro';
 import tsaData from '../data/tsa_volumes.json';
 import companiesData from '../data/companies.json';
 
@@ -14,7 +15,7 @@ const side = news.slice(1, 5);
 const rest = news.slice(5);
 const guides = getAllGuides().slice(0, 3);
 const topAirlines = companiesData.companies.slice(0, 6);
-const topHubs = metarData.hubs.slice(0, 6);
+const topHubs = hubs.slice(0, 6);
 const updated = lead ? formatShortDate(lead.publishedAt) : '';
 
 // Departures-board strip: only numbers from the repo's own TSA / FAA / NOAA METAR data files.
@@ -25,12 +26,11 @@ const shortDay = (mdy?: string) => {
   const [m, d, y] = mdy.split('/').map(Number);
   return formatShortDate(new Date(Date.UTC(y, m - 1, d)).toISOString()).replace(/, \d{4}$/, '');
 };
-const vfrHubs = metarData.hubCount - metarData.nonVfrCount;
-const hubCells = metarData.hubs.map((h) => ({
+const hubCells = hubs.map((h) => ({
   iata: h.iata,
   href: airportSlugs.has(h.iata.toLowerCase()) ? `/airports/${h.iata.toLowerCase()}/` : '/airports/',
-  cat: h.flightCategory,
-  wind: `${h.windKt}${h.gustKt ? `G${h.gustKt}` : ''}kt`,
+  cat: h.flightCategory, stamp: h.stamp,
+  wind: h.windKt === null ? "N/A" : `${h.windKt}${h.gustKt ? `G${h.gustKt}` : ''}kt`,
   temp: h.tempF != null ? `${Math.round(h.tempF)}°F` : '',
 }));
 const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(c.sector));
@@ -53,16 +53,20 @@ const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(
       </a>
       <a href="/airports/" class="fq-cell fq-cell-key">
         <span class="fq-lbl">FAA delays, stops &amp; closures</span>
-        <span class:list={['fq-val', FAA_SUMMARY.disruptions > 0 && 'fq-amber']}>{FAA_SUMMARY.disruptions}</span>
+        <span class="fq-val">{FAA.available ? FAA.disruptions.length : 'N/A'}</span>
+        <ReportTime stamp={FAA.stamp} />
       </a>
-      <a href="/airports/" class="fq-cell fq-cell-key">
-        <span class="fq-lbl">Hubs VFR</span>
-        <span class="fq-val">{vfrHubs}/{metarData.hubCount}</span>
+      <a href="/airports/#weather" class="fq-cell fq-cell-key">
+        <span class="fq-lbl">VFR in dated reports</span>
+        <span class="fq-val">{measured.length ? `${vfr}/${measured.length}` : 'Unavailable'}</span>
+        {oldest && <small>Oldest observation<ReportTime stamp={oldest.stamp} /></small>}
+        <small>See individual times →</small>
       </a>
       {hubCells.map((h) => (
         <a href={h.href} class="fq-cell fq-hub">
           <span class="fq-iata">{h.iata}</span>
           <span class:list={['fq-cat', h.cat === 'VFR' ? 'fq-vfr' : 'fq-ifr']}>{h.cat}</span>
+          <ReportTime stamp={h.stamp} />
           <span class="fq-wx">{h.wind} &middot; {h.temp}</span>
         </a>
       ))}
@@ -79,6 +83,16 @@ const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(
       <a href="/airlines/"><span>Travel sector net income</span><strong>${companiesData.combinedNetIncomeB}B</strong><small>{companiesData.companyCount} filers</small></a>
     </div>
   </section>
+  <NewsletterBox site="flightquant.com" brand="FlightQuant" tagline="Airline fleets, FAA filings, aircraft deliveries, and route data." placement="home" />
+
+
+  <nav class="tool-links" aria-label="Flight intelligence">
+    <a href="/on-time/">Compare airports</a>
+    <a href="/airport-codes/">Airport codes</a>
+    <a href="/calculators/flight-delay-compensation/">Disruption help</a>
+    <a href="/airline-quarters/">Airline results</a>
+    <a href="/aircraft/">Aircraft orders</a>
+  </nav>
 
   {lead && (
     <section class="fq-top">
@@ -110,7 +124,7 @@ const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(
   <div class="fq-divider"><span>Data &amp; Tools</span></div>
 
   <div class="section-head" style="margin-top:0;">
-    <h2>Live US Hub METARs &amp; SEC 10-K Travel Giants</h2>
+    <h2>Dated US Hub METARs &amp; SEC 10-K Travel Giants</h2>
     <a href="/airports/" class="section-link">Full Airport Board &rarr;</a>
   </div>
   <div class="grid-2">
@@ -127,10 +141,10 @@ const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(
         <tbody>
           {topHubs.map((h) => (
             <tr>
-              <td><span class="iata-pill">{h.iata}</span> <span style="margin-left:6px;font-weight:600;">{h.name}</span></td>
+              <td><span class="iata-pill">{h.iata}</span> <span style="margin-left:6px;font-weight:600;">{h.name}</span><ReportTime stamp={h.stamp} /></td>
               <td><span class:list={['badge', h.flightCategory === 'VFR' ? 'badge-green' : 'badge-amber']}>{h.flightCategory}</span></td>
-              <td class="num">{h.tempF?.toFixed(0)}&deg;F</td>
-              <td class="num">{h.windKt} kt{h.gustKt ? ` G${h.gustKt}` : ''}</td>
+              <td class="num">{h.tempF == null ? 'N/A' : Math.round(h.tempF)+'°F'}</td>
+              <td class="num">{h.windKt == null ? 'N/A' : h.windKt+' kt'}{h.gustKt ? ` G${h.gustKt}` : ''}</td>
             </tr>
           ))}
         </tbody>
@@ -215,6 +229,10 @@ const usAirlines = companiesData.companies.filter((c) => /Airline|Carrier/.test(
   .fq-ifr { background: rgba(248,113,113,.18); color: #f87171; }
   .fq-wx { font-size: 10.5px; color: #cbd5e1; white-space: nowrap; }
 
+  .tool-links { display:flex; flex-wrap:wrap; align-items:center; gap:0 1.4rem; margin:0 0 1.25rem; border-block:1px solid var(--border); }
+  .tool-links a { display:flex; align-items:center; min-height:44px; font-size:.875rem; font-weight:650; color:var(--navy); }
+  .tool-links a:focus-visible { outline:3px solid #1264ac; outline-offset:1px; }
+  @media(max-width:540px){ .tool-links { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 .5rem; } }
   .fq-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 20px; }
   .fq-head h1 { font-size: clamp(26px, 3.4vw, 38px); margin: 4px 0 0; max-width: 700px; }
   .fq-chips { display: flex; gap: 10px; flex-wrap: wrap; }

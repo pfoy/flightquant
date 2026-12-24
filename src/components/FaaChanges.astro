@@ -1,0 +1,71 @@
+---
+import history from '../data/faa_history.json';
+import {archive} from '../lib/faaChanges';
+import {formatUTC, type Event} from '../lib/status';
+interface Props { airport?:string }
+const {airport}=Astro.props;
+const {timeline,latest,expires,reports,interrupted,listings,pairs}=archive(history.samples,Date.now(),airport);
+const comparisons=pairs.slice(0,6);
+const describe=(e:Event)=>[e.airport,e.kind==='delay'?e.type:({scheduled:'Scheduled notice',restriction:'Restricted access',closure:'Airport closure'})[e.kind],
+  e.reason,e.kind==='delay' && e.type!=='Ground Stop' && e.minDelay,e.type==='Ground Stop' && e.maxDelay?'Listed end '+e.maxDelay:e.maxDelay,e.kind==='delay' && e.trend!=='Listed' && e.trend].filter(Boolean).join(' · ');
+---
+{latest && expires && <details class="archive">
+  <summary>FAA report history{airport && ' for '+airport} · through {formatUTC(latest.time)}</summary>
+  <p>Archived separately from the board above. First seen means the first time we collected that exact listing in the latest sequence of reports. It does not establish when a program began or ended, or whether a flight was affected.</p>
+  {(interrupted || 'gapSince' in history) && <p>Archive interrupted. We skip comparisons across gaps, invalid reports and coverage changes.</p>}
+  <dl>
+    <div><dt>FAA update</dt><dd>{formatUTC(latest.time)}</dd></div>
+    <div><dt>Retrieved</dt><dd>{formatUTC(latest.fetched)}</dd></div>
+    <div><dt>FlightQuant freshness cutoff</dt><dd>{formatUTC(expires)}</dd></div>
+  </dl>
+  <p>The cutoff applies to this report. FAA listed end times can change and use the time zone shown.</p>
+  <h4>Latest archived listings · {reports} {reports===1?'report':'reports'} in sequence</h4>
+  {!listings.length && <p>No listing in this sample. Check your airline for flight status.</p>}
+  {listings.map(({row,first,count,copies})=><article>
+    <strong>{describe(row)}</strong>
+    <div>First seen {formatUTC(first.fetched)} · FAA update {formatUTC(first.time)}</div>
+    <small>{count===reports?'Already present in the first sample':'Absent from the preceding sample'} · {count} {count===1?'report':'reports'} in a row{copies>1 && ' · '+copies+' identical entries in latest sample'}</small>
+  </article>)}
+  <details class="observations">
+    <summary>Collection timeline · {timeline.length} archived updates</summary>
+    <p>Newest first, up to 12 updates. Each sequence begins with a baseline. A gap leaves conditions between samples unknown. A revised listing can appear as a new entry.</p>
+    <ol>{timeline.slice(0,12).map(sample=><li>
+      <strong>FAA update {formatUTC(sample.time)}</strong>
+      <div>Retrieved {formatUTC(sample.fetched)} · {sample.count} {sample.count===1?'listing':'listings'}</div>
+      {sample.boundary?<div class="boundary">{sample.boundary} · Baseline only</div>:
+        sample.first.map(event=><div>New since preceding sample · {describe(event)}</div>)}
+    </li>)}</ol>
+  </details>
+  {comparisons.length>0 && <details class="comparisons">
+  <summary>Compare FAA updates · {comparisons.length} pairs</summary>
+  <p>A revision can appear in both columns. We compare exact listings because these reports lack stable program identifiers.</p>
+  {comparisons.map(pair=><article>
+    <h4>{formatUTC(pair.from)} to {formatUTC(pair.to)}</h4>
+    <div>{pair.before} listings in the earlier report · {pair.after} in the later report</div>
+    {!pair.added.length && !pair.removed.length ? <div>No differences between these two samples.</div> :
+      <div class="columns">
+        {[pair.removed,pair.added].map((rows,index)=><div>
+          <strong>{index?'Only in later report':'Only in earlier report'}</strong>
+          {rows.length ? <ul>{rows.map(row=><li>{describe(row)}</li>)}</ul> : <div>None</div>}
+        </div>)}
+      </div>}
+  </article>)}
+  </details>
+  <small>Up to six recent comparisons · <a href="https://nasstatus.faa.gov/api/airport-status-information">FAA source feed</a> · Times show FAA updates.</small>
+</details>}
+<style>
+  .archive{margin-top:1rem;border:1px solid var(--border);border-radius:8px;background:white;padding:1rem;overflow-wrap:anywhere}
+  summary:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  .observations ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px}
+  .observations li{border-left:3px solid var(--green);padding:10px;background:var(--surface-alt);font-size:14px;font-variant-numeric:tabular-nums}
+  .boundary{font-weight:650;color:var(--navy)}
+  summary{min-height:44px;cursor:pointer;font-weight:700;color:var(--navy);padding-block:6px}
+  dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,215px),1fr));gap:10px;background:var(--navy);color:white;padding:14px;border-radius:6px}
+  dt{font-size:13px}
+  dd{margin:0;font-variant-numeric:tabular-nums;font-weight:650}
+  article{border-top:1px solid var(--border);padding-block:12px;margin-top:12px;font-size:14px}
+  h4{margin:0 0 6px}
+  .columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:10px}
+  ul{padding-left:1rem}
+  li{margin-bottom:6px}
+</style>

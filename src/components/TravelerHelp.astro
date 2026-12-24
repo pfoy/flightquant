@@ -1,0 +1,37 @@
+---
+import {links} from '../lib/passengerRights';
+const calculator='/calculators/flight-delay-compensation/';
+const carriers=[
+  ['American','https://www.aa.com/travelInformation/flights/status'],
+  ['Delta','https://www.delta.com/flightstatus/search'],
+  ['Frontier','https://www.flyfrontier.com/travel/my-trips/flight-status'],
+  ['JetBlue','https://www.jetblue.com/help/flight-status'],
+  ['Southwest','https://www.southwest.com/air/flight-status/'],
+  ['United','https://www.united.com/en/us/flightstatus']
+];
+---
+<section id="flight-help" tabindex="-1" aria-labelledby="help-title">
+  <h3 id="help-title">Is my flight affected?</h3>
+  <p>Check the airline listed after “operated by” on your ticket. Use the flight date and number, or search by route. For a connection, check each leg. An airport notice alone cannot establish your flight’s status, the cause of a delay or eligibility for compensation.</p>
+  <ul aria-label="Official airline flight status">
+    {carriers.map(([name,url])=><li><a href={url} rel="noreferrer">{name}</a></li>)}
+  </ul>
+  <p>Another airline or trouble loading a page? Open the operating airline’s app or ask its airport desk.</p>
+  <div class="steps">
+    <div><strong>Still traveling?</strong><p>Ask about the next flight and any onward connection. For delays or cancellations within the airline’s control, check its <a href={links.commitments} rel="noreferrer">commitments on DOT’s dashboard</a>.</p></div>
+    <div><strong>Considering a refund?</strong><p>Before accepting a changed trip or credit, check <a href={links.dot} rel="noreferrer">US DOT refund guidance</a>. Keep the payment statement showing who charged you.</p></div>
+  </div>
+  <a href={calculator+'#airline-care'}>Find your airline’s service plan</a> · <a href={calculator+'#rights-sources'}>US, EU and UK guidance</a> ·
+  <a href={calculator+'#check-rights'}>Check your trip</a> · <a href={calculator+'#trip-record'}>Record times and expenses</a>
+</section>
+<style>
+  section{margin-top:1.25rem;padding:clamp(12px,2vw,22px);border:1px solid var(--border);border-top:4px solid var(--green);border-radius:8px;scroll-margin-top:7rem;background:white}
+  h3{margin:0}
+  p{margin:.5rem 0 1rem}
+  ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+  a{font-weight:650;text-decoration:underline}
+  li a{display:block;border-radius:6px;border:1px solid var(--border);padding:10px 14px;min-height:44px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 20px}
+  .steps div{border-top:1px solid var(--border);padding-top:12px}
+  a:focus-visible,section:target{outline:2px solid var(--green);outline-offset:2px}
+</style>

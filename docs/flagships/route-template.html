@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Departure windows | FlightQuant review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0 auto;padding:24px 14px;max-width:880px;color:#142d44;background:#f4f6fa;font:16px/1.5 system-ui,sans-serif}
+header{border-top:5px solid #096858;padding-top:12px}
+h1,h2,h3,p{margin:.5rem 0} h1{font-size:clamp(1.7rem,5vw,2.6rem);letter-spacing:-.04em}
+h2{font-size:1.28rem} h3{font-size:1rem}
+strong{color:#096858}small{display:block;color:#465973}
+form,nav{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}
+label{flex:1 1 200px;min-width:0;font-weight:650}
+button,select,input{font:inherit;padding:10px;border:1px solid #8797a9;border-radius:5px;background:white;color:inherit;min-height:44px}
+select,input{width:100%;margin-top:5px}button{cursor:pointer;font-weight:600}
+#save,#print{background:#096858;color:white;border-color:#096858}
+:focus-visible{outline:3px solid #217dcc;outline-offset:3px}
+article{background:white;border:1px solid #ced8e2;padding:clamp(10px,3vw,24px);margin:14px 0;border-radius:8px;break-inside:avoid}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;vertical-align:top;padding:10px 3px;border-bottom:1px solid #dde4ea;overflow-wrap:anywhere}
+th:first-child{text-align:left;width:36%}td b{font-size:1.2em}
+.note{background:#fff5da;padding:8px 12px;color:#694300}
+@media(max-width:480px){table{font-size:.875rem}td b{font-size:1em}}
+@media print{body{background:white;padding:0;font-size:10pt}form,nav,button,input,#message,#instructions,body.has-list #current{display:none}article{padding:10px}td,th{padding:4px}small,strong{color:black}}
+summary{cursor:pointer;padding:12px;font-weight:650}
+details{border-bottom:1px solid #ced8e2}
+details li{margin-block:8px}
+a{color:#075e57}
+article:target{outline:3px solid #096858}
+.tag,caption,.dates{font-size:.875rem;text-align:left;color:#465973;overflow-wrap:anywhere}
+.tag{color:#714300;font-weight:650}
+caption{padding:6px 0}
+@media print{article>a,details{display:none}}
+</style>
+<header><strong>FlightQuant / Nonstop flights</strong>
+<h1>Compare departure windows</h1>
+<p class="note">@@LABEL@@ · Local review only</p>
+<p>Choose one direction. Compare two departure times on one reporting airline or two airlines in the same time window. Times are local to the departure airport.</p></header>
+<noscript>@@TABLES@@</noscript>
+<main hidden id="app">
+<form><label>Direction<select id="route"></select></label>
+<label>Compare by<select id="mode"></select></label>
+<label>Pair<select id="pair"></select></label></form>
+<div id="current" aria-live="polite"></div>
+<nav aria-label="Comparison actions">
+<button id="save">Add to shortlist</button><button id="share">Share view</button>
+<button id="print">Print comparison</button></nav>
+<p id="message" role="status"></p><input hidden id="link" aria-label="View link">
+<p id="instructions">Share the link with someone who has the same review file. For a different file location, copy the fragment starting with # onto their address. Printing includes the shortlist when it has entries.</p>
+<section id="list"></section>
+</main>
+<footer><h2>Reading the numbers</h2>
+<p>Rates use flights in shared months only. Cancellations count against all schedules. On-time means less than 15 minutes late among completed flights. The hour delay measure uses completed flights with recorded delay minutes. Both arrival measures exclude diversions and cancellations.</p>
+<p>Each side needs 100 flights across three shared months. Arrival rates also require 100 measured completions, three shared months with outcomes and complete records for that measure. These results cannot predict connections.</p>
+@@OPERATORS@@</footer>
+<script type="application/json" id="report">@@REPORT@@</script>
+<script>@@LOGIC@@</script>
+</html>

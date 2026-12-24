@@ -1,0 +1,36 @@
+---
+import { label, type Stamp } from '../lib/status';
+interface Props { stamp: Stamp }
+const { stamp } = Astro.props;
+---
+<small data-report={JSON.stringify(stamp)}>{label(stamp,Date.now())}</small>
+<style>
+  small { display:block; font-size:12px; line-height:1.5; font-weight:500; white-space:normal; font-variant-numeric:tabular-nums; }
+</style>
+<script>
+  import { label, freshness, windows, type Stamp } from '../lib/status';
+  let timer:number;
+  function refresh() {
+    window.clearTimeout(timer);
+    let delay=15000;
+    const now = Date.now();
+    let changed = false;
+    document.querySelectorAll<HTMLElement>('[data-report]').forEach(node => {
+      const stamp:Stamp = JSON.parse(node.dataset.report!);
+      const state = freshness(stamp,now);
+      // Wake at the earliest cutoff, even between normal clock checks.
+      if(state==='recent') delay=Math.min(delay,stamp.observed+windows[stamp.feed]*60000-now);
+      const text = label(stamp,now,true);
+      if (node.textContent !== text) node.textContent = text;
+      if (node.dataset.freshness === state) return;
+      node.dataset.freshness = state;
+      if (stamp.feed === 'metar') changed = true;
+    });
+    timer=window.setTimeout(refresh,delay);
+    if (changed) document.dispatchEvent(new Event('weather-freshness'));
+  }
+  refresh();
+  window.addEventListener('focus',refresh);
+  document.addEventListener('visibilitychange',refresh);
+  window.addEventListener('pageshow',refresh);
+</script>

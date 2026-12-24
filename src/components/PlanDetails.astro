@@ -1,0 +1,68 @@
+---
+const plans = [
+  {
+    name: 'Allegiant', clock: 'Delay from departure',
+    meal: 'For a delay of at least three hours, ask for a meal and drink or an airport meal voucher. After cancellation, check whether you are delayed at least three hours from scheduled departure.',
+    hotel: 'If you need to stay overnight, ask for a room. Keep receipts for reasonable lodging and transport expenses if the airline cannot arrange them.',
+    url: 'https://www.allegiantair.com/customer-service-plan'
+  },
+  {
+    name: 'American', clock: 'Scheduled departure',
+    meal: 'Request a food or drink credit once you are delayed at least three hours past scheduled departure.',
+    hotel: 'Away from your home city overnight? Request an approved hotel voucher and transfers first. Ask about reasonable expenses if American cannot arrange them.',
+    url: 'https://www.aa.com/i18n/customer-service/support/customer-service-plan.jsp'
+  },
+  {
+    name: 'Delta', clock: 'Scheduled departure',
+    meal: 'Ask for a meal or voucher if a cancellation or delay leaves you waiting at least three hours past scheduled departure.',
+    hotel: 'For an overnight disruption away from home or your destination, ask for a contracted room and ground transport. If no contracted room is available, check reimbursement terms before booking.',
+    url: 'https://www.delta.com/us/en/legal/customer-commitment'
+  },
+  {
+    name: 'Frontier', clock: 'Departure or rebooking',
+    meal: 'Ask for a meal voucher for a delay of at least three hours. After cancellation, check whether your replacement Frontier flight leaves at least three hours after your original departure time.',
+    hotel: 'Confirm overnight options directly with Frontier before paying. This review did not establish a hotel commitment.',
+    url: 'https://www.flyfrontier.com/legal/customer-service-plan?mobile=true'
+  },
+  {
+    name: 'JetBlue', clock: 'Arrival delay',
+    meal: 'Ask about a digital meal credit when a disruption causes at least three hours of arrival delay. If you cannot use it, ask how to submit expenses.',
+    hotel: 'With that delay and an overnight stay away from home or origin, request a room. Local residents are excluded. Submit detailed receipts for eligible hotel or transport expenses within 10 days of the expense.',
+    url: 'https://www.jetblue.com/legal/customer-service-plan'
+  },
+  {
+    name: 'Southwest', clock: 'Delay or airport wait',
+    meal: 'Request a voucher at the airport after a delay of at least three hours or a Southwest cancellation causing an airport wait of at least three hours. Ask about reimbursement if vendors or vouchers are unavailable.',
+    hotel: 'If no same-day Southwest flight to your destination or a qualifying nearby city is available and the overnight stay was unplanned, request lodging. Check local residency and shuttle conditions for reimbursement.',
+    url: 'https://www.southwest.com/assets/pdfs/corporate-commitments/customer-service-plan.pdf?clk=7396032'
+  }
+];
+---
+<section id="carrier-care" aria-labelledby="carrier-care-title">
+  <h3 id="carrier-care-title">What to ask for at the gate</h3>
+  <p>Confirm the cause and which plan applies, especially when another airline operates your flight.</p>
+  <p class="stamp">Six airline plans checked December 14, 2026 · Open a plan to check its conditions before spending money.</p>
+  {plans.map(plan => (
+    <details>
+      <summary>{plan.name} <span>{plan.clock}</span></summary>
+      <dl>
+        <dt>Meals</dt><dd>{plan.meal}</dd>
+        <dt>Overnight</dt><dd>{plan.hotel}</dd>
+      </dl>
+      <a href={plan.url}>Read the {plan.name} service plan{plan.name === 'Southwest' && ' (PDF, page 3)'}</a>
+    </details>
+  ))}
+</section>
+<style>
+  section {margin:2rem 0;max-width:52rem;scroll-margin-top:6rem}
+  p,dd {line-height:1.55}
+  details {border-top:1px solid var(--border);padding:.25rem 0}
+  summary {cursor:pointer;font-weight:700;padding:.85rem 0}
+  summary span,.stamp {font-size:.875rem;color:var(--ink-secondary);font-weight:400}
+  summary span {margin-left:.5rem}
+  dt {font-weight:700}
+  dd {margin:0 0 .75rem}
+  a:focus-visible,summary:focus-visible {outline:3px solid currentColor;outline-offset:3px}
+  details a {display:inline-block;margin-bottom:1rem}
+  @media print {details:not([open]) {display:none} details {break-inside:avoid}}
+</style>

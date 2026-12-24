@@ -1,0 +1,71 @@
+---
+import IndustryTrends from './IndustryTrends.astro';
+import type {quarterComparison} from '../lib/operatorQuarters';
+interface Props { periods:ReturnType<typeof quarterComparison> }
+const {periods}=Astro.props;
+const latest=periods[0];
+const diverging=latest.rows.filter(({change:c})=>c&&Number(c.margin.toFixed(2))*Number(c.onTime.toFixed(2))<0);
+const metrics=[['margin','Operating margin'],['onTime','On-time arrivals'],['cancel','Cancellations']] as const;
+function points(value:number){
+  const n=Number(value.toFixed(2));
+  return (n>0?'+':'')+n.toFixed(2)+' pp';
+}
+---
+<section id="quarter-comparison" aria-labelledby="quarter-heading">
+  <h2 id="quarter-heading">Margins and domestic reliability</h2>
+  <p>Operating margin covers the entire company. Arrival and cancellation rates use all scheduled domestic flights reported by the named airline, excluding regional partners. These figures cannot explain why a margin or a flight outcome changed.</p>
+  <p>Changes are in percentage points (pp) from the same quarter a year earlier, calculated before rounding. A lower cancellation rate means fewer cancellations per scheduled flight.</p>
+  {diverging.length>0&&<aside>
+    <strong>Moving in opposite directions · Q{latest.quarter} {latest.year}</strong>
+    {diverging.map(r=><p>{r.operator} ({r.ticker}) · Operating margin {points(r.change!.margin)} · Domestic on-time share {points(r.change!.onTime)}</p>)}
+  </aside>}
+  <IndustryTrends periods={periods} />
+  {periods.map((p,i)=><details open={i===0}>
+    <summary>Q{p.quarter} {p.year} <span>{p.rows.filter(r=>r.values).length} of {p.rows.length} matched</span></summary>
+    <p id={'match-'+p.id}>Three months ended {p.end}. {p.previousId?
+      <a href={'#'+p.previousId}>Compare with Q{p.quarter} {p.year-1}</a>:
+      'The same quarter a year earlier falls outside this edition.'}</p>
+    <div class="matrix">
+      {p.rows.map(r=><article data-match={p.id+'-'+r.ticker}>
+        <h3>{r.operator}</h3>
+        {r.values ? <>
+          <p><a href={'#'+r.ticker+'-'+p.id}>{r.ticker} financials</a> · <a href={'#'+r.code+'-'+p.id}>{r.code} flights</a></p>
+          <dl>
+            {metrics.map(([key,label])=><div>
+              <dt>{label}</dt>
+              <dd>{r.values![key].toFixed(2)}% {r.change&&<small>{points(r.change[key])}</small>}</dd>
+            </div>)}
+          </dl>
+          <p>{r.values.scheduled.toLocaleString('en-US')} scheduled flights</p>
+          {p.previousId&&!r.change&&<p>Year change unavailable. Prior coverage is incomplete.</p>}
+        </> : <p>Comparison unavailable. The company filing and three flight months could not all be matched.</p>}
+      </article>)}
+    </div>
+  </details>)}
+</section>
+<style>
+  section{margin:2rem 0;scroll-margin-top:6rem}
+  p{max-width:84ch;margin:.7rem 0}
+  aside{background:var(--navy);color:white;padding:16px;border-radius:8px;font-variant-numeric:tabular-nums}
+  aside p{margin:.4rem 0 0;font-size:.925rem;color:inherit}
+  details{border-bottom:1px solid var(--border)}
+  p:target{background:var(--green-soft)}
+  p[id]{scroll-margin-top:6rem}
+  summary{cursor:pointer;padding:12px 0;font-weight:700;color:var(--navy)}
+  summary span{float:right;font-weight:500;font-size:.85rem;color:var(--ink-secondary)}
+  .matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:1rem 0}
+  article{background:var(--surface);border:1px solid var(--border);border-top:3px solid var(--navy);padding:14px;border-radius:6px;min-width:0}
+  h3{margin:0;font-size:1.12rem}
+  article p{font-size:.875rem}
+  article p:last-child{margin-bottom:0}
+  dl{margin:0;font-variant-numeric:tabular-nums}
+  dl div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px;padding:.55rem 0;border-top:1px solid var(--border)}
+  dt{font-size:.875rem}
+  dd{margin:0 0 0 auto;font-weight:700;text-align:right}
+  small{display:block;color:var(--ink-secondary);font-weight:500}
+  a{text-decoration:underline}
+  :is(a,summary):focus-visible{outline:3px solid var(--green);outline-offset:2px}
+  @media(max-width:1100px){.matrix{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:620px){.matrix{grid-template-columns:1fr}}
+  @media print{article{break-inside:avoid}}
+</style>

@@ -1,0 +1,26 @@
+# FlightQuant research and baseline
+
+December 14, 2026 · [Product plan](README.md) · [First build](AIRPORTS.md)
+
+## What is already here
+
+Read the December 13 category spec, evergreen log and newsroom schedule before estimating work. Existing Astro static output uses trailing slashes. The [home page](https://flightquant.com/), [ATL](https://flightquant.com/airports/atl/), [on-time](https://flightquant.com/on-time/), [TSA](https://flightquant.com/tsa/), [company directory](https://flightquant.com/airlines/), [compensation calculator](https://flightquant.com/calculators/flight-delay-compensation/) and [news sitemap](https://flightquant.com/news-sitemap.xml) returned HTTP 200 in the sample. This was an HTML/XML inspection. Interactive behavior, organic traffic, indexing, conversion, keyword demand and revenue remain unmeasured.
+
+Local inventory at review included 45 news records, six guides, five calculators, 15 airport profiles with weather coverage, 12 company records including non-airlines and eight deep company files. The TSA summary reported 344 tracked days. The local BTS extract spans September 2025 through August 2026, 7,049,869 scheduled flights systemwide and 14 reporting carrier codes across the year, 12 in August. Airport aggregates retain only the 30 busiest origins by scheduled volume in the latest month. The national count includes other origins. Do not equate issuer coverage, airport pages, airport history and weather coverage.
+
+## What to borrow
+
+- [Cirium monthly reports](https://www.cirium.com/thoughtcloud/cirium-monthly-on-time-performance-reports/) demonstrate recurring comparisons. Publish a reproducible US table with raw counts and separate delay severity. Do not claim exact agreement across differing universes.
+- [FlightAware cancellations](https://www.flightaware.com/live/cancelled/) shows the usefulness of slicing disruptions by airline, origin and destination. Our FAA snapshot cannot count affected individual flights. Use clearly dated airport programs and historical BTS outcomes.
+- [FAA status](https://www.fly.faa.gov/fly/flyfaa/plaintext.html) distinguishes general conditions from specific flights. Send individual status questions to airlines. [NOAA Aviation Weather](https://aviationweather.gov/data/api/) supplies observations. Preserve observation times separately from fetch times. Keep all tools for traveler context, outside operational flight planning.
+- [BTS fields](https://www.transtats.bts.gov/DL_SelectFields.aspx?QO_fu146_anzr=b0-gvzr&gnoyr_VQ=FGJ) support local scheduled-time buckets and 15-minute delay indicators. [Domestic itinerary fares](https://transtats.bts.gov/AverageFare/) support later historical context. Keep itinerary fares separate from individual flight legs and current purchase prices.
+- [TSA checkpoint volumes](https://www.tsa.gov/travel/passenger-volumes) provide national seasonality. Keep archive vintages. [DOT consumer reports](https://www.transportation.gov/resources/individuals/aviation-consumer-protection/september-2026-air-travel-consumer-report-july) are a potential later source. The local runbook records a 403. No workaround or ingestion assumed.
+- [Airbus commercial aircraft](https://www.airbus.com/en/products-services/commercial-aircraft) and [SEC filings](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) anchor the supply and financial products. Confirm download availability, permitted reuse, units and revision behavior per series before shipping.
+
+## Findings worth acting on
+
+1. The ATL page displayed “Real-time” and “Normal Ops”. On this static site the airport template derives that label from an empty filtered array. A snapshot can outlive its usefulness. An absence of matching programs cannot establish a passenger's departure status. The missing-weather metadata branch also substitutes VFR. See A0.
+2. scripts/bts_ontime.py contains a separate fetch path. The current scripts/fetch_data.py has no BTS call. Its routine refresh alone cannot advance /on-time/. The script targets 13 monthly archives while the extract contains 12. Verify new releases before claiming recency. A same-month prior-year comparison needs the thirteenth month.
+3. For YX in September 2025 the local arrival aggregate has 27,845 completed, 23,185 on time and 4,659 late. One completion is unclassified. Review the raw row before making arrival comparisons, retain an explicit unknown field and document which denominator is used. The airport departure totals in the snapshot reconcile separately.
+4. src/pages/news-sitemap.xml.ts selects 50 stories by count. The public file still contained December 11 on December 14. In a separate newsroom-coordinated pass use original publication timestamps, filter future and invalid values, test the two-day boundary and empty releases, then apply the 1,000-entry limit and ensure a scheduled refresh. Preserve older URLs in general discovery. See [Google News sitemap guidance](https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap). No causal SEO diagnosis follows from this.
+5. The existing summary has no joint route, hour or itinerary information. A carrier-wide average joined to an origin average would invent route performance. Build B0 from raw records.

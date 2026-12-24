@@ -25,6 +25,8 @@ const datasetSchema = {
     </p>
   </div>
 
+  <p><a href="/airline-quarters/">Compare eight quarters of airline margins and cost per seat mile</a></p>
+  <p><a href="/aircraft/">Track commercial aircraft orders, deliveries and backlog</a></p>
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
       <div class="kpi-label">Combined 12-Co Revenue</div>
@@ -48,11 +50,13 @@ const datasetSchema = {
     </div>
   </div>
 
+  <label for="co-search">Filter companies by ticker, name or sector</label>
   <div class="filter-bar">
-    <input id="co-search" type="search" placeholder="Filter by ticker (DAL, UAL, RCL, ABNB) or sector (Airline, Cruise, Hospitality)..." />
+    <input id="co-search" type="search" aria-controls="co-table" placeholder="Try DAL or Cruise" />
   </div>
 
-  <div class="table-wrap">
+  <p id="co-count" role="status"></p>
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Annual financial scoreboard">
     <table id="co-table">
       <thead>
         <tr>
@@ -94,9 +98,12 @@ const datasetSchema = {
     const rows = Array.from(document.querySelectorAll('#co-table tbody tr'));
     qEl.addEventListener('input', () => {
       const q = (qEl.value || '').trim().toLowerCase();
+      let shown = 0;
       for (const r of rows) {
         r.style.display = !q || (r.dataset.text || '').includes(q) ? '' : 'none';
+        if (r.style.display !== 'none') shown++;
       }
+      document.getElementById('co-count').textContent = q ? shown + ' of ' + rows.length + ' companies shown' : '';
     });
   </script>
 </BaseLayout>

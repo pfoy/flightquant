@@ -4,7 +4,7 @@ import { SITE_NAME, SITE_URL, SITE_DESCRIPTION, NAV_LINKS } from '../config';
 import ReportTime from '../components/ReportTime.astro';
 import tsaData from '../data/tsa_volumes.json';
 import companiesData from '../data/companies.json';
-import { FAA, measured, oldest, failedStations } from '../lib/airports';
+import { FAA, measured, oldest } from '../lib/airports';
 
 interface Props {
   title: string;
@@ -32,7 +32,7 @@ const canonicalUrl = `${SITE_URL}${canonicalPath.endsWith('/') ? canonicalPath :
 const fullOgImage = ogImage.startsWith('http') ? ogImage : `${SITE_URL}${ogImage}`;
 const currentPath = Astro.url.pathname;
 const isFlagship = currentPath.startsWith('/airports/') || currentPath.startsWith('/airlines/') ||
-  ['/on-time/','/aircraft/','/airline-quarters/','/tsa/','/watchlist/','/weekly/','/calculators/flight-delay-compensation/'].includes(currentPath);
+  ['/on-time/','/aircraft/','/airline-quarters/','/tsa/','/airport-codes/','/weekly/','/calculators/flight-delay-compensation/'].includes(currentPath);
 
 const orgSchema = {
   '@context': 'https://schema.org',
@@ -93,7 +93,6 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
           <span class="board-tag">AWC METAR</span>
           <span class="board-val">{measured.length ? `${measured.length} reports · oldest below` : 'Weather unavailable'}
             {oldest && <ReportTime stamp={oldest.stamp} />}
-            {failedStations > 0 && <small>Includes stale data after refresh failure</small>}
           </span>
         </a>
         <a href="/tsa/" class="board-item">
@@ -147,8 +146,7 @@ const latestTsaM = tsaData.latest ? (tsaData.latest.passengers / 1e6).toFixed(2)
             <ul>
               <li><a href="/airports/">FAA Delays &amp; Hub METARs</a></li>
               <li><a href="/airlines/">SEC 10-K Airlines &amp; Travel</a></li>
-              <li><a href="/watchlist/">My flight watchlist</a></li>
-              <li><a href="/weekly/">Weekly air travel review</a></li>
+              <li><a href="/airport-codes/">US airport codes</a></li>
               <li><a href="/aircraft/">Aircraft orders &amp; deliveries</a></li>
               <li><a href="/tsa/">TSA Passenger Throughput</a></li>
               <li><a href="/on-time/">Airline On-Time Rankings</a></li>

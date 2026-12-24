@@ -1,0 +1,101 @@
+{
+  "checked": "2026-12-14",
+  "releases": [
+    {
+      "ticker": "AAL",
+      "end": "2024-12-31",
+      "revenue": 13660,
+      "expense": 12526,
+      "income": 1134,
+      "asm": 71503,
+      "source": "https://www.sec.gov/Archives/edgar/data/4515/000000620125000006/a8kerexhibit991q4-24.htm",
+      "filed": "2025-01-23",
+      "accession": "0000006201-25-000006",
+      "cik": 6201
+    },
+    {
+      "ticker": "AAL",
+      "end": "2025-12-31",
+      "revenue": 13999,
+      "expense": 13548,
+      "income": 451,
+      "asm": 74472,
+      "source": "https://www.sec.gov/Archives/edgar/data/4515/000000620126000008/a8kerexhibit991q4-25.htm",
+      "filed": "2026-01-27",
+      "accession": "0000006201-26-000008",
+      "cik": 6201
+    },
+    {
+      "ticker": "LUV",
+      "end": "2024-12-31",
+      "revenue": 6931,
+      "expense": 6653,
+      "income": 278,
+      "asm": 43533,
+      "source": "https://www.sec.gov/Archives/edgar/data/92380/000009238025000007/er-12312024xerdoc.htm",
+      "filed": "2025-01-30",
+      "accession": "0000092380-25-000007",
+      "cik": 92380
+    },
+    {
+      "ticker": "LUV",
+      "end": "2025-12-31",
+      "revenue": 7442,
+      "expense": 7051,
+      "income": 391,
+      "asm": 46052,
+      "source": "https://www.sec.gov/Archives/edgar/data/92380/000009238026000002/er-12312025xerdoc.htm",
+      "filed": "2026-01-28",
+      "accession": "0000092380-26-000002",
+      "cik": 92380
+    },
+    {
+      "ticker": "UAL",
+      "end": "2024-12-31",
+      "revenue": 14695,
+      "expense": 13192,
+      "income": 1503,
+      "asm": 78298,
+      "source": "https://www.sec.gov/Archives/edgar/data/100517/000010051725000013/ual_12312024erex991.htm",
+      "filed": "2025-01-21",
+      "accession": "0000100517-25-000013",
+      "cik": 100517
+    },
+    {
+      "ticker": "UAL",
+      "end": "2025-12-31",
+      "revenue": 15397,
+      "expense": 14011,
+      "income": 1386,
+      "asm": 83365,
+      "source": "https://www.sec.gov/Archives/edgar/data/100517/000010051726000014/ual_12312025erex991.htm",
+      "filed": "2026-01-20",
+      "accession": "0000100517-26-000014",
+      "cik": 100517
+    },
+    {
+      "ticker": "DAL",
+      "end": "2024-12-31",
+      "revenue": 15559,
+      "expense": 13842,
+      "income": 1717,
+      "asm": 72035,
+      "source": "https://ir.delta.com/news/news-details/2025/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2024-Financial-Results/default.aspx",
+      "filed": "2025-01-10",
+      "accession": "0001683168-25-000182",
+      "cik": 27904
+    },
+    {
+      "ticker": "DAL",
+      "end": "2025-12-31",
+      "revenue": 16003,
+      "expense": 14536,
+      "income": 1467,
+      "asm": 72946,
+      "source": "https://ir.delta.com/news/news-details/2026/Delta-Air-Lines-Announces-December-Quarter-and-Full-Year-2025-Financial-Results/default.aspx",
+      "filed": "2026-01-13",
+      "accession": "0000027904-26-000008",
+      "cik": 27904
+    }
+  ]
+}

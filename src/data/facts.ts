@@ -16,23 +16,23 @@ export const PRIMARY_SOURCES: Record<string, CitedSource> = {
   usDotRefunds: {
     label: 'US DOT Automatic Refund Final Rule',
     agency: 'U.S. Department of Transportation',
-    citation: '14 CFR Part 260 (effective October 28, 2024)',
+    citation: '14 CFR Part 260, sections 260.2 and 260.6',
     url: 'https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260',
-    verifiedAt: '2026-12-12',
+    verifiedAt: '2026-12-14',
   },
   eu261: {
     label: 'EU Air Passenger Rights Regulation',
     agency: 'European Parliament & Council (EUR-Lex)',
     citation: 'Regulation (EC) No 261/2004, Articles 6, 7, 8 & 9',
     url: 'https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004R0261',
-    verifiedAt: '2026-12-12',
+    verifiedAt: '2026-12-14',
   },
   uk261: {
     label: 'UK Air Passenger Rights Guidance (UK261)',
     agency: 'UK Civil Aviation Authority (CAA)',
     citation: 'Retained Regulation (EC) No 261/2004 (UK Statutory Amounts)',
     url: 'https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/',
-    verifiedAt: '2026-12-12',
+    verifiedAt: '2026-12-14',
   },
   faaMetar: {
     label: 'FAA / NOAA Aviation Weather Flight Categories',
@@ -85,6 +85,8 @@ export const EU261_FACTS = {
   longHaulFullDelayHours: 4,
   refundDelayTriggerHours: 5,
   dutyOfCareShortHaulHours: 2,
+  dutyOfCareMediumHaulHours: 3,
+  dutyOfCareLongHaulHours: 4,
   source: PRIMARY_SOURCES.eu261,
 } as const;
 

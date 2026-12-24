@@ -1,0 +1,1037 @@
+{
+  "reviewed": "2026-12-14",
+  "months": [
+    {
+      "month": "2024-10",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-01/December%202024%20ATCR.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 86812,
+          "onTime": 72377,
+          "onTimePct": 83.37,
+          "cancelled": 766,
+          "cancelPct": 0.88,
+          "diverted": 91,
+          "divertPct": 0.1
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 88300,
+          "onTime": 78988,
+          "onTimePct": 89.45,
+          "cancelled": 799,
+          "cancelPct": 0.9,
+          "diverted": 85,
+          "divertPct": 0.1
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 68403,
+          "onTime": 59823,
+          "onTimePct": 87.46,
+          "cancelled": 551,
+          "cancelPct": 0.81,
+          "diverted": 77,
+          "divertPct": 0.11
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 119251,
+          "onTime": 101863,
+          "onTimePct": 85.42,
+          "cancelled": 1546,
+          "cancelPct": 1.3,
+          "diverted": 135,
+          "divertPct": 0.11
+        }
+      }
+    },
+    {
+      "month": "2024-11",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-02/January%202025%20ATCR.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 76757,
+          "onTime": 63580,
+          "onTimePct": 82.83,
+          "cancelled": 491,
+          "cancelPct": 0.64,
+          "diverted": 157,
+          "divertPct": 0.2
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 81825,
+          "onTime": 72524,
+          "onTimePct": 88.63,
+          "cancelled": 24,
+          "cancelPct": 0.03,
+          "diverted": 95,
+          "divertPct": 0.12
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 63581,
+          "onTime": 52403,
+          "onTimePct": 82.42,
+          "cancelled": 190,
+          "cancelPct": 0.3,
+          "diverted": 76,
+          "divertPct": 0.12
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 112591,
+          "onTime": 97828,
+          "onTimePct": 86.89,
+          "cancelled": 386,
+          "cancelPct": 0.34,
+          "diverted": 137,
+          "divertPct": 0.12
+        }
+      }
+    },
+    {
+      "month": "2024-12",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-03/February%202025%20ATCR.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 77737,
+          "onTime": 59293,
+          "onTimePct": 76.27,
+          "cancelled": 781,
+          "cancelPct": 1,
+          "diverted": 273,
+          "divertPct": 0.35
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 83283,
+          "onTime": 66737,
+          "onTimePct": 80.13,
+          "cancelled": 67,
+          "cancelPct": 0.08,
+          "diverted": 159,
+          "divertPct": 0.19
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 64030,
+          "onTime": 51615,
+          "onTimePct": 80.61,
+          "cancelled": 331,
+          "cancelPct": 0.52,
+          "diverted": 129,
+          "divertPct": 0.2
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 116276,
+          "onTime": 92953,
+          "onTimePct": 79.94,
+          "cancelled": 574,
+          "cancelPct": 0.49,
+          "diverted": 285,
+          "divertPct": 0.25
+        }
+      }
+    },
+    {
+      "month": "2025-01",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-05/March%202025%20ATCR%20January%20Data%20revised%205-9-2025.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 75088,
+          "onTime": 58222,
+          "onTimePct": 77.54,
+          "cancelled": 2802,
+          "cancelPct": 3.73,
+          "diverted": 204,
+          "divertPct": 0.27
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 76306,
+          "onTime": 59723,
+          "onTimePct": 78.27,
+          "cancelled": 2137,
+          "cancelPct": 2.8,
+          "diverted": 144,
+          "divertPct": 0.19
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 62007,
+          "onTime": 49974,
+          "onTimePct": 80.59,
+          "cancelled": 1189,
+          "cancelPct": 1.92,
+          "diverted": 150,
+          "divertPct": 0.24
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 105307,
+          "onTime": 86589,
+          "onTimePct": 82.23,
+          "cancelled": 3016,
+          "cancelPct": 2.86,
+          "diverted": 171,
+          "divertPct": 0.16
+        }
+      }
+    },
+    {
+      "month": "2025-02",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-05/April%202025%20ATCR%20February%20data.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 69876,
+          "onTime": 54673,
+          "onTimePct": 78.24,
+          "cancelled": 925,
+          "cancelPct": 1.32,
+          "diverted": 143,
+          "divertPct": 0.2
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 71333,
+          "onTime": 56870,
+          "onTimePct": 79.72,
+          "cancelled": 164,
+          "cancelPct": 0.23,
+          "diverted": 108,
+          "divertPct": 0.15
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 57628,
+          "onTime": 46601,
+          "onTimePct": 80.87,
+          "cancelled": 181,
+          "cancelPct": 0.31,
+          "diverted": 98,
+          "divertPct": 0.17
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 100199,
+          "onTime": 83106,
+          "onTimePct": 82.94,
+          "cancelled": 557,
+          "cancelPct": 0.56,
+          "diverted": 136,
+          "divertPct": 0.14
+        }
+      }
+    },
+    {
+      "month": "2025-03",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-06/May%202025%20ATCR%20March%20Data_0.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 82536,
+          "onTime": 62300,
+          "onTimePct": 75.48,
+          "cancelled": 1255,
+          "cancelPct": 1.52,
+          "diverted": 238,
+          "divertPct": 0.29
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 84487,
+          "onTime": 68410,
+          "onTimePct": 80.97,
+          "cancelled": 416,
+          "cancelPct": 0.49,
+          "diverted": 214,
+          "divertPct": 0.25
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 66994,
+          "onTime": 55062,
+          "onTimePct": 82.19,
+          "cancelled": 212,
+          "cancelPct": 0.32,
+          "diverted": 165,
+          "divertPct": 0.25
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 122432,
+          "onTime": 99834,
+          "onTimePct": 81.54,
+          "cancelled": 1022,
+          "cancelPct": 0.83,
+          "diverted": 292,
+          "divertPct": 0.24
+        }
+      }
+    },
+    {
+      "month": "2025-04",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-07/June%202025%20ATCR%20-%20April%20Data.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 82261,
+          "onTime": 61091,
+          "onTimePct": 74.26,
+          "cancelled": 1178,
+          "cancelPct": 1.43,
+          "diverted": 226,
+          "divertPct": 0.27
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 84188,
+          "onTime": 68711,
+          "onTimePct": 81.62,
+          "cancelled": 430,
+          "cancelPct": 0.51,
+          "diverted": 198,
+          "divertPct": 0.24
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 64256,
+          "onTime": 52163,
+          "onTimePct": 81.18,
+          "cancelled": 279,
+          "cancelPct": 0.43,
+          "diverted": 178,
+          "divertPct": 0.28
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 117622,
+          "onTime": 94667,
+          "onTimePct": 80.48,
+          "cancelled": 585,
+          "cancelPct": 0.5,
+          "diverted": 197,
+          "divertPct": 0.17
+        }
+      }
+    },
+    {
+      "month": "2025-05",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-08/July%202025%20ATCR.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 86123,
+          "onTime": 62098,
+          "onTimePct": 72.1,
+          "cancelled": 1309,
+          "cancelPct": 1.52,
+          "diverted": 318,
+          "divertPct": 0.37
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 89931,
+          "onTime": 69778,
+          "onTimePct": 77.59,
+          "cancelled": 195,
+          "cancelPct": 0.22,
+          "diverted": 264,
+          "divertPct": 0.29
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 67807,
+          "onTime": 50634,
+          "onTimePct": 74.67,
+          "cancelled": 603,
+          "cancelPct": 0.89,
+          "diverted": 191,
+          "divertPct": 0.28
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 119819,
+          "onTime": 91428,
+          "onTimePct": 76.31,
+          "cancelled": 626,
+          "cancelPct": 0.52,
+          "diverted": 309,
+          "divertPct": 0.26
+        }
+      }
+    },
+    {
+      "month": "2025-06",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-09/August%202025%20ATCR%20-%20June%202025%20and%20Jan-Jun%20Data.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 85419,
+          "onTime": 55770,
+          "onTimePct": 65.29,
+          "cancelled": 2096,
+          "cancelPct": 2.45,
+          "diverted": 340,
+          "divertPct": 0.4
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 91122,
+          "onTime": 65823,
+          "onTimePct": 72.24,
+          "cancelled": 1571,
+          "cancelPct": 1.72,
+          "diverted": 396,
+          "divertPct": 0.43
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 66324,
+          "onTime": 48248,
+          "onTimePct": 72.75,
+          "cancelled": 436,
+          "cancelPct": 0.66,
+          "diverted": 314,
+          "divertPct": 0.47
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 122348,
+          "onTime": 87039,
+          "onTimePct": 71.14,
+          "cancelled": 756,
+          "cancelPct": 0.62,
+          "diverted": 440,
+          "divertPct": 0.36
+        }
+      }
+    },
+    {
+      "month": "2025-07",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-10/September%202025%20ATCR.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 87852,
+          "onTime": 54862,
+          "onTimePct": 62.45,
+          "cancelled": 2959,
+          "cancelPct": 3.37,
+          "diverted": 515,
+          "divertPct": 0.59
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 94066,
+          "onTime": 69327,
+          "onTimePct": 73.7,
+          "cancelled": 1320,
+          "cancelPct": 1.4,
+          "diverted": 501,
+          "divertPct": 0.53
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 69788,
+          "onTime": 47369,
+          "onTimePct": 67.88,
+          "cancelled": 1218,
+          "cancelPct": 1.75,
+          "diverted": 519,
+          "divertPct": 0.74
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 125677,
+          "onTime": 87796,
+          "onTimePct": 69.86,
+          "cancelled": 1605,
+          "cancelPct": 1.28,
+          "diverted": 545,
+          "divertPct": 0.43
+        }
+      }
+    },
+    {
+      "month": "2025-08",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-12/October%202025%20ATCR%20Revised%2012152025.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 83024,
+          "onTime": 56262,
+          "onTimePct": 67.77,
+          "cancelled": 1603,
+          "cancelPct": 1.93,
+          "diverted": 424,
+          "divertPct": 0.51
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 90313,
+          "onTime": 74114,
+          "onTimePct": 82.06,
+          "cancelled": 687,
+          "cancelPct": 0.76,
+          "diverted": 304,
+          "divertPct": 0.34
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 68946,
+          "onTime": 51917,
+          "onTimePct": 75.3,
+          "cancelled": 789,
+          "cancelPct": 1.14,
+          "diverted": 272,
+          "divertPct": 0.39
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 114519,
+          "onTime": 89309,
+          "onTimePct": 77.99,
+          "cancelled": 435,
+          "cancelPct": 0.38,
+          "diverted": 405,
+          "divertPct": 0.35
+        }
+      }
+    },
+    {
+      "month": "2025-09",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2025-12/November%202025%20ATCR.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 77306,
+          "onTime": 60180,
+          "onTimePct": 77.85,
+          "cancelled": 933,
+          "cancelPct": 1.21,
+          "diverted": 251,
+          "divertPct": 0.32
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 84875,
+          "onTime": 74149,
+          "onTimePct": 87.36,
+          "cancelled": 85,
+          "cancelPct": 0.1,
+          "diverted": 160,
+          "divertPct": 0.19
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 67550,
+          "onTime": 55813,
+          "onTimePct": 82.62,
+          "cancelled": 176,
+          "cancelPct": 0.26,
+          "diverted": 143,
+          "divertPct": 0.21
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 110361,
+          "onTime": 91154,
+          "onTimePct": 82.6,
+          "cancelled": 265,
+          "cancelPct": 0.24,
+          "diverted": 207,
+          "divertPct": 0.19
+        }
+      }
+    },
+    {
+      "month": "2025-10",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-01/December%202025%20ATCR.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 85483,
+          "onTime": 65080,
+          "onTimePct": 76.13,
+          "cancelled": 556,
+          "cancelPct": 0.65,
+          "diverted": 167,
+          "divertPct": 0.2
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 90097,
+          "onTime": 75295,
+          "onTimePct": 83.57,
+          "cancelled": 329,
+          "cancelPct": 0.37,
+          "diverted": 158,
+          "divertPct": 0.18
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 71415,
+          "onTime": 57179,
+          "onTimePct": 80.07,
+          "cancelled": 191,
+          "cancelPct": 0.27,
+          "diverted": 102,
+          "divertPct": 0.14
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 121588,
+          "onTime": 93692,
+          "onTimePct": 77.06,
+          "cancelled": 308,
+          "cancelPct": 0.25,
+          "diverted": 188,
+          "divertPct": 0.15
+        }
+      }
+    },
+    {
+      "month": "2025-11",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-02/January%202026%20ATCR%20revised.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 78826,
+          "onTime": 58931,
+          "onTimePct": 74.76,
+          "cancelled": 1670,
+          "cancelPct": 2.12,
+          "diverted": 156,
+          "divertPct": 0.2
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 84475,
+          "onTime": 68297,
+          "onTimePct": 80.85,
+          "cancelled": 1439,
+          "cancelPct": 1.7,
+          "diverted": 164,
+          "divertPct": 0.19
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 66691,
+          "onTime": 52042,
+          "onTimePct": 78.03,
+          "cancelled": 993,
+          "cancelPct": 1.49,
+          "diverted": 83,
+          "divertPct": 0.12
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 113938,
+          "onTime": 89280,
+          "onTimePct": 78.36,
+          "cancelled": 1970,
+          "cancelPct": 1.73,
+          "diverted": 151,
+          "divertPct": 0.13
+        }
+      }
+    },
+    {
+      "month": "2025-12",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-03/February%20%202026%20ATCR.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 79859,
+          "onTime": 58383,
+          "onTimePct": 73.11,
+          "cancelled": 393,
+          "cancelPct": 0.49,
+          "diverted": 151,
+          "divertPct": 0.19
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 85139,
+          "onTime": 61528,
+          "onTimePct": 72.27,
+          "cancelled": 2341,
+          "cancelPct": 2.75,
+          "diverted": 180,
+          "divertPct": 0.21
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 65865,
+          "onTime": 50560,
+          "onTimePct": 76.76,
+          "cancelled": 260,
+          "cancelPct": 0.39,
+          "diverted": 152,
+          "divertPct": 0.23
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 118075,
+          "onTime": 88368,
+          "onTimePct": 74.84,
+          "cancelled": 654,
+          "cancelPct": 0.55,
+          "diverted": 208,
+          "divertPct": 0.18
+        }
+      }
+    },
+    {
+      "month": "2026-01",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-10/March%202026%20ATCR%20revised%2010-16-2026.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 76772,
+          "onTime": 53023,
+          "onTimePct": 69.07,
+          "cancelled": 6854,
+          "cancelPct": 8.93,
+          "diverted": 178,
+          "divertPct": 0.23
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 79198,
+          "onTime": 60939,
+          "onTimePct": 76.95,
+          "cancelled": 3121,
+          "cancelPct": 3.94,
+          "diverted": 138,
+          "divertPct": 0.17
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 63781,
+          "onTime": 51010,
+          "onTimePct": 79.98,
+          "cancelled": 1515,
+          "cancelPct": 2.38,
+          "diverted": 90,
+          "divertPct": 0.14
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 104002,
+          "onTime": 85711,
+          "onTimePct": 82.41,
+          "cancelled": 2730,
+          "cancelPct": 2.62,
+          "diverted": 152,
+          "divertPct": 0.15
+        }
+      }
+    },
+    {
+      "month": "2026-02",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-06/April%202026%20ATCR%20revised%205-28-2026.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 72786,
+          "onTime": 56047,
+          "onTimePct": 77,
+          "cancelled": 1561,
+          "cancelPct": 2.14,
+          "diverted": 162,
+          "divertPct": 0.22
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 74200,
+          "onTime": 60397,
+          "onTimePct": 81.4,
+          "cancelled": 1551,
+          "cancelPct": 2.09,
+          "diverted": 122,
+          "divertPct": 0.16
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 59806,
+          "onTime": 49461,
+          "onTimePct": 82.7,
+          "cancelled": 962,
+          "cancelPct": 1.61,
+          "diverted": 104,
+          "divertPct": 0.17
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 100783,
+          "onTime": 81389,
+          "onTimePct": 80.76,
+          "cancelled": 1018,
+          "cancelPct": 1.01,
+          "diverted": 187,
+          "divertPct": 0.19
+        }
+      }
+    },
+    {
+      "month": "2026-03",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-05/May%202026%20ATCR.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 84647,
+          "onTime": 61647,
+          "onTimePct": 72.83,
+          "cancelled": 1726,
+          "cancelPct": 2.04,
+          "diverted": 371,
+          "divertPct": 0.44
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 86890,
+          "onTime": 66730,
+          "onTimePct": 76.8,
+          "cancelled": 3092,
+          "cancelPct": 3.56,
+          "diverted": 279,
+          "divertPct": 0.32
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 70757,
+          "onTime": 54932,
+          "onTimePct": 77.63,
+          "cancelled": 1056,
+          "cancelPct": 1.49,
+          "diverted": 283,
+          "divertPct": 0.4
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 122298,
+          "onTime": 89310,
+          "onTimePct": 73.03,
+          "cancelled": 1911,
+          "cancelPct": 1.56,
+          "diverted": 285,
+          "divertPct": 0.23
+        }
+      }
+    },
+    {
+      "month": "2026-04",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-11/June%202026%20ATCR%20revised%2010-20-2026.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 84538,
+          "onTime": 64942,
+          "onTimePct": 76.82,
+          "cancelled": 753,
+          "cancelPct": 0.89,
+          "diverted": 251,
+          "divertPct": 0.3
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 87115,
+          "onTime": 73271,
+          "onTimePct": 84.11,
+          "cancelled": 730,
+          "cancelPct": 0.84,
+          "diverted": 165,
+          "divertPct": 0.19
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 69451,
+          "onTime": 56890,
+          "onTimePct": 81.91,
+          "cancelled": 375,
+          "cancelPct": 0.54,
+          "diverted": 171,
+          "divertPct": 0.25
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 117814,
+          "onTime": 91072,
+          "onTimePct": 77.3,
+          "cancelled": 310,
+          "cancelPct": 0.26,
+          "diverted": 174,
+          "divertPct": 0.15
+        }
+      }
+    },
+    {
+      "month": "2026-05",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-07/July%202026%20ATCR%207-13-2026.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 88740,
+          "onTime": 66622,
+          "onTimePct": 75.08,
+          "cancelled": 1324,
+          "cancelPct": 1.49,
+          "diverted": 367,
+          "divertPct": 0.41
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 91955,
+          "onTime": 74476,
+          "onTimePct": 80.99,
+          "cancelled": 1144,
+          "cancelPct": 1.24,
+          "diverted": 236,
+          "divertPct": 0.26
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 74200,
+          "onTime": 58965,
+          "onTimePct": 79.47,
+          "cancelled": 286,
+          "cancelPct": 0.39,
+          "diverted": 216,
+          "divertPct": 0.29
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 120646,
+          "onTime": 86726,
+          "onTimePct": 71.88,
+          "cancelled": 474,
+          "cancelPct": 0.39,
+          "diverted": 320,
+          "divertPct": 0.27
+        }
+      }
+    },
+    {
+      "month": "2026-06",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-10/August%202026%20ATCR.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 86464,
+          "onTime": 58504,
+          "onTimePct": 67.66,
+          "cancelled": 2281,
+          "cancelPct": 2.64,
+          "diverted": 506,
+          "divertPct": 0.59
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 90247,
+          "onTime": 73203,
+          "onTimePct": 81.11,
+          "cancelled": 1009,
+          "cancelPct": 1.12,
+          "diverted": 272,
+          "divertPct": 0.3
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 72791,
+          "onTime": 53821,
+          "onTimePct": 73.94,
+          "cancelled": 452,
+          "cancelPct": 0.62,
+          "diverted": 294,
+          "divertPct": 0.4
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 120933,
+          "onTime": 79005,
+          "onTimePct": 65.33,
+          "cancelled": 744,
+          "cancelPct": 0.62,
+          "diverted": 446,
+          "divertPct": 0.37
+        }
+      }
+    },
+    {
+      "month": "2026-07",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-10/September%202026%20ATCR%20revised%2010-15-2026.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 89200,
+          "onTime": 57964,
+          "onTimePct": 64.98,
+          "cancelled": 2046,
+          "cancelPct": 2.29,
+          "diverted": 540,
+          "divertPct": 0.61
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 94140,
+          "onTime": 67649,
+          "onTimePct": 71.86,
+          "cancelled": 2261,
+          "cancelPct": 2.4,
+          "diverted": 581,
+          "divertPct": 0.62
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 74440,
+          "onTime": 53194,
+          "onTimePct": 71.46,
+          "cancelled": 1455,
+          "cancelPct": 1.95,
+          "diverted": 539,
+          "divertPct": 0.72
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 124994,
+          "onTime": 85002,
+          "onTimePct": 68,
+          "cancelled": 1419,
+          "cancelPct": 1.14,
+          "diverted": 711,
+          "divertPct": 0.57
+        }
+      }
+    },
+    {
+      "month": "2026-08",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-10/October%202026%20ATCR%20revised%2010-22-2026.pdf",
+      "page": 29,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 84271,
+          "onTime": 59237,
+          "onTimePct": 70.29,
+          "cancelled": 1021,
+          "cancelPct": 1.21,
+          "diverted": 449,
+          "divertPct": 0.53
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 91186,
+          "onTime": 70491,
+          "onTimePct": 77.3,
+          "cancelled": 938,
+          "cancelPct": 1.03,
+          "diverted": 308,
+          "divertPct": 0.34
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 74078,
+          "onTime": 52324,
+          "onTimePct": 70.63,
+          "cancelled": 776,
+          "cancelPct": 1.05,
+          "diverted": 545,
+          "divertPct": 0.74
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 116362,
+          "onTime": 80440,
+          "onTimePct": 69.13,
+          "cancelled": 938,
+          "cancelPct": 0.81,
+          "diverted": 672,
+          "divertPct": 0.58
+        }
+      }
+    },
+    {
+      "month": "2026-09",
+      "source": "https://www.transportation.gov/sites/dot.gov/files/2026-11/November%202026%20ATCR%2011-19-2026.pdf",
+      "page": 33,
+      "carriers": {
+        "AMERICAN AIRLINES": {
+          "scheduled": 80751,
+          "onTime": 58774,
+          "onTimePct": 72.78,
+          "cancelled": 638,
+          "cancelPct": 0.79,
+          "diverted": 299,
+          "divertPct": 0.37
+        },
+        "DELTA AIR LINES": {
+          "scheduled": 85470,
+          "onTime": 69298,
+          "onTimePct": 81.08,
+          "cancelled": 446,
+          "cancelPct": 0.52,
+          "diverted": 407,
+          "divertPct": 0.48
+        },
+        "UNITED AIRLINES": {
+          "scheduled": 71532,
+          "onTime": 54389,
+          "onTimePct": 76.03,
+          "cancelled": 520,
+          "cancelPct": 0.73,
+          "diverted": 230,
+          "divertPct": 0.32
+        },
+        "SOUTHWEST AIRLINES": {
+          "scheduled": 110610,
+          "onTime": 80247,
+          "onTimePct": 72.55,
+          "cancelled": 433,
+          "cancelPct": 0.39,
+          "diverted": 283,
+          "divertPct": 0.26
+        }
+      }
+    }
+  ]
+}

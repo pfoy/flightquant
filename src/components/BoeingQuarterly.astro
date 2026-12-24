@@ -1,0 +1,82 @@
+---
+import data from '../data/boeingQuarterly.json';
+import {boeingSeries, programs} from '../lib/boeingQuarterly';
+const {rows,orders,delivered,internal,totals,changes}=boeingSeries(data);
+const [first,second,third]=rows;
+const singleAisle=third.movements.find(r=>r.program==='737')!;
+const widebody=third.movements.find(r=>r.program==='777X')!;
+if(singleAisle.net<=0||widebody.net>=0)throw Error('Review Boeing order movement explanation');
+const number=(n:number)=>n.toLocaleString('en-US');
+const signed=(n:number)=>n>0?'+'+n:String(n);
+import {fleetStories} from '../lib/fleetStories';
+const fedex=fleetStories.find(s=>s.anchor==='fedex-order')!.slug;
+---
+<section id="boeing" aria-labelledby="boeing-heading">
+  <p class="eyebrow">Boeing Commercial Airplanes · January–September 2026</p>
+  <h2 id="boeing-heading">Which programs explain the change at Boeing?</h2>
+  <p>Boeing reported {delivered} deliveries in nine months. Deliveries moved from {second.deliveries} in Q2 to {third.deliveries} in Q3. The 737 accounted for {Math.abs(changes[0].delta)} of the {second.deliveries-third.deliveries} fewer aircraft. The 767 count held steady.</p>
+  <div class="table-wrap" role="region" aria-label="Boeing program deliveries" tabindex="0">
+    <table>
+      <caption>Commercial aircraft delivered, including transfers within Boeing</caption>
+      <thead><tr><th scope="col">Program</th>{rows.map(r=><th scope="col">{r.quarter}</th>)}<th scope="col">Q3 vs Q2</th><th scope="col">Jan–Sep</th></tr></thead>
+      <tbody>{programs.map((program,i)=>(
+        <tr><th scope="row">{program}</th>{rows.map(r=><td>{r.byProgram[program]}</td>)}<td>{signed(changes[i].delta)}</td>
+          <td><span class="meter" aria-hidden="true" style={'width:'+100*totals[program]/delivered+'%'}></span>{totals[program]}</td></tr>
+      ))}</tbody>
+      <tfoot><tr><th scope="row">All programs</th>{rows.map(r=><td>{r.deliveries}</td>)}<td>{signed(third.deliveries-second.deliveries)}</td><td>{delivered}</td></tr></tfoot>
+    </table>
+  </div>
+  <p>The nine-month total includes {internal} intercompany deliveries across the 737 and 767 programs. That leaves {delivered-internal} after excluding those transfers. These figures cannot tell you when a particular airline put an aircraft into service.</p>
+  <h3>Why did Boeing’s undelivered orders rise?</h3>
+  <p>In Q3, Boeing recorded {third.netOrders} net orders and delivered {third.deliveries} aircraft.
+    That left {third.closingUnits-third.openingUnits} more aircraft on order at the end of September.
+    The 737 gained {singleAisle.net} firm orders on a net basis while the 777X lost {Math.abs(widebody.net)}.
+    The filings do not identify individual cancellations from these changes alone.</p>
+  <div class="table-wrap" role="region" aria-label="Boeing firm order changes by program" tabindex="0">
+    <table>
+      <caption>Firm orders in aircraft units · opening orders plus net change less deliveries equals closing orders</caption>
+      <thead><tr>{['Quarter','Program','Undelivered at start','Net change in firm orders','Delivered','Undelivered at end'].map(label=><th scope="col">{label}</th>)}</tr></thead>
+      {rows.map(r=><tbody>
+        {r.movements.map((m,i)=><tr>
+          {i===0&&<th scope="rowgroup" rowspan={r.movements.length+1}><a href={r.filing} aria-label={'Boeing '+r.quarter+' 2026 firm orders'}>{r.quarter}</a></th>}
+          <th scope="row">{m.program}</th><td>{number(m.start)}</td><td>{signed(m.net)}</td><td>{m.units}</td><td>{number(m.end)}</td>
+        </tr>)}
+        <tr class="subtotal"><th scope="row">All programs</th><td>{number(r.openingUnits)}</td><td>{signed(r.netOrders)}</td><td>{r.deliveries}</td><td>{number(r.closingUnits)}</td></tr>
+      </tbody>)}
+    </table>
+  </div>
+  <p>Each program’s net change is the difference between two cumulative firm order counts. The five changes sum to Boeing’s reported net orders in each quarter. Boeing includes some military derivatives in firm orders. The counts cover more than passenger jets.</p>
+  <h3>When will Delta’s 787s arrive?</h3>
+  <p><a href={first.results}>Boeing’s first-quarter release</a> includes 30 Delta 787-10s.
+    <a href="https://news.delta.com/mediakit/boeing-787-10">Delta lists 30 more as options</a> and expects deliveries to start in 2031.
+    The {first.byProgram['787']} Dreamliners Boeing delivered in Q1 therefore came from other orders.</p>
+  <h3>How to read Boeing’s order book</h3>
+  <p>The three earnings releases report {first.netOrders}, {second.netOrders} and {third.netOrders} net orders, totaling {orders}. The filings give the value of the Commercial Airplanes backlog and cancellations in dollars. We have no verified monthly series or gross order and cancellation counts here. Keep these dollar values separate from the Airbus aircraft counts above.</p>
+  <div class="table-wrap" role="region" aria-label="Boeing financial disclosures" tabindex="0">
+    <table>
+      <caption>SEC disclosures · follow the release date for net orders and the 10-Q for deliveries and values</caption>
+      <thead><tr>{['Period end','Results issued','Net orders (aircraft)','Deliveries YTD','Backlog ($m)','Cancellations YTD ($m)','Filing'].map(label=><th scope="col">{label}</th>)}</tr></thead>
+      <tbody>{rows.map(r=><tr data-boeing={r.end}>
+        <th scope="row">{r.end}</th><td><a href={r.results}>{r.released}</a></td><td>{r.netOrders}</td><td>{r.ytd}</td>
+        <td>{number(r.backlogUsdMillions)}</td><td>{number(r.cancellationsYtdUsdMillions)}</td>
+        <td><a href={r.filing} aria-label={'Boeing '+r.quarter+' 2026 Form 10-Q'}>10-Q</a></td>
+      </tr>)}</tbody>
+    </table>
+  </div>
+  <p>YTD means cumulative since January 1. Backlog is a balance at quarter end. The <a href={third.filing}>September filing</a> also records a $1,886 million reduction in backlog from net ASC 606 accounting adjustments. That adjustment is separate from cancellations. Sources checked {data.checked}.</p>
+  <h3 id="fedex-order">Where do the FedEx freighters fit?</h3>
+  <p>On December 1, <a href="https://boeing.mediaroom.com/2026-12-01-Boeing-Announces-New-Orders-for-Eight-777-and-Eight-777-8-Freighters">Boeing announced</a> that FedEx would acquire eight 777 and eight 777-8 freighters. The announcement came after the September cutoff. It gives no handover dates. We count deliveries only when Boeing reports them.</p>
+  <a href={'/news/'+fedex+'/'}>Read the FlightQuant report on the FedEx order →</a>
+</section>
+<style>
+  section{margin:2.5rem 0;border-top:2px solid var(--navy);padding-top:1.5rem}
+  section,h3{scroll-margin-top:6rem}
+  p{max-width:80ch;line-height:1.6}
+  caption{text-align:left;padding:.75rem 0;color:var(--ink-secondary)}
+  th,td{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;position:relative}
+  th:first-child{text-align:left}
+  .subtotal{font-weight:700;border-bottom:2px solid var(--border-strong)}
+  tfoot{font-weight:700}
+  .meter{position:absolute;height:4px;bottom:2px;right:0;background:#11766b}
+  :focus-visible{outline:3px solid currentColor;outline-offset:3px}
+</style>

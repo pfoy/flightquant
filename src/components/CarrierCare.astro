@@ -1,0 +1,50 @@
+---
+import PlanDetails from './PlanDetails.astro';
+import {links} from '../lib/passengerRights';
+const carriers = [
+  ['Alaska','https://www.alaskaair.com/content/about-us/customer-commitment/customer-commitment-overview',true,true],
+  ['Allegiant','https://www.allegiantair.com/customer-service-plan',false,true],
+  ['American','https://www.aa.com/web/i18n/customer-service/support/customer-service-plan.jsp',true,true],
+  ['Delta','https://www.delta.com/us/en/legal/customer-commitment',true,true],
+  ['Frontier','https://www.flyfrontier.com/legal/customer-service-plan?mobile=true',false,false],
+  ['Hawaiian','https://www.hawaiianairlines.com/about-us/customer-service-plan',true,true],
+  ['JetBlue','https://www.jetblue.com/customer-assurance/customer-service-plan',true,true],
+  ['Southwest','https://www.southwest.com/assets/pdfs/corporate-commitments/customer-service-plan.pdf?clk=7396032',false,true],
+  ['United','https://www.united.com/en/us/fly/customer-commitment.html',true,true]
+] as const;
+---
+<section id="airline-care">
+  <h2>What can I ask my US airline for?</h2>
+  <p>Check “operated by” on your itinerary. On a codeshare, confirm which airline handles the disruption with the gate agent. If the airline is missing or a plan won’t open, use the <a href={links.commitments}>DOT dashboard</a> or ask the operator directly.</p>
+  <ul aria-label="Airline service plans">
+    {carriers.map(([carrier,url])=><li><a href={url} rel="noreferrer">{carrier}{carrier==='Southwest'?' (PDF)':''}</a></li>)}
+  </ul>
+  <p>First ask whether the airline considers the cancellation or significant delay within its control. For both situations, DOT lists same-airline rebooking without an extra charge and meal support for qualifying waits of at least three hours across these nine airlines.</p>
+  <p><strong>Check which clock applies.</strong> Frontier’s cancellation terms refer to the departure of the replacement Frontier flight. JetBlue describes an arrival delay. Southwest asks travelers to request a voucher at the airport. Check the linked plan before paying out of pocket.</p>
+  <details>
+    <summary>Compare partner rebooking and overnight help</summary>
+    <p>“Listed” means DOT records a commitment for both disruption types. Ask about available partner seats, lodging eligibility and transport arrangements. A carrier can offer discretionary help even when DOT lists no commitment.</p>
+    <table>
+      <caption>DOT commitments for airline-controlled disruptions</caption>
+      <thead><tr><th scope="col">Airline plan</th><th scope="col">Partner rebooking</th><th scope="col">Overnight hotel and transport</th></tr></thead>
+      <tbody>{carriers.map(([carrier,url,partner,night])=>(
+        <tr><th scope="row"><a href={url}>{carrier}{carrier==='Southwest'?' (PDF)':''}</a></th>
+          <td>{partner?'Listed':'No commitment'}</td><td>{night?'Listed':'No commitment'}</td></tr>
+      ))}</tbody>
+    </table>
+  </details>
+  <PlanDetails />
+  <p class="sources">Reviewed December 14, 2026 against the <a href="https://www.transportation.gov/resources/individuals/aviation-consumer-protection/airline-cancellation-delay-dashboard-html">DOT text tables dated December 3, 2024</a>. Confirm the current <a href={links.commitments}>DOT dashboard</a> and your airline’s plan, especially for regional flights or an unlisted carrier. Ticket refunds have separate rules.</p>
+</section>
+<style>
+  section{margin:2rem 0;scroll-margin-top:6rem}
+  ul{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:6px}
+  li a{display:block;border:1px solid var(--border);border-radius:6px;padding:10px 12px;font-weight:650;text-decoration:underline}
+  li a:focus-visible{outline:3px solid var(--green)}
+  summary{cursor:pointer;color:var(--navy);font-weight:650;padding:12px 0}
+  summary:focus-visible{outline:3px solid var(--green)}
+  caption{text-align:left;padding:.6rem 0}
+  table{table-layout:fixed}
+  th,td{white-space:normal;overflow-wrap:anywhere;letter-spacing:normal;padding:10px 6px;text-transform:none;font-size:.9rem}
+  .sources{font-size:.875rem}
+</style>

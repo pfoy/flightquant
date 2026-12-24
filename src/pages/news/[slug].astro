@@ -1,4 +1,6 @@
 ---
+import NewsletterBox from '../../components/NewsletterBox.astro';
+import { fleetStories } from '../../lib/fleetStories';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PhotoCredit from '../../components/PhotoCredit.astro';
 import StoryExhibit from '../../components/StoryExhibit.astro';
@@ -17,6 +19,7 @@ interface Props {
 }
 
 const { article } = Astro.props;
+const fleetStory = fleetStories.find(story => story.slug === article.slug);
 const all = getAllNews();
 const sameDesk = all.filter((a) => a.slug !== article.slug && a.category === article.category);
 const related = [...sameDesk, ...all.filter((a) => a.slug !== article.slug && a.category !== article.category)].slice(0, 3);
@@ -75,7 +78,11 @@ const articleSchema = {
     <div class="prose">
       {article.body.map((p, i) => (
         <>
-          <p>{p}</p>
+          {i === lastIdx && p.endsWith('Live Airport Board.') ? (
+            <p>{p.startsWith('Track daily nationwide') && <a href="/tsa/">See TSA screening totals. </a>}
+              Check <a href="/airports/">dated FAA notices and NOAA weather reports</a> and confirm your flight with your airline.
+            </p>
+          ) : <p>{p}</p>}
           {visualsAfter(i).map((v) => (
             <StoryExhibit figure={v.figure} embed={v.embed} quote={v.quote} chart={v.chart} table={v.table} agenda={v.agenda} />
           ))}
@@ -95,7 +102,11 @@ const articleSchema = {
         </ul>
       </div>
     )}
+    <NewsletterBox site="flightquant.com" brand="FlightQuant" tagline="Airline fleets, FAA filings, aircraft deliveries, and route data." placement="article" />
   </article>
+  {fleetStory && <aside aria-label="Aircraft tracker">
+    <a href={'/aircraft/#' + fleetStory.anchor}>{fleetStory.label} →</a>
+  </aside>}
 
   <div class="section-head">
     <h2>More From FlightQuant Newsroom</h2>

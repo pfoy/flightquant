@@ -1,0 +1,85 @@
+---
+import geometry from '../data/hubMap.json';
+import {FAA, type hubs} from '../lib/airports';
+import type {hubNotices} from '../lib/hubNotices';
+import ReportTime from './ReportTime.astro';
+interface Props {stations:((typeof hubs)[number] & {bulletins:ReturnType<typeof hubNotices>})[]}
+const {stations}=Astro.props;
+// Label centers in the projected canvas. Leader lines end at the FAA point.
+const centers:Record<string,number[]>={
+  SEA:[99,59],SFO:[56,205],LAX:[92,330],LAS:[244,236],DEN:[371,182],
+  DFW:[419,390],ORD:[549,150],ATL:[609,352],CLT:[668,264],
+  MCO:[813,408],MIA:[835,479],BOS:[905,112],EWR:[749,133],LGA:[911,182],JFK:[892,250]
+};
+const points:Record<string,number[]>=geometry.points;
+const plotted=stations.map(h=>{
+  const [x,y]=points[h.iata], [cx,cy]=centers[h.iata];
+  const missing=h.bulletins.tags.includes('unavailable');
+  const count=h.bulletins.links.length;
+  return {...h,x,y,cx,cy,missing,count};
+});
+---
+<section id="hub-map" aria-label="Airport report map">
+  <div class="heading">
+    <strong>15 US hubs</strong>
+    <span>Code · FAA listing count · Weather category</span>
+    <a href="#station-list">Skip to table ↓</a>
+  </div>
+  <p>Choose an airport for its dated report. <span class="pan">Swipe sideways to explore the map.</span> A question mark means FAA coverage is unavailable or the listing comes from an earlier report. A zero means no listing in this report.</p>
+  <div class="viewport" tabindex="0" role="region" aria-label="US airport locations, scroll horizontally on small screens">
+    <div class="canvas">
+      <svg viewBox="0 0 980 530" aria-hidden="true">
+        {Object.values(geometry.states).map(d=><path d={d} />)}
+        {plotted.map(h=><g data-point={h.iata}>
+          <line x1={h.x} y1={h.y} x2={h.cx} y2={h.cy} />
+          <circle cx={h.x} cy={h.y} r="3" />
+        </g>)}
+      </svg>
+      {plotted.map(h=><a href={'#station-'+h.iata} data-hub={h.iata} class="marker"
+        style={'left:'+100*h.cx/980+'%;top:'+100*h.cy/530+'%'}
+        aria-label={h.iata+' · '+h.name+' · '+h.flightCategory+' · '+(h.missing?'FAA unavailable or prior report'+(h.count?' · '+h.count+' retained listings':''):h.count+' FAA listings')}
+        aria-describedby={'station-'+h.iata}>
+        <b>{h.iata}</b><span class:list={{listed:h.count>0}}>{h.missing?(h.count?h.count+'?':'?'):h.count}</span>
+        <small>{h.flightCategory==='Unavailable'?'No data':h.flightCategory}</small>
+      </a>)}
+    </div>
+  </div>
+  <div class="readout" aria-live="polite">
+    <p id="map-empty" hidden>No hubs match. Clear the filters to see all 15 airports.</p>
+    {plotted.map(h=><article hidden data-detail={h.iata}>
+      <div><strong>{h.iata} · {h.name}</strong><br/><a href={'#station-'+h.iata}>Full table row ↓</a> <a href={'/airports/'+h.iata.toLowerCase()+'/'}>Airport profile →</a></div>
+      <div>Weather · {h.flightCategory}<ReportTime stamp={h.stamp}/></div>
+      <div>FAA · {h.bulletins.message}
+        {h.bulletins.links.map(link=><a href={'#'+link.id}>{link.label}</a>)}
+        {h.count>0 && h.missing && ' Prior report'}
+        <ReportTime stamp={FAA.stamp}/>
+      </div>
+    </article>)}
+  </div>
+  <small>Airport positions from <a href="https://www.faa.gov/air_traffic/flight_info/aeronav/aero_data/NASR_Subscription/2026-11-26/">FAA NASR</a> · Boundaries from <a href="https://www.naturalearthdata.com/">Natural Earth</a> · For comparison only</small>
+</section>
+<style>
+  @media(min-width:960px){.pan{display:none}}
+  section{margin:12px 0 20px}
+  .heading{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+  .heading a{margin-left:auto}
+  p, .heading span{font-size:.9rem}
+  a{text-decoration:underline}
+  .viewport{overflow-x:auto;background:#0d2139;border-radius:10px}
+  .canvas{position:relative;min-width:880px;aspect-ratio:980/530;background-image:radial-gradient(#ffffff18 1px,transparent 1px);background-size:22px 22px}
+  svg{position:absolute;width:100%;height:100%}
+  path{fill:#294763;stroke:#587087;stroke-width:.8;fill-rule:evenodd}
+  line{stroke:#dbe9f5;stroke-width:1.2}
+  circle{fill:#ffcb54;stroke:#091e35}
+  .marker{position:absolute;transform:translate(-50%,-50%);background:#fff;color:#0d2139;border-radius:6px;min-width:72px;min-height:46px;padding:4px 8px;line-height:1.15;text-decoration:none;box-shadow:0 2px 6px #0004}
+  .marker b{font-size:15px}
+  .marker span{float:right;padding:1px 4px;background:#e6edf4;font:bold 13px monospace;border-radius:4px}
+  .marker .listed{background:#ffcb54}
+  .marker small{display:block;font:12px monospace;margin-top:3px}
+  .marker[aria-current],.marker:hover{background:#ffdf91}
+  .marker:focus-visible{outline:3px solid white;outline-offset:4px}
+  article:not([hidden]){display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:10px;border:1px solid var(--border);padding:14px;background:white;border-radius:7px;margin:6px 0}
+  #map-empty{padding:12px;background:var(--navy-soft)}
+  article a{display:inline-block;margin-right:8px}
+  g[hidden]{display:none}
+</style>

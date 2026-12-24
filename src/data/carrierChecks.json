@@ -1,0 +1,252 @@
+{
+  "checked":"2026-12-14",
+  "months":[
+    {
+      "month":"2025-09",
+      "total":{"scheduled":562439,"onTime":465470,"cancelled":2886,"diverted":1224},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":20747,"onTime":17198,"cancelled":132,"diverted":48},
+        "ALLEGIANT AIR":{"scheduled":6925,"onTime":5737,"cancelled":1,"diverted":10},
+        "AMERICAN AIRLINES":{"scheduled":77306,"onTime":60180,"cancelled":933,"diverted":251},
+        "DELTA AIR LINES":{"scheduled":84875,"onTime":74149,"cancelled":85,"diverted":160},
+        "ENVOY AIR":{"scheduled":25170,"onTime":20948,"cancelled":192,"diverted":64},
+        "FRONTIER AIRLINES":{"scheduled":14896,"onTime":11800,"cancelled":51,"diverted":25},
+        "HAWAIIAN AIRLINES":{"scheduled":6428,"onTime":5669,"cancelled":11,"diverted":5},
+        "JETBLUE AIRWAYS":{"scheduled":16215,"onTime":12732,"cancelled":94,"diverted":42},
+        "PSA AIRLINES":{"scheduled":19218,"onTime":15930,"cancelled":151,"diverted":44},
+        "REPUBLIC AIRWAYS":{"scheduled":28284,"onTime":23186,"cancelled":393,"diverted":46},
+        "SKYWEST AIRLINES":{"scheduled":69406,"onTime":58448,"cancelled":272,"diverted":135},
+        "SOUTHWEST AIRLINES":{"scheduled":110361,"onTime":91154,"cancelled":265,"diverted":207},
+        "SPIRIT AIRLINES":{"scheduled":15058,"onTime":12526,"cancelled":130,"diverted":44},
+        "UNITED AIRLINES":{"scheduled":67550,"onTime":55813,"cancelled":176,"diverted":143}
+      }
+    },
+    {
+      "month":"2025-10",
+      "total":{"scheduled":605844,"onTime":479319,"cancelled":3204,"diverted":1070},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":20637,"onTime":16143,"cancelled":425,"diverted":55},
+        "ALLEGIANT AIR":{"scheduled":10470,"onTime":8130,"cancelled":5,"diverted":27},
+        "AMERICAN AIRLINES":{"scheduled":85483,"onTime":65080,"cancelled":556,"diverted":167},
+        "DELTA AIR LINES":{"scheduled":90097,"onTime":75295,"cancelled":329,"diverted":158},
+        "ENVOY AIR":{"scheduled":27348,"onTime":22165,"cancelled":136,"diverted":43},
+        "FRONTIER AIRLINES":{"scheduled":16935,"onTime":13089,"cancelled":79,"diverted":18},
+        "HAWAIIAN AIRLINES":{"scheduled":6616,"onTime":5359,"cancelled":45,"diverted":9},
+        "JETBLUE AIRWAYS":{"scheduled":18401,"onTime":13527,"cancelled":193,"diverted":64},
+        "PSA AIRLINES":{"scheduled":20423,"onTime":16432,"cancelled":93,"diverted":33},
+        "REPUBLIC AIRWAYS":{"scheduled":30376,"onTime":22706,"cancelled":542,"diverted":42},
+        "SKYWEST AIRLINES":{"scheduled":71927,"onTime":59291,"cancelled":146,"diverted":150},
+        "SOUTHWEST AIRLINES":{"scheduled":121588,"onTime":93692,"cancelled":308,"diverted":188},
+        "SPIRIT AIRLINES":{"scheduled":14128,"onTime":11231,"cancelled":156,"diverted":14},
+        "UNITED AIRLINES":{"scheduled":71415,"onTime":57179,"cancelled":191,"diverted":102}
+      }
+    },
+    {
+      "month":"2025-11",
+      "total":{"scheduled":570550,"onTime":441126,"cancelled":14195,"diverted":1059},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":19752,"onTime":15769,"cancelled":258,"diverted":72},
+        "ALLEGIANT AIR":{"scheduled":9652,"onTime":7344,"cancelled":78,"diverted":34},
+        "AMERICAN AIRLINES":{"scheduled":78826,"onTime":58931,"cancelled":1670,"diverted":156},
+        "DELTA AIR LINES":{"scheduled":84475,"onTime":68297,"cancelled":1439,"diverted":164},
+        "ENVOY AIR":{"scheduled":24683,"onTime":19241,"cancelled":1213,"diverted":50},
+        "FRONTIER AIRLINES":{"scheduled":17047,"onTime":12668,"cancelled":340,"diverted":16},
+        "HAWAIIAN AIRLINES":{"scheduled":6426,"onTime":5134,"cancelled":125,"diverted":7},
+        "JETBLUE AIRWAYS":{"scheduled":19818,"onTime":14400,"cancelled":587,"diverted":54},
+        "PSA AIRLINES":{"scheduled":19746,"onTime":14243,"cancelled":720,"diverted":55},
+        "REPUBLIC AIRWAYS":{"scheduled":29356,"onTime":21231,"cancelled":1568,"diverted":46},
+        "SKYWEST AIRLINES":{"scheduled":68347,"onTime":53498,"cancelled":2964,"diverted":161},
+        "SOUTHWEST AIRLINES":{"scheduled":113938,"onTime":89280,"cancelled":1970,"diverted":151},
+        "SPIRIT AIRLINES":{"scheduled":11793,"onTime":9048,"cancelled":270,"diverted":10},
+        "UNITED AIRLINES":{"scheduled":66691,"onTime":52042,"cancelled":993,"diverted":83}
+      }
+    },
+    {
+      "month":"2025-12",
+      "total":{"scheduled":582304,"onTime":418811,"cancelled":9001,"diverted":1379},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":21102,"onTime":14893,"cancelled":307,"diverted":100},
+        "ALLEGIANT AIR":{"scheduled":11516,"onTime":7849,"cancelled":92,"diverted":52},
+        "AMERICAN AIRLINES":{"scheduled":79859,"onTime":58383,"cancelled":393,"diverted":151},
+        "DELTA AIR LINES":{"scheduled":85139,"onTime":61528,"cancelled":2341,"diverted":180},
+        "ENVOY AIR":{"scheduled":25437,"onTime":19083,"cancelled":444,"diverted":62},
+        "FRONTIER AIRLINES":{"scheduled":16724,"onTime":11137,"cancelled":464,"diverted":29},
+        "HAWAIIAN AIRLINES":{"scheduled":6705,"onTime":4786,"cancelled":46,"diverted":12},
+        "JETBLUE AIRWAYS":{"scheduled":20560,"onTime":12737,"cancelled":572,"diverted":41},
+        "PSA AIRLINES":{"scheduled":20505,"onTime":12721,"cancelled":709,"diverted":39},
+        "REPUBLIC AIRWAYS":{"scheduled":30203,"onTime":20238,"cancelled":952,"diverted":54},
+        "SKYWEST AIRLINES":{"scheduled":68814,"onTime":49005,"cancelled":1327,"diverted":283},
+        "SOUTHWEST AIRLINES":{"scheduled":118075,"onTime":88368,"cancelled":654,"diverted":208},
+        "SPIRIT AIRLINES":{"scheduled":11800,"onTime":7523,"cancelled":440,"diverted":16},
+        "UNITED AIRLINES":{"scheduled":65865,"onTime":50560,"cancelled":260,"diverted":152}
+      }
+    },
+    {
+      "month":"2026-01",
+      "total":{"scheduled":544003,"onTime":409747,"cancelled":25635,"diverted":1146},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":26436,"onTime":20370,"cancelled":533,"diverted":104},
+        "ALLEGIANT AIR":{"scheduled":8963,"onTime":6620,"cancelled":218,"diverted":29},
+        "AMERICAN AIRLINES":{"scheduled":76772,"onTime":53023,"cancelled":6854,"diverted":178},
+        "DELTA AIR LINES":{"scheduled":79198,"onTime":60939,"cancelled":3121,"diverted":138},
+        "ENVOY AIR":{"scheduled":24155,"onTime":18295,"cancelled":1180,"diverted":49},
+        "FRONTIER AIRLINES":{"scheduled":15382,"onTime":10672,"cancelled":547,"diverted":18},
+        "JETBLUE AIRWAYS":{"scheduled":18109,"onTime":11536,"cancelled":1201,"diverted":33},
+        "PSA AIRLINES":{"scheduled":19550,"onTime":13061,"cancelled":2267,"diverted":36},
+        "REPUBLIC AIRWAYS":{"scheduled":29572,"onTime":21574,"cancelled":2420,"diverted":40},
+        "SKYWEST AIRLINES":{"scheduled":66168,"onTime":48996,"cancelled":2192,"diverted":268},
+        "SOUTHWEST AIRLINES":{"scheduled":104002,"onTime":85711,"cancelled":2730,"diverted":152},
+        "SPIRIT AIRLINES":{"scheduled":11915,"onTime":7940,"cancelled":857,"diverted":11},
+        "UNITED AIRLINES":{"scheduled":63781,"onTime":51010,"cancelled":1515,"diverted":90}
+      }
+    },
+    {
+      "month":"2026-02",
+      "total":{"scheduled":515037,"onTime":403145,"cancelled":11605,"diverted":1036},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":24013,"onTime":19621,"cancelled":284,"diverted":51},
+        "ALLEGIANT AIR":{"scheduled":9087,"onTime":7019,"cancelled":62,"diverted":25},
+        "AMERICAN AIRLINES":{"scheduled":72786,"onTime":56047,"cancelled":1561,"diverted":162},
+        "DELTA AIR LINES":{"scheduled":74200,"onTime":60397,"cancelled":1551,"diverted":122},
+        "ENVOY AIR":{"scheduled":22728,"onTime":18767,"cancelled":179,"diverted":36},
+        "FRONTIER AIRLINES":{"scheduled":15056,"onTime":11627,"cancelled":214,"diverted":16},
+        "JETBLUE AIRWAYS":{"scheduled":17871,"onTime":11142,"cancelled":1377,"diverted":37},
+        "PSA AIRLINES":{"scheduled":17664,"onTime":12248,"cancelled":850,"diverted":34},
+        "REPUBLIC AIRWAYS":{"scheduled":27458,"onTime":20377,"cancelled":1895,"diverted":52},
+        "SKYWEST AIRLINES":{"scheduled":62073,"onTime":47822,"cancelled":731,"diverted":198},
+        "SOUTHWEST AIRLINES":{"scheduled":100783,"onTime":81389,"cancelled":1018,"diverted":187},
+        "SPIRIT AIRLINES":{"scheduled":11512,"onTime":7228,"cancelled":921,"diverted":12},
+        "UNITED AIRLINES":{"scheduled":59806,"onTime":49461,"cancelled":962,"diverted":104}
+      }
+    },
+    {
+      "month":"2026-03",
+      "total":{"scheduled":612102,"onTime":448225,"cancelled":17766,"diverted":2080},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":27793,"onTime":21220,"cancelled":519,"diverted":114},
+        "ALLEGIANT AIR":{"scheduled":12522,"onTime":8871,"cancelled":199,"diverted":54},
+        "AMERICAN AIRLINES":{"scheduled":84647,"onTime":61647,"cancelled":1726,"diverted":371},
+        "DELTA AIR LINES":{"scheduled":86890,"onTime":66730,"cancelled":3092,"diverted":279},
+        "ENVOY AIR":{"scheduled":26721,"onTime":20660,"cancelled":815,"diverted":114},
+        "FRONTIER AIRLINES":{"scheduled":20119,"onTime":13644,"cancelled":644,"diverted":47},
+        "JETBLUE AIRWAYS":{"scheduled":21340,"onTime":14578,"cancelled":432,"diverted":83},
+        "PSA AIRLINES":{"scheduled":20938,"onTime":13739,"cancelled":1558,"diverted":101},
+        "REPUBLIC AIRWAYS":{"scheduled":31734,"onTime":21735,"cancelled":1843,"diverted":100},
+        "SKYWEST AIRLINES":{"scheduled":73391,"onTime":54887,"cancelled":2626,"diverted":217},
+        "SOUTHWEST AIRLINES":{"scheduled":122298,"onTime":89310,"cancelled":1911,"diverted":285},
+        "SPIRIT AIRLINES":{"scheduled":12952,"onTime":6272,"cancelled":1345,"diverted":32},
+        "UNITED AIRLINES":{"scheduled":70757,"onTime":54932,"cancelled":1056,"diverted":283}
+      }
+    },
+    {
+      "month":"2026-04",
+      "total":{"scheduled":597919,"onTime":471789,"cancelled":5402,"diverted":1311},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":27222,"onTime":22778,"cancelled":116,"diverted":45},
+        "ALLEGIANT AIR":{"scheduled":10318,"onTime":7799,"cancelled":14,"diverted":16},
+        "AMERICAN AIRLINES":{"scheduled":84538,"onTime":64942,"cancelled":753,"diverted":251},
+        "DELTA AIR LINES":{"scheduled":87115,"onTime":73271,"cancelled":730,"diverted":165},
+        "ENVOY AIR":{"scheduled":27127,"onTime":21546,"cancelled":557,"diverted":68},
+        "FRONTIER AIRLINES":{"scheduled":18540,"onTime":13561,"cancelled":245,"diverted":27},
+        "JETBLUE AIRWAYS":{"scheduled":20650,"onTime":15607,"cancelled":21,"diverted":57},
+        "PSA AIRLINES":{"scheduled":20547,"onTime":15550,"cancelled":258,"diverted":64},
+        "REPUBLIC AIRWAYS":{"scheduled":31013,"onTime":25038,"cancelled":333,"diverted":64},
+        "SKYWEST AIRLINES":{"scheduled":73115,"onTime":57137,"cancelled":1338,"diverted":188},
+        "SOUTHWEST AIRLINES":{"scheduled":117814,"onTime":91072,"cancelled":310,"diverted":174},
+        "SPIRIT AIRLINES":{"scheduled":10469,"onTime":6598,"cancelled":352,"diverted":21},
+        "UNITED AIRLINES":{"scheduled":69451,"onTime":56890,"cancelled":375,"diverted":171}
+      }
+    },
+    {
+      "month":"2026-05",
+      "total":{"scheduled":611735,"onTime":474835,"cancelled":5655,"diverted":1734},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":29184,"onTime":24051,"cancelled":214,"diverted":54},
+        "ALLEGIANT AIR":{"scheduled":10570,"onTime":7683,"cancelled":16,"diverted":21},
+        "AMERICAN AIRLINES":{"scheduled":88740,"onTime":66622,"cancelled":1324,"diverted":367},
+        "DELTA AIR LINES":{"scheduled":91955,"onTime":74476,"cancelled":1144,"diverted":236},
+        "ENVOY AIR":{"scheduled":28806,"onTime":23452,"cancelled":516,"diverted":78},
+        "FRONTIER AIRLINES":{"scheduled":18423,"onTime":14021,"cancelled":95,"diverted":39},
+        "JETBLUE AIRWAYS":{"scheduled":19806,"onTime":16044,"cancelled":42,"diverted":49},
+        "PSA AIRLINES":{"scheduled":20854,"onTime":15631,"cancelled":402,"diverted":69},
+        "REPUBLIC AIRWAYS":{"scheduled":32203,"onTime":26737,"cancelled":445,"diverted":82},
+        "SKYWEST AIRLINES":{"scheduled":75994,"onTime":60219,"cancelled":647,"diverted":203},
+        "SOUTHWEST AIRLINES":{"scheduled":120646,"onTime":86726,"cancelled":474,"diverted":320},
+        "SPIRIT AIRLINES":{"scheduled":354,"onTime":208,"cancelled":50,"diverted":0},
+        "UNITED AIRLINES":{"scheduled":74200,"onTime":58965,"cancelled":286,"diverted":216}
+      }
+    },
+    {
+      "month":"2026-06",
+      "total":{"scheduled":607577,"onTime":442158,"cancelled":10019,"diverted":2363},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":29891,"onTime":23914,"cancelled":196,"diverted":42},
+        "ALLEGIANT AIR":{"scheduled":12663,"onTime":8634,"cancelled":69,"diverted":43},
+        "AMERICAN AIRLINES":{"scheduled":86464,"onTime":58504,"cancelled":2281,"diverted":506},
+        "DELTA AIR LINES":{"scheduled":90247,"onTime":73203,"cancelled":1009,"diverted":272},
+        "ENVOY AIR":{"scheduled":29207,"onTime":22126,"cancelled":993,"diverted":114},
+        "FRONTIER AIRLINES":{"scheduled":19104,"onTime":13309,"cancelled":382,"diverted":60},
+        "JETBLUE AIRWAYS":{"scheduled":20804,"onTime":15311,"cancelled":316,"diverted":89},
+        "PSA AIRLINES":{"scheduled":20871,"onTime":14005,"cancelled":1437,"diverted":88},
+        "REPUBLIC AIRWAYS":{"scheduled":30929,"onTime":24194,"cancelled":1105,"diverted":93},
+        "SKYWEST AIRLINES":{"scheduled":73673,"onTime":56132,"cancelled":1035,"diverted":316},
+        "SOUTHWEST AIRLINES":{"scheduled":120933,"onTime":79005,"cancelled":744,"diverted":446},
+        "UNITED AIRLINES":{"scheduled":72791,"onTime":53821,"cancelled":452,"diverted":294}
+      }
+    },
+    {
+      "month":"2026-07",
+      "total":{"scheduled":631970,"onTime":438577,"cancelled":16530,"diverted":3402},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":31682,"onTime":24053,"cancelled":257,"diverted":107},
+        "ALLEGIANT AIR":{"scheduled":13314,"onTime":9127,"cancelled":73,"diverted":57},
+        "AMERICAN AIRLINES":{"scheduled":89200,"onTime":57964,"cancelled":2046,"diverted":540},
+        "DELTA AIR LINES":{"scheduled":94140,"onTime":67649,"cancelled":2261,"diverted":581},
+        "ENVOY AIR":{"scheduled":29780,"onTime":23773,"cancelled":441,"diverted":69},
+        "FRONTIER AIRLINES":{"scheduled":20482,"onTime":12804,"cancelled":696,"diverted":72},
+        "JETBLUE AIRWAYS":{"scheduled":23312,"onTime":12994,"cancelled":2279,"diverted":151},
+        "PSA AIRLINES":{"scheduled":21472,"onTime":12687,"cancelled":1417,"diverted":82},
+        "REPUBLIC AIRWAYS":{"scheduled":32082,"onTime":21832,"cancelled":2993,"diverted":170},
+        "SKYWEST AIRLINES":{"scheduled":77072,"onTime":57498,"cancelled":1193,"diverted":323},
+        "SOUTHWEST AIRLINES":{"scheduled":124994,"onTime":85002,"cancelled":1419,"diverted":711},
+        "UNITED AIRLINES":{"scheduled":74440,"onTime":53194,"cancelled":1455,"diverted":539}
+      }
+    },
+    {
+      "month":"2026-08",
+      "total":{"scheduled":608389,"onTime":434571,"cancelled":11313,"diverted":2869},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":31385,"onTime":23283,"cancelled":476,"diverted":80},
+        "ALLEGIANT AIR":{"scheduled":10005,"onTime":7324,"cancelled":36,"diverted":43},
+        "AMERICAN AIRLINES":{"scheduled":84271,"onTime":59237,"cancelled":1021,"diverted":449},
+        "DELTA AIR LINES":{"scheduled":91186,"onTime":70491,"cancelled":938,"diverted":308},
+        "ENVOY AIR":{"scheduled":29200,"onTime":22980,"cancelled":336,"diverted":80},
+        "FRONTIER AIRLINES":{"scheduled":20314,"onTime":13073,"cancelled":604,"diverted":72},
+        "JETBLUE AIRWAYS":{"scheduled":23729,"onTime":14177,"cancelled":1463,"diverted":121},
+        "PSA AIRLINES":{"scheduled":21191,"onTime":13200,"cancelled":1798,"diverted":89},
+        "REPUBLIC AIRWAYS":{"scheduled":31242,"onTime":22015,"cancelled":2086,"diverted":117},
+        "SKYWEST AIRLINES":{"scheduled":75426,"onTime":56027,"cancelled":841,"diverted":293},
+        "SOUTHWEST AIRLINES":{"scheduled":116362,"onTime":80440,"cancelled":938,"diverted":672},
+        "UNITED AIRLINES":{"scheduled":74078,"onTime":52324,"cancelled":776,"diverted":545}
+      }
+    },
+    {
+      "month":"2026-09",
+      "total":{"scheduled":570266,"onTime":434758,"cancelled":4864,"diverted":1811},
+      "carriers":{
+        "ALASKA AIRLINES":{"scheduled":29305,"onTime":23459,"cancelled":415,"diverted":51},
+        "ALLEGIANT AIR":{"scheduled":7036,"onTime":5505,"cancelled":6,"diverted":22},
+        "AMERICAN AIRLINES":{"scheduled":80751,"onTime":58774,"cancelled":638,"diverted":299},
+        "DELTA AIR LINES":{"scheduled":85470,"onTime":69298,"cancelled":446,"diverted":407},
+        "ENVOY AIR":{"scheduled":28111,"onTime":22338,"cancelled":282,"diverted":41},
+        "FRONTIER AIRLINES":{"scheduled":18106,"onTime":13503,"cancelled":132,"diverted":49},
+        "JETBLUE AIRWAYS":{"scheduled":18986,"onTime":13666,"cancelled":405,"diverted":78},
+        "PSA AIRLINES":{"scheduled":19706,"onTime":14983,"cancelled":360,"diverted":59},
+        "REPUBLIC AIRWAYS":{"scheduled":29483,"onTime":22026,"cancelled":831,"diverted":81},
+        "SKYWEST AIRLINES":{"scheduled":71170,"onTime":56570,"cancelled":396,"diverted":211},
+        "SOUTHWEST AIRLINES":{"scheduled":110610,"onTime":80247,"cancelled":433,"diverted":283},
+        "UNITED AIRLINES":{"scheduled":71532,"onTime":54389,"cancelled":520,"diverted":230}
+      }
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-24T11:12:17Z",
+  "fetchedAt": "2026-12-24T11:37:18Z",
   "parseOk": true,
   "hubCount": 15,
   "source": "NOAA Aviation Weather Center METAR API (aviationweather.gov)",
   "nonVfrCount": 8,
   "windiestHub": {
     "observedAt": "2026-12-24T10:51:00Z",
-    "fetchedAt": "2026-12-24T11:12:17Z",
+    "fetchedAt": "2026-12-24T11:37:18Z",
     "icao": "KLGA",
     "iata": "LGA",
     "name": "New York LaGuardia",
@@ -25,7 +25,7 @@
   "hubs": [
     {
       "observedAt": "2026-12-24T10:52:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KATL",
       "iata": "ATL",
       "name": "Atlanta Hartsfield-Jackson",
@@ -43,7 +43,7 @@
     },
     {
       "observedAt": "2026-12-24T10:53:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KDFW",
       "iata": "DFW",
       "name": "Dallas/Fort Worth",
@@ -61,7 +61,7 @@
     },
     {
       "observedAt": "2026-12-24T10:53:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KDEN",
       "iata": "DEN",
       "name": "Denver International",
@@ -78,8 +78,8 @@
       "rawMetar": "METAR KDEN 241053Z 21008KT 10SM CLR M11/M21 A2988 RMK AO2 SLP168 T11111211 $"
     },
     {
-      "observedAt": "2026-12-24T10:51:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "observedAt": "2026-12-24T11:11:00Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KORD",
       "iata": "ORD",
       "name": "Chicago O'Hare",
@@ -87,17 +87,17 @@
       "flightCategory": "MVFR",
       "tempC": -5.6,
       "tempF": 21.9,
-      "windDir": 230,
-      "windKt": 18,
-      "gustKt": 32,
-      "visibilitySm": "3",
-      "altimeterHpa": 999.4,
-      "reportTime": "2026-12-24T11:00:00.000Z",
-      "rawMetar": "METAR KORD 241051Z 23018G32KT 3SM -SN OVC024 M06/M11 A2951 RMK AO2 PK WND 23036/1005 SLP996 P0000 T10561106 $"
+      "windDir": 220,
+      "windKt": 21,
+      "gustKt": 37,
+      "visibilitySm": "7",
+      "altimeterHpa": 999.7,
+      "reportTime": "2026-12-24T11:11:00.000Z",
+      "rawMetar": "SPECI KORD 241111Z 22021G37KT 7SM -SN BKN024 OVC030 M06/M12 A2952 RMK AO2 PK WND 23038/1054 P0000 T10561117 $"
     },
     {
       "observedAt": "2026-12-24T10:53:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KLAX",
       "iata": "LAX",
       "name": "Los Angeles International",
@@ -115,7 +115,7 @@
     },
     {
       "observedAt": "2026-12-24T10:51:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KJFK",
       "iata": "JFK",
       "name": "New York JFK",
@@ -133,7 +133,7 @@
     },
     {
       "observedAt": "2026-12-24T10:51:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KLGA",
       "iata": "LGA",
       "name": "New York LaGuardia",
@@ -150,8 +150,8 @@
       "rawMetar": "METAR KLGA 241051Z 14023G40KT 3SM +RA BR SCT009 BKN010 OVC015 16/15 A2985 RMK AO2 PK WND 13043/1032 SLP109 P0014 T01610150"
     },
     {
-      "observedAt": "2026-12-24T10:51:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "observedAt": "2026-12-24T11:25:00Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KEWR",
       "iata": "EWR",
       "name": "Newark Liberty",
@@ -159,17 +159,17 @@
       "flightCategory": "IFR",
       "tempC": 15.6,
       "tempF": 60.1,
-      "windDir": 150,
-      "windKt": 16,
-      "gustKt": 34,
-      "visibilitySm": "2.5",
-      "altimeterHpa": 1010.9,
-      "reportTime": "2026-12-24T11:00:00.000Z",
-      "rawMetar": "METAR KEWR 241051Z 15016G34KT 2 1/2SM +RA BR BKN007 OVC013 16/14 A2985 RMK AO2 PK WND 14035/1030 SLP108 P0018 T01560144 $"
+      "windDir": 140,
+      "windKt": 21,
+      "gustKt": 36,
+      "visibilitySm": "1.75",
+      "altimeterHpa": 1010.2,
+      "reportTime": "2026-12-24T11:25:00.000Z",
+      "rawMetar": "SPECI KEWR 241125Z 14021G36KT 1 3/4SM R04R/6000VP6000FT +RA BR BKN006 OVC010 16/14 A2983 RMK AO2 PK WND 14038/1105 P0013 T01560144 $"
     },
     {
       "observedAt": "2026-12-24T10:56:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KLAS",
       "iata": "LAS",
       "name": "Las Vegas Harry Reid",
@@ -187,7 +187,7 @@
     },
     {
       "observedAt": "2026-12-24T10:53:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KMCO",
       "iata": "MCO",
       "name": "Orlando International",
@@ -205,7 +205,7 @@
     },
     {
       "observedAt": "2026-12-24T10:53:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KMIA",
       "iata": "MIA",
       "name": "Miami International",
@@ -222,8 +222,8 @@
       "rawMetar": "METAR KMIA 241053Z 15009G16KT 10SM SCT015 BKN030 25/24 A2990 RMK AO2 SLP125 T02500239 $"
     },
     {
-      "observedAt": "2026-12-24T09:54:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "observedAt": "2026-12-24T10:52:00Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KCLT",
       "iata": "CLT",
       "name": "Charlotte Douglas",
@@ -231,17 +231,17 @@
       "flightCategory": "IFR",
       "tempC": 18.3,
       "tempF": 64.9,
-      "windDir": 180,
-      "windKt": 9,
+      "windDir": 210,
+      "windKt": 11,
       "gustKt": null,
-      "visibilitySm": "8",
-      "altimeterHpa": 1004.5,
-      "reportTime": "2026-12-24T09:54:00.000Z",
-      "rawMetar": "SPECI KCLT 240954Z 18009KT 8SM -RA OVC009 18/17 A2966 RMK CIG 006V014 P0000 T01830172"
+      "visibilitySm": "10+",
+      "altimeterHpa": 1005.2,
+      "reportTime": "2026-12-24T11:00:00.000Z",
+      "rawMetar": "METAR KCLT 241052Z 21011KT 10SM -RA OVC008 18/17 A2968 RMK CIG 006V011 SLP060 P0003 T01830172"
     },
     {
       "observedAt": "2026-12-24T10:53:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KSEA",
       "iata": "SEA",
       "name": "Seattle-Tacoma",
@@ -259,7 +259,7 @@
     },
     {
       "observedAt": "2026-12-24T10:56:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KSFO",
       "iata": "SFO",
       "name": "San Francisco International",
@@ -277,7 +277,7 @@
     },
     {
       "observedAt": "2026-12-24T10:54:00Z",
-      "fetchedAt": "2026-12-24T11:12:17Z",
+      "fetchedAt": "2026-12-24T11:37:18Z",
       "icao": "KBOS",
       "iata": "BOS",
       "name": "Boston Logan",

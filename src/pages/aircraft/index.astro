@@ -1,0 +1,219 @@
+---
+import BoeingQuarterly from '../../components/BoeingQuarterly.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import data from '../../data/aircraftActivity.json';
+import correction from '../../data/airbusAdjustment.json';
+import {activity,families,customerOrders,adjustmentExample} from '../../lib/aircraftActivity';
+import {fleetStories} from '../../lib/fleetStories';
+import {getAllNews} from '../../lib/content';
+const news=getAllNews();
+function storyFor(anchor:typeof fleetStories[number]['anchor']){
+  const story=news.find(article=>fleetStories.some(s=>s.anchor===anchor&&s.slug===article.slug));
+  if(!story) throw new Error('Missing aircraft coverage for '+anchor);
+  return story;
+}
+const totalsStory=storyFor('year-to-date');
+const indiaStory=storyFor('air-india');
+const {calendar,quarters,cumulative}=activity(data);
+const orders=customerOrders(calendar);
+const [,june,july]=orders;
+const covered=calendar.flatMap(m=>m.current?[m.current]:[]);
+const last=covered.at(-1)!;
+const prior=calendar[Number(last.period.slice(-2))-2]?.current;
+const peak=Math.max(1,...covered.flatMap(r=>[r.gross,r.deliveries]));
+const number=(n:number)=>n.toLocaleString('en-US');
+const month=(s:string)=>new Date(s+'-01T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
+const signed=(n:number)=>n>0?'+'+n:String(n);
+const q3=quarters[2];
+if(data.year!==2026||quarters.length!==3||q3.coverage!==3||q3.report.adjustment!==-2)
+  throw new Error('Review the September backlog and quarterly narrative before updating this edition');
+const end=q3.report;
+const latest=cumulative.at(-1)?.total;
+if(data.through!=='2026-11'||latest?.deliveries!==709)
+  throw new Error('Review November story and December cutoff before publishing');
+const {november,annual}=correction;
+const adjustment=adjustmentExample(correction);
+const revisions=calendar.filter(m=>m.earlier.length>0);
+---
+<BaseLayout title="Airbus and Boeing aircraft orders and deliveries"
+  description="Explore Airbus monthly orders and deliveries and Boeing quarterly disclosures. Check named customers, quarterly aircraft families, coverage gaps and revisions.">
+  <div class="page-header">
+    <p class="eyebrow">Industry desk · Commercial aircraft · {data.year}</p>
+    <h1>Aircraft orders and deliveries</h1>
+    <p class="lead">Airbus worldwide · {covered.length} of {calendar.length} months checked through {month(data.through)} {data.year}. Reviewed {data.reviewed}. Boeing coverage is quarterly through September 2026.</p>
+  </div>
+  <div class="strip">
+    <div><small>{month(last.period)} gross orders</small><strong>{last.gross}</strong>{prior && <span>{signed(last.gross-prior.gross)} from {month(prior.period)}</span>}</div>
+    <div><small>{month(last.period)} deliveries</small><strong>{last.deliveries}</strong>{prior && <span>{signed(last.deliveries-prior.deliveries)} from {month(prior.period)}</span>}</div>
+    <div><small>{month(last.period)} delivery customers</small><strong>{last.customers??'Unknown'}</strong><span>As reported by Airbus</span></div>
+    <div><small>{month(end.period)} closing backlog</small><strong>{number(end.backlog)}</strong><span>At the nine-month report</span></div>
+  </div>
+  <nav aria-label="Aircraft tracker sections"><a href="#monthly">Airbus monthly activity</a><a href="#buyers">Customer orders</a><a href="#year-to-date">Year to date</a><a href="#air-india">Fleet milestones</a><a href="#quarter">Airbus quarterly totals</a><a href="#models">Aircraft families</a><a href="#sources">Airbus sources and revisions</a><a href="#boeing">Boeing quarters</a></nav>
+  <section id="monthly">
+    <h2>Which aircraft changed hands?</h2>
+    <p>Orders record commitments to buy aircraft. Deliveries mark handovers, often from older orders. The two bars use the same scale. The customer column highlights one transaction from each monthly statement. Dates beside the links show when Airbus posted the update.</p>
+    <div class="ledger">
+      <div class="heading"><span>Month</span><span>Gross orders</span><span>Deliveries</span><span>Selected customer</span></div>
+      {[...calendar].reverse().map(({period,current:r,earlier})=>(
+        <div class="entry" data-month={period}>
+          <div><strong>{month(period)}</strong>{earlier.length>0&&<small>Revised</small>}</div>
+          {r ? <>
+            <div class="bar"><span><b>{r.gross}</b> gross orders</span><i aria-hidden="true" style={'width:'+100*r.gross/peak+'%'}></i></div>
+            <div class="bar delivered"><span><b>{r.deliveries}</b> delivered {r.customers!==null && 'to '+r.customers+' customers'}</span><i aria-hidden="true" style={'width:'+100*r.deliveries/peak+'%'}></i></div>
+            <div>
+              {r.order && <span>{r.order.customer??'Undisclosed'} · Order for {r.order.units} {r.order.family}</span>}
+              {r.delivery && <span>{r.delivery.customer??'Undisclosed'} · Delivery of {r.delivery.units} {r.delivery.family}</span>}
+              <small>{r.published && r.published+' · '}<a href={r.post??r.source} aria-label={'Airbus '+month(period)+' '+data.year+' statement'}>Airbus statement</a></small>
+              {r.post && <small><a href={r.source}>{r.rolling?'Company feed':'LinkedIn post'}</a></small>}
+              {r.embed && <small><a href={r.embed}>Post embedded by AeroTime</a></small>}
+            </div>
+          </> : <span class="gap">Monthly statement unverified</span>}
+        </div>
+      ))}
+    </div>
+    <p><a href="https://www.aircanada.com/media/a-new-era-in-customer-comfort-and-network-growth-begins-as-air-canada-receives-its-first-airbus-a321xlr/">Air Canada confirmed its first A321XLR handover</a> in Hamburg on April 24. Airbus included the aircraft in April deliveries and posted the update on May 7.</p>
+    <p>Monthly net orders, cancellations and backlog are unavailable in these statements. A missing row means we lack a verified monthly source. It contributes no assumed zero. Customer counts can include the same buyer across several months.</p>
+  </section>
+  <section id="buyers">
+    <h2>How much of July’s Airbus order intake came from one buyer?</h2>
+    <p>Airbus gross orders went from {june.gross} in June to {july.gross} in July, a change of {signed(july.gross-june.gross)} aircraft.
+      On July 20, <a href="https://smbc.aero/news/2026/smbc-aviation-capital-announces-landmark-200-aircraft-orders-airbus-and-boeing">SMBC Aviation Capital announced 200 aircraft</a>.
+      Its 65 A321neos and 35 A320neos accounted for {july.share}% of July’s Airbus total. The other 100 were Boeing 737 MAX aircraft.</p>
+    <div class="table-wrap" role="region" aria-label="Selected orders as a share of Airbus monthly activity" tabindex="0">
+      <table>
+        <caption>Selected Airbus orders in 2026 · aircraft units</caption>
+        <thead><tr>{['Month','Buyer','Model or family','Units','Monthly gross','Share','Other orders'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{orders.map(o=><tr>
+          <th scope="row"><a href={o.source}>{month(o.period)}</a></th>
+          <td>{o.customer}</td><td>{o.family}</td><td class="num">{o.units}</td><td class="num">{o.gross}</td>
+          <td class="num">{o.share}%</td><td class="num">{o.remaining}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <p>Each share uses all gross orders for that month. Other orders equal the monthly total less the selected transaction. The figures above are already included in Airbus totals.</p>
+    <h3>Which aircraft count?</h3>
+    <ul>
+      <li><a href="https://www.atlasairworldwide.com/2026/03/atlas-air-worldwide-places-landmark-order-for-20-airbus-a350f-aircraft/">Atlas Air Worldwide, March 16</a> · The buyer confirmed 20 firm freighters. Its 20 additional options are excluded.</li>
+      <li><a href="https://newsroom.airasia.com/news/airasia-x-makes-history-with-record-order-for-150-airbus-a220s">AirAsia X, May 6</a> · The agreement covered 150 firm A220-300s and options for 150 more. The announcement alone cannot establish the Airbus booking month. May remains unverified.</li>
+      <li><a href="https://www.sasgroup.net/newsroom/press-releases/2026/sas-announces-largest-investment-in-company-history/">SAS, June 30</a> · The plan for up to 40 widebodies also included A330-300s. The June Airbus statement identifies 18 A330neos.</li>
+    </ul>
+  </section>
+  <section id="year-to-date">
+    <h2>How Airbus reached {latest.deliveries} deliveries</h2>
+    <p>Airbus reported <a href={end.source}>{end.deliveries} deliveries through September</a>. Add {prior!.deliveries} in October and {last.deliveries} in November. The same calculation brings gross orders to {number(latest.gross)}. We have no corresponding November balance for net orders or backlog.</p>
+    <div class="table-wrap" role="region" aria-label="Cumulative activity by month" tabindex="0">
+      <table>
+        <caption>Airbus aircraft since January 1, {data.year}</caption>
+        <thead><tr>{['Through','Gross orders','Delivered','Evidence'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{cumulative.map(({period,report,total,matched})=><tr>
+          <th scope="row">{month(period)}</th>
+          <td class="num">{total?number(total.gross):'Unavailable'}</td>
+          <td class="num">{total?number(total.deliveries):'Unavailable'}</td>
+          <td>{report?<a href={report.source}>{matched?'Report matches monthly sum':'Report only'}</a>:total?'Calculated from monthly statements':'Missing monthly evidence'}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <p>A missing month interrupts the running sum until the next report. Subtracting the available months from each quarter leaves the following balances. These calculations cannot confirm individual monthly statements.</p>
+    <ul>{quarters.map(({unallocated:u})=>u&&<li>{u.missing.map(month).join(' and ')} {u.missing.length===1?'has a calculated balance of':'together account for'} {u.gross} gross orders and {u.deliveries} deliveries.</li>)}</ul>
+    <p>Related reporting · <a href={'/news/'+totalsStory.slug+'/'}>{totalsStory.title}</a></p>
+  </section>
+  <section id="air-india">
+    <h2>When did the A350 reach passengers?</h2>
+    <p>Airlines can announce a handover, an arrival and a first passenger flight on different days. These milestones add no units to the manufacturer totals.</p>
+    <h3>Air India · December 9</h3>
+    <p><a href="https://www.airindia.com/in/en/newsroom/press-release/air-india-first-airbus-a350-1000-arrives-delhi-india.html">Air India confirmed</a> its first A350-1000, VT-JRP, arrived in Delhi from Toulouse. The airline had received seven of the 50 A350s it ordered, including six A350-900s. The December arrival falls outside our November review. The announcement alone cannot date the manufacturer’s booking or a passenger flight.</p>
+    <p>Related reporting · <a href={'/news/'+indiaStory.slug+'/'}>{indiaStory.title}</a></p>
+    <h3>Lufthansa Group · November 11</h3>
+    <p><a href="https://newsroom.lufthansagroup.com/en/lufthansa-group-the-worlds-largest-airbus-customer-receives-700th-airbus-aircraft/">Lufthansa Group confirmed the handover</a> of A350-1000 D-AIFA by November 11. It was the group’s 700th Airbus across all models.</p>
+    <h3>KLM · October 2 to October 30</h3>
+    <p>KLM’s first A350-900 <a href="https://news.klm.com/klms-first-airbus-a350-arrives-at-schiphol/">arrived at Schiphol on October 2</a>. KLM separately confirmed its <a href="https://news.klm.com/klms-first-airbus-a350-flight-to-toronto/">first A350 passenger flight</a> on October 30, when KL0691 flew from Amsterdam to Toronto.</p>
+  </section>
+  <section id="quarter">
+    <h2>How orders changed the backlog</h2>
+    <p>Quarterly flows are differences between successive year-to-date reports. Cancellations are the difference between gross and net orders. Backlog is the number of unfilled orders at quarter end. We keep changes in the accounting of earlier aircraft separate.</p>
+    <div role="region" aria-label="Quarterly aircraft activity" tabindex="0" class="table-wrap">
+      <table>
+        <caption>Airbus commercial aircraft · {data.year} · units</caption>
+        <thead><tr>{['Quarter','Gross','Cancellations','Net','Delivered','Adjustment','Backlog','Monthly checks'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{quarters.map((q,i)=><tr><th scope="row">Q{i+1}</th>
+          {[q.gross,q.cancellations,q.net,q.deliveries,q.adjustment,q.report.backlog].map(n=><td class="num">{number(n)}</td>)}<td>{q.coverage}/3 {q.coverage===3?'matched':'available'}</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <h3>Why two aircraft matter</h3>
+    <p>Start with the <a href={data.opening.source}>December 2025 backlog</a> of {number(data.opening.backlog)}. Add {number(end.net)} net orders through September and subtract {end.deliveries} deliveries. That gives {number(data.opening.backlog+end.net-end.deliveries)}. Footnote 1 of the <a href={end.source}>nine-month release</a> identifies two A330s previously delivered on operating leases. The reported balance is {number(end.backlog)}.</p>
+    <p>The adjustment column shows the residual each quarter. It measures the change in backlog left after net orders and deliveries. The footnote covers the cumulative difference. It does not date each aircraft’s adjustment.</p>
+  </section>
+  <section id="models">
+    <h2>Which families drove deliveries?</h2>
+    <p>Airbus delivered {q3.deliveries} aircraft in the third quarter. The A320 Family accounted for {q3.units[1]}, or {(100*q3.units[1]/q3.deliveries).toFixed(1)}%. Each family total comes from the difference between two reported periods, with the first quarter starting from zero.</p>
+    <div class="table-wrap" role="region" aria-label="Family deliveries" tabindex="0">
+      <table>
+        <caption>Deliveries by family · aircraft</caption>
+        <thead><tr><th scope="col">Family</th>{quarters.map((_,i)=><th scope="col">Q{i+1}</th>)}<th scope="col">Jan–Sep</th></tr></thead>
+        <tbody>{families.map((name,i)=><tr><th scope="row">{name}</th>{quarters.map(q=><td class="num">{q.units[i]}</td>)}<td class="num">{end.families[name]}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <h3>A lessor’s order and the airlines that will fly it</h3>
+    <p>On July 20, <a href="https://smbc.aero/news/2026/smbc-aviation-capital-announces-landmark-200-aircraft-orders-airbus-and-boeing">SMBC Aviation Capital announced</a> firm orders for 65 A321neo and 35 A320neo aircraft. Airbus included 100 aircraft for the lessor in its July gross orders. The buyer and eventual operator can differ. These orders provide no evidence that a specific airline has received those aircraft.</p>
+  </section>
+  <section id="sources">
+    <h2>Airbus sources and revisions</h2>
+    <p>Monthly figures come from Airbus Aircraft’s own public updates. The month is the activity period. Dates beside monthly figures refer to Airbus posts on X, which may require sign-in. We checked April through an embedded post and July through November against archived posts and Airbus Aircraft updates on LinkedIn. Company feeds change over time. March and June posting dates remain unconfirmed. The dates below are the publication dates of Airbus SE’s financial disclosures. Airbus figures cover commercial aircraft in units and exclude helicopters and military aircraft.</p>
+    <div class="table-wrap" role="region" aria-label="Year-to-date source reports" tabindex="0">
+      <table>
+        <caption>Manufacturer releases · cumulative since January 1</caption>
+        <thead><tr>{['Through','Published','Gross','Cancellations','Net','Delivered','Backlog'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{quarters.map(({report:r})=><tr><th scope="row">{month(r.period)}</th><td><a href={r.source}>{r.published}</a></td>
+          {[r.gross,r.gross-r.net,r.net,r.deliveries,r.backlog].map(v=><td class="num">{number(v)}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+    <p>We compare monthly sums with each complete quarter. For July through September the three statements sum to {q3.gross} gross orders and {q3.deliveries} deliveries. Both match the nine-month release less the half-year release. Incomplete quarters rely on the financial releases alone.</p>
+    {revisions.length===0 ? <p>We have one version of each covered 2026 month. We cannot yet compare it with an earlier version.</p> :
+      revisions.map(({period,current,earlier})=><details><summary>{period} · {current?.revision}</summary>
+        {[...earlier,current!].map(r=><p><a href={r.source}>{r.checked}</a> · {r.gross} gross orders · {r.deliveries} deliveries · {r.revision??'Initial entry'}</p>)}
+      </details>)}
+    <h3 id="airbus-adjustment">Why Airbus reported two delivery totals in 2022</h3>
+    <p>In its <a href={november.source}>December 6, 2022 release</a>, Airbus reported {november.deliveries} November deliveries.
+      Through November it counted {november.ytdBefore} before adjustment and {november.ytdAdjusted} after.
+      Airbus reversed {november.reversal.units} {november.reversal.family}s recorded in December 2021 because sanctions prevented their transfer to {november.reversal.customer}.</p>
+    <p>November also brought {november.orders} orders and {november.cancellations} cancellations, or {adjustment.novemberNet} net orders.
+      The month ended with {number(november.backlog)} aircraft on order. The earlier delivery reversal was separate from those cancellations.</p>
+    <div class="table-wrap" role="region" aria-label="Airbus 2022 delivery adjustment" tabindex="0">
+      <table>
+        <caption>Airbus deliveries in 2022 · subtract November’s running total from the full year</caption>
+        <thead><tr>{['Basis','Through November','Full year','December difference'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>
+          <tr><th scope="row">Before adjustment</th><td>{november.ytdBefore}</td><td>{adjustment.before} (calculated)</td><td>{adjustment.december}</td></tr>
+          <tr><th scope="row">After adjustment</th><td>{november.ytdAdjusted}</td><td>{annual.adjustedDeliveries}</td><td>{adjustment.december}</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>The <a href={annual.source}>February 16, 2023 results</a> already include the reduction. Both calculations give {adjustment.december} December deliveries.
+      Subtracting the adjustment again would undercount the month. These historical figures stay outside the 2026 series.</p>
+    <p>For airline financial results, visit the <a href="/airlines/">issuer scoreboard</a>. A delivery to a lessor alone cannot establish airline capacity or the reliability of a passenger flight.</p>
+  </section>
+  <BoeingQuarterly />
+</BaseLayout>
+<style>
+  .strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:1px;background:#425879;border-radius:var(--radius);overflow:hidden}
+  .strip div{background:var(--navy);color:white;padding:18px}
+  .strip strong{display:block;font:700 2rem var(--font-mono);margin:.3rem 0}
+  .strip span{color:#cbdfed;font-size:.86rem}
+  nav{display:flex;flex-wrap:wrap;gap:12px 24px;margin:18px 0}
+  section{margin:2.4rem 0;scroll-margin-top:6rem}
+  p{max-width:84ch}
+  h3{margin-top:1.6rem}
+  .ledger{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden}
+  .entry,.heading{display:grid;grid-template-columns:.35fr 1fr 1.15fr 1.4fr;align-items:center;gap:20px;padding:12px 16px}
+  .heading{background:var(--surface-alt);font:600 .85rem var(--font-mono)}
+  .entry{border-top:1px solid var(--border);font-size:.92rem;font-variant-numeric:tabular-nums}
+  small{display:block}
+  .bar i{display:block;height:6px;margin-top:5px;background:var(--navy);border-radius:2px}
+  .delivered i{background:var(--green)}
+  .gap{grid-column:2/-1;color:var(--ink-secondary)}
+  caption{text-align:left;padding:12px 14px;font-weight:650}
+  :is(a,summary,.table-wrap):focus-visible{outline:3px solid var(--green)}
+  @media(max-width:820px){.heading{display:none}.entry{grid-template-columns:48px 1fr;gap:8px}.entry>div:first-child{grid-row:1/4;align-self:start}.entry>div:not(:first-child){grid-column:2}}
+  @media print{.entry,table{break-inside:avoid}.table-wrap{overflow:visible}th,td{white-space:normal;padding:5px}}
+</style>

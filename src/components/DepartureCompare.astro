@@ -1,0 +1,191 @@
+---
+import {board,checked,airportLabel,profiles} from '../lib/departureBoard';
+import {metrics,seasonalView,selection,takeaway,value} from '../lib/departures';
+import {monthName,source} from '../lib/ontime';
+if(!board) return;
+const {pair}=selection(board,new URLSearchParams());
+const verified=checked.map(row=>row.month);
+const initial=seasonalView(board,pair,verified);
+const periods=[monthName(board.labels[0],true)+' – '+monthName(board.labels[11],true),...board.labels.map(s=>monthName(s,true))];
+const presets=[['Chicago','ORD','MDW'],['New York','EWR','JFK'],['Dallas','DFW','DAL'],['South Florida','MIA','FLL']];
+const keys=['year',...board.labels];
+---
+<section id="compare" aria-labelledby="compare-title" data-board={JSON.stringify(board)} data-verified={JSON.stringify(verified)}>
+  <p class="eyebrow">Before you book · Domestic departures</p>
+  <h2 id="compare-title">Compare departure airports</h2>
+  <p>Explore the {board.codes.length} busiest origins in the {monthName(board.labels[11])} BTS sample. Each comparison uses the same dates for both airports.</p>
+  <div id="choices" hidden>
+    <div class="presets">
+      {presets.filter(([,a,b])=>board.codes.includes(a)&&board.codes.includes(b)).map(([city,a,b])=>
+        <button type="button" data-pair={a+' '+b}>{city}</button>)}
+      <button type="button" id="reverse">Swap airports ⇄</button>
+    </div>
+    <div class="pickers">
+      {pair.map((code,i)=><label>Airport {i?'B':'A'}
+        <select>{board.codes.map(c=><option value={c} selected={c===code} data-profile={profiles[c] && '/airports/'+profiles[c].slug+'/'}>{c} · {airportLabel(c)}</option>)}</select>
+      </label>)}
+      <label>Period<select>{periods.map((title,i)=><option value={keys[i]}>{title}</option>)}</select></label>
+    </div>
+    <a id="share-pair" href="/on-time/#compare">Link to this comparison</a>
+  </div>
+  <noscript>
+    This example shows {pair.join(' and ')} for the full period. Shared selections require JavaScript.
+    <a href="#all-departures">Browse every airport and month below</a> to compare other trips.
+  </noscript>
+  <div aria-live="polite" aria-atomic="true" class="reading">
+    <strong id="pair-title">{pair.join(' vs ')} · {periods[0]}</strong>
+    <div id="interpretation">{takeaway(board,pair,0)}</div>
+  </div>
+  <div id="numbers">
+    <table aria-label="Departure outcomes">
+      <thead><tr><th scope="col">Departure measure</th>{pair.map(code=><th scope="col" data-code>{code}</th>)}</tr></thead>
+      <tbody>{metrics.map(([key,name])=><tr><th scope="row">{name}</th>
+        {pair.map((c,i)=><td data-side={i} data-key={key}>{value(board.airports[c][0],key)}</td>)}</tr>)}</tbody>
+    </table>
+    <details open>
+      <summary>Monthly on-time departures per scheduled flight</summary>
+      <p class="consistency"><strong id="lead-summary" aria-live="polite">{initial.summary}</strong>
+        Each month counts once here. The full-period rate divides all on-time departures by all scheduled flights at each airport. A narrow lead counts as much as a wide one in the monthly tally.
+        We compare the displayed percentages only where both airports have complete counts and a
+        <a href="#departure-evidence">matching DOT report</a>. DOT publishes rates to one decimal place.
+      </p>
+      <p class="season-reading">{initial.context}</p>
+      <p class="legend" id="season-key">Counts show on-time departures / scheduled flights. Bars extend left for <b data-code>{pair[0]}</b> and right for <b data-code>{pair[1]}</b> from zero to <span data-scale>{initial.scale}</span> percentage points. Gaps use the displayed rates. N/A means no verified comparison.</p>
+      <p class="month-help" hidden>Select a month to update the comparison above. Select it again for the full period.</p>
+      <table aria-label="Monthly on-time departure shares" aria-describedby="season-key" class="seasons">
+        <thead><tr><th scope="col">Month</th>{pair.map(code=><th scope="col" data-code>{code}</th>)}<th scope="col">Lead in points</th></tr></thead>
+        <tbody>{board.labels.map((month,j)=><tr data-month={j+1}>
+          <th scope="row"><span data-static-month>{periods[j+1]}</span><button hidden type="button" data-season={j+1} aria-pressed="false">{periods[j+1]}</button></th>
+          {pair.map((c,i)=><td><span data-side={i} data-key="scheduledShare" data-index={j+1}>{value(board.airports[c][j+1], 'scheduledShare')}</span>
+            <small data-count>{initial.rows[j].counts[i]}</small></td>)}
+          <td data-leader><span data-gap>{initial.rows[j].label}</span>
+            <div class="track" aria-hidden="true"><i style={initial.rows[j].bar}></i></div>
+          </td></tr>)}</tbody>
+      </table>
+    </details>
+    <div class="profiles">{pair.map(c=><a data-airport hidden={!profiles[c]} href={profiles[c] && '/airports/'+profiles[c].slug+'/'}>{c} airport report →</a>)}</div>
+  </div>
+  <p>On time means leaving the gate less than 15 minutes late. Scheduled flights include cancellations. Measured departures have known departure timing and can still divert. Mean delay counts only departures at least 15 minutes late.</p>
+  <p>We pool counts across months. N/A means missing coverage or no qualifying flights. Airlines, routes and schedules differ, so these results cannot predict a particular trip.</p>
+  <small>Source · <a href={source.sourceUrl}>BTS Reporting Carrier On-Time Performance</a> · Extract dated {source.updated}</small>
+</section>
+<script>
+  import {seasonalView,selection,takeaway,value,type Board,type metrics} from '../lib/departures';
+  const root=document.querySelector<HTMLElement>('#compare');
+  if(root){
+    const board:Board=JSON.parse(root.dataset.board!);
+    const verified:string[]=JSON.parse(root.dataset.verified ?? '[]');
+    const [left,right,period]=root.querySelectorAll('select');
+    const choices=root.querySelector<HTMLElement>('#choices')!;
+    const title=root.querySelector<HTMLElement>('#pair-title')!;
+    const note=root.querySelector<HTMLElement>('#interpretation')!;
+    const share=root.querySelector<HTMLAnchorElement>('#share-pair')!;
+    const numbers=root.querySelector<HTMLElement>('#numbers')!;
+    function draw(update:boolean,invalid=false){
+      const pair=[left.value,right.value], index=period.selectedIndex;
+      const duplicate=pair[0]===pair[1];
+      numbers.hidden=share.hidden=duplicate;
+      title.textContent=pair.join(' vs ')+' · '+period.selectedOptions[0].text;
+      if(duplicate){note.textContent='Choose two different airports.';return}
+      note.textContent=(invalid?'Airport or period unavailable in this edition. Showing the default comparison. ':'')+takeaway(board,pair,index);
+      const result=seasonalView(board,pair,verified);
+      root!.querySelector('#lead-summary')!.textContent=result.summary;
+      root!.querySelector('.season-reading')!.textContent=result.context;
+      root!.querySelector('[data-scale]')!.textContent=String(result.scale);
+      root!.querySelectorAll('[data-gap]').forEach((el,i)=>el.textContent=result.rows[i].label);
+      root!.querySelectorAll('[data-count]').forEach((el,i)=>el.textContent=result.rows[Math.floor(i/2)].counts[i%2]);
+      root!.querySelectorAll<HTMLElement>('.track i').forEach((el,i)=>el.style.cssText=result.rows[i].bar);
+      root!.querySelectorAll('[data-season]').forEach((el,i)=>el.setAttribute('aria-pressed',String(i+1===index)));
+      root!.querySelectorAll('[data-code]').forEach((el,i)=>el.textContent=pair[i%2]);
+      root!.querySelectorAll<HTMLElement>('[data-side]').forEach(el=>{
+        const {side,key,index:fixed}=el.dataset;
+        el.textContent=value(board.airports[pair[Number(side)]][fixed?Number(fixed):index],key as typeof metrics[number][0]);
+      });
+      root!.querySelectorAll<HTMLElement>('[data-month]').forEach(row=>row.classList.toggle('selected',Number(row.dataset.month)===index));
+      root!.querySelectorAll<HTMLAnchorElement>('[data-airport]').forEach((a,i)=>{
+        const href=[left,right][i].selectedOptions[0].dataset.profile;
+        a.hidden=!href;
+        if(href) a.href=href;
+        a.textContent=pair[i]+' airport report →';
+      });
+      const url=new URL('/on-time/',location.origin);
+      url.search=new URLSearchParams({from:pair[0],vs:pair[1],month:period.value}).toString();
+      if(period.value==='year')url.searchParams.set('ending',board.labels.at(-1)!);
+      url.hash='compare';
+      share.href=url.href;
+      if(update) history.replaceState(null,'',url);
+    }
+    function restore(){
+      const {pair,index,invalid}=selection(board,new URLSearchParams(location.search));
+      [left.value,right.value]=pair;
+      period.selectedIndex=index;
+      draw(false,invalid);
+    }
+    choices.addEventListener('change',()=>draw(true));
+    choices.querySelectorAll<HTMLElement>('[data-pair]').forEach(button=>button.onclick=()=>{
+      [left.value,right.value]=button.dataset.pair!.split(' ');
+      draw(true);
+    });
+    choices.querySelector<HTMLElement>('#reverse')!.onclick=()=>{
+      [left.value,right.value]=[right.value,left.value];
+      draw(true);
+    };
+    root.querySelector<HTMLElement>('.month-help')!.hidden=false;
+    root.querySelectorAll<HTMLElement>('[data-static-month]').forEach(el=>el.hidden=true);
+    root.querySelectorAll<HTMLButtonElement>('[data-season]').forEach((button,i)=>{
+      button.hidden=false;
+      button.title='Select this month for the comparison above. Select again for the full period.';
+      button.onclick=()=>{
+        period.selectedIndex=period.selectedIndex===i+1?0:i+1;
+        draw(true);
+      };
+    });
+    restore();
+    choices.hidden=false;
+    window.addEventListener('pageshow',restore);
+  }
+</script>
+<style>
+  #compare{background:white;border:1px solid var(--border);border-top:4px solid var(--green);border-radius:9px;padding:clamp(10px,3vw,26px);margin:2rem 0}
+  p,summary,.profiles,.presets,.reading{margin:1rem 0}
+  .presets,.profiles{display:flex;flex-wrap:wrap;gap:8px}
+  .pickers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) minmax(210px,.7fr);gap:12px;margin-bottom:12px}
+  label,summary,button{font-weight:650;font-size:14px}
+  summary,button,select{cursor:pointer}
+  button,select{background:white;color:var(--navy);border:1px solid var(--border-strong);border-radius:6px;min-height:44px;padding:8px 12px}
+  button:hover,button:focus-visible,.selected>*{background:var(--green-soft)}
+  select{display:block;width:100%;margin-top:5px;font-size:16px}
+  .reading{background:var(--navy);color:white;padding:16px;border-radius:6px;line-height:1.55}
+  strong{display:block;margin-bottom:6px}
+  table{font-variant-numeric:tabular-nums;table-layout:fixed}
+  th,td{white-space:normal;text-align:right;padding:9px 5px;color:var(--navy);overflow-wrap:anywhere}
+  th:first-child{text-align:left;width:44%}
+  .consistency{font-size:14px;max-width:76ch}
+  .consistency strong{color:var(--green);font-size:16px}
+  .season-reading{font-weight:650;color:var(--navy)}
+  .season-reading:empty{display:none}
+  .month-help,.legend{font-size:14px;max-width:84ch}
+  .seasons th:first-child{width:17%}
+  .seasons th:last-child{width:37%;text-align:center}
+  .seasons td{font-weight:650}
+  .seasons small{display:block;color:var(--ink-secondary);font-size:12px;font-weight:400}
+  .seasons [data-leader]{text-align:center;font-size:13px}
+  .track{height:12px;background:#edf1f4;position:relative;margin:4px 0}
+  .track::after{content:"";position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1px solid var(--navy)}
+  .track i{position:absolute;height:100%;background:#11695a}
+  [data-season]{font-size:14px;color:var(--navy);padding:4px;border:1px solid var(--border);width:100%;max-width:105px}
+  [data-season][aria-pressed=true]{color:white;background:var(--navy)}
+  [data-season]:focus-visible{outline:3px solid #b45309;outline-offset:2px}
+  @media(max-width:650px){
+    .seasons th:first-child{width:20%}
+    .seasons th:last-child{width:30%}
+    .seasons :is(th,td){padding:8px 2px;font-size:12px;letter-spacing:normal}
+    .seasons small{font-size:11px}
+    .seasons [data-leader],[data-season]{font-size:12px}
+  }
+  tbody th{background:transparent;font:inherit;letter-spacing:normal;text-transform:none}
+  #numbers > table tbody tr:nth-child(-n+3) td{font-weight:700;color:var(--green)}
+  a{text-decoration:underline}
+  @media(max-width:800px){.pickers{grid-template-columns:minmax(0,1fr)}}
+  @media(max-width:420px){table{font-size:12px}th,td{padding:9px 2px}th:first-child{width:39%}}
+</style>

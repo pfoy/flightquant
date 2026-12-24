@@ -1,0 +1,48 @@
+{
+  "checked": "2026-12-14",
+  "issuer": "The Boeing Company",
+  "scope": "Commercial Airplanes",
+  "opening": {
+    "end":"2025-12-31",
+    "cumulativeFirm":{"737":13644,"767":1445,"777":1822,"777X":560,"787":2275},
+    "undelivered":{"737":4404,"767":94,"777":46,"777X":560,"787":1026}
+  },
+  "quarters": [
+    {
+      "end": "2026-03-31", "released": "2026-04-22",
+      "cumulativeFirm":{"737":13722,"767":1451,"777":1822,"777X":568,"787":2323},
+      "undelivered":{"737":4368,"767":94,"777":38,"777X":568,"787":1059},
+      "netOrders": 140, "deliveries": 143, "ytd": 143,
+      "byProgram": {"737":114,"767":6,"777":8,"787":15},
+      "ytdByProgram": {"737":114,"767":6,"777":8,"787":15},
+      "intercompany": {"737":1,"767":3},
+      "backlogUsdMillions": 575583, "cancellationsYtdUsdMillions": 933,
+      "results": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026391/a202603mar318kprex991.htm",
+      "filing": "https://www.sec.gov/Archives/edgar/data/12927/000162828026026458/ba-20260331.htm"
+    },
+    {
+      "end": "2026-06-30", "released": "2026-07-28",
+      "cumulativeFirm":{"737":13880,"767":1451,"777":1826,"777X":591,"787":2384},
+      "undelivered":{"737":4397,"767":84,"777":35,"777X":591,"787":1095},
+      "netOrders": 246, "deliveries": 171, "ytd": 314,
+      "byProgram": {"737":129,"767":10,"777":7,"787":25},
+      "ytdByProgram": {"737":243,"767":16,"777":15,"787":40},
+      "intercompany": {"737":2,"767":6},
+      "backlogUsdMillions": 596724, "cancellationsYtdUsdMillions": 2777,
+      "results": "https://www.sec.gov/Archives/edgar/data/12927/000162828026049929/a202606jun308kprex991.htm",
+      "filing": "https://www.sec.gov/Archives/edgar/data/12927/000162828026050038/ba-20260630.htm"
+    },
+    {
+      "end": "2026-09-30", "released": "2026-10-27",
+      "cumulativeFirm":{"737":14144,"767":1451,"777":1828,"777X":570,"787":2439},
+      "undelivered":{"737":4537,"767":74,"777":32,"777X":570,"787":1128},
+      "netOrders": 300, "deliveries": 161, "ytd": 475,
+      "byProgram": {"737":124,"767":10,"777":5,"787":22},
+      "ytdByProgram": {"737":367,"767":26,"777":20,"787":62},
+      "intercompany": {"737":1,"767":6},
+      "backlogUsdMillions": 611833, "cancellationsYtdUsdMillions": 3164,
+      "results": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067411/a202609sep308kprex991.htm",
+      "filing": "https://www.sec.gov/Archives/edgar/data/12927/000162828026067508/ba-20260930.htm"
+    }
+  ]
+}

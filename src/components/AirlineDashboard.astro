@@ -1,0 +1,163 @@
+---
+import data from '../data/issuerQuarters.json';
+import reports from '../data/operatorReports.json';
+import {airlineDashboard} from '../lib/airlineDashboard';
+const airlines=airlineDashboard(data,reports);
+const metrics=[
+  {key:'asm',title:'Available seat miles',unit:'million ASM',suffix:''},
+  {key:'casm',title:'Operating cost per seat mile',unit:'US cents per ASM',suffix:'¢'},
+  {key:'punctuality',title:'On-time arrivals',unit:'of scheduled flights',suffix:'%'},
+  {key:'cancellation',title:'Cancellations',unit:'of scheduled flights',suffix:'%'}
+] as const;
+const labels={asm:'ASM',expense:'Expense',income:'Operating income',revenue:'Revenue'};
+const num=(n:number|null)=>n===null?'Unavailable':n.toLocaleString('en-US');
+const signed=(n:number)=> (n>0?'+':'')+n;
+---
+<section id="dashboard" aria-labelledby="annual-title">
+  <p class="eyebrow">Two years in review · October 2024 – September 2026</p>
+  <h2 id="annual-title">How did capacity, costs and reliability change?</h2>
+  <p>Compare the 12 months ending each September. Each chart starts at zero and uses one scale across all four airlines. Changes use unrounded rates. “pp” means percentage points.</p>
+  <div class="legend"><span>Sep 2025</span><span>Sep 2026</span>
+    <label hidden>Show <select>{[["","All airlines"],...airlines.map(a=>[a.ticker,a.operator])].map(([value,label])=><option value={value}>{label}</option>)}</select></label>
+  </div>
+  {[0,2].map(start=><div>
+    <h3>{start===0?'Consolidated companies':'Domestic operating airlines'}</h3>
+    <p>{start===0?'Capacity includes empty seats. Cost includes fuel and special items across the company. We divide total operating expense by total seat miles.':'DOT counts the named operator’s scheduled domestic flights, excluding regional partners. On time means arriving less than 15 minutes late. These outcomes cannot explain changes in company costs.'}</p>
+    <div class="charts">
+      {metrics.slice(start,start+2).map(({key,title,unit,suffix})=>{
+        const max=Math.max(...airlines.flatMap(a=>[a.before[key]??0,a.after[key]??0]));
+        const format=(v:number|null)=>v===null?'Unavailable':(key==='asm'?num(v):v.toFixed(2))+suffix;
+        return <article>
+          <h4>{title}</h4><small>{unit}</small>
+          {airlines.map(a=>{
+            const x=a.before[key],y=a.after[key];
+            const delta=x===null||y===null?null:key==='asm'?100*(y-x)/x:y-x;
+            return <div data-airline={a.ticker} data-metric={key}>
+              <div class="name"><a href={'#audit-'+a.ticker}>{a.operator} · {start===0?a.ticker:a.code}</a>
+                <strong>{delta===null?'Unavailable':(delta>0?'+':'')+delta.toFixed(2)+(key==='asm'?'%':key==='casm'?'¢':' pp')}</strong>
+              </div>
+              {[x,y].map((v,i)=><div class="bar">
+                <span>{i?'2026':'2025'}</span><div aria-hidden="true"><i style={'width:'+(v===null||!max?0:v/max*100)+'%'}></i></div>
+                <b>{format(v)}</b>
+              </div>)}
+            </div>;
+          })}
+        </article>;
+      })}
+    </div>
+  </div>)}
+  <h3>Check the numbers</h3>
+  <p>The September comparisons sum four reported quarters per year. The separate calendar 2025 check compares quarterly sums with the original 10-K. Rounding can leave a difference of one million dollars or seat miles.</p>
+  {airlines.map(a=><details id={'audit-'+a.ticker} data-airline={a.ticker}>
+    <summary>{a.operator} · {a.ticker} financials and {a.code} flights</summary>
+    <div class="table-wrap" role="region" tabindex="0" aria-label={a.ticker+' rolling totals'}>
+      <table>
+        <caption>12 months ending September · operating expense and ASM in millions</caption>
+        <thead><tr>{['Year','ASM','Expense $','Scheduled','On time','Cancelled'].map(t=><th scope="col">{t}</th>)}</tr></thead>
+        <tbody>{[a.before,a.after].map((r,i)=><tr><th scope="row">{2025+i}</th>{[r.asm,r.expense,r.scheduled,r.onTime,r.cancelled].map(n=><td>{num(n)}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+    <div class="table-wrap" role="region" tabindex="0" aria-label={a.ticker+' annual reconciliation'}>
+      <table>
+        <caption>Calendar 2025 · millions · difference equals sum less filing</caption>
+        <thead><tr>{['Measure','Four quarters','10-K','Difference'].map(t=><th scope="col">{t}</th>)}</tr></thead>
+        <tbody>{a.bridge.map(b=><tr><th scope="row">{labels[b.key]}</th><td>{num(b.sum)}</td><td>{num(b.total)}</td><td>{b.gap===null?'Unavailable':signed(b.gap)}</td></tr>)}</tbody>
+      </table>
+    </div>
+    <p><a href={a.filing.url}>Original 10-K · {a.filing.filed}</a>
+      {a.amendment && <> · <a href={a.amendment.url}>10-K/A · {a.amendment.filed}</a> · {a.amendment.note}</>}
+    </p>
+    <h4>Revenue and margin · {a.ticker}</h4>
+    <p>Each rate uses four quarters of consolidated totals. Delta’s revenue includes third-party refinery sales.</p>
+    <div class="table-wrap" role="region" tabindex="0" aria-label={a.ticker+' revenue and margin'}>
+      <table>
+        <caption>Twelve months ending September 30</caption>
+        <thead><tr>{['Year','Revenue per ASM','Cost per ASM','Operating margin'].map(t=><th scope="col">{t}</th>)}</tr></thead>
+        <tbody>{[a.before,a.after].map(r=><tr>
+          <th scope="row">{r.year}</th>
+          {[r.rasm,r.casm].map(v=><td>{v===null?'Unavailable':v.toFixed(2)+'¢'}</td>)}
+          <td>{r.margin.toFixed(2)}%</td>
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <h4>Reconcile the September periods</h4>
+    <p>Subtract the first nine months from the full year, then add the next January through September. The difference is the chart’s four-quarter sum less this calculation. Separate rounding in each quarter can accumulate across a year.</p>
+    {[a.after,a.before].map(w=><div>
+      <div class="table-wrap" role="region" aria-label={a.ticker+' filing calculation through September '+w.year} tabindex="0">
+        <table>
+          <caption>Through September {w.year} · USD and ASM in millions</caption>
+          <thead><tr><th scope="col">Measure</th>
+            {[w.fy,w.before,w.after].map((r,i)=><th scope="col"><a href={r.filing.url}>{['FY','− Jan–Sep','+ Jan–Sep'][i]} {r.filing.end.slice(0,4)}</a></th>)}
+            <th scope="col">Calculated</th><th scope="col">Quarter sum</th><th scope="col">Difference</th>
+          </tr></thead>
+          <tbody>{w.reconciled.map(r=><tr>
+            <th scope="row">{labels[r.key]}</th>
+            {[w.fy[r.key],w.before[r.key],w.after[r.key],r.value,r.sum].map(v=><td>{num(v)}</td>)}
+            <td>{r.gap===null?'Unavailable':signed(r.gap)}</td>
+          </tr>)}</tbody>
+        </table>
+      </div>
+      <p>DOT Table 7A · {a.code} · 12 flight months</p>
+      <div class="months">{w.months.map(m=><a href={m.source}>{m.month}</a>)}</div>
+    </div>)}
+    <p>Quarterly inputs · select a company or operator row</p>
+    <div class="quarters">{a.quarters.map(q=><div>Q{q.quarter} {q.year} · <a href={'#'+a.ticker+'-'+q.id}>{a.ticker}</a> · <a href={'#'+a.code+'-'+q.id}>{a.code}</a></div>)}</div>
+  </details>)}
+</section>
+<script>
+  const panel=document.querySelector<HTMLElement>('#dashboard')!;
+  const select=panel.querySelector('select')!;
+  const filter=()=>panel.querySelectorAll<HTMLElement>('[data-airline]').forEach(row=>{
+    row.hidden=!!select.value && row.dataset.airline!==select.value;
+  });
+  function reveal(){
+    const detail=Array.from(panel.querySelectorAll('details')).find(d=>'#'+d.id===location.hash);
+    if(detail){
+      if(detail.hidden){select.value='';filter()}
+      detail.open=true;
+      detail.querySelector('summary')?.focus({preventScroll:true});
+      detail.scrollIntoView({block:'start'});
+    }
+  }
+  panel.querySelectorAll<HTMLAnchorElement>('a[href^="#audit-"]').forEach(a=>a.addEventListener('click',event=>{
+    if(a.hash===location.hash&&!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey){
+      event.preventDefault();
+      reveal();
+    }
+  }));
+  select.onchange=filter;
+  select.parentElement!.hidden=false;
+  filter();
+  reveal();
+  window.addEventListener('hashchange',reveal);
+  window.addEventListener('pageshow',()=>{filter();reveal()});
+</script>
+<style>
+  section,details{scroll-margin-top:7rem}
+  section{margin:2rem 0}
+  h3{margin:1.5rem 0 .4rem}
+  h4{margin:0;font-size:1.1rem}
+  p{max-width:80ch;margin:.65rem 0}
+  .legend,.name{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+  .legend{background:var(--navy);color:white;padding:12px 16px;border-radius:8px}
+  .legend span:before{content:'';display:inline-block;width:12px;height:12px;background:#a0b3c9;margin-right:6px}
+  .legend span+span:before{background:#45c2b1}
+  label{margin-left:auto}
+  select{font:inherit;min-height:44px;background:white;color:var(--navy);border-radius:5px;padding:0 6px}
+  .charts,.quarters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:16px}
+  article{background:white;border:1px solid var(--border);border-radius:8px;padding:clamp(12px,2vw,24px)}
+  .name{justify-content:space-between;font-size:14px;margin:12px 0 5px;padding-top:10px;border-top:1px solid var(--border)}
+  .bar{display:grid;grid-template-columns:40px 1fr 84px;gap:6px;align-items:center;font-size:14px;font-variant-numeric:tabular-nums}
+  b,td{text-align:right}
+  i{display:block;height:9px;background:#a0b3c9}
+  .bar+.bar i{background:#08776b}
+  summary{cursor:pointer;padding:12px 0;font-weight:650;border-top:1px solid var(--border)}
+  .months{display:flex;flex-wrap:wrap;gap:0 16px}
+  .months a{display:inline-flex;align-items:center;min-height:44px}
+  details h4{margin-top:1.5rem}
+  details{padding-bottom:.5rem}
+  caption{text-align:left;padding:.6rem 0}
+  .quarters{grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:8px}
+  a{text-decoration:underline}
+  :focus-visible{outline:3px solid var(--green);outline-offset:3px}
+</style>

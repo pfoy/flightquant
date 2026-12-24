@@ -1,0 +1,177 @@
+---
+interface Props {
+  site: string;
+  brand: string;
+  tagline: string;
+  placement?: 'home' | 'article';
+}
+const { site, brand, tagline, placement = 'home' } = Astro.props;
+const endpoint = 'https://portfolio-subscribe.dividendclock.workers.dev/subscribe';
+---
+<aside class={`pq-nl pq-nl-${placement}`} aria-label={`${brand} email briefing`}>
+  <div class="pq-nl-copy">
+    <div class="pq-nl-kicker">Free Briefing</div>
+    <h3 class="pq-nl-title">Get the {brand} Briefing</h3>
+    <p class="pq-nl-sub">{tagline} No spam, unsubscribe anytime.</p>
+  </div>
+  <form class="pq-nl-form" data-pq-nl data-site={site} data-placement={placement} data-endpoint={endpoint}>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="pq-nl-hp" />
+    <label class="pq-nl-sr" for={`pq-nl-email-${placement}`}>Email address</label>
+    <input
+      id={`pq-nl-email-${placement}`}
+      class="pq-nl-input"
+      type="email"
+      name="email"
+      required
+      autocomplete="email"
+      placeholder="you@example.com"
+    />
+    <button class="pq-nl-btn" type="submit">Subscribe</button>
+    <p class="pq-nl-msg" role="status" aria-live="polite"></p>
+  </form>
+</aside>
+
+<script is:inline>
+  (function () {
+    if (window.__pqNlBound) return;
+    window.__pqNlBound = true;
+    document.addEventListener('submit', function (ev) {
+      var form = ev.target && ev.target.closest ? ev.target.closest('form[data-pq-nl]') : null;
+      if (!form) return;
+      ev.preventDefault();
+      var btn = form.querySelector('.pq-nl-btn');
+      var msg = form.querySelector('.pq-nl-msg');
+      var emailEl = form.querySelector('input[name="email"]');
+      var hpEl = form.querySelector('input[name="website"]');
+      var email = (emailEl && emailEl.value || '').trim();
+      if (!email) return;
+      if (btn) { btn.disabled = true; btn.textContent = 'Joining...'; }
+      if (msg) { msg.textContent = ''; msg.className = 'pq-nl-msg'; }
+      fetch(form.getAttribute('data-endpoint'), {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          site: form.getAttribute('data-site'),
+          email: email,
+          path: window.location.pathname || '/',
+          placement: form.getAttribute('data-placement') || 'inline',
+          website: hpEl ? hpEl.value : ''
+        })
+      })
+        .then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d.ok, data: d }; }); })
+        .then(function (res) {
+          if (res.ok) {
+            if (msg) { msg.textContent = res.data.message || "You're subscribed!"; msg.className = 'pq-nl-msg pq-nl-ok'; }
+            if (emailEl) emailEl.value = '';
+            if (btn) btn.textContent = 'Subscribed';
+          } else {
+            if (msg) { msg.textContent = (res.data && res.data.error) || 'Please enter a valid email.'; msg.className = 'pq-nl-msg pq-nl-err'; }
+            if (btn) { btn.disabled = false; btn.textContent = 'Subscribe'; }
+          }
+        })
+        .catch(function () {
+          if (msg) { msg.textContent = 'Network error. Please try again.'; msg.className = 'pq-nl-msg pq-nl-err'; }
+          if (btn) { btn.disabled = false; btn.textContent = 'Subscribe'; }
+        });
+    });
+  })();
+</script>
+
+<style>
+  .pq-nl {
+    margin: 24px auto;
+    padding: 20px 24px;
+    border: 1px solid var(--line, #e2e8f0);
+    border-radius: 12px;
+    background: var(--surface, var(--paper-2, #f8fafc));
+    color: var(--ink, #0f172a);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    max-width: 1200px;
+  }
+  .pq-nl-article {
+    margin: 32px 0 8px;
+    max-width: 100%;
+  }
+  .pq-nl-copy { flex: 1 1 280px; min-width: 0; }
+  .pq-nl-kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent, #1d4ed8);
+    margin-bottom: 4px;
+  }
+  .pq-nl-title {
+    margin: 0 0 4px;
+    font-size: 18px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: var(--ink, #0f172a);
+  }
+  .pq-nl-sub {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--ink-2, var(--mute, #475569));
+  }
+  .pq-nl-form {
+    flex: 1 1 300px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    position: relative;
+  }
+  .pq-nl-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .pq-nl-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  .pq-nl-input {
+    flex: 1 1 190px;
+    min-width: 0;
+    height: 42px;
+    padding: 0 13px;
+    border-radius: 8px;
+    border: 1px solid var(--line-strong, var(--line, #cbd5e1));
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 14px;
+    font-family: inherit;
+    box-sizing: border-box;
+  }
+  .pq-nl-input:focus {
+    outline: 2px solid var(--accent, #1d4ed8);
+    outline-offset: 1px;
+  }
+  .pq-nl-btn {
+    height: 42px;
+    padding: 0 18px;
+    border-radius: 8px;
+    border: 0;
+    background: var(--ink, #0f172a);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .pq-nl-btn:hover { opacity: 0.9; }
+  .pq-nl-btn:disabled { opacity: 0.65; cursor: default; }
+  .pq-nl-msg {
+    flex: 1 0 100%;
+    margin: 2px 0 0;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 0;
+  }
+  .pq-nl-ok { color: #15803d; }
+  .pq-nl-err { color: #b91c1c; }
+  @media (max-width: 640px) {
+    .pq-nl { padding: 16px; }
+    .pq-nl-btn { width: 100%; }
+  }
+</style>

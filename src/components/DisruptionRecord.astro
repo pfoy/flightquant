@@ -1,0 +1,117 @@
+---
+import {currencies} from '../lib/receiptTotals';
+const events=[
+  ['Original departure','Origin'],['Original arrival','Destination'],
+  ['Notice from airline','Origin'],['Revised departure','Origin'],['Revised arrival','Destination'],
+  ['Your response','Origin'],['Actual departure','Origin'],['Actual arrival','Destination'],
+  ['Refund requested','Origin'],['Refund received','Origin']
+];
+const checklist=['Original ticket and schedule','Change or cancellation notice','Airline’s written explanation',
+  'Alternative offered and terms','Your response and timestamp','Actual arrival evidence',
+  'Itemized expense receipts','Refund or credit confirmation'];
+const decisions=['Undecided','Flew as delayed','Accepted rebooking','Accepted credit','Declined alternatives','Other'];
+const expenses=['Meal','Hotel','Ground transport','Other'];
+---
+<section id="trip-record" aria-labelledby="record-heading">
+  <p class="eyebrow">FlightQuant · Passenger record</p>
+  <h2 id="record-heading">Build a disruption timeline</h2>
+  <p class="screen">Use the local clock at the airport you select or enter UTC. Keep the date shown with each time, including after midnight. Leave unknown times blank. Write your flight and route on the printed copy.</p>
+  <p class="screen">This worksheet stays in the page. Keep names and booking codes off this sheet. Store original documents separately. Browser print leaves this worksheet blank. To include your entries, use “Print record or save PDF” before leaving. Check browser headers and footers before sharing a PDF. Clearing it leaves your separate trip check above unchanged.</p>
+  <p class="paper">Flight and route _______________________________________ &nbsp; Airline ___________________</p>
+  <noscript>Print this page for a blank worksheet. Enable JavaScript for expense totals and a dedicated print button.</noscript>
+  <button class="screen" hidden type="button" id="review-record" aria-controls="record-inputs" aria-pressed="false">Review print entries</button>
+  <div id="record-inputs">
+    <h3>Event times</h3>
+    {events.map(([event,clock])=>(
+      <div class="line" data-moment>
+        <strong>{event}</strong>
+        <label><span>Date</span><input aria-label={event+' date'} type="date" autocomplete="off"/></label>
+        <label><span>Time</span><input aria-label={event+' time'} type="time" autocomplete="off"/></label>
+        <label><span>Clock</span><select aria-label={event+' clock'} autocomplete="off">
+          {['Origin','Destination','UTC'].map(place=><option selected={place===clock}>{place}</option>)}
+        </select></label>
+        <span class="paper" data-copy>____________ · _______ · {clock}</span>
+      </div>
+    ))}
+    <div class="line" data-choice>
+      <strong>Travel decision</strong>
+      <label><span>Response</span><select aria-label="Travel decision" autocomplete="off">
+        {decisions.map(d=><option>{d}</option>)}
+      </select></label>
+      <span class="paper" data-copy>____________________________</span>
+    </div>
+    <h3>Expenses</h3>
+    <p class="screen" id="receipt-help">Enter one amount per receipt, such as 12.50. Use a period or comma for decimals and leave out thousands separators. USD, EUR, GBP and CAD are totaled separately. Keep other currencies on the original receipts. A recorded expense does not guarantee reimbursement.</p>
+    <div id="expenses">
+      {Array.from({length:4},(_,i)=>(
+        <div class="line expense" data-expense>
+          <label><span>Expense {i+1}</span><select aria-label={'Expense '+(i+1)+' category'} autocomplete="off">
+            {expenses.map(e=><option>{e}</option>)}
+          </select></label>
+          <label><span>Date</span><input aria-label={'Expense '+(i+1)+' date'} type="date" autocomplete="off"/></label>
+          <label><span>Currency</span><select aria-label={'Expense '+(i+1)+' currency'} autocomplete="off">
+            {currencies.map(c=><option>{c}</option>)}
+          </select></label>
+          <label><span>Amount</span><input aria-label={'Expense '+(i+1)+' amount'} aria-describedby="receipt-help" inputmode="decimal" autocomplete="off" type="text" spellcheck="false" maxlength="32"/></label>
+          <span class="paper" data-copy></span>
+        </div>
+      ))}
+    </div>
+    <button id="add-expense" type="button" hidden>Add another receipt</button>
+    <p id="expense-total" role="status"></p>
+    <h3>Evidence collected</h3>
+    <div class="evidence">{checklist.map(name=><label><input type="checkbox" autocomplete="off"/><span class="paper" data-check>[ ]</span>{name}</label>)}</div>
+  </div>
+  <div hidden id="record-actions">
+    <button type="button" id="print-record">Print record or save PDF</button>
+    <button type="button" id="clear-record">Clear worksheet</button>
+    <span role="status" id="record-status"></span>
+  </div>
+  <p class="paper">Personal record only. Keep original receipts. Figures are expenses recorded, not an award. FlightQuant · /calculators/flight-delay-compensation/</p>
+</section>
+<script>
+  import {initRecord} from '../lib/disruptionRecord';
+  initRecord(document,window);
+</script>
+<style>
+  #trip-record{margin:2rem 0;scroll-margin-top:6rem}
+  .paper{display:none}
+  .line{display:grid;grid-template-columns:1.3fr 1.1fr 1fr 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--border)}
+  .line label{min-width:0;font-size:.85rem}
+  .line input,.line select{display:block;width:100%;min-width:0;color:var(--ink);background:var(--surface);font:inherit;padding:8px;border:1px solid var(--border-strong);border-radius:6px;min-height:44px}
+  .line input[aria-invalid=true]{border:2px solid #ad3821}
+  .evidence{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:6px}
+  .evidence label{display:flex;align-items:center;gap:8px;min-height:44px}
+  .evidence input{width:20px;height:20px}
+  button{font:inherit;font-weight:650;padding:10px 16px;margin:12px 8px 0 0;background:var(--surface);color:var(--ink);border:1px solid var(--border-strong);border-radius:7px;cursor:pointer}
+  #print-record{background:#075747;color:white}
+  #expense-total{font-weight:650;font-variant-numeric:tabular-nums}
+  :is(input,select,button):focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  @media screen and (max-width:760px){.line{grid-template-columns:1fr 1fr}.line strong{grid-column:1/-1}}
+  @media screen and (max-width:400px){.line{grid-template-columns:1fr}}
+  #record-inputs[data-review=true] :is(.line label,.evidence input,.screen,button){display:none}
+  #record-inputs[data-review=true] .paper{display:inline}
+  #record-inputs[data-review=true] .line{display:flex;flex-wrap:wrap;justify-content:space-between}
+  .expense .paper:empty::after{content:"Category _____________ Date _______________ Currency ______ Amount __________"}
+  .line .paper{overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+  @media print{
+    :global(#check-rights),:global(body:not(.print-trip)) #trip-record :is([data-copy],[data-check],#expense-total),
+    :global(body:not(.print-trip)) .expense:nth-child(n+5){display:none!important}
+    :global(body:not(.print-trip)) .line::after{content:"____________________________"}
+    :global(body:not(.print-trip)) [data-moment]::after{content:"Date __________ Time ______ Clock ______"}
+    :global(body:not(.print-trip)) .expense::after{content:"Category __________ Date __________ Currency _____ Amount ______"}
+    :global(body:not(.print-trip)) .evidence label::before{content:"[ ]"}
+    :global(body.print-trip > :not(main)),:global(body.print-trip main > .container > :not(#trip-record)){display:none!important}
+    #trip-record{margin:0;color:#111;font:10pt/1.3 sans-serif;break-before:page}
+    :global(body.print-trip) #trip-record{break-before:auto}
+    #trip-record :is(h2,h3,p){margin:6pt 0;color:#111}
+    #trip-record h2{font-size:15pt}
+    #trip-record h3{font-size:12pt}
+    .screen,.line label,button,#record-actions,.evidence input,noscript{display:none!important}
+    .paper{display:inline}
+    .line{display:flex;justify-content:space-between;padding:4pt 0;border-bottom:1px solid #888;min-height:19pt;break-inside:avoid}
+    #trip-record h3{break-after:avoid}
+    .evidence{grid-template-columns:1fr 1fr;gap:3pt}
+    .evidence label{min-height:0;break-inside:avoid}
+  }
+</style>

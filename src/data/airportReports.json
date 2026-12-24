@@ -1,0 +1,2800 @@
+{
+  "reviewed": "2026-12-14",
+  "months": [
+    {
+      "month": "2025-09",
+      "airports": {
+        "ORD": {
+          "page": 23,
+          "arrival": 79.1,
+          "departure": 78.3,
+          "arrivals": 28858,
+          "departures": 28867
+        },
+        "DEN": {
+          "page": 24,
+          "arrival": 80.8,
+          "departure": 80.3,
+          "arrivals": 26546,
+          "departures": 26548
+        },
+        "DFW": {
+          "page": 23,
+          "arrival": 78.8,
+          "departure": 76,
+          "arrivals": 25638,
+          "departures": 25641
+        },
+        "ATL": {
+          "page": 23,
+          "arrival": 90.1,
+          "departure": 86.6,
+          "arrivals": 25850,
+          "departures": 25839
+        },
+        "LAX": {
+          "page": 25,
+          "arrival": 84.4,
+          "departure": 85.3,
+          "arrivals": 15264,
+          "departures": 15262
+        },
+        "SEA": {
+          "page": 26,
+          "arrival": 83.8,
+          "departure": 83.2,
+          "arrivals": 14563,
+          "departures": 14552
+        },
+        "CLT": {
+          "page": 23,
+          "arrival": 87.3,
+          "departure": 82.6,
+          "arrivals": 15204,
+          "departures": 15192
+        },
+        "PHX": {
+          "page": 26,
+          "arrival": 81.2,
+          "departure": 80.4,
+          "arrivals": 13785,
+          "departures": 13772
+        },
+        "LAS": {
+          "page": 25,
+          "arrival": 79.3,
+          "departure": 77.3,
+          "arrivals": 14405,
+          "departures": 14399
+        },
+        "SFO": {
+          "page": 26,
+          "arrival": 78.3,
+          "departure": 84.2,
+          "arrivals": 11829,
+          "departures": 11830
+        },
+        "BOS": {
+          "page": 23,
+          "arrival": 62.7,
+          "departure": 72.9,
+          "arrivals": 11596,
+          "departures": 11597
+        },
+        "DCA": {
+          "page": 27,
+          "arrival": 76.2,
+          "departure": 79.1,
+          "arrivals": 11822,
+          "departures": 11822
+        },
+        "MCO": {
+          "page": 25,
+          "arrival": 84.5,
+          "departure": 84.2,
+          "arrivals": 11258,
+          "departures": 11256
+        },
+        "LGA": {
+          "page": 25,
+          "arrival": 81.8,
+          "departure": 83.8,
+          "arrivals": 11386,
+          "departures": 11388
+        },
+        "MSP": {
+          "page": 25,
+          "arrival": 84.2,
+          "departure": 85.8,
+          "arrivals": 9565,
+          "departures": 9559
+        },
+        "DTW": {
+          "page": 24,
+          "arrival": 88.1,
+          "departure": 87.9,
+          "arrivals": 10006,
+          "departures": 10014
+        },
+        "SLC": {
+          "page": 26,
+          "arrival": 88.8,
+          "departure": 88.6,
+          "arrivals": 9319,
+          "departures": 9344
+        },
+        "PHL": {
+          "page": 26,
+          "arrival": 81.3,
+          "departure": 80.9,
+          "arrivals": 8217,
+          "departures": 8225
+        },
+        "EWR": {
+          "page": 25,
+          "arrival": 79.7,
+          "departure": 82.9,
+          "arrivals": 9941,
+          "departures": 9945
+        },
+        "IAH": {
+          "page": 24,
+          "arrival": 86.8,
+          "departure": 85.8,
+          "arrivals": 9489,
+          "departures": 9493
+        },
+        "BNA": {
+          "page": 25,
+          "arrival": 85.1,
+          "departure": 82.2,
+          "arrivals": 8687,
+          "departures": 8686
+        },
+        "SAN": {
+          "page": 26,
+          "arrival": 77.2,
+          "departure": 78.1,
+          "arrivals": 7875,
+          "departures": 7875
+        },
+        "JFK": {
+          "page": 25,
+          "arrival": 84.1,
+          "departure": 84,
+          "arrivals": 8568,
+          "departures": 8567
+        },
+        "MIA": {
+          "page": 25,
+          "arrival": 80.7,
+          "departure": 77.4,
+          "arrivals": 7564,
+          "departures": 7573
+        },
+        "BWI": {
+          "page": 23,
+          "arrival": 86.2,
+          "departure": 82.2,
+          "arrivals": 7965,
+          "departures": 7968
+        },
+        "AUS": {
+          "page": 23,
+          "arrival": 84.8,
+          "departure": 84.1,
+          "arrivals": 6886,
+          "departures": 6889
+        },
+        "FLL": {
+          "page": 24,
+          "arrival": 81.5,
+          "departure": 78.7,
+          "arrivals": 5672,
+          "departures": 5663
+        },
+        "MDW": {
+          "page": 23,
+          "arrival": 85.5,
+          "departure": 81.8,
+          "arrivals": 6462,
+          "departures": 6459
+        },
+        "PDX": {
+          "page": 26,
+          "arrival": 86,
+          "departure": 87,
+          "arrivals": 5275,
+          "departures": 5269
+        },
+        "DAL": {
+          "page": 23,
+          "arrival": 84,
+          "departure": 78.6,
+          "arrivals": 5520,
+          "departures": 5518
+        }
+      }
+    },
+    {
+      "month": "2025-10",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 73.8,
+          "departure": 76.6,
+          "arrivals": 31083,
+          "departures": 31096
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 81.3,
+          "departure": 80.4,
+          "arrivals": 27764,
+          "departures": 27763
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 78.6,
+          "departure": 75.3,
+          "arrivals": 27183,
+          "departures": 27182
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 85.6,
+          "departure": 82.3,
+          "arrivals": 27553,
+          "departures": 27556
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 80.6,
+          "departure": 81.2,
+          "arrivals": 16131,
+          "departures": 16122
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 80.5,
+          "departure": 81.4,
+          "arrivals": 13857,
+          "departures": 13859
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 85.5,
+          "departure": 80.4,
+          "arrivals": 16266,
+          "departures": 16273
+        },
+        "PHX": {
+          "page": 24,
+          "arrival": 78.2,
+          "departure": 76.5,
+          "arrivals": 16621,
+          "departures": 16620
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 77.6,
+          "departure": 73.8,
+          "arrivals": 15606,
+          "departures": 15597
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 72.3,
+          "departure": 80,
+          "arrivals": 12768,
+          "departures": 12774
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 63.4,
+          "departure": 70.7,
+          "arrivals": 12637,
+          "departures": 12647
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 74.8,
+          "departure": 78.2,
+          "arrivals": 12298,
+          "departures": 12273
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 77.6,
+          "departure": 77,
+          "arrivals": 13244,
+          "departures": 13245
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 68.4,
+          "departure": 75,
+          "arrivals": 12003,
+          "departures": 12002
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 87.4,
+          "departure": 86.4,
+          "arrivals": 9662,
+          "departures": 9657
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 85.9,
+          "departure": 86.3,
+          "arrivals": 10950,
+          "departures": 10950
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 86.6,
+          "departure": 86.7,
+          "arrivals": 9807,
+          "departures": 9841
+        },
+        "PHL": {
+          "page": 24,
+          "arrival": 78,
+          "departure": 78.2,
+          "arrivals": 9304,
+          "departures": 9306
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 71.4,
+          "departure": 79,
+          "arrivals": 10582,
+          "departures": 10578
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 81.5,
+          "departure": 82.5,
+          "arrivals": 10249,
+          "departures": 10247
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 75.3,
+          "departure": 71.9,
+          "arrivals": 9843,
+          "departures": 9841
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 72.6,
+          "departure": 73,
+          "arrivals": 8689,
+          "departures": 8687
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 79.4,
+          "departure": 80.2,
+          "arrivals": 8889,
+          "departures": 8928
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 80.2,
+          "departure": 79.1,
+          "arrivals": 8467,
+          "departures": 8457
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 82.7,
+          "departure": 76.2,
+          "arrivals": 8479,
+          "departures": 8475
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 78.1,
+          "departure": 76,
+          "arrivals": 7849,
+          "departures": 7845
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 78.2,
+          "departure": 79.1,
+          "arrivals": 6587,
+          "departures": 6591
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 81.6,
+          "departure": 77.8,
+          "arrivals": 6534,
+          "departures": 6536
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 80.5,
+          "departure": 84.7,
+          "arrivals": 5489,
+          "departures": 5493
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 78.2,
+          "departure": 71.5,
+          "arrivals": 6097,
+          "departures": 6100
+        }
+      }
+    },
+    {
+      "month": "2025-11",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 68.3,
+          "departure": 71.3,
+          "arrivals": 28717,
+          "departures": 28703
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 84,
+          "departure": 81.9,
+          "arrivals": 25295,
+          "departures": 25280
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 73.9,
+          "departure": 70.9,
+          "arrivals": 25034,
+          "departures": 25032
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 81.4,
+          "departure": 78.7,
+          "arrivals": 25871,
+          "departures": 25888
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 79.5,
+          "departure": 79.1,
+          "arrivals": 15422,
+          "departures": 15422
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 80.4,
+          "departure": 82.1,
+          "arrivals": 12610,
+          "departures": 12616
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 82.7,
+          "departure": 79.6,
+          "arrivals": 14937,
+          "departures": 14945
+        },
+        "PHX": {
+          "page": 23,
+          "arrival": 74.3,
+          "departure": 75.2,
+          "arrivals": 16912,
+          "departures": 16887
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 78.7,
+          "departure": 76.7,
+          "arrivals": 14437,
+          "departures": 14443
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 71.9,
+          "departure": 78.3,
+          "arrivals": 12032,
+          "departures": 12022
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 75.4,
+          "departure": 77.6,
+          "arrivals": 11388,
+          "departures": 11385
+        },
+        "DCA": {
+          "page": 24,
+          "arrival": 66.9,
+          "departure": 71.7,
+          "arrivals": 11593,
+          "departures": 11586
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 77.6,
+          "departure": 77.4,
+          "arrivals": 13198,
+          "departures": 13206
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 65.1,
+          "departure": 71.2,
+          "arrivals": 11580,
+          "departures": 11577
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 81.7,
+          "departure": 82.3,
+          "arrivals": 8802,
+          "departures": 8806
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 80.2,
+          "departure": 79.4,
+          "arrivals": 9894,
+          "departures": 9887
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 85.7,
+          "departure": 85.3,
+          "arrivals": 9164,
+          "departures": 9197
+        },
+        "PHL": {
+          "page": 23,
+          "arrival": 78.2,
+          "departure": 78.1,
+          "arrivals": 7489,
+          "departures": 7499
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 70.7,
+          "departure": 75.3,
+          "arrivals": 10429,
+          "departures": 10403
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 79.7,
+          "departure": 78.7,
+          "arrivals": 10024,
+          "departures": 10022
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 76.7,
+          "departure": 75,
+          "arrivals": 8846,
+          "departures": 8849
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 71.2,
+          "departure": 72.6,
+          "arrivals": 8241,
+          "departures": 8246
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 77.6,
+          "departure": 77.9,
+          "arrivals": 8620,
+          "departures": 8626
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 77.2,
+          "departure": 75.9,
+          "arrivals": 9272,
+          "departures": 9270
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 82.7,
+          "departure": 78.3,
+          "arrivals": 7722,
+          "departures": 7721
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 75.4,
+          "departure": 74.3,
+          "arrivals": 7351,
+          "departures": 7346
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 74.9,
+          "departure": 75,
+          "arrivals": 7617,
+          "departures": 7609
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 77.1,
+          "departure": 75.5,
+          "arrivals": 5622,
+          "departures": 5620
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 80.7,
+          "departure": 84.4,
+          "arrivals": 4978,
+          "departures": 4976
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 76.7,
+          "departure": 71.1,
+          "arrivals": 5799,
+          "departures": 5799
+        }
+      }
+    },
+    {
+      "month": "2025-12",
+      "airports": {
+        "ORD": {
+          "page": 23,
+          "arrival": 64.1,
+          "departure": 63.1,
+          "arrivals": 27772,
+          "departures": 27790
+        },
+        "DEN": {
+          "page": 24,
+          "arrival": 74.5,
+          "departure": 71.9,
+          "arrivals": 26007,
+          "departures": 26026
+        },
+        "DFW": {
+          "page": 23,
+          "arrival": 76.1,
+          "departure": 69.1,
+          "arrivals": 25769,
+          "departures": 25770
+        },
+        "ATL": {
+          "page": 23,
+          "arrival": 76.3,
+          "departure": 70.7,
+          "arrivals": 25781,
+          "departures": 25764
+        },
+        "LAX": {
+          "page": 25,
+          "arrival": 75.3,
+          "departure": 75.3,
+          "arrivals": 16073,
+          "departures": 16050
+        },
+        "SEA": {
+          "page": 26,
+          "arrival": 68.7,
+          "departure": 72,
+          "arrivals": 13016,
+          "departures": 13023
+        },
+        "CLT": {
+          "page": 23,
+          "arrival": 75.9,
+          "departure": 71.7,
+          "arrivals": 14969,
+          "departures": 14975
+        },
+        "PHX": {
+          "page": 26,
+          "arrival": 78.4,
+          "departure": 75.6,
+          "arrivals": 17668,
+          "departures": 17689
+        },
+        "LAS": {
+          "page": 25,
+          "arrival": 77.9,
+          "departure": 74.6,
+          "arrivals": 14537,
+          "departures": 14547
+        },
+        "SFO": {
+          "page": 26,
+          "arrival": 68.6,
+          "departure": 73.9,
+          "arrivals": 11983,
+          "departures": 11975
+        },
+        "BOS": {
+          "page": 23,
+          "arrival": 71.7,
+          "departure": 71.7,
+          "arrivals": 11243,
+          "departures": 11248
+        },
+        "DCA": {
+          "page": 27,
+          "arrival": 67,
+          "departure": 67.5,
+          "arrivals": 11310,
+          "departures": 11308
+        },
+        "MCO": {
+          "page": 25,
+          "arrival": 70.1,
+          "departure": 69,
+          "arrivals": 14279,
+          "departures": 14287
+        },
+        "LGA": {
+          "page": 25,
+          "arrival": 61.5,
+          "departure": 64.9,
+          "arrivals": 11363,
+          "departures": 11361
+        },
+        "MSP": {
+          "page": 25,
+          "arrival": 68,
+          "departure": 68.3,
+          "arrivals": 8863,
+          "departures": 8854
+        },
+        "DTW": {
+          "page": 24,
+          "arrival": 66.6,
+          "departure": 66.2,
+          "arrivals": 9936,
+          "departures": 9934
+        },
+        "SLC": {
+          "page": 26,
+          "arrival": 80.2,
+          "departure": 80.9,
+          "arrivals": 9733,
+          "departures": 9740
+        },
+        "PHL": {
+          "page": 25,
+          "arrival": 70.7,
+          "departure": 68.8,
+          "arrivals": 7477,
+          "departures": 7468
+        },
+        "EWR": {
+          "page": 25,
+          "arrival": 69.4,
+          "departure": 70.9,
+          "arrivals": 10687,
+          "departures": 10652
+        },
+        "IAH": {
+          "page": 24,
+          "arrival": 78.9,
+          "departure": 78.3,
+          "arrivals": 9971,
+          "departures": 9971
+        },
+        "BNA": {
+          "page": 25,
+          "arrival": 72.7,
+          "departure": 69.7,
+          "arrivals": 8774,
+          "departures": 8776
+        },
+        "SAN": {
+          "page": 26,
+          "arrival": 68.4,
+          "departure": 69.5,
+          "arrivals": 8229,
+          "departures": 8228
+        },
+        "JFK": {
+          "page": 25,
+          "arrival": 68.9,
+          "departure": 67.2,
+          "arrivals": 8852,
+          "departures": 8856
+        },
+        "MIA": {
+          "page": 25,
+          "arrival": 74.4,
+          "departure": 73.6,
+          "arrivals": 10122,
+          "departures": 10099
+        },
+        "BWI": {
+          "page": 23,
+          "arrival": 75.6,
+          "departure": 67.1,
+          "arrivals": 7863,
+          "departures": 7863
+        },
+        "AUS": {
+          "page": 23,
+          "arrival": 75.1,
+          "departure": 73.9,
+          "arrivals": 7526,
+          "departures": 7528
+        },
+        "FLL": {
+          "page": 24,
+          "arrival": 63.1,
+          "departure": 61.4,
+          "arrivals": 8909,
+          "departures": 8886
+        },
+        "MDW": {
+          "page": 23,
+          "arrival": 72.3,
+          "departure": 67.8,
+          "arrivals": 5736,
+          "departures": 5738
+        },
+        "PDX": {
+          "page": 26,
+          "arrival": 73.9,
+          "departure": 78.2,
+          "arrivals": 5118,
+          "departures": 5124
+        },
+        "DAL": {
+          "page": 23,
+          "arrival": 79.3,
+          "departure": 72,
+          "arrivals": 6069,
+          "departures": 6070
+        }
+      }
+    },
+    {
+      "month": "2026-01",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 67.9,
+          "departure": 67.9,
+          "arrivals": 25119,
+          "departures": 25131
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 82.1,
+          "departure": 79.9,
+          "arrivals": 24485,
+          "departures": 24484
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 71.6,
+          "departure": 66.2,
+          "arrivals": 24229,
+          "departures": 24229
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 78.2,
+          "departure": 74.9,
+          "arrivals": 24590,
+          "departures": 24595
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 78.5,
+          "departure": 78.9,
+          "arrivals": 14811,
+          "departures": 14815
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 79.6,
+          "departure": 78.5,
+          "arrivals": 11933,
+          "departures": 11927
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 72.9,
+          "departure": 70.5,
+          "arrivals": 14228,
+          "departures": 14222
+        },
+        "PHX": {
+          "page": 23,
+          "arrival": 79.4,
+          "departure": 78.4,
+          "arrivals": 16565,
+          "departures": 16564
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 80.1,
+          "departure": 78.5,
+          "arrivals": 13709,
+          "departures": 13695
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 76.8,
+          "departure": 79.6,
+          "arrivals": 11113,
+          "departures": 11113
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 71.3,
+          "departure": 72.3,
+          "arrivals": 10296,
+          "departures": 10298
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 65,
+          "departure": 67.9,
+          "arrivals": 11858,
+          "departures": 11858
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 73,
+          "departure": 71.7,
+          "arrivals": 13795,
+          "departures": 13786
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 73.3,
+          "departure": 74.9,
+          "arrivals": 11100,
+          "departures": 11099
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 76.3,
+          "departure": 74.7,
+          "arrivals": 8067,
+          "departures": 8055
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 69.6,
+          "departure": 68.2,
+          "arrivals": 9510,
+          "departures": 9518
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 82.7,
+          "departure": 83.4,
+          "arrivals": 9511,
+          "departures": 9515
+        },
+        "PHL": {
+          "page": 23,
+          "arrival": 70.9,
+          "departure": 71.7,
+          "arrivals": 7042,
+          "departures": 7049
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 76,
+          "departure": 75.3,
+          "arrivals": 10025,
+          "departures": 9977
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 83.2,
+          "departure": 82.1,
+          "arrivals": 9654,
+          "departures": 9656
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 77.8,
+          "departure": 75.6,
+          "arrivals": 7850,
+          "departures": 7853
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 75.5,
+          "departure": 78,
+          "arrivals": 7407,
+          "departures": 7406
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 70.1,
+          "departure": 71.4,
+          "arrivals": 8020,
+          "departures": 8022
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 72.6,
+          "departure": 70.1,
+          "arrivals": 10435,
+          "departures": 10439
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 80.6,
+          "departure": 76.1,
+          "arrivals": 6932,
+          "departures": 6934
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 77.8,
+          "departure": 77.5,
+          "arrivals": 6707,
+          "departures": 6707
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 67.6,
+          "departure": 65.3,
+          "arrivals": 8596,
+          "departures": 8607
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 80.8,
+          "departure": 79.8,
+          "arrivals": 4854,
+          "departures": 4848
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 82.3,
+          "departure": 83.9,
+          "arrivals": 4543,
+          "departures": 4537
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 80.5,
+          "departure": 74.9,
+          "arrivals": 5470,
+          "departures": 5470
+        }
+      }
+    },
+    {
+      "month": "2026-02",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 76.7,
+          "departure": 76.8,
+          "arrivals": 25535,
+          "departures": 25538
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 81.7,
+          "departure": 79.5,
+          "arrivals": 23037,
+          "departures": 23046
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 81.9,
+          "departure": 75.6,
+          "arrivals": 22011,
+          "departures": 22019
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 83.7,
+          "departure": 80.5,
+          "arrivals": 23020,
+          "departures": 23024
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 79.4,
+          "departure": 79.1,
+          "arrivals": 13677,
+          "departures": 13687
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 84.1,
+          "departure": 83.3,
+          "arrivals": 10997,
+          "departures": 11000
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 79.6,
+          "departure": 74.8,
+          "arrivals": 13186,
+          "departures": 13192
+        },
+        "PHX": {
+          "page": 23,
+          "arrival": 82.8,
+          "departure": 80.1,
+          "arrivals": 15649,
+          "departures": 15656
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 81.8,
+          "departure": 79.4,
+          "arrivals": 12883,
+          "departures": 12886
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 73.4,
+          "departure": 78.3,
+          "arrivals": 10320,
+          "departures": 10316
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 69.1,
+          "departure": 69.9,
+          "arrivals": 10233,
+          "departures": 10232
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 63.6,
+          "departure": 67.3,
+          "arrivals": 10996,
+          "departures": 10996
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 75.5,
+          "departure": 71.9,
+          "arrivals": 13336,
+          "departures": 13339
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 70.4,
+          "departure": 72.8,
+          "arrivals": 10307,
+          "departures": 10307
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 81.2,
+          "departure": 80.8,
+          "arrivals": 7920,
+          "departures": 7923
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 76.9,
+          "departure": 75.9,
+          "arrivals": 9117,
+          "departures": 9122
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 84.2,
+          "departure": 83.3,
+          "arrivals": 9172,
+          "departures": 9167
+        },
+        "PHL": {
+          "page": 23,
+          "arrival": 73.6,
+          "departure": 75.2,
+          "arrivals": 6687,
+          "departures": 6686
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 73.9,
+          "departure": 75,
+          "arrivals": 9288,
+          "departures": 9244
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 87.3,
+          "departure": 84.5,
+          "arrivals": 8973,
+          "departures": 8976
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 80.6,
+          "departure": 76.4,
+          "arrivals": 7547,
+          "departures": 7542
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 78.6,
+          "departure": 78.9,
+          "arrivals": 7008,
+          "departures": 7008
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 69.3,
+          "departure": 70,
+          "arrivals": 7454,
+          "departures": 7458
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 78.4,
+          "departure": 76,
+          "arrivals": 9304,
+          "departures": 9304
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 78.3,
+          "departure": 74.2,
+          "arrivals": 6551,
+          "departures": 6552
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 82.5,
+          "departure": 79.5,
+          "arrivals": 6473,
+          "departures": 6471
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 70.1,
+          "departure": 65.2,
+          "arrivals": 8256,
+          "departures": 8251
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 80.7,
+          "departure": 78.1,
+          "arrivals": 4537,
+          "departures": 4537
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 84.5,
+          "departure": 85.7,
+          "arrivals": 4177,
+          "departures": 4182
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 83,
+          "departure": 74.7,
+          "arrivals": 5162,
+          "departures": 5163
+        }
+      }
+    },
+    {
+      "month": "2026-03",
+      "airports": {
+        "ORD": {
+          "page": 23,
+          "arrival": 63.7,
+          "departure": 65,
+          "arrivals": 31373,
+          "departures": 31373
+        },
+        "DEN": {
+          "page": 24,
+          "arrival": 77.8,
+          "departure": 73.5,
+          "arrivals": 27087,
+          "departures": 27089
+        },
+        "DFW": {
+          "page": 23,
+          "arrival": 76.5,
+          "departure": 69.2,
+          "arrivals": 26005,
+          "departures": 26008
+        },
+        "ATL": {
+          "page": 23,
+          "arrival": 76.1,
+          "departure": 72.4,
+          "arrivals": 26662,
+          "departures": 26669
+        },
+        "LAX": {
+          "page": 25,
+          "arrival": 82.3,
+          "departure": 80.3,
+          "arrivals": 16089,
+          "departures": 16088
+        },
+        "SEA": {
+          "page": 26,
+          "arrival": 75.1,
+          "departure": 75.1,
+          "arrivals": 12832,
+          "departures": 12830
+        },
+        "CLT": {
+          "page": 23,
+          "arrival": 78.3,
+          "departure": 72,
+          "arrivals": 15288,
+          "departures": 15278
+        },
+        "PHX": {
+          "page": 25,
+          "arrival": 81.4,
+          "departure": 76.7,
+          "arrivals": 19268,
+          "departures": 19277
+        },
+        "LAS": {
+          "page": 25,
+          "arrival": 79.7,
+          "departure": 74.9,
+          "arrivals": 15159,
+          "departures": 15169
+        },
+        "SFO": {
+          "page": 26,
+          "arrival": 82.1,
+          "departure": 82.6,
+          "arrivals": 12174,
+          "departures": 12171
+        },
+        "BOS": {
+          "page": 23,
+          "arrival": 71.2,
+          "departure": 74.2,
+          "arrivals": 12294,
+          "departures": 12299
+        },
+        "DCA": {
+          "page": 27,
+          "arrival": 62.3,
+          "departure": 64.7,
+          "arrivals": 12202,
+          "departures": 12204
+        },
+        "MCO": {
+          "page": 25,
+          "arrival": 67.7,
+          "departure": 65.3,
+          "arrivals": 15493,
+          "departures": 15497
+        },
+        "LGA": {
+          "page": 25,
+          "arrival": 54,
+          "departure": 60.4,
+          "arrivals": 11658,
+          "departures": 11660
+        },
+        "MSP": {
+          "page": 25,
+          "arrival": 75.2,
+          "departure": 74.1,
+          "arrivals": 9600,
+          "departures": 9608
+        },
+        "DTW": {
+          "page": 24,
+          "arrival": 70.4,
+          "departure": 70.1,
+          "arrivals": 10705,
+          "departures": 10701
+        },
+        "SLC": {
+          "page": 26,
+          "arrival": 83.4,
+          "departure": 83.8,
+          "arrivals": 10626,
+          "departures": 10632
+        },
+        "PHL": {
+          "page": 25,
+          "arrival": 71.4,
+          "departure": 73.7,
+          "arrivals": 7782,
+          "departures": 7778
+        },
+        "EWR": {
+          "page": 25,
+          "arrival": 72.4,
+          "departure": 75,
+          "arrivals": 10825,
+          "departures": 10755
+        },
+        "IAH": {
+          "page": 24,
+          "arrival": 76.5,
+          "departure": 74.3,
+          "arrivals": 10496,
+          "departures": 10492
+        },
+        "BNA": {
+          "page": 25,
+          "arrival": 72.4,
+          "departure": 67.7,
+          "arrivals": 9622,
+          "departures": 9623
+        },
+        "SAN": {
+          "page": 26,
+          "arrival": 78.6,
+          "departure": 77.1,
+          "arrivals": 8544,
+          "departures": 8547
+        },
+        "JFK": {
+          "page": 25,
+          "arrival": 73.1,
+          "departure": 75.4,
+          "arrivals": 8400,
+          "departures": 8392
+        },
+        "MIA": {
+          "page": 25,
+          "arrival": 71.9,
+          "departure": 66.7,
+          "arrivals": 10448,
+          "departures": 10460
+        },
+        "BWI": {
+          "page": 23,
+          "arrival": 72.8,
+          "departure": 63.8,
+          "arrivals": 7799,
+          "departures": 7803
+        },
+        "AUS": {
+          "page": 23,
+          "arrival": 75.5,
+          "departure": 71.6,
+          "arrivals": 7978,
+          "departures": 7973
+        },
+        "FLL": {
+          "page": 24,
+          "arrival": 58.4,
+          "departure": 55.8,
+          "arrivals": 9915,
+          "departures": 9928
+        },
+        "MDW": {
+          "page": 23,
+          "arrival": 66.6,
+          "departure": 60,
+          "arrivals": 6513,
+          "departures": 6508
+        },
+        "PDX": {
+          "page": 26,
+          "arrival": 79.4,
+          "departure": 83.2,
+          "arrivals": 5111,
+          "departures": 5113
+        },
+        "DAL": {
+          "page": 23,
+          "arrival": 75.1,
+          "departure": 65,
+          "arrivals": 6222,
+          "departures": 6221
+        }
+      }
+    },
+    {
+      "month": "2026-04",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 70.4,
+          "departure": 70.9,
+          "arrivals": 33199,
+          "departures": 33206
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 83.5,
+          "departure": 81.2,
+          "arrivals": 25350,
+          "departures": 25345
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 77.8,
+          "departure": 72.1,
+          "arrivals": 25674,
+          "departures": 25686
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 85.1,
+          "departure": 82.1,
+          "arrivals": 26599,
+          "departures": 26607
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 80.4,
+          "departure": 80.7,
+          "arrivals": 15730,
+          "departures": 15732
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 85.1,
+          "departure": 84.4,
+          "arrivals": 12867,
+          "departures": 12864
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 85.1,
+          "departure": 78.4,
+          "arrivals": 15399,
+          "departures": 15396
+        },
+        "PHX": {
+          "page": 23,
+          "arrival": 81.4,
+          "departure": 77.9,
+          "arrivals": 17675,
+          "departures": 17679
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 76.9,
+          "departure": 73.9,
+          "arrivals": 14680,
+          "departures": 14672
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 59.3,
+          "departure": 72.9,
+          "arrivals": 12413,
+          "departures": 12401
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 75.5,
+          "departure": 79.5,
+          "arrivals": 12628,
+          "departures": 12626
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 75.2,
+          "departure": 75.8,
+          "arrivals": 11804,
+          "departures": 11802
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 78.8,
+          "departure": 77.2,
+          "arrivals": 14619,
+          "departures": 14604
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 72.8,
+          "departure": 77.3,
+          "arrivals": 11444,
+          "departures": 11443
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 85.1,
+          "departure": 85.1,
+          "arrivals": 9637,
+          "departures": 9639
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 81.9,
+          "departure": 82.7,
+          "arrivals": 10411,
+          "departures": 10417
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 85.9,
+          "departure": 85.8,
+          "arrivals": 9876,
+          "departures": 9877
+        },
+        "PHL": {
+          "page": 23,
+          "arrival": 81,
+          "departure": 80,
+          "arrivals": 8693,
+          "departures": 8692
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 84.8,
+          "departure": 85.5,
+          "arrivals": 10420,
+          "departures": 10358
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 81.3,
+          "departure": 80.8,
+          "arrivals": 10013,
+          "departures": 10022
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 78.9,
+          "departure": 75.4,
+          "arrivals": 9615,
+          "departures": 9617
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 76,
+          "departure": 76.5,
+          "arrivals": 8507,
+          "departures": 8505
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 81.8,
+          "departure": 83.8,
+          "arrivals": 8251,
+          "departures": 8254
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 80.9,
+          "departure": 76.5,
+          "arrivals": 9552,
+          "departures": 9556
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 82.2,
+          "departure": 75.5,
+          "arrivals": 8043,
+          "departures": 8041
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 79.5,
+          "departure": 76.9,
+          "arrivals": 7645,
+          "departures": 7647
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 71.9,
+          "departure": 70.2,
+          "arrivals": 8615,
+          "departures": 8610
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 78.3,
+          "departure": 76.4,
+          "arrivals": 6281,
+          "departures": 6282
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 84,
+          "departure": 85.1,
+          "arrivals": 5037,
+          "departures": 5040
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 77,
+          "departure": 67.5,
+          "arrivals": 5965,
+          "departures": 5965
+        }
+      }
+    },
+    {
+      "month": "2026-05",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 77.5,
+          "departure": 75.9,
+          "arrivals": 33737,
+          "departures": 33733
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 79.9,
+          "departure": 75.9,
+          "arrivals": 27402,
+          "departures": 27406
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 74.2,
+          "departure": 68.7,
+          "arrivals": 27429,
+          "departures": 27419
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 79.8,
+          "departure": 76.9,
+          "arrivals": 27532,
+          "departures": 27535
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 80.1,
+          "departure": 79.2,
+          "arrivals": 16311,
+          "departures": 16317
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 81.9,
+          "departure": 79.8,
+          "arrivals": 14569,
+          "departures": 14564
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 83.3,
+          "departure": 76.5,
+          "arrivals": 15771,
+          "departures": 15778
+        },
+        "PHX": {
+          "page": 24,
+          "arrival": 79.7,
+          "departure": 74.5,
+          "arrivals": 17335,
+          "departures": 17337
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 75.7,
+          "departure": 69.9,
+          "arrivals": 14581,
+          "departures": 14585
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 53.3,
+          "departure": 67.7,
+          "arrivals": 13147,
+          "departures": 13114
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 79.2,
+          "departure": 81.5,
+          "arrivals": 12702,
+          "departures": 12694
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 74.1,
+          "departure": 75.2,
+          "arrivals": 12159,
+          "departures": 12158
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 78,
+          "departure": 74.9,
+          "arrivals": 12953,
+          "departures": 12958
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 74.7,
+          "departure": 76.6,
+          "arrivals": 11375,
+          "departures": 11375
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 84.8,
+          "departure": 83.1,
+          "arrivals": 10400,
+          "departures": 10400
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 81.6,
+          "departure": 80.3,
+          "arrivals": 10120,
+          "departures": 10112
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 85.4,
+          "departure": 84.9,
+          "arrivals": 10146,
+          "departures": 10146
+        },
+        "PHL": {
+          "page": 24,
+          "arrival": 80.6,
+          "departure": 79.9,
+          "arrivals": 9255,
+          "departures": 9251
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 86.7,
+          "departure": 86.4,
+          "arrivals": 10332,
+          "departures": 10300
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 76.5,
+          "departure": 75.1,
+          "arrivals": 10109,
+          "departures": 10105
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 71.9,
+          "departure": 65.2,
+          "arrivals": 9814,
+          "departures": 9814
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 73,
+          "departure": 73.8,
+          "arrivals": 8946,
+          "departures": 8947
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 82.5,
+          "departure": 83,
+          "arrivals": 8536,
+          "departures": 8535
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 79,
+          "departure": 75.5,
+          "arrivals": 9299,
+          "departures": 9296
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 79.9,
+          "departure": 71.3,
+          "arrivals": 8163,
+          "departures": 8161
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 72.5,
+          "departure": 70.8,
+          "arrivals": 7829,
+          "departures": 7831
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 74.5,
+          "departure": 74.2,
+          "arrivals": 6428,
+          "departures": 6437
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 73.7,
+          "departure": 68.3,
+          "arrivals": 6266,
+          "departures": 6269
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 82.1,
+          "departure": 83.7,
+          "arrivals": 5534,
+          "departures": 5535
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 68.6,
+          "departure": 56.8,
+          "arrivals": 6141,
+          "departures": 6141
+        }
+      }
+    },
+    {
+      "month": "2026-06",
+      "airports": {
+        "ORD": {
+          "page": 23,
+          "arrival": 71.3,
+          "departure": 70.8,
+          "arrivals": 31369,
+          "departures": 31374
+        },
+        "DEN": {
+          "page": 24,
+          "arrival": 72.4,
+          "departure": 68.5,
+          "arrivals": 28634,
+          "departures": 28634
+        },
+        "DFW": {
+          "page": 23,
+          "arrival": 67.2,
+          "departure": 59.1,
+          "arrivals": 27815,
+          "departures": 27815
+        },
+        "ATL": {
+          "page": 23,
+          "arrival": 81.9,
+          "departure": 78.3,
+          "arrivals": 26959,
+          "departures": 26961
+        },
+        "LAX": {
+          "page": 25,
+          "arrival": 74.9,
+          "departure": 74.5,
+          "arrivals": 16670,
+          "departures": 16664
+        },
+        "SEA": {
+          "page": 26,
+          "arrival": 76.9,
+          "departure": 74,
+          "arrivals": 15394,
+          "departures": 15402
+        },
+        "CLT": {
+          "page": 23,
+          "arrival": 78,
+          "departure": 69.4,
+          "arrivals": 15082,
+          "departures": 15079
+        },
+        "PHX": {
+          "page": 26,
+          "arrival": 73.5,
+          "departure": 69.2,
+          "arrivals": 15687,
+          "departures": 15685
+        },
+        "LAS": {
+          "page": 25,
+          "arrival": 70,
+          "departure": 63.4,
+          "arrivals": 13707,
+          "departures": 13704
+        },
+        "SFO": {
+          "page": 26,
+          "arrival": 48.3,
+          "departure": 63.3,
+          "arrivals": 13452,
+          "departures": 13415
+        },
+        "BOS": {
+          "page": 23,
+          "arrival": 74.4,
+          "departure": 77,
+          "arrivals": 12690,
+          "departures": 12683
+        },
+        "DCA": {
+          "page": 27,
+          "arrival": 67.7,
+          "departure": 68.1,
+          "arrivals": 11952,
+          "departures": 11953
+        },
+        "MCO": {
+          "page": 25,
+          "arrival": 72.3,
+          "departure": 70.3,
+          "arrivals": 12538,
+          "departures": 12541
+        },
+        "LGA": {
+          "page": 25,
+          "arrival": 69.8,
+          "departure": 73.2,
+          "arrivals": 10878,
+          "departures": 10877
+        },
+        "MSP": {
+          "page": 25,
+          "arrival": 79.4,
+          "departure": 78.8,
+          "arrivals": 10496,
+          "departures": 10491
+        },
+        "DTW": {
+          "page": 24,
+          "arrival": 79,
+          "departure": 78,
+          "arrivals": 9863,
+          "departures": 9869
+        },
+        "SLC": {
+          "page": 26,
+          "arrival": 82.1,
+          "departure": 81.3,
+          "arrivals": 10080,
+          "departures": 10084
+        },
+        "PHL": {
+          "page": 26,
+          "arrival": 75,
+          "departure": 72,
+          "arrivals": 9704,
+          "departures": 9707
+        },
+        "EWR": {
+          "page": 25,
+          "arrival": 77.1,
+          "departure": 80.1,
+          "arrivals": 9943,
+          "departures": 9967
+        },
+        "IAH": {
+          "page": 24,
+          "arrival": 73.6,
+          "departure": 70.3,
+          "arrivals": 9902,
+          "departures": 9903
+        },
+        "BNA": {
+          "page": 25,
+          "arrival": 69.3,
+          "departure": 61.3,
+          "arrivals": 9728,
+          "departures": 9725
+        },
+        "SAN": {
+          "page": 26,
+          "arrival": 64.8,
+          "departure": 65.4,
+          "arrivals": 8996,
+          "departures": 8996
+        },
+        "JFK": {
+          "page": 25,
+          "arrival": 74.1,
+          "departure": 76,
+          "arrivals": 8752,
+          "departures": 8750
+        },
+        "MIA": {
+          "page": 25,
+          "arrival": 76.9,
+          "departure": 74,
+          "arrivals": 8797,
+          "departures": 8797
+        },
+        "BWI": {
+          "page": 23,
+          "arrival": 75.4,
+          "departure": 64.7,
+          "arrivals": 8047,
+          "departures": 8045
+        },
+        "AUS": {
+          "page": 23,
+          "arrival": 68.4,
+          "departure": 66,
+          "arrivals": 7880,
+          "departures": 7879
+        },
+        "FLL": {
+          "page": 24,
+          "arrival": 73.9,
+          "departure": 73.2,
+          "arrivals": 6081,
+          "departures": 6077
+        },
+        "MDW": {
+          "page": 23,
+          "arrival": 68.8,
+          "departure": 59.4,
+          "arrivals": 6938,
+          "departures": 6937
+        },
+        "PDX": {
+          "page": 26,
+          "arrival": 75.8,
+          "departure": 77.5,
+          "arrivals": 6019,
+          "departures": 6024
+        },
+        "DAL": {
+          "page": 23,
+          "arrival": 62.6,
+          "departure": 50.2,
+          "arrivals": 6022,
+          "departures": 6025
+        }
+      }
+    },
+    {
+      "month": "2026-07",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 70.1,
+          "departure": 68.8,
+          "arrivals": 33007,
+          "departures": 33010
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 73.9,
+          "departure": 68.3,
+          "arrivals": 29500,
+          "departures": 29503
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 73.9,
+          "departure": 63.9,
+          "arrivals": 28623,
+          "departures": 28623
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 69.5,
+          "departure": 64.9,
+          "arrivals": 28064,
+          "departures": 28068
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 74.6,
+          "departure": 73.6,
+          "arrivals": 17450,
+          "departures": 17454
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 76,
+          "departure": 73,
+          "arrivals": 16216,
+          "departures": 16214
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 71,
+          "departure": 60.3,
+          "arrivals": 15544,
+          "departures": 15548
+        },
+        "PHX": {
+          "page": 24,
+          "arrival": 73.6,
+          "departure": 69.7,
+          "arrivals": 16092,
+          "departures": 16096
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 73.1,
+          "departure": 66,
+          "arrivals": 14319,
+          "departures": 14315
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 51.9,
+          "departure": 63.8,
+          "arrivals": 13874,
+          "departures": 13841
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 62.4,
+          "departure": 65.6,
+          "arrivals": 13277,
+          "departures": 13277
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 58.1,
+          "departure": 58.8,
+          "arrivals": 12115,
+          "departures": 12115
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 64.5,
+          "departure": 63.6,
+          "arrivals": 13137,
+          "departures": 13136
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 58.6,
+          "departure": 61.7,
+          "arrivals": 11173,
+          "departures": 11169
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 76.6,
+          "departure": 76,
+          "arrivals": 10990,
+          "departures": 10990
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 72.9,
+          "departure": 70,
+          "arrivals": 10450,
+          "departures": 10449
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 81.2,
+          "departure": 80.1,
+          "arrivals": 10374,
+          "departures": 10368
+        },
+        "PHL": {
+          "page": 24,
+          "arrival": 63.6,
+          "departure": 61.3,
+          "arrivals": 10011,
+          "departures": 10012
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 62.7,
+          "departure": 67.1,
+          "arrivals": 10074,
+          "departures": 10116
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 74.9,
+          "departure": 72.4,
+          "arrivals": 10240,
+          "departures": 10244
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 65.7,
+          "departure": 59,
+          "arrivals": 10099,
+          "departures": 10098
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 64.3,
+          "departure": 65.3,
+          "arrivals": 9345,
+          "departures": 9345
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 58.6,
+          "departure": 59.4,
+          "arrivals": 9181,
+          "departures": 9185
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 68.7,
+          "departure": 63.6,
+          "arrivals": 9203,
+          "departures": 9204
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 67.4,
+          "departure": 57.7,
+          "arrivals": 8488,
+          "departures": 8485
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 67.9,
+          "departure": 65.6,
+          "arrivals": 8178,
+          "departures": 8177
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 62.6,
+          "departure": 60.5,
+          "arrivals": 7154,
+          "departures": 7161
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 68.4,
+          "departure": 57.4,
+          "arrivals": 7279,
+          "departures": 7279
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 77.3,
+          "departure": 78.6,
+          "arrivals": 6306,
+          "departures": 6304
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 68.9,
+          "departure": 57.5,
+          "arrivals": 6237,
+          "departures": 6237
+        }
+      }
+    },
+    {
+      "month": "2026-08",
+      "airports": {
+        "ORD": {
+          "page": 21,
+          "arrival": 65.8,
+          "departure": 66.5,
+          "arrivals": 33182,
+          "departures": 33187
+        },
+        "DEN": {
+          "page": 22,
+          "arrival": 68.3,
+          "departure": 66,
+          "arrivals": 28552,
+          "departures": 28557
+        },
+        "DFW": {
+          "page": 21,
+          "arrival": 79.2,
+          "departure": 70.4,
+          "arrivals": 27357,
+          "departures": 27347
+        },
+        "ATL": {
+          "page": 21,
+          "arrival": 77.4,
+          "departure": 74.2,
+          "arrivals": 27226,
+          "departures": 27221
+        },
+        "LAX": {
+          "page": 23,
+          "arrival": 74.6,
+          "departure": 77.5,
+          "arrivals": 16490,
+          "departures": 16494
+        },
+        "SEA": {
+          "page": 24,
+          "arrival": 73,
+          "departure": 70.9,
+          "arrivals": 15909,
+          "departures": 15908
+        },
+        "CLT": {
+          "page": 21,
+          "arrival": 75.1,
+          "departure": 66.2,
+          "arrivals": 15122,
+          "departures": 15125
+        },
+        "PHX": {
+          "page": 24,
+          "arrival": 76.8,
+          "departure": 75,
+          "arrivals": 14767,
+          "departures": 14757
+        },
+        "LAS": {
+          "page": 23,
+          "arrival": 70.9,
+          "departure": 68.1,
+          "arrivals": 13841,
+          "departures": 13832
+        },
+        "SFO": {
+          "page": 24,
+          "arrival": 56.8,
+          "departure": 67.6,
+          "arrivals": 13579,
+          "departures": 13560
+        },
+        "BOS": {
+          "page": 21,
+          "arrival": 66.9,
+          "departure": 69.4,
+          "arrivals": 13189,
+          "departures": 13188
+        },
+        "DCA": {
+          "page": 25,
+          "arrival": 64,
+          "departure": 64.1,
+          "arrivals": 12154,
+          "departures": 12154
+        },
+        "MCO": {
+          "page": 23,
+          "arrival": 66.6,
+          "departure": 66.8,
+          "arrivals": 12081,
+          "departures": 12085
+        },
+        "LGA": {
+          "page": 23,
+          "arrival": 65.1,
+          "departure": 65.8,
+          "arrivals": 10996,
+          "departures": 10995
+        },
+        "MSP": {
+          "page": 23,
+          "arrival": 79.8,
+          "departure": 79,
+          "arrivals": 10695,
+          "departures": 10691
+        },
+        "DTW": {
+          "page": 22,
+          "arrival": 77.1,
+          "departure": 77.6,
+          "arrivals": 10170,
+          "departures": 10167
+        },
+        "SLC": {
+          "page": 24,
+          "arrival": 79.3,
+          "departure": 79.3,
+          "arrivals": 10055,
+          "departures": 10055
+        },
+        "PHL": {
+          "page": 24,
+          "arrival": 67.1,
+          "departure": 65.7,
+          "arrivals": 10038,
+          "departures": 10036
+        },
+        "EWR": {
+          "page": 23,
+          "arrival": 69.4,
+          "departure": 72.2,
+          "arrivals": 9938,
+          "departures": 9972
+        },
+        "IAH": {
+          "page": 22,
+          "arrival": 80.1,
+          "departure": 78.4,
+          "arrivals": 9809,
+          "departures": 9805
+        },
+        "BNA": {
+          "page": 23,
+          "arrival": 71.9,
+          "departure": 66.6,
+          "arrivals": 9693,
+          "departures": 9694
+        },
+        "SAN": {
+          "page": 24,
+          "arrival": 56.6,
+          "departure": 61.8,
+          "arrivals": 9379,
+          "departures": 9379
+        },
+        "JFK": {
+          "page": 23,
+          "arrival": 62.5,
+          "departure": 63.4,
+          "arrivals": 9138,
+          "departures": 9140
+        },
+        "MIA": {
+          "page": 23,
+          "arrival": 73.5,
+          "departure": 71.2,
+          "arrivals": 8673,
+          "departures": 8677
+        },
+        "BWI": {
+          "page": 21,
+          "arrival": 72.6,
+          "departure": 65.3,
+          "arrivals": 7971,
+          "departures": 7975
+        },
+        "AUS": {
+          "page": 21,
+          "arrival": 72.5,
+          "departure": 74,
+          "arrivals": 7574,
+          "departures": 7575
+        },
+        "FLL": {
+          "page": 22,
+          "arrival": 68.1,
+          "departure": 65.8,
+          "arrivals": 7015,
+          "departures": 7013
+        },
+        "MDW": {
+          "page": 21,
+          "arrival": 68.6,
+          "departure": 60.8,
+          "arrivals": 6734,
+          "departures": 6737
+        },
+        "PDX": {
+          "page": 24,
+          "arrival": 75.4,
+          "departure": 77.5,
+          "arrivals": 6192,
+          "departures": 6187
+        },
+        "DAL": {
+          "page": 21,
+          "arrival": 74.6,
+          "departure": 65.4,
+          "arrivals": 5728,
+          "departures": 5727
+        }
+      }
+    },
+    {
+      "month": "2026-09",
+      "airports": {
+        "ORD": {
+          "page": 23,
+          "arrival": 69.6,
+          "departure": 69.6,
+          "arrivals": 32290,
+          "departures": 32301
+        },
+        "DEN": {
+          "page": 24,
+          "arrival": 78.2,
+          "departure": 74.5,
+          "arrivals": 27024,
+          "departures": 27023
+        },
+        "DFW": {
+          "page": 23,
+          "arrival": 79.3,
+          "departure": 72,
+          "arrivals": 26382,
+          "departures": 26395
+        },
+        "ATL": {
+          "page": 23,
+          "arrival": 82.1,
+          "departure": 79.3,
+          "arrivals": 25422,
+          "departures": 25424
+        },
+        "LAX": {
+          "page": 25,
+          "arrival": 78.7,
+          "departure": 80.3,
+          "arrivals": 15450,
+          "departures": 15450
+        },
+        "SEA": {
+          "page": 26,
+          "arrival": 78.5,
+          "departure": 78.3,
+          "arrivals": 14668,
+          "departures": 14667
+        },
+        "CLT": {
+          "page": 23,
+          "arrival": 82.3,
+          "departure": 77.4,
+          "arrivals": 14434,
+          "departures": 14433
+        },
+        "PHX": {
+          "page": 26,
+          "arrival": 78.8,
+          "departure": 78.2,
+          "arrivals": 14273,
+          "departures": 14265
+        },
+        "LAS": {
+          "page": 25,
+          "arrival": 76.7,
+          "departure": 74.8,
+          "arrivals": 13526,
+          "departures": 13528
+        },
+        "SFO": {
+          "page": 26,
+          "arrival": 63.4,
+          "departure": 72.8,
+          "arrivals": 12859,
+          "departures": 12856
+        },
+        "BOS": {
+          "page": 23,
+          "arrival": 56.4,
+          "departure": 68.9,
+          "arrivals": 12050,
+          "departures": 12043
+        },
+        "DCA": {
+          "page": 27,
+          "arrival": 73.8,
+          "departure": 72.7,
+          "arrivals": 11840,
+          "departures": 11840
+        },
+        "MCO": {
+          "page": 25,
+          "arrival": 77.3,
+          "departure": 76.9,
+          "arrivals": 10959,
+          "departures": 10948
+        },
+        "LGA": {
+          "page": 25,
+          "arrival": 68.8,
+          "departure": 71.9,
+          "arrivals": 10694,
+          "departures": 10697
+        },
+        "MSP": {
+          "page": 25,
+          "arrival": 84.7,
+          "departure": 84.2,
+          "arrivals": 9783,
+          "departures": 9788
+        },
+        "DTW": {
+          "page": 24,
+          "arrival": 82,
+          "departure": 81.3,
+          "arrivals": 9437,
+          "departures": 9435
+        },
+        "SLC": {
+          "page": 26,
+          "arrival": 85.4,
+          "departure": 84.9,
+          "arrivals": 9378,
+          "departures": 9374
+        },
+        "PHL": {
+          "page": 26,
+          "arrival": 75.4,
+          "departure": 74.3,
+          "arrivals": 9040,
+          "departures": 9043
+        },
+        "EWR": {
+          "page": 25,
+          "arrival": 76.9,
+          "departure": 80.7,
+          "arrivals": 9574,
+          "departures": 9596
+        },
+        "IAH": {
+          "page": 24,
+          "arrival": 83.2,
+          "departure": 80.5,
+          "arrivals": 9356,
+          "departures": 9365
+        },
+        "BNA": {
+          "page": 25,
+          "arrival": 75.4,
+          "departure": 67.9,
+          "arrivals": 9243,
+          "departures": 9244
+        },
+        "SAN": {
+          "page": 26,
+          "arrival": 62.4,
+          "departure": 66.2,
+          "arrivals": 8992,
+          "departures": 8993
+        },
+        "JFK": {
+          "page": 25,
+          "arrival": 75,
+          "departure": 78.7,
+          "arrivals": 8267,
+          "departures": 8274
+        },
+        "MIA": {
+          "page": 25,
+          "arrival": 67.9,
+          "departure": 67.6,
+          "arrivals": 7716,
+          "departures": 7726
+        },
+        "BWI": {
+          "page": 23,
+          "arrival": 77.6,
+          "departure": 69.5,
+          "arrivals": 7474,
+          "departures": 7475
+        },
+        "AUS": {
+          "page": 23,
+          "arrival": 75,
+          "departure": 73.6,
+          "arrivals": 7161,
+          "departures": 7159
+        },
+        "FLL": {
+          "page": 24,
+          "arrival": 73.3,
+          "departure": 70.9,
+          "arrivals": 6079,
+          "departures": 6067
+        },
+        "MDW": {
+          "page": 23,
+          "arrival": 72.8,
+          "departure": 64.5,
+          "arrivals": 6416,
+          "departures": 6410
+        },
+        "PDX": {
+          "page": 26,
+          "arrival": 80.9,
+          "departure": 81.9,
+          "arrivals": 6069,
+          "departures": 6067
+        },
+        "DAL": {
+          "page": 23,
+          "arrival": 74.3,
+          "departure": 63.4,
+          "arrivals": 5412,
+          "departures": 5415
+        }
+      }
+    }
+  ]
+}

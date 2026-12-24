@@ -1,0 +1,894 @@
+{
+  "dist/404.html": [
+    "711e8367f6b9c305acfe37a547587c46755ced9e0768cd1806390443d97cac79",
+    7899
+  ],
+  "dist/_astro/DepartureCompare.astro_astro_type_script_index_0_lang.CO_pxUZs.js": [
+    "a55c5c0684b362be5cc98faec59c50d5cb604325eef94724775d482fc7120a37",
+    5982
+  ],
+  "dist/_astro/PassengerCheck.astro_astro_type_script_index_0_lang.CC-0OCQe.js": [
+    "3e36a5a5dc9314192077afaaeeb5c368e6c29c90ec26109bbab2d6a4e31d3967",
+    12465
+  ],
+  "dist/_astro/SavedPairs.astro_astro_type_script_index_0_lang.CGuSmbgr.js": [
+    "1aef8b35e3f0c24ff593be4fd3f1cee5141d89ef2859c5fe9364ac6af55a1750",
+    7462
+  ],
+  "dist/_astro/about.BQVBslZq.css": [
+    "98c61e91a0f4aae94dd2da731c0a19aa59fca5e5cf2318b04c83ff4226183785",
+    10824
+  ],
+  "dist/_astro/airline-quarters.CjOEH3E0.css": [
+    "dc06a2f4dd417ebb825aac81798e5d9ab5892ad13ff7063767f5431fe0907eb5",
+    8029
+  ],
+  "dist/_astro/flight-delay-compensation.BwRwLWSQ.css": [
+    "919e217f514f29ef986086a0073e4ebd77221af77148e47677c087c59d2720b1",
+    7860
+  ],
+  "dist/_astro/index.C2CqK7O4.css": [
+    "e26633cf1c452b1f2775540e561ddfe77baa0caaa8795facbde395e5196d3a31",
+    15072
+  ],
+  "dist/_astro/index.Cn4dK4-G.css": [
+    "5b2a1531f558f1975e9d4bf9f42b2801a33b33ffc1f4d6abfd01cefa3db00a59",
+    12188
+  ],
+  "dist/_astro/watchlist.astro_astro_type_script_index_0_lang.6RIn1OYu.js": [
+    "6f4cadf1ccf30fa7052d5d819705f12252203bd672d91465589f52444914fa6c",
+    7864
+  ],
+  "dist/_headers": [
+    "89e8b21a278796e532735f5226e04ea9eb6491debe2640331af6daa9c53c8a47",
+    182
+  ],
+  "dist/_redirects": [
+    "a0cc612b8e7ac305258dae348ee36a0a4caf7c321b7dff93621f3499e4f8f8f7",
+    2257
+  ],
+  "dist/about/index.html": [
+    "49a8ea17e70477ee870bc1705385a92c883300aff1cae9a83948138d40e0b753",
+    8269
+  ],
+  "dist/aircraft/index.html": [
+    "40602b0a0f812bd84da609943f1e63e3910541895a7e4447c085c4f140854594",
+    60515
+  ],
+  "dist/airline-quarters/index.html": [
+    "db683711b3ca3bbfbabbbe61253e158d69bc3f4b057da8037ecca1df9ca71aa5",
+    266020
+  ],
+  "dist/airlines/aal/index.html": [
+    "f94e515739d16fadf21a55834523e30b55963c713c620b9f5a3ee745e11aa5a9",
+    35753
+  ],
+  "dist/airlines/abnb/index.html": [
+    "ca3551d798cd7938ef53f6e8ed6b55029f6562648b9850b37a76df524c35dfd1",
+    34278
+  ],
+  "dist/airlines/alk/index.html": [
+    "b01a5d1a9b451105beb3c9030375652f1681600c54edda52e9e20572f92f15e5",
+    25442
+  ],
+  "dist/airlines/bkng/index.html": [
+    "fd96b0aefacb9fc118a933c8c0e60eec80829b3ac60e1b86c1e0f0bf67dc13d7",
+    33283
+  ],
+  "dist/airlines/ccl/index.html": [
+    "a280ef53677112fd232f91e2170321c0a97cbc566f001dbe91c16af620c3bd9a",
+    34097
+  ],
+  "dist/airlines/dal/index.html": [
+    "f748fa083d57076fc9447db6e4b60d0d15495b585f301f1b9fa3372346da62b5",
+    34979
+  ],
+  "dist/airlines/hlt/index.html": [
+    "72f87a906fbdc35ead064fbb8363e722aeaf4909491e736630df92524899eb6d",
+    33321
+  ],
+  "dist/airlines/index.html": [
+    "1f5b31c2fa9cf83c5a660650a418beb30e909497738ec40a8856a8ed18b13f74",
+    17137
+  ],
+  "dist/airlines/jblu/index.html": [
+    "19e298c7b1395f3517f168b46813b273ac7c8f325b15d575d79b4f890ba8308f",
+    25743
+  ],
+  "dist/airlines/luv/index.html": [
+    "b80cf52c006e9f2ce825e8e26a06d834d6b07bdf76839b76c0a5a666f11ade2c",
+    25961
+  ],
+  "dist/airlines/mar/index.html": [
+    "ec9fa76c1ee414fc0a7891fe7d9cb4afdfdc4526154793a793254d7ecdf06e6c",
+    33727
+  ],
+  "dist/airlines/rcl/index.html": [
+    "523ec28b2e5ddc4b3daab00e11bd46521ce0925a17548547d5ef754007337914",
+    33466
+  ],
+  "dist/airlines/ual/index.html": [
+    "25b14bf9ccb7d508d8c7e9a22c17a7c0797ce9f331f868e2c551cf48880bfa55",
+    25837
+  ],
+  "dist/airports/atl/index.html": [
+    "8c15afc369f631c9c47f9bec52a001e460d0650cbc559f53f2d58dee2073916f",
+    49644
+  ],
+  "dist/airports/bos/index.html": [
+    "a1a59a3264fd3a4edcbfd75d6752ef8f5d3e52fc5510a921afe37b1f45e826bb",
+    49514
+  ],
+  "dist/airports/clt/index.html": [
+    "c37ee572ad2ede45cb3c4a2679641e2505ed1c70101e1a3e2291b5c1db6c0c62",
+    49476
+  ],
+  "dist/airports/den/index.html": [
+    "5697d86bb58593a78768d51a03ff4e94efe1a0f495a29fc46f4fea57f4d77230",
+    49382
+  ],
+  "dist/airports/dfw/index.html": [
+    "41ba8ba3288184d3ca28d3f930f90c6389586ce123f19cf6108f44eaa45714b4",
+    49264
+  ],
+  "dist/airports/ewr/index.html": [
+    "447fef42288599be80daa693e1f7c6ccb7ce0887c6c5682d4c9e1e549c6f02e6",
+    49444
+  ],
+  "dist/airports/index.html": [
+    "f90b0ef4be8a817b863aab6cf38a5c95e2a167374c0b7cc784523595e8e8b9d8",
+    106336
+  ],
+  "dist/airports/jfk/index.html": [
+    "77c0ac8fd826222d13c63800be6ade4e0401bfd7fbd9744e7e6a6ccd84632d9a",
+    49500
+  ],
+  "dist/airports/las/index.html": [
+    "61687f4424cc417e47380865c45f5e64e5f2d9122dfda3f319df4edc1a11e0e0",
+    51271
+  ],
+  "dist/airports/lax/index.html": [
+    "7d8ddee96b078cc6ac7a41b2a90433495152aa788e2eb547b443c8476088f15a",
+    51696
+  ],
+  "dist/airports/lga/index.html": [
+    "75ad2f07f45f1a42f9febc05256a1a706199576c6d1acfd799884f34c09aba94",
+    49419
+  ],
+  "dist/airports/mco/index.html": [
+    "37b49c4d1b40b67e9c6a588444d51d043ab591b6897b2838bd128397f178ce57",
+    51332
+  ],
+  "dist/airports/mia/index.html": [
+    "9f61fc80af679d64dc750d13a22aa3d2541912e435c0bde92a8fecc8a878ef5f",
+    50770
+  ],
+  "dist/airports/ord/index.html": [
+    "9d61c99116c89cffd33ab283725759d7020cae5b77ed9b2f193bba200d07bbd3",
+    49400
+  ],
+  "dist/airports/sea/index.html": [
+    "397c71daa9e7dc84499479b033a86abbd0146b1af4214822c420e3c6e534b142",
+    49460
+  ],
+  "dist/airports/sfo/index.html": [
+    "80ca9d9fcef2050747dc87ecd4dbc211381c0e67e7b81155aa53669d8a56d5d0",
+    49748
+  ],
+  "dist/calculators/airline-unit-economics/index.html": [
+    "bac756b54bb84c0b0c48f17cebab5bfef27854fe35bd98d30d8ff71598492812",
+    23350
+  ],
+  "dist/calculators/flight-delay-compensation/index.html": [
+    "814081f54d45f7d1b0ce5c2ae5a355e3da272d55823eb9d89ee6b7c061491531",
+    66307
+  ],
+  "dist/calculators/flight-time-distance/index.html": [
+    "245cdd5740f32aff71589e31e921e88c3c160db0b050a0725e76850af528cab4",
+    23961
+  ],
+  "dist/calculators/index.html": [
+    "e98d993ba89f335e06025b4b76266bdb08d62431cb04d5cea6310d7d5895ea11",
+    11478
+  ],
+  "dist/calculators/jet-lag-recovery/index.html": [
+    "373593a72dcaa06400d41ceb0948fed595ea65065c752c2e21abe61f9b713f45",
+    20705
+  ],
+  "dist/calculators/points-cpm/index.html": [
+    "4cdf5e62e692d6abe94d0a71b8cfb2012bc22f027deee581b3086e287f4e4b30",
+    21348
+  ],
+  "dist/contact/index.html": [
+    "9b9fb68663750ef93ead08ac3df42fa17a22faaaad9b43dbbd02f217e1a4e943",
+    7634
+  ],
+  "dist/editorial-policy/index.html": [
+    "441a0e5690ecb9814d231ef94c01d2221d963a7422f2d35872d8ed4a7bed4eb7",
+    8216
+  ],
+  "dist/favicon.svg": [
+    "deefe4de89a2687d787465468f9c92ab579f58137667cce85c2251ec6ec4d053",
+    318
+  ],
+  "dist/flq73a89c4e1b2d5f06a94e7c2b18d3e.txt": [
+    "c9eaffc0923bb44a79ee1f69dc980e5be76414898a8659d357bdf41c83d523a5",
+    33
+  ],
+  "dist/guides/airline-rasm-casm-and-breakeven-load-factor-guide/index.html": [
+    "141f24050867beaf88187b7b3f99b6f8c99f074a526c22cdae3f17790106ac87",
+    19861
+  ],
+  "dist/guides/eu261-and-us-dot-passenger-rights-complete-reference/index.html": [
+    "4b163641064f78979022799ee8e9a727840bdf23b20ef643a32d725e1fa1be9f",
+    20856
+  ],
+  "dist/guides/faa-ground-stop-vs-ground-delay-program-explained/index.html": [
+    "aed81880691e481d277134c9ced7cd1d06d1abbd959c2edb2c2dcdaf92a10f93",
+    20490
+  ],
+  "dist/guides/frequent-flyer-points-cents-per-point-valuation-guide/index.html": [
+    "1654918108bef10f437c8aaed68963de7eaa4f51b865518ff37cdaa9fd3423ad",
+    18871
+  ],
+  "dist/guides/great-circle-navigation-and-jet-stream-routing-explained/index.html": [
+    "3b69d757dfb47f70d19cc10e6375483fcf232431aad0bee70e76a7b6a7bdf463",
+    20069
+  ],
+  "dist/guides/how-to-read-airport-metar-flight-categories-vfr-mvfr-ifr-lifr/index.html": [
+    "23d231d28b6a944f3b92eaba12dd0102c4838f340067365c5dd89e269c2b291d",
+    21089
+  ],
+  "dist/guides/index.html": [
+    "6c12bb1f1b43d4af5c466b2d12e419a12c5051513efbb3e08344b18705c24140",
+    12974
+  ],
+  "dist/images/airport-terminal.jpg": [
+    "5c172a865530844c294afa1142630e3fc067999a76840ebccdda960f38e0ece5",
+    337528
+  ],
+  "dist/images/budget-airline-first-class.jpg": [
+    "3322f0c1b84dbf43786572388e8c3644b8315609de3f5baaef7ba39a45cca9e6",
+    245290
+  ],
+  "dist/images/carnival-cruise-pier.jpg": [
+    "c924d26544adf1320af7dee5f9f21e9e9b07031312f79443d8884d72e5ad8789",
+    330025
+  ],
+  "dist/images/carnival-earnings-fleet.jpg": [
+    "ad528a5c7ec67269fb04c0d3565113f6b9110b6581e398e193438f75350be79c",
+    390493
+  ],
+  "dist/images/cockpit-instruments.jpg": [
+    "b14d8cbf5eae7397bede1facf97ee05bde5d04bfaec121b151f131cce367b3d1",
+    438522
+  ],
+  "dist/images/cruise-ship.jpg": [
+    "d7c188bf9f6f814694ef6829bba0e6ecbf6618ae7565ef60b74c83353a24cc84",
+    245043
+  ],
+  "dist/images/delta-a350-1000-hangar.jpg": [
+    "dc323bb4183c3291ba0360758b865097d4f4b7690bc59a793b744ee386170be0",
+    323040
+  ],
+  "dist/images/delta-sea-sin-a350.jpg": [
+    "1d6658bd6568efe64899e13218ded4b645c223e8258dc4dd514933dcf0b6a1e7",
+    143057
+  ],
+  "dist/images/eu-airport-boarding.jpg": [
+    "b4489787a6aa769bfde01f3391eec1588b8bf911cca74f368d290d7f96febe60",
+    390422
+  ],
+  "dist/images/europe-airport-strikes.jpg": [
+    "b63dd5abbc8c6871470c031e3d3b411783b5570ebdde4ca74c3ada3d9f0d80a0",
+    395131
+  ],
+  "dist/images/guides/airline-rasm-casm-and-breakeven-load-factor-guide.jpg": [
+    "955e9d3665f7d9e46df612f1c6853f7587369d195279771fa7c9f06d7c97b51a",
+    256486
+  ],
+  "dist/images/guides/great-circle-navigation-and-jet-stream-routing-explained.jpg": [
+    "0a8c42b1219b434fa3c23a11af3904d6fa8cb45e4736152637610232ab3413c2",
+    429520
+  ],
+  "dist/images/guides/how-to-read-airport-metar-flight-categories-vfr-mvfr-ifr-lifr.jpg": [
+    "1df102ca852f453229ecd6d2ec4c7d199dcb11c627551aabe3caccccc29bc996",
+    369350
+  ],
+  "dist/images/holiday-jet-departure.jpg": [
+    "209892cc873d96948f420d69d5d061c62c5800f564cdcadb9fc4ab199758c069",
+    274964
+  ],
+  "dist/images/holiday-terminal-rush.jpg": [
+    "26ac68f70db403a4f57971ae845b56c84b2f7d2856060df8a8324c85d7498e34",
+    327725
+  ],
+  "dist/images/jfk-winter-runway.jpg": [
+    "b5272867f73db8d5632a78b0609b07d3231b14af5a894e1fef27914172e793ff",
+    238132
+  ],
+  "dist/images/news/1-mile-per-dollar-delta-and-hyatt-launch-skymiles-world-of-hyatt-dual-earn.jpg": [
+    "8c248e00f0ac25199652f2562b7a7ee0d4903e65c9a156a56fc2bd974a0dc189",
+    140063
+  ],
+  "dist/images/news/16-boeing-777-freighters-for-fedex-make-it-first-us-777-8f-buyer.jpg": [
+    "ca30d76470f26b1eadab07cb4c2551e483037e55dd37da4cb8dd431bd0e73984",
+    225811
+  ],
+  "dist/images/news/2-alaska-air-executives-promoted-as-chief-lawyer-kyle-levine-retires-feb-1.jpg": [
+    "8d8776ed36e00e4deaa5e875cbef10705e15d4b9e9d8339d8916961fa5b159e8",
+    201442
+  ],
+  "dist/images/news/2-faa-ground-stops-hit-newark-on-army-navy-game-day-delays-up-to-541-minutes.jpg": [
+    "5cce74268015c981dbda17404ff3915b7fbd7ea9ec9668f46bbee93cb4484f12",
+    478809
+  ],
+  "dist/images/news/2031-ads-b-in-mandate-clears-senate-in-compromise-dca-crash-safety-bill.jpg": [
+    "336df21e8f69ae837c36f1a92301d6de640b0867d66a1a1745e6660bf4499604",
+    311299
+  ],
+  "dist/images/news/3-orlando-routes-to-colombia-give-frontier-its-first-south-america-flights.jpg": [
+    "e121bae202e34e4365f42f11c996733e8b621a0806c702abbefa6d553b45b62a",
+    269549
+  ],
+  "dist/images/news/300-us-boeing-737ngs-need-repeat-aileron-bite-tests-under-new-faa-ad.jpg": [
+    "0f805fd78803c26d14bca013fd8d2117bf23b8c3acaa2441c911a8640fd856ab",
+    365363
+  ],
+  "dist/images/news/4-2b-jfk-terminal-6-opens-first-5-of-10-gates-and-closes-terminal-7.jpg": [
+    "3a45e820cf2dd7cd0fd44817825003f2d872a50f0637a7ae549ae54fcfeb7149",
+    226286
+  ],
+  "dist/images/news/50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop.jpg": [
+    "a05e6806e9f1897cc3ffa236331b4031b59f1662daa67fb8a5b6f3c97ab360f0",
+    470988
+  ],
+  "dist/images/news/50-minutes-saved-united-brings-tsa-one-stop-security-to-sydney-san-francisco.jpg": [
+    "aa171c99efac35b1aa69e71252000d037904a30a76a76cf567f7e4b6b63b0577",
+    643801
+  ],
+  "dist/images/news/70000-square-foot-southwest-lounge-planned-for-denvers-concourse-c-in-2029.jpg": [
+    "470337cba32e8f3a0c07e31ec48191ffe749ceed1eba6b80afd5623a30692fb9",
+    415835
+  ],
+  "dist/images/news/9-ntsb-recommendations-after-goose-strike-broke-up-hudson-river-tour-helicopter.jpg": [
+    "d69d825ebb15f997028626e6226186feb279c2cee48c3a90d79358e5b986064d",
+    382884
+  ],
+  "dist/images/news/aaa-forecasts-19-fewer-holiday-flyers-as-average-airfare-booking-hits-1000.jpg": [
+    "8d0df283b26f25243a151f3730b60070e688ae63609066712359300032a6dfcd",
+    343391
+  ],
+  "dist/images/news/air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse.jpg": [
+    "86a9caad4733e63163625b0915ceb3d93db5cee5985704a49df3e4b107ff357b",
+    239064
+  ],
+  "dist/images/news/airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86.jpg": [
+    "c64621993fde7818753699aee1eb9b1418be3b8421682abffa98b3399d135a98",
+    628289
+  ],
+  "dist/images/news/allegiant-sees-2027-eps-above-10-raises-sun-country-synergies-to-180m.jpg": [
+    "b187bd2fdad20b3305b60b3b76d621106adf9de5318465b294ecc16ab429c9e6",
+    168550
+  ],
+  "dist/images/news/american-airlines-coo-david-seymour-to-retire-jc-gulbranson-named-ops-chief.jpg": [
+    "df134e167554dcb8a6649231b2fc911c9aecc6cc73270d1f345b4664bc6045df",
+    221505
+  ],
+  "dist/images/news/american-airlines-cuts-10-routes-after-april-5-including-boston-buffalo.jpg": [
+    "708ed65c5eca51e9c4d56d68bdc11953e590ba8be4a587ea537195fd1d2e02fe",
+    169328
+  ],
+  "dist/images/news/american-airlines-nears-widebody-order-of-up-to-65-jets-as-airbus-bids.jpg": [
+    "dfbf68a316606b696c1b67d4ab0f5d5c09b93a3b1347dc502b47a479e0479934",
+    342850
+  ],
+  "dist/images/news/american-airlines-plans-130000-flights-for-124m-holiday-flyers-dec-17.jpg": [
+    "737ef432800e6d9301fea1a2a410861897eceb0daf30c84941942088c27944d6",
+    176094
+  ],
+  "dist/images/news/american-returns-to-tel-aviv-march-27-2027-and-signs-israir-codeshare.jpg": [
+    "4ca66861a678a5ecee0f6cec8fefa789fb14a82fc83b450d6fee480e2cc61168",
+    312148
+  ],
+  "dist/images/news/carnival-pulls-platinum-perks-on-2-nov-29-sailings-citing-too-many-elites.jpg": [
+    "a886a8d239f33041f90d47c4c7a3fdce839ae0abc1bfd8ed6e58e2b445c82295",
+    403210
+  ],
+  "dist/images/news/delta-edges-american-by-52-million-in-2025-loyalty-revenue-filings-show.jpg": [
+    "f54faca4a78c3d04abef165044fdee95dddcf393cd1fbb4540cc79e8f15dae3a",
+    143967
+  ],
+  "dist/images/news/delta-jetblue-southwest-and-american-waive-change-fees-at-33-airports.jpg": [
+    "d601f03189a3f0e4c84bdbe4a4c017a434598e3f8f239f55371990f4a33c56a7",
+    280469
+  ],
+  "dist/images/news/delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop.jpg": [
+    "b81452195e2173210dd0efee3f2b992f00655b20fef3561a887ba7c40bbd02a2",
+    140831
+  ],
+  "dist/images/news/delta-sued-by-8-customers-who-allege-ai-sets-fares-from-their-personal-data.jpg": [
+    "a442d957c9e34c22e70b1218c51bf5cee43cb4a2fbc1d49228f5e9a605df70cc",
+    121519
+  ],
+  "dist/images/news/eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds.jpg": [
+    "02d7834f231841806c498db75e4a1d251823be51d151356f5c2eb153ccf58450",
+    662688
+  ],
+  "dist/images/news/eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions.jpg": [
+    "d3e4b4b65f9f43fc5e1c646bcde51560bd8ca5441b9421473e4ed9ae3e3af8f3",
+    229809
+  ],
+  "dist/images/news/faa-halts-every-us-departure-for-over-4-hours-after-atc-network-fails.jpg": [
+    "cd9fdd244b7e1a535a3e64599648cf495c7216fc23673285014532eaeb696a28",
+    345945
+  ],
+  "dist/images/news/faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt.jpg": [
+    "9bb61c1cb466c19870dcc2791250b660849e2b3c54e0551e9af5a85a1d36c268",
+    241713
+  ],
+  "dist/images/news/fig/2031-ads-b-in-mandate-clears-senate-in-compromise-dca-crash-safety-bill-3.jpg": [
+    "ca2732a0ecac3c30d75fa50e219a7f0a7cd5d8c2cc12c3863ff3cc9123034578",
+    627567
+  ],
+  "dist/images/news/fig/300-us-boeing-737ngs-need-repeat-aileron-bite-tests-under-new-faa-ad-1.jpg": [
+    "2e765882d04270c2d4e8ca8c337e3cbcb465bfc6f019976d7ac11e9d6b2ebcd8",
+    632027
+  ],
+  "dist/images/news/fig/50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop-2.jpg": [
+    "d71f9832c0bd7b9048288aa2a07745286e5741a55ce2755e61559ac99c4a869b",
+    231503
+  ],
+  "dist/images/news/fig/9-ntsb-recommendations-after-goose-strike-broke-up-hudson-river-tour-helicopter-1.jpg": [
+    "bc6ce5dded7a64998e65ff4352acc582e40f28003281ffe110accc39007418f5",
+    457926
+  ],
+  "dist/images/news/ge-switches-to-backup-fix-for-boeing-777-9-engine-seal-after-tests-fail.jpg": [
+    "2bd63a59ad71fadd45b08f98141a742689980d5809b73ec92387527ed048e19f",
+    73992
+  ],
+  "dist/images/news/indigo-cancels-about-282-flights-in-india-after-microsoft-azure-outage.jpg": [
+    "2aecfc4c7840162fd4c91c9f5610263c285fc18e171067d3d0d41001a5c574a7",
+    289376
+  ],
+  "dist/images/news/jal-and-american-add-first-phoenix-tokyo-nonstop-daily-from-september-2027.jpg": [
+    "635390151ca89929caf63643eab0e38f5a778dc248c64f467d6d63ee97d2a7ad",
+    344284
+  ],
+  "dist/images/news/jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield.jpg": [
+    "4670340f74f8070b957f7c801075336acb4769ab8002d176511cbc4a02a7a0dd",
+    413090
+  ],
+  "dist/images/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard.jpg": [
+    "9be56ad74ccdb099c580d61be762ef1d463e5e5db3dd056e1615a336ba0d054c",
+    470905
+  ],
+  "dist/images/news/senate-passes-supersonic-bill-giving-faa-2-years-to-set-a-noise-standard.jpg": [
+    "aeeb49ebfdd3873758eddba760c395dc70b96cf93227768acb510276a66e04de",
+    189242
+  ],
+  "dist/images/news/southwest-nears-first-737-max-7-delivery-as-bag-and-seat-fees-lift-profit.jpg": [
+    "fe09cc535776193a18b9716e42f3a22bc32f09bc0f67ecea4507c6d475b2af44",
+    163087
+  ],
+  "dist/images/news/sun-phuquoc-airways-orders-up-to-20-boeing-777-9s-a-first-for-vietnam.jpg": [
+    "a058acd36be0c0021e949ad669a4a8da4125f5733994c6c9fd67c7db3127d874",
+    451184
+  ],
+  "dist/images/news/tsa-screens-17-8m-over-thanksgiving-beating-forecast-but-1-6-percent-below-2025.jpg": [
+    "798f458ca7981e028e585a2315c412efd045e499ace8b6fd7062a4c9cf51e0f3",
+    242999
+  ],
+  "dist/images/news/tsa-screens-248-million-travelers-ahead-of-peak-december-holiday-rush.jpg": [
+    "da2b102dd98088d7d3a32ee91e8c0fb95ba86e57af8fe1218bf0c9c44034c93f",
+    393915
+  ],
+  "dist/images/news/united-and-american-launch-iah-ctg-and-ont-ord-nonstops-dec-17.jpg": [
+    "495d236d4496266b3a42cb1b3db507c15ea6e3b9969cf824bbcae88c0db922d6",
+    68445
+  ],
+  "dist/images/news/united-sydney-bound-787-9-turns-back-to-san-francisco-after-4-5-hours.jpg": [
+    "2c1192427cc8a718b5d78c78246a78e76cbc35b0381645854b04c9ee1b71f663",
+    197511
+  ],
+  "dist/images/news/us-airlines-top-228-billion-in-sec-10k-revenue-as-delta-and-united-capture-profit-share.jpg": [
+    "db528afdea6fc92e7d5a53f85f3dcdc11c7c9541e032adce81032d2a1dd58bf5",
+    299761
+  ],
+  "dist/images/news/us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr.jpg": [
+    "16f965476432087c58a5566ee9d64432bd8475124bac7bc36a1f13d23f1685df",
+    353443
+  ],
+  "dist/images/news/wa-governor-asks-11-airlines-to-press-ice-to-end-airport-arrests-after-sea-case.jpg": [
+    "30e94a52e04552e29f25af9ae81744dc1bcd551ea2bb4542ea27964d78f00a5f",
+    329416
+  ],
+  "dist/images/og-default.jpg": [
+    "dfbf68a316606b696c1b67d4ab0f5d5c09b93a3b1347dc502b47a479e0479934",
+    342850
+  ],
+  "dist/images/san-diego-sunday-queue.jpg": [
+    "199afefd03c5054558786ffee6fb005a4e146329ec37fbe71465366df3646c22",
+    274641
+  ],
+  "dist/images/sea-airport-jetway.jpg": [
+    "93bc02ca6d9c9cb5c7078c768a8f6eda5a4f519f6f152dd647e4013fd5beebdb",
+    278237
+  ],
+  "dist/images/southwest-max7-gate.jpg": [
+    "5fa2f63b4e24481f67df3f155eb024d296bff9bc484de61f3046824f66f4e6c2",
+    248257
+  ],
+  "dist/images/wing-clouds.jpg": [
+    "8f9aa2ad302881ec49d6825f2809994b140a2419be4564d6fd13bb20ceefe617",
+    180159
+  ],
+  "dist/index.html": [
+    "d7d6669f19be3708914bfeeae4c5500001037b06b16737e0d471576fbdd54378",
+    69320
+  ],
+  "dist/methodology/index.html": [
+    "633627a09c21dda3decedac6b14d94f8fe604c27e4f5b8b6852050873e0aaa6a",
+    20476
+  ],
+  "dist/news-sitemap.xml": [
+    "5a731558a4d32b51884fe11c0de35d3414f386b6c1e91f46f55e31491ebf84a2",
+    22015
+  ],
+  "dist/news/1-mile-per-dollar-delta-and-hyatt-launch-skymiles-world-of-hyatt-dual-earn/index.html": [
+    "7c20ee217f965eb859f569262a0fc22fefb7db72827324049463834456da3488",
+    29957
+  ],
+  "dist/news/16-boeing-777-freighters-for-fedex-make-it-first-us-777-8f-buyer/index.html": [
+    "42f1fb0263f12b2287e295e99f7f4f92b911808d788c7dd603e0843110e93e55",
+    26411
+  ],
+  "dist/news/2-alaska-air-executives-promoted-as-chief-lawyer-kyle-levine-retires-feb-1/index.html": [
+    "a73cd498727688ca940cc50957681af89b3c1e2bd6ccc9c1b80e091819f2da33",
+    26520
+  ],
+  "dist/news/2-faa-ground-stops-hit-newark-on-army-navy-game-day-delays-up-to-541-minutes/index.html": [
+    "ebf7ebc4b6f8bad7caf7a7da433408b9044c33467bf53b0b2066680ed09f7413",
+    29566
+  ],
+  "dist/news/2031-ads-b-in-mandate-clears-senate-in-compromise-dca-crash-safety-bill/index.html": [
+    "7c3ac9a646117a95a617d097eb73d41515ae0d8e8cd2b2ed65470ff20a6998ac",
+    32785
+  ],
+  "dist/news/3-orlando-routes-to-colombia-give-frontier-its-first-south-america-flights/index.html": [
+    "3b66b86537df2138a0bdd84c590c42bb54c609a728764605f2683660f29f47c9",
+    26568
+  ],
+  "dist/news/300-us-boeing-737ngs-need-repeat-aileron-bite-tests-under-new-faa-ad/index.html": [
+    "dbeed214792187d7830fe9e10c01f57288169bd8165a967988a3b249fa9039e9",
+    26800
+  ],
+  "dist/news/4-2b-jfk-terminal-6-opens-first-5-of-10-gates-and-closes-terminal-7/index.html": [
+    "be9d06a0ff96aea0c0d7710a5eb7e339217343938d44e4e58c530d41d7c9a5b3",
+    28453
+  ],
+  "dist/news/50-1b-atc-request-goes-to-house-after-router-fault-behind-nov-13-ground-stop/index.html": [
+    "26738bafd52f7b4d48dd32dc28a50eab4ef1ff5cbd3d84548ef98e8cc389097e",
+    29803
+  ],
+  "dist/news/50-minutes-saved-united-brings-tsa-one-stop-security-to-sydney-san-francisco/index.html": [
+    "f3b27bab77c20789c4a88ecca57854855a90eae04fa057535099faf636c567af",
+    26015
+  ],
+  "dist/news/70000-square-foot-southwest-lounge-planned-for-denvers-concourse-c-in-2029/index.html": [
+    "387d6c30aec2bf5ac33e44f105590409a8a48054083f1efe410523dc230e3840",
+    26221
+  ],
+  "dist/news/9-ntsb-recommendations-after-goose-strike-broke-up-hudson-river-tour-helicopter/index.html": [
+    "647d03852604602bbf65d9adc04ce91dd9b59efadeff97d120468f335a6aedd8",
+    29942
+  ],
+  "dist/news/aaa-forecasts-19-fewer-holiday-flyers-as-average-airfare-booking-hits-1000/index.html": [
+    "58abd8bd7216ec66a6353b343d53ae48b0ecf4322db1e536ecc1e1708e78102a",
+    30370
+  ],
+  "dist/news/air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse/index.html": [
+    "8947bcaf4cbd5253521af3071ea9c5e595250de2d1af0cc4ea4934094d3ff368",
+    24451
+  ],
+  "dist/news/airbus-hits-709-deliveries-through-november-boeing-leads-orders-at-86/index.html": [
+    "90e6fbe3cb8f0a070363e67be753e4e6a37c87671c0f4f7b7314ea053f494212",
+    22873
+  ],
+  "dist/news/allegiant-sees-2027-eps-above-10-raises-sun-country-synergies-to-180m/index.html": [
+    "811a4c9bbfe9f7195d49e47858b8a92c13062d9ec8a0f9143daaf0b2a3f29b80",
+    28801
+  ],
+  "dist/news/american-airlines-coo-david-seymour-to-retire-jc-gulbranson-named-ops-chief/index.html": [
+    "55da8c95953d35b062de4899d91b14c673027dfd9d05be3033086a74aa380b10",
+    27560
+  ],
+  "dist/news/american-airlines-cuts-10-routes-after-april-5-including-boston-buffalo/index.html": [
+    "5a67a20c60c52ce6a6b27cd514dfd3624137682ce5fea75c07f999e8abb6c8d6",
+    28567
+  ],
+  "dist/news/american-airlines-nears-widebody-order-of-up-to-65-jets-as-airbus-bids/index.html": [
+    "ace1315ccf5f1f69054b802b8bb66485c9140139c18ff2f6a170dff8ccb50c60",
+    25339
+  ],
+  "dist/news/american-airlines-plans-130000-flights-for-124m-holiday-flyers-dec-17/index.html": [
+    "dcaf7f52e1f703a65e755c48eaa1af22d2db57364ff9d92c77d8a93dd38bfcdc",
+    22962
+  ],
+  "dist/news/american-returns-to-tel-aviv-march-27-2027-and-signs-israir-codeshare/index.html": [
+    "0550f2c3cf073326771540dabf1dd9f1d8202bd549edec5122a1e3aca96277d6",
+    24353
+  ],
+  "dist/news/carnival-pulls-platinum-perks-on-2-nov-29-sailings-citing-too-many-elites/index.html": [
+    "7605e4687a6cfe9b682a08a5465895cc0f52f7de5192dca167150180a433517d",
+    27438
+  ],
+  "dist/news/delta-edges-american-by-52-million-in-2025-loyalty-revenue-filings-show/index.html": [
+    "6676fb42210fb88854e5f03539895820a97f898793c352a4c8243ad9ed1f92d8",
+    32164
+  ],
+  "dist/news/delta-jetblue-southwest-and-american-waive-change-fees-at-33-airports/index.html": [
+    "47d1bc03a7c0ff25d4b7c5c3c0b5b404cc896350eb3c10f767c3bfc2ec155fd3",
+    34828
+  ],
+  "dist/news/delta-returns-to-singapore-with-daily-8000-mile-sea-sin-a350-nonstop/index.html": [
+    "7a8fb1a8d34e971510e20b239e6ad670bc98b0759c9952c7bbb5d2b65334f779",
+    24458
+  ],
+  "dist/news/delta-sued-by-8-customers-who-allege-ai-sets-fares-from-their-personal-data/index.html": [
+    "4587a1fde654b38255ec45803f407f5b7f3faab2f16229f79bf9b8a43502b604",
+    29772
+  ],
+  "dist/news/eu-publishes-regulation-2026-2704-mandating-14-day-ota-fee-refunds/index.html": [
+    "1b3f9aad7a8ef4eb5491a3690851d4a89dedfa8d874da51b2c992e3f45d516d4",
+    25624
+  ],
+  "dist/news/eu261-vs-us-dot-refund-rules-what-passengers-can-claim-during-winter-disruptions/index.html": [
+    "f14770eb05e91edd069f5c181097944a07a6dc71708c656f30e827c2a97e976e",
+    25748
+  ],
+  "dist/news/faa-halts-every-us-departure-for-over-4-hours-after-atc-network-fails/index.html": [
+    "e4e21250f77119d690f6e4972eb6a972a4b09b5cbd0e29846c029eba30c506f0",
+    29356
+  ],
+  "dist/news/faa-logs-increasing-departure-delays-at-laguardia-and-san-diego-as-hub-winds-gust-to-27kt/index.html": [
+    "71b4d9d30b75d37f07f05741e0636865dbff62945c641d1657081ec614d841ea",
+    24777
+  ],
+  "dist/news/ge-switches-to-backup-fix-for-boeing-777-9-engine-seal-after-tests-fail/index.html": [
+    "fbcae8e4cffb8544bf7d7f79a5f40d0b8f326f798a8b9a9956003dc1cf63cfe9",
+    29620
+  ],
+  "dist/news/index.html": [
+    "160028ea0e5db4140e2f1a90ffd6c666ac8fbc6a63723f09fb63c9ff5637447c",
+    66266
+  ],
+  "dist/news/indigo-cancels-about-282-flights-in-india-after-microsoft-azure-outage/index.html": [
+    "585e27a3522a2d867ae0ff3e5c7f395c1c234f807bc9b9a3f10c1ef16291aa2b",
+    29219
+  ],
+  "dist/news/jal-and-american-add-first-phoenix-tokyo-nonstop-daily-from-september-2027/index.html": [
+    "565eda06a0a3c552861df7aae78cf8af0b6a1cad8c0469ef729364e0cc5195a4",
+    26048
+  ],
+  "dist/news/jetblue-and-frontier-add-premium-cabins-as-budget-airlines-chase-yield/index.html": [
+    "39cd83a20bdfb98ee4f517a4d7019b4e620b43c283240e7893ca5fc5c603c0b7",
+    28120
+  ],
+  "dist/news/royal-caribbean-and-airbnb-outpace-airlines-on-profit-margins-in-350b-travel-scoreboard/index.html": [
+    "208b59e19173c4b1310a3859f617ca0a8e1db716a7d21177f53021feed2b5c8c",
+    28712
+  ],
+  "dist/news/senate-passes-supersonic-bill-giving-faa-2-years-to-set-a-noise-standard/index.html": [
+    "5f1b0c7ca6bca5c9ea609a7fee9cd656673775750e93a336e417d2c0e4e538f3",
+    30089
+  ],
+  "dist/news/southwest-nears-first-737-max-7-delivery-as-bag-and-seat-fees-lift-profit/index.html": [
+    "159f2e97f7328ea9d964b695baa499c4fa42c1a846f4ad650be77e0fc54c74b2",
+    27048
+  ],
+  "dist/news/sun-phuquoc-airways-orders-up-to-20-boeing-777-9s-a-first-for-vietnam/index.html": [
+    "ea67e1f347269cbb23b012fe19dd68ab4d7b3589b54969786a5712f48d09e8c1",
+    28494
+  ],
+  "dist/news/tsa-screens-17-8m-over-thanksgiving-beating-forecast-but-1-6-percent-below-2025/index.html": [
+    "24f410fb77949289047bec57c8c312e1e8008160195d1ebe88153079d24f1047",
+    31411
+  ],
+  "dist/news/tsa-screens-248-million-travelers-ahead-of-peak-december-holiday-rush/index.html": [
+    "8e56b3e63dea91e842b22e860f814c2e23f057b0ada5d587d631658cb4aea2ba",
+    32894
+  ],
+  "dist/news/united-and-american-launch-iah-ctg-and-ont-ord-nonstops-dec-17/index.html": [
+    "7adf7d4f59e90385dbfe4cd2131406e2836cea738903f8ae948b2ffdecbcd238",
+    23787
+  ],
+  "dist/news/united-sydney-bound-787-9-turns-back-to-san-francisco-after-4-5-hours/index.html": [
+    "8bca05c2738e9c6ccd902ac02dd31e69e10c0c28833b8169029f054160368e84",
+    23900
+  ],
+  "dist/news/us-airlines-top-228-billion-in-sec-10k-revenue-as-delta-and-united-capture-profit-share/index.html": [
+    "1094c324d7f627832a6552ce649e1164747ffcd85ace6f5161e7f7cffa78567c",
+    26201
+  ],
+  "dist/news/us-hubs-run-clear-of-ground-stops-dec-12-jfk-gusts-21kt-sea-mvfr/index.html": [
+    "0d8565f40e8f6421c404a6bff6d95de22d62c94b314dd3be2d632a27a62c5939",
+    24597
+  ],
+  "dist/news/wa-governor-asks-11-airlines-to-press-ice-to-end-airport-arrests-after-sea-case/index.html": [
+    "438fbae910467f8fe2934546d12de24a538b324aab4233e01557f935fc3a4d5e",
+    25397
+  ],
+  "dist/on-time/index.html": [
+    "f607c28d119fabb8b9f3e5737cb8ae5e936ea53ddbdd159aa933e3e3de9c7039",
+    496101
+  ],
+  "dist/privacy/index.html": [
+    "88cc72a661c4af9c197975333c56a6cc934cdd9261a78bef1217a90b7afcaba4",
+    8649
+  ],
+  "dist/robots.txt": [
+    "9655cd9695f5de4669e9f2d94f23c9217e798aed3c064248ef0cf8405e9bd526",
+    125
+  ],
+  "dist/rss.xml": [
+    "0980215dc12383c8eff98b3a43845899f83721feadcf4a139c8ad5a0048a2f81",
+    23698
+  ],
+  "dist/search-index.json": [
+    "ee93e458c4a93c143ff031230cc13e8953c8d9b949bd8de751290d162c70df64",
+    30903
+  ],
+  "dist/search/index.html": [
+    "67922833a2a4982c1b5ea798ecf0c91f3587e1e1817c3283817ec211b3031cb8",
+    9066
+  ],
+  "dist/sitemap-index.xml": [
+    "0967bd25d4275a743243149ffcba4a8f68693c8c6a58edf9c9b30a3a6b430e48",
+    12639
+  ],
+  "dist/terms/index.html": [
+    "c711e733949f7ed8e20b6b8daf84880e5019fa791694fbf44bc938163c11d49e",
+    7856
+  ],
+  "dist/tsa/index.html": [
+    "e6bda03eae3e961204458a03be8c48d88a0def71af2ac0f4df732e4c10a09e01",
+    151432
+  ],
+  "dist/watchlist/index.html": [
+    "8998d63733fc724fe44a171b301e20ec3134cad44b4e6f0de8d9e85cb5663052",
+    120754
+  ],
+  "dist/weekly/index.html": [
+    "f7a9ba75f3653f04160ad4ada796049db162ad619e5945ffe1f76e4116dba749",
+    17575
+  ],
+  "docs/flagships/departure-hours.csv": [
+    "aef275628c6a175911a5fc4138797ff510a387d927cc738b49347815b7407b57",
+    42970
+  ],
+  "src/data/airbusAdjustment.json": [
+    "d64fa40d7fe23da251c9cfc577ed23b1bd48f3dfb4659651b402ea224d0c8ea4",
+    860
+  ],
+  "src/data/aircraftActivity.json": [
+    "cbe3fe7b1b72b2e40ee74ccb0f8228aefb332fa13709af15ef42e49f13f2d3eb",
+    3901
+  ],
+  "src/data/airline-deep/aal.json": [
+    "e1e9164e2abdc075043f77deafe79481e1d6b61d4232c85d9b9e675df81a548f",
+    10300
+  ],
+  "src/data/airline-deep/abnb.json": [
+    "7eed797aa23af9d4aba49765bb410149860887ba0cd44bafd0b815170e1ffcf5",
+    10467
+  ],
+  "src/data/airline-deep/bkng.json": [
+    "6c7a3bd1ba37842b6cf7a09f930d71791abf4175859d00225fb8c71397f3f1ec",
+    8905
+  ],
+  "src/data/airline-deep/ccl.json": [
+    "bd63f61b545813f75a68673b1065d53339c6a86e0a37e139a147ba65a07805db",
+    9711
+  ],
+  "src/data/airline-deep/dal.json": [
+    "acdbe2b2d462cb491570765f71b22cce8cf51750812712aa9df62e59353f9e2f",
+    9416
+  ],
+  "src/data/airline-deep/hlt.json": [
+    "12ab732f3253511cc1f010d9dd33f01600eb9d77a313d4c9bff6a751a8ca6d78",
+    9046
+  ],
+  "src/data/airline-deep/mar.json": [
+    "37f9ef5d69f729254a2cf55b5609a2652ae17c4a7e15a2a5966e9862166c9d7f",
+    9192
+  ],
+  "src/data/airline-deep/rcl.json": [
+    "23338c00d6df1a1652258e2065d55275f4a7695eda9723886666ac6096340ebb",
+    8970
+  ],
+  "src/data/airportReports.json": [
+    "469e532acb9358110f2680046e28683a533e1cf126205567f0f527d20fe77161",
+    64770
+  ],
+  "src/data/boeingQuarterly.json": [
+    "98dc3c69c081b1db6baa48e40426ef5878c43c12772cf1dac0e20f9f80743c14",
+    2473
+  ],
+  "src/data/carrierChecks.json": [
+    "c23f15c3b2a5e8fec1f3727141e47359895a83b9a617fe324973e4b818b2ffcb",
+    17592
+  ],
+  "src/data/clockTotals.json": [
+    "2928f2a78d17d84e677b4aa0929c8e8b474f05b2f5ddcfede07058a9b900a737",
+    1709
+  ],
+  "src/data/companies.json": [
+    "4fa5f8eb66e83599a908bd694d99441df046794ecf5234fb2702288e1600278f",
+    3904
+  ],
+  "src/data/departureChecks.json": [
+    "b36c18518d9fe35bf3d4068515c64bf5ecb30e84a1d0d6cedd6c85908a36a2c9",
+    12529
+  ],
+  "src/data/departureEditions.json": [
+    "1031539e1598f1f325dde89ef51d7ef9ca95d18eaf523dab1672f959d0efb8e9",
+    5933
+  ],
+  "src/data/faa_history.json": [
+    "4009ca5f99d20e6a7b9185e3f00afd0c4c533c062617145bfffb1f733cd35c29",
+    37794
+  ],
+  "src/data/faa_status.json": [
+    "a626ffa42bd8e67fd6372b52f832ecdf2d62874828a1ca466cda7f512a29b777",
+    3945
+  ],
+  "src/data/facts.ts": [
+    "e51bd95384d2f5c858ed24b5527e6769fe990868a0d9aacde7b6df4eaaedb245",
+    5025
+  ],
+  "src/data/guides.json": [
+    "24d864823e45156a922808139b9359c14b8bda03f1cd996690b4b397b1cf93bb",
+    47769
+  ],
+  "src/data/hubMap.json": [
+    "40fb4ff8b49cabf1018654fbc9a802fc248ca0bb7cdee3706afcbb02390249ca",
+    26190
+  ],
+  "src/data/issuerQuarters.json": [
+    "d511e930f7c04d537d34db131214d65725a06a280f087dd9ee9d9cc5d5498119",
+    38774
+  ],
+  "src/data/metars.json": [
+    "41b804c687d7c1eda13db8c06b61a4efff9f205ceb89e491a278dfa0c2987c8d",
+    9383
+  ],
+  "src/data/news.json": [
+    "62900d1f69a8dd16b8115cf98294b5c14705e87aed2c4ce7da1c2822d553bac1",
+    292183
+  ],
+  "src/data/ontime.json": [
+    "1427a4d721f3109d34d4608866d047a09725d3a0d30bfcb290a9b7fee82b21ca",
+    66139
+  ],
+  "src/data/operatorReports.json": [
+    "fdadf55fedb4da409e391a0146e3660eb65a07fe4936e85eba3abebb68122e7a",
+    27926
+  ],
+  "src/data/tsa_daily.json": [
+    "f55751c58face4f5cba7428e17f3b2b61e126333d6e2f78bb2ae3c3e9aad8635",
+    33398
+  ],
+  "src/data/tsa_volumes.json": [
+    "1624c92502fe731f3c9b62fc57f822d58326a58662fc0ff87c55fb8edbcba43a",
+    4148
+  ],
+  "src/data/weeklyCounts.json": [
+    "253bb673e7a65d23ce59c4e7d1fc199ff2377e376d4cee24d3ff9ca849889245",
+    1003
+  ],
+  "src/data/weeklyEditorial.json": [
+    "6b73c0c8ed297dae9dd153fcb6fa085ac59776f138f9f365163a69b4cfcea35b",
+    546
+  ]
+}

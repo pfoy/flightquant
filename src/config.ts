@@ -1,8 +1,8 @@
 export const SITE_NAME = 'FlightQuant';
 export const SITE_URL = 'https://flightquant.com';
-export const SITE_TAGLINE = 'Quantitative Aviation, Live FAA Delays, TSA Throughput & Airline Economics';
+export const SITE_TAGLINE = 'Quantitative Aviation, FAA Delays, TSA Throughput & Airline Economics';
 export const SITE_DESCRIPTION =
-  'Live FAA airport delays, NOAA Aviation Weather METARs across 15 US hubs, official TSA checkpoint passenger counts, SEC 10-K airline financials, and aviation calculators.';
+  'FAA airport delays, NOAA Aviation Weather METARs across 15 US hubs, official TSA checkpoint passenger counts, SEC 10-K airline financials, and aviation calculators.';
 export const INDEXNOW_KEY = 'flq73a89c4e1b2d5f06a94e7c2b18d3e';
 export const EDITORIAL_EMAIL = 'editorial@flightquant.com';
 
@@ -26,11 +26,11 @@ export const CALCULATORS = [
   },
   {
     slug: 'flight-delay-compensation',
-    title: 'EU261 & US DOT Flight Delay Compensation Calculator',
+    title: 'EU261, UK261 & US DOT Flight Delay Compensation Calculator',
     shortTitle: 'Delay Compensation',
     category: 'Passenger Rights',
     description:
-      'Check statutory EUR 250, EUR 400, or EUR 600 EU261 cash compensation and US DOT automatic refund eligibility by route, distance, and delay cause.',
+      'Check US, EU and UK flight disruption rules for ticket refunds, care and possible compensation based on your route and travel choices.',
   },
   {
     slug: 'points-cpm',

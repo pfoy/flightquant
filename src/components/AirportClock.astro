@@ -1,0 +1,145 @@
+---
+import csv from '../../docs/flagships/departure-hours.csv?raw';
+import reports from '../data/operatorReports.json';
+import totals from '../data/airportReports.json';
+import extra from '../data/clockTotals.json';
+import {airportClock,hours,clockHistory,bandLabel,printedRate} from '../lib/airportClock';
+import {airportLabel} from '../lib/departureBoard';
+import {monthName} from '../lib/ontime';
+const clock=airportClock(csv,reports.months,totals.months,extra);
+const latest=clock.editions.at(-1)!;
+const example=latest.rows[clock.codes.indexOf('ORD')];
+const names:Record<string,string>={IAD:'Washington Dulles',TPA:'Tampa International'};
+---
+<section id="airport-clock" aria-labelledby="clock-heading" data-clock={JSON.stringify(clock)}>
+  <p class="eyebrow">Departure airport · Local time</p>
+  <h2 id="clock-heading">How often did flights leave on time by hour?</h2>
+  <p>These are scheduled domestic departures across all reported routes at one airport. On time means leaving the gate less than 15 minutes late. The overnight row combines 11 pm through 5:59 am.</p>
+  <div hidden id="clock-controls">
+    <label>Airport<select>{clock.codes.map(c=><option value={c} selected={c==='ORD'}>{c} · {(names[c]??airportLabel(c)).replace(/ (International|Intl)( Airport)?$/, '')}</option>)}</select></label>
+    <label>Flight month<select>{[...clock.editions].reverse().map(e=><option value={e.month}>{monthName(e.month)}</option>)}</select></label>
+    <a data-link href="#airport-clock">Link to this view</a>
+  </div>
+  <noscript>Showing Chicago O’Hare. Open Table 4 in the reports below for other airports and months.</noscript>
+  <p role="status" class="overall">ORD · {monthName(latest.month)} · All day {example.values[18].toFixed(1)}%</p>
+  <p>DOT gives no flight count for each time band. A printed 0.0% may mean there were no flights. The all-day figure comes directly from DOT. This history cannot predict a specific flight.</p>
+  <table>
+    <caption>Scheduled departure time and on-time share</caption>
+    <thead><tr><th scope="col">Local time</th><th scope="col">On time</th></tr></thead>
+    <tbody>{hours.map((h,i)=><tr>
+      <th scope="row">{bandLabel(h)}</th>
+      <td><span class="meter" aria-hidden="true"><i style={'width:'+example.values[i]+'%'}></i></span>
+        <span data-rate>{printedRate(example.values[i])}</span></td>
+    </tr>)}</tbody>
+  </table>
+  <p>* Flight count unknown for a printed zero.</p>
+  <a data-source href={latest.source+'#page='+example.page}>DOT Table 4 · {monthName(latest.month)} · page {example.page}</a>
+  <details id="band-history">
+    <summary>Compare one departure time across 13 months</summary>
+    <label hidden data-band-picker>Scheduled local time
+      <select>{hours.map(h=><option value={h}>{bandLabel(h)}</option>)}</select>
+    </label>
+    <p>Each row links to its DOT report. All day includes the selected band. * DOT published a zero without a flight count.</p>
+    <table>
+      <caption data-band-title aria-live="polite">ORD · {bandLabel('06')} local time</caption>
+      <thead><tr><th scope="col">Month</th><th scope="col">Band</th><th scope="col">All day</th></tr></thead>
+      <tbody>{clockHistory(clock,'ORD','06').map(row=><tr data-history-month={row.month}>
+        <th scope="row"><a href={row.source}>{monthName(row.month,true)}</a></th>
+        <td>{row.rate}</td><td>{row.total}</td>
+      </tr>)}</tbody>
+    </table>
+  </details>
+  <details><summary>All monthly reports</summary>
+    <ul>{[...clock.editions].reverse().map(e=><li><a href={e.source+'#page='+e.rows[0].page}>{monthName(e.month)} · pages {e.rows[0].page}–{e.rows.at(-1)!.page}</a></li>)}</ul>
+  </details>
+</section>
+<script>
+  import {type airportClock,clockHistory,bandLabel,hours,printedRate} from '../lib/airportClock';
+  const panel=document.querySelector<HTMLElement>('#airport-clock');
+  if(panel){
+    const data:ReturnType<typeof airportClock>=JSON.parse(panel.dataset.clock!);
+    const controls=panel.querySelector<HTMLElement>('#clock-controls')!;
+    const [airport,month]=controls.querySelectorAll('select');
+    const share=controls.querySelector<HTMLAnchorElement>('[data-link]')!;
+    const source=panel.querySelector<HTMLAnchorElement>('[data-source]')!;
+    const status=panel.querySelector<HTMLElement>('.overall')!;
+    const meters=panel.querySelectorAll<HTMLElement>('.meter i');
+    const historyPanel=panel.querySelector<HTMLDetailsElement>('#band-history')!;
+    const picker=historyPanel.querySelector<HTMLElement>('[data-band-picker]')!;
+    const band=picker.querySelector('select')!;
+    const title=historyPanel.querySelector<HTMLElement>('[data-band-title]')!;
+    const historyRows=historyPanel.querySelectorAll<HTMLTableRowElement>('tbody tr');
+    const rates=panel.querySelectorAll<HTMLElement>('[data-rate]');
+    function render(update:boolean,invalid=false){
+      const edition=data.editions.find(e=>e.month===month.value)!;
+      const row=edition.rows[data.codes.indexOf(airport.value)];
+      const label=month.selectedOptions[0].text;
+      status.textContent=(invalid?'Selection unavailable. Showing the default example. ':'')+
+        airport.value+' · '+label+' · All day '+row.values[18].toFixed(1)+'%';
+      rates.forEach((el,i)=>{
+        const v=row.values[i];
+        el.textContent=printedRate(v);
+        meters[i].style.width=v+'%';
+      });
+      source.href=edition.source+'#page='+row.page;
+      source.textContent='DOT Table 4 · '+label+' · page '+row.page;
+      const params=new URLSearchParams({clock:airport.value,flightMonth:month.value});
+      const series=clockHistory(data,airport.value,band.value);
+      title.textContent=airport.value+' · '+bandLabel(band.value)+' local time';
+      historyRows.forEach((tr,i)=>{
+        const entry=series[i];
+        tr.querySelector('a')!.href=entry.source;
+        tr.cells[1].textContent=entry.rate;
+        tr.cells[2].textContent=entry.total;
+        tr.classList.toggle('chosen',entry.month===month.value);
+      });
+      if(historyPanel.open)params.set('band',band.value);
+      share.href='/on-time/?'+params+'#airport-clock';
+      if(update)history.replaceState(null,'',share.href);
+    }
+    function restore(){
+      const q=new URLSearchParams(location.search);
+      const code=q.get('clock')??'ORD',date=q.get('flightMonth')??data.editions.at(-1)!.month;
+      const requested=q.get('band');
+      band.value=requested&&hours.includes(requested)?requested:'06';
+      historyPanel.open=requested!==null&&hours.includes(requested);
+      const valid=data.codes.includes(code)&&data.editions.some(e=>e.month===date);
+      airport.value=valid?code:'ORD';
+      month.value=valid?date:data.editions.at(-1)!.month;
+      render(false,!valid);
+    }
+    picker.hidden=false;
+    band.addEventListener('change',()=>render(true));
+    historyPanel.addEventListener('toggle',()=>render(false));
+    controls.addEventListener('change',()=>render(true));
+    restore();
+    controls.hidden=false;
+    window.addEventListener('pageshow',restore);
+  }
+</script>
+<style>
+  section{scroll-margin-top:6rem;margin:2rem 0;padding:clamp(12px,3vw,26px);background:white;border:1px solid var(--border);border-radius:9px;border-top:4px solid var(--green)}
+  p{max-width:80ch;margin:1rem 0}
+  #clock-controls:not([hidden]){display:grid;grid-template-columns:minmax(0,2fr) minmax(200px,1fr) auto;gap:12px;align-items:end}
+  label,summary{font-weight:650}
+  select{display:block;width:100%;margin-top:5px;font-size:16px;min-height:44px;background:white;border:1px solid var(--border-strong);border-radius:6px;color:var(--navy);padding:8px}
+  #band-history{margin-top:12px;border-block:1px solid var(--border)}
+  #band-history select{max-width:16rem}
+  #band-history td,#band-history th:not(:first-child){text-align:right}
+  #band-history .chosen>*{background:var(--green-soft);font-weight:700}
+  #band-history a{display:inline-block;padding:10px 0}
+  .overall{background:var(--navy);color:white;padding:14px;max-width:none;border-radius:6px;font-weight:650}
+  table{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums}
+  caption{text-align:left;padding:.6rem 0}
+  th,td{padding:7px 4px;white-space:normal}
+  th:first-child{width:clamp(104px,25%,180px)}
+  td,th:last-child{text-align:right}
+  tbody th{letter-spacing:normal;font:inherit;text-align:left}
+  .meter{display:inline-block;width:calc(100% - 76px);margin-right:8px;vertical-align:middle;background:#edf1f4}
+  i{display:block;background:var(--green);height:10px}
+  [data-rate]{display:inline-block;min-width:64px}
+  a{text-decoration:underline}
+  summary,[data-link]{cursor:pointer;padding:12px 0}
+  :is(a,select,summary):focus-visible{outline:3px solid var(--green);outline-offset:2px}
+  @media(max-width:760px){#clock-controls:not([hidden]){grid-template-columns:minmax(0,1fr)}table{font-size:13px}}
+</style>

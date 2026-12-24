@@ -1,0 +1,57 @@
+---
+import {cases} from '../examples/route-evidence.json';
+const examples=[
+  {name:'One unusual month', data:cases.outlier,
+   lesson:'A has four more on-time arrivals overall. Remove January and B has four more. One month changes which option looks better.'},
+  {name:'Different travel seasons', data:cases.season,
+   lesson:'Each option has 120 flights, but only March overlaps. The comparison has just 40 flights per option in one shared month.'},
+  {name:'Missing arrival records', data:cases.missing,
+   lesson:'Six classifications are missing for A. Depending on those six arrivals, A could finish below, level with or above B. We withhold the punctuality comparison.'},
+  {name:'Different monthly schedules', data:cases.weights,
+   lesson:'B has a higher on-time share in each month. A looks better when flights are pooled because most of its flights were in January, the strongest month for both.'}
+];
+const pct=(v:number)=>v.toFixed(1)+'%';
+const signed=(v:number)=> (v>0?'+':'')+v.toFixed(1);
+const month=(s:string)=>new Date(s+'-01T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
+---
+<section id="route-examples" aria-labelledby="sample-heading">
+  <h2 id="sample-heading">When can a flight comparison mislead?</h2>
+  <p>These examples use <strong>invented schedules</strong> for two options on the same one-way route. Every scheduled flight in these examples reached its destination. Open an example to see why we check the monthly counts.</p>
+  {examples.map(({data,name,lesson},i)=>(
+    <details open={i===0}>
+      <summary>{name}</summary>
+      <div class="explanation">
+        <p>{lesson}</p>
+        <table>
+          <caption>On time / completed · Synthetic sample</caption>
+          <thead><tr><th scope="col">Month</th><th scope="col">A</th><th scope="col">B</th></tr></thead>
+          <tbody>{data.rows.map(([m,a,b])=><tr>
+            <th scope="row">{month(m)}</th><td>{a}</td><td>{b}</td>
+          </tr>)}</tbody>
+          <tfoot><tr><th scope="row">Shared</th>{data.shared.map(x=><td>{x}</td>)}</tr></tfoot>
+        </table>
+        <div class="result">
+          <strong>{data.sharedMonths} shared {data.sharedMonths===1?'month':'months'} · {data.schedules[0]} schedules each</strong>
+          {data.possible && <div>Possible on-time share for A · {pct(data.possible[0][0])} to {pct(data.possible[0][1])}. B recorded {pct(data.possible[1][0])}. These limits assign all missing arrivals first to late, then to on time.</div>}
+          {data.pooled!==null && data.equal!==null && data.pooled*data.equal<0 && <div>A minus B · {signed(data.pooled)} percentage points when every flight counts equally, {signed(data.equal)} when every month counts equally.</div>}
+        </div>
+      </div>
+    </details>
+  ))}
+  <p>We use the pooled counts for the historical rate. Giving each shared month equal weight lets us check whether a busier month changes the result. If one option has no measured outcomes in a shared month, we skip this second calculation.</p>
+</section>
+<style>
+  section{margin:2rem 0;scroll-margin-top:6rem}
+  details{background:var(--surface);border:1px solid var(--border);border-radius:8px;margin:.6rem 0}
+  summary{cursor:pointer;padding:14px;color:var(--navy);font-weight:650}
+  summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+  .explanation{padding:0 14px 14px}
+  .explanation p{margin:0 0 .75rem}
+  caption{text-align:left;font-size:.85rem;color:var(--ink-secondary);margin-bottom:5px}
+  table{width:100%;table-layout:fixed;font-variant-numeric:tabular-nums}
+  th,td{padding:8px 4px;white-space:normal;overflow-wrap:anywhere;text-align:right;font-size:.875rem;letter-spacing:normal;color:var(--ink)}
+  th:first-child{text-align:left;width:26%}
+  tbody th,tfoot th{text-transform:none;background:none;font-family:inherit}
+  tfoot{background:var(--navy-soft);font-weight:650}
+  .result{font-size:.92rem;margin-top:12px;line-height:1.55}
+</style>

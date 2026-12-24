@@ -1,0 +1,152 @@
+[
+  {
+    "icaoId": "KATL",
+    "iataId": "ATL",
+    "state": "GA",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 33.6367,
+    "lon": -84.4279
+  },
+  {
+    "icaoId": "KBOS",
+    "iataId": "BOS",
+    "state": "MA",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 42.3629,
+    "lon": -71.0064
+  },
+  {
+    "icaoId": "KCLT",
+    "iataId": "CLT",
+    "state": "NC",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 35.2132,
+    "lon": -80.9514
+  },
+  {
+    "icaoId": "KDEN",
+    "iataId": "DEN",
+    "state": "CO",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 39.8617,
+    "lon": -104.6732
+  },
+  {
+    "icaoId": "KDFW",
+    "iataId": "DFW",
+    "state": "TX",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 32.8972,
+    "lon": -97.0377
+  },
+  {
+    "icaoId": "KEWR",
+    "iataId": "EWR",
+    "state": "NJ",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 40.6925,
+    "lon": -74.1687
+  },
+  {
+    "icaoId": "KJFK",
+    "iataId": "JFK",
+    "state": "NY",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 40.6399,
+    "lon": -73.7787
+  },
+  {
+    "icaoId": "KLAS",
+    "iataId": "LAS",
+    "state": "NV",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 36.08,
+    "lon": -115.1522
+  },
+  {
+    "icaoId": "KLAX",
+    "iataId": "LAX",
+    "state": "CA",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 33.9425,
+    "lon": -118.408
+  },
+  {
+    "icaoId": "KLGA",
+    "iataId": "LGA",
+    "state": "NY",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 40.7772,
+    "lon": -73.8726
+  },
+  {
+    "icaoId": "KMCO",
+    "iataId": "MCO",
+    "state": "FL",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 28.4294,
+    "lon": -81.309
+  },
+  {
+    "icaoId": "KMIA",
+    "iataId": "MIA",
+    "state": "FL",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 25.7954,
+    "lon": -80.2901
+  },
+  {
+    "icaoId": "KORD",
+    "iataId": "ORD",
+    "state": "IL",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 41.9769,
+    "lon": -87.9081
+  },
+  {
+    "icaoId": "KSEA",
+    "iataId": "SEA",
+    "state": "WA",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 47.4499,
+    "lon": -122.3118
+  },
+  {
+    "icaoId": "KSFO",
+    "iataId": "SFO",
+    "state": "CA",
+    "country": "US",
+    "source": "FAA",
+    "type": "ARP",
+    "lat": 37.6188,
+    "lon": -122.3754
+  }
+]

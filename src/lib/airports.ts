@@ -1,3 +1,4 @@
+import { faaStatus, weather } from './status';
 import metarData from '../data/metars.json';
 import faaData from '../data/faa_status.json';
 
@@ -33,44 +34,6 @@ export interface AirportProfile {
   tacticalGuidance: string[];
   faqs: AirportFaq[];
 }
-
-export interface LiveMetar {
-  icao: string;
-  iata: string;
-  name: string;
-  state: string;
-  flightCategory: string;
-  tempC: number | null;
-  tempF: number | null;
-  windDir: number;
-  windKt: number;
-  gustKt: number | null;
-  visibilitySm: string;
-  altimeterHpa: number;
-  reportTime: string;
-  rawMetar: string;
-}
-
-export interface LiveFaaEvent {
-  airport: string;
-  type: string;
-  reason: string;
-  minDelay: string;
-  maxDelay: string;
-  trend: string;
-  /** Set by scripts/fetch_data.py: delay | closure | restriction | scheduled */
-  kind?: string;
-}
-
-/** Ground stops, ground delay programs, arrival/departure delays, and full unscheduled closures. */
-export function isDisruption(e: LiveFaaEvent): boolean {
-  return e.kind ? e.kind === 'delay' || e.kind === 'closure' : !e.type.includes('Closure');
-}
-
-export const FAA_SUMMARY = {
-  disruptions: (faaData.events as LiveFaaEvent[]).filter(isDisruption).length,
-  notices: (faaData.events as LiveFaaEvent[]).filter((e) => !isDisruption(e)).length,
-};
 
 export const AIRPORT_PROFILES: AirportProfile[] = [
   {
@@ -200,7 +163,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
     tacticalGuidance: [
       'Concourse A is reachable via the pedestrian skybridge from North Security if the underground AGTS train experiences temporary crowding.',
       'In winter months, pad connecting itineraries at DEN to at least 60-75 minutes to absorb de-icing delays on inbound legs.',
-      'Check live METAR wind gusts and dewpoint spreads at DEN: crosswinds off the Rockies frequently shift active runway configurations.',
+      'Check official METAR wind gusts and dewpoint spreads at DEN: crosswinds off the Rockies frequently shift active runway configurations.',
     ],
     faqs: [
       {
@@ -295,7 +258,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
     ],
     tacticalGuidance: [
       'Every LAX terminal from Terminal 1 to Terminal 8 and TBIT is now connected airside, allowing you to clear TSA at a quieter terminal and walk to your gate.',
-      'Watch live METAR wind direction at LAX: winds shifting from the east (060-110 degrees) signal an east-flow swap and elevated arrival delays.',
+      'Watch official METAR wind direction at LAX: winds shifting from the east (060-110 degrees) signal an east-flow swap and elevated arrival delays.',
       'For Southern California regional trips without long-haul connections, Burbank (BUR), Orange County (SNA), and Long Beach (LGB) offer dramatically faster curb-to-gate times.',
     ],
     faqs: [
@@ -487,7 +450,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
     ],
     tacticalGuidance: [
       'Sunday departures between 10:00 and 16:00 PT see the longest TSA lines at LAS; enroll in TSA PreCheck or arrive 2 hours ahead on convention weekends.',
-      'Monitor live METAR wind gusts at LAS: sustained winds above 20 kt frequently trigger FAA arrival rate reductions.',
+      'Monitor official METAR wind gusts at LAS: sustained winds above 20 kt frequently trigger FAA arrival rate reductions.',
       'Concourse D is served by automated trams from both Terminal 1 and Terminal 3, so confirm which terminal hosts your airline bag drop.',
     ],
     faqs: [
@@ -632,7 +595,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
     tacticalGuidance: [
       'All five CLT concourses connect airside via walking corridors (no train required), but walking from Concourse A to the far end of Concourse E takes 15-20 minutes.',
       'Avoid 30-35 minute connections at CLT involving Concourse E regional jets; target at least 50-60 minutes for stress-free transfers.',
-      'With American Airlines operating roughly 90% of flights, check live FAA status before tight connections because rebooking inventory fills quickly during weather waves.',
+      'With American Airlines operating roughly 90% of flights, check official FAA status before tight connections because rebooking inventory fills quickly during weather waves.',
     ],
     faqs: [
       {
@@ -679,7 +642,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
     ],
     tacticalGuidance: [
       'Use SEA Spot Saver (free TSA checkpoint reservation program) during summer cruise weekends and morning peaks (05:00-08:30 PT).',
-      'Watch live METAR flight categories at SEA: frequent fall and winter MVFR/IFR ceilings below 1,500 ft trigger arrival metering.',
+      'Watch official METAR flight categories at SEA: frequent fall and winter MVFR/IFR ceilings below 1,500 ft trigger arrival metering.',
       'For northern Puget Sound travelers, Paine Field (PAE) in Everett offers a much smaller, low-congestion Alaska Airlines alternative.',
     ],
     faqs: [
@@ -726,7 +689,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
       'Winter atmospheric river storms shifting winds to the southeast (19L/19R configuration) and causing prolonged airspace delays.',
     ],
     tacticalGuidance: [
-      'If flying into SFO from Los Angeles, San Diego, or Phoenix, check the live SFO METAR ceiling: any BKN or OVC layer below 3,000 ft signals high Ground Delay Program risk.',
+      'If flying into SFO from Los Angeles, San Diego, or Phoenix, check the official SFO METAR ceiling: any BKN or OVC layer below 3,000 ft signals high Ground Delay Program risk.',
       'SFO terminals are now connected airside across Harvey Milk Terminal 1, Terminal 2, Terminal 3, and International Concourses A/G.',
       'During persistent SFO marine-layer GDPs, Oakland (OAK) and San Jose (SJC) across the bay often operate with minimal or zero arrival delays.',
     ],
@@ -776,7 +739,7 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
     tacticalGuidance: [
       'Terminals B, C, and E are now connected airside, allowing Delta and JetBlue/international passengers to move between B, C, and E without re-clearing security (Terminal A remains separate).',
       'Take the free MBTA Silver Line SL1 from any terminal to South Station when Sumner or Ted Williams Tunnel traffic backs up.',
-      'In winter and spring, check BOS live wind gusts and visibility: onshore northeast winds frequently drop BOS into IFR/LIFR conditions.',
+      'In winter and spring, check BOS official wind gusts and visibility: onshore northeast winds frequently drop BOS into IFR/LIFR conditions.',
     ],
     faqs: [
       {
@@ -803,18 +766,13 @@ export function getAirportBySlug(slug: string): AirportProfile | undefined {
   return AIRPORT_PROFILES.find((a) => a.slug === slug.toLowerCase());
 }
 
-export function getLiveMetarForAirport(iata: string): LiveMetar | undefined {
-  return (metarData.hubs as LiveMetar[]).find((h) => h.iata === iata);
-}
-
-export function getLiveFaaEventsForAirport(iata: string): LiveFaaEvent[] {
-  return (faaData.events as LiveFaaEvent[]).filter((e) => e.airport === iata);
-}
-
-export function getMetarUpdatedAt(): string {
-  return metarData.fetchedAt;
-}
-
-export function getFaaUpdatedAt(): string {
-  return faaData.faaUpdateTime || faaData.fetchedAt;
-}
+const now = Date.now();
+export const FAA = faaStatus(faaData, now);
+export const airportReport = (iata: string) => faaStatus(faaData, now, iata);
+export const hubs = AIRPORT_PROFILES.map(hub => weather(metarData, hub, now));
+export const measured = hubs.filter(h => h.flightCategory !== 'Unavailable');
+export const oldest = [...measured].sort((a,b) => a.stamp.observed - b.stamp.observed)[0];
+export const failedStations = measured.filter(h => h.stamp.failed).length;
+export const vfr = measured.filter(h => h.flightCategory === 'VFR').length;
+export const peak = hubs.filter(h => h.windKt !== null)
+  .sort((a,b) => (b.gustKt ?? b.windKt!) - (a.gustKt ?? a.windKt!))[0];

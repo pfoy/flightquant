@@ -1,0 +1,69 @@
+---
+import type {operatorQuarters} from '../lib/operatorQuarters';
+type Quarter=ReturnType<typeof operatorQuarters>[number];
+interface Props { period:Quarter; previous?:Quarter; id:string; label:string }
+const {period,previous,id,label}=Astro.props;
+const aa=period.rows.find(r=>r.code==='AA')!;
+const priorAA=previous?.rows.find(r=>r.code==='AA');
+const showExample=id==='2026-q3' && priorAA && aa.completedRate!==null && priorAA.completedRate!==null &&
+    aa.allRate>priorAA.allRate && aa.completedRate<priorAA.completedRate && aa.cancelRate<priorAA.cancelRate;
+const n=(x:number)=>x.toLocaleString('en-US');
+const percent=(x:number|null)=>x===null?'Unavailable':x.toFixed(2)+'%';
+const movement=(x:number,y:number)=>((x-y)>0?'+':'')+(x-y).toFixed(2)+' pp';
+---
+<div class="operations" id={'operations-'+id}>
+  <h3>Domestic flight results · {label}</h3>
+  <p>Each row covers flights reported by the named operator. Regional partners flying under the same brand are excluded. The company results above cover a broader business. These figures cannot establish why margins changed.</p>
+  <div class="table-wrap" role="region" aria-label={label+' domestic operator outcomes'} tabindex="0">
+    <table>
+      <caption>DOT operating carriers · three months ending {period.end}</caption>
+      <thead><tr>{['Operator','Issuer','On time / all','Year change','On time / completed','Cancelled','Scheduled','On time','Cancellations','Diversions'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+      <tbody>{period.rows.map(r=>{
+        const prior=previous?.rows.find(row=>row.code===r.code);
+        return <tr id={r.code+'-'+id}>
+          <th scope="row">{r.operator}</th>
+          <td><a href={'#'+r.ticker+'-'+id}>{r.ticker}</a></td>
+          <td class="num"><strong>{percent(r.allRate)}</strong></td>
+          <td class="num">{prior && movement(r.allRate,prior.allRate)}</td>
+          <td class="num">{percent(r.completedRate)}</td><td class="num">{percent(r.cancelRate)}</td>
+          {[r.scheduled,r.onTime,r.cancelled,r.diverted].map(value=><td class="num">{n(value)}</td>)}
+        </tr>
+      })}</tbody>
+    </table>
+  </div>
+  <p class="basis">On time means arriving less than 15 minutes late. DOT counts all scheduled flights in the denominator. The <a href="/on-time/">completed-flight tracker</a> removes cancellations and diversions first. Year change compares the all-flight rate in percentage points.</p>
+  {showExample && priorAA &&
+    <aside aria-label="American Airlines worked example">
+      <h4>Did American improve?</h4>
+      <p>Across all schedules, American’s on-time share rose from {percent(priorAA.allRate)} in <a href="#AA-2025-q3">Q3 2025</a> to {percent(aa.allRate)} in Q3 2026. Its cancellation rate fell from {percent(priorAA.cancelRate)} to {percent(aa.cancelRate)}.</p>
+      <p>Among completed flights, punctuality slipped from {percent(priorAA.completedRate)} to {percent(aa.completedRate)}. The same {n(aa.onTime)} on-time arrivals are divided by {n(aa.completed)} completions instead of {n(aa.scheduled)} schedules. The first measure includes the risk that a scheduled flight never arrives at its destination.</p>
+    </aside>}
+  <details>
+    <summary>Monthly flight counts and company links · {label}</summary>
+    <p>We add the three months before dividing. Each month links to Table 7A in the Department of Transportation’s Air Travel Consumer Report. The dates are flight months.</p>
+    <div class="table-wrap" role="region" aria-label={label+' monthly evidence'} tabindex="0">
+      <table>
+        <thead><tr>{['Flight month','Operator','Scheduled','On time','Cancelled','Diverted'].map(h=><th scope="col">{h}</th>)}</tr></thead>
+        <tbody>{period.reports.map(report=>report.rows.map(r=><tr>
+          <th scope="row"><a href={report.source}>{report.month}</a></th><td>{r.operator}</td>
+          {[r.scheduled,r.onTime,r.cancelled,r.diverted].map(v=><td class="num">{n(v)}</td>)}
+        </tr>))}</tbody>
+      </table>
+    </div>
+    <p>We checked the operator relationship for this quarter against each issuer’s SEC filing.</p>
+    <ul>{period.rows.map(r=><li><a href={r.source}>{r.issuer}</a> · {r.legal} ({r.code}) · {r.subsidiary?'Wholly owned subsidiary':'Reporting issuer'}</li>)}</ul>
+  </details>
+</div>
+<style>
+  .operations{border-top:1px solid var(--border);margin-top:1rem;padding-top:1rem}
+  .operations,tr{scroll-margin-top:6rem}
+  .operations:target h3,tr:target th{color:var(--green)}
+  caption{text-align:left;padding:.8rem;font-weight:600}
+  p{max-width:84ch}
+  aside{padding:1rem;background:var(--surface-alt);border-left:3px solid var(--green)}
+  aside :last-child{margin-bottom:0}
+  .basis{font-size:.92rem}
+  summary{cursor:pointer;font-weight:600;padding:.6rem 0}
+  :is(a,summary,.table-wrap):focus-visible{outline:3px solid var(--green)}
+  @media print{.table-wrap{overflow:visible}th,td{font-size:8pt;white-space:normal;padding:3px}}
+</style>

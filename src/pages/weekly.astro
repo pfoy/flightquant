@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import evidence from '../data/weeklyCounts.json';
+import editorial from '../data/weeklyEditorial.json';
+import {getAllNews} from '../lib/content';
+import {week} from '../lib/weekly';
+const report=week(evidence);
+const {days,total,previous,year,change,annual,withoutMonday}=report;
+const monday=days[0],sunday=days[6];
+const stories=editorial.stories.map(slug=>{
+  const item=getAllNews().find(a=>a.slug===slug);
+  if(!item||item.publishedAt.slice(0,10)>evidence.reviewed)throw Error('Check selected newsroom reference '+slug);
+  return item;
+});
+if(editorial.start!==evidence.start||evidence.start!=='2026-12-07'||change>=0||
+   monday.change/change<0.99||withoutMonday>=0||days.some(d=>d.annual>=0))
+  throw Error('Review the weekly interpretation before changing the edition');
+const n=(x:number)=>x.toLocaleString('en-US');
+const percent=(x:number,base:number)=>(100*x/base).toFixed(1)+'%';
+const label=(s:string)=>new Date(s+'T00:00:00Z').toLocaleString('en-US',{weekday:'short',month:'short',day:'numeric',timeZone:'UTC'});
+---
+<BaseLayout title="FlightQuant weekly review | TSA screening trends" description="Read the week in US air travel. Compare seven days of national TSA screenings with the prior week and the same weekdays a year earlier.">
+  <article>
+    <header class="page-header">
+      <p class="eyebrow">FlightQuant weekly review · December 7–13, 2026</p>
+      <h1>{editorial.headline}</h1>
+      <p class="lead">TSA recorded {n(total)} checkpoint screenings nationwide. That’s {n(-change)} fewer than the week before. Leave both Mondays out and the difference shrinks to just {n(-withoutMonday)} screenings across six days.</p>
+    </header>
+    <div class="summary">
+      <div><small>Screenings · Dec 7–13</small><strong>{n(total)}</strong><span>Seven complete days</span></div>
+      <div><small>From the prior week</small><strong>{percent(change,previous)}</strong><span>{n(previous)} · Nov 30–Dec 6</span></div>
+      <div><small>From 52 weeks earlier</small><strong>{percent(annual,year)}</strong><span>{n(year)} · Dec 8–14, 2025</span></div>
+    </div>
+    <section>
+      <h2>Which comparison tells the story?</h2>
+      <p>On December 7, TSA screened {n(monday.now.count)} travelers, down from {n(monday.previous.count)} on November 30. That single day accounts for {percent(monday.change,change)} of the weekly drop.</p>
+      <p>{editorial.interpretation}</p>
+      <figure>
+        <figcaption>Fewer screenings than the same weekday 52 weeks earlier</figcaption>
+        {days.map(d=><div class="bar"><span>{label(d.now.date)}</span><i aria-hidden="true" style={'width:'+(-100*d.annual/report.largest)+'%'}></i><b>{n(-d.annual)}</b></div>)}
+      </figure>
+      <p>Sunday had the largest gap, with {n(-sunday.annual)} fewer screenings. These are national checkpoint counts. They cannot establish how long you’ll wait at a particular terminal, how full a flight was or why travel changed.</p>
+    </section>
+    <section>
+      <h2>Check all 21 daily counts</h2>
+      <p>We compare Monday through Sunday with the previous seven days and the same weekdays 364 days earlier. Percentage changes use seven-day totals. The Monday calculation above is a separate check on the effect of one day.</p>
+      <div class="table-wrap" role="region" aria-label="Screenings for three comparable weeks" tabindex="0">
+        <table>
+          <caption>TSA checkpoint screenings · US nationwide</caption>
+          <thead><tr><th scope="col">Day</th><th scope="col">Dec 7–13, 2026</th><th scope="col">Nov 30–Dec 6, 2026</th><th scope="col">Weekly difference</th><th scope="col">Dec 8–14, 2025</th></tr></thead>
+          <tbody>{days.map(d=><tr>
+            <th scope="row">{label(d.now.date)}</th>
+            <td class="num">{n(d.now.count)}</td><td class="num">{n(d.previous.count)}</td><td class="num">{d.change>0?'+':''}{n(d.change)}</td><td class="num">{n(d.year.count)}</td>
+          </tr>)}</tbody>
+          <tfoot><tr><th scope="row">Week</th>{[total,previous,change,year].map(v=><td class="num">{n(v)}</td>)}</tr></tfoot>
+        </table>
+      </div>
+      <p>Checked {evidence.reviewed} against the <a href={monday.now.url}>TSA daily table</a> and <a href={monday.year.url}>2025 archive</a>. This edition includes December 11–13 from the agency table. The <a href="/tsa/">daily tracker</a> has its own update date.</p>
+    </section>
+    <section>
+      <h2>From the newsroom</h2>
+      <ul>{stories.map(s=><li><a href={'/news/'+s.slug+'/'}>{s.title}</a></li>)}</ul>
+      <p><a href="/tsa/#thanksgiving">Compare Thanksgiving travel windows</a></p>
+    </section>
+  </article>
+</BaseLayout>
+<style>
+  article{max-width:970px;margin:auto}
+  section{margin:2rem 0}
+  p{max-width:77ch}
+  .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:1px;background:#425879;border-radius:var(--radius);overflow:hidden}
+  .summary div{background:var(--navy);color:white;padding:18px}
+  .summary strong{display:block;font:700 1.8rem var(--font-mono);margin:.4rem 0}
+  .summary span{color:#cbdfed;font-size:.86rem}
+  figure{margin:1rem 0;background:white;border:1px solid var(--border);border-radius:var(--radius);padding:16px}
+  figcaption,caption{font-weight:650;text-align:left;padding-bottom:12px}
+  .bar{display:grid;grid-template-columns:7rem 1fr 5rem;align-items:center;gap:8px;font-variant-numeric:tabular-nums;padding:.3rem 0}
+  .bar b{text-align:right}
+  .bar i{height:12px;background:var(--navy);border-radius:2px}
+  tfoot{font-weight:700}
+  :is(a,.table-wrap):focus-visible{outline:3px solid var(--green)}
+  @media(max-width:480px){.bar{font-size:.82rem;grid-template-columns:5.5rem 1fr 4rem}}
+</style>

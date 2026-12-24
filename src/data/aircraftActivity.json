@@ -1,0 +1,48 @@
+{
+  "manufacturer":"Airbus",
+  "year":2026,
+  "reviewed":"2026-12-14",
+  "through":"2026-11",
+  "opening":{
+    "period":"2025-12","published":"2026-02-19","backlog":8754,
+    "source":"https://www.eqs-news.com/news/ad-hoc/airbus-se-airbus-reports-full-year-fy-2025-results/e0e7a51d-d6b6-4524-bcf4-b77391d86946"
+  },
+  "reports":[
+    {"period":"2026-03","published":"2026-04-28","gross":408,"net":398,"deliveries":114,"backlog":9037,"adjustment":-1,
+     "families":{"A220":19,"A320":81,"A330":3,"A350":11},
+     "source":"https://www.eqs-news.com/de/news/inside-information-ad-hoc-release/airbus-se-airbus-reports-first-quarter-q1-2026-results/20a01f0c-083d-40ad-8e3c-8368704a049a"},
+    {"period":"2026-06","published":"2026-07-29","gross":886,"net":821,"deliveries":351,"backlog":9222,"adjustment":-2,
+     "families":{"A220":44,"A320":271,"A330":10,"A350":26},
+     "source":"https://www.eqs-news.com/news/ad-hoc/airbus-reports-half-year-h1-2026-results/73f3a9ba-6003-4506-900b-50bc834927d6_en"},
+    {"period":"2026-09","published":"2026-10-28","gross":1174,"net":1105,"deliveries":547,"backlog":9310,"adjustment":-2,
+     "families":{"A220":68,"A320":428,"A330":13,"A350":38},
+     "source":"https://www.eqs-news.com/news/ad-hoc/airbus-reports-nine-month-9m-2026-results/4cf989b3-ec4d-4075-ad36-d5068bf7bd15_en"}
+  ],
+  "months":[
+    {"period":"2026-03","published":null,"checked":"2026-12-14","gross":331,"deliveries":60,"customers":null,
+     "order":{"customer":"Atlas Air Worldwide","family":"A350F","units":20},
+     "source":"https://www.linkedin.com/posts/airbus_a220-a320neo-a330neo-activity-7448033020151910400-sZcC"},
+    {"period":"2026-04","published":"2026-05-07","checked":"2026-12-14","gross":28,"deliveries":67,"customers":39,
+     "delivery":{"customer":"Air Canada","family":"A321XLR","units":1},
+     "source":"https://x.com/Airbus/status/2052413497158316302",
+     "embed":"https://www.aerotime.aero/articles/airbus-deliveries-orders-april-2026"},
+    {"period":"2026-06","published":null,"checked":"2026-12-14","gross":71,"deliveries":89,"customers":49,
+     "order":{"customer":"SAS","family":"A330neo","units":18},
+     "source":"https://www.linkedin.com/posts/airbus_a330neo-versatilechampion-activity-7480647089442496513-5cjZ"},
+    {"period":"2026-07","published":"2026-08-07","post":"https://x.com/Airbus/status/2085611492628468148","checked":"2026-12-14","gross":204,"deliveries":67,"customers":39,
+     "order":{"customer":"SMBC Aviation Capital","family":"A320neo Family","units":100},
+     "source":"https://www.linkedin.com/posts/airbus_a320neo-activity-7491377191855906816-w4sb"},
+    {"period":"2026-08","published":"2026-09-07","post":"https://x.com/Airbus/status/2096987132317302864","checked":"2026-12-14","gross":67,"deliveries":57,"customers":31,
+     "order":{"customer":"Air China","family":"A350-900","units":15},
+     "source":"https://www.linkedin.com/posts/airbus_a350-activity-7502752828608835585-yC3x"},
+    {"period":"2026-09","published":"2026-10-08","post":"https://x.com/Airbus/status/2108221229672849563","checked":"2026-12-14","gross":17,"deliveries":72,"customers":37,
+     "order":{"customer":"Air Cairo","family":"A320neo","units":15},
+     "source":"https://in.linkedin.com/company/airbus","rolling":true},
+    {"period":"2026-10","published":"2026-11-06","post":"https://x.com/Airbus/status/2118603408923844997","checked":"2026-12-14","gross":202,"deliveries":74,"customers":45,
+     "delivery":{"customer":"KLM","family":"A350","units":1},
+     "source":"https://uk.linkedin.com/company/airbus","rolling":true},
+    {"period":"2026-11","published":"2026-12-07","post":"https://x.com/Airbus/status/2129979891130986978","checked":"2026-12-14","gross":23,"deliveries":88,"customers":54,
+     "delivery":{"customer":"Lufthansa","family":"A350-1000","units":1},
+     "source":"https://uk.linkedin.com/company/airbus","rolling":true}
+  ]
+}

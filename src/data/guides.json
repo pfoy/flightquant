@@ -86,9 +86,9 @@
       }
     ],
     "relatedLinks": [
-      { "label": "Live 15-Hub METAR & FAA Board", "href": "/airports/" },
-      { "label": "SFO Live METAR & Delays", "href": "/airports/sfo/" },
-      { "label": "JFK Live METAR & Delays", "href": "/airports/jfk/" },
+      { "label": "15-Hub METAR & FAA Board", "href": "/airports/" },
+      { "label": "SFO METAR & Delays", "href": "/airports/sfo/" },
+      { "label": "JFK METAR & Delays", "href": "/airports/jfk/" },
       { "label": "FAA Ground Stop vs. GDP Guide", "href": "/guides/faa-ground-stop-vs-ground-delay-program-explained/" }
     ]
   },
@@ -178,9 +178,9 @@
       }
     ],
     "relatedLinks": [
-      { "label": "Live FAA NAS Delay Board", "href": "/airports/" },
-      { "label": "EWR Live Delays & METAR", "href": "/airports/ewr/" },
-      { "label": "ORD Live Delays & METAR", "href": "/airports/ord/" },
+      { "label": "FAA NAS Delay Board", "href": "/airports/" },
+      { "label": "EWR Delays & METAR", "href": "/airports/ewr/" },
+      { "label": "ORD Delays & METAR", "href": "/airports/ord/" },
       { "label": "EU261 & US DOT Refund Calculator", "href": "/calculators/flight-delay-compensation/" }
     ]
   },
@@ -447,7 +447,7 @@
     "relatedLinks": [
       { "label": "EU261, UK261 & US DOT Calculator", "href": "/calculators/flight-delay-compensation/" },
       { "label": "Flight Distance Calculator (km)", "href": "/calculators/flight-time-distance/" },
-      { "label": "Live FAA Airport Delays", "href": "/airports/" }
+      { "label": "FAA Airport Delays", "href": "/airports/" }
     ]
   },
   {
@@ -534,8 +534,8 @@
     "relatedLinks": [
       { "label": "Flight Time & Jet Stream Calculator", "href": "/calculators/flight-time-distance/" },
       { "label": "Jet Lag Circadian Shift Calculator", "href": "/calculators/jet-lag-recovery/" },
-      { "label": "JFK Live METAR & Delays", "href": "/airports/jfk/" },
-      { "label": "SFO Live METAR & Delays", "href": "/airports/sfo/" }
+      { "label": "JFK METAR & Delays", "href": "/airports/jfk/" },
+      { "label": "SFO METAR & Delays", "href": "/airports/sfo/" }
     ]
   }
 ]

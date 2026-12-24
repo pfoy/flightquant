@@ -1,13 +1,13 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import DepartureHistory from '../../components/DepartureHistory.astro';
+import AirportReport from '../../components/AirportReport.astro';
+import ReportTime from '../../components/ReportTime.astro';
+import { formatUTC } from '../../lib/status';
 import { SITE_URL } from '../../config';
 import {
   getAllAirports,
-  getLiveMetarForAirport,
-  getLiveFaaEventsForAirport,
-  isDisruption,
-  getMetarUpdatedAt,
-  getFaaUpdatedAt,
+  hubs, airportReport,
   type AirportProfile,
 } from '../../lib/airports';
 
@@ -25,17 +25,13 @@ interface Props {
 const { airport } = Astro.props;
 const allAirports = getAllAirports();
 const hubSlugSet = new Set(allAirports.map((a) => a.iata));
-const metar = getLiveMetarForAirport(airport.iata);
-const faaAll = getLiveFaaEventsForAirport(airport.iata);
-const faaEvents = faaAll.filter(isDisruption);
-const faaNotices = faaAll.filter((e) => !isDisruption(e));
-const metarUpdated = getMetarUpdatedAt();
-const faaUpdated = getFaaUpdatedAt();
+const metar = hubs.find(h => h.iata === airport.iata)!;
+const faa = airportReport(airport.iata);
 
 const fltCatBadge = (cat: string) => {
   if (cat === 'LIFR' || cat === 'IFR') return 'badge-red';
   if (cat === 'MVFR') return 'badge-amber';
-  return 'badge-green';
+  return cat === 'VFR' ? 'badge-green' : 'badge-navy';
 };
 
 const riskBadge = (tier: string) => {
@@ -45,8 +41,8 @@ const riskBadge = (tier: string) => {
 };
 
 const canonicalPath = `/airports/${airport.slug}/`;
-const pageTitle = `${airport.iata} Airport Delays, Live METAR & Operations (${airport.shortName})`;
-const pageDesc = `Live FAA NAS delay status, NOAA Aviation Weather METAR (${metar ? metar.flightCategory : 'VFR'}), ${airport.runwayCount}-runway capacity, terminal layout, and delay-risk guide for ${airport.fullName} (${airport.iata} / ${airport.icao}).`;
+const pageTitle = `${airport.iata} Airport Delays, METAR & Operations (${airport.shortName})`;
+const pageDesc = `Dated FAA notices, NOAA aviation weather reports, ${airport.runwayCount}-runway capacity, terminal layout, and delay-risk guide for ${airport.fullName} (${airport.iata} / ${airport.icao}).`;
 
 const airportSchema = {
   '@context': 'https://schema.org',
@@ -100,35 +96,33 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
   </nav>
 
   <div class="page-header">
-    <p class="eyebrow">Live FAA NAS + NOAA METAR Hub Profile &middot; {airport.icao} / {airport.iata}</p>
+    <p class="eyebrow">FAA NAS + NOAA METAR Hub Profile &middot; {airport.icao} / {airport.iata}</p>
     <h1>{airport.fullName} ({airport.iata})</h1>
     <p class="lead">
-      Real-time FAA National Airspace System status, live NOAA Aviation Weather Center METAR telemetry, {airport.runwayCount}-runway airfield geometry, terminal transfer times, and delay-risk guidance for {airport.city}, {airport.state}.
+      FAA airport notices, NOAA weather snapshots, {airport.runwayCount}-runway airfield geometry, terminal transfer times, and delay-risk guidance for {airport.city}, {airport.state}.
     </p>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
     <div class="kpi-card">
-      <div class="kpi-label">Live METAR Category</div>
+      <div class="kpi-label">METAR Category</div>
       <div class="kpi-value" style="margin-top:4px;">
-        {metar ? (
-          <span class:list={['badge', fltCatBadge(metar.flightCategory)]} style="font-size:15px;padding:5px 10px;">
-            {metar.flightCategory}
-          </span>
-        ) : (
-          <span>N/A</span>
-        )}
+        <span class:list={['badge', fltCatBadge(metar.flightCategory)]} style="font-size:15px;padding:5px 10px;">
+          {metar.flightCategory}
+        </span>
       </div>
       <div class="kpi-sub">
-        {metar ? `Visibility ${metar.visibilitySm} SM (${metar.icao})` : 'NOAA AWC station feed'}
+        {metar.visibilitySm && `Visibility ${metar.visibilitySm} SM`}
+        <ReportTime stamp={metar.stamp} />
       </div>
     </div>
 
     <div class="kpi-card">
-      <div class="kpi-label">FAA NAS Status</div>
-      <div class="kpi-value" style={faaEvents.length > 0 ? 'color:var(--amber);font-size:1.35rem;' : 'color:var(--green);font-size:1.35rem;'}>
-        {faaEvents.length > 0 ? `${faaEvents.length} Active Delay Program${faaEvents.length === 1 ? '' : 's'}` : 'Normal Ops'}
+      <div class="kpi-label">FAA snapshot</div>
+      <div class="kpi-value" style="font-size:1.15rem;">
+        {faa.counts || 'N/A'}
       </div>
+      <ReportTime stamp={faa.stamp} />
       <div class="kpi-sub">
         Structural risk: <span class:list={['badge', riskBadge(airport.delayRiskTier)]}>{airport.delayRiskTier}</span>
       </div>
@@ -137,12 +131,13 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
     <div class="kpi-card">
       <div class="kpi-label">Surface Wind &amp; Temp</div>
       <div class="kpi-value">
-        {metar ? `${metar.windKt} kt${metar.gustKt ? ` G${metar.gustKt}` : ''}` : 'N/A'}
+        {metar.windKt !== null ? `${metar.windKt} kt${metar.gustKt ? ` G${metar.gustKt}` : ''}` : 'N/A'}
       </div>
       <div class="kpi-sub">
-        {metar && metar.tempF !== null
-          ? `${metar.tempF.toFixed(0)}°F (${metar.tempC?.toFixed(1)}°C) · ${metar.altimeterHpa.toFixed(1)} hPa`
-          : 'Surface observation'}
+        {metar.tempC !== null && metar.tempF !== null
+          ? `${metar.tempF.toFixed(0)}°F (${metar.tempC?.toFixed(1)}°C)`
+          : 'Temperature unavailable'}
+        <ReportTime stamp={metar.stamp} />
       </div>
     </div>
 
@@ -153,73 +148,18 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
     </div>
   </div>
 
-  <div class="section-head">
-    <h2>Live FAA NAS Advisories for {airport.iata}</h2>
-    <a href="/airports/" class="section-link">All 15 US Hubs &rarr;</a>
-  </div>
+  <AirportReport airport={airport.iata} />
+  <p><a href={`https://forecast.weather.gov/data/obhistory/${airport.icao}.html`}>Three days of observations at {airport.icao}</a>
+    from the National Weather Service. Check the time zone and wind units before comparing with the METAR.</p>
 
-  {faaEvents.length > 0 ? (
-    <div class="table-wrap" style="margin-bottom:24px;">
-      <table>
-        <thead>
-          <tr>
-            <th>Airport</th>
-            <th>Advisory Type</th>
-            <th>FAA Reason / NOTAM</th>
-            <th>Min / Status</th>
-            <th>Max / Reopen</th>
-            <th>Trend</th>
-          </tr>
-        </thead>
-        <tbody>
-          {faaEvents.map((e) => (
-            <tr>
-              <td><span class="iata-pill">{e.airport}</span></td>
-              <td>
-                <span class:list={['badge', e.type.includes('Stop') || e.type.includes('Closure') ? 'badge-red' : 'badge-amber']}>
-                  {e.type}
-                </span>
-              </td>
-              <td style="font-weight:600;">{e.reason}</td>
-              <td class="mono">{e.minDelay}</td>
-              <td class="mono" style="color:var(--ink-secondary);">{e.maxDelay || 'N/A'}</td>
-              <td><span class="badge badge-navy">{e.trend}</span></td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  ) : (
-    <div class="card" style="margin-bottom:24px;border-left:4px solid var(--green);">
-      <div style="font-weight:700;color:var(--green);margin-bottom:4px;">
-        No Active FAA Ground Stop or Ground Delay Program at {airport.iata}
-      </div>
-      <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
-        Last FAA National Airspace System sync: <span class="mono">{faaUpdated}</span>. Airline-specific gate holds or crew delays may still occur; confirm departure times with your operating carrier.
-      </p>
-    </div>
-  )}
-
-  {faaNotices.length > 0 && (
-    <div class="card" style="margin-bottom:24px;">
-      <div style="font-weight:700;margin-bottom:4px;">Airport notices that do not affect airline schedules</div>
-      <ul style="margin:0;padding-left:18px;font-size:14px;color:var(--ink-secondary);">
-        {faaNotices.map((e) => (
-          <li><span class="mono">{e.reason}</span> ({e.maxDelay || 'no end time'})</li>
-        ))}
-      </ul>
-      <p style="margin:6px 0 0;font-size:13px;color:var(--ink-muted);">These FAA NOTAM closures apply only to non-scheduled transient general aviation, military VTOL aircraft, or a recurring curfew window.</p>
-    </div>
-  )}
-
-  {metar && (
+  {metar.rawMetar && (
     <>
       <div class="section-head">
-        <h2>Live NOAA Aviation Weather METAR ({airport.icao})</h2>
-        <span class="mono" style="font-size:12px;color:var(--ink-muted);">Observed {metar.reportTime}</span>
+        <h2>NOAA Aviation Weather METAR ({airport.icao})</h2>
+        <span class="mono" style="font-size:12px;color:var(--ink-muted);"><ReportTime stamp={metar.stamp} /></span>
       </div>
       <div class="result-panel" style="margin-bottom:26px;">
-        <div class="kpi-label">Raw NOAA AWC METAR String (Synced {metarUpdated})</div>
+        <div class="kpi-label">Raw NOAA AWC METAR String (retrieved {formatUTC(metar.stamp.fetched)})</div>
         <div class="mono" style="font-size:14px;color:#fbbf24;word-break:break-word;margin:6px 0 16px;line-height:1.5;">
           {metar.rawMetar}
         </div>
@@ -230,27 +170,29 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
           </div>
           <div class="result-row" style="flex-direction:column;gap:4px;">
             <span>Wind Vector</span>
-            <span>{metar.windKt === 0 ? 'Calm (0 kt)' : `${String(metar.windDir).padStart(3, '0')}° at ${metar.windKt} kt${metar.gustKt ? ` (G${metar.gustKt} kt)` : ''}`}</span>
+            <span>{metar.windKt == null ? 'Unavailable' : metar.windKt === 0 ? 'Calm (0 kt)' : `${typeof metar.windDir === 'number' ? metar.windDir+'°' : metar.windDir ?? 'Direction unavailable'} at ${metar.windKt} kt${metar.gustKt ? ` (G${metar.gustKt} kt)` : ''}`}</span>
           </div>
           <div class="result-row" style="flex-direction:column;gap:4px;">
             <span>Visibility / Pressure</span>
-            <span>{metar.visibilitySm} SM &middot; {metar.altimeterHpa.toFixed(1)} hPa</span>
+            <span>{metar.visibilitySm ? metar.visibilitySm+' SM' : 'N/A'} · {metar.altimeterHpa == null ? 'N/A' : metar.altimeterHpa.toFixed(1)+' hPa'}</span>
           </div>
           <div class="result-row" style="flex-direction:column;gap:4px;">
             <span>Surface Temperature</span>
-            <span>{metar.tempF !== null ? `${metar.tempF.toFixed(1)}°F / ${metar.tempC?.toFixed(1)}°C` : 'N/A'}</span>
+            <span>{metar.tempC !== null && metar.tempF !== null ? `${metar.tempF.toFixed(1)}°F / ${metar.tempC?.toFixed(1)}°C` : 'N/A'}</span>
           </div>
         </div>
       </div>
     </>
   )}
 
+  <DepartureHistory code={airport.iata} />
+
   <div class="section-head">
     <h2>Airfield Geometry, Terminals &amp; Hub Economics</h2>
   </div>
 
   <div class="grid-2" style="margin-bottom:28px;">
-    <div class="table-wrap">
+    <div class="table-wrap" tabindex="0" role="region" aria-label={airport.iata+" airport facts"}>
       <table>
         <tbody>
           <tr>
@@ -349,7 +291,7 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
       <div class="eyebrow">Passenger Rights</div>
       <h3><a href="/calculators/flight-delay-compensation/">EU261 &amp; US DOT Refund Checker</a></h3>
       <p style="margin:0;font-size:14px;color:var(--ink-secondary);">
-        Verify whether a {airport.iata} delay or cancellation triggers automatic US DOT cash refunds or EUR 250-600 EU261 compensation.
+        Check how your route, operating airline and travel choices affect refund, care and compensation options at {airport.iata}.
       </p>
     </div>
     <div class="card">
@@ -384,7 +326,7 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
 
   <div class="section-head">
     <h2>Other Monitored US Hub Airports</h2>
-    <a href="/airports/" class="section-link">Live 15-Hub Board &rarr;</a>
+    <a href="/airports/" class="section-link">15-Hub Board &rarr;</a>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:10px;">
     {otherAirports.map((a) => (

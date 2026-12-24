@@ -1,0 +1,92 @@
+---
+import {noticeId} from '../lib/hubNotices';
+import TravelerHelp from './TravelerHelp.astro';
+import FaaChanges from './FaaChanges.astro';
+import ReportTime from './ReportTime.astro';
+import { FAA, airportReport, getAllAirports } from '../lib/airports';
+import { formatUTC, windows, type Event } from '../lib/status';
+interface Props { airport?: string }
+const { airport } = Astro.props;
+const report = airport ? airportReport(airport) : FAA;
+const { available, stamp, disruptions, notices } = report;
+const profiles = new Set(getAllAirports().map(a => a.iata));
+const scope = (e:Event) => ({
+  scheduled:'Recurring closure', restriction:'Restricted access', closure:'Airport closure', delay:e.type
+})[e.kind];
+const groups=[
+  {name:'Ground stops and airport closures',rows:disruptions.filter(e=>e.kind==='closure'||e.type==='Ground Stop')},
+  {name:'Delay programs',rows:disruptions.filter(e=>e.kind==='delay'&&e.type!=='Ground Stop')},
+  {name:'Restricted access and scheduled notices',rows:notices}
+];
+---
+<section aria-label="FAA report">
+  <div class="section-head">
+    <h2>FAA airport advisories{airport && ' for ' + airport}</h2>
+    {airport && <a href="/airports/" class="section-link">Airport board →</a>}
+  </div>
+  <div class="card">
+    <div class="source" role="status">
+      <strong>FAA source update</strong>
+      <ReportTime stamp={stamp} />
+      {available && <small>Retrieved {formatUTC(stamp.fetched)} · FlightQuant freshness cutoff {formatUTC(stamp.observed+windows.faa*60000)}</small>}
+    </div>
+    <p>This page shows a saved report. The age label changes as time passes. New FAA reports require a site refresh.</p>
+    {!airport && available && <nav aria-label="Find an airport in the FAA report">
+      {groups.map(({name,rows})=><div>
+        <strong>{name}</strong>
+        {rows.length ? <ul>{[...new Set(rows.map(e=>e.airport))].sort().map(code=>{
+          const matches=rows.filter(e=>e.airport===code);
+          return <li><a href={'#'+noticeId(report,matches[0])}>{code} · {matches.length}</a></li>;
+        })}</ul> : <small>{stamp.failed?'No entries in the saved report':'None listed in this report'}</small>}
+      </div>)}
+    </nav>}
+    {!airport && available && <small>Counts show listings per airport. Select a code to reach its first entry in that group. Access restrictions can apply to specific aircraft.</small>}
+    {available && !stamp.failed && !disruptions.length && !notices.length && (
+      <p>No FAA delay program listed at {formatUTC(stamp.observed)}.</p>
+    )}
+    <p>Airport reports can change and exclude some delays, including individual gate holds. Check
+      <a href="https://www.fly.faa.gov/fly/flyfaa/plaintext.html"> FAA airport conditions</a> and
+      <a href="https://aviationweather.gov/data/metar/"> NOAA weather</a> before traveling.</p>
+    <a href="#flight-help">Check your flight and travel options ↓</a>
+  </div>
+  {[disruptions, notices].map((rows,index) => rows.length > 0 && (
+    <div class="report">
+      <h3>{index ? 'Restrictions and scheduled notices' : 'Delays, stops and closures'}</h3>
+      <ReportTime stamp={stamp} />
+      {index === 1 && <div>Check the aircraft, access and time limits in each notice. A restriction can apply to only some flights.</div>}
+      <div class="table-wrap" role="region" tabindex="0" aria-label={index ? "FAA restrictions and notices" : "FAA delays and closures"}>
+        <table>
+          <thead><tr><th>Airport</th><th>Scope</th><th>FAA reason or notice</th><th>Reported details</th></tr></thead>
+          <tbody>{rows.map(e => (
+            <tr id={noticeId(report,e)} tabindex="-1">
+              <td>{!airport && profiles.has(e.airport) ? <a href={`/airports/${e.airport.toLowerCase()}/`}>{e.airport}</a> : e.airport}
+                <br/><a href="#flight-help" aria-label={'Flight help for '+e.airport+' · '+scope(e)}>Flight help</a></td>
+              <td><span class:list={['badge',index ? 'badge-navy' : 'badge-amber']}>{scope(e)}</span></td>
+              <td>{e.reason}</td>
+              <td>{[e.kind === 'delay' && e.minDelay, e.maxDelay?.replace(/^Reopen /,'Listed end '),
+                e.kind === 'delay' && e.trend !== 'Active' && e.trend].filter(Boolean).join(' · ') || 'N/A'}</td>
+            </tr>
+          ))}</tbody>
+        </table>
+      </div>
+      <small>Times reflect the FAA report. Conditions and end times can change.</small>
+    </div>
+  ))}
+  <TravelerHelp />
+  <FaaChanges airport={airport} />
+</section>
+<style>
+  .source {border-left:4px solid var(--navy);padding-left:12px}
+  .source:has([data-freshness="failed"]),.source:has([data-freshness="expired"]){border-color:#ad5500}
+  .source small,nav small{display:block}
+  nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr));gap:16px;margin-block:16px}
+  nav div{border-top:1px solid var(--border);padding-top:10px}
+  ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}
+  nav a{display:block;padding:10px 12px;color:var(--navy);border:1px solid var(--border);border-radius:6px;font-weight:650;font-variant-numeric:tabular-nums}
+  nav a:hover,nav a:focus-visible,tr:target td{background:#fff1ce}
+  tr{scroll-margin-top:7rem}
+  section, .report { margin-block: 1.5rem; }
+  p, .table-wrap { margin-block: .75rem; }
+  a { text-decoration: underline; }
+  td:nth-child(3) { min-width: 16rem; white-space: normal; }
+</style>

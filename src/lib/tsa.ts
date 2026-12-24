@@ -1,14 +1,18 @@
+import { screeningSpan, throughDate } from './tsaSpans';
 /**
  * TSA checkpoint tracker math. Source: src/data/tsa_daily.json (written by scripts/fetch_data.py from
  * tsa.gov/travel/passenger-volumes and its /<year> archive pages).
  * Year-over-year compares the same weekday 364 days earlier (TSA's own convention).
- * The 2019 baseline compares the same weekday 365 weeks (2,555 days) earlier.
+ * The 2019 baseline compares the same weekday nearest the calendar anniversary.
  */
+import { coverage, dailyRows, thanksgiving } from './tsaCalendar';
 import daily from '../data/tsa_daily.json';
+import summary from '../data/tsa_volumes.json';
 
 const DAY = 86_400_000;
+const archive = dailyRows(daily.years);
 const series = new Map<string, number>();
-for (const rows of Object.values(daily.years as Record<string, [string, number][]>)) {
+for (const rows of Object.values(archive)) {
   for (const [d, n] of rows) series.set(d, n);
 }
 
@@ -22,44 +26,38 @@ export const years = Object.keys(daily.years).sort().reverse(); // ['2026','2025
 export const curYear = years[0];
 export const priorYear = String(Number(curYear) - 1);
 export const fetchedAt = daily.fetchedAt;
-const curRows = (daily.years as Record<string, [string, number][]>)[curYear];
+const curRows = archive[curYear];
 export const latestDate = curRows[curRows.length - 1][0];
 
-function sumRange(endIso: string, n: number, offset = 0): number | undefined {
-  let s = 0;
-  for (let i = 0; i < n; i++) {
-    const v = get(shift(endIso, -i - offset));
-    if (v === undefined) return undefined;
-    s += v;
-  }
-  return s;
-}
+// Match the weekday nearest the corresponding calendar date in 2019.
+const baseWeeks = Math.round((Date.parse(curYear + '-01-01') - Date.parse('2019-01-01')) / (7 * DAY));
+export const baseDays = baseWeeks * 7;
 
 export interface Window {
   label: string;
   days: number;
-  sum: number;
+  sum?: number;
   sumPrior?: number;
-  avg: number;
+  avg?: number;
   avgPrior?: number;
   yoy?: number;
   avg2019?: number;
   vs2019?: number;
 }
 export function rollingWindow(days: number, label: string, end = latestDate): Window {
-  const cur = sumRange(end, days)!;
-  const prior = sumRange(end, days, 364);
-  const base = sumRange(end, days, 2555);
+  const cur = screeningSpan(end, days, get).total;
+  const prior = screeningSpan(end, days, get, 52).total;
+  const base = screeningSpan(end, days, get, baseWeeks).total;
   return {
     label,
     days,
     sum: cur,
     sumPrior: prior,
-    avg: Math.round(cur / days),
+    avg: cur ? Math.round(cur / days) : undefined,
     avgPrior: prior ? Math.round(prior / days) : undefined,
-    yoy: prior ? pct(cur, prior) : undefined,
+    yoy: cur && prior ? pct(cur, prior) : undefined,
     avg2019: base ? Math.round(base / days) : undefined,
-    vs2019: base ? pct(cur, base) : undefined,
+    vs2019: cur && base ? pct(cur, base) : undefined,
   };
 }
 
@@ -68,25 +66,25 @@ export const latest = {
   n: get(latestDate)!,
   priorDate: shift(latestDate, -364),
   prior: get(shift(latestDate, -364)),
-  base2019Date: shift(latestDate, -2555),
-  base2019: get(shift(latestDate, -2555)),
+  base2019Date: shift(latestDate, -baseDays),
+  base2019: get(shift(latestDate, -baseDays)),
 };
 
 // Year to date: Jan 1 .. latest date, vs the same weekday-aligned span a year earlier.
-const ytdDays = curRows.map(([d]) => d);
-export const ytd = (() => {
-  const total = ytdDays.reduce((s, d) => s + get(d)!, 0);
-  const prior = ytdDays.reduce((s, d) => s + (get(shift(d, -364)) ?? 0), 0);
-  // Calendar-aligned (Jan 1 .. same month/day) for the older years, to keep the comparison simple.
-  const cal = (y: string) =>
-    ytdDays.reduce((s, d) => s + (get(`${y}${d.slice(4)}`) ?? 0), 0);
-  return { days: ytdDays.length, total, prior, yoy: pct(total, prior), y2024: cal('2024'), y2019: cal('2019') };
-})();
+export const ytd = throughDate(latestDate, get);
+// Page headers and the tracker must come from the same refresh.
+const cutoff = parse(latestDate);
+if (summary.fetchedAt !== fetchedAt || summary.latest.date !==
+    [cutoff.getUTCMonth()+1,cutoff.getUTCDate(),cutoff.getUTCFullYear()].join('/') ||
+    summary.latest.passengers !== latest.n || summary.avg7Day !== rollingWindow(7,'week').avg ||
+    summary.ytdTotal !== ytd.total || summary.ytdPriorYear !== ytd.prior) {
+  throw new Error('Review TSA daily and summary snapshots together');
+}
 
 // Monthly totals per year
 export const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 export function monthTotals(y: string) {
-  const rows = (daily.years as Record<string, [string, number][]>)[y] ?? [];
+  const rows = archive[y] ?? [];
   const out: { total: number; days: number }[] = MONTHS.map(() => ({ total: 0, days: 0 }));
   for (const [d, n] of rows) {
     const m = Number(d.slice(5, 7)) - 1;
@@ -138,11 +136,6 @@ export function weekdayAverages(y: string) {
 }
 
 // Holiday periods, defined the same way every year.
-function thanksgiving(y: number) {
-  const nov1 = new Date(Date.UTC(y, 10, 1));
-  const firstThu = 1 + ((4 - nov1.getUTCDay() + 7) % 7);
-  return `${y}-11-${String(firstThu + 21).padStart(2, '0')}`;
-}
 function lastMonday(y: number, m: number) {
   const last = new Date(Date.UTC(y, m + 1, 0));
   return iso(new Date(last.getTime() - ((last.getUTCDay() + 6) % 7) * DAY));
@@ -151,39 +144,32 @@ function firstMonday(y: number, m: number) {
   const first = new Date(Date.UTC(y, m, 1));
   return iso(new Date(first.getTime() + ((8 - first.getUTCDay()) % 7) * DAY));
 }
-export interface Period {
-  year: number;
-  start: string;
-  end: string;
-  total?: number;
-  days: number;
+function period(start: string, days: number, year: number) {
+  const {total, reported, missing, pending} = coverage(start, days, latestDate, get);
+  return {year, start, end: shift(start, days - 1), total, days, reported, missing, pending};
 }
-function period(start: string, days: number, year: number): Period {
-  let s = 0;
-  for (let i = 0; i < days; i++) {
-    const v = get(shift(start, i));
-    if (v === undefined) return { year, start, end: shift(start, days - 1), days };
-    s += v;
-  }
-  return { year, start, end: shift(start, days - 1), total: s, days };
-}
+export type Period = ReturnType<typeof period>;
 export const HOLIDAYS = [
   {
+    id: 'memorial',
     name: 'Memorial Day weekend',
     rule: 'Friday through Memorial Day Monday (4 days)',
     get: (y: number) => period(shift(lastMonday(y, 4), -3), 4, y),
   },
   {
+    id: 'labor',
     name: 'Labor Day weekend',
     rule: 'Friday through Labor Day Monday (4 days)',
     get: (y: number) => period(shift(firstMonday(y, 8), -3), 4, y),
   },
   {
+    id: 'thanksgiving',
     name: 'Thanksgiving week',
     rule: 'Tuesday before Thanksgiving through the Monday after (7 days)',
     get: (y: number) => period(shift(thanksgiving(y), -2), 7, y),
   },
   {
+    id: 'year-end',
     name: 'Year-end holidays',
     rule: 'December 18 through January 4 (18 days), labeled by the December year',
     get: (y: number) => period(`${y}-12-18`, 18, y),

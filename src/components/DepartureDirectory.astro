@@ -1,0 +1,90 @@
+---
+import DepartureMonth from './DepartureMonth.astro';
+import {airportLabel, board, profiles, checked} from '../lib/departureBoard';
+import {monthName,source} from '../lib/ontime';
+import {value} from '../lib/departures';
+if (!board) return;
+const labels = ['Full period', ...board.labels.map(m => monthName(m,true))];
+const columns = [
+  ['scheduledShare','On time %'], ['cancelShare','Cancelled %'], ['sched','Scheduled'],
+  ['ontime','On time'], ['canc','Cancelled'], ['late','15+ min late'],
+  ['severity','Mean when late'], ['unknown','Unclassified']
+] as const;
+---
+{checked.length>0&&<p><a href="/on-time/airport-departures.csv" download>Download monthly airport departures (CSV)</a> · {checked.reduce((n,r)=>n+r.count,0)} rows with scheduled departures, on-time percentages and DOT report links.</p>}
+<details id="all-departures">
+  <summary>Browse all {board.codes.length} airports by month</summary>
+  <div id="airport-finder" hidden>
+    <label for="departure-search">Find an airport by code, city or name</label>
+    <div><input id="departure-search" type="search" placeholder="Try Chicago or ORD" /><button type="button">Clear</button></div>
+    <span role="status"></span>
+  </div>
+  <p>Open two or more airports to compare {labels[1]} through {labels.at(-1)}.
+    Both percentages use scheduled flights. Scroll across each table for counts and average minutes late.</p>
+  <small>Open a linked month for the DOT Table 5 page (PDF). Check scheduled departures and the on-time percentage in the departure columns. Cancellations and delay minutes are outside this check.</small>
+  {board.codes.map(code => (
+    <details id={'departures-'+code} data-place={code+' '+airportLabel(code)+' '+source.airportCities[code]}>
+      <summary>{code} · {airportLabel(code)}</summary>
+      <div class="table-wrap" role="region" aria-label={code+' departure history'} tabindex="0">
+        <table>
+          <caption>{code} · {labels[1]} to {labels.at(-1)}</caption>
+          <thead><tr><th scope="col">Period</th>{columns.map(([,heading])=><th scope="col">{heading}</th>)}</tr></thead>
+          <tbody>{board.airports[code].map((cell,i) => (
+            <tr><th scope="row">{i ? <DepartureMonth code={code} month={board.labels[i-1]} /> : labels[0]}</th>{columns.map(([key]) => <td>{value(cell,key)}</td>)}</tr>
+          ))}</tbody>
+        </table>
+      </div>
+      {profiles[code] && <a href={`/airports/${profiles[code].slug}/`}>{code} airport report →</a>}
+    </details>
+  ))}
+</details>
+<script>
+  const finder=document.getElementById('airport-finder');
+  if(finder){
+    const input=finder.querySelector('input')!;
+    const rows=[...document.querySelectorAll<HTMLDetailsElement>('#all-departures [data-place]')];
+    const normalize=(text:string)=>text.toLowerCase().replace(/[^a-z0-9]/g,'');
+    function filter(){
+      const query=normalize(input.value);
+      let shown=0;
+      for(const row of rows){
+        row.hidden=!normalize(row.dataset.place!).includes(query);
+        if(!row.hidden)shown++;
+      }
+      finder!.querySelector('span')!.textContent=shown ? shown+' of '+rows.length+' airports' : 'No matches. Try a three-letter airport code.';
+    }
+    input.oninput=filter;
+    finder.querySelector('button')!.onclick=()=>{input.value='';filter();input.focus()};
+    window.addEventListener('hashchange',()=>{
+      if(rows.some(row=>'#'+row.id===location.hash&&row.hidden)){input.value='';filter()}
+    });
+    filter();
+    finder.hidden=false;
+  }
+</script>
+<style is:global>
+  #airport-finder label{font-weight:600}
+  #airport-finder div{display:flex;gap:8px;flex-wrap:wrap;margin-block:6px}
+  #airport-finder :is(input,button){border:1px solid var(--border-strong);border-radius:6px;min-height:44px;padding:8px 12px;font:inherit;max-width:100%}
+  #airport-finder input{min-width:0;flex:1}
+  #airport-finder button{background:var(--navy);color:white;cursor:pointer}
+  #airport-finder span{font-size:.875rem}
+  #all-departures [hidden]{display:none}
+
+  #all-departures { margin: 0 0 2rem; background: white; border: 1px solid var(--border); border-radius: var(--radius); padding: 0 14px; }
+  #all-departures details { border-top: 1px solid var(--border); }
+  #all-departures summary { padding: 12px 0; cursor: pointer; font-weight: 650; color: var(--navy); }
+  #all-departures a { display:inline-block; padding: 12px 0; text-decoration: underline; }
+  #all-departures th a { padding:0; }
+  #all-departures caption { text-align:left; font-weight:650; padding:8px; }
+  #all-departures :is(td,th) { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; padding:8px; }
+  #all-departures th { color:var(--navy); }
+  #all-departures th:first-child { position:sticky; left:0; text-align:left; }
+  #all-departures tbody tr:first-child > * { background:var(--navy-soft); font-weight:700; }
+  #all-departures .table-wrap { margin-bottom:10px; }
+  @media(max-width:480px){
+    #all-departures { padding:0 6px; }
+    #all-departures :is(td,th) { padding:8px 4px; font-size:12px; }
+    #all-departures th { text-transform:none; letter-spacing:0; }
+  }
+</style>

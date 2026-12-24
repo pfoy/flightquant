@@ -1,0 +1,18 @@
+{
+  "checked": "2026-12-14",
+  "november": {
+    "period": "2022-11",
+    "published": "2022-12-06",
+    "source": "https://www.eqs-news.com/news/ad-hoc/airbus-no-longer-maintains-2022-commercial-aircraft-delivery-target-confirms-financial-guidance/7b84e700-3864-4cf3-ab37-e42ffb898653",
+    "orders": 29, "cancellations": 14, "deliveries": 68, "backlog": 7344,
+    "ytdBefore": 565, "ytdAdjusted": 563,
+    "reversal": {"period":"2021-12","units":2,"family":"A350-900","customer":"Aeroflot"}
+  },
+  "annual": {
+    "period": "2022-12",
+    "published": "2023-02-16",
+    "source": "https://www.eqs-news.com/news/ad-hoc/airbus-reports-full-year-fy-2022-results/22cf2887-3143-4ded-bf32-d7104da99e42_en",
+    "gross": 1078, "net": 820, "opening": 7082, "backlog": 7239, "adjustedDeliveries": 661,
+    "families": {"A220":53,"A320":516,"A330":32,"A350":60}
+  }
+}

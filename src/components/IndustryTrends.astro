@@ -1,0 +1,30 @@
+---
+import type {quarterComparison} from '../lib/operatorQuarters';
+import {industryTrends} from '../lib/industry';
+interface Props { periods:ReturnType<typeof quarterComparison> }
+const trends=industryTrends(Astro.props.periods);
+---
+{trends.compared>0&&<details class="trends">
+  <summary>Explore all quarters · {trends.opposite} of {trends.compared} comparisons moved in opposite directions</summary>
+  <p>In <strong>{trends.opposite} of {trends.compared}</strong> matched year-over-year comparisons, operating margin and on-time share moved in opposite directions. Each comparison covers one airline and one quarter. Changes that round to zero count as flat.</p>
+  {trends.total>trends.compared&&<p>{trends.total-trends.compared} comparisons excluded for incomplete coverage.</p>}
+  {trends.groups.map(g=><div class="trend">
+    <a href={'#match-'+g.id}>{g.label}</a>
+    {g.compared ? <div>
+      {g.up.length>0&&<p>Margin rose, punctuality fell · <strong>{g.up.join(', ')}</strong></p>}
+      {g.down.length>0&&<p>Margin fell, punctuality rose · <strong>{g.down.join(', ')}</strong></p>}
+      {!g.opposite&&<p>No opposite moves among matched airlines.</p>}
+      {g.total>g.compared&&<small>{g.compared} of {g.total} matched</small>}
+    </div> : <p>No matched airlines.</p>}
+  </div>)}
+</details>}
+<style>
+  .trends{background:var(--surface-alt);padding:clamp(12px,2vw,24px);margin:1rem 0;border-left:3px solid var(--green)}
+  summary{font-weight:650;cursor:pointer;min-height:44px;padding:.6rem 0;color:var(--navy)}
+  p{max-width:78ch;margin:.5rem 0}
+  .trend{display:grid;grid-template-columns:6rem 1fr;border-top:1px solid var(--border);padding:.55rem 0;font-size:.95rem}
+  .trend p{margin:0}
+  a{font-weight:650;text-decoration:underline;align-self:start}
+  :is(a,summary):focus-visible{outline:3px solid var(--green);outline-offset:3px}
+  @media(max-width:540px){.trend{grid-template-columns:1fr;gap:4px}.trend a{padding:.4rem 0}}
+</style>

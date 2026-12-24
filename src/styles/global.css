@@ -804,4 +804,28 @@ tr:last-child td {
     flex-wrap: wrap;
     padding: 10px 0;
   }
+  .airport-tool .header-inner { padding-inline: 20px; }
+  .airport-tool .site-header { position: static; }
+  .airport-tool .section-head { flex-wrap: wrap; }
+  .airport-tool :is(.board-item, .board-val, .nav-links) { min-width: 0; }
+  .airport-tool main :is(h1, h2, h3, .kpi-value) { overflow-wrap: anywhere; }
 }
+
+@media (min-width: 961px) {
+  html.airport-tool { scroll-padding-top: 5rem; }
+}
+.airport-tool main :is(.table-wrap, summary, select, button, a, input):focus-visible {
+  outline: 3px solid #1264ac;
+  outline-offset: 2px;
+}
+
+.skip-board {
+  position: absolute;
+  top: 0;
+  left: 1rem;
+  z-index: 50;
+  padding: .75rem;
+  background: white;
+  transform: translateY(-120%);
+}
+.skip-board:focus { transform: none; }

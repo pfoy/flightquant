@@ -55,43 +55,50 @@ def blank():
 
 
 def agg_month(path):
-    air, apt, names, tot = defaultdict(blank), defaultdict(blank), {}, blank()
     with zipfile.ZipFile(path) as z:
         name = [n for n in z.namelist() if n.endswith('.csv')][0]
         with z.open(name) as fh:
-            for r in csv.DictReader(io.TextIOWrapper(fh, encoding='latin-1')):
-                al, o = r['Reporting_Airline'], r['Origin']
-                names.setdefault(o, f"{r['OriginCityName']}")
-                canc = r['Cancelled'].startswith('1')
-                div = r['Diverted'].startswith('1')
-                for rec in (air[al], tot):
-                    rec['sched'] += 1
-                    if canc:
-                        rec['canc'] += 1
-                        c = r['CancellationCode'] or '?'
-                        rec['cancCodes'][c] = rec['cancCodes'].get(c, 0) + 1
-                    elif div:
-                        rec['div'] += 1
-                    else:
-                        rec['done'] += 1
-                        if r['ArrDel15'].startswith('0'):
-                            rec['ontime'] += 1
-                        elif r['ArrDel15'].startswith('1'):
-                            rec['late'] += 1
-                            rec['lateMin'] += float(r['ArrDelayMinutes'] or 0)
-                            for i, k in enumerate(CAUSES):
-                                rec['causes'][i] += float(r[k] or 0)
-                a = apt[o]
-                a['sched'] += 1
-                if canc:
-                    a['canc'] += 1
-                elif r['DepDel15'].startswith('0'):
-                    a['done'] += 1
-                    a['ontime'] += 1
-                elif r['DepDel15'].startswith('1'):
-                    a['done'] += 1
-                    a['late'] += 1
-                    a['lateMin'] += float(r['DepDelayMinutes'] or 0)
+            return aggregate_rows(csv.DictReader(io.TextIOWrapper(fh, encoding='latin-1')))
+
+
+def aggregate_rows(rows, *, partition=None):
+    """Optionally partition the same validated row stream for external route analysis."""
+    if partition is not None:
+        rows = partition.observe(rows)
+    air, apt, names, tot = defaultdict(blank), defaultdict(blank), {}, blank()
+    for r in rows:
+        al, o = r['Reporting_Airline'], r['Origin']
+        names.setdefault(o, f"{r['OriginCityName']}")
+        canc = r['Cancelled'].startswith('1')
+        div = r['Diverted'].startswith('1')
+        for rec in (air[al], tot):
+            rec['sched'] += 1
+            if canc:
+                rec['canc'] += 1
+                c = r['CancellationCode'] or '?'
+                rec['cancCodes'][c] = rec['cancCodes'].get(c, 0) + 1
+            elif div:
+                rec['div'] += 1
+            else:
+                rec['done'] += 1
+                if r['ArrDel15'].startswith('0'):
+                    rec['ontime'] += 1
+                elif r['ArrDel15'].startswith('1'):
+                    rec['late'] += 1
+                    rec['lateMin'] += float(r['ArrDelayMinutes'] or 0)
+                    for i, k in enumerate(CAUSES):
+                        rec['causes'][i] += float(r[k] or 0)
+        a = apt[o]
+        a['sched'] += 1
+        if canc:
+            a['canc'] += 1
+        elif r['DepDel15'].startswith('0'):
+            a['done'] += 1
+            a['ontime'] += 1
+        elif r['DepDel15'].startswith('1'):
+            a['done'] += 1
+            a['late'] += 1
+            a['lateMin'] += float(r['DepDelayMinutes'] or 0)
     return air, apt, names, tot
 
 

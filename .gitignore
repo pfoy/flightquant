@@ -4,3 +4,7 @@ dist/
 .DS_Store
 *.log
 data/desk-runs/
+.wrangler/
+__pycache__/
+data-staging/*.merged
+data-staging/held/

@@ -7,7 +7,11 @@ function esc(s: string): string {
 }
 
 export const GET: APIRoute = () => {
-  const articles = getAllNews().slice(0, 50);
+  const now = Date.now();
+  const articles = getAllNews().filter(a => {
+    const age = now - Date.parse(a.publishedAt);
+    return age >= 0 && age < 48 * 60 * 60 * 1000;
+  }).slice(0, 1000);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">

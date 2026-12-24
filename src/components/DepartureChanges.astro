@@ -1,0 +1,74 @@
+---
+import {board,airportLabel,profiles} from '../lib/departureBoard';
+import {movementFloor,movements} from '../lib/departures';
+import {fmtN,fmtP,monthName,source} from '../lib/ontime';
+interface Props { hasReporting:boolean }
+const {hasReporting} = Astro.props;
+if (!board) return;
+const rows = movements(board);
+const [before,after] = board.labels.slice(-2).map(s => monthName(s, true));
+const highlights = [rows[0],rows.at(-1)].filter((r,i) => r && (i ? r.change < -0.005 : r.change > 0.005));
+const points = (v:number) => (Math.abs(v)<0.005 ? '0.00' : (v>0?'+':'')+v.toFixed(2))+' pts';
+---
+<section id="departure-changes" aria-labelledby="change-heading">
+  <p class="eyebrow">{before} to {after} · BTS departures</p>
+  <h2 id="change-heading">Where did departure reliability change most?</h2>
+  <p>We count on-time departures per 100 scheduled flights. A cancellation stays in the denominator.
+    The ranking below this section measures punctuality among flights with recorded departure times.</p>
+  <div class="leaders">
+    {highlights.map(row => row && (
+      <article>
+        <span class="eyebrow">{row.change>0 ? 'Largest rise' : 'Largest fall'} · {row.code}</span>
+        <h3>{airportLabel(row.code)}</h3>
+        <strong class:list={{fall:row.change<0}}>{points(row.change)}</strong>
+        <div>{fmtP(row.before.scheduledShare,2)} to {fmtP(row.after.scheduledShare,2)} on time</div>
+        {[row.before,row.after].map((cell,i) => (
+          <div class="sample"><b>{i ? after : before}</b>
+            <span>{fmtN(cell.ontime)} of {fmtN(cell.sched)} on time<br />
+            {fmtN(cell.canc)} cancelled ({fmtP(cell.cancelShare,2)})</span>
+          </div>
+        ))}
+        {profiles[row.code] && <a href={`/airports/${profiles[row.code].slug}/`}>Explore {row.code} history →</a>}
+      </article>
+    ))}
+  </div>
+  <p>{rows.length} of {board.codes.length} airports qualified. We require at least {fmtN(movementFloor)} scheduled flights and complete departure classifications in both months to limit swings from small samples. Route mix, schedules and weather can change. These differences describe two months and do not establish a trend.</p>
+  {rows.length > 0 && <details>
+    <summary>See all {rows.length} changes and flight counts</summary>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Monthly airport changes">
+      <table>
+        <caption>On-time and cancelled departures per scheduled flight. Changes are percentage points computed before rounding.</caption>
+        <thead><tr><th scope="col">Origin</th>
+          <th scope="col">{before}</th><th scope="col">{after}</th>
+          <th scope="col">On-time change</th><th scope="col">Cancellation change</th>
+        </tr></thead>
+        <tbody>{rows.map(row => (
+          <tr data-change={row.code}>
+            <th scope="row">{profiles[row.code] ? <a href={`/airports/${profiles[row.code].slug}/`}>{row.code}</a> : row.code}</th>
+            {[row.before,row.after].map(cell => <td>
+              <b>{fmtP(cell.scheduledShare,2)}</b> on time<br />
+              {fmtN(cell.ontime)} of {fmtN(cell.sched)}<br />
+              {fmtN(cell.canc)} cancelled ({fmtP(cell.cancelShare,2)})
+            </td>)}
+            <td>{points(row.change)}</td><td>{points(row.cancelChange)}</td>
+          </tr>
+        ))}</tbody>
+      </table>
+    </div>
+  </details>}
+  <small><a href={source.sourceUrl}>BTS Reporting Carrier On-Time Performance</a> · Extract dated {source.updated}</small>
+  {hasReporting && <p><a href="#operations-reporting">Read our reporting on airport disruptions</a>. Stories cover specific events and may fall outside these months.</p>}
+</section>
+<style>
+  section { margin: 32px 0; }
+  p { max-width: 82ch; margin: .8rem 0; }
+  .leaders { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,310px),1fr)); gap: 16px; }
+  article { padding: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: white; }
+  h3 { margin: .5rem 0; }
+  strong { font: bold 1.65rem var(--font-mono); color: #076451; }
+  .fall { color: #994112; }
+  .sample { display:flex; flex-wrap:wrap; gap:4px 16px; border-top:1px solid var(--border); margin:12px 0; padding-top:10px; font-size:.9rem; }
+  summary { padding:12px 0; cursor:pointer; font-weight:700; }
+  caption { text-align:left; padding: 8px; }
+  td { white-space:nowrap; font-variant-numeric:tabular-nums; }
+</style>

@@ -1,0 +1,9 @@
+---
+import {reportFor} from '../lib/departureBoard';
+import {monthName} from '../lib/ontime';
+interface Props {code:string; month:string}
+const {code,month}=Astro.props;
+const url=reportFor(code,month);
+const label=monthName(month,true);
+---
+{url ? <a href={url} aria-label={label+' · '+code+' DOT Table 5 (PDF)'}>{label}</a> : label}

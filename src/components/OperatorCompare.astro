@@ -1,0 +1,134 @@
+---
+import {measures,operatorResult,type OperatorWindow} from '../lib/operatorComparison';
+import {monthName} from '../lib/ontime';
+interface Props { data:OperatorWindow }
+const {data}=Astro.props;
+const codes=Object.keys(data.names).sort((a,b)=>data.names[a].localeCompare(data.names[b]));
+const defaults:[string,string]=['AA','DL'];
+const initial=operatorResult(data,...defaults);
+if(!initial)return;
+const example=operatorResult(data,'AA','G4');
+const dates=data.labels.map(m=>monthName(m,true));
+const shared=initial.indexes.map(i=>dates[i]);
+---
+<section id="operators" aria-labelledby="operators-heading" data-window={JSON.stringify(data)}>
+  <h2 id="operators-heading">Compare operating airlines</h2>
+  <p>Use the airline named after “operated by” on your ticket. A flight sold by American Airlines and operated by Republic Airways counts under Republic (YX). Routes and schedules differ across airlines.</p>
+  <div id="operator-controls" hidden>
+    <div class="picks">
+      {defaults.map((code,i)=><label>Operator {i?'B':'A'}
+        <select>{codes.map(c=><option value={c} selected={code===c}>{data.names[c]} ({c})</option>)}</select>
+      </label>)}
+      <label>Flight months<select><option value="all">All shared months</option>
+        {dates.map((d,i)=><option value={data.labels[i]}>{d}</option>)}</select></label>
+    </div>
+    <button type="button">Swap airlines ⇄</button>
+    <a id="operator-link" href="#operators">Link to this comparison</a>
+  </div>
+  <noscript>Showing American and Delta. See the monthly DOT tables below for other operators.</noscript>
+  <div class="outcome" role="status">
+    <strong>{initial.lead}</strong>
+    <span>{initial.context}</span>
+    <span>{shared[0]} – {shared.at(-1)} · {shared.length} shared months</span>
+    <span>{initial.uncertainty}</span>
+  </div>
+  <table aria-label="Operating airline results">
+    <thead><tr><th scope="col">Arrival outcomes</th>{defaults.map(c=><th scope="col" data-op>{data.names[c]} ({c})</th>)}</tr></thead>
+    <tbody>{measures.map((m,i)=><tr><th scope="row">{m}</th>
+      {initial.columns.map(col=><td>{col[i]}</td>)}</tr>)}</tbody>
+  </table>
+  {example?.reversal && example.completed==='AA' && example.indexes.length===data.labels.length &&
+    <details class="worked">
+      <summary>Why American and Allegiant trade places</summary>
+      <p>{dates[0]} – {dates.at(-1)} · Across completed flights, American led {example.columns[0][0]} to {example.columns[1][0]}.
+        American cancelled {example.columns[0][1]} of schedules and Allegiant cancelled {example.columns[1][1]}.
+        Counting cancellations and diversions in the denominator puts Allegiant ahead, {example.columns[1][10]} to {example.columns[0][10]}.</p>
+      <p>The first measure asks how often a completed flight arrived on time. The second asks how often a scheduled flight reached its destination on time. Both describe historical service across each airline’s routes.</p>
+      <a href="/on-time/?operator=AA&amp;against=G4&amp;period=all#operators">Compare American with Allegiant</a>
+    </details>}
+  <p>We pool counts across shared months. On time means arriving less than 15 minutes late. Completed flights exclude cancellations and diversions. Unclassified arrivals stay in the completed count and add nothing to the on-time count.</p>
+  <p><a href="#carrier-evidence">DOT Table 7A</a> uses all scheduled flights. A lead appears only if it holds under both possible outcomes for missing timings at the precision shown.</p>
+</section>
+<script>
+  import {operatorResult,type OperatorWindow} from '../lib/operatorComparison';
+  const panel=document.querySelector<HTMLElement>('#operators');
+  if(panel){
+    const data:OperatorWindow=JSON.parse(panel.dataset.window!);
+    const controls=panel.querySelector<HTMLElement>('#operator-controls')!;
+    const [left,right,period]=controls.querySelectorAll('select');
+    const link=controls.querySelector<HTMLAnchorElement>('a')!;
+    const table=panel.querySelector('table')!;
+    const [lead,context,coverage,uncertainty]=panel.querySelectorAll<HTMLElement>('.outcome > *');
+    function draw(update:boolean,warning=''){
+      const a=left.value,b=right.value;
+      const result=operatorResult(data,a,b,period.value);
+      table.hidden=link.hidden=!result;
+      coverage.textContent=context.textContent=uncertainty.textContent='';
+      panel!.classList.toggle('reversal',!!result?.reversal);
+      const url=new URL('/on-time/',location.origin);
+      url.search=new URLSearchParams({operator:a,against:b,period:period.value}).toString();
+      url.hash='operators';
+      if(update)history.replaceState(null,'',url);
+      if(!result){
+        lead.textContent=a===b?'Choose two different operating airlines.':'No shared data for this month. Try all shared months.';
+        return;
+      }
+      const {indexes,columns}=result;
+      lead.textContent=warning+result.lead;
+      context.textContent=result.context;
+      uncertainty.textContent=result.uncertainty;
+      const dates=data.labels.map((_,i)=>period.options[i+1].text);
+      const omitted=dates.filter((_,i)=>!indexes.includes(i));
+      coverage.textContent=period.value==='all'?
+        dates[indexes[0]]+' – '+dates[indexes[indexes.length-1]]+' · '+indexes.length+' shared months'+
+        (omitted.length?'. Missing one or both operators in '+omitted.join(', ')+'.':''):period.selectedOptions[0].text;
+      table.querySelectorAll('[data-op]').forEach((el,i)=>el.textContent=[left,right][i].selectedOptions[0].text);
+      table.querySelectorAll('td').forEach((el,i)=>el.textContent=columns[i%2][Math.floor(i/2)]);
+      link.href=url.href;
+    }
+    function restore(){
+      const q=new URLSearchParams(location.search);
+      const a=q.get('operator')??'AA',b=q.get('against')??'DL',p=q.get('period')??'all';
+      const valid=[a,b].every(c=>Object.hasOwn(data.names,c))&&(p==='all'||data.labels.includes(p));
+      left.value=valid?a:'AA';
+      right.value=valid?b:'DL';
+      period.value=valid?p:'all';
+      draw(false,valid?'':'Selection unavailable. Showing American and Delta. ');
+    }
+    controls.addEventListener('change',()=>draw(true));
+    controls.querySelector('button')!.onclick=()=>{
+      [left.value,right.value]=[right.value,left.value];
+      draw(true);
+    };
+    restore();
+    controls.hidden=false;
+    window.addEventListener('pageshow',restore);
+  }
+</script>
+<style>
+ section{margin:2rem 0;padding:clamp(10px,3vw,26px);background:white;border:1px solid var(--border);border-top:4px solid var(--green);border-radius:9px}
+ p{max-width:78ch;margin:1rem 0}
+ .picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ select,button{min-height:44px;background:white;color:var(--navy);font-size:16px;border:1px solid var(--border-strong);padding:8px;border-radius:6px;cursor:pointer}
+ select{display:block;width:100%;margin-top:5px}
+ button{margin:12px 12px 0 0}
+ label,button{font-weight:650}
+ .outcome{background:var(--navy);color:white;margin:1rem 0;padding:16px;border-radius:6px}
+ .outcome span{display:block}
+ .outcome span:empty{display:none}
+ .outcome span:nth-child(3){font-size:.875rem;color:#d9e7f6;margin-top:.5rem}
+ .outcome span:nth-child(4){margin-top:.5rem}
+ .reversal .outcome span:nth-child(2){color:#ffe0a6;font-weight:650}
+ .worked{margin:1rem 0;background:var(--surface-alt);padding:.75rem 1rem;border-left:3px solid var(--amber)}
+ .worked summary{font-weight:650;color:var(--navy);cursor:pointer}
+ table[hidden]{display:none}
+ a{text-decoration:underline}
+ #operator-link:not([hidden]){display:inline-block;padding-block:10px}
+ table{table-layout:fixed;width:100%;font-variant-numeric:tabular-nums}
+ th,td{white-space:normal;text-align:right;padding:9px 5px;overflow-wrap:anywhere}
+ th:first-child{text-align:left;width:42%}
+ tbody th{background:transparent;font:inherit;letter-spacing:normal;text-transform:none}
+ tbody tr:nth-child(-n+2) td{font-weight:bold;color:var(--green)}
+ @media(max-width:800px){.picks{grid-template-columns:minmax(0,1fr)}}
+ @media(max-width:440px){th,td{padding:9px 2px;font-size:12px}tbody th{font-size:13px}th:first-child{width:37%}}
+</style>

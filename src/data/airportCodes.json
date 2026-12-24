@@ -1,0 +1,3482 @@
+[
+  {
+    "faa": "ABR",
+    "icao": "KABR",
+    "name": "ABERDEEN RGNL",
+    "city": "ABERDEEN",
+    "state": "SD",
+    "region": "SOUTH DAKOTA"
+  },
+  {
+    "faa": "ABI",
+    "icao": "KABI",
+    "name": "ABILENE RGNL",
+    "city": "ABILENE",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "BQN",
+    "icao": "TJBQ",
+    "name": "RAFAEL HERNANDEZ",
+    "city": "AGUADILLA",
+    "state": "PR",
+    "region": "PUERTO RICO"
+  },
+  {
+    "faa": "CAK",
+    "icao": "KCAK",
+    "name": "AKRON-CANTON RGNL",
+    "city": "AKRON",
+    "state": "OH",
+    "region": "OHIO"
+  },
+  {
+    "faa": "ALS",
+    "icao": "KALS",
+    "name": "SAN LUIS VALLEY RGNL/BERGMAN FLD",
+    "city": "ALAMOSA",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "ABY",
+    "icao": "KABY",
+    "name": "SOUTHWEST GEORGIA RGNL",
+    "city": "ALBANY",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "ALB",
+    "icao": "KALB",
+    "name": "ALBANY INTL",
+    "city": "ALBANY",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "ABQ",
+    "icao": "KABQ",
+    "name": "ALBUQUERQUE INTL SUNPORT",
+    "city": "ALBUQUERQUE",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "AEX",
+    "icao": "KAEX",
+    "name": "ALEXANDRIA INTL",
+    "city": "ALEXANDRIA",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "ABE",
+    "icao": "KABE",
+    "name": "LEHIGH VALLEY INTL",
+    "city": "ALLENTOWN",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "AIA",
+    "icao": "KAIA",
+    "name": "ALLIANCE MUNI",
+    "city": "ALLIANCE",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "APN",
+    "icao": "KAPN",
+    "name": "ALPENA COUNTY RGNL",
+    "city": "ALPENA",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "AOO",
+    "icao": "KAOO",
+    "name": "ALTOONA/BLAIR COUNTY",
+    "city": "ALTOONA",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "AMA",
+    "icao": "KAMA",
+    "name": "RICK HUSBAND AMARILLO INTL",
+    "city": "AMARILLO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "ANC",
+    "icao": "PANC",
+    "name": "TED STEVENS ANCHORAGE INTL",
+    "city": "ANCHORAGE",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "ATW",
+    "icao": "KATW",
+    "name": "APPLETON INTL",
+    "city": "APPLETON",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "ACV",
+    "icao": "KACV",
+    "name": "CALIFORNIA REDWOOD COAST-HUMBOLDT COUNTY",
+    "city": "ARCATA/EUREKA",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "AVL",
+    "icao": "KAVL",
+    "name": "ASHEVILLE RGNL",
+    "city": "ASHEVILLE",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "ASE",
+    "icao": "KASE",
+    "name": "ASPEN-PITKIN COUNTY/SARDY FLD",
+    "city": "ASPEN",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "ATL",
+    "icao": "KATL",
+    "name": "HARTSFIELD/JACKSON ATLANTA INTL",
+    "city": "ATLANTA",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "ACY",
+    "icao": "KACY",
+    "name": "ATLANTIC CITY INTL",
+    "city": "ATLANTIC CITY",
+    "state": "NJ",
+    "region": "NEW JERSEY"
+  },
+  {
+    "faa": "AGS",
+    "icao": "KAGS",
+    "name": "AUGUSTA RGNL AT BUSH FLD",
+    "city": "AUGUSTA",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "AUS",
+    "icao": "KAUS",
+    "name": "AUSTIN-BERGSTROM INTL",
+    "city": "AUSTIN",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "BFL",
+    "icao": "KBFL",
+    "name": "MEADOWS FLD",
+    "city": "BAKERSFIELD",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "BWI",
+    "icao": "KBWI",
+    "name": "BALTIMORE/WASHINGTON INTL THURGOOD MARSHALL",
+    "city": "BALTIMORE",
+    "state": "MD",
+    "region": "MARYLAND"
+  },
+  {
+    "faa": "BGR",
+    "icao": "KBGR",
+    "name": "BANGOR INTL",
+    "city": "BANGOR",
+    "state": "ME",
+    "region": "MAINE"
+  },
+  {
+    "faa": "BTR",
+    "icao": "KBTR",
+    "name": "BATON ROUGE METRO, RYAN FLD",
+    "city": "BATON ROUGE",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "BPT",
+    "icao": "KBPT",
+    "name": "JACK BROOKS RGNL",
+    "city": "BEAUMONT/PORT ARTHUR",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "BKW",
+    "icao": "KBKW",
+    "name": "RALEIGH COUNTY MEML",
+    "city": "BECKLEY",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "BED",
+    "icao": "KBED",
+    "name": "LAURENCE G HANSCOM FLD",
+    "city": "BEDFORD",
+    "state": "MA",
+    "region": "MASSACHUSETTS"
+  },
+  {
+    "faa": "BLV",
+    "icao": "KBLV",
+    "name": "SCOTT AFB/MIDAMERICA ST LOUIS",
+    "city": "BELLEVILLE",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "BLI",
+    "icao": "KBLI",
+    "name": "BELLINGHAM INTL",
+    "city": "BELLINGHAM",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "BJI",
+    "icao": "KBJI",
+    "name": "BEMIDJI RGNL",
+    "city": "BEMIDJI",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "BET",
+    "icao": "PABE",
+    "name": "BETHEL",
+    "city": "BETHEL",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "BIL",
+    "icao": "KBIL",
+    "name": "BILLINGS LOGAN INTL",
+    "city": "BILLINGS",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "BGM",
+    "icao": "KBGM",
+    "name": "GREATER BINGHAMTON/EDWIN A LINK FLD",
+    "city": "BINGHAMTON",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "BHM",
+    "icao": "KBHM",
+    "name": "BIRMINGHAM-SHUTTLESWORTH INTL",
+    "city": "BIRMINGHAM",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "BIH",
+    "icao": "KBIH",
+    "name": "BISHOP",
+    "city": "BISHOP",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "BIS",
+    "icao": "KBIS",
+    "name": "BISMARCK MUNI",
+    "city": "BISMARCK",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "BMI",
+    "icao": "KBMI",
+    "name": "CENTRAL IL RGNL/BLOOMINGTON-NORMAL",
+    "city": "BLOOMINGTON/NORMAL",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "BOI",
+    "icao": "KBOI",
+    "name": "BOISE AIR TRML/GOWEN FLD",
+    "city": "BOISE",
+    "state": "ID",
+    "region": "IDAHO"
+  },
+  {
+    "faa": "BOS",
+    "icao": "KBOS",
+    "name": "GENERAL EDWARD LAWRENCE LOGAN INTL",
+    "city": "BOSTON",
+    "state": "MA",
+    "region": "MASSACHUSETTS"
+  },
+  {
+    "faa": "BZN",
+    "icao": "KBZN",
+    "name": "BOZEMAN YELLOWSTONE INTL",
+    "city": "BOZEMAN",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "BFD",
+    "icao": "KBFD",
+    "name": "BRADFORD RGNL",
+    "city": "BRADFORD",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "BRD",
+    "icao": "KBRD",
+    "name": "BRAINERD LAKES RGNL",
+    "city": "BRAINERD",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "BBG",
+    "icao": "KBBG",
+    "name": "BRANSON",
+    "city": "BRANSON",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "TRI",
+    "icao": "KTRI",
+    "name": "TRI-CITIES",
+    "city": "BRISTOL/JOHNSON/KINGSPORT",
+    "state": "TN",
+    "region": "TENNESSEE"
+  },
+  {
+    "faa": "BRO",
+    "icao": "KBRO",
+    "name": "BROWNSVILLE/SOUTH PADRE ISLAND INTL",
+    "city": "BROWNSVILLE",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "BQK",
+    "icao": "KBQK",
+    "name": "BRUNSWICK GOLDEN ISLES",
+    "city": "BRUNSWICK",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "BUF",
+    "icao": "KBUF",
+    "name": "BUFFALO NIAGARA INTL",
+    "city": "BUFFALO",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "IFP",
+    "icao": "KIFP",
+    "name": "LAUGHLIN/BULLHEAD INTL",
+    "city": "BULLHEAD CITY",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "BUR",
+    "icao": "KBUR",
+    "name": "HOLLYWOOD BURBANK",
+    "city": "BURBANK",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "BTV",
+    "icao": "KBTV",
+    "name": "PATRICK LEAHY BURLINGTON INTL",
+    "city": "BURLINGTON",
+    "state": "VT",
+    "region": "VERMONT"
+  },
+  {
+    "faa": "BTM",
+    "icao": "KBTM",
+    "name": "BERT MOONEY",
+    "city": "BUTTE",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "CGI",
+    "icao": "KCGI",
+    "name": "CAPE GIRARDEAU RGNL",
+    "city": "CAPE GIRARDEAU",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "CRQ",
+    "icao": "KCRQ",
+    "name": "MC CLELLAN-PALOMAR",
+    "city": "CARLSBAD",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "CNM",
+    "icao": "KCNM",
+    "name": "CAVERN CITY AIR TRML",
+    "city": "CARLSBAD",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "CPR",
+    "icao": "KCPR",
+    "name": "CASPER/NATRONA COUNTY INTL",
+    "city": "CASPER",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "CDC",
+    "icao": "KCDC",
+    "name": "CEDAR CITY RGNL",
+    "city": "CEDAR CITY",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "CID",
+    "icao": "KCID",
+    "name": "THE EASTERN IOWA",
+    "city": "CEDAR RAPIDS",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "CMI",
+    "icao": "KCMI",
+    "name": "UNIVERSITY OF ILLINOIS/WILLARD",
+    "city": "CHAMPAIGN/URBANA",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "CHS",
+    "icao": "KCHS",
+    "name": "CHARLESTON AFB/INTL",
+    "city": "CHARLESTON",
+    "state": "SC",
+    "region": "SOUTH CAROLINA"
+  },
+  {
+    "faa": "CRW",
+    "icao": "KCRW",
+    "name": "WEST VIRGINIA INTL YEAGER",
+    "city": "CHARLESTON",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "CLT",
+    "icao": "KCLT",
+    "name": "CHARLOTTE/DOUGLAS INTL",
+    "city": "CHARLOTTE",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "STT",
+    "icao": "TIST",
+    "name": "CYRIL E KING",
+    "city": "CHARLOTTE AMALIE",
+    "state": "VI",
+    "region": "VIRGIN ISLANDS"
+  },
+  {
+    "faa": "CHO",
+    "icao": "KCHO",
+    "name": "CHARLOTTESVILLE-ALBEMARLE",
+    "city": "CHARLOTTESVILLE",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "CHA",
+    "icao": "KCHA",
+    "name": "LOVELL FLD",
+    "city": "CHATTANOOGA",
+    "state": "TN",
+    "region": "TENNESSEE"
+  },
+  {
+    "faa": "CYS",
+    "icao": "KCYS",
+    "name": "CHEYENNE RGNL/JERRY OLSON FLD",
+    "city": "CHEYENNE",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "MDW",
+    "icao": "KMDW",
+    "name": "CHICAGO MIDWAY INTL",
+    "city": "CHICAGO",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "ORD",
+    "icao": "KORD",
+    "name": "CHICAGO O'HARE INTL",
+    "city": "CHICAGO",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "RFD",
+    "icao": "KRFD",
+    "name": "CHICAGO/ROCKFORD INTL",
+    "city": "CHICAGO/ROCKFORD",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "STX",
+    "icao": "TISX",
+    "name": "HENRY E ROHLSEN",
+    "city": "CHRISTIANSTED",
+    "state": "VI",
+    "region": "VIRGIN ISLANDS"
+  },
+  {
+    "faa": "CKB",
+    "icao": "KCKB",
+    "name": "NORTH CENTRAL WEST VIRGINIA",
+    "city": "CLARKSBURG",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "CLE",
+    "icao": "KCLE",
+    "name": "CLEVELAND-HOPKINS INTL",
+    "city": "CLEVELAND",
+    "state": "OH",
+    "region": "OHIO"
+  },
+  {
+    "faa": "CVN",
+    "icao": "KCVN",
+    "name": "CLOVIS RGNL",
+    "city": "CLOVIS",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "COD",
+    "icao": "KCOD",
+    "name": "YELLOWSTONE RGNL",
+    "city": "CODY",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "CDB",
+    "icao": "PACD",
+    "name": "COLD BAY",
+    "city": "COLD BAY",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "CLL",
+    "icao": "KCLL",
+    "name": "EASTERWOOD FLD",
+    "city": "COLLEGE STATION",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "COS",
+    "icao": "KCOS",
+    "name": "CITY OF COLORADO SPRINGS MUNI",
+    "city": "COLORADO SPRINGS",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "COU",
+    "icao": "KCOU",
+    "name": "COLUMBIA RGNL",
+    "city": "COLUMBIA",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "CAE",
+    "icao": "KCAE",
+    "name": "COLUMBIA METRO",
+    "city": "COLUMBIA",
+    "state": "SC",
+    "region": "SOUTH CAROLINA"
+  },
+  {
+    "faa": "CSG",
+    "icao": "KCSG",
+    "name": "COLUMBUS",
+    "city": "COLUMBUS",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "CMH",
+    "icao": "KCMH",
+    "name": "JOHN GLENN COLUMBUS INTL",
+    "city": "COLUMBUS",
+    "state": "OH",
+    "region": "OHIO"
+  },
+  {
+    "faa": "LCK",
+    "icao": "KLCK",
+    "name": "RICKENBACKER INTL",
+    "city": "COLUMBUS",
+    "state": "OH",
+    "region": "OHIO"
+  },
+  {
+    "faa": "GTR",
+    "icao": "KGTR",
+    "name": "GOLDEN TRIANGLE RGNL",
+    "city": "COLUMBUS/W POINT/STARKVILLE",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "JQF",
+    "icao": "KJQF",
+    "name": "CONCORD-PADGETT RGNL",
+    "city": "CONCORD",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "CDV",
+    "icao": "PACV",
+    "name": "MERLE K (MUDHOLE) SMITH",
+    "city": "CORDOVA",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "CRP",
+    "icao": "KCRP",
+    "name": "CORPUS CHRISTI INTL",
+    "city": "CORPUS CHRISTI",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "CVG",
+    "icao": "KCVG",
+    "name": "CINCINNATI/NORTHERN KENTUCKY INTL",
+    "city": "COVINGTON",
+    "state": "KY",
+    "region": "KENTUCKY"
+  },
+  {
+    "faa": "DAL",
+    "icao": "KDAL",
+    "name": "DALLAS LOVE FLD",
+    "city": "DALLAS",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "TKI",
+    "icao": "KTKI",
+    "name": "MCKINNEY NTL",
+    "city": "DALLAS",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "DFW",
+    "icao": "KDFW",
+    "name": "DALLAS-FORT WORTH INTL",
+    "city": "DALLAS-FORT WORTH",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "DAY",
+    "icao": "KDAY",
+    "name": "JAMES M COX DAYTON INTL",
+    "city": "DAYTON",
+    "state": "OH",
+    "region": "OHIO"
+  },
+  {
+    "faa": "DAB",
+    "icao": "KDAB",
+    "name": "DAYTONA BEACH INTL",
+    "city": "DAYTONA BEACH",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "SCC",
+    "icao": "PASC",
+    "name": "DEADHORSE",
+    "city": "DEADHORSE",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "DEC",
+    "icao": "KDEC",
+    "name": "DECATUR",
+    "city": "DECATUR",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "DRT",
+    "icao": "KDRT",
+    "name": "DEL RIO INTL",
+    "city": "DEL RIO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "BJC",
+    "icao": "KBJC",
+    "name": "ROCKY MOUNTAIN METRO",
+    "city": "DENVER",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "DEN",
+    "icao": "KDEN",
+    "name": "DENVER INTL",
+    "city": "DENVER",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "DSM",
+    "icao": "KDSM",
+    "name": "DES MOINES INTL",
+    "city": "DES MOINES",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "DTW",
+    "icao": "KDTW",
+    "name": "DETROIT METRO WAYNE COUNTY",
+    "city": "DETROIT",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "DVL",
+    "icao": "KDVL",
+    "name": "DEVILS LAKE RGNL",
+    "city": "DEVILS LAKE",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "DIK",
+    "icao": "KDIK",
+    "name": "DICKINSON/THEODORE ROOSEVELT RGNL",
+    "city": "DICKINSON",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "DLG",
+    "icao": "PADL",
+    "name": "DILLINGHAM",
+    "city": "DILLINGHAM",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "DDC",
+    "icao": "KDDC",
+    "name": "DODGE CITY RGNL",
+    "city": "DODGE CITY",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "DHN",
+    "icao": "KDHN",
+    "name": "DOTHAN RGNL",
+    "city": "DOTHAN",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "DUJ",
+    "icao": "KDUJ",
+    "name": "DUBOIS RGNL",
+    "city": "DUBOIS",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "DBQ",
+    "icao": "KDBQ",
+    "name": "DUBUQUE RGNL",
+    "city": "DUBUQUE",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "DLH",
+    "icao": "KDLH",
+    "name": "DULUTH INTL",
+    "city": "DULUTH",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "DRO",
+    "icao": "KDRO",
+    "name": "DURANGO-LA PLATA COUNTY",
+    "city": "DURANGO",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "EGE",
+    "icao": "KEGE",
+    "name": "EAGLE COUNTY RGNL",
+    "city": "EAGLE",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "EAU",
+    "icao": "KEAU",
+    "name": "CHIPPEWA VALLEY RGNL",
+    "city": "EAU CLAIRE",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "ELP",
+    "icao": "KELP",
+    "name": "EL PASO INTL",
+    "city": "EL PASO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "EKO",
+    "icao": "KEKO",
+    "name": "ELKO RGNL",
+    "city": "ELKO",
+    "state": "NV",
+    "region": "NEVADA"
+  },
+  {
+    "faa": "ELM",
+    "icao": "KELM",
+    "name": "ELMIRA/CORNING RGNL",
+    "city": "ELMIRA/CORNING",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "ERI",
+    "icao": "KERI",
+    "name": "ERIE INTL/TOM RIDGE FLD",
+    "city": "ERIE",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "ESC",
+    "icao": "KESC",
+    "name": "DELTA COUNTY",
+    "city": "ESCANABA",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "EUG",
+    "icao": "KEUG",
+    "name": "MAHLON SWEET FLD",
+    "city": "EUGENE",
+    "state": "OR",
+    "region": "OREGON"
+  },
+  {
+    "faa": "EVV",
+    "icao": "KEVV",
+    "name": "EVANSVILLE RGNL",
+    "city": "EVANSVILLE",
+    "state": "IN",
+    "region": "INDIANA"
+  },
+  {
+    "faa": "PAE",
+    "icao": "KPAE",
+    "name": "SEATTLE PAINE FLD INTL",
+    "city": "EVERETT",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "FAI",
+    "icao": "PAFA",
+    "name": "FAIRBANKS INTL",
+    "city": "FAIRBANKS",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "FAR",
+    "icao": "KFAR",
+    "name": "HECTOR INTL",
+    "city": "FARGO",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "FMN",
+    "icao": "KFMN",
+    "name": "FOUR CORNERS RGNL",
+    "city": "FARMINGTON",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "FAY",
+    "icao": "KFAY",
+    "name": "FAYETTEVILLE RGNL/GRANNIS FLD",
+    "city": "FAYETTEVILLE",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "XNA",
+    "icao": "KXNA",
+    "name": "NORTHWEST ARKANSAS NTL",
+    "city": "FAYETTEVILLE/SPRINGDALE/ROGERS",
+    "state": "AR",
+    "region": "ARKANSAS"
+  },
+  {
+    "faa": "FAQ",
+    "icao": "NSFQ",
+    "name": "FITIUTA",
+    "city": "FITIUTA VILLAGE",
+    "state": "AS",
+    "region": "AMERICAN SAMOA"
+  },
+  {
+    "faa": "FLG",
+    "icao": "KFLG",
+    "name": "FLAGSTAFF PULLIAM",
+    "city": "FLAGSTAFF",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "FNT",
+    "icao": "KFNT",
+    "name": "BISHOP INTL",
+    "city": "FLINT",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "FLO",
+    "icao": "KFLO",
+    "name": "FLORENCE RGNL",
+    "city": "FLORENCE",
+    "state": "SC",
+    "region": "SOUTH CAROLINA"
+  },
+  {
+    "faa": "FNL",
+    "icao": "KFNL",
+    "name": "NORTHERN COLORADO RGNL",
+    "city": "FORT COLLINS/LOVELAND",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "FOD",
+    "icao": "KFOD",
+    "name": "FORT DODGE RGNL",
+    "city": "FORT DODGE",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "GRK",
+    "icao": "KGRK",
+    "name": "ROBERT GRAY AAF",
+    "city": "FORT HOOD (KILLEEN)",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "FLL",
+    "icao": "KFLL",
+    "name": "FORT LAUDERDALE/HOLLYWOOD INTL",
+    "city": "FORT LAUDERDALE",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "TBN",
+    "icao": "KTBN",
+    "name": "WAYNESVILLE-ST ROBERT RGNL FORNEY FLD",
+    "city": "FORT LEONARD WOOD",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "RSW",
+    "icao": "KRSW",
+    "name": "SOUTHWEST FLORIDA INTL",
+    "city": "FORT MYERS",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "FPR",
+    "icao": "KFPR",
+    "name": "TREASURE COAST INTL",
+    "city": "FORT PIERCE",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "FSM",
+    "icao": "KFSM",
+    "name": "FORT SMITH RGNL",
+    "city": "FORT SMITH",
+    "state": "AR",
+    "region": "ARKANSAS"
+  },
+  {
+    "faa": "FWA",
+    "icao": "KFWA",
+    "name": "FORT WAYNE INTL",
+    "city": "FORT WAYNE",
+    "state": "IN",
+    "region": "INDIANA"
+  },
+  {
+    "faa": "FKL",
+    "icao": "KFKL",
+    "name": "VENANGO RGNL",
+    "city": "FRANKLIN",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "FAT",
+    "icao": "KFAT",
+    "name": "FRESNO YOSEMITE INTL",
+    "city": "FRESNO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "GNV",
+    "icao": "KGNV",
+    "name": "GAINESVILLE RGNL",
+    "city": "GAINESVILLE",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "GCK",
+    "icao": "KGCK",
+    "name": "GARDEN CITY RGNL",
+    "city": "GARDEN CITY",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "GCC",
+    "icao": "KGCC",
+    "name": "NORTHEAST WYOMING RGNL",
+    "city": "GILLETTE",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "GCN",
+    "icao": "KGCN",
+    "name": "GRAND CANYON NTL PARK",
+    "city": "GRAND CANYON",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "GFK",
+    "icao": "KGFK",
+    "name": "GRAND FORKS INTL",
+    "city": "GRAND FORKS",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "GRI",
+    "icao": "KGRI",
+    "name": "CENTRAL NEBRASKA RGNL",
+    "city": "GRAND ISLAND",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "GJT",
+    "icao": "KGJT",
+    "name": "GRAND JUNCTION RGNL",
+    "city": "GRAND JUNCTION",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "GRR",
+    "icao": "KGRR",
+    "name": "GERALD R FORD INTL",
+    "city": "GRAND RAPIDS",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "GTF",
+    "icao": "KGTF",
+    "name": "GREAT FALLS INTL",
+    "city": "GREAT FALLS",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "GRB",
+    "icao": "KGRB",
+    "name": "GREEN BAY/AUSTIN STRAUBEL INTL",
+    "city": "GREEN BAY",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "GSO",
+    "icao": "KGSO",
+    "name": "PIEDMONT TRIAD INTL",
+    "city": "GREENSBORO",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "GLH",
+    "icao": "KGLH",
+    "name": "GREENVILLE MID-DELTA",
+    "city": "GREENVILLE",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "PGV",
+    "icao": "KPGV",
+    "name": "PITT-GREENVILLE",
+    "city": "GREENVILLE",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "GSP",
+    "icao": "KGSP",
+    "name": "GREENVILLE SPARTANBURG INTL",
+    "city": "GREER",
+    "state": "SC",
+    "region": "SOUTH CAROLINA"
+  },
+  {
+    "faa": "JKA",
+    "icao": "KJKA",
+    "name": "GULF SHORES INTL/JACK EDWARDS FLD",
+    "city": "GULF SHORES",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "GPT",
+    "icao": "KGPT",
+    "name": "GULFPORT-BILOXI INTL",
+    "city": "GULFPORT",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "GUC",
+    "icao": "KGUC",
+    "name": "GUNNISON-CRESTED BUTTE RGNL",
+    "city": "GUNNISON",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "GST",
+    "icao": "PAGS",
+    "name": "GUSTAVUS",
+    "city": "GUSTAVUS",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "HGR",
+    "icao": "KHGR",
+    "name": "HAGERSTOWN RGNL/RICHARD A HENSON FLD",
+    "city": "HAGERSTOWN",
+    "state": "MD",
+    "region": "MARYLAND"
+  },
+  {
+    "faa": "SUN",
+    "icao": "KSUN",
+    "name": "FRIEDMAN MEML",
+    "city": "HAILEY",
+    "state": "ID",
+    "region": "IDAHO"
+  },
+  {
+    "faa": "CMX",
+    "icao": "KCMX",
+    "name": "HOUGHTON COUNTY MEML",
+    "city": "HANCOCK",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "HRL",
+    "icao": "KHRL",
+    "name": "VALLEY INTL",
+    "city": "HARLINGEN",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "MDT",
+    "icao": "KMDT",
+    "name": "HARRISBURG INTL",
+    "city": "HARRISBURG",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "PIB",
+    "icao": "KPIB",
+    "name": "HATTIESBURG/LAUREL RGNL",
+    "city": "HATTIESBURG-LAUREL",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "HDN",
+    "icao": "KHDN",
+    "name": "YAMPA VALLEY",
+    "city": "HAYDEN",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "HYS",
+    "icao": "KHYS",
+    "name": "HAYS RGNL",
+    "city": "HAYS",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "HLN",
+    "icao": "KHLN",
+    "name": "HELENA RGNL",
+    "city": "HELENA",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "HIB",
+    "icao": "KHIB",
+    "name": "RANGE RGNL",
+    "city": "HIBBING",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "HKY",
+    "icao": "KHKY",
+    "name": "HICKORY RGNL",
+    "city": "HICKORY",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "ITO",
+    "icao": "PHTO",
+    "name": "HILO INTL",
+    "city": "HILO",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "HXD",
+    "icao": "KHXD",
+    "name": "HILTON HEAD",
+    "city": "HILTON HEAD ISLAND",
+    "state": "SC",
+    "region": "SOUTH CAROLINA"
+  },
+  {
+    "faa": "HOB",
+    "icao": "KHOB",
+    "name": "LEA COUNTY RGNL",
+    "city": "HOBBS",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "HOM",
+    "icao": "PAHO",
+    "name": "HOMER",
+    "city": "HOMER",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "HNL",
+    "icao": "PHNL",
+    "name": "DANIEL K INOUYE INTL",
+    "city": "HONOLULU",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "HOT",
+    "icao": "KHOT",
+    "name": "MEML FLD",
+    "city": "HOT SPRINGS",
+    "state": "AR",
+    "region": "ARKANSAS"
+  },
+  {
+    "faa": "HOU",
+    "icao": "KHOU",
+    "name": "WILLIAM P HOBBY",
+    "city": "HOUSTON",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "IAH",
+    "icao": "KIAH",
+    "name": "GEORGE BUSH INTCNTL/HOUSTON",
+    "city": "HOUSTON",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "HTS",
+    "icao": "KHTS",
+    "name": "TRI-STATE/MILTON J FERGUSON FLD",
+    "city": "HUNTINGTON",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "HSV",
+    "icao": "KHSV",
+    "name": "HUNTSVILLE INTL-CARL T JONES FLD",
+    "city": "HUNTSVILLE",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "HYA",
+    "icao": "KHYA",
+    "name": "CAPE COD GATEWAY",
+    "city": "HYANNIS",
+    "state": "MA",
+    "region": "MASSACHUSETTS"
+  },
+  {
+    "faa": "IDA",
+    "icao": "KIDA",
+    "name": "IDAHO FALLS RGNL",
+    "city": "IDAHO FALLS",
+    "state": "ID",
+    "region": "IDAHO"
+  },
+  {
+    "faa": "IND",
+    "icao": "KIND",
+    "name": "INDIANAPOLIS INTL",
+    "city": "INDIANAPOLIS",
+    "state": "IN",
+    "region": "INDIANA"
+  },
+  {
+    "faa": "INL",
+    "icao": "KINL",
+    "name": "FALLS INTL/EINARSON FLD",
+    "city": "INTERNATIONAL FALLS",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "IMT",
+    "icao": "KIMT",
+    "name": "FORD",
+    "city": "IRON MOUNTAIN KINGSFORD",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "IWD",
+    "icao": "KIWD",
+    "name": "GOGEBIC/IRON COUNTY",
+    "city": "IRONWOOD",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "ITH",
+    "icao": "KITH",
+    "name": "ITHACA TOMPKINS INTL",
+    "city": "ITHACA",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "JAN",
+    "icao": "KJAN",
+    "name": "JACKSON-MEDGAR WILEY EVERS INTL",
+    "city": "JACKSON",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "MKL",
+    "icao": "KMKL",
+    "name": "JACKSON RGNL",
+    "city": "JACKSON",
+    "state": "TN",
+    "region": "TENNESSEE"
+  },
+  {
+    "faa": "JAC",
+    "icao": "KJAC",
+    "name": "JACKSON HOLE",
+    "city": "JACKSON",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "JAX",
+    "icao": "KJAX",
+    "name": "JACKSONVILLE INTL",
+    "city": "JACKSONVILLE",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "OAJ",
+    "icao": "KOAJ",
+    "name": "ALBERT J ELLIS",
+    "city": "JACKSONVILLE",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "JMS",
+    "icao": "KJMS",
+    "name": "JAMESTOWN RGNL",
+    "city": "JAMESTOWN",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "JHW",
+    "icao": "KJHW",
+    "name": "CHAUTAUQUA COUNTY/JAMESTOWN",
+    "city": "JAMESTOWN",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "JST",
+    "icao": "KJST",
+    "name": "JOHN MURTHA JOHNSTOWN/CAMBRIA COUNTY",
+    "city": "JOHNSTOWN",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "JLN",
+    "icao": "KJLN",
+    "name": "JOPLIN RGNL",
+    "city": "JOPLIN",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "JNU",
+    "icao": "PAJN",
+    "name": "JUNEAU INTL",
+    "city": "JUNEAU",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "OGG",
+    "icao": "PHOG",
+    "name": "KAHULUI",
+    "city": "KAHULUI",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "KOA",
+    "icao": "PHKO",
+    "name": "ELLISON ONIZUKA KONA INTL AT KEAHOLE",
+    "city": "KAILUA-KONA",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "AZO",
+    "icao": "KAZO",
+    "name": "KALAMAZOO/BATTLE CREEK INTL",
+    "city": "KALAMAZOO",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "GPI",
+    "icao": "KGPI",
+    "name": "GLACIER PARK INTL",
+    "city": "KALISPELL",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "MCI",
+    "icao": "KMCI",
+    "name": "KANSAS CITY INTL",
+    "city": "KANSAS CITY",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "MKK",
+    "icao": "PHMK",
+    "name": "MOLOKAI",
+    "city": "KAUNAKAKAI",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "EAR",
+    "icao": "KEAR",
+    "name": "KEARNEY RGNL",
+    "city": "KEARNEY",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "ENA",
+    "icao": "PAEN",
+    "name": "KENAI MUNI",
+    "city": "KENAI",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "KTN",
+    "icao": "PAKT",
+    "name": "KETCHIKAN INTL",
+    "city": "KETCHIKAN",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "EYW",
+    "icao": "KEYW",
+    "name": "KEY WEST INTL",
+    "city": "KEY WEST",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "AKN",
+    "icao": "PAKN",
+    "name": "KING SALMON",
+    "city": "KING SALMON",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "ISO",
+    "icao": "KISO",
+    "name": "KINSTON RGNL JETPORT AT STALLINGS FLD",
+    "city": "KINSTON",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "TYS",
+    "icao": "KTYS",
+    "name": "MC GHEE TYSON",
+    "city": "KNOXVILLE",
+    "state": "TN",
+    "region": "TENNESSEE"
+  },
+  {
+    "faa": "ADQ",
+    "icao": "PADQ",
+    "name": "KODIAK",
+    "city": "KODIAK",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "OTZ",
+    "icao": "PAOT",
+    "name": "RALPH WIEN MEML",
+    "city": "KOTZEBUE",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "LSE",
+    "icao": "KLSE",
+    "name": "LA CROSSE RGNL",
+    "city": "LA CROSSE",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "LFT",
+    "icao": "KLFT",
+    "name": "LAFAYETTE RGNL/PAUL FOURNET FLD",
+    "city": "LAFAYETTE",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "LCH",
+    "icao": "KLCH",
+    "name": "LAKE CHARLES RGNL",
+    "city": "LAKE CHARLES",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "LNY",
+    "icao": "PHNY",
+    "name": "LANAI",
+    "city": "LANAI CITY",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "LNS",
+    "icao": "KLNS",
+    "name": "LANCASTER",
+    "city": "LANCASTER",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "LAN",
+    "icao": "KLAN",
+    "name": "CAPITAL REGION INTL",
+    "city": "LANSING",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "LAR",
+    "icao": "KLAR",
+    "name": "LARAMIE RGNL",
+    "city": "LARAMIE",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "LRD",
+    "icao": "KLRD",
+    "name": "LAREDO INTL",
+    "city": "LAREDO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "LAS",
+    "icao": "KLAS",
+    "name": "HARRY REID INTL",
+    "city": "LAS VEGAS",
+    "state": "NV",
+    "region": "NEVADA"
+  },
+  {
+    "faa": "LBE",
+    "icao": "KLBE",
+    "name": "ARNOLD PALMER RGNL",
+    "city": "LATROBE",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "LAW",
+    "icao": "KLAW",
+    "name": "LAWTON-FORT SILL RGNL",
+    "city": "LAWTON",
+    "state": "OK",
+    "region": "OKLAHOMA"
+  },
+  {
+    "faa": "LWB",
+    "icao": "KLWB",
+    "name": "GREENBRIER VALLEY",
+    "city": "LEWISBURG",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "LWS",
+    "icao": "KLWS",
+    "name": "LEWISTON/NEZ PERCE COUNTY",
+    "city": "LEWISTON",
+    "state": "ID",
+    "region": "IDAHO"
+  },
+  {
+    "faa": "LEX",
+    "icao": "KLEX",
+    "name": "BLUE GRASS",
+    "city": "LEXINGTON",
+    "state": "KY",
+    "region": "KENTUCKY"
+  },
+  {
+    "faa": "LBL",
+    "icao": "KLBL",
+    "name": "LIBERAL MID-AMERICA RGNL",
+    "city": "LIBERAL",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "LIH",
+    "icao": "PHLI",
+    "name": "LIHUE",
+    "city": "LIHUE",
+    "state": "HI",
+    "region": "HAWAII"
+  },
+  {
+    "faa": "LNK",
+    "icao": "KLNK",
+    "name": "LINCOLN",
+    "city": "LINCOLN",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "LIT",
+    "icao": "KLIT",
+    "name": "BILL AND HILLARY CLINTON NTL/ADAMS FLD",
+    "city": "LITTLE ROCK",
+    "state": "AR",
+    "region": "ARKANSAS"
+  },
+  {
+    "faa": "LGB",
+    "icao": "KLGB",
+    "name": "LONG BEACH (DAUGHERTY FLD)",
+    "city": "LONG BEACH",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "GGG",
+    "icao": "KGGG",
+    "name": "EAST TEXAS RGNL",
+    "city": "LONGVIEW",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "LAX",
+    "icao": "KLAX",
+    "name": "LOS ANGELES INTL",
+    "city": "LOS ANGELES",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SDF",
+    "icao": "KSDF",
+    "name": "LOUISVILLE MUHAMMAD ALI INTL",
+    "city": "LOUISVILLE",
+    "state": "KY",
+    "region": "KENTUCKY"
+  },
+  {
+    "faa": "LBB",
+    "icao": "KLBB",
+    "name": "LUBBOCK PRESTON SMITH INTL",
+    "city": "LUBBOCK",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "LYH",
+    "icao": "KLYH",
+    "name": "LYNCHBURG RGNL/PRESTON GLENN FLD",
+    "city": "LYNCHBURG",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "MCN",
+    "icao": "KMCN",
+    "name": "MIDDLE GEORGIA RGNL",
+    "city": "MACON",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "MSN",
+    "icao": "KMSN",
+    "name": "DANE COUNTY RGNL/TRUAX FLD",
+    "city": "MADISON",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "MMH",
+    "icao": "KMMH",
+    "name": "MAMMOTH YOSEMITE",
+    "city": "MAMMOTH LAKES",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "MHT",
+    "icao": "KMHT",
+    "name": "MANCHESTER BOSTON RGNL",
+    "city": "MANCHESTER",
+    "state": "NH",
+    "region": "NEW HAMPSHIRE"
+  },
+  {
+    "faa": "MHK",
+    "icao": "KMHK",
+    "name": "MANHATTAN RGNL",
+    "city": "MANHATTAN",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "SAW",
+    "icao": "KSAW",
+    "name": "MARQUETTE SAWYER RGNL",
+    "city": "MARQUETTE",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "MCW",
+    "icao": "KMCW",
+    "name": "MASON CITY MUNI",
+    "city": "MASON CITY",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "MSS",
+    "icao": "KMSS",
+    "name": "MASSENA INTL-RICHARDS FLD",
+    "city": "MASSENA",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "MFE",
+    "icao": "KMFE",
+    "name": "MC ALLEN INTL",
+    "city": "MC ALLEN",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "MFR",
+    "icao": "KMFR",
+    "name": "ROGUE VALLEY INTL/MEDFORD",
+    "city": "MEDFORD",
+    "state": "OR",
+    "region": "OREGON"
+  },
+  {
+    "faa": "MLB",
+    "icao": "KMLB",
+    "name": "MELBOURNE ORLANDO INTL",
+    "city": "MELBOURNE",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "MEM",
+    "icao": "KMEM",
+    "name": "FREDERICK W SMITH INTL/MEMPHIS",
+    "city": "MEMPHIS",
+    "state": "TN",
+    "region": "TENNESSEE"
+  },
+  {
+    "faa": "MEI",
+    "icao": "KMEI",
+    "name": "KEY FLD",
+    "city": "MERIDIAN",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "MIA",
+    "icao": "KMIA",
+    "name": "MIAMI INTL",
+    "city": "MIAMI",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "MAF",
+    "icao": "KMAF",
+    "name": "MIDLAND INTL AIR AND SPACE PORT",
+    "city": "MIDLAND",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "MKE",
+    "icao": "KMKE",
+    "name": "GENERAL MITCHELL INTL",
+    "city": "MILWAUKEE",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "MSP",
+    "icao": "KMSP",
+    "name": "MINNEAPOLIS-ST PAUL INTL/WOLD-CHAMBERLAIN",
+    "city": "MINNEAPOLIS",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "MOT",
+    "icao": "KMOT",
+    "name": "MINOT INTL",
+    "city": "MINOT",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "MSO",
+    "icao": "KMSO",
+    "name": "MISSOULA MONTANA",
+    "city": "MISSOULA",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "CNY",
+    "icao": "KCNY",
+    "name": "CANYONLANDS RGNL",
+    "city": "MOAB",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "BFM",
+    "icao": "KBFM",
+    "name": "MOBILE INTL",
+    "city": "MOBILE",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "MOB",
+    "icao": "KMOB",
+    "name": "MOBILE RGNL",
+    "city": "MOBILE",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "MLI",
+    "icao": "KMLI",
+    "name": "QUAD CITIES INTL",
+    "city": "MOLINE",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "MLU",
+    "icao": "KMLU",
+    "name": "MONROE RGNL",
+    "city": "MONROE",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "MRY",
+    "icao": "KMRY",
+    "name": "MONTEREY RGNL",
+    "city": "MONTEREY",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "MGM",
+    "icao": "KMGM",
+    "name": "MONTGOMERY RGNL (DANNELLY FLD)",
+    "city": "MONTGOMERY",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "MTJ",
+    "icao": "KMTJ",
+    "name": "MONTROSE RGNL",
+    "city": "MONTROSE",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "MGW",
+    "icao": "KMGW",
+    "name": "MORGANTOWN MUNI/WALTER L BILL HART FLD",
+    "city": "MORGANTOWN",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "CWA",
+    "icao": "KCWA",
+    "name": "CENTRAL WISCONSIN",
+    "city": "MOSINEE",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "MSL",
+    "icao": "KMSL",
+    "name": "NORTHWEST ALABAMA RGNL",
+    "city": "MUSCLE SHOALS",
+    "state": "AL",
+    "region": "ALABAMA"
+  },
+  {
+    "faa": "MKG",
+    "icao": "KMKG",
+    "name": "MUSKEGON COUNTY",
+    "city": "MUSKEGON",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "MYR",
+    "icao": "KMYR",
+    "name": "MYRTLE BEACH INTL",
+    "city": "MYRTLE BEACH",
+    "state": "SC",
+    "region": "SOUTH CAROLINA"
+  },
+  {
+    "faa": "ACK",
+    "icao": "KACK",
+    "name": "NANTUCKET MEML",
+    "city": "NANTUCKET",
+    "state": "MA",
+    "region": "MASSACHUSETTS"
+  },
+  {
+    "faa": "APF",
+    "icao": "KAPF",
+    "name": "NAPLES MUNI",
+    "city": "NAPLES",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "BNA",
+    "icao": "KBNA",
+    "name": "NASHVILLE INTL",
+    "city": "NASHVILLE",
+    "state": "TN",
+    "region": "TENNESSEE"
+  },
+  {
+    "faa": "HEZ",
+    "icao": "KHEZ",
+    "name": "HARDY-ANDERS FLD/NATCHEZ-ADAMS COUNTY",
+    "city": "NATCHEZ",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "EWN",
+    "icao": "KEWN",
+    "name": "COASTAL CAROLINA RGNL",
+    "city": "NEW BERN",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "HVN",
+    "icao": "KHVN",
+    "name": "TWEED/NEW HAVEN",
+    "city": "NEW HAVEN",
+    "state": "CT",
+    "region": "CONNECTICUT"
+  },
+  {
+    "faa": "MSY",
+    "icao": "KMSY",
+    "name": "LOUIS ARMSTRONG NEW ORLEANS INTL",
+    "city": "NEW ORLEANS",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "ISP",
+    "icao": "KISP",
+    "name": "LONG ISLAND MAC ARTHUR",
+    "city": "NEW YORK",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "JFK",
+    "icao": "KJFK",
+    "name": "JOHN F KENNEDY INTL",
+    "city": "NEW YORK",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "LGA",
+    "icao": "KLGA",
+    "name": "LAGUARDIA",
+    "city": "NEW YORK",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "SWF",
+    "icao": "KSWF",
+    "name": "NEW YORK STEWART INTL",
+    "city": "NEW YORK",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "EWR",
+    "icao": "KEWR",
+    "name": "NEWARK LIBERTY INTL",
+    "city": "NEWARK",
+    "state": "NJ",
+    "region": "NEW JERSEY"
+  },
+  {
+    "faa": "PHF",
+    "icao": "KPHF",
+    "name": "NEWPORT NEWS/WILLIAMSBURG INTL",
+    "city": "NEWPORT NEWS",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "IAG",
+    "icao": "KIAG",
+    "name": "NIAGARA FALLS INTL",
+    "city": "NIAGARA FALLS",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "OME",
+    "icao": "PAOM",
+    "name": "NOME",
+    "city": "NOME",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "ORF",
+    "icao": "KORF",
+    "name": "NORFOLK INTL",
+    "city": "NORFOLK",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "OTH",
+    "icao": "KOTH",
+    "name": "SOUTHWEST OREGON RGNL",
+    "city": "NORTH BEND",
+    "state": "OR",
+    "region": "OREGON"
+  },
+  {
+    "faa": "LBF",
+    "icao": "KLBF",
+    "name": "NORTH PLATTE RGNL/LEE BIRD FLD",
+    "city": "NORTH PLATTE",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "OAK",
+    "icao": "KOAK",
+    "name": "OAKLAND SAN FRANCISCO BAY",
+    "city": "OAKLAND",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "Z08",
+    "icao": "NSAS",
+    "name": "OFU",
+    "city": "OFU VILLAGE",
+    "state": "AS",
+    "region": "AMERICAN SAMOA"
+  },
+  {
+    "faa": "OGD",
+    "icao": "KOGD",
+    "name": "OGDEN-HINCKLEY",
+    "city": "OGDEN",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "OGS",
+    "icao": "KOGS",
+    "name": "OGDENSBURG INTL",
+    "city": "OGDENSBURG",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "OKC",
+    "icao": "KOKC",
+    "name": "OKC WILL ROGERS INTL",
+    "city": "OKLAHOMA CITY",
+    "state": "OK",
+    "region": "OKLAHOMA"
+  },
+  {
+    "faa": "OMA",
+    "icao": "KOMA",
+    "name": "EPPLEY AIRFIELD",
+    "city": "OMAHA",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "ONT",
+    "icao": "KONT",
+    "name": "ONTARIO INTL",
+    "city": "ONTARIO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "MCO",
+    "icao": "KMCO",
+    "name": "ORLANDO INTL",
+    "city": "ORLANDO",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "SFB",
+    "icao": "KSFB",
+    "name": "ORLANDO SANFORD INTL",
+    "city": "ORLANDO",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "OWB",
+    "icao": "KOWB",
+    "name": "OWENSBORO/DAVIESS COUNTY RGNL",
+    "city": "OWENSBORO",
+    "state": "KY",
+    "region": "KENTUCKY"
+  },
+  {
+    "faa": "PAH",
+    "icao": "KPAH",
+    "name": "BARKLEY RGNL",
+    "city": "PADUCAH",
+    "state": "KY",
+    "region": "KENTUCKY"
+  },
+  {
+    "faa": "PGA",
+    "icao": "KPGA",
+    "name": "PAGE MUNI",
+    "city": "PAGE",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "PPG",
+    "icao": "NSTU",
+    "name": "PAGO PAGO INTL",
+    "city": "PAGO PAGO",
+    "state": "AS",
+    "region": "AMERICAN SAMOA"
+  },
+  {
+    "faa": "PSP",
+    "icao": "KPSP",
+    "name": "PALM SPRINGS INTL",
+    "city": "PALM SPRINGS",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "ECP",
+    "icao": "KECP",
+    "name": "NORTHWEST FLORIDA BEACHES INTL",
+    "city": "PANAMA CITY",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "PKB",
+    "icao": "KPKB",
+    "name": "MID-OHIO VALLEY RGNL",
+    "city": "PARKERSBURG",
+    "state": "WV",
+    "region": "WEST VIRGINIA"
+  },
+  {
+    "faa": "PSC",
+    "icao": "KPSC",
+    "name": "TRI-CITIES",
+    "city": "PASCO",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "1G4",
+    "icao": "",
+    "name": "GRAND CANYON WEST",
+    "city": "PEACH SPRINGS",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "PLN",
+    "icao": "KPLN",
+    "name": "PELLSTON RGNL/EMMET COUNTY",
+    "city": "PELLSTON",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "PNS",
+    "icao": "KPNS",
+    "name": "PENSACOLA INTL",
+    "city": "PENSACOLA",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "PIA",
+    "icao": "KPIA",
+    "name": "GENERAL DOWNING - PEORIA INTL",
+    "city": "PEORIA",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "PSG",
+    "icao": "PAPG",
+    "name": "PETERSBURG JAMES A JOHNSON",
+    "city": "PETERSBURG",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "PHL",
+    "icao": "KPHL",
+    "name": "PHILADELPHIA INTL",
+    "city": "PHILADELPHIA",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "IWA",
+    "icao": "KIWA",
+    "name": "MESA GATEWAY",
+    "city": "PHOENIX",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "PHX",
+    "icao": "KPHX",
+    "name": "PHOENIX SKY HARBOR INTL",
+    "city": "PHOENIX",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "PIR",
+    "icao": "KPIR",
+    "name": "PIERRE RGNL",
+    "city": "PIERRE",
+    "state": "SD",
+    "region": "SOUTH DAKOTA"
+  },
+  {
+    "faa": "PIT",
+    "icao": "KPIT",
+    "name": "PITTSBURGH INTL",
+    "city": "PITTSBURGH",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "PBG",
+    "icao": "KPBG",
+    "name": "PLATTSBURGH INTL",
+    "city": "PLATTSBURGH",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "PIH",
+    "icao": "KPIH",
+    "name": "POCATELLO RGNL",
+    "city": "POCATELLO",
+    "state": "ID",
+    "region": "IDAHO"
+  },
+  {
+    "faa": "PSE",
+    "icao": "TJPS",
+    "name": "MERCEDITA",
+    "city": "PONCE",
+    "state": "PR",
+    "region": "PUERTO RICO"
+  },
+  {
+    "faa": "PWM",
+    "icao": "KPWM",
+    "name": "PORTLAND INTL JETPORT",
+    "city": "PORTLAND",
+    "state": "ME",
+    "region": "MAINE"
+  },
+  {
+    "faa": "PDX",
+    "icao": "KPDX",
+    "name": "PORTLAND INTL",
+    "city": "PORTLAND",
+    "state": "OR",
+    "region": "OREGON"
+  },
+  {
+    "faa": "PSM",
+    "icao": "KPSM",
+    "name": "PORTSMOUTH INTL AT PEASE",
+    "city": "PORTSMOUTH",
+    "state": "NH",
+    "region": "NEW HAMPSHIRE"
+  },
+  {
+    "faa": "PRC",
+    "icao": "KPRC",
+    "name": "PRESCOTT RGNL/ERNEST A LOVE FLD",
+    "city": "PRESCOTT",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "PQI",
+    "icao": "KPQI",
+    "name": "PRESQUE ISLE INTL",
+    "city": "PRESQUE ISLE",
+    "state": "ME",
+    "region": "MAINE"
+  },
+  {
+    "faa": "PVD",
+    "icao": "KPVD",
+    "name": "RHODE ISLAND TF GREEN INTL",
+    "city": "PROVIDENCE",
+    "state": "RI",
+    "region": "RHODE ISLAND"
+  },
+  {
+    "faa": "PVU",
+    "icao": "KPVU",
+    "name": "PROVO MUNI",
+    "city": "PROVO",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "PUB",
+    "icao": "KPUB",
+    "name": "PUEBLO MEML",
+    "city": "PUEBLO",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "PUW",
+    "icao": "KPUW",
+    "name": "PULLMAN/MOSCOW RGNL",
+    "city": "PULLMAN/MOSCOW",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "PGD",
+    "icao": "KPGD",
+    "name": "PUNTA GORDA",
+    "city": "PUNTA GORDA",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "RDU",
+    "icao": "KRDU",
+    "name": "RALEIGH-DURHAM INTL",
+    "city": "RALEIGH/DURHAM",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "RAP",
+    "icao": "KRAP",
+    "name": "RAPID CITY RGNL",
+    "city": "RAPID CITY",
+    "state": "SD",
+    "region": "SOUTH DAKOTA"
+  },
+  {
+    "faa": "RDD",
+    "icao": "KRDD",
+    "name": "REDDING RGNL",
+    "city": "REDDING",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "RDM",
+    "icao": "KRDM",
+    "name": "ROBERTS FLD/REDMOND MUNI",
+    "city": "REDMOND",
+    "state": "OR",
+    "region": "OREGON"
+  },
+  {
+    "faa": "RNO",
+    "icao": "KRNO",
+    "name": "RENO/TAHOE INTL",
+    "city": "RENO",
+    "state": "NV",
+    "region": "NEVADA"
+  },
+  {
+    "faa": "RHI",
+    "icao": "KRHI",
+    "name": "RHINELANDER/ONEIDA COUNTY",
+    "city": "RHINELANDER",
+    "state": "WI",
+    "region": "WISCONSIN"
+  },
+  {
+    "faa": "RIC",
+    "icao": "KRIC",
+    "name": "RICHMOND INTL",
+    "city": "RICHMOND",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "RIW",
+    "icao": "KRIW",
+    "name": "CENTRAL WYOMING RGNL",
+    "city": "RIVERTON",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "ROA",
+    "icao": "KROA",
+    "name": "ROANOKE/BLACKSBURG RGNL (WOODRUM FLD)",
+    "city": "ROANOKE",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "RST",
+    "icao": "KRST",
+    "name": "ROCHESTER INTL",
+    "city": "ROCHESTER",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "ROC",
+    "icao": "KROC",
+    "name": "FREDERICK DOUGLASS/GREATER ROCHESTER INTL",
+    "city": "ROCHESTER",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "RKS",
+    "icao": "KRKS",
+    "name": "SOUTHWEST WYOMING RGNL",
+    "city": "ROCK SPRINGS",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "ROW",
+    "icao": "KROW",
+    "name": "ROSWELL AIR CENTER",
+    "city": "ROSWELL",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "GRO",
+    "icao": "PGRO",
+    "name": "BENJAMIN TAISACAN MANGLONA INTL",
+    "city": "ROTA ISLAND",
+    "state": "MP",
+    "region": "N MARIANA ISLANDS"
+  },
+  {
+    "faa": "SMF",
+    "icao": "KSMF",
+    "name": "SACRAMENTO INTL",
+    "city": "SACRAMENTO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "MBS",
+    "icao": "KMBS",
+    "name": "MBS INTL",
+    "city": "SAGINAW",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "GSN",
+    "icao": "PGSN",
+    "name": "FRANCISCO C ADA/SAIPAN INTL",
+    "city": "SAIPAN ISLAND",
+    "state": "MP",
+    "region": "N MARIANA ISLANDS"
+  },
+  {
+    "faa": "SLE",
+    "icao": "KSLE",
+    "name": "MCNARY FLD",
+    "city": "SALEM",
+    "state": "OR",
+    "region": "OREGON"
+  },
+  {
+    "faa": "SLN",
+    "icao": "KSLN",
+    "name": "SALINA RGNL",
+    "city": "SALINA",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "SBY",
+    "icao": "KSBY",
+    "name": "SALISBURY-OCEAN CITY WICOMICO RGNL",
+    "city": "SALISBURY",
+    "state": "MD",
+    "region": "MARYLAND"
+  },
+  {
+    "faa": "SLC",
+    "icao": "KSLC",
+    "name": "SALT LAKE CITY INTL",
+    "city": "SALT LAKE CITY",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "SJT",
+    "icao": "KSJT",
+    "name": "SAN ANGELO RGNL/MATHIS FLD",
+    "city": "SAN ANGELO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "SAT",
+    "icao": "KSAT",
+    "name": "SAN ANTONIO INTL",
+    "city": "SAN ANTONIO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "SBD",
+    "icao": "KSBD",
+    "name": "SAN BERNARDINO INTL",
+    "city": "SAN BERNARDINO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SAN",
+    "icao": "KSAN",
+    "name": "SAN DIEGO INTL",
+    "city": "SAN DIEGO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SFO",
+    "icao": "KSFO",
+    "name": "SAN FRANCISCO INTL",
+    "city": "SAN FRANCISCO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SJC",
+    "icao": "KSJC",
+    "name": "MINETA SAN JOSE INTL",
+    "city": "SAN JOSE",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SJU",
+    "icao": "TJSJ",
+    "name": "LUIS MUNOZ MARIN INTL",
+    "city": "SAN JUAN",
+    "state": "PR",
+    "region": "PUERTO RICO"
+  },
+  {
+    "faa": "SBP",
+    "icao": "KSBP",
+    "name": "SAN LUIS OBISPO COUNTY RGNL",
+    "city": "SAN LUIS OBISPO",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SDP",
+    "icao": "PASD",
+    "name": "SAND POINT",
+    "city": "SAND POINT",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "SNA",
+    "icao": "KSNA",
+    "name": "JOHN WAYNE/ORANGE COUNTY",
+    "city": "SANTA ANA",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SBA",
+    "icao": "KSBA",
+    "name": "SANTA BARBARA MUNI",
+    "city": "SANTA BARBARA",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SMX",
+    "icao": "KSMX",
+    "name": "SANTA MARIA PUB/CAPT G ALLAN HANCOCK FLD",
+    "city": "SANTA MARIA",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "STS",
+    "icao": "KSTS",
+    "name": "CHARLES M SCHULZ/SONOMA COUNTY",
+    "city": "SANTA ROSA",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SLK",
+    "icao": "KSLK",
+    "name": "ADIRONDACK RGNL",
+    "city": "SARANAC LAKE",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "SRQ",
+    "icao": "KSRQ",
+    "name": "SARASOTA/BRADENTON INTL",
+    "city": "SARASOTA/BRADENTON",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "CIU",
+    "icao": "KCIU",
+    "name": "CHIPPEWA COUNTY INTL",
+    "city": "SAULT STE MARIE",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "SAV",
+    "icao": "KSAV",
+    "name": "SAVANNAH/HILTON HEAD INTL",
+    "city": "SAVANNAH",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "BFF",
+    "icao": "KBFF",
+    "name": "SCOTTSBLUFF/WESTERN NEBRASKA RGNL/WM  B HEILIG FLD",
+    "city": "SCOTTSBLUFF",
+    "state": "NE",
+    "region": "NEBRASKA"
+  },
+  {
+    "faa": "SEA",
+    "icao": "KSEA",
+    "name": "SEATTLE-TACOMA INTL",
+    "city": "SEATTLE",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "SHR",
+    "icao": "KSHR",
+    "name": "SHERIDAN COUNTY",
+    "city": "SHERIDAN",
+    "state": "WY",
+    "region": "WYOMING"
+  },
+  {
+    "faa": "SOW",
+    "icao": "KSOW",
+    "name": "SHOW LOW RGNL",
+    "city": "SHOW LOW",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "SHV",
+    "icao": "KSHV",
+    "name": "SHREVEPORT RGNL",
+    "city": "SHREVEPORT",
+    "state": "LA",
+    "region": "LOUISIANA"
+  },
+  {
+    "faa": "SDY",
+    "icao": "KSDY",
+    "name": "SIDNEY-RICHLAND RGNL",
+    "city": "SIDNEY",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "SVC",
+    "icao": "KSVC",
+    "name": "GRANT COUNTY",
+    "city": "SILVER CITY",
+    "state": "NM",
+    "region": "NEW MEXICO"
+  },
+  {
+    "faa": "SUX",
+    "icao": "KSUX",
+    "name": "SIOUX GATEWAY/BRIG GENERAL BUD DAY FLD",
+    "city": "SIOUX CITY",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "FSD",
+    "icao": "KFSD",
+    "name": "JOE FOSS FLD",
+    "city": "SIOUX FALLS",
+    "state": "SD",
+    "region": "SOUTH DAKOTA"
+  },
+  {
+    "faa": "SIT",
+    "icao": "PASI",
+    "name": "SITKA ROCKY GUTIERREZ",
+    "city": "SITKA",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "SBN",
+    "icao": "KSBN",
+    "name": "SOUTH BEND INTL",
+    "city": "SOUTH BEND",
+    "state": "IN",
+    "region": "INDIANA"
+  },
+  {
+    "faa": "GEG",
+    "icao": "KGEG",
+    "name": "SPOKANE INTL",
+    "city": "SPOKANE",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "SPI",
+    "icao": "KSPI",
+    "name": "ABRAHAM LINCOLN CAPITAL",
+    "city": "SPRINGFIELD",
+    "state": "IL",
+    "region": "ILLINOIS"
+  },
+  {
+    "faa": "SGF",
+    "icao": "KSGF",
+    "name": "SPRINGFIELD-BRANSON NTL",
+    "city": "SPRINGFIELD",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "STC",
+    "icao": "KSTC",
+    "name": "ST CLOUD SKY CENTRAL",
+    "city": "ST CLOUD",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "SGU",
+    "icao": "KSGU",
+    "name": "ST GEORGE RGNL",
+    "city": "ST GEORGE",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "STL",
+    "icao": "KSTL",
+    "name": "ST LOUIS LAMBERT INTL",
+    "city": "ST LOUIS",
+    "state": "MO",
+    "region": "MISSOURI"
+  },
+  {
+    "faa": "PIE",
+    "icao": "KPIE",
+    "name": "ST PETE-CLEARWATER INTL",
+    "city": "ST PETERSBURG-CLEARWATER",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "UNV",
+    "icao": "KUNV",
+    "name": "STATE COLLEGE RGNL",
+    "city": "STATE COLLEGE",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "SHD",
+    "icao": "KSHD",
+    "name": "SHENANDOAH VALLEY RGNL",
+    "city": "STAUNTON/WAYNESBORO/HARRISONBURG",
+    "state": "VA",
+    "region": "VIRGINIA"
+  },
+  {
+    "faa": "SWO",
+    "icao": "KSWO",
+    "name": "STILLWATER RGNL",
+    "city": "STILLWATER",
+    "state": "OK",
+    "region": "OKLAHOMA"
+  },
+  {
+    "faa": "SCK",
+    "icao": "KSCK",
+    "name": "STOCKTON METRO",
+    "city": "STOCKTON",
+    "state": "CA",
+    "region": "CALIFORNIA"
+  },
+  {
+    "faa": "SYR",
+    "icao": "KSYR",
+    "name": "SYRACUSE HANCOCK INTL",
+    "city": "SYRACUSE",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "TLH",
+    "icao": "KTLH",
+    "name": "TALLAHASSEE INTL",
+    "city": "TALLAHASSEE",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "TPA",
+    "icao": "KTPA",
+    "name": "TAMPA INTL",
+    "city": "TAMPA",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "GUM",
+    "icao": "PGUM",
+    "name": "GUAM INTL",
+    "city": "TAMUNING",
+    "state": "GU",
+    "region": "GUAM"
+  },
+  {
+    "faa": "TEX",
+    "icao": "KTEX",
+    "name": "TELLURIDE RGNL",
+    "city": "TELLURIDE",
+    "state": "CO",
+    "region": "COLORADO"
+  },
+  {
+    "faa": "TXK",
+    "icao": "KTXK",
+    "name": "TEXARKANA RGNL-WEBB FLD",
+    "city": "TEXARKANA",
+    "state": "AR",
+    "region": "ARKANSAS"
+  },
+  {
+    "faa": "TVF",
+    "icao": "KTVF",
+    "name": "THIEF RIVER FALLS RGNL",
+    "city": "THIEF RIVER FALLS",
+    "state": "MN",
+    "region": "MINNESOTA"
+  },
+  {
+    "faa": "TNI",
+    "icao": "PGWT",
+    "name": "FRANCISCO MANGLONA BORJA/TINIAN INTL",
+    "city": "TINIAN ISLAND",
+    "state": "MP",
+    "region": "N MARIANA ISLANDS"
+  },
+  {
+    "faa": "TOL",
+    "icao": "KTOL",
+    "name": "EUGENE F KRANZ TOLEDO EXPRESS",
+    "city": "TOLEDO",
+    "state": "OH",
+    "region": "OHIO"
+  },
+  {
+    "faa": "TVC",
+    "icao": "KTVC",
+    "name": "CHERRY CAPITAL",
+    "city": "TRAVERSE CITY",
+    "state": "MI",
+    "region": "MICHIGAN"
+  },
+  {
+    "faa": "TTN",
+    "icao": "KTTN",
+    "name": "TRENTON MERCER",
+    "city": "TRENTON",
+    "state": "NJ",
+    "region": "NEW JERSEY"
+  },
+  {
+    "faa": "TUS",
+    "icao": "KTUS",
+    "name": "TUCSON INTL",
+    "city": "TUCSON",
+    "state": "AZ",
+    "region": "ARIZONA"
+  },
+  {
+    "faa": "TUL",
+    "icao": "KTUL",
+    "name": "TULSA INTL",
+    "city": "TULSA",
+    "state": "OK",
+    "region": "OKLAHOMA"
+  },
+  {
+    "faa": "TUP",
+    "icao": "KTUP",
+    "name": "TUPELO RGNL",
+    "city": "TUPELO",
+    "state": "MS",
+    "region": "MISSISSIPPI"
+  },
+  {
+    "faa": "TWF",
+    "icao": "KTWF",
+    "name": "JOSLIN FLD/MAGIC VALLEY RGNL",
+    "city": "TWIN FALLS",
+    "state": "ID",
+    "region": "IDAHO"
+  },
+  {
+    "faa": "TYR",
+    "icao": "KTYR",
+    "name": "TYLER POUNDS RGNL",
+    "city": "TYLER",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "DUT",
+    "icao": "PADU",
+    "name": "UNALASKA",
+    "city": "UNALASKA",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "BRW",
+    "icao": "PABR",
+    "name": "WILEY POST-WILL ROGERS MEML",
+    "city": "UTQIAGVIK",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "VDZ",
+    "icao": "PAVD",
+    "name": "VALDEZ PIONEER FLD",
+    "city": "VALDEZ",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "VLD",
+    "icao": "KVLD",
+    "name": "VALDOSTA RGNL",
+    "city": "VALDOSTA",
+    "state": "GA",
+    "region": "GEORGIA"
+  },
+  {
+    "faa": "VPS",
+    "icao": "KVPS",
+    "name": "EGLIN AFB/DESTIN-FT WALTON BEACH",
+    "city": "VALPARAISO/DESTIN-FT WALTON BEACH",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "VEL",
+    "icao": "KVEL",
+    "name": "VERNAL RGNL",
+    "city": "VERNAL",
+    "state": "UT",
+    "region": "UTAH"
+  },
+  {
+    "faa": "VRB",
+    "icao": "KVRB",
+    "name": "VERO BEACH RGNL",
+    "city": "VERO BEACH",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "VCT",
+    "icao": "KVCT",
+    "name": "VICTORIA RGNL",
+    "city": "VICTORIA",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "MVY",
+    "icao": "KMVY",
+    "name": "MARTHA'S VINEYARD",
+    "city": "VINEYARD HAVEN",
+    "state": "MA",
+    "region": "MASSACHUSETTS"
+  },
+  {
+    "faa": "ACT",
+    "icao": "KACT",
+    "name": "WACO RGNL",
+    "city": "WACO",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "ALW",
+    "icao": "KALW",
+    "name": "WALLA WALLA RGNL",
+    "city": "WALLA WALLA",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "DCA",
+    "icao": "KDCA",
+    "name": "RONALD REAGAN WASHINGTON NTL",
+    "city": "WASHINGTON",
+    "state": "DC",
+    "region": "DIST. OF COLUMBIA"
+  },
+  {
+    "faa": "HEF",
+    "icao": "KHEF",
+    "name": "WASHINGTON MANASSAS/HARRY P DAVIS FLD",
+    "city": "WASHINGTON",
+    "state": "DC",
+    "region": "DIST. OF COLUMBIA"
+  },
+  {
+    "faa": "IAD",
+    "icao": "KIAD",
+    "name": "WASHINGTON DULLES INTL",
+    "city": "WASHINGTON",
+    "state": "DC",
+    "region": "DIST. OF COLUMBIA"
+  },
+  {
+    "faa": "ALO",
+    "icao": "KALO",
+    "name": "WATERLOO RGNL",
+    "city": "WATERLOO",
+    "state": "IA",
+    "region": "IOWA"
+  },
+  {
+    "faa": "ART",
+    "icao": "KART",
+    "name": "WATERTOWN INTL",
+    "city": "WATERTOWN",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "ATY",
+    "icao": "KATY",
+    "name": "WATERTOWN RGNL",
+    "city": "WATERTOWN",
+    "state": "SD",
+    "region": "SOUTH DAKOTA"
+  },
+  {
+    "faa": "EAT",
+    "icao": "KEAT",
+    "name": "PANGBORN MEML",
+    "city": "WENATCHEE",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "DJT",
+    "icao": "KDJT",
+    "name": "PRESIDENT DONALD J TRUMP INTL",
+    "city": "WEST PALM BEACH",
+    "state": "FL",
+    "region": "FLORIDA"
+  },
+  {
+    "faa": "WYS",
+    "icao": "KWYS",
+    "name": "YELLOWSTONE",
+    "city": "WEST YELLOWSTONE",
+    "state": "MT",
+    "region": "MONTANA"
+  },
+  {
+    "faa": "HPN",
+    "icao": "KHPN",
+    "name": "WESTCHESTER COUNTY",
+    "city": "WHITE PLAINS",
+    "state": "NY",
+    "region": "NEW YORK"
+  },
+  {
+    "faa": "ICT",
+    "icao": "KICT",
+    "name": "WICHITA DWIGHT D EISENHOWER NTL",
+    "city": "WICHITA",
+    "state": "KS",
+    "region": "KANSAS"
+  },
+  {
+    "faa": "SPS",
+    "icao": "KSPS",
+    "name": "SHEPPARD AFB/WICHITA FALLS MUNI",
+    "city": "WICHITA FALLS",
+    "state": "TX",
+    "region": "TEXAS"
+  },
+  {
+    "faa": "AVP",
+    "icao": "KAVP",
+    "name": "WILKES-BARRE/SCRANTON INTL",
+    "city": "WILKES-BARRE/SCRANTON",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "IPT",
+    "icao": "KIPT",
+    "name": "WILLIAMSPORT RGNL",
+    "city": "WILLIAMSPORT",
+    "state": "PA",
+    "region": "PENNSYLVANIA"
+  },
+  {
+    "faa": "XWA",
+    "icao": "KXWA",
+    "name": "WILLISTON BASIN INTL",
+    "city": "WILLISTON",
+    "state": "ND",
+    "region": "NORTH DAKOTA"
+  },
+  {
+    "faa": "ILG",
+    "icao": "KILG",
+    "name": "NEW CASTLE",
+    "city": "WILMINGTON",
+    "state": "DE",
+    "region": "DELAWARE"
+  },
+  {
+    "faa": "ILM",
+    "icao": "KILM",
+    "name": "WILMINGTON INTL",
+    "city": "WILMINGTON",
+    "state": "NC",
+    "region": "NORTH CAROLINA"
+  },
+  {
+    "faa": "BDL",
+    "icao": "KBDL",
+    "name": "BRADLEY INTL",
+    "city": "WINDSOR LOCKS",
+    "state": "CT",
+    "region": "CONNECTICUT"
+  },
+  {
+    "faa": "ORH",
+    "icao": "KORH",
+    "name": "WORCESTER RGNL",
+    "city": "WORCESTER",
+    "state": "MA",
+    "region": "MASSACHUSETTS"
+  },
+  {
+    "faa": "WRG",
+    "icao": "PAWG",
+    "name": "WRANGELL",
+    "city": "WRANGELL",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "YKM",
+    "icao": "KYKM",
+    "name": "YAKIMA AIR TRML/MCALLISTER FLD",
+    "city": "YAKIMA",
+    "state": "WA",
+    "region": "WASHINGTON"
+  },
+  {
+    "faa": "YAK",
+    "icao": "PAYA",
+    "name": "YAKUTAT",
+    "city": "YAKUTAT",
+    "state": "AK",
+    "region": "ALASKA"
+  },
+  {
+    "faa": "NYL",
+    "icao": "KNYL",
+    "name": "YUMA MCAS/YUMA INTL",
+    "city": "YUMA",
+    "state": "AZ",
+    "region": "ARIZONA"
+  }
+]

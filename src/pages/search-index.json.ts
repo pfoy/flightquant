@@ -6,15 +6,19 @@ import { getAllCompanyProfiles, getLiveCompanyFinancials } from '../lib/companie
 
 export const GET: APIRoute = () => {
   const items = [
-    { type: 'Tracker', title: 'Live FAA Airport Delays & 15-Hub METARs', url: '/airports/', excerpt: 'Real-time FAA NAS ground stops, delays, and NOAA Aviation Weather Center hub METARs.' },
+    { type: 'Tracker', title: 'FAA Airport Delays & 15-Hub METARs', url: '/airports/', excerpt: 'FAA NAS ground stops, delays, and NOAA Aviation Weather Center hub METARs.' },
     { type: 'Tracker', title: 'Airlines, Cruises & Travel SEC 10-K Financials', url: '/airlines/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 public travel giants.' },
+    { type: 'Tracker', title: 'Quarterly airline results and cost per seat mile', url: '/airline-quarters/', excerpt: 'SEC filings, RASM, CASM and operating margin for AAL, DAL, UAL and LUV.' },
+    { type: 'Directory', title: 'US airport codes by city and state', url: '/airport-codes/', excerpt: 'Search FAA and ICAO identifiers, airport names and cities. Download the airport directory as CSV.' },
+    { type: 'Tracker', title: 'TSA screening trends, December 7–13, 2026', url: '/weekly/', excerpt: 'Compare TSA checkpoint counts with prior weeks and matched weekdays.' },
+    { type: 'Tracker', title: 'Airbus and Boeing aircraft orders and deliveries', url: '/aircraft/', excerpt: 'Airbus monthly activity and Boeing quarterly net orders, program deliveries and backlog.' },
     { type: 'Tracker', title: 'TSA Daily Checkpoint Passenger Volumes', url: '/tsa/', excerpt: 'Official daily US TSA airport screening counts, 7-day average, and 2026 peak travel days.' },
     { type: 'Tracker', title: 'Airline On-Time Performance Rankings', url: '/on-time/', excerpt: 'Monthly BTS on-time, cancellation and delay-cause rankings for US airlines and the 30 busiest airports.' },
     ...getAllAirports().map((a) => ({
       type: 'Airport',
       title: `${a.iata} (${a.shortName}) Delays, METAR & Operations`,
       url: `/airports/${a.slug}/`,
-      excerpt: `${a.fullName} (${a.icao}) live FAA NAS status, NOAA METARs, ${a.runwayCount} runways, ${a.gateCount} gates, and ${a.delayRiskTier.toLowerCase()} delay-risk guide.`,
+      excerpt: `${a.fullName} (${a.icao}) dated FAA NAS status, NOAA METARs, ${a.runwayCount} runways, ${a.gateCount} gates, and ${a.delayRiskTier.toLowerCase()} delay-risk guide.`,
     })),
     ...getAllCompanyProfiles().map((c) => {
       const fin = getLiveCompanyFinancials(c.ticker);

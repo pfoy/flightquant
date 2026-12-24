@@ -1,0 +1,59 @@
+---
+import { thanksgivingWeek } from '../lib/tsaCalendar';
+import { curYear, holidayYears, get, latestDate, fmtN, fmtDate, fmtPct } from '../lib/tsa';
+const weeks = holidayYears.map(y => thanksgivingWeek(y, latestDate, get));
+const firstComplete = weeks.find(w => w.total !== undefined) ?? weeks[0];
+const source = 'https://www.tsa.gov/travel/passenger-volumes';
+const relation = ['2 days before','Day before','Thanksgiving','Day after','2 days after','3 days after','4 days after'];
+---
+<section id="thanksgiving" aria-labelledby="tg-heading">
+  <h2 id="tg-heading">When did Thanksgiving travel peak?</h2>
+  <p>Compare the Tuesday before Thanksgiving through the Monday after. These national TSA screening counts cannot tell you the wait at your terminal. The archive here covers {holidayYears.join(', ')} through {fmtDate(latestDate)}.</p>
+  {weeks.map(week => (
+    <details id={'thanksgiving-'+week.year} open={week === firstComplete}>
+      <summary>
+        <strong>{week.year}</strong> · {week.reported}/7 days
+        {week.total !== undefined && <> · {fmtN(week.total)} screenings</>}
+        <span>{week.peaks.length
+          ? 'Peak on '+week.peaks.map(p => fmtDate(p.date,false)).join(' and ')+' · '+fmtN(week.peaks[0].count)
+          : 'Incomplete week · Peak withheld'}</span>
+      </summary>
+      <div class="days">
+        {week.rows.map((row,i) => (
+          <div class="day" data-day={row.date}>
+            <div><strong>{fmtDate(row.date,false)}</strong><small>{relation[i]}</small></div>
+            <div class="count">
+              <strong>{row.count !== undefined ? fmtN(row.count) : row.status}</strong>
+              <small>{row.count !== undefined && (week.peaks.includes(row) ? 'Reported peak' : row.status)}</small>
+              {row.count !== undefined && <div class="track" aria-hidden="true"><div style={'width:'+100*row.count/Math.max(...week.rows.map(r => r.count ?? 0))+'%'}></div></div>}
+            </div>
+            <details class="evidence">
+              <summary>{row.change !== undefined ? fmtPct(row.change)+' vs weekday average' : 'Comparison unavailable'}
+                <small>{row.measured}/4 weekdays{row.average !== undefined && ' · Average '+fmtN(Math.round(row.average))}</small>
+              </summary>
+              {row.reference.map(r => <small>{fmtDate(r.date,false)} · {r.count === undefined ? r.status : fmtN(r.count)}</small>)}
+            </details>
+          </div>
+        ))}
+      </div>
+      <p class="source"><a href={String(week.year)===curYear ? source : source+'/'+week.year}>TSA daily counts for {week.year}</a></p>
+    </details>
+  ))}
+  <p>FlightQuant compares each day with the same weekday two, three, four and five weeks earlier, skipping the week just before the holiday. Open a percentage to check all four dates. We calculate the change before rounding the average. Bars scale to the largest reported count within each week.</p>
+  <p>“Missing” marks a gap on or before the latest date in this snapshot. Later dates are beyond the snapshot. We require seven days to identify a peak and all four reference days for a comparison. <a href="https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/">Check the federal holiday calendar</a>.</p>
+</section>
+<style>
+  section{margin:2rem 0;scroll-margin-top:6rem}
+  p{max-width:80ch}
+  section>details{margin:.65rem 0;border:1px solid var(--border);background:var(--surface);border-radius:var(--radius)}
+  summary{cursor:pointer;padding:14px;color:var(--navy);font-weight:600}
+  summary:focus-visible{outline:3px solid var(--green)}
+  summary span{display:block;color:var(--green);font-size:.92rem}
+  .day{display:grid;grid-template-columns:1fr 1fr 1.4fr;align-items:start;gap:14px;padding:12px 16px;border-top:1px solid var(--border);font-variant-numeric:tabular-nums}
+  small{display:block;color:var(--ink-secondary);font-weight:400}
+  .track{height:5px;background:var(--border);margin-top:5px}
+  .track div{background:var(--green);height:100%}
+  .evidence summary{padding:0;font-size:.93rem;min-height:44px}
+  .source{padding:0 16px;font-size:.9rem}
+  @media(max-width:640px){.day{grid-template-columns:1fr 1fr;gap:8px}.count{text-align:right}.evidence{grid-column:1/-1}}
+</style>

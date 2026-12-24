@@ -1,0 +1,100 @@
+---
+import AirlineDashboard from '../components/AirlineDashboard.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import data from '../data/issuerQuarters.json';
+import {issuerQuarters} from '../lib/issuerQuarters';
+import OperatorQuarter from '../components/OperatorQuarter.astro';
+import reports from '../data/operatorReports.json';
+import QuarterComparison from '../components/QuarterComparison.astro';
+import {operatorQuarters,quarterComparison} from '../lib/operatorQuarters';
+const companies=issuerQuarters(data);
+const operations=operatorQuarters(reports,companies);
+const periods=companies[0].rows.map(({year,quarter,end},i)=>({
+  operations:operations[i],previous:operations[i-4],id:year+'-q'+quarter,label:'Q'+quarter+' '+year,end,
+  rows:companies.map(c=>({...c.rows[i],name:c.name,lastYear:c.rows[i-4]?.margin}))
+})).reverse();
+const number=(n:number)=>n.toLocaleString('en-US');
+const rate=(n:number|null)=>n===null?'':n.toFixed(2);
+const example=companies.find(c=>c.ticker==='AAL')!.rows[4];
+const delta=companies.find(c=>c.ticker==='DAL')!.rows.at(-1)!;
+const checks=['revenue','expense','income','ASM','statement balance'];
+---
+<BaseLayout title="Airline quarterly results | Operating margins and cost per seat mile"
+ description="Compare American, Delta, United and Southwest across eight quarters of SEC results and DOT domestic on-time arrivals and cancellations.">
+  <header class="page-header">
+    <p class="eyebrow">Airline financials · SEC filings · Reviewed {data.reviewed}</p>
+    <h1>What does a seat mile earn?</h1>
+    <p class="lead">Compare operating revenue and cost for each mile of seat capacity, including empty seats. These are consolidated company results across the network. They cannot tell you the fare, profit or delay risk on a particular route.</p>
+    <p>Dollar amounts and available seat miles (ASM) are in millions. RASM and CASM are revenue and cost in US cents per available seat mile. Margin changes are in percentage points from the same quarter a year earlier.</p>
+    <nav aria-label="Select fiscal quarter"><a href="#dashboard">Annual comparison</a>{periods.map(p=><a href={'#'+p.id}>{p.label}</a>)}<a href="#method">Calculations</a></nav>
+  </header>
+  <AirlineDashboard />
+  <QuarterComparison periods={quarterComparison(companies,operations)} />
+  {periods.map((p,index)=><section id={p.id}>
+    <h2>{p.label}</h2>
+    <p><a href={'#operations-'+p.id}>Domestic on-time arrivals and cancellations for {p.label} ↓</a></p>
+    <div class="table-wrap" role="region" aria-label={p.label+' airline results'} tabindex="0">
+      <table>
+        <caption>Three months ended {p.end} · {p.id.endsWith('q4')?'Reported December quarter, checked against annual and nine-month filings':'Reported quarter'}</caption>
+        <thead><tr>{['Issuer','Margin','Year change','RASM ¢','CASM ¢','Revenue $','Expense $','Operating income $','ASM'].map(label=><th scope="col">{label}</th>)}</tr></thead>
+        <tbody>{p.rows.map(r=><tr id={r.ticker+'-'+p.id}>
+          <th scope="row"><a href={'/airlines/'+r.ticker.toLowerCase()+'/'} title={r.name}>{r.ticker}</a></th>
+          <td class="num"><strong>{rate(r.margin)}%</strong></td>
+          <td class="num">{r.lastYear!==undefined && ((r.margin>r.lastYear?'+':'')+rate(r.margin-r.lastYear)+' pp')}</td>
+          <td class="num">{rate(r.rasm)}</td><td class="num">{rate(r.casm)}</td>
+          {[r.revenue,r.expense,r.income,r.asm].map(n=><td class="num">{n===null?'':number(n)}</td>)}
+        </tr>)}</tbody>
+      </table>
+    </div>
+    <details>
+      <summary>Filings and reconciliation for {p.label}</summary>
+      <p>Differences equal the change in year-to-date figures minus the reported quarter. A positive value means the subtraction gave a higher number. Statement balance is revenue less expense less operating income. Differences use the table’s million units.</p>
+      {p.rows.map(r=><div class="source">
+        <strong>{r.name}</strong> · <a href={r.filing.url}>{r.filing.form} {r.filing.accession}</a> filed {r.filing.filed}
+        {r.quarter!==1 && <> · <a href={r.prior.url}>Prior cumulative report {r.prior.accession}</a></>}
+        {r.release && <div>
+          <a href={r.release.source}>Quarterly results {r.release.filed}</a> · 8-K {r.release.accession}
+          <div class="bridge">
+            {(['revenue','expense','income','asm'] as const).map((field,i)=>{
+              const derived=field==='asm'?r.deltaASM:r.bridge[field];
+              const value=r.release![field];
+              return derived!==null && derived!==value &&
+                <span>{checks[i]} · annual less nine months {number(derived)} · reported {number(value)}</span>;
+            })}
+          </div>
+        </div>}
+        <small>
+          {r.residuals.some(n=>n===null)?'Incomplete check':r.residuals.some(n=>n!==0)?
+            'Differences in millions · '+r.residuals.map((n,i)=>n?checks[i]+' '+(n>0?'+':'')+n:'').filter(Boolean).join(', '):
+            r.quarter===1?'First quarter starts at zero. Statement balances.':'All figures reconcile exactly.'}</small>
+      </div>)}
+    </details>
+    <OperatorQuarter period={p.operations} previous={p.previous} label={p.label} id={p.id} />
+    {index===0 && <p class="note"><strong>Why Delta stands out.</strong> Delta includes third-party refinery sales in total revenue. Its <a href={delta.filing.url}>September 2026 filing</a> shows {rate(delta.rasm)}¢ per seat mile and 22.18¢ after removing those sales. This comparison uses the full figure for consistency with the income statement.</p>}
+  </section>)}
+  <section id="method">
+    <h2>How to reproduce a quarter</h2>
+    <p>American Airlines Group reported <a href={example.filing.url}>${number(example.cumulative.revenue)} million of 2025 revenue</a>. Subtract <a href={example.prior.url}>${number(example.base.revenue)} million through September</a> to get ${number(example.revenue)} million for Q4. Operating income illustrates why the release matters. The annual and nine-month figures give ${number(example.cumulative.income)} million minus ${number(example.base.income)} million, or ${number(example.bridge.income)} million. American’s <a href={example.release!.source}>December quarter release</a> reports ${number(example.income)} million. We use that figure for the {rate(example.margin)}% margin.</p>
+    <p>Divide operating income by revenue and multiply by 100 for operating margin. Divide revenue or operating expense by ASM and multiply by 100 for cents per seat mile. American’s {number(example.asm!)} million available seat miles give {rate(example.rasm)}¢ of revenue and {rate(example.casm)}¢ of cost per mile. These are total operating figures including fuel and special items.</p>
+    <p>We use the three-month columns in quarterly filings for Q1 through Q3 and in issuer earnings releases for Q4. We check all four against cumulative filings. The figures are displayed in millions in the filings. Independently rounded amounts can leave a difference of one million. We show those differences above and stop the build for larger discrepancies. Blank cells mean the input or year-earlier comparison is unavailable in this edition.</p>
+    {companies.map(c=>c.amendments.map(f=><p>{c.ticker} · <a href={f.url}>{f.form} {f.accession}</a> filed {f.filed} · {f.note}. The original financial figures stand.</p>))}
+    <p>We compare original financial values with later comparative disclosures in <a href="https://www.sec.gov/search-filings/edgar-application-programming-interfaces">SEC Company Facts</a>. Capacity comes from the operating statistics in each filing or December quarter release. A revised figure requires editorial review before replacement.</p>
+    <a href="/airlines/">Annual financial scoreboard</a>
+  </section>
+</BaseLayout>
+<style>
+  nav{display:flex;flex-wrap:wrap;gap:12px 20px;margin-top:1rem}
+  section,tr{scroll-margin-top:6rem}
+  section{margin:2rem 0}
+  p{max-width:84ch}
+  caption{text-align:left;padding:.8rem;font-weight:600}
+  th:first-child{position:sticky;left:0;background:var(--surface)}
+  tr:target td,.note{background:var(--surface-alt)}
+  .note{padding:1rem;border-left:3px solid var(--green)}
+  summary{cursor:pointer;font-weight:600;padding:.75rem 0}
+  small,.bridge span{display:block}
+  .bridge span{margin:.4rem 0;font-variant-numeric:tabular-nums}
+  .source{padding:.75rem 0;border-top:1px solid var(--border);overflow-wrap:anywhere}
+  :is(a,summary,.table-wrap):focus-visible{outline:3px solid var(--green)}
+  @media print{section{break-inside:avoid}.table-wrap{overflow:visible}th,td{font-size:9pt;white-space:normal;padding:3px}}
+</style>

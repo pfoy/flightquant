@@ -1,9 +1,11 @@
 ---
+import TravelWindows from '../../components/TravelWindows.astro';
+import ThanksgivingCalendar from '../../components/ThanksgivingCalendar.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ChartFigure from '../../components/ChartFigure.astro';
 import news from '../../data/news.json';
 import {
-  years, curYear, priorYear, latest, latestDate, fetchedAt, rollingWindow, ytd, MONTHS, monthTotals, daysInMonth,
+  years, curYear, priorYear, baseDays, latest, latestDate, fetchedAt, rollingWindow, ytd, MONTHS, monthTotals, daysInMonth,
   weeklyAverages, topDays, topDaysYear, weekdayAverages, HOLIDAYS, holidayYears, get, shift,
   fmtDate, fmtPct, fmtN, fmtM,
 } from '../../lib/tsa';
@@ -19,8 +21,7 @@ const latestVs2019 = pct(latest.n, latest.base2019);
 
 // Last 21 days with YoY
 const recent = Array.from({ length: 21 }, (_, i) => shift(latestDate, -i))
-  .map((d) => ({ d, n: get(d), p: get(shift(d, -364)) }))
-  .filter((r) => r.n !== undefined);
+  .map((d) => ({ d, n: get(d), p: get(shift(d, -364)) }));
 
 // Weekly chart (Jan 1 weeks) for every year on file
 const weekly = years.map((y) => ({ name: y, data: weeklyAverages(y) }));
@@ -70,7 +71,7 @@ const wdSorted = [...weekdays].sort((a, b) => b.avg - a.avg);
 const holidays = HOLIDAYS.map((h) => ({ ...h, rows: holidayYears.map((y) => h.get(y)) }));
 const tg = holidays.find((h) => h.name === 'Thanksgiving week')!;
 const tgCur = tg.rows.find((r) => String(r.year) === curYear)!;
-const tgPrior = tg.rows.find((r) => String(r.year) === priorYear)!;
+const tgPrior = tg.rows.find((r) => String(r.year) === priorYear);
 
 // Months above / below last year
 const fullMonths = monthRows.filter((r) => r.complete);
@@ -89,18 +90,21 @@ const related = (news as any[])
   .slice(0, 6);
 
 const updated = fetchedAt.slice(0, 10);
+const yearSummary = ytd.yoy === undefined
+  ? `Year-to-date comparison unavailable. We have ${ytd.current.reported} of ${ytd.days} days this year and ${ytd.previous.reported} of ${ytd.days} in the comparison period.`
+  : `TSA recorded ${fmtM(ytd.total, 1)} screenings from January 1 through ${fmtDate(latestDate)}. That is ${fmtPct(ytd.yoy)} compared with ${fmtM(ytd.prior, 1)} from ${fmtDate(ytd.previous.start)} through ${fmtDate(ytd.previous.end)}.`;
 const faqs = [
   {
     q: 'How many people does TSA screen a day?',
-    a: `In ${curYear} TSA has averaged ${fmtN(Math.round(ytd.total / ytd.days))} people a day at its checkpoints through ${fmtDate(latestDate)}. Over the latest 7 days the average was ${fmtN(w7.avg)}.`,
+    a: ytd.total === undefined ? yearSummary : `In ${curYear} TSA has averaged ${fmtN(Math.round(ytd.total / ytd.days))} people a day at its checkpoints through ${fmtDate(latestDate)}. Over the latest 7 days the average was ${fmtN(w7.avg)}.`,
   },
   {
-    q: 'What is the busiest day ever at TSA checkpoints?',
+    q: 'Which day had the most TSA screenings in this archive?',
     a: `The highest count in the years on this page (2019 and 2024 onward) is ${fmtN(busiest[0][1])} people on ${fmtDate(busiest[0][0])}. ${nSun} of the 10 busiest days in the list above are Sundays.`,
   },
   {
     q: `Is air travel up or down in ${curYear}?`,
-    a: `${ytd.yoy < 0 ? 'Down' : 'Up'} ${Math.abs(ytd.yoy).toFixed(1)}% at TSA checkpoints. Year to date through ${fmtDate(latestDate)}, TSA screened ${fmtM(ytd.total, 1)} people, ${fmtPct(ytd.yoy)} versus the same weekday-matched span of ${priorYear} (${fmtM(ytd.prior, 1)}).`,
+    a: yearSummary,
   },
   {
     q: 'Why compare with 364 days earlier instead of the same date?',
@@ -138,9 +142,11 @@ const faqSchema = {
   <div class="page-header">
     <p class="eyebrow">TSA &amp; Demand data</p>
     <h1>TSA Checkpoint Travel Numbers: Daily Tracker</h1>
+    <p><a href="/weekly/">Why TSA screenings fell the week of December 7–13, 2026</a></p>
     <p class="lead">
       How many people TSA screened at US airport checkpoints, day by day, compared with the same weekday last year and
       with 2019. Latest TSA day: <strong>{fmtDate(latestDate)}</strong>. Data checked {updated}.
+      <a href="#travel-windows">Compare holiday windows</a> or <a href="#thanksgiving">see Thanksgiving by day</a>.
     </p>
   </div>
 
@@ -178,15 +184,11 @@ const faqSchema = {
     <p>
       Single days swing with weather, holidays and the calendar, so the rolling averages are the better read. The 7-day
       average is {fmtN(w7.avg)} a day ({fmtPct(w7.yoy)} vs last year), the 28-day average is {fmtN(w28.avg)} ({fmtPct(w28.yoy)}),
-      and the 13-week average is {fmtN(w91.avg)} ({fmtPct(w91.yoy)}). Year to date, {curYear} is {Math.abs(ytd.yoy).toFixed(1)}% {ytd.yoy < 0 ? 'behind' : 'ahead of'}
-      {priorYear}: {fmtM(ytd.total, 1)} screenings in {ytd.days} days versus {fmtM(ytd.prior, 1)} in the weekday-matched span.
-      {fullMonths.length > 0 && (
-        <>{monthSentence}</>
-      )}
+      and the 13-week average is {fmtN(w91.avg)} ({fmtPct(w91.yoy)}). {yearSummary}
     </p>
   </section>
 
-  <div class="table-wrap" style="margin-bottom:28px;">
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Rolling averages" style="margin-bottom:28px;">
     <table>
       <caption style="text-align:left;padding:8px 0;font-weight:700;">Rolling averages vs last year and 2019</caption>
       <thead>
@@ -211,7 +213,7 @@ const faqSchema = {
 
   <section style="margin:28px 0;">
     <h2>Last 21 days</h2>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Daily screenings">
       <table>
         <thead>
           <tr><th>Date</th><th class="num">Screened</th><th>Same weekday {priorYear}</th><th class="num">Then</th><th class="num">Change</th></tr>
@@ -237,7 +239,7 @@ const faqSchema = {
   <section style="margin:28px 0;">
     <h2>Monthly totals</h2>
     <ChartFigure chart={monthlyChart} />
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Monthly screenings">
       <table>
         <thead>
           <tr><th>Month</th><th class="num">{curYear}</th><th class="num">{priorYear}</th><th class="num">Change</th><th class="num">2024</th><th class="num">2019</th></tr>
@@ -245,7 +247,7 @@ const faqSchema = {
         <tbody>
           {monthRows.map((r) => (
             <tr>
-              <td>{r.m}{!r.complete && <> (1-{r.cur.days})</>}</td>
+              <td>{r.m}{!r.complete && <> ({r.cur.days} days reported)</>}</td>
               <td class="num">{fmtN(r.cur.total)}</td>
               <td class="num">{r.complete ? fmtN(r.prior) : 'partial'}</td>
               <td class="num">{r.complete ? fmtPct(pct(r.cur.total, r.prior)) : 'n/a'}</td>
@@ -262,10 +264,10 @@ const faqSchema = {
   <section style="margin:28px 0;">
     <h2>Holiday travel periods</h2>
     <p style="max-width:820px;">
-      Each period is defined the same way every year, so the totals compare like with like. Thanksgiving week {curYear}
-      totaled {fmtM(tgCur.total)} screenings, {fmtPct(pct(tgCur.total, tgPrior.total))} versus {fmtM(tgPrior.total)} in {priorYear}.
+      Totals require every day in the period. {tgCur.total !== undefined && tgPrior?.total !== undefined &&
+        <>Thanksgiving week {curYear} totaled {fmtM(tgCur.total)} screenings, {fmtPct(pct(tgCur.total, tgPrior.total))} versus {fmtM(tgPrior.total)} in {priorYear}.</>}
     </p>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Holiday periods">
       <table>
         <thead>
           <tr><th>Period</th>{holidayYears.map((y) => <th class="num">{y}</th>)}<th class="num">{curYear} vs {priorYear}</th></tr>
@@ -277,7 +279,11 @@ const faqSchema = {
             return (
               <tr>
                 <td><strong>{h.name}</strong><br /><span style="font-size:12px;color:var(--ink-muted);">{h.rule}</span></td>
-                {h.rows.map((r) => <td class="num">{r.total ? fmtM(r.total) : 'not yet'}</td>)}
+                {h.rows.map((r) => <td class="num">{r.total !== undefined ? fmtM(r.total) : <>
+                  {r.reported}/{r.days} days
+                  {r.missing > 0 && <small style="display:block">{r.missing} missing</small>}
+                  {r.pending > 0 && <small style="display:block">{r.pending} beyond snapshot</small>}
+                </>}</td>)}
                 <td class="num">{fmtPct(pct(c?.total, p?.total))}</td>
               </tr>
             );
@@ -288,9 +294,12 @@ const faqSchema = {
     <p style="font-size:13px;color:var(--ink-muted);margin-top:8px;">The 2019 year-end period runs into January 2020, which is not on file. The {curYear} period fills in as TSA posts the days.</p>
   </section>
 
+  <TravelWindows />
+  <ThanksgivingCalendar />
+
   <section style="margin:28px 0;">
-    <h2>Busiest days on record</h2>
-    <div class="table-wrap">
+    <h2>Busiest days in this archive</h2>
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Busiest screening days">
       <table>
         <thead><tr><th>#</th><th>Date</th><th class="num">Screened</th></tr></thead>
         <tbody>
@@ -309,17 +318,17 @@ const faqSchema = {
       In {curYear}, <strong>{wdSorted[0].day}</strong> has been the busiest day of the week at checkpoints, averaging
       {fmtN(wdSorted[0].avg)} people, followed by {wdSorted[1].day} ({fmtN(wdSorted[1].avg)}). The quietest has been
       <strong>{wdSorted[6].day}</strong> at {fmtN(wdSorted[6].avg)}, {Math.abs(pct(wdSorted[6].avg, wdSorted[0].avg)!).toFixed(1)}% below the
-      peak day. If your dates are flexible, a {wdSorted[6].day} or {wdSorted[5].day} trip puts you among far fewer people at the checkpoint.
+      peak day. These national averages cannot predict the line at a particular checkpoint.
     </p>
     <p>
-      {nSun} of the 10 busiest days on record are Sundays (see the list above), and the
-      rest are {otherDays}. On days like those, plan for longer lines and check your airport's
-      <a href="/airports/">live FAA delay status</a> before leaving. If a delay turns into a cancellation, our
-      <a href="/calculators/">refund and compensation calculators</a> show what the airline owes you.
+      {nSun} of the 10 busiest days in this archive are Sundays (see the list above), and the
+      rest are {otherDays}. Check <a href="#local-screening">local security guidance</a> and your airport’s
+      <a href="/airports/">dated FAA delay status</a> before leaving. If a delay turns into a cancellation, our
+      <a href="/calculators/">refund and compensation calculators</a> can help you explore possible next steps.
     </p>
   </section>
 
-  <div class="table-wrap" style="max-width:520px;margin-bottom:28px;">
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Average screenings by weekday" style="max-width:520px;margin-bottom:28px;">
     <table>
       <caption style="text-align:left;padding:8px 0;font-weight:700;">Average daily screenings by weekday, {curYear}</caption>
       <thead><tr><th>Weekday</th><th class="num">Average</th></tr></thead>
@@ -350,15 +359,15 @@ const faqSchema = {
     </p>
     <p>
       Year-over-year figures compare each day with the same weekday 364 days earlier. The 2019 baseline uses the same
-      weekday 365 weeks (2,555 days) earlier. Rolling averages are simple means of the last 7, 28 and 91 days. Year to date
+      weekday {baseDays / 7} weeks earlier. Missing days suppress the affected totals and changes. Rolling averages are simple means of the last 7, 28 and 91 days. Year to date
       runs from January 1 to the latest day and is compared with the weekday-matched span of {priorYear}. Holiday periods
       use the fixed rules shown in the holiday table. Monthly totals are calendar months.
     </p>
-    <p>
+    {w7.yoy !== undefined && <p>
       Worked example: the seven daily counts ending {fmtDate(latestDate)} add up to {fmtN(w7.sum)}. Divided by 7, that is
       an average of {fmtN(w7.avg)} a day. The same seven weekdays a year earlier add up to {fmtN(w7.sumPrior)}, or
       {fmtN(w7.avgPrior)} a day. The change is ({fmtN(w7.sum)} minus {fmtN(w7.sumPrior)}) divided by {fmtN(w7.sumPrior)},
       which is {fmtPct(w7.yoy)}.
-    </p>
+    </p>}
   </section>
 </BaseLayout>

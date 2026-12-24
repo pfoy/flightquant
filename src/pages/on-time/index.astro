@@ -1,14 +1,25 @@
 ---
+import OperatorCompare from '../../components/OperatorCompare.astro';
+import {operatorWindow} from '../../lib/operatorComparison';
+import AirportClock from '../../components/AirportClock.astro';
+import DepartureChanges from '../../components/DepartureChanges.astro';
+import DepartureEvidence from '../../components/DepartureEvidence.astro';
+import DepartureDirectory from '../../components/DepartureDirectory.astro';
+import DepartureCompare from '../../components/DepartureCompare.astro';
+import { board } from '../../lib/departureBoard';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ChartFigure from '../../components/ChartFigure.astro';
 import news from '../../data/news.json';
 import { getAllAirports } from '../../lib/airports';
 const airportPages = new Set(getAllAirports().map((a: any) => String(a.code ?? a.iata).toUpperCase()));
 import {
-  source, months, latest, yearAgo, last12, airlineLatest, airline12, airportLatest, total12, AIRLINES, BRAND, TICKER,
+  btsOverview, source, months, latest, yearAgo, last12, airlineLatest, airline12, airportLatest, total12, AIRLINES, BRAND, TICKER,
   CANC_CODES, monthName, onTimePct, cancPct, avgLate, fmtP, fmtPP, fmtN,
 } from '../../lib/ontime';
 
+import {carrierBoard} from '../../lib/carrierBoard';
+const checkedCarriers=carrierBoard.filter(r=>r.matched&&last12.some(m=>m.month===r.month));
+const operators=operatorWindow(last12,checkedCarriers);
 const L = monthName(latest.month);
 const t = latest.total;
 const ot = onTimePct(t)!;
@@ -39,13 +50,14 @@ const trendChart = {
 
 // Delay causes, last 12 months, share of delay minutes
 const causeTot = total12.causes!.reduce((a, b) => a + b, 0);
+const unknownArrivals = total12.done - total12.ontime - total12.late;
 const causeShares = total12.causes!.map((v) => (100 * v) / causeTot);
 const causeOrder = causeShares.map((v, i) => i).sort((a, b) => causeShares[b] - causeShares[a]);
 const causeChart = {
   type: 'hbar' as const,
-  title: 'What caused the delay minutes, last 12 months',
+  title: 'Reported causes of arrival delays, last 12 months',
   categories: causeOrder.map((i) => source.causes[i]),
-  series: [{ name: 'Share of delay minutes', data: causeOrder.map((i) => +causeShares[i].toFixed(1)) }],
+  series: [{ name: 'Share of attributed minutes', data: causeOrder.map((i) => +causeShares[i].toFixed(1)) }],
   y_axis_format: '%',
   footnote: `Minutes of delay on flights arriving 15+ minutes late, by cause the airline reported, ${monthName(last12[0].month)} to ${L}. Source: BTS.`,
 };
@@ -95,11 +107,11 @@ const faqs = [
   },
   {
     q: 'What causes most flight delays?',
-    a: `Over the last 12 months, ${source.causes[causeOrder[0]].toLowerCase()} delays account for ${fmtP(causeShares[causeOrder[0]])} of delay minutes, and ${source.causes[causeOrder[1]].toLowerCase()} for ${fmtP(causeShares[causeOrder[1]])}. Weather reported as its own cause is ${fmtP(weatherShare)}, but BTS notes that much weather delay is counted under the National Aviation System category.`,
+    a: `Over the last 12 months, ${source.causes[causeOrder[0]].toLowerCase()} delays account for ${fmtP(causeShares[causeOrder[0]])} of attributed delay minutes, and ${source.causes[causeOrder[1]].toLowerCase()} for ${fmtP(causeShares[causeOrder[1]])}. Weather reported as its own cause is ${fmtP(weatherShare)}, but BTS notes that much weather delay is counted under the National Aviation System category.`,
   },
   {
     q: 'Why is this data two to three months old?',
-    a: 'Airlines file each month\'s flight records with the Bureau of Transportation Statistics, which publishes them after review, usually about two months after the month ends. For live delays today, use the FAA airport status on our airport pages.',
+    a: 'Airlines file each month\'s flight records with the Bureau of Transportation Statistics, which publishes them after review, usually about two months after the month ends. For travel today, check your airline and the dated FAA reports on our airport pages.',
   },
 ];
 
@@ -132,10 +144,14 @@ const ex = best;
   <div class="page-header">
     <p class="eyebrow">Airports &amp; Operations data</p>
     <h1>US Airline On-Time Performance Rankings</h1>
+    <p><a href="/airline-quarters/#operations-2026-q3">Compare eight quarters of domestic flight results alongside airline financials</a></p>
     <p class="lead">
       Which airlines and airports run on time, from every domestic flight US carriers report to the Department of
       Transportation. Latest month: <strong>{L}</strong> ({fmtN(t.sched)} scheduled flights). Data checked {source.updated}.
     </p>
+    {operators && <a href="#operators" style="margin-right:20px">Compare airlines ↓</a>}
+    {board && <a href="#compare">Compare departure airports ↓</a>}
+    <a href="#airport-clock" style="margin-left:16px">Explore departure hours ↓</a>
   </div>
 
   <div class="grid-4" style="margin-bottom:24px;">
@@ -176,15 +192,15 @@ const ex = best;
       the best month was {bestMonth.m} ({fmtP(bestMonth.ot)}) and the worst was {worstMonth.m} ({fmtP(worstMonth.ot)}).
     </p>
     <p>
-      Most delay comes from airline operations and knock-on delays, not the sky. Over 12 months, {fmtP(carrierShare)} of delay minutes were caused by
-      the airline itself (crews, maintenance, fueling, boarding) and {fmtP(lateAcShare)} by a late-arriving aircraft from an
+      Over 12 months, carriers attributed {fmtP(carrierShare)} of coded delay minutes to
+      their own operations (crews, maintenance, fueling, boarding) and {fmtP(lateAcShare)} to a late-arriving aircraft from an
       earlier flight. The air traffic system accounted for {fmtP(nasShare)} and weather reported on its own for {fmtP(weatherShare)}.
     </p>
   </section>
 
   <section style="margin:28px 0;">
-    <h2>Airline rankings, {L}</h2>
-    <div class="table-wrap">
+    <h2 id="carrier-rankings">Airline rankings, {L}</h2>
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Latest airline arrival rankings">
       <table>
         <thead><tr><th>#</th><th>Airline</th><th class="num">Flights</th><th class="num">On time</th>{yearAgo && <th class="num">vs year earlier</th>}<th class="num">Cancelled</th><th class="num">Avg minutes late*</th></tr></thead>
         <tbody>
@@ -209,7 +225,7 @@ const ex = best;
 
   <section style="margin:28px 0;">
     <h2>Airline rankings, last 12 months</h2>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Annual airline arrival rankings">
       <table>
         <thead><tr><th>#</th><th>Airline</th><th class="num">Flights</th><th class="num">On time</th><th class="num">Cancelled</th><th class="num">Diverted</th></tr></thead>
         <tbody>
@@ -229,15 +245,31 @@ const ex = best;
     <p style="font-size:13px;color:var(--ink-muted);">{monthName(last12[0].month)} to {L}. Carriers with at least 10,000 flights.{partial.map((p) => ` ${p.name} filed BTS reports only through ${p.last}, so its row covers fewer months.`).join('')}</p>
   </section>
 
+  {operators && <OperatorCompare data={operators} />}
+  {checkedCarriers.length>0 && <section aria-labelledby="carrier-evidence">
+    <h3 id="carrier-evidence">Why airline on-time percentages differ</h3>
+    <p>DOT counts cancellations and diversions in its scheduled-flight total. The completed-flight ranking excludes them, so an airline with frequent cancellations can look better there.</p>
+    {checkedCarriers.map(r=>r.differences.map(d=><p><strong>{d.name} · {monthName(d.month)}</strong>. <a href={r.source+'#page='+r.page}>DOT reports {fmtN(d.reported)} on-time arrivals</a>. Our extract identifies {fmtN(d.extract)}. One of {fmtN(d.completed)} completed flights has no timing classification. We keep it in the denominator and leave its outcome unresolved.</p>))}
+    <details><summary>Open the monthly operating carrier tables</summary>
+      <ul>{checkedCarriers.map(r=><li><a href={r.source+'#page='+r.page}>{monthName(r.month)} · {r.links.length} reporting carriers</a></li>)}</ul>
+    </details>
+  </section>}
+
+  {board && <DepartureCompare />}
+  <AirportClock />
+  {board && <DepartureDirectory />}
+  {board && <DepartureEvidence />}
+  {board && <DepartureChanges hasReporting={related.length > 0} />}
+
   <section style="margin:28px 0;">
     <h2>Busiest airports: on-time departures, {L}</h2>
     <p style="max-width:820px;">
       The {airportLatest.length} US airports with the most departures, ranked by the share of flights leaving less than 15
       minutes late. {apBest.name} ({apBest.code}) led at {fmtP(apBest.ot)}; {apWorst.name} ({apWorst.code}) was last at {fmtP(apWorst.ot)}.
     </p>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Airport departure rankings">
       <table>
-        <thead><tr><th>#</th><th>Airport</th><th class="num">Departures</th><th class="num">On time</th>{yearAgo && <th class="num">vs year earlier</th>}<th class="num">Cancelled</th><th class="num">Avg minutes late*</th></tr></thead>
+        <thead><tr><th>#</th><th>Airport</th><th class="num">Scheduled</th><th class="num">On time / measured</th>{yearAgo && <th class="num">vs year earlier</th>}<th class="num">Cancelled</th><th class="num">Avg minutes late*</th></tr></thead>
         <tbody>
           {airportLatest.map((r, i) => (
             <tr>
@@ -259,7 +291,11 @@ const ex = best;
   <section style="margin:28px 0;">
     <h2>Why flights are late or cancelled</h2>
     <ChartFigure chart={causeChart} />
-    <div class="table-wrap" style="max-width:560px;">
+    <p>The chart divides each cause by the {fmtN(causeTot)} minutes assigned to the five categories.
+      The extract records {fmtN(total12.lateMin)} total late-arrival minutes.
+      {causeTot !== total12.lateMin && ` The difference of ${fmtN(Math.abs(total12.lateMin-causeTot))} minutes remains unexplained.`}
+    </p>
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Cancellation causes" style="max-width:560px;">
       <table>
         <caption style="text-align:left;padding:8px 0;font-weight:700;">Cancellations by cause, {monthName(last12[0].month)} to {L}</caption>
         <thead><tr><th>Cause</th><th class="num">Flights</th><th class="num">Share</th></tr></thead>
@@ -270,7 +306,7 @@ const ex = best;
 
   <section style="margin:28px 0;">
     <h2>Month by month, all carriers</h2>
-    <div class="table-wrap">
+    <div class="table-wrap" role="region" tabindex="0" aria-label="Monthly airline arrivals">
       <table>
         <thead><tr><th>Month</th><th class="num">Flights</th><th class="num">On time</th><th class="num">Cancelled</th><th class="num">Diverted</th><th class="num">Avg minutes late</th></tr></thead>
         <tbody>
@@ -287,15 +323,15 @@ const ex = best;
     <p>
       A late inbound plane is the most common delay you can't see coming, so early departures are the safest bet: the first
       flights of the day have no earlier leg to inherit delay from. On the day you fly, check your airport's
-      <a href="/airports/">live FAA status</a>. If a delay turns into a cancellation, US airlines must refund you in cash
-      if you choose not to travel, and our <a href="/calculators/flight-delay-compensation/">delay compensation calculator</a>
-      shows what you may be owed on EU and UK flights.
+      <a href="/airports/">dated FAA status</a>. If a flight is canceled, check your
+      <a href="/calculators/flight-delay-compensation/">refund and compensation options</a>
+      before accepting a new itinerary or credit.
     </p>
   </section>
 
   {related.length > 0 && (
     <section style="margin:28px 0;">
-      <h2>Our reporting on delays and operations</h2>
+      <h2 id="operations-reporting">Our reporting on delays and operations</h2>
       <ul>
         {related.map((s) => (
           <li><a href={`/news/${s.slug}/`}>{s.title}</a> <span style="font-size:12px;color:var(--ink-muted);">({s.publishedAt.slice(0, 10)})</span></li>
@@ -310,14 +346,15 @@ const ex = best;
 
     <h2>Method and source</h2>
     <p>
-      Every figure is computed from the Bureau of Transportation Statistics
-      <a href={source.sourceUrl} rel="nofollow">Reporting Carrier On-Time Performance</a> files, which list every domestic
-      flight by each US airline with at least 0.5% of domestic scheduled-passenger revenue. We download each monthly file and
-      add up the flights ourselves. BTS publishes a month roughly two months after it ends.
+      Rankings use the local extract of the Bureau of Transportation Statistics
+      <a href={source.sourceUrl} rel="nofollow">Reporting Carrier On-Time Performance</a> files. They cover domestic nonstop flights by operating carriers, including voluntary reporters. See
+      <a href={btsOverview}>which carriers report to BTS</a> and how operating carriers differ from marketing networks. We check the monthly totals against DOT’s Air Travel Consumer Reports.
     </p>
     <p>
       Airline on-time rate is on-time arrivals (less than 15 minutes late) divided by completed flights, meaning flights that
-      were neither cancelled nor diverted. Airport on-time rate uses departures from that airport instead of arrivals.
+      were neither cancelled nor diverted.
+      {unknownArrivals > 0 && ` Over the last 12 months, ${fmtN(unknownArrivals)} of ${fmtN(total12.done)} completed flights lacked a timing classification. They remain in the denominator.`}
+      The airport ranking uses measured departures. The comparison also shows on-time departures per scheduled flight.
       Cancellation rate is cancelled flights divided by all scheduled flights. Delay causes are the minutes airlines attribute
       to each of the five BTS causes on flights 15 or more minutes late.
     </p>
