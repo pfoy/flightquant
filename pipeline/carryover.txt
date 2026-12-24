@@ -28,5 +28,4 @@
 2026-12-23 | held: data-staging/held/boeing-shareholder-suit-says-737-wing-problems-were-hidden-before-10-7-drop.json (Mabrito v. Boeing, SDNY 1:26-cv-10681, filed Dec 4; complaint PDF on ksfcounsel.com p7) | publish when lead plaintiff appointed, Boeing responds, or a new 737 delivery miss revives it
 2026-12-23 | [WRITTEN 2026-12-23] AA pilots APA->ALPA merger vote (early 2027, join Mar 31) | update on ballot dates, APA/ALPA statements, result
 2026-12-23 | UA949 LHR-SFO 787-9 emergency (Dec 23 ~14:00 GMT, reported hydraulic issue, likely return to LHR; only The Aviation Hub) | write when AirLive/AvHerald/United confirm outcome
-2026-12-23 | AA $8,000 AA127 DFW-PVG Dec 18 deplane offer (SCMP/aviationa2z/rollingout/travelpulse 403; headwind story published without it) | add to pacific-headwinds story if VFTW/PYOK/OMAAT/TPG or AA confirm
 2026-12-23 | FAA AD 2026-26-02 (PI 2026-26287, publishes Dec 28): 757-200 scimitar winglet outboard lower wing skin cracks, docket FAA-2026-15320 | short Fleet brief only if paired or if US fleet count is notable

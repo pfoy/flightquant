@@ -13735,7 +13735,23 @@
       },
       { "label": "The Weather Channel live blog (weather.com)", "url": "https://weather.com/2026/12/23/storms/winter/liveblogs/christmas-storm-spawns-deadly-tornado-while-blizzards-shut-interstates" },
       { "label": "NBC News live blog", "url": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126" },
-      { "label": "Live and Let's Fly", "url": "https://liveandletsfly.com/jetblue-christmas-employee-incentives/" }
+      { "label": "Live and Let's Fly", "url": "https://liveandletsfly.com/jetblue-christmas-employee-incentives/" },
+      {
+        "url": "https://nbcnews.com/weather/winter-weather/live-blog/live-updates-winter-weather-travel-disruptions-christmas-eve-storm-rcna616246",
+        "label": "NBC News live blog: Forecasters warn of 'expansive travel disruptions' as major Christmas storm pummels U.S. (Dec. 24, 2026)"
+      },
+      {
+        "url": "https://www.kcrg.com/2026/12/24/traveling-christmas-eve-expect-flight-delays-severe-storms-parts-us/",
+        "label": "Associated Press via KCRG: Traveling on Christmas Eve? Expect flight delays, severe storms in parts of US (Dec. 24, 2026)"
+      },
+      {
+        "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+        "label": "ABC News: New Jersey declares state of emergency ahead of holiday storm (Dec. 23, 2026)"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us",
+        "label": "Al Jazeera: Holiday travellers face delays as storms sweep across US (Dec. 24, 2026)"
+      }
     ],
     "imageCredit": {
       "author": "redlegsfan21 from Vandalia, OH, United States",
@@ -13763,6 +13779,10 @@
       {
         "date": "2026-12-23",
         "text": "By 5:16 p.m. ET Wednesday, more than 6,000 flights across the country had been delayed, The Weather Channel reported, naming Des Moines, Kansas City and Seattle among the worst spots; the FAA's airspace status page on Wednesday evening listed a wind ground delay program at New York JFK averaging 50 minutes, with a maximum of 2 hours 24 minutes, and the Minneapolis-St. Paul snow program still averaging 2 hours 14 minutes. For Christmas Eve, New Jersey's state of emergency took effect at 10 p.m. Wednesday, and New York City officials warned of gusts up to 55 mph, easing by Christmas Eve evening, according to NBC News and The Weather Channel, which also flagged a possible bomb cyclone from late Sunday into Tuesday that could bring significant delays or cancellations at New York, Boston and possibly Philadelphia airports."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "As of 5:26 a.m. ET Thursday, FlightAware showed 232 flights into or out of the U.S. canceled and 454 delayed, with Boston Logan and New York JFK the most affected, NBC News reported. By Wednesday night more than 10,000 U.S. flights had been delayed and over 400 canceled, the Associated Press reported; ABC News put cancellations at about 460. FlightAware showed nearly half of Minneapolis departures and more than a third of Atlanta's delayed on Wednesday, according to Al Jazeera. ABC News expects Thursday to bring the most disruptive weather for the Northeast. At 6:39 a.m. ET, the FAA's status page listed no ground stops or delay programs, and we found no new airline waivers."
       }
     ]
   },
@@ -16702,7 +16722,7 @@
             ["Dec. 18", "EVA Air BR31", "New York-Taipei", "777-300ER", "Tokyo Haneda"],
             ["Dec. 18", "EVA Air BR51", "Houston-Taipei", "777-300ER", "Tokyo Narita"],
             ["Dec. 19", "EVA Air BR51", "Houston-Taipei", "777-300ER", "Osaka Kansai"],
-            ["Dec. 19", "American AA127", "Dallas-Fort Worth-Shanghai", "787-9", "Los Angeles"],
+            ["Dec. 19 (left Dec. 20)", "American AA127", "Dallas-Fort Worth-Shanghai", "787-9", "Los Angeles"],
             ["Dec. 19", "Delta DL344", "Seattle-Kahului", "A321neo", "San Jose"],
             ["Dec. 19", "Delta DL808", "Seattle-Honolulu", "A321neo", "San Francisco"],
             ["Dec. 19", "Delta DL419", "Seattle-Honolulu", "A321neo", "San Francisco"],
@@ -16744,7 +16764,12 @@
         }
       }
     ],
-    "updates": [],
+    "updates": [
+      {
+        "date": "2026-12-24",
+        "text": "About 50 passengers gave up their seats on American's Dallas-Fort Worth to Shanghai flight AA127 on Dec. 18 after the offer climbed from $3,000 to $8,000 each, Simple Flying reported on Dec. 24, citing travelers quoted by the South China Morning Post. Volunteers were promised next-day seats, a hotel and meals. Some passengers said the crew blamed headwinds, and the flight took more than 16 hours 30 minutes, almost an hour longer than usual, per tracking data. The next AA127 left Dallas nearly 24 hours late on Dec. 20, spent about two and a half hours at LAX for fuel and reached Shanghai on Dec. 21, Simple Flying said. American could not be reached for comment. Simple Flying's latest account also says the Dec. 19 AA127 left Dallas a day late, on Dec. 20, so the Los Angeles stop listed under Dec. 19 in the table below was that delayed departure."
+      }
+    ],
     "sources": [
       {
         "label": "Simple Flying: Flights forced to make unexpected fuel stops as powerful headwinds disrupt holiday travel (Dec. 21, 2026)",
@@ -16758,7 +16783,11 @@
       { "label": "FlightStats: Delta DL527 flight status, Dec. 21, 2026", "url": "https://www.flightstats.com/v2/flight-tracker/DL/527?year=2026&month=12&date=21" },
       { "label": "FlightStats: American Airlines AA645 flight status, Dec. 21, 2026", "url": "https://www.flightstats.com/v2/flight-tracker/AA/645?year=2026&month=12&date=21" },
       { "label": "eCFR: 14 CFR 121.647, Factors for computing fuel required", "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-U/section-121.647" },
-      { "label": "eCFR: 14 CFR Part 260, Refunds and other consumer protections", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+      { "label": "eCFR: 14 CFR Part 260, Refunds and other consumer protections", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" },
+      {
+        "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
+        "label": "Simple Flying: 50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000 (Dec. 24, 2026)"
+      }
     ],
     "imageCredit": {
       "author": "Colin Brown from St Ann, MO, USA",
@@ -16837,5 +16866,204 @@
       { "label": "Raleigh-Durham International Airport: Airlines directory", "url": "https://www.rdu.com/airlines/" }
     ],
     "imageCredit": { "author": "Alexisrael", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:RDU_Terminal_1.jpg" }
+  },
+  {
+    "slug": "air-india-plans-to-more-than-double-its-international-flights-from-mumbai",
+    "title": "Air India Plans to More Than Double Its International Flights From Mumbai",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-24T11:51:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/air-india-plans-to-more-than-double-its-international-flights-from-mumbai.jpg",
+    "imageAlt": "An Air India Boeing 787-9 Dreamliner, registration VT-TSE, at London Heathrow Airport",
+    "excerpt": "Air India said on Dec. 24 it will rebuild Mumbai as a major international hub, more than doubling its international flights there from April 2027 and adding about 18 new destinations, as Pakistan's airspace closure keeps lengthening westbound flights from Delhi.",
+    "keyTakeaways": [
+      "Tata Sons chairman N. Chandrasekaran said Air India's international flights from Mumbai will rise from 21 to 43 from April 2027, according to the Press Trust of India. Gujarat Samachar put the split at 7 long-haul and 14 short-haul now, rising to 16 and 27.",
+      "Air India's route list, as published by One Mile at a Time, has 21 Mumbai routes. Seventeen start or grow on April 10, 2027, and Sydney, Manchester, Munich and Johannesburg follow in Q2 FY28.",
+      "New Mumbai routes include Paris, Amsterdam, Melbourne, Hong Kong, Zurich, Milan, Tel Aviv and Manila on widebodies, plus Phuket, Kathmandu, Kuala Lumpur, Bali, Hanoi and Ho Chi Minh City on A320-family jets.",
+      "Chandrasekaran said Delhi is not losing flights and that the growth comes from new aircraft. Free Press Journal reported that Delhi will lean more toward eastbound markets such as Japan, South Korea, China and Australia."
+    ],
+    "body": [
+      "Air India plans to more than double its international flying from Mumbai starting in April 2027, making the city a second major long-haul hub next to Delhi. The plan was announced on Dec. 24, 2026 at a press conference in Mumbai with Tata Sons chairman N. Chandrasekaran and Maharashtra Chief Minister Devendra Fadnavis, according to the Press Trust of India (PTI) report carried by The Pioneer. Air India also put out a press release with a route list, which One Mile at a Time published.",
+      "The headline numbers differ depending on who gave them. Chandrasekaran said Air India's international flights from Mumbai, long-haul and short-haul together, will go from 21 to 43, according to PTI. Gujarat Samachar reported that the 21 today are 7 long-haul and 14 short-haul, and that the April 2027 schedule has 16 long-haul and 27 short-haul. PTI did not say what period the 21 and 43 cover. Fadnavis gave different figures: destinations served from Mumbai rising from 3 to 21, and services from 24 to 168, according to PTI.",
+      "Fadnavis's figures line up roughly with the route table in Air India's release. It lists 21 routes. Three of them, London Heathrow, Newark and Dhaka, already have service in the table, with 24 operations between them. Under the plan, the 21 routes have 174 operations, by FlightQuant's count of the table. The table gives no unit for the operations, and the 174 total is FlightQuant's sum, not an Air India figure. The table does not include Air India's other current Mumbai long-haul flights, such as New York JFK.",
+      "Most of the new flying starts on April 10, 2027. That date covers London (going from 14 to 21), Newark (3 to 7) and Dhaka (7 to 14), plus new widebody service to Paris, Amsterdam, Melbourne, Hong Kong, Manila, Tel Aviv, Zurich and Milan Malpensa. On the narrowbody side, Phuket, Kathmandu and Kuala Lumpur get 14 operations each, and Bali, Hanoi and Ho Chi Minh City get 7 each. Sydney, Manchester, Munich and Johannesburg are listed for Q2 FY28. The widebody routes will use 787s, 777s and A350s, and the narrowbody routes A320-family jets, according to the table.",
+      "Before then, Air India's Mumbai-New York flights get newer jets. From Jan. 9, 2027, a Boeing 787-9 will fly all 10 weekly Mumbai-New York flights, seven to JFK and three to Newark, with premium economy seats, Gujarat Samachar reported.",
+      "Airspace is part of the reason. Pakistan's airspace remains closed to Indian carriers, so westbound flights from Delhi have to fly longer detours, One Mile at a Time noted. Free Press Journal reported that Mumbai and Bengaluru have been less affected by airspace closures than Delhi. Under the new split, Mumbai gets more westbound flights to Europe, the US and Canada, and Delhi focuses more on eastbound markets such as Japan, South Korea, China, Australia and Malaysia, Free Press Journal reported. Air India will not stop flying from Delhi to Europe and the Americas, it said. CEO Tewolde Gebremariam said most of the expansion will be to Europe.",
+      "Air India's leaders insisted Delhi is not being cut. \"This is possible not because we are reducing the load in Delhi but because we are getting new modern aircraft,\" Chandrasekaran said, according to PTI. Fadnavis said moving the main operational hub back to Mumbai should not be read as Delhi losing importance. In the release quoted by One Mile at a Time, Gebremariam said \"Mumbai is one of India's largest international aviation markets\" and that Air India is \"building the capacity to develop Mumbai as a major international hub alongside Delhi.\" One Mile at a Time's Ben Schlappig wrote that he expects substantial Delhi cutbacks if the plan goes ahead, which Air India has not said.",
+      "The new aircraft are the key. Air India said 13 new widebodies joined its fleet in 2026 and 12 more are expected in 2027, according to the release as published by One Mile at a Time. The expansion also comes as the Adani Group rebuilds the older terminal at Mumbai's Chhatrapati Shivaji Maharaj International Airport, which has moved some traffic to the new Navi Mumbai airport. Chandrasekaran said Air India will keep operating from Mumbai airport, PTI reported."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Air India's planned international routes from Mumbai, operations now and under the plan. The release does not state a unit; widebody routes use 787/777/A350, narrowbody routes A320-family. Source: Air India release of Dec. 24, 2026, as published by One Mile at a Time.",
+          "headers": ["Destination", "Aircraft", "Now", "Planned", "Start"],
+          "rows": [
+            ["London Heathrow", "Widebody", "14", "21", "Apr. 10, 2027"],
+            ["Newark", "Widebody", "3", "7", "Apr. 10, 2027"],
+            ["Paris CDG", "Widebody", "-", "7", "Apr. 10, 2027"],
+            ["Amsterdam", "Widebody", "-", "7", "Apr. 10, 2027"],
+            ["Melbourne", "Widebody", "-", "7", "Apr. 10, 2027"],
+            ["Hong Kong", "Widebody", "-", "7", "Apr. 10, 2027"],
+            ["Manila", "Widebody", "-", "7", "Apr. 10, 2027"],
+            ["Tel Aviv", "Widebody", "-", "5", "Apr. 10, 2027"],
+            ["Zurich", "Widebody", "-", "4", "Apr. 10, 2027"],
+            ["Milan Malpensa", "Widebody", "-", "4", "Apr. 10, 2027"],
+            ["Sydney", "Widebody", "-", "7", "Q2 FY28"],
+            ["Manchester", "Widebody", "-", "5", "Q2 FY28"],
+            ["Munich", "Widebody", "-", "5", "Q2 FY28"],
+            ["Johannesburg", "Widebody", "-", "4", "Q2 FY28"],
+            ["Dhaka", "Narrowbody", "7", "14", "Apr. 10, 2027"],
+            ["Phuket", "Narrowbody", "-", "14", "Apr. 10, 2027"],
+            ["Kathmandu", "Narrowbody", "-", "14", "Apr. 10, 2027"],
+            ["Kuala Lumpur", "Narrowbody", "-", "14", "Apr. 10, 2027"],
+            ["Bali", "Narrowbody", "-", "7", "Apr. 10, 2027"],
+            ["Hanoi", "Narrowbody", "-", "7", "Apr. 10, 2027"],
+            ["Ho Chi Minh City", "Narrowbody", "-", "7", "Apr. 10, 2027"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "This is possible not because we are reducing the load in Delhi but because we are getting new modern aircraft.",
+          "attribution": "N. Chandrasekaran",
+          "role": "Chairman, Tata Sons (Air India's owner), per PTI"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Air India's Mumbai timeline",
+          "items": [
+            { "date": "Dec. 24, 2026", "title": "Mumbai expansion announced", "detail": "Chandrasekaran and Fadnavis present the plan at a Mumbai press conference." },
+            { "date": "Jan. 9, 2027", "title": "787-9 takes over Mumbai-New York", "detail": "All 10 weekly flights, 7 to JFK and 3 to Newark, per Gujarat Samachar." },
+            {
+              "date": "Apr. 10, 2027",
+              "title": "17 routes start or grow",
+              "detail": "Includes Paris, Amsterdam, Melbourne, Hong Kong, Zurich, Milan, Tel Aviv, Manila and six Asian narrowbody routes."
+            },
+            { "date": "Q2 FY28", "title": "Second wave", "detail": "Sydney, Manchester, Munich and Johannesburg, per Air India's table." }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "An Air India Airbus A350-900, one of the widebody types the airline lists for its new Mumbai routes. Photo: kitmasterbloke, CC BY 4.0, via Wikimedia Commons.",
+          "caption": "An Air India Airbus A350-900, one of the widebody types the airline lists for its new Mumbai routes. Photo: kitmasterbloke, CC BY 4.0, via Wikimedia Commons.",
+          "source": "kitmasterbloke / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VT-JRF_-_Airbus_A350-941_-_Air_India_LHR_200326.jpg",
+          "src": "/images/news/fig/air-india-plans-to-more-than-double-its-international-flights-from-mumbai-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "One Mile at a Time: Air India's Mumbai expansion, with Air India's route table (Dec. 24, 2026)", "url": "https://onemileatatime.com/news/air-india-mumbai-expansion/" },
+      {
+        "label": "The Pioneer (PTI): Air India plans major international expansion from Mumbai in April (Dec. 24, 2026)",
+        "url": "https://dailypioneer.com/business/air-india-double-international-flights-mumbai-april-2027"
+      },
+      {
+        "label": "Gujarat Samachar: Air India expands Mumbai international network to 43 flights (Dec. 24, 2026)",
+        "url": "https://english.gujaratsamachar.com/news/national/air-india-expands-mumbai-international-network-to-43-flights-13-new-aircraft-expected-in-2027-93768850427"
+      },
+      {
+        "label": "Free Press Journal: Air India bets on Mumbai, Delhi and Bengaluru as multi-hub strategy (Dec. 24, 2026)",
+        "url": "https://www.freepressjournal.in/business/air-india-says-23000-crore-equity-infusion-enough-to-fund-growth-bets-on-mumbai-delhi-and-bengaluru-as-multi-hub-strategy"
+      }
+    ],
+    "imageCredit": {
+      "author": "S5A-0043",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:(GBR-London)_Air_India_Boeing_787-9_VT-TSE_@_EGLL_2025-06-17.jpg"
+    }
+  },
+  {
+    "slug": "qantas-starts-first-sydney-las-vegas-nonstop-dec-29-on-a-236-seat-787-9",
+    "title": "Qantas Starts First Sydney-Las Vegas Nonstop Dec. 29 on a 236-Seat 787-9",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-24T11:51:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/qantas-starts-first-sydney-las-vegas-nonstop-dec-29-on-a-236-seat-787-9.jpg",
+    "imageAlt": "A Qantas Boeing 787-9 Dreamliner, registration VH-ZNC, at Sydney Airport",
+    "excerpt": "Qantas flies its first Sydney-Las Vegas nonstop on Dec. 29, the first scheduled flight between Australia and Las Vegas. The seasonal Boeing 787-9 service runs three times a week until March 12, 2027, and the return takes about 15 hours 15 minutes.",
+    "keyTakeaways": [
+      "QF55 leaves Sydney at 9 p.m. and lands in Las Vegas at 3:55 p.m. the same day. QF56 leaves Las Vegas at 8:20 p.m. and lands in Sydney at 6:35 a.m. two days later, about 15 hours 15 minutes.",
+      "The route runs three times a week from Dec. 29, 2026 to March 12, 2027 on a 236-seat Boeing 787-9 with 42 business, 28 premium economy and 166 economy seats.",
+      "Las Vegas is Qantas' 101st international destination and its eighth city in the Americas.",
+      "More than 250,000 Australians visit Las Vegas each year, according to the Las Vegas Convention and Visitors Authority, which says Australia is its top international market without a nonstop."
+    ],
+    "body": [
+      "Qantas starts its first nonstop flights between Sydney and Las Vegas on Tuesday, Dec. 29, 2026. It is the first scheduled nonstop between Australia and Las Vegas, according to the release Qantas and the Las Vegas Convention and Visitors Authority (LVCVA) issued on Feb. 25, 2026, when the route was announced. The service is seasonal and runs until March 12, 2027.",
+      "Flight QF55 leaves Sydney at 9 p.m. and lands at Las Vegas Harry Reid International at 3:55 p.m. local time the same day, a flight of just under 14 hours, Time Out Sydney reported. The return, QF56, leaves Las Vegas at 8:20 p.m. and lands in Sydney at 6:35 a.m. two days later. The release puts that leg at about 15 hours 15 minutes. The route covers about 7,720 miles (12,420 km), according to Simple Flying.",
+      "The flights operate three times a week. The LVCVA's copy of the release lists Tuesdays, Thursdays and Sundays, while Time Out Sydney lists Tuesdays, Fridays and Sundays. March 12, 2027, the last scheduled date, is a Friday. Travelers should check the days in Qantas' booking system.",
+      "Qantas will use a Boeing 787-9 with 236 seats: 42 in business, 28 in premium economy and 166 in economy, according to Simple Flying, which cited Cirium schedule data. The nonstop saves up to five hours compared with connecting through another US city, the release said. Simple Flying noted that until now Qantas customers reached Las Vegas by connecting in Los Angeles or Dallas/Fort Worth.",
+      "Las Vegas becomes Qantas' 101st international destination and its eighth city in North and South America, after Los Angeles, San Francisco, Honolulu, Dallas, New York, Vancouver and Santiago, according to the release. Qantas International CEO Cam Wallace said the airline's seasonal routes to Rome and Sapporo had shown \"there's real demand for seasonal services to destinations people want to visit at certain times of year.\"",
+      "The LVCVA says Australia is its second-largest overseas market and its top international market without a nonstop flight. LVCVA president Steve Hill said \"More than 250,000 Australians visit each year.\" Clark County Director of Aviation James C. Chrisley said the route builds on three years of National Rugby League charter flights to Las Vegas. The release listed round-trip economy fares from USD 999 during an introductory sale that ended in March 2026.",
+      "Simple Flying described the route as timed for the southern summer peak. Qantas has not announced dates beyond March 12, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Qantas Sydney-Las Vegas schedule, Dec. 29, 2026 to March 12, 2027, local times. Sources: Qantas/LVCVA release (Feb. 25, 2026), Time Out Sydney, Simple Flying.",
+          "headers": ["Flight", "Route", "Departs", "Arrives", "Flight time"],
+          "rows": [
+            ["QF55", "Sydney-Las Vegas", "9:00 p.m.", "3:55 p.m. same day", "Just under 14 hours"],
+            ["QF56", "Las Vegas-Sydney", "8:20 p.m.", "6:35 a.m., two days later", "About 15 h 15 min"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Las Vegas becomes our 101st international destination and is a great example of how we're using that capability.",
+          "attribution": "Cam Wallace",
+          "role": "CEO, Qantas International"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Qantas Sydney-Las Vegas dates",
+          "items": [
+            { "date": "Feb. 25, 2026", "title": "Route announced", "detail": "Qantas and the LVCVA announce the first Australia-Las Vegas nonstop." },
+            { "date": "Dec. 29, 2026", "title": "First QF55 from Sydney", "detail": "Boeing 787-9, three flights a week." },
+            { "date": "March 12, 2027", "title": "Last scheduled flight of the season", "detail": "No dates announced beyond this." }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "A Qantas Boeing 787-9, the type scheduled for the Sydney-Las Vegas flights. Photo: Alan Wilson, CC BY-SA 4.0, via Wikimedia Commons.",
+          "caption": "A Qantas Boeing 787-9, the type scheduled for the Sydney-Las Vegas flights. Photo: Alan Wilson, CC BY-SA 4.0, via Wikimedia Commons.",
+          "source": "Alan Wilson / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_%E2%80%98VH-ZNA%E2%80%99_QANTAS.jpg",
+          "src": "/images/news/fig/qantas-starts-first-sydney-las-vegas-nonstop-dec-29-on-a-236-seat-787-9-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Las Vegas Convention and Visitors Authority: Qantas makes history with first-ever direct flights from Australia to Las Vegas (Feb. 25, 2026)",
+        "url": "https://press.lvcva.com/news-releases/qantas-makes-history-with-first-ever-direct-flights-from-australia-to-las-vegas/s/6bd990f0-b676-41c0-9a74-c9cab96afbe5"
+      },
+      { "label": "Simple Flying: Qantas launches new 15-hour nonstop route in 5 days (Dec. 24, 2026)", "url": "https://simpleflying.com/qantas-launches-new-15-hour-nonstop-route-in-5-days/" },
+      {
+        "label": "Time Out Sydney: Qantas is launching direct Sydney to Las Vegas flights (July 30, 2026)",
+        "url": "https://www.timeout.com/sydney/news/qantas-is-launching-direct-sydney-to-las-vegas-flights-073026"
+      }
+    ],
+    "imageCredit": {
+      "author": "Bidgee",
+      "license": "CC BY-SA 3.0 au",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/au/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qantas_(VH-ZNC)_Boeing_787-9_Dreamliner_at_Sydney_Airport_(3).jpg"
+    }
   }
 ]
