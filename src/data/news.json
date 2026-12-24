@@ -13153,7 +13153,9 @@
       {
         "label": "Alaska Airlines: Statement on Dec. 20 Seattle snowstorm (updated Dec. 21, 2026)",
         "url": "https://news.alaskaair.com/on-the-record/alaska-airlines-statement-on-dec-20-seattle-snowstorm/"
-      }
+      },
+      { "label": "Port of Seattle Commission statement (Dec. 23)", "url": "https://www.portseattle.org/news/statement-1220-snowstorm-port-seattle-commission" },
+      { "label": "Port of Seattle: Q&A About the Dec. 20 Snow Event", "url": "https://www.portseattle.org/news/qa-about-dec-20-snow-event" }
     ],
     "imagePrompt": "News photograph at dusk of several narrowbody passenger jets in plain white paint without markings parked nose-to-tail on a snow-covered airport taxiway, heavy snow falling, cabin window lights glowing, a single yellow snowplow working in the foreground, a distant terminal with lit jet bridges in the background, natural colour, 16:9, no text, no logos, no people visible",
     "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true },
@@ -13170,6 +13172,10 @@
       {
         "date": "2026-12-22",
         "text": "The FAA has sent a safety inspector to Sea-Tac to review the airport's weather response plans, Transportation Secretary Sean Duffy said in a social media post, according to KOMO, which reported that hundreds of passengers were stuck on grounded aircraft for up to 9 and a half hours. Duffy did not say whether the review could lead to enforcement. The Port of Seattle told KOMO the airport had been told to prepare for one-tenth of an inch of snow but received 5 inches; the National Weather Service said its briefings and daily calls with Sea-Tac began Dec. 14 and covered potential snow. Live and Let's Fly, citing KIRO Newsradio, reported that one passenger flying to Washington, D.C. boarded an Alaska flight at about 2 p.m. Sunday and did not get off until midnight, about 10 hours later, and that officials said snow made it unsafe for shuttle buses to reach some aircraft. Alaska's own newsroom statement said it had canceled more than 600 flights since Dec. 20 as of 6:30 p.m. Pacific on Dec. 21, and that its flexible travel policy now covers Seattle travel from Dec. 20 through Dec. 22."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "The Port of Seattle Commission apologized in a Dec. 23 statement. \"On behalf of the Port, we apologize to all who were affected,\" it said, noting travelers who endured \"extended waits onboard aircraft.\" After the holiday period, airport leaders will hold a post-event review with airlines, the FAA and other partners and share the results publicly, the commission said, adding that it has approved more than $12 million in snow and ice investments since 2022. The Port also revised its Dec. 21 statement: the peak equipment count it first gave as 14 now reads 28, with a note that the figure was edited to reflect equipment actually in service. Neither statement addresses the FAA inspector's review."
       }
     ]
   },
@@ -15175,9 +15181,17 @@
         "url": "https://news.alaskaair.com/destinations/alaska-airlines-inaugurates-nonstop-service-between-san-diego-and-washington-dc/"
       },
       { "label": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613 (Dec. 16, 2026)", "url": "https://clerk.house.gov/Votes/2026367" },
-      { "label": "Congressional Record: Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm" }
+      { "label": "Congressional Record: Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm" },
+      { "label": "The Points Guy", "url": "https://thepointsguy.com/news/washington-reagan-national-airport-frontier-airlines-slots-ruling" },
+      { "label": "One Mile at a Time", "url": "https://onemileatatime.com/news/court-throws-out-dca-slot-awards-dot-start-over/" }
     ],
-    "imageCredit": { "author": "Lance Cheung", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines,_Boeing_737-890,_N562AS.jpg" }
+    "imageCredit": { "author": "Lance Cheung", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines,_Boeing_737-890,_N562AS.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-24",
+        "text": "Frontier said it was \"pleased that the D.C. Circuit has ruled unanimously in our favor\" and that it looks forward to offering daily nonstop service between Reagan National and San Juan, Puerto Rico, according to The Points Guy. An Alaska spokesperson told the outlet the airline was \"disappointed\" in the decision, and a DOT spokesperson did not respond to a request for comment. DOT has not said when it will run a new allocation or what happens to the five routes now flying under the vacated order. One Mile at a Time wrote that it was unclear whether those routes would be suspended during the redo or only once new awards are made."
+      }
+    ]
   },
   {
     "slug": "avelo-flight-attendants-ratify-first-contract-with-93-vote-after-4-years",
@@ -17567,6 +17581,12 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_of_LaGuardia_Airport_(October_2023)_03.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-24",
+        "text": "As of 11:07 a.m. ET, the FAA's NAS Status feed showed JFK's wind ground stop extended to 11:45 a.m. and LaGuardia's still running to noon, with LaGuardia departure delays of 1 hour 46 minutes to 2 hours. Newark's ground stop was no longer listed; in its place, a wind ground delay program showed an average delay of 3 hours 36 minutes and a maximum of 11 hours 25 minutes, and thunderstorms were causing Newark departure delays of about an hour. Teterboro had wind departure delays of 46 minutes to 1 hour. Nationally, FlightAware counted 424 cancellations and 2,177 delays for flights within, into or out of the U.S. at 11 a.m. ET, NBC News reported."
+      }
+    ]
   }
 ]
