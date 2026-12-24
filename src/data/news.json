@@ -17705,7 +17705,13 @@
       {
         "label": "ABC7 New York: Holiday travel rush at NY, NJ airports and crossings (Dec. 22)",
         "url": "https://abc7ny.com/post/holiday-travel-2026-busiest-days-nyc-airports-bridges-tunnels/20184157/"
-      }
+      },
+      { "label": "FAA ATCSCC Advisory 076: EWR ground delay program, ground stop canceled (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=76" },
+      { "label": "FAA ATCSCC Advisory 080: JFK ground delay program, ground stop canceled (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=80" },
+      { "label": "FAA ATCSCC Advisory 087: JFK ground delay program revision (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=87" },
+      { "label": "FAA ATCSCC Advisory 083: LGA ground delay program canceled (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=83" },
+      { "label": "FAA ATCSCC Advisory 084: Operations plan (Dec. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12242026&advn=84" },
+      { "label": "CBS New York: Weather in N.Y., N.J. creating holiday travel headaches", "url": "https://www.cbsnews.com/newyork/news/weather-nyc-nj-state-of-emergency-airport-christmas-eve-storm/" }
     ],
     "imageCredit": {
       "author": "DiscoA340",
@@ -17717,6 +17723,10 @@
       {
         "date": "2026-12-24",
         "text": "As of 11:07 a.m. ET, the FAA's NAS Status feed showed JFK's wind ground stop extended to 11:45 a.m. and LaGuardia's still running to noon, with LaGuardia departure delays of 1 hour 46 minutes to 2 hours. Newark's ground stop was no longer listed; in its place, a wind ground delay program showed an average delay of 3 hours 36 minutes and a maximum of 11 hours 25 minutes, and thunderstorms were causing Newark departure delays of about an hour. Teterboro had wind departure delays of 46 minutes to 1 hour. Nationally, FlightAware counted 424 cancellations and 2,177 delays for flights within, into or out of the U.S. at 11 a.m. ET, NBC News reported."
+      },
+      {
+        "date": "2026-12-24",
+        "text": "FAA advisories show the wind ground stops gave way to arrival delay programs by midday. Newark's stop was canceled at 10:56 a.m. ET, replaced by a program through 11:59 p.m. with an average delay of 216 minutes. JFK's stop was canceled at 11:30 a.m.; by 12:19 p.m. its program showed an average delay of 93 minutes and a maximum of 243, and CBS New York reported JFK's stop lifted. The FAA canceled LaGuardia's delay program at 11:44 a.m., and its noon operations plan said LaGuardia's ground stop had also been purged. At 11:30 a.m., ABC7 New York counted 77 cancellations at LaGuardia, 21 at JFK and eight at Newark."
       }
     ]
   }
