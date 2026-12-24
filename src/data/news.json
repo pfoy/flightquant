@@ -13180,6 +13180,11 @@
       {
         "label": "The Bulkhead Seat: Alaska Airlines Cuts Five Routes and Restores San Francisco to Newark Service (Dec. 20, 2026)",
         "url": "https://thebulkheadseat.com/alaska-airlines-cuts-five-routes-and-restores-san-francisco-to-newark-service/"
+      },
+      { "label": "AeroRoutes: Alaska Resumes San Francisco – Newark From July 2027 (Dec. 23, 2026)", "url": "https://www.aeroroutes.com/eng/261223-asjul27ewr" },
+      {
+        "label": "Alaska Airlines newsroom: From Idaho roots to Island routes, inaugural Boise-Honolulu flight (Dec. 22, 2026)",
+        "url": "https://news.alaskaair.com/community/from-idaho-roots-to-island-routes-potatoes-ride-alaskas-inaugural-boise-honolulu-flight-to-hawai%ca%bbi-foodbank/"
       }
     ],
     "imageCredit": {
@@ -13187,7 +13192,13 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:2021-10-11_06_51_18_Alaska_Airlines,_Southwest_Airlines_and_United_Airlines_jets_at_Kona_International_Airport_in_Kalaoa,_Hawaii_County,_Hawaii.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-24",
+        "text": "Alaska is putting a transcontinental route back from San Francisco even as the Hawaii flights from San Jose and Sacramento go. According to AeroRoutes on Dec. 23, Alaska will resume San Francisco-Newark on July 15, 2027, after a 13-month gap, with two daily Boeing 737-900ER round trips. Alaska is also adding Hawaii service from smaller cities elsewhere: its newsroom said on Dec. 22 that daily seasonal Boise-Honolulu flights began on Dec. 17 and run through March 21, 2027, and that Spokane-Honolulu began on Dec. 19. Alaska has not commented publicly on the San Jose and Sacramento cuts."
+      }
+    ]
   },
   {
     "slug": "delta-waives-fare-differences-at-37-airports-ahead-of-dec-23-24-storm",
@@ -16358,5 +16369,76 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N838AA_-_Boeing_787-9_Dreamliner_-_American_Airlines_(47726827191).jpg"
     }
+  },
+  {
+    "slug": "downed-power-line-leaves-raleigh-durham-terminal-1-dark-for-over-3-hours",
+    "title": "Downed Power Line Leaves Raleigh-Durham Terminal 1 Dark for Over 3 Hours",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T07:40:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/downed-power-line-leaves-raleigh-durham-terminal-1-dark-for-over-3-hours.jpg",
+    "imageAlt": "Inside Terminal 1 at Raleigh-Durham International Airport: an escalator beside a tall colored-glass art wall and an All Gates sign over the passage to security",
+    "excerpt": "A downed power line knocked out power to Raleigh-Durham International Airport on Wednesday evening, Dec. 23, leaving most of Terminal 1 dark from about 7:30 p.m. until its lights came back around 10:45 p.m. The airport ran on generators, and officials said security screening, baggage systems and flights kept running.",
+    "keyTakeaways": [
+      "The outage began around 7:30 p.m. ET on Dec. 23; Duke Energy's outage map first showed it at 7:25 p.m., according to WBTV.",
+      "Terminal 1's overhead lights came back around 10:45 p.m. on generator power, according to WRAL and Spectrum News; Duke Energy had said full restoration could take until 4:30 a.m. Thursday.",
+      "Duke Energy said a downed power line, likely from a tree falling in the day's rain and wind, caused the outage, WRAL reported.",
+      "FlightAware showed about 160 delays and 3 cancellations at RDU on Wednesday, a stormy day nationally; no outlet tied a specific number of them to the outage."
+    ],
+    "body": [
+      "Most of Terminal 1 at Raleigh-Durham International Airport (RDU) went dark on Wednesday evening, Dec. 23, in the middle of busy holiday travel. The outage began around 7:30 p.m. ET, and Terminal 1's overhead lights came back on around 10:45 p.m. while the airport ran on generator power, according to WRAL and Spectrum News. Airport officials said flights were not disrupted. Terminal 1 is home to Southwest, Alaska, Avelo, Breeze and Sun Country, according to RDU's airline directory.",
+      "Duke Energy's outage map first showed the outage at 7:25 p.m., listing Terminals 1 and 2, WBTV reported. ABC11 reported that the lights went out in Terminal 2 at about 7:30 p.m. but came back within minutes there, while much of Terminal 1 stayed dark far longer. WRAL reported that, according to an airport spokesperson, Terminal 2 and flight schedules were not affected.",
+      "Duke Energy spokesperson Jeff Brooks told WRAL that a downed power line caused the outage, likely from a tree that fell in Wednesday's rain and wind. Earlier in the evening Brooks said crews were still working to determine the cause, and WRAL reported that the repair was harder because the equipment sits on the secure side of the airport. ABC11 reported that Duke Energy said downed trees took out power lines near the airport and that crews were rerouting power while they repaired the lines.",
+      "Duke Energy's restoration estimate moved during the night. The utility first projected power back by 10 p.m., WRAL reported, and WBTV cited a window of 10 p.m. to 11 p.m. Duke later said full restoration could take until 4:30 a.m. Thursday. The terminal's lights returned on generator power before that, and RDU said it expected normal operations Thursday morning.",
+      "The airport said in a statement to WBTV that most systems were working and that there were no impacts to flights. Officials told Spectrum News that security screening and baggage handling systems kept running, and RDU sent extra staff with flashlights to Terminal 1 to help travelers.",
+      "Travelers still felt it. WRAL reported waits at baggage claim, at security and on the tarmac, with some people using flashlights to find their bags and no lighting at the Terminal 1 curb for pickups and drop-offs. One traveler told WRAL they waited more than 30 minutes at baggage claim, and another said they sat on the tarmac for over an hour. Passenger Joel Capelle told ABC11 that passengers were held on the plane \"for another 50 minutes\" after landing because the terminal had lost power. \"We got off and it was just eerie just walking through,\" Capelle said.",
+      "The outage hit on a stormy day for air travel. FlightAware showed 156 delays and 3 cancellations at RDU as of 9 p.m. Wednesday, mostly on Southwest and American flights, WBTV reported, while Spectrum News put the day's total at about 160 delays. American flies from Terminal 2, and neither the airport nor any outlet said how many of those delays were caused by the power loss rather than weather elsewhere in the network. Charlotte Douglas logged more than 600 delays on Wednesday, according to WBTV.",
+      "RDU had not posted a notice about the outage in the newsroom on its website as of Thursday morning, and ABC11 said the airport had not answered its questions about the effects."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": { "text": "Most systems are up and running with no impacts to flights.", "attribution": "Raleigh-Durham International Airport", "role": "Statement to WBTV, Dec. 23, 2026" }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "RDU Terminal 1 outage timeline, Wednesday, Dec. 23 to Thursday, Dec. 24, 2026 (Eastern Time). Sources: WBTV, WRAL, ABC11, Spectrum News.",
+          "headers": ["Time (ET)", "What happened", "Source"],
+          "rows": [
+            ["7:25 p.m.", "Duke Energy outage map shows outage at RDU", "WBTV"],
+            ["About 7:30 p.m.", "Lights go out; Terminal 2 back within minutes", "ABC11, WRAL"],
+            ["Evening", "Duke projects power back by 10 p.m.", "WRAL"],
+            ["9 p.m.", "FlightAware: 156 delays, 3 cancellations at RDU", "WBTV"],
+            ["Later", "Duke says full restoration could take until 4:30 a.m.", "WRAL"],
+            ["About 10:45 p.m.", "Terminal 1 lights back on generator power", "WRAL, Spectrum News"],
+            ["Thursday morning", "RDU expects normal operations", "WRAL"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Airlines by terminal at RDU. Source: rdu.com airline directory, Dec. 24, 2026.",
+          "headers": ["Terminal", "Airlines"],
+          "rows": [
+            ["Terminal 1 (outage)", "Alaska, Avelo, Breeze, Southwest, Sun Country"],
+            ["Terminal 2", "American, Delta, United, JetBlue, Frontier and 9 others"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "WRAL: Power outage at RDU Airport catches holiday travelers off guard (Dec. 24, 2026)", "url": "https://www.wral.com/news/local/rdu-airport-power-outage-december-2026/" },
+      {
+        "label": "WBTV: Power outage reported at Raleigh-Durham airport amid wet weather, busy holiday travel (Dec. 23, 2026)",
+        "url": "https://wbtv.com/2026/12/24/power-outage-reported-raleigh-durham-airport-amid-wet-weather-busy-holiday-travel"
+      },
+      { "label": "ABC11 (WTVD): Power restored at RDU after outage disrupts travel (Dec. 24, 2026)", "url": "https://abc11.com/post/power-restored-rdu-outage-disrupts-travel/20192358/" },
+      { "label": "Spectrum News: Outage at RDU leaves travelers in the dark (Dec. 23, 2026)", "url": "https://spectrumlocalnews.com/nc/charlotte/news/2026/12/24/rdu-airport-power-outage-" },
+      { "label": "Raleigh-Durham International Airport: Airlines directory", "url": "https://www.rdu.com/airlines/" }
+    ],
+    "imageCredit": { "author": "Alexisrael", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:RDU_Terminal_1.jpg" }
   }
 ]
