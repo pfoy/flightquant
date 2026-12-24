@@ -1,5 +1,202 @@
 [
   {
+    "slug": "air-canada-jet-strikes-air-new-zealand-plane-at-yvr-canceling-nz23",
+    "title": "Air Canada Jet Strikes Air New Zealand Plane at YVR, Canceling NZ23",
+    "excerpt": "A London-bound Air Canada aircraft struck an Air New Zealand jet while pushing back at Vancouver International Airport late Dec. 23, forcing the cancellation of Auckland-bound Flight NZ23 with zero injuries.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T11:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/air-canada-jet-strikes-air-new-zealand-plane-at-yvr-canceling-nz23.jpg",
+    "imageAlt": "Vancouver International Airport terminal and ramp",
+    "keyTakeaways": [
+      "An Air Canada aircraft pushing back for a London flight made contact with an Air New Zealand plane at Vancouver International Airport (YVR) late on Dec. 23, 2026.",
+      "Air New Zealand deplaned all passengers on Auckland-bound Flight NZ23 so engineers could inspect the airframe, ultimately canceling the departure.",
+      "YVR officials confirmed zero injuries were reported and broader airport operations were not disrupted.",
+      "Both carriers worked overnight into Christmas Eve to rebook stranded long-haul holiday passengers."
+    ],
+    "body": [
+      "Air New Zealand canceled its nonstop Vancouver-to-Auckland Flight NZ23 late on Wednesday, Dec. 23 after an Air Canada aircraft struck the jet while pushing back from a neighboring gate at Vancouver International Airport (YVR), according to CBC News.",
+      "A YVR spokesperson confirmed the ground contact involved a London-bound Air Canada jet during pushback and the parked Air New Zealand widebody. All passengers aboard both aircraft deplaned safely with no injuries reported, and airport officials said broader terminal and runway operations at YVR were unaffected.",
+      "In a cancellation notice emailed to NZ23 customers, Air New Zealand said passengers had to disembark so its engineering team could assess the damage, adding that the required safety inspection could not be completed in time for the scheduled long-haul departure.",
+      "With the contact occurring on the night before Christmas Eve, both airlines began rebooking displaced transpacific and transatlantic travelers across peak-season flights where spare widebody seats are scarce."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Vancouver International Airport (YVR) Ground Contact Summary (Dec. 23, 2026)",
+          "headers": ["Detail", "Confirmed Information"],
+          "rows": [
+            [
+              "Location & Timing",
+              "Vancouver International Airport (YVR), late evening Dec. 23, 2026"
+            ],
+            [
+              "Aircraft Involved",
+              "London-bound Air Canada jet pushing back and Air New Zealand Flight NZ23 (YVR-AKL)"
+            ],
+            [
+              "Operational Impact",
+              "NZ23 passengers deplaned for engineering inspection; flight canceled"
+            ],
+            [
+              "Safety & Airport Status",
+              "Zero injuries reported; broader YVR airport operations unaffected"
+            ]
+          ],
+          "footnote": "Source: Vancouver International Airport (YVR) and Air New Zealand statements via CBC News (Dec. 24, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBC News: Air Canada plane hits Auckland-bound flight at YVR, forcing cancellation (Dec. 24, 2026)",
+        "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-flight-to-new-zealand-cancelled-following-contact-made-9.7474094"
+      }
+    ],
+    "tags": ["Air Canada", "Air New Zealand", "Vancouver Airport", "YVR", "Ground Collision", "Holiday Travel"],
+    "imageCredit": {
+      "author": "Guerinf",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A%C3%A9roport_de_Vancouver_(1).jpg"
+    }
+  },
+  {
+    "slug": "spanish-carrier-plus-ultra-cuts-648-jobs-or-95-percent-of-staff",
+    "title": "Spanish Carrier Plus Ultra Cuts 648 Jobs, or 95% of Workforce",
+    "excerpt": "Spanish long-haul airline Plus Ultra began notifying 648 workers, roughly 95% of its staff, of layoffs running through June 2027 after collective dismissal talks collapsed, prompting a Sepla union challenge.",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-24T11:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/spanish-carrier-plus-ultra-cuts-648-jobs-or-95-percent-of-staff.jpg",
+    "imageAlt": "Adolfo Suarez Madrid-Barajas Airport terminal in Spain",
+    "keyTakeaways": [
+      "Plus Ultra is executing a collective redundancy plan (ERE) cutting 648 positions, roughly 95% of its workforce, across a six-month window through June 2027.",
+      "The layoffs span 211 cabin crew and pursers, 161 central services staff, 112 pilots, 93 fixed-term seasonal workers, and 51 Madrid-Barajas ground staff.",
+      "Consultations with employee representatives ended without an agreement after the negotiating committee unanimously rejected management's proposal.",
+      "Spain's pilots' union Sepla criticized the email notification process and announced legal action to challenge the layoffs and protect severance claims."
+    ],
+    "body": [
+      "Spanish long-haul airline Plus Ultra has begun issuing individual layoff notices to 648 employees, representing roughly 95% of its workforce, after collective redundancy negotiations with labor representatives collapsed without an agreement, according to International Business Times.",
+      "The collective dismissal plan, known in Spain as an ERE, follows weeks of failed consultations in which the employee negotiating committee unanimously rejected management's proposal. The final tally of 648 affected staff reflects a slight reduction from the initial 663-person scope after 15 workers exited voluntarily during talks.",
+      "Across departments, the cuts sweep through nearly every operating unit of the Madrid-based carrier: 211 cabin crew members and pursers, 161 central services employees, 112 pilots, 93 fixed-term seasonal workers, and 51 ground staff stationed at Adolfo Suarez Madrid-Barajas Airport (MAD).",
+      "Plus Ultra set a six-month implementation window running from December 2026 through June 2027 and began notifying workers via standard email. Spain's pilots' union Sepla challenged both the notification method and the lack of precise termination dates, announcing legal action to contest the redundancy plan and safeguard unpaid wages and severance."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Plus Ultra Collective Layoffs (ERE) by Employee Group",
+          "categories": ["Cabin Crew & Pursers", "Central Services", "Pilots", "Seasonal / Fixed-Term", "Madrid-Barajas Ground Staff"],
+          "series": [
+            {
+              "name": "Affected Employees",
+              "data": [211, 161, 112, 93, 51]
+            }
+          ],
+          "footnote": "Department figures reported in Plus Ultra ERE (648 total affected across Dec. 2026 - June 2027). Source: International Business Times."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Plus Ultra Collective Dismissal (ERE) Key Terms & Status",
+          "headers": ["Item", "Verified Detail"],
+          "rows": [
+            [
+              "Total Workforce Cut",
+              "648 employees (~95% of staff; down from 663 after 15 voluntary exits)"
+            ],
+            ["Execution Window", "6 months (December 2026 through June 2027)"],
+            [
+              "Negotiation Outcome",
+              "Talks ended without agreement; committee unanimously rejected plan"
+            ],
+            [
+              "Union Response",
+              "Sepla pilots' union preparing legal challenge over process and severance"
+            ]
+          ],
+          "footnote": "Source: International Business Times (Dec. 22, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "International Business Times: Plus Ultra notifies 648 employees of layoffs after collective dismissal talks fail (Dec. 22, 2026)",
+        "url": "https://mx.ibtimes.com/plus-ultra-lays-off-648-employees-8374"
+      }
+    ],
+    "tags": ["Plus Ultra", "Spain Aviation", "Airline Layoffs", "Sepla", "Madrid-Barajas", "Airline Finance"],
+    "imageCredit": {
+      "author": "Draceane",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Madrid-Barajas,_2025_(01).jpg"
+    }
+  },
+  {
+    "slug": "swiss-a330-300-diverts-to-baku-with-220-aboard-after-pilot-falls-ill",
+    "title": "SWISS A330-300 Diverts to Baku With 220 Aboard After Pilot Falls Ill",
+    "excerpt": "Swiss International Air Lines Flight LX147 from Delhi to Zurich diverted safely to Baku on Dec. 23 with 220 passengers aboard after a cockpit crew member became incapacitated over the Caucasus.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-24T11:18:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/swiss-a330-300-diverts-to-baku-with-220-aboard-after-pilot-falls-ill.jpg",
+    "imageAlt": "Swiss International Air Lines Airbus A330-300 widebody aircraft",
+    "keyTakeaways": [
+      "SWISS Flight LX147 (Airbus A330-300, registration HB-JHE) flying from Delhi (DEL) to Zurich (ZRH) diverted to Baku (GYD) on Dec. 23, 2026.",
+      "One of the pilots became incapacitated while cruising at 34,000 feet over the Caucasus region between Baku and Tbilisi.",
+      "The widebody landed safely at Heydar Aliyev International Airport with 220 passengers aboard, where airport medics met the aircraft.",
+      "SWISS arranged hotels, rebooking, and relief crew support to transport stranded passengers onward to Zurich."
+    ],
+    "body": [
+      "A Swiss International Air Lines Airbus A330-300 carrying 220 passengers from Delhi (DEL) to Zurich (ZRH) made an unscheduled emergency diversion to Heydar Aliyev International Airport in Baku, Azerbaijan (GYD) on Wednesday, Dec. 23 after one of the flight's pilots became incapacitated mid-flight, according to AeroInside.",
+      "Operating as Flight LX147 with registration HB-JHE, the widebody was cruising at 34,000 feet over the Caucasus corridor between Baku and Tbilisi when the cockpit medical emergency developed. The remaining flight crew turned back toward Baku and completed a safe landing without further incident.",
+      "Emergency medical personnel met HB-JHE on arrival in Baku and transferred the ill pilot to a local medical facility for evaluation. SWISS arranged hotel accommodations for the 220 passengers while working on rebooking options and dispatching relief crew to complete the Zurich sector."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "SWISS Flight LX147 Baku Medical Diversion Snapshot (Dec. 23, 2026)",
+          "headers": ["Detail", "Verified Fact"],
+          "rows": [
+            ["Flight & Route", "SWISS Flight LX147, Delhi (DEL) to Zurich (ZRH)"],
+            ["Aircraft", "Airbus A330-300, registration HB-JHE"],
+            [
+              "Cause of Diversion",
+              "Pilot incapacitation in cruise at 34,000 ft between Baku and Tbilisi"
+            ],
+            [
+              "Diversion Airport & Outcome",
+              "Safe landing at Baku (GYD) with 220 passengers; pilot received medical care"
+            ]
+          ],
+          "footnote": "Source: AeroInside incident report (Dec. 23, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AeroInside: SWISS A333 near Baku on Dec. 23, 2026, pilot incapacitated (Dec. 23, 2026)",
+        "url": "https://www.aeroinside.com/22475/swiss-a333-near-baku-on-dec-23rd-2026-pilot-incapacitated"
+      }
+    ],
+    "tags": ["SWISS", "Airbus A330-300", "Baku", "Emergency Diversion", "Pilot Incapacitation"],
+    "imageCredit": {
+      "author": "flybyeigenheer",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HB_-_Airbus_A330-343_A333_-_SWR_(20667029732).jpg"
+    }
+  },
+  {
     "slug": "vietjet-australia-lands-first-boeing-737-max-8-ahead-of-2027-launch",
     "title": "VietJet Australia Lands First Boeing 737 MAX 8 Ahead of 2027 Launch",
     "excerpt": "VietJet Australia took delivery of its first brand-new Boeing 737 MAX 8 (VH-T8A) in Brisbane on Dec. 24, advancing plans to challenge the Qantas-Virgin domestic duopoly in the first half of 2027 pending CASA certification.",
