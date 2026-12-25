@@ -7129,6 +7129,18 @@
       {
         "label": "Complaint: Venezuelan Association of Massachusetts et al. v. TSA et al., D. Mass. No. 1:26-cv-15574 (Dec. 18, 2026)",
         "url": "https://cdn.craft.cloud/5cd1c590-65ba-4ad2-a52c-b55e67f8f04b/assets/media/Programs/Immigrant-Rights/VAM-et-al-v-TSA-et-al-261218_IR.pdf"
+      },
+      {
+        "label": "Court order: Hernandez Mejia v. Hernandez, W.D. Wash. No. 2:26-cv-04763-KKE, Order Granting Habeas Petition (Dec. 21, 2026)",
+        "url": "https://thepostmillennial.com/files/pdf/51c71e831ec15a37bc28269be417a793d3cda530.pdf"
+      },
+      {
+        "label": "KOMO News: Woman arrested with her father during ICE raid at Seattle airport released from detention (Dec. 22, 2026)",
+        "url": "https://komonews.com/news/local/judge-orders-release-of-woman-arrested-with-her-father-during-ice-raid-at-seattle-airport-immigration-enforcement-seattle-tacoma-international-sea-tac-alaska-airlines-viral-video-detention-center-bond-visa-tacoma-christmas-asylum"
+      },
+      {
+        "label": "ABC News: Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas (Dec. 21, 2026)",
+        "url": "https://abcnews.com/US/father-daughter-arrested-ice-seattle-airport-reunite-time/story?id=139110258"
       }
     ],
     "imageCredit": {
@@ -7149,9 +7161,25 @@
       {
         "date": "2026-12-18",
         "text": "The SEA arrest is one of the cases cited in a federal lawsuit filed Dec. 18 in Boston by six unions and immigrant groups, including the Association of Flight Attendants-CWA, against TSA, ICE and DHS (Venezuelan Association of Massachusetts et al. v. TSA et al., No. 1:26-cv-15574). The suit asks the court to stop TSA from sharing Secure Flight passenger data with ICE for airport arrests. FlightQuant covers it in a separate story."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "The full Dec. 21 order in Hernandez Mejia v. Hernandez (W.D. Wash. No. 2:26-cv-04763-KKE) shows U.S. District Judge Kymberly K. Evanson granted Sofia Larrondo Hernandez Mejia's habeas petition on two grounds: her detention without notice or a hearing violated Fifth Amendment due process, and the immigration judge abused her discretion by denying bond on a check-box form with no findings. The 17-page order says the government conceded the jet-bridge arrest was warrantless, that ICE's paperwork relied on an I-94 record for a different person who shares her surname, and that ICE has not given the court its agents' body-camera footage, while Hernandez Mejia submitted seven bystander videos. Evanson wrote that the court \"is therefore compelled to rule, yet again, that while the Government is empowered to execute immigration laws, it must comply with the Constitution.\" She ordered release by Dec. 22 and barred re-detention, absent exigent circumstances, without a prior hearing at which the government must prove flight risk or danger by clear and convincing evidence. Her attorney, Olia Catala, said she was released the evening of Dec. 21, KOMO News reported. According to the order, a decision on whether to charge her criminally over the alleged obstruction is still pending with the U.S. Attorney's office."
       }
     ],
-    "updatedAt": "2026-12-22T09:18:00Z"
+    "updatedAt": "2026-12-22T09:18:00Z",
+    "visuals": [
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Judge Kymberly Evanson's Dec. 21 order: release by Dec. 22 and no re-detention without a hearing.",
+          "caption": "Judge Kymberly Evanson's Dec. 21 order: release by Dec. 22 and no re-detention without a hearing.",
+          "source": "U.S. District Court, W.D. Wash., No. 2:26-cv-04763",
+          "sourceUrl": "https://thepostmillennial.com/files/pdf/51c71e831ec15a37bc28269be417a793d3cda530.pdf",
+          "src": "/images/news/fig/wa-governor-asks-11-airlines-to-press-ice-to-end-airport-arrests-after-sea-case-1.jpg"
+        }
+      }
+    ]
   },
   {
     "slug": "air-india-receives-indias-first-airbus-a350-1000-vt-jrp-from-toulouse",
