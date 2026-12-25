@@ -1,5 +1,211 @@
 [
   {
+    "slug": "tsa-screens-2-11-million-on-christmas-eve-as-7-day-average-tops-2-63m",
+    "title": "TSA Screens 2.11 Million on Christmas Eve as 7-Day Average Tops 2.63M",
+    "excerpt": "TSA screened 2,110,125 travelers on Dec. 24, up 2.13% over the comparable prior-year weekday, lifting the 7-day rolling holiday average to 2.63 million.",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-25T14:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/tsa-screens-2-11-million-on-christmas-eve-as-7-day-average-tops-2-63m.jpg",
+    "imageAlt": "Passengers passing through a TSA airport security checkpoint",
+    "keyTakeaways": [
+      "TSA checkpoints screened 2,110,125 passengers on Thursday, Dec. 24, 2026, down seasonally from Dec. 23's 2.86 million peak but 2.13% above the comparable prior-year weekday (2,066,118).",
+      "Across the seven-day pre-Christmas window from Dec. 18 through Dec. 24, TSA averaged 2,632,534 daily screenings, edging 0.90% ahead of the 2,608,990 prior-year average.",
+      "Total checkpoint throughput across those seven days reached 18.43 million travelers, with Dec. 23 leading the week at 2,855,105 screenings.",
+      "Christmas Eve volume held firm above 2.1 million despite severe East Coast and Midwest winter storms that caused thousands of flight delays."
+    ],
+    "body": [
+      "The Transportation Security Administration screened 2,110,125 travelers at U.S. airport checkpoints on Christmas Eve, Thursday, December 24, 2026, according to official daily throughput figures published by the agency.",
+      "While Christmas Eve volume stepped down from Wednesday's holiday rush peak of 2,855,105 passengers, Thursday's total came in 2.13% higher than the comparable prior-year weekday total of 2,066,118. That kept the seven-day rolling average from December 18 through December 24 at 2,632,534 daily travelers, up 0.90% from 2,608,990 over the matching period a year earlier.",
+      "Across the full seven-day lead-up to Christmas, U.S. checkpoints processed 18,427,736 passengers. Five of the seven days topped 2.6 million screenings, led by December 23 (2.86 million), December 18 (2.77 million), and December 22 (2.77 million).",
+      "Checkpoint volume stayed resilient above 2.1 million on December 24 even as coastal windstorms and Midwest snow triggered temporary FAA ground stops in New York, Florida, and Minnesota and forced hundreds of cancellations nationwide."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "TSA Daily Checkpoint Screenings: Pre-Christmas Week (Dec. 18-24, 2026, Millions)",
+          "categories": ["Dec. 24 (Thu)", "Dec. 23 (Wed)", "Dec. 22 (Tue)", "Dec. 21 (Mon)", "Dec. 20 (Sun)", "Dec. 19 (Sat)", "Dec. 18 (Fri)"],
+          "series": [
+            {
+              "name": "Passengers Screened (Millions)",
+              "data": [2.11, 2.86, 2.77, 2.64, 2.63, 2.66, 2.77]
+            }
+          ],
+          "footnote": "Seven-day total: 18.43M (avg 2.63M/day vs. 2.61M prior year). Source: TSA Checkpoint Travel Numbers."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "TSA Checkpoint Volumes vs. Comparable Prior-Year Weekday (Dec. 18-24, 2026)",
+          "headers": ["Date (2026)", "2026 Screened", "Comparable 2025 Day", "YoY Change"],
+          "rows": [
+            ["Dec. 24 (Thu)", "2,110,125", "2,066,118 (12/25/25)", "+2.13%"],
+            ["Dec. 23 (Wed)", "2,855,105", "2,236,205 (12/24/25)", "+27.68%"],
+            ["Dec. 22 (Tue)", "2,767,735", "2,822,653 (12/23/25)", "-1.95%"],
+            ["Dec. 21 (Mon)", "2,635,582", "2,795,090 (12/22/25)", "-5.71%"],
+            ["Dec. 20 (Sun)", "2,629,581", "2,769,228 (12/21/25)", "-5.04%"],
+            ["Dec. 19 (Sat)", "2,656,931", "2,748,731 (12/20/25)", "-3.34%"],
+            ["Dec. 18 (Fri)", "2,772,677", "2,824,905 (12/19/25)", "-1.85%"]
+          ],
+          "footnote": "TSA aligns year-over-year comparisons by matching day of week. Source: TSA.gov."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA Checkpoint Travel Numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ],
+    "tags": ["TSA", "Passenger Volumes", "Christmas Travel", "Airport Security", "Air Travel Demand"],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250507_TSA_Security_Checkpoint.jpg" }
+  },
+  {
+    "slug": "alaska-blocks-atmos-rewards-points-on-11-american-airlines-routes",
+    "title": "Alaska Blocks Atmos Rewards Points on 11 American Airlines Routes",
+    "excerpt": "Alaska Airlines is blocking Atmos Rewards award redemptions on at least 11 American Airlines routes even while British Airways and Qantas show seats open.",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-25T14:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/alaska-blocks-atmos-rewards-points-on-11-american-airlines-routes.jpg",
+    "imageAlt": "Alaska Airlines Boeing 737 on final approach",
+    "keyTakeaways": [
+      "Alaska Airlines' Atmos Rewards program is blocking standalone point redemptions across the entire booking calendar on at least 11 American Airlines routes, View from the Wing and Frequent Miler reported.",
+      "Affected routes include Chicago O'Hare to Newark and select nonstops between New York and major hubs, even as British Airways and Qantas still display and book the same American award inventory.",
+      "In search tests for Feb. 3, 2027, Alaska showed zero Chicago-Newark award seats alone, yet offered those exact American flights as part of 17,500-point Dallas-Newark connections.",
+      "Alaska confirmed the adjustments, saying they apply to 'a limited number of select markets' rather than a broader change to its American Airlines partnership."
+    ],
+    "body": [
+      "Alaska Airlines is blocking Atmos Rewards members from redeeming points on at least 11 American Airlines routes across the entire booking calendar, even when American has opened saver-level award seats to other Oneworld partners, View from the Wing and Frequent Miler reported.",
+      "Testing first flagged by DansDeals and reproduced by View from the Wing on December 22 found zero standalone availability in either direction on affected routes such as Chicago O'Hare (ORD) to Newark (EWR). Yet British Airways and Qantas continued to show the exact same American Airlines seats available for booking.",
+      "Even more striking, Alaska's own booking engine still priced those blocked American flights when stitched into longer connecting itineraries. For a February 3, 2027 search, Alaska displayed no Chicago-Newark nonstops on points, but offered American Flight 944 and Flight 1936 on that exact leg as part of 17,500-point Dallas-to-Newark connections (while pricing Dallas-Newark nonstop at 7,500 points plus $26).",
+      "Loyalty analysts likened the move to selective partner-award filtering that lets an airline trim partner settlement costs without rewriting its published award chart. Asked about the missing routes, Alaska confirmed the restrictions are intentional but limited in scope."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Atmos Rewards Blocking Example: Feb. 3, 2027 Search Comparison",
+          "headers": ["Search Query", "Program", "Result Reported (Dec. 22 Test)"],
+          "rows": [
+            ["Chicago (ORD) to Newark (EWR) nonstop", "Alaska Atmos Rewards", "0 American Airlines seats shown across entire calendar"],
+            ["Chicago (ORD) to Newark (EWR) nonstop", "British Airways / Qantas", "American Airlines award space visible and bookable"],
+            [
+              "Dallas (DFW) to Newark (EWR) via ORD",
+              "Alaska Atmos Rewards",
+              "17,500 pts + $26 (includes blocked AA 944 & AA 1936 ORD-EWR legs)"
+            ],
+            ["Dallas (DFW) to Newark (EWR) nonstop", "Alaska Atmos Rewards", "7,500 pts + $26"]
+          ],
+          "footnote": "Source: View from the Wing and Frequent Miler citing DansDeals (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We understand that changes to award availability can be disappointing. These adjustments affect a limited number of select markets and do not represent a broader change to award redemption availability across our partnership.",
+          "attribution": "Alaska Airlines statement, via View from the Wing"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "View from the Wing", "url": "https://viewfromthewing.com/alaska-airlines-refuses-to-let-you-use-points-on-11-american-airlines-routes-even-when-award-seats-are-available/" },
+      { "label": "Frequent Miler", "url": "https://frequentmiler.com/alaska-atmos-blocking-aa-redemptions-on-some-routes-and-it-might-only-be-the-start/" }
+    ],
+    "tags": ["Alaska Airlines", "Atmos Rewards", "American Airlines", "Award Travel", "Loyalty Programs", "Oneworld"],
+    "imageCredit": {
+      "author": "Iflysouthwest",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_on_final_to_LAX.jpg"
+    }
+  },
+  {
+    "slug": "singapore-airlines-a380-bound-for-delhi-returns-over-gear-door-fault",
+    "title": "Singapore Airlines A380 Bound for Delhi Returns Over Gear Door Fault",
+    "excerpt": "Singapore Airlines Flight SQ406 carrying 456 passengers and 27 crew returned to Changi on Dec. 24 after a landing gear door fault, delaying arrival by six hours.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-25T14:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/singapore-airlines-a380-bound-for-delhi-returns-over-gear-door-fault.jpg",
+    "imageAlt": "Singapore Airlines Airbus A380-800 widebody aircraft",
+    "keyTakeaways": [
+      "Singapore Airlines Flight SQ406, an Airbus A380-800 bound for New Delhi, returned to Changi Airport on Dec. 24 after a technical fault with its landing gear door.",
+      "The superjumbo departed Singapore at 4:40 p.m., circled near Indonesia's Riau Islands to burn fuel, and landed safely back at Changi at 6:05 p.m.",
+      "All 456 passengers and 27 crew members disembarked normally with no injuries; SIA provided food vouchers while arranging a replacement plane and fresh crew due to duty-time limits.",
+      "The replacement flight faced an additional brief hold after a minor dent was found on its door, before engineers cleared it to depart at 10:50 p.m. and land in Delhi at 2:00 a.m. Dec. 25."
+    ],
+    "body": [
+      "A Singapore Airlines (SIA) Airbus A380-800 bound for New Delhi returned to Singapore Changi Airport on Christmas Eve after the crew encountered a technical issue with the aircraft's landing gear door, The Straits Times and Mothership reported.",
+      "Flight SQ406 departed Singapore at 4:40 p.m. local time on December 24 before turning back over the Riau Islands, where flight tracking showed the superjumbo circling over Johor, Bintan, and Batam for roughly 30 minutes to reduce weight before landing safely at Changi at 6:05 p.m. All 456 passengers and 27 crew members disembarked normally after remaining on board for about 30 minutes.",
+      "Because the original flight crew would have exceeded regulatory flight-time limits, Singapore Airlines arranged both a replacement aircraft and a fresh crew while issuing food vouchers to waiting travelers.",
+      "The replacement flight, initially slated for 9:30 p.m., hit a brief secondary delay after a minor dent was spotted on the aircraft's door. Engineers inspected and cleared the jet as safe to fly, and the replacement service departed Singapore at 10:50 p.m., arriving in New Delhi at 2:00 a.m. local time on December 25."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Singapore Airlines Flight SQ406 Christmas Eve Turnback Timeline",
+          "headers": ["Local Time", "Event"],
+          "rows": [
+            [
+              "4:40 p.m. (Dec. 24)",
+              "Airbus A380-800 (456 passengers, 27 crew) departs Singapore Changi for New Delhi"
+            ],
+            [
+              "~5:00-5:45 p.m.",
+              "Landing gear door fault prompts turnback; circles over Riau Islands (~30 min)"
+            ],
+            [
+              "6:05 p.m.",
+              "Lands safely back at Changi Airport; all 483 aboard disembark normally"
+            ],
+            [
+              "6:35-10:50 p.m.",
+              "Food vouchers issued; fresh crew & replacement jet assigned; minor door dent cleared by engineers"
+            ],
+            [
+              "10:50 p.m. -> 2:00 a.m.",
+              "Replacement flight departs Singapore and lands in New Delhi on Dec. 25"
+            ]
+          ],
+          "footnote": "Source: Singapore Airlines statements via The Straits Times and Mothership (Dec. 24-25, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "SIA provided affected customers with regular updates and the necessary assistance, including rebooking them on alternative connecting flights.",
+          "attribution": "Singapore Airlines spokesperson, via Mothership"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Singapore Airlines Airbus A380-800 on the runway",
+          "caption": "Singapore Airlines Airbus A380-800; Flight SQ406 returned to Changi on Dec. 24 after a landing gear door fault.",
+          "source": "Edwin Leong / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:9V-SK*_-_A380-841_-_Singapore_Airlines_-_SIN_-_HKG_(8026840796).jpg",
+          "src": "/images/news/fig/singapore-airlines-a380-bound-for-delhi-returns-over-gear-door-fault-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "The Straits Times", "url": "https://www.straitstimes.com/singapore/delhi-bound-sia-flight-returns-to-changi-airport-due-to-technical-issue-with-landing-gear-door" },
+      { "label": "Mothership", "url": "https://mothership.sg/2026/12/sia-flight-delhi-technical-issues/" }
+    ],
+    "tags": ["Singapore Airlines", "Airbus A380", "Changi Airport", "New Delhi", "Landing Gear", "Emergency Return"],
+    "imageCredit": {
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:9V-SK_Airbus_A380_Singapore_Airlines_(4552202978).jpg"
+    }
+  },
+  {
     "slug": "libya-reopens-tripoli-international-airport-after-12-year-closure",
     "title": "Libya Reopens Tripoli International Airport After 12-Year Closure",
     "excerpt": "Prime Minister Abdul Hamid Dbeibah inaugurated Tripoli International Airport's 6-million-passenger Terminal 1 on Dec. 24, ending a 12-year shutdown since 2014.",

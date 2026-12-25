@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-25T11:15:21Z",
-  "faaUpdateTime": "Fri Dec 25 11:14:48 2026 GMT",
-  "observedAt": "2026-12-25T11:14:48Z",
+  "fetchedAt": "2026-12-25T14:12:14Z",
+  "faaUpdateTime": "Fri Dec 25 14:12:12 2026 GMT",
+  "observedAt": "2026-12-25T14:12:12Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,10 +21,10 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 9,
+  "activeCount": 8,
   "delayProgramCount": 0,
   "closureCount": 2,
-  "restrictionCount": 7,
+  "restrictionCount": 6,
   "events": [
     {
       "airport": "BGM",
@@ -77,15 +77,6 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "minDelay": "Closed",
       "maxDelay": "Listed end Jan 01 at 08:00 UTC.",
-      "trend": "Closed",
-      "kind": "restriction"
-    },
-    {
-      "airport": "MLB",
-      "type": "Airport Closure",
-      "reason": "!MLB 12/055 MLB AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612250045-2612251200",
-      "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 25 at 12:00 UTC.",
       "trend": "Closed",
       "kind": "restriction"
     },
