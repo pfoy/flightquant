@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-24T23:12:09Z",
-  "faaUpdateTime": "Thu Dec 24 23:11:33 2026 GMT",
-  "observedAt": "2026-12-24T23:11:33Z",
+  "fetchedAt": "2026-12-25T02:12:11Z",
+  "faaUpdateTime": "Fri Dec 25 02:11:58 2026 GMT",
+  "observedAt": "2026-12-25T02:11:58Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -22,34 +22,16 @@
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
   "activeCount": 10,
-  "delayProgramCount": 4,
+  "delayProgramCount": 3,
   "closureCount": 1,
-  "restrictionCount": 5,
+  "restrictionCount": 6,
   "events": [
     {
-      "airport": "MCO",
-      "type": "Ground Stop",
-      "reason": "thunderstorms",
-      "minDelay": "Ground Stop",
-      "maxDelay": "6:45 pm EST",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "JFK",
+      "airport": "SFO",
       "type": "Ground Delay",
       "reason": "wind",
-      "minDelay": "Avg 1 hour and 33 minutes",
-      "maxDelay": "Max 4 hours and 3 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "MSP",
-      "type": "Ground Delay",
-      "reason": "disabled aircraft on the runway",
-      "minDelay": "Avg 1 hour and 3 minutes",
-      "maxDelay": "Max 2 hours and 24 minutes",
+      "minDelay": "Avg 1 hour and 11 minutes",
+      "maxDelay": "Max 2 hours and 39 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
@@ -57,8 +39,17 @@
       "airport": "MCO",
       "type": "Departure Delay",
       "reason": "TM Initiatives:MIT:WX",
-      "minDelay": "1 hour and 31 minutes",
-      "maxDelay": "1 hour and 45 minutes",
+      "minDelay": "1 hour and 16 minutes",
+      "maxDelay": "1 hour and 30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "TPA",
+      "type": "Departure Delay",
+      "reason": "TM INITIATIVES:STOP:",
+      "minDelay": "1 hour and 1 minute",
+      "maxDelay": "1 hour and 15 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
@@ -95,6 +86,15 @@
       "reason": "!SAN 10/004 SAN AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC PPR 619-298-7704 2610011633-2701010800",
       "minDelay": "Closed",
       "maxDelay": "Listed end Jan 01 at 08:00 UTC.",
+      "trend": "Closed",
+      "kind": "restriction"
+    },
+    {
+      "airport": "MLB",
+      "type": "Airport Closure",
+      "reason": "!MLB 12/055 MLB AD AP CLSD TO DIVERSION AIR CARRIER ACFT 2612250045-2612251200",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 25 at 12:00 UTC.",
       "trend": "Closed",
       "kind": "restriction"
     },

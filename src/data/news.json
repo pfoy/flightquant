@@ -1,5 +1,196 @@
 [
   {
+    "slug": "delta-a321neo-bound-for-anchorage-returns-to-msp-over-engine-alert",
+    "title": "Delta A321neo Bound for Anchorage Returns to MSP Over Engine Alert",
+    "excerpt": "A Delta Airbus A321neo carrying 161 passengers and 6 crew made an emergency return to Minneapolis-St. Paul 30 minutes after takeoff on Christmas Eve.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-25T02:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/delta-a321neo-bound-for-anchorage-returns-to-msp-over-engine-alert.jpg",
+    "imageAlt": "Delta Air Lines Airbus A321 taking off",
+    "keyTakeaways": [
+      "A Delta Air Lines Airbus A321neo bound for Anchorage returned to Minneapolis-St. Paul International Airport (MSP) about 30 minutes after departing shortly before 5:30 p.m. on Christmas Eve.",
+      "Delta told FOX 9 the crew returned after receiving an indication of an issue with one of the aircraft's engines.",
+      "The jet carried 161 passengers and 6 crew members, landed safely, taxied to the gate under its own power, and deplaned normally.",
+      "It was the second Delta A321 incident at MSP on Dec. 24, following a 10:20 a.m. taxiway excursion involving a Seattle-bound flight with 190 passengers and 6 crew."
+    ],
+    "body": [
+      "A Delta Air Lines Airbus A321neo bound for Anchorage made an emergency return to Minneapolis-St. Paul International Airport (MSP) on Christmas Eve after the crew received an engine issue indication, FOX 9 Minneapolis-St. Paul reported.",
+      "Flight records showed the aircraft departed MSP shortly before 5:30 p.m. local time on Thursday and landed back at the airport roughly 30 minutes later. Delta confirmed the aircraft involved was an Airbus A321neo carrying 161 passengers and six crew members.",
+      "Delta officials said the jet landed safely, taxied to the gate despite the engine indication, and allowed all passengers to deplane normally without injury. The airline said it was working to move travelers onto an alternate aircraft.",
+      "The return marked the second Delta incident at MSP on Christmas Eve. Earlier Thursday around 10:20 a.m., a Seattle-bound Delta Airbus A321 carrying 190 passengers and six crew slid off a snowy taxiway, closing Runway 30R into the afternoon and triggering an FAA ground delay program."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Delta Air Lines Two Christmas Eve Incidents at MSP (Dec. 24, 2026)",
+          "headers": ["Detail", "Evening Return (Anchorage)", "Morning Excursion (Seattle)"],
+          "rows": [
+            ["Local time", "Departed just before 5:30 p.m.; landed ~30 min later", "Around 10:20 a.m."],
+            ["Aircraft type", "Airbus A321neo", "Airbus A321"],
+            ["People aboard", "161 passengers, 6 crew", "190 passengers, 6 crew"],
+            ["Reported cause", "Indication of an issue with one engine", "Slid off snowy taxiway"],
+            ["Operational outcome", "Landed safely, taxied to gate, normal deplaning", "No injuries; Runway 30R closed into afternoon, FAA GDP"]
+          ],
+          "footnote": "Source: Delta Air Lines statements and flight records via FOX 9 Minneapolis-St. Paul (Dec. 24, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We apologize to our customers for their experience, and we are working to accommodate them on an alternate aircraft as quickly as possible.",
+          "attribution": "Delta Air Lines statement, via FOX 9 Minneapolis-St. Paul"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FOX 9 Minneapolis-St. Paul", "url": "https://www.fox9.com/news/delta-plane-makes-emergency-landing-msp-airport" }
+    ],
+    "tags": ["Delta Air Lines", "MSP", "Airbus A321neo", "Emergency Landing", "Engine Issue", "Christmas Travel"],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_A321_taking_off_from_Runway_9_in_Boston.jpg"
+    }
+  },
+  {
+    "slug": "jetblue-launches-250000-holiday-attendance-lottery-for-crew",
+    "title": "JetBlue Launches $250,000 Holiday Attendance Lottery for Crew",
+    "excerpt": "JetBlue is offering 25 prizes of $10,000 for perfect attendance from Dec. 18 to Jan. 5, alongside double pay for open trips and a companion layover perk.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-25T02:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/jetblue-launches-250000-holiday-attendance-lottery-for-crew.jpg",
+    "imageAlt": "JetBlue Terminal 5 at John F. Kennedy International Airport",
+    "keyTakeaways": [
+      "JetBlue is offering a $250,000 attendance lottery that awards $10,000 each to 25 winners, split evenly across five winners in each of five major employee work groups.",
+      "To qualify, employees must maintain perfect attendance with zero sick calls between Dec. 18, 2026 and Jan. 5, 2027.",
+      "Flight attendants are also being offered double pay to pick up unassigned open trips on days off and a '+1' confirmed-seat companion perk for holiday layovers.",
+      "The push follows heavy holiday schedules, including 154 daily departures at Fort Lauderdale (up from 112 last year), and automated 'unstacking' trip assignments."
+    ],
+    "body": [
+      "JetBlue Airways has rolled out a $250,000 holiday attendance lottery alongside extra pay and travel perks as the airline works to prevent staffing shortages during peak Christmas and New Year travel, according to employee communications reported by View from the Wing and One Mile at a Time.",
+      "Under the attendance drawing, JetBlue will randomly select five winners from each of five major employee work groups, awarding 25 prizes of $10,000 apiece. Employees must record zero sick calls from December 18, 2026 through January 5, 2027 to remain eligible.",
+      "For cabin crews, inflight leadership paired the lottery with double pay for picking up unassigned trips on scheduled days off during the holiday window, plus a '+1' perk allowing flight attendants to bring a companion on a holiday layover with a confirmed seat when space is available.",
+      "The incentives follow a strained holiday bidding cycle in which automated 'unstacking' assigned Christmas trips before considering seniority preferences, leaving some senior flight attendants scheduled to work the holiday for the first time in a decade. JetBlue is also running a larger winter schedule, including an average of 154 daily departures in Fort Lauderdale over the holidays, up from 112 a year earlier."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JetBlue 2026 Holiday Staffing Incentive Package",
+          "headers": ["Incentive", "Terms", "Eligibility Window"],
+          "rows": [
+            [
+              "Attendance lottery",
+              "$250,000 pool: 25 winners of $10,000 (5 per work group across 5 groups)",
+              "Dec. 18, 2026 to Jan. 5, 2027 (zero sick calls)"
+            ],
+            ["Open-trip pickup pay", "Double pay for unassigned trips on days off", "Holiday peak period (flight attendants)"],
+            [
+              "Companion '+1' perk",
+              "Confirmed seat on holiday layover trip when space is available",
+              "Holiday peak period (flight attendants)"
+            ]
+          ],
+          "footnote": "Source: Internal employee communications reported by View from the Wing and One Mile at a Time (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "JetBlue Fort Lauderdale (FLL) Average Holiday Daily Departures",
+          "categories": ["2026 Holiday Season", "2025 Holiday Season"],
+          "series": [
+            {
+              "name": "Daily Departures",
+              "data": [154, 112]
+            }
+          ],
+          "footnote": "Fort Lauderdale holiday departures rose 37.5% year over year. Source: View from the Wing (Dec. 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "View from the Wing", "url": "https://viewfromthewing.com/jetblue-offers-flight-attendants-a-shot-at-10000-for-not-calling-in-sick-over-the-holidays/" },
+      { "label": "One Mile at a Time", "url": "https://onemileatatime.com/news/jetblue-avoid-holiday-meltdown-lottery-plus-one-perk-employees/" }
+    ],
+    "tags": ["JetBlue", "Airline Operations", "Flight Attendants", "Holiday Travel", "Fort Lauderdale", "Staffing"],
+    "imageCredit": {
+      "author": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_JetBlue_Terminal_5_JFK_Airport_1.jpg"
+    }
+  },
+  {
+    "slug": "flight-attendant-assists-captain-on-united-800-after-co-pilot-falls-ill",
+    "title": "Flight Attendant Assists Captain on United 800 After Co-Pilot Falls Ill",
+    "excerpt": "United Airlines Flight 800 from Boston to Denver landed safely after the first officer became incapacitated mid-flight and a flight attendant entered the cockpit.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-25T02:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/flight-attendant-assists-captain-on-united-800-after-co-pilot-falls-ill.jpg",
+    "imageAlt": "United Airlines Airbus A321neo flying above clouds",
+    "keyTakeaways": [
+      "United Airlines Flight 800 from Boston Logan (BOS) to Denver International Airport (DEN) experienced a mid-flight medical emergency on Dec. 23 when the first officer became incapacitated.",
+      "Air traffic control audio captured the captain telling controllers he was alone in the cockpit with no other pilots aboard and that a flight attendant entered the flight deck to assist during landing.",
+      "Later in the exchange, the captain reported that the first officer's condition had improved and that he had returned to the flight deck.",
+      "Denver International Airport confirmed a safe landing, and United said medical personnel met the aircraft at the gate."
+    ],
+    "body": [
+      "United Airlines Flight 800 from Boston Logan International Airport (BOS) to Denver International Airport (DEN) landed safely on Wednesday, December 23, after the first officer became incapacitated mid-flight and a flight attendant stepped into the cockpit to assist the captain, Hoodline reported, citing air traffic control recordings obtained by WCVB.",
+      "In the ATC audio, the captain informed controllers that the first officer was incapacitated and that he was alone on the flight deck. With no other pilots traveling on board, a flight attendant entered the cockpit to assist the captain during the approach and landing phase.",
+      "Later in the same radio exchange, the captain told controllers that the co-pilot's condition had improved, saying he appeared somewhat back to normal and had returned to the flight deck. The flight attendant remained stationed in the cockpit for the landing.",
+      "Denver International Airport confirmed that Flight 800 touched down safely without further incident. United Airlines said medical personnel met the aircraft upon arrival to assist a crew member experiencing a medical issue."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "United Airlines Flight 800 In-Flight Medical Emergency Summary",
+          "headers": ["Detail", "Reported Fact"],
+          "rows": [
+            [
+              "Flight & route",
+              "United Airlines Flight 800, Boston Logan (BOS) to Denver (DEN)"
+            ],
+            ["Date", "Wednesday, December 23, 2026"],
+            [
+              "In-flight event",
+              "First officer became incapacitated; captain temporarily alone in cockpit"
+            ],
+            [
+              "Crew response",
+              "No relief pilots aboard; flight attendant entered flight deck to assist"
+            ],
+            [
+              "Resolution",
+              "Co-pilot improved and returned to flight deck; safe landing at DEN, met by medics"
+            ]
+          ],
+          "footnote": "Source: ATC audio and airport/airline confirmations via Hoodline citing WCVB (Dec. 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Hoodline", "url": "https://hoodline.com/2026/12/united-co-pilot-collapses-mid-flight-flight-attendant-steps-in-to-land-plane-in-denver/" }
+    ],
+    "tags": ["United Airlines", "Pilot Incapacitation", "Boston Logan", "Denver International", "Aviation Safety", "ATC"],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Airbus_A321neo_over_Lake_Ontario.jpg"
+    }
+  },
+  {
     "slug": "christmas-eve-storm-causes-90-cancellations-and-152-delays-at-logan",
     "title": "Christmas Eve Storm Causes 90 Cancellations and 152 Delays at Logan",
     "excerpt": "FlightAware tracked 90 cancellations and 152 delays at Boston Logan on Thursday afternoon as winds gusted to 53 mph and Cape Air scrubbed 92% of its schedule.",
