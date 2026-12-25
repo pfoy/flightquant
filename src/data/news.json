@@ -1077,7 +1077,9 @@
       }
     ],
     "sources": [
-      { "label": "Hoodline", "url": "https://hoodline.com/2026/12/united-co-pilot-collapses-mid-flight-flight-attendant-steps-in-to-land-plane-in-denver/" }
+      { "label": "Hoodline", "url": "https://hoodline.com/2026/12/united-co-pilot-collapses-mid-flight-flight-attendant-steps-in-to-land-plane-in-denver/" },
+      { "label": "FOX Business", "url": "https://www.foxbusiness.com/fox-news-travel/united-co-pilot-incapacitated-mid-flight-denver-landing" },
+      { "label": "FOX 5 New York", "url": "https://www.fox5ny.com/news/flight-attendant-steps-after-united-co-pilot-incapacitated-mid-flight-report" }
     ],
     "tags": ["United Airlines", "Pilot Incapacitation", "Boston Logan", "Denver International", "Aviation Safety", "ATC"],
     "imageCredit": {
@@ -1085,7 +1087,13 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Airbus_A321neo_over_Lake_Ontario.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-25",
+        "text": "More of the air traffic control audio WCVB obtained has now been published, and it shows the crew looked for other pilots before the flight attendant went forward. Flight attendants asked passengers whether any off-duty pilots were on board, and none were, FOX Business and FOX 5 New York reported. The captain told controllers, \"My first officer is incapacitated right now,\" and \"I am in the cockpit by myself.\" He went on: \"I did check, there are no other pilots on board. I have a flight attendant up on the flight deck for landing.\" Some headlines have quoted him as saying \"there are no pilots on board,\" but in the recording he said there were no other pilots. FOX Business says the first officer was back on the flight deck before touchdown. United has not said what caused the medical issue, and none of the reports gives the aircraft type or the number of passengers."
+      }
+    ]
   },
   {
     "slug": "christmas-eve-storm-causes-90-cancellations-and-152-delays-at-logan",
@@ -15462,7 +15470,9 @@
       {
         "label": "The National News Desk (KATU): Delta plane slides off taxiway amid snow in Minnesota (Dec. 24, 2026)",
         "url": "https://katu.com/news/nation-world/delta-plane-slides-off-taxiway-amid-snow-in-minnesota"
-      }
+      },
+      { "label": "FlightAware: cancellation and delay statistics", "url": "https://www.flightaware.com/live/cancelled/today" },
+      { "label": "NBC News", "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400" }
     ],
     "imageCredit": {
       "author": "redlegsfan21 from Vandalia, OH, United States",
@@ -15510,6 +15520,10 @@
       {
         "date": "2026-12-25",
         "text": "Christmas Eve ended with more than 7,400 U.S. flights delayed and 749 canceled, according to FlightAware figures cited by Euronews; NBC News counted 710 domestic cancellations and 6,606 delays at 7:15 p.m. ET. O'Hare had the most delays and Dallas-Fort Worth next, The Weather Channel said. At Minneapolis-St. Paul, Delta Flight 868, a Seattle-bound A321 with 190 passengers and six crew, slid off a snowy taxiway at about 10:20 a.m. with no injuries, The National News Desk reported. At 2:43 a.m. ET on Christmas Day, the FAA listed no ground stops or delay programs, and The Weather Channel expects lake-effect snow around the Great Lakes to continue."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "FlightAware's final Christmas Eve count was 789 flights within, into or out of the U.S. canceled and 8,209 delayed, higher than the evening figures in the previous update. Christmas Day is much calmer. By 12:45 p.m. ET Friday, FlightAware showed 367 U.S. cancellations and 1,892 delays, in line with NBC News, which counted more than 340 cancellations and more than 1,500 delays Friday morning as airlines worked through the backlog from Thursday. At 12:44 p.m. ET, the FAA's airspace status page listed no ground stops or ground delay programs anywhere in the U.S., only Miami departure delays of 16 to 30 minutes for compacted demand. The weather is still causing trouble on the ground: Erie County in western New York issued a travel advisory for heavy snow, Georgia Gov. Brian Kemp declared a state of emergency after nearly a foot of rain in 24 hours, and more than 200,000 customers were without power Friday, according to NBC News. NBC said the Weather Prediction Center expects showers and thunderstorms in the central U.S. from Saturday through Sunday morning."
       }
     ]
   },
@@ -19617,6 +19631,107 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Azerbaijan_Airlines_4K-AZ65_2015-09-11.jpg"
+    }
+  },
+  {
+    "slug": "iberia-reports-lost-baggage-system-breach-9-months-after-a-650000-euro-fine",
+    "title": "Iberia Reports Lost-Baggage System Breach 9 Months After a 650,000 Euro Fine",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-25T17:48:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/iberia-reports-lost-baggage-system-breach-9-months-after-a-650000-euro-fine.jpg",
+    "imageAlt": "Tail fin of an Iberia Airbus A350, registration EC-NMZ, at Madrid-Barajas Airport",
+    "excerpt": "Iberia has told some customers that someone got into the system it uses to handle lost luggage claims, exposing names, contact details, ticket numbers, flight routes, bag tags and delivery addresses. The airline says the number affected is very limited and that passwords and card data were not compromised.",
+    "keyTakeaways": [
+      "Iberia began emailing potentially affected customers on Dec. 24, 2026 about unauthorized access to its lost-baggage management system. Vocento's national desk reports the intrusion happened on Saturday, Dec. 19, five days earlier.",
+      "Exposed data includes name, email, phone number, passenger identifier, ticket number, flight origin and destination, baggage tags and the address given for bag delivery, according to EFE and Euronews.",
+      "Iberia said the incident \"has not been large-scale\" and affects very few people, according to Euronews, but gave no figure. It says account logins, passwords and bank card data were not compromised.",
+      "Iberia says it notified the data protection authority. Spain's AEPD fined Iberia 650,000 euros in March 2026 over a separate February 2023 breach at one of its service providers."
+    ],
+    "body": [
+      "Iberia has notified some of its customers that an unauthorized party accessed the system the Spanish airline uses to manage lost luggage, compromising the confidentiality of some of their personal data, the Spanish news agency EFE reported from Madrid on Dec. 25, 2026. Euronews reported that the notification emails started going out on Christmas Eve.",
+      "According to EFE, El Español and Euronews, the data that may have been exposed are the customer's first and last name, email address, phone number, passenger identifier, ticket number, flight origin and destination, the address given for delivering the bag and the baggage tags. Iberia's notice says that in no case were customers' Iberia account login details or passwords compromised, and that bank card information was not affected either, El Español reported.",
+      "Iberia has not said how many people were affected. Company sources told EFE on Friday that the number of affected customers was \"very limited\", and Euronews quoted the airline as saying the incident \"has not been large-scale\". Vocento correspondent Melchor Saiz-Pardo, writing in the group's regional papers, reported that the airline dates the intrusion to Saturday, Dec. 19, the start of the Christmas getaway, and that it began emailing potentially affected customers five days later. The same report said Iberia has not specified what period the exposed claims cover, and that there is no indication that bank details, passwords or identity documents were taken.",
+      "Iberia said it activated its security protocol and took \"all the technical and organizational measures necessary\" to contain the incident, limit its effects and prevent a repeat, according to EFE. It said it will tighten access controls and security on the lost-baggage system, monitor for suspicious activity, and has informed the competent data protection authority. Euronews identified that authority as Spain's Agencia Espanola de Proteccion de Datos (AEPD).",
+      "The airline's main warning to customers is about fraud. Iberia said affected passengers could be targeted by phishing or spam and asked them to check the sender and authenticity of any message that claims to come from Iberia. Euronews noted that someone holding a passenger's ticket number and route could write a convincing scam message. Vocento's report said criminals could pose as airline staff and ask for a payment or card details in exchange for supposed compensation, and pointed out that Iberia's website says it tells passengers about a recovered bag by email and/or SMS, two of the channels whose details may be exposed.",
+      "This is not the first data incident at Iberia in the past 13 months. In November 2025, Iberia reported unauthorized access to the systems of one of its suppliers that exposed some customers' names, email addresses and Iberia Club loyalty card numbers, according to Euronews and Vocento. Vocento reported that the airline said passwords and full card data were not accessed then, and that it afterwards tightened controls on changing the email address linked to an account. In March 2021, Iberia reset Iberia Plus members' passwords after an attack on aviation technology provider SITA, the same report said.",
+      "The AEPD fine is a separate case. In a resolution signed by AEPD president Lorenzo Cotino Hueso, the agency fined Iberia 650,000 euros for breaching the integrity and confidentiality principle in Article 5.1(f) of the EU's General Data Protection Regulation. The case began when Iberia notified the AEPD on Feb. 23, 2023 that a service provider acting as its data processor had told the airline on Feb. 20, 2023 about a security incident. The resolution says the attack exploited two vulnerabilities that had been publicly known since 2017 and 2019, with patches available that the processor had not applied, and that Iberia was responsible for supervising that processor. The AEPD dropped separate charges under Articles 32 and 34 and ordered Iberia to show, within six months, that it has security measures suited to the risk. The GDPR Enforcement Tracker dates the decision to March 11, 2026.",
+      "Iberia is part of International Airlines Group (IAG). The baggage-system breach comes in a month of cyber incidents in European travel: Vocento reported that Ryanair said about 500,000 passengers were affected by an attack on APEXX, a company that processed some of its payments, and that the same attack hit 75,000 Jet2 customers, 23 of whom had payment data exposed."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What Iberia says was and was not exposed in the lost-baggage system breach. Sources: EFE via Infobae, El Espanol, Euronews (Dec. 25, 2026).",
+          "headers": ["Data", "Exposed?"],
+          "rows": [
+            ["First and last name", "Yes"],
+            ["Email address and phone number", "Yes"],
+            ["Passenger identifier and ticket number", "Yes"],
+            ["Flight origin and destination", "Yes"],
+            ["Baggage tags and bag delivery address", "Yes"],
+            ["Iberia account logins and passwords", "No, per Iberia"],
+            ["Bank card data", "No, per Iberia"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Iberia data incidents and the AEPD case. Sources: AEPD resolution PS/00437/2024, GDPR Enforcement Tracker, Euronews, Vocento (Melchor Saiz-Pardo), EFE.",
+          "headers": ["Date", "Event"],
+          "rows": [
+            ["March 2021", "Iberia resets Iberia Plus passwords after SITA attack"],
+            ["Feb. 20, 2023", "Service provider tells Iberia of a security incident"],
+            ["Feb. 23, 2023", "Iberia notifies the AEPD"],
+            ["November 2025", "Supplier breach exposes names, emails, Iberia Club numbers"],
+            ["March 11, 2026", "AEPD fines Iberia 650,000 euros over the 2023 breach"],
+            ["Dec. 19, 2026", "Intrusion into lost-baggage system, per Vocento"],
+            ["Dec. 24, 2026", "Iberia starts emailing affected customers"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "figure": {
+          "alt": "The Spanish data protection agency's March 2026 resolution setting Iberia's fine at 650,000 euros.",
+          "caption": "The Spanish data protection agency's March 2026 resolution setting Iberia's fine at 650,000 euros.",
+          "source": "AEPD",
+          "sourceUrl": "https://www.aepd.es/documento/ps-00437-2024.pdf",
+          "src": "/images/news/fig/iberia-reports-lost-baggage-system-breach-9-months-after-a-650000-euro-fine-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "EFE via Infobae: Iberia comunica a sus clientes un ciberataque al sistema de gestion de equipaje extraviado (Dec. 25, 2026)",
+        "url": "https://www.infobae.com/espana/agencias/2026/12/25/iberia-comunica-a-sus-clientes-un-ciberataque-al-sistema-de-gestion-de-equipaje-extraviado/"
+      },
+      {
+        "label": "Euronews: Iberia cyberattack exposes passenger data in lost luggage system breach (Dec. 25, 2026)",
+        "url": "https://www.euronews.com/2026/12/25/iberia-cyberattack-exposes-passenger-data-in-lost-luggage-system-breach"
+      },
+      {
+        "label": "Euronews (Spanish): Un ciberataque al sistema de equipajes de Iberia expone datos personales (Dec. 25, 2026)",
+        "url": "https://es.euronews.com/2026/12/25/ciberataque-sistema-equipajes-iberia-expone-datos-personales-dispara-alerta-fraudes"
+      },
+      {
+        "label": "El Espanol (Invertia): Iberia sufre un ciberataque en su sistema de gestion de equipaje extraviado (Dec. 25, 2026)",
+        "url": "https://www.elespanol.com/invertia/empresas/turismo/20261225/iberia-sufre-ciberataque-sistema-gestion-equipaje-extraviado-comprometidos-datos-personales-clientes/1003744507477_0.html"
+      },
+      {
+        "label": "TodoAlicante (Vocento): Iberia sufre un nuevo ciberataque y admite el robo de datos de sus pasajeros (Dec. 25, 2026)",
+        "url": "https://www.todoalicante.es/economia/empresas/iberia-sufre-nuevo-ciberataque-admite-robo-datos-20261225162939-ntrc.html"
+      },
+      { "label": "AEPD: Resolucion de procedimiento sancionador PS/00437/2024 (Iberia, 650,000 euro fine)", "url": "https://www.aepd.es/documento/ps-00437-2024.pdf" },
+      { "label": "GDPR Enforcement Tracker: Iberia Lineas Aereas de Espana, March 11, 2026", "url": "https://www.enforcementtracker.com/ETid-3189" }
+    ],
+    "imageCredit": {
+      "author": "Bene Riobó",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EC-NMZ_A350_Iberia_tailfin_MAD_01.jpg"
     }
   }
 ]
