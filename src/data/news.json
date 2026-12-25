@@ -20015,5 +20015,101 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iraqi_Airways,_YI-ASJ,_Boeing_737-81Z_(47638195661).jpg"
     }
+  },
+  {
+    "slug": "st-louis-flyer-sues-7-airlines-atpco-and-pricing-firm-pros-over-fares",
+    "title": "St. Louis Flyer Sues 7 Airlines, ATPCO and Pricing Firm PROS Over Fares",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-25T23:54:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/st-louis-flyer-sues-7-airlines-atpco-and-pricing-firm-pros-over-fares.jpg",
+    "imageAlt": "The Everett McKinley Dirksen United States Courthouse in downtown Chicago, a dark glass-and-steel tower, seen from Federal Plaza with a U.S. flag in front.",
+    "imageCredit": {
+      "author": "Ken Lund from Reno, Nevada, USA",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dirksen_United_States_Courthouse,_Chicago_Loop,_Chicago,_Illinois_(11004376983).jpg"
+    },
+    "excerpt": "Matthew Laux of St. Louis filed a proposed antitrust class action in Chicago on December 23 against fare clearinghouse ATPCO, its 3Victors unit and seven U.S. airlines. Unlike the earlier fare-data suits FlightQuant reviewed, his complaint also sues PROS, a Houston company whose software many airlines use to set prices.",
+    "keyTakeaways": [
+      "Matthew Laux of St. Louis, Missouri, filed Laux v. Airline Tariff Publishing Company (No. 1:26-cv-16019) in U.S. District Court in Chicago on December 23, 2026.",
+      "Defendants are ATPCO, 3Victors, American, Delta, United, Southwest, JetBlue, Alaska Air Group, Hawaiian Holdings and pricing software maker PROS. Of 13 fare-data complaints FlightQuant reviewed, it is the only one that sues PROS.",
+      "The proposed class covers everyone in the U.S. who bought a domestic fare from any of the airline defendants since October 30, 2023. The suit seeks treble damages and an injunction under two Sherman Act Section 1 counts.",
+      "At least 20 similar suits were already on file. A December 22 order in a Seattle case puts deadlines on hold while a panel of judges decides whether to combine the cases."
+    ],
+    "body": [
+      "A St. Louis traveler has filed another proposed class action accusing the big U.S. airlines of using shared pricing data to keep fares high, and his suit names a company the others leave out. Matthew Laux filed the complaint on December 23, 2026 in the U.S. District Court for the Northern District of Illinois in Chicago, case No. 1:26-cv-16019. He says he bought tickets from Delta, United, American and Southwest during the class period. The 85-page complaint does not say what he paid or where he flew.",
+      "The defendants are Airline Tariff Publishing Company (ATPCO), the airline-owned clearinghouse that distributes fares, its subsidiary 3Victors, seven airline defendants (American Airlines Group, Delta, United, Southwest, JetBlue, Alaska Air Group and Hawaiian Holdings) and two PROS companies, PROS Holdings and PROS, Inc. The complaint also lists seven foreign ATPCO owners as co-conspirators that are not being sued: Air France, KLM, LATAM, British Airways, ANA, Lufthansa and Air Canada. The case is brought by Cuneo Gilbert & LaDuca, whose lead lawyer on the filing works from the firm's St. Louis office.",
+      "PROS is what sets this complaint apart. FlightQuant read 13 of the fare-data complaints filed since November, from the first in Virginia to Laux's, and only Laux's sues the Houston company. According to the complaint, PROS sells revenue-management and Real-Time Dynamic Pricing software that lets an airline compare its fares with a rival's on a route and set rules to match or adjust them. It says PROS's shopping product is fully integrated with ATPCO fare data, that PROS advertises such integrations can lift an airline's revenue \"up to 3.5%,\" and that PROS and ATPCO jointly sell a fare data product called Price Elements, which more than thirty airlines used for revenue management as of March 2020. The complaint says American, United and JetBlue are among the airlines that use PROS products. Private equity firm Thoma Bravo bought PROS in December 2025, the complaint says.",
+      "The complaint also points to a PROS project from the pandemic. In March 2020, it says, PROS formed a COVID Task Force and asked airlines to contribute internal booking records to train a shared forecasting model. Roughly two dozen airlines took part, and PROS collected about 731 million booking records covering 129 countries over more than twenty months. The complaint says PROS deleted the records near the end of 2021, then published a whitepaper titled \"The Existence of a Positive-Sum Game Among Airlines,\" in which it offered to facilitate further collaboration and wrote that \"if we choose solidarity, we will all win.\"",
+      "The rest of the case tracks the other suits. ATPCO is 100% owned by ten airlines, including American, Delta and United, according to the complaint. It says ATPCO bought 3Victors in 2023, and that 3Victors' PriceEye tool lets airlines see when a rival changes or undercuts a fare on a route. The complaint says 3Victors processes more than 1 billion shopping queries a day, and argues that airlines use the real-time feeds to test small fare increases on single routes, sometimes for only minutes or hours, and keep them when rivals match.",
+      "Laux also argues ATPCO has been here before. The complaint recounts the Justice Department's December 21, 1992 suit against ATPCO and eight airlines over using filed fares to signal future price moves, which ended in consent decrees entered between 1992 and 1994. In 2004, American agreed to pay a $3 million civil penalty to settle a Justice Department claim that it had violated its decree, according to a department release from August 6, 2004.",
+      "The proposed class is all people and entities in the United States and its territories that bought a domestic fare from any airline defendant from October 30, 2023 until the alleged conduct and its effects stop. The suit brings two counts under Section 1 of the Sherman Act, one for a price-fixing agreement and one for an unlawful exchange of competitively sensitive information. It asks for damages trebled under the Clayton Act, with the defendants jointly and severally liable, an order stopping the conduct, attorneys' fees and a jury trial.",
+      "The Chicago filing joins a crowded docket. A December 22 order in Remnek v. ATPCO, a Seattle case, put the defendants' response deadlines on hold \"pending JPML proceedings\" before the Judicial Panel on Multidistrict Litigation, and listed 14 related suits. Court records show at least five more were filed from December 17 to 22, including two others in Chicago, and another was filed in Seattle the same day as Laux's. FlightQuant found no public response yet from ATPCO, PROS or the airlines to the Laux complaint.",
+      "For travelers, nothing changes for now. Every one of these suits is at the complaint stage: no class has been certified and no court has ruled on the allegations. If the panel combines the cases, a single court would handle them and the plaintiffs would be expected to file a consolidated complaint."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "quote": {
+          "text": "This automated “handshake” allows competitors to safely scout and establish the highest possible price the market will bear without risking a prolonged loss of volume.",
+          "attribution": "Laux v. Airline Tariff Publishing Company",
+          "role": "Class action complaint, U.S. District Court, N.D. Illinois, Dec. 23, 2026"
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Key terms of the Laux complaint. Source: Laux v. Airline Tariff Publishing Co., No. 1:26-cv-16019 (N.D. Ill.), complaint filed Dec. 23, 2026.",
+          "headers": ["Term", "Laux v. ATPCO"],
+          "rows": [
+            ["Court", "N.D. Illinois, Eastern Division (Chicago)"],
+            ["Plaintiff", "Matthew Laux, St. Louis, Missouri"],
+            [
+              "Airline defendants",
+              "American, Delta, United, Southwest, JetBlue, Alaska Air Group, Hawaiian"
+            ],
+            ["Other defendants", "ATPCO, 3Victors, PROS Holdings, PROS Inc."],
+            ["Class", "U.S. buyers of domestic fares from any airline defendant"],
+            ["Class period", "Oct. 30, 2023 to present"],
+            ["Claims", "Two Sherman Act Section 1 counts"],
+            ["Relief sought", "Treble damages, injunction, jury trial"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "The Laux complaint's diagram of how ATPCO sends airline-filed fares to PROS and back to Price Elements subscribers.",
+          "caption": "The Laux complaint's diagram of how ATPCO sends airline-filed fares to PROS and back to Price Elements subscribers.",
+          "source": "Laux v. ATPCO, N.D. Ill. No. 1:26-cv-16019",
+          "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.513830/gov.uscourts.ilnd.513830.1.0.pdf",
+          "src": "/images/news/fig/st-louis-flyer-sues-7-airlines-atpco-and-pricing-firm-pros-over-fares-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Laux v. Airline Tariff Publishing Co., No. 1:26-cv-16019 (N.D. Ill.): class action complaint, filed Dec. 23, 2026 (CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.513830/gov.uscourts.ilnd.513830.1.0.pdf"
+      },
+      {
+        "label": "Remnek v. Airline Tariff Publishing Co., No. 2:26-cv-04653 (W.D. Wash.): order extending deadlines pending JPML proceedings, Dec. 22, 2026 (CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.372273/gov.uscourts.wawd.372273.31.0.pdf"
+      },
+      {
+        "label": "Etheridge v. Airline Tariff Publishing Co., No. 1:26-cv-15954 (N.D. Ill.): complaint, filed Dec. 22, 2026 (CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ilnd.513750/gov.uscourts.ilnd.513750.1.0.pdf"
+      },
+      {
+        "label": "Reames v. Airline Tariff Publishing Co., No. 2:26-cv-05228 (W.D. Wash.): complaint, filed Dec. 23, 2026 (CourtListener RECAP)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.wawd.373761/gov.uscourts.wawd.373761.1.0.pdf"
+      },
+      {
+        "label": "U.S. Department of Justice: Justice Department Settles Civil Contempt Claim Against American Airlines Inc. (Aug. 6, 2004)",
+        "url": "https://www.justice.gov/archive/opa/pr/2004/August/04_at_547.htm"
+      }
+    ]
   }
 ]
