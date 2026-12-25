@@ -16618,13 +16618,23 @@
       { "label": "Office of the Clerk, U.S. House: Roll Call 367, H.R. 7613 (Dec. 16, 2026)", "url": "https://clerk.house.gov/Votes/2026367" },
       { "label": "Congressional Record: Senate Amendment 7070 to H.R. 7613 (Dec. 10, 2026)", "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgS6328.htm" },
       { "label": "The Points Guy", "url": "https://thepointsguy.com/news/washington-reagan-national-airport-frontier-airlines-slots-ruling" },
-      { "label": "One Mile at a Time", "url": "https://onemileatatime.com/news/court-throws-out-dca-slot-awards-dot-start-over/" }
+      { "label": "One Mile at a Time", "url": "https://onemileatatime.com/news/court-throws-out-dca-slot-awards-dot-start-over/" },
+      { "label": "GovInfo: S. 5387, DCA Air Safety Act, introduced text (Sept. 14, 2026)", "url": "https://www.govinfo.gov/content/pkg/BILLS-119s5387is/xhtml/BILLS-119s5387is.html" },
+      { "label": "Sen. Mark Warner newsletter: All I Want for Christmas is Air Safety Legislation (Dec. 11, 2026)", "url": "https://senatorwarner.substack.com/p/warner-weekly-wrap-up-all-i-want" },
+      {
+        "label": "View from the Wing: Virginia Senators Want To Cut Flights At DC's National Airport (Dec. 25, 2026)",
+        "url": "https://viewfromthewing.com/virginia-senators-want-to-cut-flights-at-dcs-national-airport-to-protect-united-airlines-from-competition/"
+      }
     ],
     "imageCredit": { "author": "Lance Cheung", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines,_Boeing_737-890,_N562AS.jpg" },
     "updates": [
       {
         "date": "2026-12-24",
         "text": "Frontier said it was \"pleased that the D.C. Circuit has ruled unanimously in our favor\" and that it looks forward to offering daily nonstop service between Reagan National and San Juan, Puerto Rico, according to The Points Guy. An Alaska spokesperson told the outlet the airline was \"disappointed\" in the decision, and a DOT spokesperson did not respond to a request for comment. DOT has not said when it will run a new allocation or what happens to the five routes now flying under the vacated order. One Mile at a Time wrote that it was unclear whether those routes would be suspended during the redo or only once new awards are made."
+      },
+      {
+        "date": "2026-12-25",
+        "text": "Beyond-perimeter flying at DCA could also shrink under a bill from Virginia's senators. The DCA Air Safety Act, S. 5387 (Sens. Tim Kaine and Mark Warner, introduced Sept. 14, 2026) would permanently eliminate 30 slot exemptions at Reagan National, at least 26 of them beyond the perimeter, at 6 a year from 2028 through 2032, and would bar judicial review of those cuts. In a Dec. 11 joint statement on the ROTOR Act deal, the senators said Congress has \"more work to do,\" including \"reducing the number of flight slots at the airport.\" View from the Wing argued on Dec. 25 that the cuts would mainly help United's Dulles hub."
       }
     ]
   },
