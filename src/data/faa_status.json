@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-25T05:12:10Z",
-  "faaUpdateTime": "Fri Dec 25 05:11:40 2026 GMT",
-  "observedAt": "2026-12-25T05:11:40Z",
+  "fetchedAt": "2026-12-25T08:12:11Z",
+  "faaUpdateTime": "Fri Dec 25 08:11:24 2026 GMT",
+  "observedAt": "2026-12-25T08:11:24Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -22,18 +22,18 @@
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
   "activeCount": 8,
-  "delayProgramCount": 1,
+  "delayProgramCount": 0,
   "closureCount": 1,
-  "restrictionCount": 6,
+  "restrictionCount": 7,
   "events": [
     {
-      "airport": "SFO",
-      "type": "Ground Delay",
-      "reason": "wind",
-      "minDelay": "Avg 1 hour and 11 minutes",
-      "maxDelay": "Max 2 hours and 39 minutes",
-      "trend": "Listed",
-      "kind": "delay"
+      "airport": "LMT",
+      "type": "Airport Closure",
+      "reason": "!LMT 12/025 LMT AD AP CLSD EXC 2HR \rPPR 133.975/541-891-2620 2612250600-2612251600",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 25 at 16:00 UTC.",
+      "trend": "Closed",
+      "kind": "restriction"
     },
     {
       "airport": "CDW",

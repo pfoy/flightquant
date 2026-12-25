@@ -1,5 +1,203 @@
 [
   {
+    "slug": "adani-reverses-plan-to-move-12-foreign-airlines-out-of-mumbai-airport",
+    "title": "Adani Reverses Plan to Move 12 Foreign Airlines Out of Mumbai Airport",
+    "excerpt": "Maharashtra Chief Minister Devendra Fadnavis said Adani Airport Holdings dropped plans to shift 12 foreign airlines to Navi Mumbai, opting for a phased T1 rebuild.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-25T08:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/adani-reverses-plan-to-move-12-foreign-airlines-out-of-mumbai-airport.jpg",
+    "imageAlt": "Chhatrapati Shivaji Maharaj International Airport in Mumbai",
+    "keyTakeaways": [
+      "Adani Airport Holdings Ltd (AAHL) agreed to reverse its plan to relocate 12 foreign airlines, including 11 from West Asia, from Mumbai's CSMIA to Navi Mumbai starting in April 2027.",
+      "Maharashtra Chief Minister Devendra Fadnavis announced the reversal on Dec. 24 after intervening with the operator and India's civil aviation ministry.",
+      "Rather than shutting Mumbai's Terminal 1 completely, AAHL accepted a phased redevelopment beginning with the old Terminal 1B section so airlines can keep their slots.",
+      "The Airlines Operators Committee (AOC)-Mumbai said it has sent four reminders this month seeking formal written restoration of Summer 2027 historical slots."
+    ],
+    "body": [
+      "Adani Airport Holdings Ltd (AAHL) has agreed to reverse its plan to shift 12 foreign airlines, including 11 from West Asia, out of Mumbai's Chhatrapati Shivaji Maharaj International Airport (BOM) to Navi Mumbai International Airport starting in April 2027, Maharashtra Chief Minister Devendra Fadnavis announced on Thursday, Mint and Swarajya reported.",
+      "AAHL, which operates both Mumbai and Navi Mumbai airports roughly 50 km apart, had originally planned to shut down Mumbai's aging Terminal 1 completely for redevelopment ahead of the summer 2027 schedule. International carriers pushed back strongly, warning that losing long-held Mumbai slots would sever connecting traffic and inconvenience passengers.",
+      "Fadnavis said the operator agreed instead to carry out the Terminal 1 redevelopment in stages, starting with the demolition and rebuilding of the older Terminal 1B section while keeping flight operations at Mumbai intact. Consultants cited by Hindustan Times via Swarajya cautioned that phased construction could add at least 18 months to the timeline and increase costs.",
+      "Despite the political announcement, two people familiar with the matter told Mint that the Airlines Operators Committee (AOC)-Mumbai has not yet received formal written confirmation from AAHL. The committee has sent four reminders this month asking the airport to restore all affected Summer 2027 historical slots under Ministry of Civil Aviation rules."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Mumbai Terminal 1 Redevelopment: Original Plan vs. Revised Phased Approach",
+          "headers": ["Factor", "Original Adani Proposal", "Revised Plan Announced Dec. 24"],
+          "rows": [
+            ["Affected carriers", "12 foreign airlines (11 from West Asia) shifted out", "All 12 foreign airlines remain at Mumbai (BOM)"],
+            ["Relocation site", "Navi Mumbai International Airport (~50 km away)", "No forced relocation for Summer 2027"],
+            ["Terminal 1 work", "Complete shutdown by March/April 2027", "Stage-by-stage rebuild starting with old T1B"],
+            ["Slot status", "Historical Mumbai slots at risk", "AOC-Mumbai awaiting formal S-27 slot restoration letter"]
+          ],
+          "footnote": "Consultants cited by Hindustan Times via Swarajya noted phased construction could add at least 18 months. Source: Mint and Swarajya (Dec. 24-25, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": { "text": "All these flights will be from Mumbai. That is why I thank them, that they have given slots.", "attribution": "Devendra Fadnavis, Chief Minister of Maharashtra, via Mint" }
+      }
+    ],
+    "sources": [
+      { "label": "Mint", "url": "https://www.livemint.com/companies/news/adani-reverses-plan-to-shift-12-foreign-airlines-from-mumbai-airport-after-fadnavis-intervenes-11798100227944.html" },
+      { "label": "Swarajya", "url": "https://swarajyamag.com/news-brief/mumbai-airport-to-keep-all-its-flights-as-adani-group-agrees-to-phased-terminal-1-rebuild-says-fadnavis" }
+    ],
+    "tags": ["Mumbai Airport", "BOM", "Navi Mumbai", "Adani Airport", "Airport Slots", "India Aviation"],
+    "imageCredit": {
+      "author": "PIYUSH P PUJARI",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chhatrapati_Shivaji_Maharaj_International_Airport.jpg"
+    }
+  },
+  {
+    "slug": "boeing-777-9-reaches-75-of-flight-tests-despite-ge9x-mid-seal-setback",
+    "title": "Boeing 777-9 Reaches 75% of Flight Tests Despite GE9X Mid-Seal Setback",
+    "excerpt": "Boeing's 777-9 fleet completed 75% of certification flight tests and earned its 12th FAA TIA, even as GE Aerospace's initial GE9X mid-seal fix failed validation.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-25T08:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "4 min read",
+    "image": "/images/news/boeing-777-9-reaches-75-of-flight-tests-despite-ge9x-mid-seal-setback.jpg",
+    "imageAlt": "Boeing 777X widebody test aircraft",
+    "keyTakeaways": [
+      "Boeing announced its 777-9 program has completed 75% of required certification flight tests, up from about 50% in July 2026.",
+      "The FAA granted the 777-9 its 12th incremental Type Inspection Authorization (TIA) in December, leaving roughly 10% of flight tests still awaiting authorization.",
+      "GE Aerospace notified Boeing that validation testing failed for its initial fix to a durability issue on the GE9X engine's mid-seal, prompting a shift to a parallel redesign.",
+      "Boeing said flight testing continues across its four test jets (WH001 through WH004) under recurring engine inspections, but resolving GE9X deliveries is critical to program completion."
+    ],
+    "body": [
+      "Boeing's 777-9 widebody program has completed 75% of the flight tests required for FAA type certification and received its 12th incremental Type Inspection Authorization (TIA), Boeing announced in a December program update.",
+      "The milestone marks steady airframe progress since July 2026, when Boeing reported reaching roughly half of its planned certification flight-test campaign. Boeing said its four dedicated test airplanes, WH001 through WH004, have finished their final layups and are clearing remaining systems demonstrations, leaving approximately 10% of certification flight tests still awaiting authorization, including final software updates, cold-soak testing, ETOPS, and Function and Reliability (F&R) trials.",
+      "That momentum is clouded by a propulsion setback from exclusive engine supplier GE Aerospace, which disclosed on December 13 that its initial fix for a durability issue on the GE9X mid-seal failed validation testing, AVweb and Air Data News reported. The mid-seal connects the forward and rear sections of the engine, and a crack had previously been identified during a flight-test inspection.",
+      "GE Aerospace has pivoted to an alternative mid-seal redesign it was developing concurrently. Boeing said 777-9 certification flights continue under existing protocols, including recurring engine inspections, while the planemaker evaluates the test results and potential schedule effects ahead of its targeted 2027 first delivery."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Boeing 777-9 Certification Flight-Test Progress (% of Required Program)",
+          "categories": ["Authorized by 12th FAA TIA (~90%)", "Completed as of Dec. 2026 (75%)", "Completed as of July 2026 (50%)"],
+          "series": [
+            {
+              "name": "Share of Certification Flight Tests (%)",
+              "data": [90, 75, 50]
+            }
+          ],
+          "footnote": "Boeing says ~10% of flight tests remain to be authorized (final software, cold soak, ETOPS, F&R). Source: Boeing (Dec. 2026) and AVweb."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Boeing 777-9 & GE9X Certification Status (December 2026)",
+          "headers": ["Program Element", "Current Status"],
+          "rows": [
+            ["Flight-test completion", "75% complete (up from ~50% in July 2026)"],
+            [
+              "FAA TIA milestone",
+              "12th incremental TIA granted; ~10% of tests still awaiting TIA"
+            ],
+            [
+              "Test fleet",
+              "4 dedicated aircraft (WH001, WH002, WH003, WH004); final layups done"
+            ],
+            [
+              "Remaining unauthorized tests",
+              "Final software updates, cold soak, ETOPS, Function & Reliability"
+            ],
+            [
+              "GE9X engine hurdle",
+              "Initial mid-seal fix failed validation; GE pursuing parallel redesign"
+            ]
+          ],
+          "footnote": "Source: Boeing December 2026 update, AVweb, and Air Data News."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Additionally, resolving the path forward for GE9X engine deliveries will be critical to program completion and subsequent aircraft deliveries.",
+          "attribution": "Boeing 777-9 Program Update, December 2026"
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Front view of Boeing 777-9 with GE9X engines",
+          "caption": "Front view of the Boeing 777-9 and its GE9X engines; GE Aerospace is pursuing a parallel mid-seal redesign after validation tests failed.",
+          "source": "AlexanderCraker / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_777-9_front_view.jpg",
+          "src": "/images/news/fig/boeing-777-9-reaches-75-of-flight-tests-despite-ge9x-mid-seal-setback-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Boeing", "url": "https://www.boeing.com/features/2026/12/777-9-completes-75-of-certification-flight-tests" },
+      { "label": "AVweb", "url": "https://avweb.com/aviation-news/boeing-advances-777x-testing-engine-setbac/" },
+      { "label": "Air Data News", "url": "https://www.airdatanews.com/ge-9-x-engine-fix-fails-validation-tests-putting-boeing-777-x-schedule-under-renewed-pressure/" }
+    ],
+    "tags": ["Boeing 777X", "Boeing 777-9", "GE9X", "GE Aerospace", "FAA Certification", "Widebody"],
+    "imageCredit": { "author": "AJLooMNoS", "license": "CC0", "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_777X.jpg" }
+  },
+  {
+    "slug": "lot-polish-airlines-closes-44-million-financing-for-trent-1000-engine",
+    "title": "LOT Polish Airlines Closes $44 Million Financing for Trent 1000 Engine",
+    "excerpt": "LOT Polish Airlines secured approximately $44 million in domestic financing from PKO Leasing S.A. for a new Rolls-Royce Trent 1000 XE Dreamliner engine.",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-25T08:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "2 min read",
+    "image": "/images/news/lot-polish-airlines-closes-44-million-financing-for-trent-1000-engine.jpg",
+    "imageAlt": "LOT Polish Airlines Boeing 787 Dreamliner",
+    "keyTakeaways": [
+      "LOT Polish Airlines closed an approximately $44 million financing transaction for a new Rolls-Royce Trent 1000 XE engine for its Boeing 787 Dreamliner fleet.",
+      "The financing was provided by PKO Leasing S.A., marking the first joint aircraft asset financing completed by PKO Leasing and LOT.",
+      "Global law firm Norton Rose Fulbright advised LOT on financing structure assessment, documentation, and collateral arrangements.",
+      "Advisers highlighted the deal as a milestone for Poland's domestic aviation finance market, which has historically relied on foreign lenders for high-value aviation assets."
+    ],
+    "body": [
+      "LOT Polish Airlines has closed an approximately $44 million financing transaction for a new Rolls-Royce Trent 1000 XE engine supporting its Boeing 787 Dreamliner fleet, legal adviser Norton Rose Fulbright announced in December 2026.",
+      "The financing was provided by PKO Leasing S.A., representing the first aircraft asset financing deal completed jointly by PKO Leasing and Poland's flag carrier. The engine carries an estimated market value of $44 million.",
+      "Norton Rose Fulbright's Warsaw banking and finance team advised LOT Polish Airlines from the start of the transaction, covering the evaluation of alternative financing structures as well as negotiation of the financing documentation and security and collateral arrangements.",
+      "The firm noted that the closing marks a notable step for Poland's domestic aviation finance market, where funding for high-value aircraft and widebody engines has traditionally been arranged through specialized international financial institutions."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "LOT Polish Airlines $44M Engine Financing Deal Summary",
+          "headers": ["Deal Term", "Detail"],
+          "rows": [
+            ["Borrower / airline", "LOT Polish Airlines"],
+            ["Financier", "PKO Leasing S.A. (first joint aircraft asset deal with LOT)"],
+            [
+              "Financed asset",
+              "New Rolls-Royce Trent 1000 XE engine (Boeing 787 Dreamliner)"
+            ],
+            ["Estimated value", "Approximately $44 million"],
+            ["Legal adviser (airline)", "Norton Rose Fulbright (Warsaw banking & finance team)"]
+          ],
+          "footnote": "Source: Norton Rose Fulbright press release (December 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Norton Rose Fulbright", "url": "https://www.nortonrosefulbright.com/en/news/press-releases/2026/12/norton-rose-fulbright-advises-lot-polish-airlines-on-us-44-milli" }
+    ],
+    "tags": ["LOT Polish Airlines", "Rolls-Royce", "Trent 1000", "Boeing 787", "Aircraft Financing", "PKO Leasing"],
+    "imageCredit": {
+      "author": "Paweł Drozd , on Wiki Drozdp",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:LotDreamliner02.JPG"
+    }
+  },
+  {
     "slug": "overhead-bin-battery-smoke-forces-pelita-air-a320-back-to-surabaya",
     "title": "Overhead Bin Battery Smoke Forces Pelita Air A320 Back to Surabaya",
     "excerpt": "Pelita Air Flight IP213 returned to Juanda International Airport less than 20 minutes after takeoff after a lithium-battery device smoked in an overhead bin.",
