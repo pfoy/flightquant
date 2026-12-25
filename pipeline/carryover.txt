@@ -29,4 +29,3 @@
 2026-12-23 | [WRITTEN 2026-12-23] AA pilots APA->ALPA merger vote (early 2027, join Mar 31) | update on ballot dates, APA/ALPA statements, result
 2026-12-23 | FAA AD 2026-26-02 (PI 2026-26287, publishes Dec 28): 757-200 scimitar winglet outboard lower wing skin cracks, docket FAA-2026-15320 | short Fleet brief only if paired or if US fleet count is notable
 2026-12-24 | held: data-staging/held/delta-flight-87-from-los-angeles-has-overheated-brake-at-hong-kong-airport.json (HKG hot brake Dec 24, only Dimsum Daily 2-para FSD account; tow/Delta statement only in SCMP/aviationa2z, blocked) | publish if Delta statement, AvHerald, Simple Flying or AirLive confirm flight and details
-2026-12-24 | UA800 BOS-DEN first officer incapacitated (captain on ATC; FA helped; landed DEN; United: medical met flight) | WCVB only (451 geo-block); write when AvHerald/Simple Flying/Contrail/Denver TV confirm
