@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-25T08:12:11Z",
-  "faaUpdateTime": "Fri Dec 25 08:11:24 2026 GMT",
-  "observedAt": "2026-12-25T08:11:24Z",
+  "fetchedAt": "2026-12-25T11:15:21Z",
+  "faaUpdateTime": "Fri Dec 25 11:14:48 2026 GMT",
+  "observedAt": "2026-12-25T11:14:48Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,11 +21,20 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
+  "activeCount": 9,
   "delayProgramCount": 0,
-  "closureCount": 1,
+  "closureCount": 2,
   "restrictionCount": 7,
   "events": [
+    {
+      "airport": "BGM",
+      "type": "Airport Closure",
+      "reason": "!BGM 12/083 BGM AD AP CLSD 2612251046-2612251530",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 25 at 15:30 UTC.",
+      "trend": "Closed",
+      "kind": "closure"
+    },
     {
       "airport": "LMT",
       "type": "Airport Closure",

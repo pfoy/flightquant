@@ -1,5 +1,192 @@
 [
   {
+    "slug": "libya-reopens-tripoli-international-airport-after-12-year-closure",
+    "title": "Libya Reopens Tripoli International Airport After 12-Year Closure",
+    "excerpt": "Prime Minister Abdul Hamid Dbeibah inaugurated Tripoli International Airport's 6-million-passenger Terminal 1 on Dec. 24, ending a 12-year shutdown since 2014.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-25T11:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/libya-reopens-tripoli-international-airport-after-12-year-closure.jpg",
+    "imageAlt": "Main terminal building at Tripoli International Airport in Libya",
+    "keyTakeaways": [
+      "Libyan Prime Minister Abdul Hamid Dbeibah officially reopened Tripoli International Airport (TIP) on Dec. 24, 2026, ending a 12-year closure following July 2014 fighting.",
+      "Rebuilt Terminal 1 offers an annual capacity of 6 million passengers, 37 check-in counters, and seven boarding bridges, according to the government's Hakomitna platform.",
+      "State-owned Libyan Airlines scheduled the first commercial operations on Dec. 25 with domestic flights LN607 and LN608 linking Tripoli and Benghazi's Benina International Airport.",
+      "Dbeibah also launched construction of Terminal 2 under a Libyan-Qatari-Turkish investment partnership aimed at lifting total capacity to 20 million passengers a year."
+    ],
+    "body": [
+      "Libya has reopened Tripoli International Airport (TIP) to commercial flights more than 12 years after armed clashes destroyed its facilities in July 2014, Al Jazeera reported, citing Reuters.",
+      "Prime Minister Abdul Hamid Dbeibah of the internationally recognized Government of National Unity inaugurated the rebuilt airport during a televised ceremony on Thursday, December 24, announcing that Terminal 1 is ready for passengers. According to the government's Hakomitna platform, Terminal 1 can handle 6 million passengers a year and includes 37 check-in counters and seven boarding bridges.",
+      "Since 2014, civilian air traffic for the Libyan capital had been routed through Mitiga International Airport. Following a rehabilitation project spanning more than two years, state-owned Libyan Airlines lined up the first commercial services for Friday, December 25, with domestic flights LN607 from Benghazi's Benina International Airport at 4:00 p.m. local time and return flight LN608 departing Tripoli at 6:15 p.m., The Contrail reported.",
+      "Alongside the reopening, Dbeibah launched construction on Terminal 2, backed by a Libyan-Qatari-Turkish investment partnership involving Arab, local, and international contractors including Turkey's Ozmen and Arab Ejmaa Contracting Company. Officials said Terminal 2 is planned to raise Tripoli International's total annual capacity to 20 million passengers."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Tripoli International Airport (TIP) Reopening & Expansion Specs",
+          "headers": ["Milestone / Facility", "Verified Detail"],
+          "rows": [
+            [
+              "Closure period",
+              "July 2014 to December 2026 (12+ years; traffic ran via Mitiga)"
+            ],
+            [
+              "Terminal 1 capacity",
+              "6 million passengers/year, 37 check-in counters, 7 boarding bridges"
+            ],
+            [
+              "First commercial flights",
+              "Libyan Airlines LN607/LN608 (Benghazi-Tripoli) on Dec. 25, 2026"
+            ],
+            [
+              "Terminal 2 expansion",
+              "Libyan-Qatari-Turkish partnership targeting 20 million total annual capacity"
+            ]
+          ],
+          "footnote": "Source: Al Jazeera / Reuters, Hakomitna platform, and The Contrail (Dec. 25, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "quote": { "text": "An important milestone in the field of air transport.", "attribution": "Mohamed Shuhoubi, Libyan Transport Minister, via Al Jazeera / Reuters" }
+      }
+    ],
+    "sources": [
+      { "label": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure" },
+      { "label": "The Contrail", "url": "https://www.thecontrail.org/tripoli-international-airport-set-to-reopen-on-christmas-day-after-years-of-reconstruction/" }
+    ],
+    "tags": ["Tripoli Airport", "Libya", "Airport Reopening", "Libyan Airlines", "Africa Aviation", "Terminal Expansion"],
+    "imageCredit": { "author": "AJL", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tripoli_Airport.jpg" }
+  },
+  {
+    "slug": "ana-picks-starlink-for-boeing-787-fleet-while-keeping-viasat-long-haul",
+    "title": "ANA Picks Starlink for Boeing 787 Fleet While Keeping Viasat Long-Haul",
+    "excerpt": "All Nippon Airways selected SpaceX Starlink for free all-cabin Wi-Fi across Boeing 787-8, 787-9, and 787-10 jets from 2028, while retaining Viasat on long-haul aircraft.",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-25T11:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/ana-picks-starlink-for-boeing-787-fleet-while-keeping-viasat-long-haul.jpg",
+    "imageAlt": "All Nippon Airways Boeing 787-9 Dreamliner on the tarmac",
+    "keyTakeaways": [
+      "All Nippon Airways (ANA) announced on Dec. 25, 2026 that it selected SpaceX's Starlink satellite internet for its Boeing 787 fleet, with installations beginning in 2028.",
+      "The Starlink rollout spans all three Dreamliner variants (787-8, 787-9, and 787-10) on domestic and international routes, offered free across all travel classes.",
+      "ANA will retain rival provider Viasat on aircraft already designated for Viasat connectivity, including Boeing 787-9s configured for long-haul international service.",
+      "Starlink service will run from boarding to disembarkation where local regulations permit, supporting video streaming, gaming, and business applications."
+    ],
+    "body": [
+      "Japan's All Nippon Airways (ANA) has selected SpaceX's Starlink low-Earth orbit satellite internet for its Boeing 787 Dreamliner fleet, with installations scheduled to begin in 2028, Air Data News reported following the airline's December 25 announcement.",
+      "The Starlink program covers all three Dreamliner variants operated by ANA, the Boeing 787-8, 787-9, and 787-10, flying both domestic and international routes. ANA said passengers in every cabin class will receive high-speed connectivity free of charge, enabling video streaming, online gaming, and business applications generally from boarding through disembarkation, subject to local regulatory restrictions.",
+      "However, the rollout stops short of a single-provider fleet strategy. ANA will exclude aircraft already earmarked for rival satellite provider Viasat, notably Boeing 787-9s configured for long-haul international routes.",
+      "ANA, which became the world's first commercial Boeing 787 operator in 2011, did not disclose the exact number of Dreamliners slated for Starlink retrofits or the financial terms of the agreement."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "ANA Boeing 787 In-Flight Connectivity Split (Announced Dec. 25, 2026)",
+          "headers": ["Provider", "Assigned Aircraft / Scope", "Key Terms"],
+          "rows": [
+            [
+              "SpaceX Starlink",
+              "Boeing 787-8, 787-9, and 787-10 (domestic & international)",
+              "Free in all cabins; installations begin in 2028; gate-to-gate where allowed"
+            ],
+            [
+              "Viasat (retained)",
+              "Boeing 787-9 long-haul international jets & other Viasat-assigned aircraft",
+              "Excluded from Starlink retrofit; stays on existing Viasat plan"
+            ]
+          ],
+          "footnote": "ANA did not disclose the exact count of 787s receiving Starlink. Source: Air Data News (Dec. 25, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "All Nippon Airways Boeing 787-9 Dreamliner",
+          "caption": "All Nippon Airways Boeing 787-9 Dreamliner; ANA will retrofit 787-8, 787-9, and 787-10 aircraft with Starlink starting in 2028 while retaining Viasat on long-haul jets.",
+          "source": "Unknown / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%BE%E7%A9%BA%E6%B8%AF_%E3%83%9C%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0787%E2%80%909_%E5%85%A8%E6%97%A5%E7%A9%BA.jpg",
+          "src": "/images/news/fig/ana-picks-starlink-for-boeing-787-fleet-while-keeping-viasat-long-haul-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Air Data News", "url": "https://www.airdatanews.com/ana-selects-starlink-for-its-boeing-787-fleet-but-retains-viasat-on-long-haul-jets/" }
+    ],
+    "tags": ["ANA", "All Nippon Airways", "Starlink", "Viasat", "Boeing 787", "In-Flight Wi-Fi"],
+    "imageCredit": {
+      "author": "海ちゃんさん",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%BE%E7%A9%BA%E6%B8%AF_%E5%85%A8%E6%97%A5%E7%A9%BA_%E3%83%9C%E3%83%BC%E3%82%A4%E3%83%B3%E3%82%B0787%E2%80%909.jpg"
+    }
+  },
+  {
+    "slug": "ben-gurion-security-stops-teen-stowaway-in-third-airport-breach",
+    "title": "Ben Gurion Security Stops Teen Stowaway in Third Airport Breach",
+    "excerpt": "Israel Airports Authority teams caught a 14-year-old boy attempting to enter the runway area at Ben Gurion Airport overnight, his third breach since October 2025.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-25T11:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/ben-gurion-security-stops-teen-stowaway-in-third-airport-breach.jpg",
+    "imageAlt": "Ben Gurion International Airport terminal exterior",
+    "keyTakeaways": [
+      "Ben Gurion International Airport (TLV) security teams stopped a 14-year-old boy overnight Dec. 24-25 after he tried to climb an outer perimeter fence toward the runway area.",
+      "The Israel Airports Authority confirmed it was the teenager's third security encounter at the airport in roughly 14 months.",
+      "In October 2025, the same boy passed security screening and border control without a passport or ticket and boarded a New York-bound El Al flight before crew removed him prior to takeoff.",
+      "He was intercepted a second time in December 2025 inside the terminal before reaching security checkpoints, and was handed over to police and welfare services after the latest breach."
+    ],
+    "body": [
+      "Security teams at Israel's Ben Gurion International Airport (TLV) intercepted a 14-year-old boy overnight Thursday into Friday as he attempted to enter the airport's airside runway area, marking his third security breach at the hub, Israel National News and JFeed reported on December 25.",
+      "According to Israeli media reports cited by JFeed, the teenager climbed an outer perimeter fence before security personnel stopped him and handed him over to police and welfare authorities. The Israel Airports Authority confirmed the boy was already known to security teams from two earlier incidents in 2025.",
+      "In October 2025, when he was 13, the boy bypassed both security screening and border control without a ticket or passport and boarded an El Al flight preparing to depart for New York. Cabin crew spotted him prior to takeoff and had him removed from the aircraft.",
+      "Roughly two months later, in December 2025, a deputy shift commander noticed the same teenager behaving suspiciously inside the terminal before he reached security checkpoints. The Israel Airports Authority said it had updated airlines, border control, security shifts, and police after the earlier breaches."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Timeline of Three Ben Gurion Airport (TLV) Security Incidents",
+          "headers": ["Date", "Location / Breach", "Outcome"],
+          "rows": [
+            [
+              "October 2025",
+              "Passed screening & border control without ticket/passport; boarded New York-bound El Al jet",
+              "Spotted by flight attendants before takeoff and removed"
+            ],
+            [
+              "December 2025",
+              "Entered terminal prior to security screening checkpoints",
+              "Stopped by deputy shift commander noticing suspicious behavior"
+            ],
+            [
+              "Dec. 24-25, 2026",
+              "Climbed outer perimeter fence attempting to reach airside/runway area",
+              "Intercepted by security; handed to police and welfare services"
+            ]
+          ],
+          "footnote": "Source: Israel Airports Authority via Israel National News and JFeed (Dec. 25, 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Israel National News", "url": "https://www.israelnationalnews.com/news/439549" },
+      { "label": "JFeed", "url": "https://www.jfeed.com/news-israel/chareidi-teen-ben-gurion-airport-security-again" }
+    ],
+    "tags": ["Ben Gurion Airport", "TLV", "Airport Security", "El Al", "Stowaway", "Israel Aviation"],
+    "imageCredit": {
+      "author": "ישראל פרקר",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:152205_ben_gurion_airport_-_ben_gurion_airport_PikiWiki_Israel.jpg"
+    }
+  },
+  {
     "slug": "adani-reverses-plan-to-move-12-foreign-airlines-out-of-mumbai-airport",
     "title": "Adani Reverses Plan to Move 12 Foreign Airlines Out of Mumbai Airport",
     "excerpt": "Maharashtra Chief Minister Devendra Fadnavis said Adani Airport Holdings dropped plans to shift 12 foreign airlines to Navi Mumbai, opting for a phased T1 rebuild.",
