@@ -1,5 +1,137 @@
 [
   {
+    "slug": "atlas-air-takes-over-spirits-250m-florida-campus-bought-for-93-25m",
+    "title": "Atlas Air Takes Over Spirit's $250M Florida Campus Bought for $93.25M",
+    "excerpt": "Cargo airline Atlas Air is moving its main corporate campus into Spirit Airlines' former $250 million Dania Beach headquarters after an owner affiliate bought it for $93.25 million.",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-25T17:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/atlas-air-takes-over-spirits-250m-florida-campus-bought-for-93-25m.jpg",
+    "imageAlt": "Atlas Air Boeing 747-8F cargo aircraft on a runway",
+    "keyTakeaways": [
+      "Cargo carrier Atlas Air plans to make Spirit Airlines' former headquarters in Dania Beach, Florida its main corporate campus, moving from White Plains, New York.",
+      "An affiliate of Hill City Capital, one of Atlas Air's owners, acquired the campus for $93.25 million, a 62.7% discount to its reported $250 million construction cost.",
+      "Opened in April 2024 minutes from Fort Lauderdale-Hollywood International Airport (FLL), the 11-acre site has stood largely empty since Spirit halted flights in May 2026.",
+      "The four-building complex includes a 108,000-square-foot training center with eight full-flight simulator bays, a 180,000-square-foot support center for 1,000+ staff, and 200 crew apartments."
+    ],
+    "body": [
+      "Cargo airline Atlas Air plans to move its main corporate campus into the $250 million Dania Beach, Florida headquarters built by Spirit Airlines before its shutdown, The Aviation Hub reported, citing Simple Flying.",
+      "Situated minutes from Fort Lauderdale-Hollywood International Airport (FLL), the four-building campus opened in April 2024 and has sat largely vacant since Spirit ceased flying in May 2026. An affiliate of Hill City Capital, one of Atlas Air's owners, purchased the property for $93.25 million, securing the modern headquarters at a 62.7% discount to its reported build cost.",
+      "Spread across more than 11 acres, the complex pairs corporate offices with large-scale crew training infrastructure. Its centerpiece buildings include a roughly 108,000-square-foot training center equipped with eight full-flight simulator bays, classrooms, and cabin training gear, alongside a six-story, 180,000-square-foot support center built to hold more than 1,000 employees.",
+      "The site also houses The Landing, an on-campus residential building featuring 200 two-bedroom apartments capable of lodging up to 400 visiting crew members during training cycles, a direct fit for Atlas Air's global cargo crew network as it transitions operations from White Plains, New York."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Spirit Airlines Dania Beach Campus: Build Cost vs. Purchase Price (USD Millions)",
+          "categories": ["Reported Build Cost (April 2024)", "Hill City Capital Purchase Price"],
+          "series": [
+            {
+              "name": "USD Millions",
+              "data": [250.0, 93.25]
+            }
+          ],
+          "footnote": "Purchase price represents a 62.7% discount to original reported construction cost. Source: The Aviation Hub citing Simple Flying (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Former Spirit Airlines Dania Beach Campus Specifications",
+          "headers": ["Facility Component", "Scale & Capacity"],
+          "rows": [
+            ["Site footprint", "4 buildings across 11+ acres near Fort Lauderdale (FLL)"],
+            [
+              "Training center",
+              "~108,000 sq ft with 8 full-flight simulator bays & classrooms"
+            ],
+            ["Support center", "6-story, ~180,000 sq ft office space for 1,000+ staff"],
+            ["Crew housing (The Landing)", "200 two-bedroom apartments for up to 400 visiting employees"],
+            [
+              "Original cost vs. sale price",
+              "$250 million (opened April 2024) vs. $93.25 million purchase"
+            ]
+          ],
+          "footnote": "Source: The Aviation Hub citing Simple Flying (Dec. 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "The Aviation Hub", "url": "https://theaviationhub.co.uk/atlas-air-takes-over-spirit-airlines-former-headquarters-in-florida/" }
+    ],
+    "tags": ["Atlas Air", "Spirit Airlines", "Fort Lauderdale", "Broward County", "Airline Finance", "Cargo"],
+    "imageCredit": {
+      "author": "Pat Bell",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dual_Atlas_Air_On_Runway_27.jpg"
+    }
+  },
+  {
+    "slug": "royal-caribbean-cancels-christmas-day-cococay-stops-for-two-megaships",
+    "title": "Royal Caribbean Cancels Christmas Day CocoCay Stops for Two Megaships",
+    "excerpt": "Royal Caribbean scrubbed Dec. 25 calls at Perfect Day at CocoCay for Icon of the Seas and Utopia of the Seas, affecting more than 11,000 guests.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-25T17:20:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/royal-caribbean-cancels-christmas-day-cococay-stops-for-two-megaships.jpg",
+    "imageAlt": "Royal Caribbean cruise ship Icon of the Seas",
+    "keyTakeaways": [
+      "Royal Caribbean canceled scheduled Christmas Day (Dec. 25, 2026) calls at its private Bahamian island, Perfect Day at CocoCay, for both Icon of the Seas and Utopia of the Seas.",
+      "The two megaships carry a combined double-occupancy capacity of more than 11,000 guests, all of whom were notified on Dec. 22 ahead of an approaching cold front bringing high winds and rough seas.",
+      "Both vessels converted Friday into a day at sea rather than risking unsafe docking conditions at CocoCay.",
+      "To offset the missed nine-hour stop on Utopia of the Seas' special seven-night Port Canaveral sailing, Royal Caribbean extended its Dec. 27 call in Charlotte Amalie, St. Thomas."
+    ],
+    "body": [
+      "Royal Caribbean canceled Christmas Day visits to its private island destination, Perfect Day at CocoCay in the Bahamas, for both Icon of the Seas and Utopia of the Seas due to high winds and hazardous sea conditions tied to an approaching cold front, Cruise Mummy reported.",
+      "The cruise line notified passengers aboard both ships on Tuesday, December 22, giving advance notice that Friday's holiday island calls would be replaced by a day at sea. Together, the two vessels have a combined capacity of more than 11,000 passengers at double occupancy.",
+      "The weather cancellation hit each ship at opposite ends of its holiday voyage. Utopia of the Seas departed Port Canaveral on Christmas Eve for an unusual seven-night Eastern Caribbean sailing, a departure from the Oasis-class ship's regular three- and four-night schedule, with CocoCay originally slated as a nine-hour first port of call.",
+      "To make up for the skipped Christmas Day island stop, Royal Caribbean extended Utopia of the Seas' subsequent call at Charlotte Amalie in St. Thomas on Sunday, December 27, moving its arrival earlier than the originally scheduled 12:30 p.m. docking."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Royal Caribbean Christmas Day (Dec. 25, 2026) CocoCay Cancellations",
+          "headers": ["Ship", "Holiday Sailing", "Itinerary Adjustment"],
+          "rows": [
+            ["Icon of the Seas", "7-night Eastern Caribbean holiday cruise", "Dec. 25 CocoCay call canceled; converted to sea day"],
+            [
+              "Utopia of the Seas",
+              "Special 7-night Eastern Caribbean (from Port Canaveral Dec. 24)",
+              "9-hour Dec. 25 CocoCay stop canceled; Dec. 27 St. Thomas call extended"
+            ]
+          ],
+          "footnote": "Combined double-occupancy capacity exceeds 11,000 guests. Source: Cruise Mummy (Dec. 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Utopia of the Seas departing Port Canaveral",
+          "caption": "Utopia of the Seas departing Port Canaveral; Royal Caribbean canceled its Dec. 25 CocoCay stop and extended its Dec. 27 St. Thomas visit.",
+          "source": "Jack Adamenko / Wikimedia Commons, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Utopia_of_the_Seas_Departs_Port_Canaveral_(September_2026).jpg",
+          "src": "/images/news/fig/royal-caribbean-cancels-christmas-day-cococay-stops-for-two-megaships-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Cruise Mummy", "url": "https://www.cruisemummy.co.uk/royal-caribbean-cancels-christmas-day-visits-to-private-island-for-two-ships/" }
+    ],
+    "tags": ["Royal Caribbean", "Icon of the Seas", "Utopia of the Seas", "CocoCay", "Cruise News", "Christmas Travel"],
+    "imageCredit": {
+      "author": "Chakie2",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Icon_of_the_Seas_(cropped).jpg"
+    }
+  },
+  {
     "slug": "tsa-screens-2-11-million-on-christmas-eve-as-7-day-average-tops-2-63m",
     "title": "TSA Screens 2.11 Million on Christmas Eve as 7-Day Average Tops 2.63M",
     "excerpt": "TSA screened 2,110,125 travelers on Dec. 24, up 2.13% over the comparable prior-year weekday, lifting the 7-day rolling holiday average to 2.63 million.",

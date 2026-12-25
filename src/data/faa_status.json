@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-25T14:12:14Z",
-  "faaUpdateTime": "Fri Dec 25 14:12:12 2026 GMT",
-  "observedAt": "2026-12-25T14:12:12Z",
+  "fetchedAt": "2026-12-25T17:12:13Z",
+  "faaUpdateTime": "Fri Dec 25 17:11:44 2026 GMT",
+  "observedAt": "2026-12-25T17:11:44Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,37 +21,28 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 8,
-  "delayProgramCount": 0,
-  "closureCount": 2,
+  "activeCount": 7,
+  "delayProgramCount": 1,
+  "closureCount": 0,
   "restrictionCount": 6,
   "events": [
     {
-      "airport": "BGM",
-      "type": "Airport Closure",
-      "reason": "!BGM 12/083 BGM AD AP CLSD 2612251046-2612251530",
-      "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 25 at 15:30 UTC.",
-      "trend": "Closed",
-      "kind": "closure"
+      "airport": "MIA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
     },
     {
       "airport": "LMT",
       "type": "Airport Closure",
-      "reason": "!LMT 12/025 LMT AD AP CLSD EXC 2HR \rPPR 133.975/541-891-2620 2612250600-2612251600",
+      "reason": "!LMT 12/033 LMT AD AP CLSD EXC 2HR \rPPR 541-891-2620 2612251557-2612251900",
       "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 25 at 16:00 UTC.",
+      "maxDelay": "Listed end Dec 25 at 19:00 UTC.",
       "trend": "Closed",
       "kind": "restriction"
-    },
-    {
-      "airport": "CDW",
-      "type": "Airport Closure",
-      "reason": "!CDW 12/036 CDW AD AP CLSD 2612241500-2612251700",
-      "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 25 at 17:00 UTC.",
-      "trend": "Closed",
-      "kind": "closure"
     },
     {
       "airport": "LAX",
