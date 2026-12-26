@@ -1,25 +1,25 @@
 {
-  "fetchedAt": "2026-12-25T17:12:14Z",
+  "fetchedAt": "2026-12-26T16:42:02Z",
   "source": "Transportation Security Administration (tsa.gov)",
   "sourceUrl": "https://www.tsa.gov/travel/passenger-volumes",
   "priorYearUrl": "https://www.tsa.gov/travel/passenger-volumes/2025",
   "comparison": "Prior year = same weekday 364 days earlier",
   "currentYearLabel": "2026",
   "priorYearLabel": "2025",
-  "totalDaysTracked": 358,
+  "totalDaysTracked": 359,
   "latest": {
-    "date": "12/24/2026",
-    "passengers": 2110125,
-    "priorYear": 2066118,
-    "priorYearDate": "12/25/2025",
-    "yoyPct": 2.13
+    "date": "12/25/2026",
+    "passengers": 1978631,
+    "priorYear": 2716278,
+    "priorYearDate": "12/26/2025",
+    "yoyPct": -27.16
   },
-  "avg7Day": 2632534,
-  "avg7DayPriorYear": 2608990,
-  "avg7DayYoyPct": 0.9,
-  "ytdTotal": 879856403,
-  "ytdPriorYear": 888041785,
-  "ytdYoyPct": -0.92,
+  "avg7Day": 2519099,
+  "avg7DayPriorYear": 2593472,
+  "avg7DayYoyPct": -2.87,
+  "ytdTotal": 881835034,
+  "ytdPriorYear": 890758063,
+  "ytdYoyPct": -1.0,
   "ytdPeak": {
     "date": "11/29/2026",
     "passengers": 3043874,
@@ -28,6 +28,13 @@
     "yoyPct": -2.89
   },
   "recentDays": [
+    {
+      "date": "12/25/2026",
+      "passengers": 1978631,
+      "priorYear": 2716278,
+      "priorYearDate": "12/26/2025",
+      "yoyPct": -27.16
+    },
     {
       "date": "12/24/2026",
       "passengers": 2110125,
@@ -167,13 +174,6 @@
       "priorYear": 1987785,
       "priorYearDate": "12/6/2025",
       "yoyPct": -4.74
-    },
-    {
-      "date": "12/4/2026",
-      "passengers": 2351432,
-      "priorYear": 2456311,
-      "priorYearDate": "12/5/2025",
-      "yoyPct": -4.27
     }
   ]
 }

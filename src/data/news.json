@@ -1,5 +1,197 @@
 [
   {
+    "slug": "faa-issues-12-holiday-delay-programs-across-sfo-colorado-and-florida",
+    "title": "FAA Issues 12 Holiday Delay Programs Across SFO, Colorado, and Florida",
+    "excerpt": "Live FAA NAS status on Dec. 26 logged seven Ground Delay Programs led by Aspen at 3h25m average and SFO at 1h47m, plus five increasing departure delays.",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T16:48:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/faa-issues-12-holiday-delay-programs-across-sfo-colorado-and-florida.jpg",
+    "imageAlt": "Aerial view of San Francisco International Airport runways and terminals",
+    "keyTakeaways": [
+      "The FAA National Airspace System (NAS) status dashboard logged 12 active delay programs as of 16:41 UTC (11:41 a.m. ET) on Saturday, Dec. 26, 2026.",
+      "Seven airports faced active Ground Delay Programs, led by Aspen (ASE) averaging 3 hours 25 minutes (max 10 hours 35 minutes), Naples (APF) averaging 3 hours 5 minutes, and San Francisco (SFO) averaging 1 hour 47 minutes (max 5 hours 46 minutes).",
+      "Four additional Colorado mountain airports, Telluride (TEX), Rifle (RIL), Hayden (HDN), and Eagle (EGE), posted volume-driven Ground Delay Programs averaging 62 to 95 minutes.",
+      "Five airports recorded increasing departure delays of 31 to 60 minutes, including Fort Lauderdale (FLL), Miami (MIA), Fort Myers (RSW), Naples (APF), and Teterboro (TEB), where the FAA cited staffing."
+    ],
+    "body": [
+      "Post-Christmas travel volume triggered 12 active Federal Aviation Administration delay programs across the United States on Saturday, December 26, 2026, according to live FAA National Airspace System (NAS) status data observed at 16:41 UTC (11:41 a.m. ET).",
+      "Seven airports operated under Ground Delay Programs (GDPs), heavily concentrated in Colorado ski gateways alongside San Francisco and southwest Florida. Aspen/Pitkin County Airport (ASE) posted the steepest hold at an average of 3 hours and 25 minutes and a maximum of 10 hours and 35 minutes due to airport volume, followed by Naples Airport (APF) at 3 hours and 5 minutes average and San Francisco International Airport (SFO) at 1 hour and 47 minutes average (max 5 hours and 46 minutes).",
+      "Volume-driven GDPs also hit four other Colorado mountain fields serving holiday ski traffic: Telluride (TEX) averaged 1 hour and 35 minutes, Rifle (RIL) 1 hour and 18 minutes, Hayden/Steamboat Springs (HDN) 1 hour and 11 minutes, and Eagle County Regional (EGE) 1 hour and 2 minutes.",
+      "On the East Coast, five airports faced increasing departure delays. Fort Lauderdale (FLL) and Southwest Florida International in Fort Myers (RSW) logged 46-to-60-minute departure waits tied to traffic volume and miles-in-trail initiatives, Miami (MIA) and Naples (APF) stood at 31 to 45 minutes, and Teterboro (TEB) posted 46-to-60-minute increasing delays citing air traffic staffing."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Active FAA Ground Delay Programs by Average Delay (Minutes, Dec. 26 16:41 UTC)",
+          "categories": ["Aspen (ASE)", "Naples (APF)", "San Francisco (SFO)", "Telluride (TEX)", "Rifle (RIL)", "Hayden (HDN)", "Eagle (EGE)"],
+          "series": [
+            {
+              "name": "Average Delay (Minutes)",
+              "data": [205, 185, 107, 95, 78, 71, 62]
+            }
+          ],
+          "footnote": "Maximum GDP delays reached 10h 35m at ASE and 5h 46m at SFO. Source: FAA NAS Status (nasstatus.faa.gov, Dec. 26, 2026 16:41 UTC)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "All 12 Active FAA Delay Programs (Dec. 26, 2026, 16:41 UTC)",
+          "headers": ["Airport", "Program Type", "Delay Range", "FAA Cause"],
+          "rows": [
+            ["ASE (Aspen)", "Ground Delay", "Avg 3h 25m / Max 10h 35m", "Airport volume"],
+            ["APF (Naples)", "Ground Delay", "Avg 3h 05m / Max 4h 35m", "Airport volume"],
+            ["SFO (San Francisco)", "Ground Delay", "Avg 1h 47m / Max 5h 46m", "Other"],
+            ["TEX (Telluride)", "Ground Delay", "Avg 1h 35m / Max 2h 39m", "Airport volume"],
+            ["RIL (Rifle)", "Ground Delay", "Avg 1h 18m / Max 2h 53m", "Airport volume"],
+            ["HDN (Hayden)", "Ground Delay", "Avg 1h 11m / Max 2h 26m", "Airport volume"],
+            ["EGE (Eagle)", "Ground Delay", "Avg 1h 02m / Max 2h 25m", "Airport volume"],
+            ["FLL (Fort Lauderdale)", "Departure Delay (Increasing)", "46m to 1h", "TM Initiatives / Volume"],
+            ["RSW (Fort Myers)", "Departure Delay (Increasing)", "46m to 1h", "Volume"],
+            ["TEB (Teterboro)", "Departure Delay (Increasing)", "46m to 1h", "Staffing"],
+            ["MIA (Miami)", "Departure Delay (Increasing)", "31m to 45m", "TM Initiatives / Volume"],
+            ["APF (Naples)", "Departure Delay (Increasing)", "31m to 45m", "Volume"]
+          ],
+          "footnote": "Source: FAA National Airspace System Status (nasstatus.faa.gov), observed Dec. 26, 2026 at 16:41:55 UTC."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status", "url": "https://nasstatus.faa.gov/" }
+    ],
+    "tags": ["FAA", "Ground Delay Program", "SFO", "Aspen", "Fort Lauderdale", "Holiday Travel"],
+    "imageCredit": {
+      "author": "Firstcultural",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Millbrae,_SFO_airport,_South_San_Francisco.jpg"
+    }
+  },
+  {
+    "slug": "christmas-day-tsa-screenings-dip-to-1-98-million-ahead-of-return-rush",
+    "title": "Christmas Day TSA Screenings Dip to 1.98 Million Ahead of Return Rush",
+    "excerpt": "TSA screened 1,978,631 flyers on Dec. 25, down 4.2% from Christmas Day 2025, bringing the 7-day rolling average to 2.52 million ahead of the weekend rush.",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-26T16:48:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/christmas-day-tsa-screenings-dip-to-1-98-million-ahead-of-return-rush.jpg",
+    "imageAlt": "Passengers at a TSA airport security screening checkpoint",
+    "keyTakeaways": [
+      "TSA screened 1,978,631 travelers at U.S. airport checkpoints on Friday, Dec. 25, 2026, marking the quietest travel day of Christmas week.",
+      "Compared directly to Christmas Day 2025 (2,066,118 on Thursday, Dec. 25, 2025), Dec. 25 volume fell 4.23%, or 87,487 passengers.",
+      "Because TSA's official archive aligns by day of week, Dec. 25, 2026 sits against Dec. 26, 2025 (2,716,278), creating an optically steep 27.16% weekday-aligned drop.",
+      "Across the seven days from Dec. 19 through Dec. 25, TSA averaged 2,519,099 daily screenings, trailing the 2,593,472 prior-year seven-day average by 2.87%."
+    ],
+    "body": [
+      "U.S. airport checkpoint traffic dipped to 1,978,631 passengers on Christmas Day, Friday, December 25, 2026, according to daily screening totals released by the Transportation Security Administration.",
+      "Friday's tally marked the expected holiday lull after Christmas Eve's 2,110,125 screenings and December 23's pre-holiday peak of 2,855,105. Measured holiday-to-holiday against Christmas Day 2025 (2,066,118 passengers on December 25, 2025), December 25 throughput declined 4.23%, or 87,487 fewer travelers.",
+      "On TSA's official weekday-aligned calendar, December 25, 2026 is paired against Friday, December 26, 2025, when 2,716,278 flyers passed through checkpoints during the post-Christmas return wave, producing a 27.16% headline weekday-aligned decline that reflects the calendar shift rather than a demand collapse.",
+      "Over the seven-day period from December 19 through December 25, TSA processed 17.63 million travelers for a rolling average of 2,519,099 per day, 2.87% below the 2,593,472 average in the comparable prior-year window ahead of the busy December 26-28 return weekend."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "TSA Daily Checkpoint Screenings: Christmas Week (Dec. 19-25, 2026, Millions)",
+          "categories": ["Dec. 25 (Fri)", "Dec. 24 (Thu)", "Dec. 23 (Wed)", "Dec. 22 (Tue)", "Dec. 21 (Mon)", "Dec. 20 (Sun)", "Dec. 19 (Sat)"],
+          "series": [
+            {
+              "name": "Passengers Screened (Millions)",
+              "data": [1.98, 2.11, 2.86, 2.77, 2.64, 2.63, 2.66]
+            }
+          ],
+          "footnote": "Seven-day average (Dec. 19-25): 2,519,099/day (-2.87% vs. prior year). Source: TSA Checkpoint Travel Numbers."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Christmas Day 2026 TSA Benchmark Comparison",
+          "headers": ["Comparison Basis", "2026 Volume", "2025 Benchmark", "Change"],
+          "rows": [
+            ["Holiday-to-holiday (Dec. 25 vs. Dec. 25)", "1,978,631 (Fri)", "2,066,118 (Thu)", "-4.23% (-87,487)"],
+            ["TSA weekday-aligned (Dec. 25 vs. Dec. 26)", "1,978,631 (Fri)", "2,716,278 (Fri)", "-27.16% (-737,647)"],
+            ["7-day rolling average (Dec. 19-25)", "2,519,099/day", "2,593,472/day", "-2.87%"]
+          ],
+          "footnote": "Source: TSA Checkpoint Travel Numbers (tsa.gov)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA Checkpoint Travel Numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ],
+    "tags": ["TSA", "Christmas Day", "Passenger Volumes", "Holiday Travel", "Air Travel Demand"],
+    "imageCredit": {
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-09-11_11_23_09_Security_at_the_main_terminal_of_Denver_International_Airport_in_Denver,_Colorado.jpg"
+    }
+  },
+  {
+    "slug": "aerolineas-argentinas-suspends-buenos-aires-bogota-flights-until-april",
+    "title": "Aerolineas Argentinas Suspends Buenos Aires-Bogota Flights Until April",
+    "excerpt": "Aerolineas Argentinas will halt direct Buenos Aires-Bogota flights from Jan. 1 to April 1, 2027, shifting southern-summer capacity to five weekly Cartagena flights.",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-26T16:48:00Z",
+    "author": "FlightQuant News Desk",
+    "readTime": "3 min read",
+    "image": "/images/news/aerolineas-argentinas-suspends-buenos-aires-bogota-flights-until-april.jpg",
+    "imageAlt": "Aeroparque Jorge Newbery airport tarmac in Buenos Aires",
+    "keyTakeaways": [
+      "Aerolineas Argentinas filed with Colombia's civil aviation authority (Aerocivil) to temporarily suspend direct Buenos Aires-Bogota flights starting Jan. 1, 2027.",
+      "Aerocivil confirmed the pause will run for three months, with service expected to resume on April 1, 2027, after the carrier clarified its Nov. 27 filing on Dec. 16.",
+      "During the southern-hemisphere summer window (January through March), Aerolineas Argentinas is redirecting Colombian capacity to Cartagena de Indias with five weekly flights.",
+      "Aerocivil instructed the airline to notify ticketed passengers directly, uphold rebooking and refund rights, and pull affected flights from sales channels within one business day of formal notice."
+    ],
+    "body": [
+      "Aerolineas Argentinas will temporarily suspend its direct flights between Buenos Aires and Bogota starting January 1, 2027, following a filing approved by Colombia's civil aviation authority, Aerocivil, Volavi and Expreso reported.",
+      "According to Aerocivil's clarification following a December 16 update to the airline's original November 27 request, the bidirectional route suspension will last three months, with nonstop service between the Argentine and Colombian capitals scheduled to resume on April 1, 2027.",
+      "The seasonal pause reflects a southern-summer capacity reallocation. Between January and March 2027, Argentina's state-owned carrier is shifting aircraft toward Colombia's Caribbean coast, operating five weekly frequencies from Buenos Aires to Cartagena de Indias, Expreso reported.",
+      "Aerocivil ordered Aerolineas Argentinas to identify all passengers holding reservations on affected dates, notify them directly, and guarantee passenger protection rights. Travel agencies must also rebook itineraries that rely on domestic Colombian connections operated under codeshare with Avianca, while the carrier must remove suspended flights from distribution channels within one business day of formal resolution notice."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Aerolineas Argentinas Q1 2027 Colombia Network Shift",
+          "headers": ["Route / Directive", "Effective Window", "Details"],
+          "rows": [
+            [
+              "Buenos Aires - Bogota (BOG)",
+              "Jan. 1 to March 31, 2027",
+              "Temporarily suspended in both directions; slated to resume April 1, 2027"
+            ],
+            ["Buenos Aires - Cartagena (CTG)", "Jan. to March 2027", "Capacity redirected to 5 weekly southern-summer flights"],
+            [
+              "Aerocivil passenger rules",
+              "Immediate upon notice",
+              "Direct passenger notification, protection rights, 1-business-day sales removal"
+            ]
+          ],
+          "footnote": "Source: Colombia Aerocivil filing via Volavi and Expreso (Dec. 2026)."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Volavi", "url": "https://volavi.co/aviacion/noticias/aerolineas-argentinas-suspension-vuelos-bogota-buenos-aires" },
+      { "label": "Expreso", "url": "https://www.expreso.info/noticias/transporte/116187_desde_el_1_de_enero_aerolineas_argentinas_suspende_vuelos_bogota_y" }
+    ],
+    "tags": ["Aerolineas Argentinas", "Buenos Aires", "Bogota", "Cartagena", "Route Suspension", "South America"],
+    "imageCredit": {
+      "author": "Grandmaster Huon",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroparque_Internacional_Jorge_Newbery,_Buenos_Aires,_Argentinien_Jan_21,_2025_11-55-20_AM.jpeg"
+    }
+  },
+  {
     "slug": "atlas-air-takes-over-spirits-250m-florida-campus-bought-for-93-25m",
     "title": "Atlas Air Takes Over Spirit's $250M Florida Campus Bought for $93.25M",
     "excerpt": "Cargo airline Atlas Air is moving its main corporate campus into Spirit Airlines' former $250 million Dania Beach headquarters after an owner affiliate bought it for $93.25 million.",
