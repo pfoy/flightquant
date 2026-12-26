@@ -20711,5 +20711,293 @@
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Air_Boeing_747-8F_departing_Taoyuan_February_2026.jpg"
     }
+  },
+  {
+    "slug": "airbus-reaches-797-estimated-deliveries-with-73-needed-in-six-days",
+    "title": "Airbus Reaches 797 Estimated Deliveries With 73 Needed in Six Days",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-26T20:30:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/airbus-reaches-797-estimated-deliveries-with-73-needed-in-six-days.jpg",
+    "imageAlt": "Airbus A321-251NX test aircraft D-AVZO at Toulouse-Blagnac Airport",
+    "excerpt": "An independent Dec. 1-25 delivery tally counts 88 Airbus handovers, lifting estimated 2026 volume to 797 jets and leaving Airbus 73 aircraft short of its 870-jet full-year guidance with six days left.",
+    "keyTakeaways": [
+      "Air Data News counted 88 Airbus deliveries between Dec. 1 and Dec. 25, lifting the estimated 2026 total to 797 jets ahead of 2025's 793.",
+      "Single-aisle A320neo-family jets accounted for 63 of the 88 December deliveries, led by 40 A321neos and 23 A320neos.",
+      "Reaching Airbus's 870-aircraft target requires 73 more handovers from Dec. 26 to Dec. 31, or more than 12 deliveries per day.",
+      "Even the 850-aircraft lower bound implied by CEO Guillaume Faury requires 141 December handovers, topping Airbus's 138-jet monthly record from Dec. 2019."
+    ],
+    "body": [
+      "Airbus has surpassed its 2025 annual aircraft delivery total in the closing week of 2026, yet independent tracking shows the European manufacturer still needs a historic year-end surge to hit its full-year target. A manual tally published on Dec. 26 by Air Data News, compiled from Planespotters.net production lists and delivery logs, counted 88 new commercial aircraft handed over between Dec. 1 and Dec. 25.",
+      "Combined with the 709 commercial deliveries Airbus officially reported through November, the Christmas Day estimate puts 2026 deliveries at roughly 797 jets. That edges past the 793 aircraft Airbus delivered across all of 2025, when the company handed over 93 A220s, 607 A320-family jets, 36 A330s, and 57 A350s. Narrowbodies drove the December pace, led by 40 A321neos and 23 A320neos, nearly 72% of the month's tally, alongside 10 A220-300s, five A330-900s, seven A350-900s, and three A350-1000s.",
+      "To reach its central 2026 guidance of around 870 aircraft, Airbus must hand over 73 additional jets between Dec. 26 and Dec. 31, an average of just over 12 deliveries a day. That would mean 161 total deliveries in December alone, well above Airbus's all-time monthly record of 138 handovers set in December 2019. Even hitting 850 jets, the bottom of the plus-or-minus 20 range CEO Guillaume Faury outlined in July and reiterated in October, requires 53 more handovers in the final six days and a record 141 for the month.",
+      "Both Air Data News and Airways Magazine cautioned that independent counts are preliminary and can differ from Airbus's official contractual tally, which is published early in the new year. Customer acceptance paperwork in Toulouse or Hamburg often precedes a ferry flight to an airline's home base by several days, such as Aircalin's first A350-900 handed over in Toulouse on Dec. 18 ahead of its flight to Noumea. Earlier in December, aviation analytics firm Cirium counted 71 Airbus deliveries through Dec. 21, Bloomberg reported."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Estimated Airbus Deliveries by Model, Dec. 1-25, 2026",
+          "categories": ["A321neo", "A320neo", "A220-300", "A350-900", "A330-900", "A350-1000"],
+          "series": [
+            {
+              "name": "Deliveries",
+              "data": [40, 23, 10, 7, 5, 3]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Air Data News manual tally of Planespotters.net delivery records (88 total), Dec. 1-25, 2026."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Airbus 2026 delivery pace versus full-year guidance and prior records. Sources: Airbus official Jan.-Nov. tally, Air Data News, Airways Magazine (Dec. 26, 2026).",
+          "headers": ["Benchmark", "Aircraft", "Remaining Dec. 26-31"],
+          "rows": [
+            ["2025 full-year actual", "793", "n/a"],
+            ["Jan.-Nov. 2026 official", "709", "n/a"],
+            ["Dec. 1-25, 2026 estimate", "88", "n/a"],
+            ["2026 YTD through Dec. 25", "797", "n/a"],
+            ["CEO range lower bound", "850", "53 (141 Dec. total)"],
+            ["2026 central guidance", "870", "73 (161 Dec. total)"],
+            ["Dec. 2019 monthly record", "138", "Record in 1 month"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Airbus A321XLR at Toulouse",
+          "caption": "An Airbus A321XLR on display at Airbus's Toulouse facility. Single-aisle A320neo-family jets made up 63 of the 88 estimated deliveries from Dec. 1 to Dec. 25, 2026.",
+          "source": "Duch / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_A321XLR_-_Airbus_Family_Day_2024_Toulouse_05.jpg",
+          "src": "/images/news/fig/airbus-reaches-797-estimated-deliveries-with-73-needed-in-six-days-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Data News: Airbus nears year-end with more than 70 aircraft deliveries still needed (Dec. 26, 2026)",
+        "url": "https://www.airdatanews.com/airbus-nears-year-end-with-more-than-70-aircraft-deliveries-still-needed-to-hit-2026-target/"
+      },
+      { "label": "Airways Magazine: Airbus Needs a Record December to Reach 870 Deliveries (Dec. 26, 2026)", "url": "https://www.airwaysmag.com/new-post/airbus-december-deliveries-2026" },
+      { "label": "Airbus: Commercial aircraft orders and deliveries", "url": "https://www.airbus.com/en/products-services/commercial-aircraft/orders-and-deliveries" }
+    ],
+    "imageCredit": {
+      "author": "Mitchul Hope",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_Industrie_D-AVZO_(Now_Flying_Long_Range_Livery)_Airbus_A321-251NX_(neo)_Toulouse-Blagnac_Airport_(TLS_LFBO)_(52725796474).jpg"
+    }
+  },
+  {
+    "slug": "skywest-flight-5065-crj-200-drops-22000-feet-and-diverts-to-cincinnati",
+    "title": "SkyWest Flight 5065 CRJ-200 Drops 22,000 Feet and Diverts to Cincinnati",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T20:30:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/skywest-flight-5065-crj-200-drops-22000-feet-and-diverts-to-cincinnati.jpg",
+    "imageAlt": "SkyWest-operated United Express Bombardier CRJ-200 N982SW, sister ship to N945SW",
+    "excerpt": "United Express Flight 5065, a SkyWest CRJ-200LR flying from Lynchburg to Chicago O'Hare on Dec. 26, descended from 32,000 feet to 7,700 feet over Ohio, squawked 7700, and landed safely in Cincinnati.",
+    "keyTakeaways": [
+      "SkyWest-operated United Express Flight UA5065 departed Lynchburg, Virginia, at 10:23 a.m. EST on Dec. 26 bound for Chicago O'Hare.",
+      "Between 11:03 a.m. and 11:11 a.m. EST, the CRJ-200LR (N945SW) dropped roughly 22,000 feet from its 32,000-foot cruise and squawked emergency code 7700 about 38 miles southwest of Dayton.",
+      "The crew held at 7,700 feet before landing safely at Cincinnati/Northern Kentucky International Airport (CVG) Gate A10 at 11:32 a.m. EST with no injuries reported.",
+      "Replacement CRJ-200 N916EV was scheduled to fly displaced passengers from Cincinnati to Chicago at 3:13 p.m. EST."
+    ],
+    "body": [
+      "A SkyWest Airlines regional jet operating as United Express Flight 5065 declared an emergency over Ohio and diverted to Cincinnati on Saturday morning, Dec. 26, after descending roughly 22,000 feet in eight minutes.",
+      "Flightradar24 playback records show Flight UA5065, flown under call sign SKW5065 by a Mitsubishi/Bombardier CRJ-200LR registered N945SW, departed Lynchburg Regional Airport (LYH) in Virginia at 10:23 a.m. EST for a scheduled 2-hour-20-minute trip to Chicago O'Hare International Airport (ORD). After climbing to 32,000 feet, the 50-seat jet began a steep descent between 11:03 a.m. and 11:11 a.m. EST and transmitted emergency transponder code 7700 about 38 miles southwest of Dayton, Simple Flying reported, citing Contrail News tracking data.",
+      "The aircraft leveled off and held at 7,700 feet for several minutes while coordinating priority handling with air traffic control before landing safely at Cincinnati/Northern Kentucky International Airport (CVG), Simple Flying said. Flightradar24 logs show the jet arrived at CVG Gate A10 at 11:32 a.m. EST. Emergency vehicles met the flight on arrival, and no injuries were reported.",
+      "Delivered to SkyWest in March 2003 and powered by two General Electric CF34-3B1 engines, the nearly 24-year-old jet remained on the ground in Cincinnati for mechanical inspection, according to Simple Flying. Neither United nor SkyWest had publicly specified the cause of the descent on Saturday, though rapid drops below 10,000 feet are standard procedure for cabin pressurization or bleed-air alerts. United Express assigned replacement aircraft N916EV to carry passengers onward to Chicago, scheduled to depart CVG at 3:13 p.m. EST."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Flight UA5065 / SKW5065 diversion timeline and aircraft details on Dec. 26, 2026. Sources: Flightradar24 playback and Simple Flying.",
+          "headers": ["Item", "Recorded Detail"],
+          "rows": [
+            [
+              "Route",
+              "Lynchburg (LYH) to Chicago (ORD), diverted to Cincinnati (CVG)"
+            ],
+            ["Departure (LYH)", "10:23 a.m. EST (scheduled 10:13 a.m. EST)"],
+            ["Cruise / descent window", "32,000 ft cruise; steep descent 11:03-11:11 a.m. EST"],
+            ["Emergency squawk", "7700 about 38 miles southwest of Dayton, Ohio"],
+            ["Holding / landing (CVG)", "Held at 7,700 ft; parked Gate A10 at 11:32 a.m. EST"],
+            ["Aircraft / age", "CRJ-200LR N945SW (50 seats, delivered March 2003)"],
+            ["Replacement flight", "N916EV scheduled CVG-ORD at 3:13 p.m. EST"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "United Express Bombardier CRJ-200 aircraft on ramp",
+          "caption": "United Express Bombardier CRJ-200 regional jets parked on the ramp. SkyWest operated Flight 5065 with sister CRJ-200LR N945SW before diverting to Cincinnati on Dec. 26.",
+          "source": "Quintin Soloviev / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Express_Bombardier_CRJ_200s_at_Denver_International_Airport.jpg",
+          "src": "/images/news/fig/skywest-flight-5065-crj-200-drops-22000-feet-and-diverts-to-cincinnati-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: United Express Bombardier CRJ200 Squawks Emergency & Diverts After 22,000-Foot Plunge (Dec. 26, 2026)",
+        "url": "https://simpleflying.com/united-express-bombardier-crj200-squawks-emergency-diverts-22000-foot-plunge/"
+      },
+      { "label": "Flightradar24: United Express UA5065 / SKW5065 Dec. 26, 2026 playback", "url": "https://www.flightradar24.com/data/playback/43226836" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Express_CRJ-200_N982SW_landing_at_San_Francisco_January_2026.jpg"
+    }
+  },
+  {
+    "slug": "ryanair-ground-staff-in-portugal-start-48-hour-strike-under-86-flight-order",
+    "title": "Ryanair Ground Staff in Portugal Start 48-Hour Strike Under 86-Flight Order",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-26T20:30:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/ryanair-ground-staff-in-portugal-start-48-hour-strike-under-86-flight-order.jpg",
+    "imageAlt": "Ryanair Boeing 737-800 EI-GJH at Lisbon Airport in Portugal",
+    "excerpt": "Ground-handling staff for Ryanair and Groundlink in Portugal launch a 48-hour walkout Dec. 27-28 after SITAVA accused the carrier on Dec. 26 of issuing invalid minimum-service notices under an 86-flight government order.",
+    "keyTakeaways": [
+      "SITAVA's 48-hour full strike runs Dec. 27-28 across Lisbon, Porto, Faro, and Funchal, alongside an overtime ban from Dec. 25 through Jan. 31, 2027.",
+      "Portugal's government ordered 86 minimum-service flights (43 rotations), which the union says exceeds 30% of Ryanair's strike-day flying.",
+      "On Dec. 26, SITAVA accused Ryanair of sending invalid shift notices with nine hours' warning instead of the statutory 24 hours.",
+      "Travelers on cancelled flights departing Portugal are covered by EU261 refund, re-routing, and meal/hotel care rules, while Ryanair warns affected passengers by email and SMS."
+    ],
+    "body": [
+      "Ground-handling workers for Ryanair and handler Groundlink in Portugal begin a 48-hour full strike on Sunday, Dec. 27, amid a sharp dispute over legally mandated minimum services and pay. The stoppage, running through Monday, Dec. 28, follows an overtime ban that started Dec. 25 and extends through Jan. 31, 2027, according to Portuguese wire Lusa via Diario de Noticias and Observador.",
+      "On Saturday, Dec. 26, the aviation union SITAVA accused Ryanair of issuing invalid minimum-service summons that failed to specify each worker's duties or respect the right to disconnect, Diario de Noticias reported. The union also alleged Ryanair withheld shift rosters and delayed flight lists until nine hours before the walkout instead of the 24 hours required by Portuguese law, telling members to follow only the union's own minimum-service roster.",
+      "Earlier in the week, Portugal's government issued a joint decree ordering 86 minimum-service flights, or 43 round-trip rotations across Lisbon, Porto, Faro, and Funchal, during the two strike days. SITAVA criticized the order as covering more than 30% of Ryanair's scheduled strike-day flying and questioned the inclusion of routes such as Karlsruhe, Memmingen, and Weeze. The dispute stems from Ryanair's November cap of 2% on wage increases, which SITAVA said erodes pay against estimated 2026 inflation of 3.2% and Portugal's rising 970-euro national minimum wage, while citing Ryanair's 2.15 billion euros in fiscal first-half profit on 10 billion euros in revenue. SITAVA plans worker rallies at Lisbon and Porto airports on Dec. 28.",
+      "Ryanair posted a Portugal travel alert advising passengers that disrupted travelers receive email and SMS notices and to monitor live flight status before heading to the airport. Under EU Regulation 261/2004, passengers whose flights from Portugal are cancelled are owed a choice of a full refund, re-routing, or a return flight, plus meals and overnight hotel care when rebooked to the next day; whether fixed cash payouts of EUR 250, EUR 400, or EUR 600 apply depends on distance and whether the stoppage involves Ryanair's own staff or an independent handler."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Portugal Ground-Handling Dispute Timeline",
+          "items": [
+            { "date": "Dec. 25, 2026", "title": "Overtime ban begins", "detail": "Ryanair and Groundlink handlers stop overtime work." },
+            { "date": "Dec. 27-28, 2026", "title": "48-hour full walkout", "detail": "86 flights (43 rotations) mandated under government minimum-service order." },
+            { "date": "Dec. 28, 2026", "title": "Airport rallies", "detail": "SITAVA schedules worker gatherings at Lisbon and Porto airports." },
+            { "date": "Jan. 31, 2027", "title": "Overtime ban scheduled end", "detail": "Extended holiday overtime restriction expires unless renewed." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Strike scope, bargaining gap, and passenger rights. Sources: Diario de Noticias/Lusa (Dec. 26), Observador (Dec. 24), Ryanair, European Commission.",
+          "headers": ["Measure", "Detail"],
+          "rows": [
+            ["Full strike window", "48 hours, Dec. 27-28, 2026"],
+            ["Overtime ban", "Dec. 25, 2026 - Jan. 31, 2027"],
+            ["Minimum services", "86 flights (43 rotations), >30% of schedule"],
+            ["Pay offer vs. inflation", "2% offer vs. 3.2% est. inflation and 970-euro min. wage"],
+            ["EU261 care & refund", "Choice of refund or re-routing plus meals/hotel"],
+            ["EU261 cash tiers", "EUR 250 / EUR 400 / EUR 600 (distance & scope dependent)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Ryanair Boeing 737-800 EI-DWC flying to Lisbon",
+          "caption": "A Ryanair Boeing 737-800 operating on the London Stansted-Lisbon corridor. Portugal mandated 86 minimum-service flights during the Dec. 27-28 handling strike.",
+          "source": "Acabashi / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryanair_Boeing_737-8AS_EI-DWC_London_Stansted_to_Lisbon_over_Bishop%27s_Stortford.jpg",
+          "src": "/images/news/fig/ryanair-ground-staff-in-portugal-start-48-hour-strike-under-86-flight-order-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Diario de Noticias / Lusa: Sitava acusa Ryanair e denuncia ilegalidades nos servicos minimos (Dec. 26, 2026)",
+        "url": "https://www.dn.pt/sociedade/sitava-acusa-ryanair-de-conviver-mal-com-lei-e-denuncia-ilegalidades-nos-servios-mnimos"
+      },
+      {
+        "label": "Observador / Lusa: Sitava critica servicos minimos definidos pelo Governo para greve da Ryanair (Dec. 24, 2026)",
+        "url": "https://observador.pt/2026/12/24/sitava-critica-servicos-minimos-definidos-pelo-goveno-para-greve-da-ryanair/"
+      },
+      { "label": "Ryanair: Portugal Strike Travel Update", "url": "https://www.ryanair.com/gb/en/lp/travel-updates/articles/portugal-strike" },
+      { "label": "European Commission, Your Europe: Air passenger rights (Regulation 261/2004)", "url": "https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_en.htm" }
+    ],
+    "imageCredit": {
+      "author": "BriYYZ from Toronto, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryanair_Boeing_737-800_EI-GJH_at_Lisbon_Portela_Airport,_2018_(48409969476).jpg"
+    }
+  },
+  {
+    "slug": "dusseldorf-bag-screening-fault-delays-flights-during-157000-flyer-rush",
+    "title": "Dusseldorf Bag-Screening Fault Delays Flights During 157,000-Flyer Rush",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T20:30:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/dusseldorf-bag-screening-fault-delays-flights-during-157000-flyer-rush.jpg",
+    "imageAlt": "Aerial view of Dusseldorf Airport (DUS) terminals and runways",
+    "excerpt": "A morning malfunction in German Federal Police checked-baggage X-ray equipment slowed check-in at Dusseldorf Airport on Dec. 26, forcing urgent travelers to leave tagged suitcases behind in guarded terminal zones until repairs finished after 11 a.m.",
+    "keyTakeaways": [
+      "German Federal Police (Bundespolizei) checked-baggage screening units integrated into Dusseldorf Airport's baggage system failed early on Dec. 26.",
+      "Airport officials said the breakdown was unrelated to Dusseldorf's Dec. 21 IT outage and was resolved by the Bundespolizei shortly after 11:00 a.m. CET.",
+      "Travelers on imminent departures were asked to leave tagged suitcases in guarded terminal zones to be X-rayed and forwarded later.",
+      "The fault hit during a Dec. 25-27 weekend expected to draw roughly 157,000 passengers, part of 960,000 flyers forecast from Dec. 18 through Jan. 6."
+    ],
+    "body": [
+      "A technical failure in checked-baggage screening equipment operated by Germany's Federal Police slowed departures at Dusseldorf Airport on Saturday morning, Dec. 26, leaving travelers in long check-in lines and prompting urgent flyers to board without their checked suitcases.",
+      "In a Dec. 26 statement, Dusseldorf Airport said the malfunction hit Bundespolizei security screening units integrated into the terminal's baggage conveyor system and emphasized it was unrelated to an earlier airport IT disruption on Dec. 21. As queues built across check-in halls, airport announcements asked travelers facing imminent departures to leave already-tagged bags in cordoned-off, guarded terminal zones so flights could depart without waiting for manual bag clearance. All left-behind suitcases are being X-rayed sequentially and forwarded to passengers' destinations as quickly as possible, the airport said.",
+      "The Bundespolizei repaired the equipment shortly after 11:00 a.m. CET, and Dusseldorf posted a notice at 11:30 a.m. saying baggage operations were gradually returning to normal, Der Spiegel reported. Although the airport stated that all scheduled Saturday flights operated, local outlet Ddorf-aktuell reported that a morning flight to Hurghada departed nearly four hours late around midday and departure boards still showed delays at 12:30 p.m., while Rheinische Post noted heightened demand at airport rental car desks.",
+      "The disruption struck in the middle of Dusseldorf's peak holiday stretch: airport projections cited by Der Spiegel and Ddorf-aktuell expect roughly 157,000 passengers from Dec. 25 through Dec. 27 and about 960,000 travelers across nearly 6,600 takeoffs and landings from Dec. 18 through Jan. 6. Dusseldorf Airport said it will review the incident with the Federal Police and ground-handling partners to prevent future bottlenecks."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Dusseldorf Airport (DUS) Dec. 26 disruption and holiday traffic forecast. Sources: Dusseldorf Airport, Der Spiegel, Ddorf-aktuell (Dec. 26, 2026).",
+          "headers": ["Metric / Event", "Detail"],
+          "rows": [
+            ["Faulty system", "Bundespolizei checked-baggage X-ray units"],
+            ["Resolution time", "Fixed shortly after 11:00 a.m. CET Dec. 26"],
+            ["Affected bags", "Tagged bags held in guarded zones for forwarding"],
+            ["Dec. 25-27 passenger forecast", "~157,000 flyers"],
+            ["Dec. 18-Jan. 6 forecast", "~960,000 flyers across nearly 6,600 flights"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Dusseldorf Airport: Storung in der Gepackanlage behoben (Dec. 26, 2026)", "url": "https://www.dus.com/de-de/konzern/presse/medieninformationen/stoerung-gepaeckanlage" },
+      {
+        "label": "Der Spiegel: Technische Storung legte Gepackabfertigung am Dusseldorfer Flughafen lahm (Dec. 26, 2026)",
+        "url": "https://www.spiegel.de/panorama/flughafen-duesseldorf-technische-stoerung-legte-gepaeckabfertigung-am-flughafen-lahm-a-71349807-7161-4ea8-9ea9-9aa7eed25c26"
+      },
+      {
+        "label": "Ddorf-aktuell: Flughafen Dusseldorf Storung in der Gepackannahme (Dec. 26, 2026)",
+        "url": "https://www.ddorf-aktuell.de/2026/12/26/flughafen-duesseldorf-stoerung-in-der-gepaeckannahme-passagiere-muessen-koffer-zuruecklassen/"
+      },
+      {
+        "label": "Deutschlandfunk: Gepackaufgabe am Dusseldorfer Flughafen zwischenzeitlich gestort (Dec. 26, 2026)",
+        "url": "https://www.deutschlandfunk.de/gepaeckaufgabe-am-duesseldorfer-flughafen-zwischenzeitlich-gestoert-100.html"
+      }
+    ],
+    "imageCredit": {
+      "author": "Carsten Steger",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_D%C3%BCsseldorf_Airport.jpg"
+    }
   }
 ]
