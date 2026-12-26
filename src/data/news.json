@@ -20226,5 +20226,298 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_N798AN_at_Miami_airport,_Dec_2016.jpg"
     }
+  },
+  {
+    "slug": "americans-christmas-day-lax-tokyo-flight-leaves-nearly-25-hours-late",
+    "title": "American's Christmas Day LAX-Tokyo Flight Leaves Nearly 25 Hours Late",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-26T15:53:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/americans-christmas-day-lax-tokyo-flight-leaves-nearly-25-hours-late.jpg",
+    "imageAlt": "American Airlines Boeing 787-9 N823AN, the jet Simple Flying identified as originally assigned to Flight 169, at Los Angeles International Airport in February 2026",
+    "excerpt": "American Airlines Flight 169 from Los Angeles to Tokyo Haneda, due out at 12:05 a.m. PT on Christmas Day, finally left as extra section Flight 9603 at 12:48 a.m. PT on Dec. 26 on a different 787-9. American has not said what caused the delay, and a passenger says crew told travelers to bring pillows and blankets into the terminal instead of going to hotels.",
+    "keyTakeaways": [
+      "AA169 was scheduled to leave LAX at 12:05 a.m. PT on Dec. 25. Passengers flew on extra section AA9603, a 787-9 registered N821AN, which departed at 12:48 a.m. PT on Dec. 26, according to Contrail, citing FlightAware: 24 hours and 43 minutes after the original time (FlightQuant's calculation).",
+      "Simple Flying reported the departure was pushed first to 10 a.m. and then to 5 p.m. on Dec. 25. American has not confirmed a cause; Simple Flying said a technical problem with the aircraft is believed to be behind it.",
+      "A passenger on Reddit said crew told travelers they could not check into hotels after 3 a.m. and should bring blankets and pillows into the terminal. The passenger said hotels listed in American's app confirmed they could check in, and called the meal vouchers \"$12 food vouchers that can't buy anything at LAX.\"",
+      "Saturday's AA169 was also canceled, Contrail reported. Under DOT's refund rule, an international flight 6 or more hours late counts as significantly delayed, and a traveler who declines it is owed a full refund."
+    ],
+    "body": [
+      "Passengers booked on American Airlines Flight 169 from Los Angeles to Tokyo Haneda spent Christmas Day at LAX after their Boeing 787-9 failed to leave. The flight was scheduled to depart at 12:05 a.m. PT on Friday, Dec. 25, from Gate 41 in Terminal 4 and land at Haneda at 5:05 a.m. Japan time on Saturday, according to Contrail, citing FlightAware data.",
+      "They left a full day later. American flew the group as an extra section, Flight 9603, on another 787-9 registered N821AN, which departed at 12:48 a.m. PT on Saturday, Dec. 26, from Runway 25R, Contrail reported. That is 24 hours and 43 minutes after the original departure time, by FlightQuant's calculation. Contrail put the estimated Haneda landing at 5:43 a.m. Japan time on Sunday, Dec. 27, about 24 hours and 38 minutes after the original arrival time (FlightQuant's calculation).",
+      "The delay came in steps. Simple Flying reported that the departure was pushed first to 10 a.m. and then to 5 p.m. on Christmas Day, and identified the aircraft originally on the flight as 787-9 N823AN. A passenger who posted on Reddit said the time then slipped to midnight before American \"finally decided to swap out the plane\" rather than keep trying to fix the same one, according to Contrail.",
+      "American has not said what went wrong. Simple Flying said a technical issue with the aircraft is believed to have caused the disruption but that the airline had not confirmed it, and Contrail said American had not publicly commented on the cause. The same passenger said travelers were boarded and taken off the plane twice, and on the second attempt sat on board for almost an hour without air conditioning while crews worked on the aircraft. That account has not been confirmed by American.",
+      "The overnight wait drew the most complaints. According to the passenger's Reddit post, quoted by Simple Flying, crew said \"we couldn't check into hotels since it was past 3 a.m.\" and advised passengers to bring blankets and pillows into the terminal. The passenger told Reddit that hotels listed in American's app confirmed they could check in, Contrail reported, and Simple Flying said some passengers who called hotels directly found rooms available. Travelers received meal vouchers, which the passenger called \"$12 food vouchers that can't buy anything at LAX.\" The passenger also said two prepaid, nonrefundable hotel nights in Tokyo were lost.",
+      "The disruption did not end with Christmas Day's flight. Saturday's AA169, scheduled to leave at 12:05 a.m. PT on Dec. 26, was also canceled, according to Contrail, which said FlightAware lists N823AN on that flight. American has not said how many passengers were on either flight or how Saturday's travelers were rebooked.",
+      "What American promises depends on the cause. On the Department of Transportation's customer service dashboard, American commits to a meal or meal voucher when a delay or cancellation it controls means a wait of 3 hours or more, a free hotel and ground transportation for an overnight disruption it caused, and rebooking on American, a partner or another airline it has an agreement with at no extra cost, according to both Contrail and Simple Flying. The dashboard lists no commitment to cash, travel credit or miles for those disruptions, and federal law does not require cash compensation for delays. Because American has not said what caused the delay, it is not yet clear which of those commitments applied.",
+      "Refunds are a separate right. DOT's refund rule, 14 CFR Part 260, treats an international itinerary that departs or arrives 6 hours or more late as a significantly delayed flight. A traveler holding a nonrefundable ticket who chose not to fly on the delayed flight or a rebooking, and did not accept a voucher or credit, is owed a full refund of the fare, taxes and paid extras. Refunds are due within 7 business days for card purchases and 20 calendar days for other payment methods. Passengers on Saturday's canceled AA169 who were not offered an alternative flight or other compensation are owed a refund automatically under the same rule."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "How AA169's Christmas departure slipped, Pacific Time. Sources: Contrail (citing FlightAware), Simple Flying, passenger account on Reddit as reported by Contrail; delay totals are FlightQuant's calculation.",
+          "headers": ["Time (PT)", "What happened", "Source"],
+          "rows": [
+            ["Dec. 25, 12:05 a.m.", "AA169 scheduled departure, Gate 41, Terminal 4", "Contrail / FlightAware"],
+            ["Dec. 25", "Departure pushed to 10 a.m., then 5 p.m.", "Simple Flying"],
+            ["Dec. 25", "Time slips to midnight; aircraft swapped", "Passenger account"],
+            ["Dec. 26, 12:48 a.m.", "AA9603 on 787-9 N821AN departs Runway 25R", "Contrail / FlightAware"],
+            ["Dec. 26", "Saturday's AA169 canceled", "Contrail / FlightAware"],
+            ["Total", "24 hr 43 min late departing", "FlightQuant calculation"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "What American commits to for disruptions it controls, as listed on DOT's dashboard and reported by Contrail and Simple Flying, against what the AA169 passenger reported.",
+          "headers": ["Item", "American's commitment", "Passenger's account"],
+          "rows": [
+            ["Meals", "Meal or voucher for a 3-hour-plus wait", "$12 vouchers"],
+            ["Hotel", "Free hotel and ground transport if overnight", "Told no check-in after 3 a.m."],
+            ["Rebooking", "American, partner or other airline, no extra cost", "Flew on AA9603 next day"],
+            ["Cash, credit or miles", "No commitment", "None reported"]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "quote": {
+          "text": "The consumer is scheduled to arrive at the destination airport three or more hours for domestic itineraries or six or more hours for international itineraries after the original scheduled arrival time",
+          "attribution": "14 CFR 260.2",
+          "role": "Definition of a significantly delayed or changed flight, U.S. Department of Transportation refund rule"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Contrail: American Airlines Stranded Tokyo Flyers in Los Angeles All Christmas (Dec. 26, 2026)",
+        "url": "https://www.thecontrail.org/american-airlines-aa169-los-angeles-tokyo-christmas-delay-dec-2026/"
+      },
+      {
+        "label": "Simple Flying: American Airlines passengers spend entire Christmas Day stuck at LAX (Dec. 26, 2026)",
+        "url": "https://simpleflying.com/american-airlines-passengers-stuck-lax-christmas-day-tokyo-flight-delay/"
+      },
+      { "label": "eCFR: 14 CFR 260.2, definitions (significantly delayed or changed flight)", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260/section-260.2" },
+      { "label": "eCFR: 14 CFR 260.6, refunding fare for flights cancelled or significantly delayed", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260/section-260.6" }
+    ],
+    "imageCredit": {
+      "author": "Liam Thompson",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N823AN_(55118722365).jpg"
+    }
+  },
+  {
+    "slug": "united-hong-kong-flight-leaves-7-hours-late-after-its-777-was-too-heavy-to-taxi",
+    "title": "United Hong Kong Flight Leaves 7 Hours Late After Its 777 Was Too Heavy to Taxi",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T15:55:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/united-hong-kong-flight-leaves-7-hours-late-after-its-777-was-too-heavy-to-taxi.jpg",
+    "imageAlt": "A United Airlines Boeing 777-300ER parked at Gate G5 at San Francisco International Airport in September 2023; a fleet photo, not the aircraft that operated UA869 on Dec. 25",
+    "excerpt": "United Flight 869 from San Francisco to Hong Kong left about 7 hours and 27 minutes late on Christmas Day after extra fuel for strong headwinds put its Boeing 777-300ER over the weight limit for taxiing, One Mile at a Time reported. Offloading standby passengers took long enough that the pilots ran out of duty time and a new crew had to be found.",
+    "keyTakeaways": [
+      "United Flight 869, a Boeing 777-300ER scheduled to leave San Francisco at 11:45 a.m. on Dec. 25, 2026, departed at 7:12 p.m., 7 hours 27 minutes late, according to One Mile at a Time.",
+      "A passenger said on Reddit that fuel added for headwinds made the jet overweight even for taxiing, according to the captain, and that some standby passengers were offloaded. One Mile at a Time said bags were also taken off.",
+      "The process ran long enough that the flight deck crew would exceed their duty time, so United needed a new crew. The flight was expected in Hong Kong at 3:27 a.m. local time, 8 hours 7 minutes late.",
+      "Boeing's airport planning manual lists the 777-300ER's maximum design taxi weight at 777,000 pounds, 2,000 pounds above its 775,000-pound maximum takeoff weight."
+    ],
+    "body": [
+      "A United Airlines flight from San Francisco to Hong Kong left more than seven hours late on Christmas Day after its Boeing 777-300ER was loaded with so much fuel that it was too heavy to taxi, One Mile at a Time reported on Dec. 26. United Flight 869 (UA869) was scheduled to leave San Francisco International Airport (SFO) at 11:45 a.m. on Dec. 25, 2026, and reach Hong Kong (HKG) at 7:20 p.m. the next day, a 6,927-mile trip with a scheduled block time of 15 hours 35 minutes. It departed at 7:12 p.m., 7 hours 27 minutes behind schedule, and was expected to land at 3:27 a.m. local time, 8 hours 7 minutes late, according to the report.",
+      "The account of what went wrong comes from a passenger, who wrote on Reddit, in a post quoted by One Mile at a Time: \"We couldn't leave the gate because they added fuel due to headwinds and apparently that made us overweight (even for taxi, according to the captain). So they offloaded some standby passengers but it wasn't enough. And they spent so much time on all this that the flight deck crew will exceed duty time.\" The passenger added that a new flight crew was needed. One Mile at a Time said very strong winds across the Pacific were stretching westbound flight times, a problem for routes already near the limits of an aircraft's range. United has not published a statement on the delay.",
+      "Airliners have separate weight limits for moving on the ground and for taking off. Boeing's Airplane Characteristics for Airport Planning manual for the 777-300ER lists a maximum design taxi weight of 777,000 pounds (352,441 kilograms) and a maximum design takeoff weight of 775,000 pounds (351,534 kilograms), a gap of 2,000 pounds. Boeing defines the taxi limit as the maximum weight for ground maneuver as limited by aircraft strength and airworthiness requirements, and says it includes the fuel burned during taxi and engine run-up. A jet that is above its takeoff limit but below its taxi limit can burn off the difference on the way to the runway. One that is above the taxi limit cannot leave the gate until weight comes off.",
+      "One Mile at a Time said removing fuel was not an easy option, likely because it was needed for the crossing, so passengers and bags were removed instead. The site estimated that the four pilots on a flight like this would have a maximum duty period of 19 hours, counted from when they check in rather than from departure, which leaves little margin when the flight itself is scheduled at well over 16 hours with the headwinds. It said pilots can usually extend their duty day to 21 hours for unforeseen delays but do not have to agree to do so. It is not known how long the replacement crew took to arrive or how many passengers were removed.",
+      "The aircraft is not put on a scale before departure. One Mile at a Time noted that load figures rely on standard average weights for passengers, which may or may not match the people on board, but that the limits still have to be followed."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UA869 San Francisco to Hong Kong, Dec. 25, 2026. Times are local. Source: One Mile at a Time.",
+          "headers": ["Milestone", "Scheduled", "Actual or expected", "Behind schedule"],
+          "rows": [
+            ["Departure from SFO", "11:45 a.m. Dec. 25", "7:12 p.m. Dec. 25", "7 h 27 min"],
+            ["Arrival in HKG", "7:20 p.m. Dec. 26", "3:27 a.m. Dec. 27 (expected)", "8 h 7 min"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Boeing 777-300ER design weights. Source: Boeing, 777-200LR/-300ER/-Freighter Airplane Characteristics for Airport Planning, D6-58329-2 Rev G (Dec. 2024), page 2-2.",
+          "headers": ["Limit", "Pounds", "Kilograms"],
+          "rows": [
+            ["Maximum design taxi weight", "777,000", "352,441"],
+            ["Maximum design takeoff weight", "775,000", "351,534"],
+            ["Maximum design landing weight", "554,000", "251,290"],
+            ["Usable fuel", "320,863", "145,570"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Boeing's airport planning manual lists the 777-300ER's maximum taxi weight 2,000 lb above its maximum takeoff weight.",
+          "caption": "Boeing's airport planning manual lists the 777-300ER's maximum taxi weight 2,000 lb above its maximum takeoff weight.",
+          "source": "Boeing, 777-200LR/-300ER/-Freighter Airplane Characteristics for Airport Planning",
+          "sourceUrl": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
+          "src": "/images/news/fig/united-hong-kong-flight-leaves-7-hours-late-after-its-777-was-too-heavy-to-taxi-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "One Mile at a Time: Oops: United 777 Too Heavy To Taxi, Delaying Hong Kong Flight By Eight Hours (Dec. 26, 2026)",
+        "url": "https://onemileatatime.com/news/united-777-too-heavy-taxi-delaying-hong-kong-flight/"
+      },
+      {
+        "label": "Boeing: 777-200LR/-300ER/-Freighter Airplane Characteristics for Airport Planning, Rev G (Dec. 2024), pages 2-1 and 2-2",
+        "url": "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Boeing_777-300ER_at_SFO_airport_September_2023.jpg"
+    }
+  },
+  {
+    "slug": "uniteds-32-year-old-757-declares-flight-control-emergency-before-newark-landing",
+    "title": "United's 32-Year-Old 757 Declares Flight Control Emergency Before Newark Landing",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T15:55:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/uniteds-32-year-old-757-declares-flight-control-emergency-before-newark-landing.jpg",
+    "imageAlt": "United Airlines Boeing 757-224 N13110, the aircraft involved, departing London Heathrow on a flight to Newark in September 2015",
+    "excerpt": "The crew of United Flight 1855 from Los Angeles declared an emergency over a reported flight control malfunction minutes before landing at Newark on Christmas Eve, AIRLIVE and Simple Flying reported. The 32-year-old Boeing 757-200, N13110, landed safely and reached the gate 94 minutes late.",
+    "keyTakeaways": [
+      "United Flight 1855, a Boeing 757-200 registered N13110, declared an emergency on approach to Newark Liberty shortly before 10 p.m. EST on Dec. 24, 2026, over a reported flight control malfunction, according to AIRLIVE.",
+      "The jet landed safely at 10:08 p.m. and reached gate C128 at 10:17 p.m., 94 minutes behind schedule. It had left Los Angeles more than an hour late, and the flight was not diverted.",
+      "N13110 first flew in November 1994 and was delivered to Continental Airlines, Simple Flying said, adding that the jet had stayed on the ground at Newark since the emergency.",
+      "United had not explained the malfunction. Simple Flying said it could not reach a United representative before publication."
+    ],
+    "body": [
+      "A United Airlines Boeing 757-200 declared an emergency on approach to Newark Liberty International Airport (EWR) on Christmas Eve after the crew reported a flight control malfunction, AIRLIVE and Simple Flying reported. United Flight 1855 (UA1855) from Los Angeles International Airport (LAX) landed safely at its planned destination at 10:08 p.m. EST on Dec. 24, 2026, minutes after the emergency was declared. The aircraft, registered N13110, is 32 years old.",
+      "The flight pushed back from gate 73 in Terminal 7 at Los Angeles at 1:41 p.m. PST, more than an hour after its scheduled 12:20 p.m. departure, and took off at 1:56 p.m., according to AIRLIVE. The trip across the country of about 2,450 miles was uneventful until the final minutes, when, shortly before 10 p.m. EST, the crew declared the emergency and reported the malfunction as they set up to land at Newark. After landing, the 757 taxied to gate C128 in Terminal C, arriving at 10:17 p.m., 94 minutes behind schedule. AIRLIVE said the jet was airborne for 5 hours 11 minutes with a filed cruising altitude of 31,000 feet.",
+      "Neither outlet could say which part of the flight control system was affected, and United had not given details. Simple Flying said it contacted United for comment but could not reach a representative before publication. A flight control malfunction can mean anything from a problem with a single control surface or actuator to a wider system fault, Simple Flying noted; the 757's ailerons, elevators and rudder steer the aircraft, and the jet has three independent hydraulic systems powering its flight controls, so losing one does not leave the pilots without control.",
+      "N13110 first flew in November 1994 and was delivered to Continental Airlines, joining United through the 2010 merger of the two carriers, according to Simple Flying. It is powered by two Rolls-Royce RB211 engines and seats up to 176 passengers, including 16 lie-flat seats. Simple Flying said the aircraft had remained on the ground at Newark since the emergency. The outlet also listed two earlier events on the same jet: a turnback near Las Vegas in November 2015 while flying Los Angeles to Newark as UA1807 after a possible mechanical issue, and an emergency return to Newark minutes after departure in November 2019 after the crew smelled smoke in the cockpit.",
+      "The 757 is one of 40 757-200s left in United's fleet, alongside 21 larger 757-300s, with an average age of more than 28 years, according to Simple Flying. United is starting to replace them on premium coast-to-coast routes with its 161-seat Airbus A321neo Coastliner, which is scheduled to enter service on Jan. 7, 2027, with a Los Angeles to Newark flight."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UA1855 Los Angeles to Newark, Dec. 24, 2026. Source: AIRLIVE and Simple Flying.",
+          "headers": ["Event", "Local time"],
+          "rows": [
+            ["Scheduled departure, LAX", "12:20 p.m. PST"],
+            ["Pushback, gate 73, Terminal 7", "1:41 p.m. PST"],
+            ["Takeoff", "1:56 p.m. PST"],
+            ["Emergency declared on approach", "Shortly before 10:00 p.m. EST"],
+            ["Landing at EWR", "10:08 p.m. EST"],
+            ["At gate C128, Terminal C", "10:17 p.m. EST (94 min late)"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIRLIVE: United 32-year-old Boeing 757 declares emergency over flight control malfunction on approach to Newark (Dec. 25, 2026)",
+        "url": "https://airlive.net/emergency/2026/12/25/united-32-year-old-boeing-757-declares-emergency-over-flight-control-malfunction-on-approach-to-newark/"
+      },
+      {
+        "label": "Simple Flying: 32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing (Dec. 26, 2026)",
+        "url": "https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_757-224(w)_%27N13110%27_United_Airlines_(21942526201).jpg"
+    }
+  },
+  {
+    "slug": "atlas-air-747-8f-loses-cabin-pressure-at-31-000-feet-and-diverts-to-moncton",
+    "title": "Atlas Air 747-8F Loses Cabin Pressure at 31,000 Feet and Diverts to Moncton",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T15:55:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/atlas-air-747-8f-loses-cabin-pressure-at-31-000-feet-and-diverts-to-moncton.jpg",
+    "imageAlt": "An Atlas Air Boeing 747-8F, N862GT, a sister ship of N857GT, climbing out of Taiwan Taoyuan International Airport in February 2026",
+    "excerpt": "An Atlas Air Boeing 747-8 freighter flying from Chicago to Liège lost cabin pressure over Labrador on Christmas Day. The crew descended to 10,000 feet, passed up Goose Bay and New York, and landed in gusty rain at Moncton after a go-around.",
+    "keyTakeaways": [
+      "Atlas Air flight 5Y8694, 747-8F N857GT, lost cabin pressure at 31,000 feet about 150 nautical miles west of Goose Bay on Dec. 25, 2026.",
+      "The Aviation Herald, via AeroInside, attributes the pressure loss to a bleed duct fault, which also kept the jet out of icing conditions and ended a planned diversion to New York JFK.",
+      "The 747 landed on Moncton's runway 24 at about 12:29 UTC after a go-around, about 3 hours 20 minutes after leaving cruise altitude, with gusts of 44 knots reported.",
+      "Atlas Air had not commented publicly as of Dec. 26, according to AeroCorner."
+    ],
+    "body": [
+      "An Atlas Air Boeing 747-8 freighter bound for Belgium lost cabin pressure over Labrador on Christmas Day and diverted to Moncton, New Brunswick. Flight 5Y8694, registered N857GT, was flying from Chicago O'Hare to Liège on Dec. 25, 2026 when the crew declared an emergency at 31,000 feet, about 150 nautical miles west of Goose Bay, according to The Aviation Herald's report as published by AeroInside. The jet landed safely at Moncton about 3 hours and 20 minutes after leaving its cruise altitude. As a freighter, it carried no passengers.",
+      "The crew descended to 10,000 feet and levelled off about 16 minutes after starting down, according to AeroInside. AeroCorner, which reconstructed the flight from Flightradar24 data, said the 747 left O'Hare at 06:53 UTC (12:53 a.m. in Chicago), began its descent at about 09:06 UTC roughly 145 nautical miles west of Goose Bay, and that its transponder was set to the emergency code 7700 during the descent.",
+      "Goose Bay was the first plan, but the jet did not land there. The crew was cleared to divert to Goose Bay's runway 26 but did not descend for the approach, according to AeroInside. AeroCorner said the 747 flew past the airport, turned back about 69 nautical miles beyond it, and passed within about 7 nautical miles of the field at around 09:58 UTC before heading southwest toward New York JFK. It then flew at about 10,000 feet over Quebec for more than an hour. At about 11:21 UTC, over the Gaspé Peninsula, it turned south for Moncton, roughly 180 nautical miles away. Why the crew passed up Goose Bay has not been explained, AeroCorner noted.",
+      "The Aviation Herald attributed the loss of cabin pressure to a bleed duct fault and said the JFK diversion was abandoned because the aircraft could no longer fly into icing conditions, according to AeroInside. On jets like the 747-8, hot air bled from the engines feeds both cabin pressurization and wing anti-ice, AeroCorner explained, so one bleed fault can take away both.",
+      "The landing took two tries. AeroCorner said the first approach to runway 24 at Greater Moncton Roméo LeBlanc International Airport ended at about 12:10 UTC with a climb back to about 3,400 feet within about 2 miles of the airport. The 747 landed on runway 24 at about 12:29 UTC, or 8:29 a.m. local time, about 5 hours and 35 minutes after takeoff. Moncton's 12:00 UTC weather report showed wind from 170 degrees at 28 knots gusting to 44 knots, light rain and a broken cloud layer at 1,400 feet. Goose Bay's 10:00 UTC report showed wind from 180 degrees at 22 knots gusting to 27 knots and light rain. Why the first approach was abandoned has not been reported.",
+      "The 10,000-foot level is not arbitrary. Under the FAA's rule for airline operations, 14 CFR 121.329, pilots on flight deck duty must use oxygen at cabin pressure altitudes above 10,000 feet, and above 12,000 feet the requirement covers the entire time at that altitude. With the cabin unpressurized, cruising at 10,000 feet let the crew fly on toward an alternate for hours.",
+      "N857GT is a Boeing 747-87UF, serial number 37568, built in 2011 and registered to Atlas Air Inc. of Purchase, New York, with GE GEnx-2B67B engines, according to the FAA aircraft registry. Photos on Wikimedia Commons from 2023 and 2024 show it in Polar Air Cargo titles with a DHL tail. Before the Chicago departure, the jet had flown from Liège to Navi Mumbai, Taipei and Anchorage and then to O'Hare on Dec. 24, AeroCorner reported.",
+      "Atlas Air had not made a public statement as of Dec. 26, according to AeroCorner. It is the carrier's second diversion this month: on Dec. 2, Atlas flight 5Y847, a 747-400 freighter, shut down an engine over the Pacific and diverted to Tokyo Narita on a flight from Zhengzhou to Anchorage, AeroCorner reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Atlas Air 5Y8694 on Dec. 25, 2026, times UTC and approximate. Source: AeroCorner from Flightradar24 data; The Aviation Herald via AeroInside.",
+          "headers": ["Time (UTC)", "Event"],
+          "rows": [
+            ["06:53", "Departs Chicago O'Hare for Liège"],
+            ["~09:06", "Emergency, descent from 31,000 ft west of Goose Bay"],
+            ["~09:58", "Passes within ~7 nm of Goose Bay after turning back"],
+            ["~11:21", "Turns south over Gaspé Peninsula for Moncton"],
+            ["12:10", "Go-around on first approach to runway 24"],
+            ["~12:29", "Lands on Moncton runway 24"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "figure": {
+          "alt": "N857GT, the 747-8F that diverted to Moncton, seen at Cincinnati in 2023 in Polar Air Cargo titles.",
+          "caption": "N857GT, the 747-8F that diverted to Moncton, seen at Cincinnati in 2023 in Polar Air Cargo titles.",
+          "source": "ZLEA / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_747-87UF_(N857GT,_msn_37568,_ln_1444)_(5-23-2023).jpg",
+          "src": "/images/news/fig/atlas-air-747-8f-loses-cabin-pressure-at-31-000-feet-and-diverts-to-moncton-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AeroInside (licensed from The Aviation Herald): Atlas B748 near Goose Bay on Dec 25th 2026, bleed air problem, loss of cabin pressure",
+        "url": "https://www.aeroinside.com/22479/atlas-b748-near-goose-bay-on-dec-25th-2026-bleed-air-problem-loss-of-cabin-pressure"
+      },
+      {
+        "label": "AeroCorner: Atlas Air 5Y8694 Loses Cabin Pressure Over Labrador, Passes Up Goose Bay and New York, and Lands in Moncton",
+        "url": "https://aerocorner.com/news/atlas-5y8694-n857gt-747-8f-chicago-liege-depressurization-moncton/"
+      },
+      { "label": "FAA Aircraft Registry: N857GT", "url": "https://registry.faa.gov/AircraftInquiry/Search/NNumberResult?nNumberTxt=857GT" },
+      { "label": "Aviation Weather Center: CYQM and CYYR METARs, Dec. 25, 2026", "url": "https://aviationweather.gov/api/data/metar?ids=CYQM,CYYR&hours=48" },
+      { "label": "14 CFR 121.329: Supplemental oxygen for sustenance, turbine engine powered airplanes", "url": "https://www.law.cornell.edu/cfr/text/14/121.329" },
+      {
+        "label": "AeroCorner: Atlas Air Flight 5Y847 Shuts Down an Engine Over the Pacific and Diverts to Tokyo Narita",
+        "url": "https://aerocorner.com/news/atlas-5y847-n438gt-747-engine-shutdown-narita/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Air_Boeing_747-8F_departing_Taoyuan_February_2026.jpg"
+    }
   }
 ]
