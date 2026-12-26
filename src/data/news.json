@@ -19782,8 +19782,8 @@
       "A Jetstar flight from the Gold Coast to Sydney missed the airport's overnight curfew by seconds on Christmas night and ended up in Brisbane instead. Jetstar Flight 419, an Airbus A320, descended to about 1,100 feet on final approach to Sydney at 10:59 p.m. on Dec. 25, just before the 11 p.m. curfew, then pulled up and climbed away, according to The Contrail, which cited FlightAware tracking data.",
       "The flight was running late from the start. It pushed back from the gate at the Gold Coast at 8:42 p.m. local time, 52 minutes behind schedule, according to Simple Flying, and took off at about 8:50 p.m., according to The Contrail, citing FlightAware. It had been due in Sydney at 10:02 p.m. Sydney time. New South Wales is on daylight saving time in December and Queensland is not, so Sydney clocks run one hour ahead of the Gold Coast and Brisbane.",
       "After the go-around, the A320 leveled off at around 4,100 feet and spent about 15 minutes maneuvering near Sydney, The Contrail reported. About seven minutes after the go-around, Jetstar's operational messages, as relayed through the Airframes ACARS network, showed the airline seeking a curfew dispensation to land in Sydney, and the crew was told to go to its alternate airport if there was no fuel left for holding. Simple Flying reported that permission was not granted. The jet turned north at about 11:14 p.m. and landed in Brisbane at 11:22 p.m. local time, which was 12:22 a.m. in Sydney, after 2 hours and 31 minutes in the air, according to The Contrail, citing FlightAware.",
-      "Brisbane was the logical alternate. Brisbane Airport has no curfew, while Gold Coast Airport has its own 11 p.m. to 6 a.m. curfew, The Contrail noted, and the estimated Brisbane arrival time fell after both Sydney's and the Gold Coast's curfews had begun. Simple Flying said Western Sydney International, Sydney's second airport, was another option, but it could only speculate about why the flight did not go there. Jetstar has not explained the choice.",
-      "Simple Flying put the number of passengers bound for Sydney at nearly 180. A ground team leader briefed passengers on board before they got off in Brisbane, and customer service agents met them with rebooking options, according to Simple Flying. The Contrail reported that the cabin manager had asked by message for a ground team leader to meet the aircraft and for crew arrangements to be settled before arrival. Jetstar had not publicly commented on the cause of the go-around or on passenger arrangements, The Contrail reported, and Simple Flying said a Jetstar spokesperson could not immediately be reached.",
+      "Brisbane was the logical alternate. Brisbane Airport has no curfew, while Gold Coast Airport has its own 11 p.m. to 6 a.m. curfew, The Contrail noted, and the estimated Brisbane arrival time fell after both Sydney's and the Gold Coast's curfews had begun. Simple Flying said Western Sydney International, Sydney's second airport, was another option, but it could only speculate about why the flight did not go there. Jetstar later said Western Sydney was not possible because it has no 24/7 ground handling there (see update).",
+      "Simple Flying put the number of passengers bound for Sydney at nearly 180; Jetstar later confirmed 180. A ground team leader briefed passengers on board before they got off in Brisbane, and customer service agents met them with rebooking options, according to Simple Flying. The Contrail reported that the cabin manager had asked by message for a ground team leader to meet the aircraft and for crew arrangements to be settled before arrival. Jetstar has since commented; see the update below.",
       "Sydney's curfew is set in federal law, not by the airport. Section 6 of the Sydney Airport Curfew Act 1995 says a curfew period starts at 11 p.m. and ends at 6 a.m. the next day. Section 7 says an aircraft must not take off from, or land at, Sydney Airport during a curfew period unless Part 3 of the Act permits it, and an operator whose conduct breaches that rule faces a penalty of 1,000 penalty units, a strict liability offence. The federal Department of Infrastructure says a breach could bring fines of over $1.1 million, according to The Contrail. Part 3 allows some movements during the curfew, such as certain jets and propeller aircraft under 34,000 kilograms that meet noise standards, and approved international passenger flights between 11 p.m. and midnight or landing between 5 a.m. and 6 a.m. Flight 419, a domestic service, did not fall in that international shoulder-period exception.",
       "A landing in the curfew is also allowed in an emergency, which the Act defines to include a pilot declaring an in-flight emergency or an aircraft having insufficient fuel to divert to another airport, or with a dispensation from the federal minister. Section 20 lets the minister grant a dispensation only if satisfied that there are exceptional circumstances, and requires a written record of each dispensation and its reasons to be tabled in Parliament.",
       "The minister's 2016 dispensation guideline sets a narrow test. Circumstances generally count as exceptional only if they arose during or in preparation for the flight's take-off and involve a delay from an unforeseen mechanical failure, a baggage offload because passengers failed to board, or security re-screening, or are otherwise of a kind the airline could not reasonably have foreseen, and the airline must show it made every reasonable effort to avoid needing one. Network and schedule disruptions from other mechanical problems, and airline needs such as repositioning aircraft or crews, are generally not exceptional. Among the factors the minister weighs are how far into the curfew the movement would fall, the number of passengers affected and the hardship they would face. The department's curfew manual says dispensations generally will not be granted after 11:45 p.m., according to The Contrail. The cause of Flight 419's late departure from the Gold Coast has not been reported."
@@ -19834,9 +19834,16 @@
       {
         "label": "Simple Flying: Jetstar Airbus A320 Misses Sydney Curfew By Seconds Prompting Pull-Up & Diversion To Brisbane (Dec. 25, 2026)",
         "url": "https://simpleflying.com/jetstar-airbus-a320-misses-sydney-curfew-seconds-pull-up-diversion-brisbane/"
-      }
+      },
+      { "label": "CHOICE: Compensation when your flight is delayed or cancelled", "url": "https://www.choice.com.au/travel/on-holidays/airlines/articles/flight-delays-and-cancellations-compensation" }
     ],
-    "imageCredit": { "author": "HutheMeow", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:A320_Jetstar_BNE.jpg" }
+    "imageCredit": { "author": "HutheMeow", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:A320_Jetstar_BNE.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-26",
+        "text": "Jetstar has now explained the diversion and said what passengers received. In a statement to Simple Flying, the airline said JQ419 \"was initially expected to land before the Sydney Airport curfew\" but \"its arrival was further delayed by emergency services operating in the area at around 10:30pm, which temporarily halted operations at the airport.\" It added that \"every attempt was made to obtain curfew dispensation, this wasn't able to be obtained in time, and the aircraft diverted to Brisbane, which provided better recovery options.\" Jetstar told Simple Flying that 180 passengers were on board, that poor weather in New South Wales caused the late arrival, and that Western Sydney International was not an option because the airline does not have 24/7 ground handling there. The Contrail, which updated its report after receiving Jetstar's statement, said the airline cited thunderstorms, strong winds and heavy rain around Sydney and referred questions about the emergency-services operation to Airservices Australia. On passenger care, Jetstar said it provided hotel accommodation, meal vouchers and rebooking onto other flights, according to Simple Flying, and The Contrail reported that customers got hotel rooms and transport as required and were rebooked onto the next available services to Sydney. Neither report mentions cash compensation, and Australia has \"no mandated compensation scheme\" for delays \"as yet,\" according to consumer group CHOICE, which says that when a disruption is outside an airline's control, such as weather, airlines generally will not pay passengers' resulting costs. Jetstar's account blames weather and an emergency-services halt, not its own operation, yet it still covered hotels for the night."
+      }
+    ]
   },
   {
     "slug": "american-eagle-erj-145-files-rare-extreme-turbulence-report-at-15-000-feet",
@@ -20111,5 +20118,113 @@
         "url": "https://www.justice.gov/archive/opa/pr/2004/August/04_at_547.htm"
       }
     ]
+  },
+  {
+    "slug": "faa-plan-ties-miami-reroutes-to-30-mile-palm-beach-vip-flight-restriction",
+    "title": "FAA Plan Ties Miami Reroutes to 30-Mile Palm Beach VIP Flight Restriction",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T09:55:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-plan-ties-miami-reroutes-to-30-mile-palm-beach-vip-flight-restriction.jpg",
+    "imageAlt": "An American Airlines Boeing 777-200ER, N798AN, parked at a gate below the control tower at Miami International Airport",
+    "excerpt": "The FAA route advisories that send Miami-bound international flights over open water say only that they were \"implemented due to special operations.\" The FAA's own national operations plan for Dec. 26 says the routes were published for the \"ZMA VIP TFR\", the presidential flight restriction around Palm Beach, and the same routes ran over Thanksgiving week. None of the FAA documents mentions Cuba.",
+    "keyTakeaways": [
+      "Nine FAA Command Center route advisories in force on Dec. 26 carry the remark \"implemented due to special operations.\" The deep-water route for international arrivals to Miami runs from 9 p.m. EST Dec. 25 to 9 p.m. EST Dec. 26, with a \"moderate\" chance of extension.",
+      "The FAA's Dec. 26 operations plan lists \"ZMA - VIP TFR\" as an en route constraint and says routes \"have published for the ZMA VIP TFR.\" ZMA is the FAA's Miami en route center.",
+      "That restriction, FDC NOTAM 6/3909, is a VIP flight restriction with a 30-nautical-mile outer ring and a 10-mile inner core centered just east of the Palm Beach VORTAC, in force until 11:59 p.m. EST Jan. 3. Regularly scheduled airline flights are allowed under it.",
+      "The same routes ran from Nov. 24 to Nov. 29 and have run almost daily since Dec. 12, the day the White House posted video of President Trump arriving in Palm Beach. FAA advisories do not mention Cuba, and the FAA has published no count of affected flights."
+    ],
+    "body": [
+      "Flights headed for Miami and nearby airports are flying set detour routes this weekend, and FAA records point to the presidential flight restriction around Palm Beach as the cause. The FAA Air Traffic Control System Command Center advisories behind the detours say only that each route was \"implemented due to special operations.\" Reports on Dec. 25 and 26 linked that wording to the U.S. military buildup near Cuba. The Command Center's own national operations plan, issued at 8:13 p.m. EST on Dec. 25 for the following day, describes the routes differently: \"ALL APPLICABLE ROUTES HAVE PUBLISHED FOR THE ZMA VIP TFR, ZSU VOLUME AND HIGH SNOWBIRD VOLUME.\" ZMA is the FAA's Miami Air Route Traffic Control Center, and the plan lists \"ZMA - VIP TFR\" among the day's en route constraints. None of the FAA advisories or plans FlightQuant read mentions Cuba.",
+      "The route most travelers will notice is the one for international arrivals. Advisory 019 of Dec. 26, named MIA_AND_SATS_VIA_DEEP_WATER, sends international arrivals bound for Miami International, Homestead Air Reserve Base, Miami Executive, Miami Homestead General Aviation and the Ocean Reef Club airstrip through the Nassau VOR/DME in the Bahamas and onto the VIICE2 arrival into Miami. It is valid from 9 p.m. EST on Dec. 25 to 9 p.m. EST on Dec. 26, and the FAA rates the probability of extension as \"moderate.\" Its remarks say: \"THIS ROUTE IS FOR INTERNATIONAL ARRIVALS TO MIA AREA. IMPLEMENTED DUE TO SPECIAL OPERATIONS.\"",
+      "Domestic and Canadian flights are on separate routes. Advisory 018 (MIA_VIA_MOGAE) sets required routes to Miami for departures from the Washington-area airports and from the Boston, New York, Cleveland, Chicago, Indianapolis, Atlanta, Jacksonville and other centers, plus the Toronto and Montreal regions, during the same 24 hours. Advisory 020 (FLL_OPF_VIA_PLUMP) does the same for flights to Fort Lauderdale-Hollywood and Miami-Opa Locka Executive. Four more advisories cover private and business aircraft headed to Miami-area airports, Boca Raton, Pompano Beach and Fort Lauderdale Executive. All seven carry the same \"special operations\" remark, as do two daytime advisories, valid from 9 a.m. to 7 p.m. EST, for flights from western centers to Boca Raton, Palm Beach International and Stuart.",
+      "The VIP restriction itself is FDC NOTAM 6/3909, posted on the FAA's TFR site as \"Temporary flight restrictions for VIP Movement.\" It was issued at 9:10 p.m. EST on Dec. 16, replacing NOTAM 6/2992 \"due to change in times,\" and runs until 11:59 p.m. EST on Jan. 3. It covers a 30-nautical-mile circle centered 1.6 nautical miles east of the Palm Beach VORTAC, from the surface to 17,999 feet, with a 10-mile inner core. The FAA classifies it as national defense airspace. Inside the inner core, regularly scheduled passenger and all-cargo airlines operating under TSA-approved security programs are among the exceptions, so scheduled airline flights can keep using Palm Beach International. Private aircraft flying into Palm Beach International must first be screened by the TSA at one of six gateway airports: Palm Beach, Orlando, Fort Lauderdale, Washington Dulles, Teterboro and Westchester County.",
+      "The timing of the routes also lines up with the President's travel. The White House posted video of President Trump speaking to reporters on arrival in Palm Beach on Dec. 12, 2026. The first Miami route advisory of this run, issued on Dec. 12, took effect at 8:30 p.m. EST that evening with the remark \"THIS ROUTE IS ISSUED DUE TO SPECIAL OPS.\" The National News Desk reported on Dec. 10 that Trump planned a 23-day stay in Florida, including a two-day G20 summit in the Miami area on the following Monday and Tuesday. Since then the Miami, Fort Lauderdale, Boca Raton and Stuart routes have been reissued, most of them every day, according to the Command Center's advisory database. The same route names also ran from Nov. 24 to Nov. 29, over Thanksgiving week, and the Nov. 24 deep-water advisory carries the same \"special operations\" remark. FlightQuant found none of these routes on Dec. 1, 5, 8, 10 or 11.",
+      "The Cuba explanation comes from news reports, not from FAA documents. Al Jazeera reported on Dec. 26 that the USS Hershel \"Woody\" Williams, an expeditionary sea base, was filmed about 12 kilometers (7.5 miles) off Playa Covarrubias on Cuba's north coast, and that Reuters said it had verified the video. In the same report, Al Jazeera said Trump stated on Thursday that he would decide within the \"next couple of weeks\" whether military operations against Cuba were necessary. Al Jazeera reported the FAA reroute alongside the warship sighting but did not cite any FAA link between them. FlightQuant found no FAA, White House or Pentagon statement tying the Miami routes to Cuba.",
+      "For passengers, the routes change the flight path, not the destination. The advisories do not close any airport or divert flights elsewhere, and the FAA's national airspace status page showed no ground stop, ground delay program or closure at Miami as of 4:47 a.m. EST on Dec. 26. Longer routings can add flying time, but the FAA has not published a count of affected flights, and FlightQuant found no statement from Miami International or from airlines on delays tied to the routes. The route advisories are issued 24 hours at a time, while the Palm Beach restriction is currently set to run through Jan. 3."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "FAA Command Center route advisories marked \"implemented due to special operations\" on Dec. 26, 2026 (times EST). Source: FAA ATCSCC advisories 012-020, Dec. 26, 2026.",
+          "headers": ["Advisory", "Route name", "Traffic covered", "Valid (EST)", "Extension odds"],
+          "rows": [
+            [
+              "019",
+              "MIA_AND_SATS_VIA_DEEP_WATER",
+              "International arrivals to MIA, Homestead, Miami Executive and 2 smaller fields",
+              "9 p.m. Dec. 25 to 9 p.m. Dec. 26",
+              "Moderate"
+            ],
+            ["018", "MIA_VIA_MOGAE", "Flights from East Coast, Midwest and Canada to MIA", "9 p.m. Dec. 25 to 9 p.m. Dec. 26", "Moderate"],
+            ["020", "FLL_OPF_VIA_PLUMP", "Flights to Fort Lauderdale and Opa-locka", "9 p.m. Dec. 25 to 9 p.m. Dec. 26", "Moderate"],
+            [
+              "014, 015, 016, 017",
+              "Four GA routes",
+              "Private jets and turboprops to Miami-area, Boca Raton and Pompano airports",
+              "9 p.m. Dec. 25 to 9 p.m. Dec. 26",
+              "Moderate"
+            ],
+            [
+              "012, 013 (daytime)",
+              "BCT_AREA_NO_GAWKS, GA_TO_SUA",
+              "Flights to Boca Raton, Palm Beach International and Stuart from western centers",
+              "9 a.m. to 7 p.m. Dec. 26",
+              "Low"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "When the South Florida \"special operations\" route set has run, from FAA Command Center advisory lists. Days checked with none: Dec. 1, 5, 8, 10, 11. Source: FAA ATCSCC advisory database; FDC NOTAM 6/3909.",
+          "headers": ["Period", "Routes in force", "Context in FAA records"],
+          "rows": [
+            [
+              "Nov. 24 to Nov. 29",
+              "Full Miami, Fort Lauderdale, Boca Raton and Stuart set",
+              "Same route names; Nov. 24 deep-water advisory cites special operations"
+            ],
+            [
+              "Dec. 12 to Dec. 15",
+              "Miami and Fort Lauderdale routes first, others added from Dec. 13",
+              "First advisory effective 8:30 p.m. Dec. 12"
+            ],
+            ["Dec. 16 to Dec. 26", "Most of the set reissued daily", "VIP TFR 6/3909 in force from 9:10 p.m. Dec. 16"],
+            ["Through Jan. 3", "TFR end time", "NOTAM 6/3909 expires 11:59 p.m. Jan. 3"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA ATCSCC: National Operations Plan, advisory 025 (Dec. 26, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=25" },
+      { "label": "FAA ATCSCC: Advisory 019, FCA022 MIA_AND_SATS_VIA_DEEP_WATER (Dec. 26, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=19" },
+      { "label": "FAA ATCSCC: Advisory 018, FCA020 MIA_VIA_MOGAE (Dec. 26, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=18" },
+      { "label": "FAA ATCSCC: Advisory 020, FCA024 FLL_OPF_VIA_PLUMP (Dec. 26, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12262026&advn=20" },
+      { "label": "FAA ATCSCC: Advisory 066, MIA_VIA_MOGAE (Dec. 12, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12122026&advn=66" },
+      { "label": "FAA ATCSCC: Advisory 046, MIA_AND_SATS_VIA_DEEP_WATER (Nov. 24, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=11242026&advn=46" },
+      { "label": "FAA TFR: FDC NOTAM 6/3909, West Palm Beach VIP restriction", "url": "https://tfr.faa.gov/tfr3/?page=detail_6_3909" },
+      {
+        "label": "White House: President Trump Gaggles with Press Upon Arrival at Palm Beach, FL, Dec. 12, 2026",
+        "url": "https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-upon-arrival-at-palm-beach-fl-dec-12-2026/"
+      },
+      {
+        "label": "The National News Desk (CBS12): Trump's 23-day Florida stay during holidays",
+        "url": "https://cbs12.com/news/nation-world/trumps-23-day-florida-stay-during-holidays-will-bring-white-house-business-to-mar-a-lago-florida-miami-doral"
+      },
+      {
+        "label": "Al Jazeera: US warship spotted off Cuban coast as fears of a strike grow (Dec. 26, 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow"
+      }
+    ],
+    "imageCredit": {
+      "author": "Sunnya343",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_N798AN_at_Miami_airport,_Dec_2016.jpg"
+    }
   }
 ]
