@@ -20999,5 +20999,319 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_D%C3%BCsseldorf_Airport.jpg"
     }
+  },
+  {
+    "slug": "police-halt-auckland-arrivals-for-2-hours-after-air-new-zealand-nz519-alert",
+    "title": "Police Halt Auckland Arrivals for 2 Hours After Air New Zealand NZ519 Alert",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T23:32:54Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/police-halt-auckland-arrivals-for-2-hours-after-air-new-zealand-nz519-alert.jpg",
+    "imageAlt": "Air New Zealand Airbus A321neo ZK-OYE, sister aircraft to ZK-OYD which operated flight NZ519",
+    "excerpt": "Auckland Airport stopped incoming landings for roughly two hours on Sunday morning after police boarded Christchurch-bound Air New Zealand Flight NZ519 on the tarmac, forcing inbound jets to divert to Wellington and Ohakea Air Base.",
+    "keyTakeaways": [
+      "Auckland Airport paused arrivals for about two hours after 7:00 a.m. NZDT on Dec. 27, 2026, following an onboard security incident on Air New Zealand Flight NZ519.",
+      "Flight NZ519, an Airbus A321neo (ZK-OYD) scheduled to depart for Christchurch at 6:45 a.m., returned from the runway, was cancelled, and had passengers removed in groups of 10 for dog bag searches.",
+      "Qatar Airways QR904 from Melbourne diverted to RNZAF Base Ohakea, while Jetstar JQ226 and an Air New Zealand flight from Papeete diverted to Wellington.",
+      "Departures continued during the pause and landings resumed at 8:16 a.m. NZDT with Flight NZ5120, followed by three US nonstops from Dallas Fort Worth, Los Angeles, and San Francisco."
+    ],
+    "body": [
+      "Auckland Airport suspended incoming commercial landings for roughly two hours on Sunday morning, Dec. 27, 2026, after a security alert aboard Air New Zealand Flight NZ519 before takeoff for Christchurch. The last flight to land before the halt was Air New Zealand NZ997 from Apia at 6:16 a.m. NZDT, and arrivals did not resume until Air New Zealand NZ5120 from Palmerston North touched down at 8:16 a.m. NZDT, according to flight-tracking data reported by AIRLIVE and 1News.",
+      "Flight NZ519, an Airbus A321neo (registration ZK-OYD) scheduled to depart Auckland at 6:45 a.m. NZDT and reach Christchurch at 8:10 a.m., aborted its departure after a passenger stood up and moved toward the front of the cabin, witnesses told 1News and AIRLIVE. The jet taxied to a remote corner of the airfield surrounded by emergency vehicles, where New Zealand Police boarded and emptied the aircraft. Passenger Delena Matthew told 1News the flight was cancelled and travelers left the plane in groups of 10 so police dogs could search cabin and checked baggage.",
+      "During the arrivals halt, Air New Zealand operations control queried holding fuel and alternate airports for four inbound Boeing 777-300ER flights from Taipei (NZ78), Singapore (NZ283), Hong Kong (NZ80), and Tokyo (NZ98), AIRLIVE reported. Several arriving services diverted away from Auckland, including a Qatar Airways Boeing 777-300ER (QR904) from Melbourne that landed at Royal New Zealand Air Force Base Ohakea, as well as Jetstar Flight JQ226 from Christchurch and an Air New Zealand Boeing 787 from Papeete that both diverted to Wellington.",
+      "Departures out of Auckland Airport continued throughout the two-hour landing freeze, and three long-haul US arrivals that were approaching as operations reopened landed without diverting: American Airlines AA35 from Dallas Fort Worth at 8:29 a.m. NZDT, Delta Air Lines DL65 from Los Angeles at 8:42 a.m., and United Airlines UA917 from San Francisco at 8:49 a.m. New Zealand Police said officers responded to an incident without releasing details, while the Civil Aviation Authority confirmed its Aviation Security Service assisted police. The disruption hit during Auckland Airport's busiest summer arrival week, with nearly 136,000 incoming travelers forecast between Dec. 21 and Dec. 27."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key flights affected during the Dec. 27, 2026 Auckland Airport arrivals halt (NZDT). Sources: 1News, AIRLIVE.",
+          "headers": ["Flight", "Route & Aircraft", "Outcome"],
+          "rows": [
+            ["Air New Zealand NZ519", "AKL-CHC (A321neo ZK-OYD)", "Taxied off runway, cancelled, pax & bags searched"],
+            ["Qatar Airways QR904", "MEL-AKL (777-300ER)", "Diverted to RNZAF Base Ohakea"],
+            ["Jetstar JQ226", "CHC-AKL (A320)", "Diverted to Wellington"],
+            ["Air New Zealand", "PPT-AKL (787)", "Diverted to Wellington"],
+            ["Air New Zealand NZ5120", "PMR-AKL", "First arrival after halt at 8:16 a.m."],
+            ["AA35 / DL65 / UA917", "DFW / LAX / SFO to AKL", "Landed 8:29-8:49 a.m. without diverting"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Customers travelling to and from Auckland today may experience some delays following a security incident this morning. We'll be contacting impacted customers directly and encourage anyone travelling to or from Auckland today to check their Air NZ app for the latest flight information.",
+          "attribution": "Nathan McGraw",
+          "role": "Chief Safety and Risk Officer, Air New Zealand"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Auckland Airport international terminal building",
+          "caption": "Auckland Airport international terminal. Incoming landings paused for roughly two hours on Dec. 27, 2026 during the NZ519 security response.",
+          "source": "Vitorabdala / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AKL_-_Auckland_-_2018_(3).jpg",
+          "src": "/images/news/fig/police-halt-auckland-arrivals-for-2-hours-after-air-new-zealand-nz519-alert-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "1News: 'Security incident': Auckland Airport delays as passengers taken off flight (Dec. 27, 2026)",
+        "url": "https://www.1news.co.nz/2026/12/27/security-incident-auckland-airport-delays-as-passengers-taken-off-flight/"
+      },
+      {
+        "label": "AIRLIVE: Security incident halts Auckland Airport arrivals for two hours as flights divert to Wellington and Ohakea (Dec. 26, 2026)",
+        "url": "https://airlive.net/incident/2026/12/26/security-incident-halts-auckland-airport-arrivals-for-two-hours-as-flights-divert-to-wellington-and-ohakea/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Umedha Hettigoda",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Airbus_A321-271NX_-_ZK-OYE_(54129209828).jpg"
+    }
+  },
+  {
+    "slug": "france-orders-paris-cdg-to-cut-noisiest-jets-75-in-2030-before-2033-ban",
+    "title": "France Orders Paris CDG to Cut Noisiest Jets 75% in 2030 Before 2033 Ban",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-26T23:32:54Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/france-orders-paris-cdg-to-cut-noisiest-jets-75-in-2030-before-2033-ban.jpg",
+    "imageAlt": "Air France Boeing 747-400M taking off from Paris-Charles de Gaulle Airport",
+    "excerpt": "A French ministerial order published Dec. 24, 2026 phases out aircraft with cumulative noise margins below 10 EPNdB at Paris Charles de Gaulle from 2030 to a full ban on Jan. 1, 2033, alongside stricter 22:00-06:00 night limits.",
+    "keyTakeaways": [
+      "France's Dec. 21 ministerial order, published Dec. 24, 2026, caps low-margin aircraft movements at Paris Charles de Gaulle at 75% in 2030, 50% in 2031, and 25% in 2032 before a complete ban on Jan. 1, 2033.",
+      "Daytime rules bar aircraft with a cumulative noise margin below 10 EPNdB, while overnight rules from Jan. 1, 2030 require at least 14 EPNdB plus caps of 100.5 EPNdB on approach and 93 EPNdB on flyover.",
+      "Rather than banning specific jet families by name, the order targets individual engine and weight variants, putting heavy Boeing 747-400 freighters and Airbus A300-600Rs at greatest risk.",
+      "France's noise regulator ACNUSA said the impact study projects a 28% drop in residents highly annoyed by noise and a 44% drop in severe sleep disturbance relative to 2019."
+    ],
+    "body": [
+      "France has finalized operating restrictions at Paris Charles de Gaulle Airport (CDG) that phase out the loudest certified commercial aircraft between 2030 and a complete ban on Jan. 1, 2033. Signed on Dec. 21, 2026 and published in the country's official journal on Dec. 24, the ministerial order follows a 2023-2025 balanced-approach noise impact study under European Union Regulation 598/2014 and an approving opinion from French aviation noise authority ACNUSA.",
+      "Under the daytime schedule, airlines operating aircraft with a cumulative certified noise margin below 10 EPNdB relative to Chapter 3 standards face step-down caps tied to a 12-month reference period. Permitted movements fall to 75% of the baseline on Jan. 1, 2030, 50% on Jan. 1, 2031, and 25% on Jan. 1, 2032, before dropping to zero on Jan. 1, 2033. Medical, humanitarian, emergency, and safety-related flights remain eligible for exemptions, with annual public reporting.",
+      "Tighter overnight rules take effect immediately on Jan. 1, 2030 between 10:00 p.m. and 6:00 a.m. without a phase-in period. During those hours, aircraft must meet a minimum cumulative margin of 14 EPNdB and stay at or below 100.5 EPNdB on approach and 93 EPNdB on flyover, while existing bans on unscheduled midnight-to-5:00 a.m. departures and overnight engine testing remain in place. ACNUSA stated that the chosen option is projected to cut the number of residents experiencing high noise annoyance by 28% (27.9% in the government study) and severe sleep disturbance by 44% (44.1%) versus 2019.",
+      "Because limits apply by certified acoustic performance rather than model name, individual aircraft of the same family face different outcomes depending on engines and takeoff weight, according to Simple Flying's analysis of Airports Council International and FAA noise data. Airbus A300-600R aircraft listed at 7.0 to 9.9 EPNdB fall below the 10 EPNdB daytime cutoff, while Boeing 747-400 variants span 8.0 to 16.4 EPNdB and register 101.4 to 104.7 EPNdB on approach, leaving freighter operators most exposed overnight as Boeing 777-8F deliveries slip toward 2029. Passenger Boeing 767-300ERs in the index clear 15.2 to 21.7 EPNdB, and both Delta and United already plan to retire passenger 767s around 2030."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "Paris CDG Permitted Movements for Aircraft Below 10 EPNdB Margin (%)",
+          "categories": ["Through 2029", "Jan. 1, 2030", "Jan. 1, 2031", "Jan. 1, 2032", "Jan. 1, 2033"],
+          "series": [
+            {
+              "name": "Max % of Reference Movements",
+              "data": [100, 75, 50, 25, 0]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Source: French ministerial order signed Dec. 21, 2026 (published Dec. 24, 2026), via FL360aero and Simple Flying."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Paris CDG acoustic rules and sample aircraft margins (EPNdB). Sources: ACNUSA (Dec. 16, 2026), Simple Flying / ACI 2010 noise index.",
+          "headers": ["Standard / Aircraft", "Cumulative Margin", "CDG Status"],
+          "rows": [
+            ["Daytime rule (from 2033)", ">= 10 EPNdB required", "Phased out 2030-2033 if below"],
+            ["Night rule (22:00-06:00, 2030)", ">= 14 EPNdB; <= 100.5 app. / 93 fly.", "No phase-in; effective Jan. 1, 2030"],
+            ["Boeing 747-400 (ACI range)", "8.0 to 16.4 EPNdB", "Heavy/freighter variants hit day & night"],
+            ["Boeing 767-300 (ACI range)", "7.7 to 22.2 EPNdB", "Early/heavy versions fail <10 or <14"],
+            ["Boeing 767-300ER (ACI range)", "15.2 to 21.7 EPNdB", "Clears margin limits (subject to caps)"],
+            ["Airbus A300-600R (ACI range)", "7.0 to 9.9 EPNdB", "Below 10 EPNdB daytime threshold"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Paris CDG Noise Phase-Out Schedule",
+          "items": [
+            { "date": "Dec. 21, 2026", "title": "Ministerial order signed", "detail": "Published in France's Journal officiel on Dec. 24, 2026." },
+            { "date": "Jan. 1, 2030", "title": "75% daytime cap & night ban begin", "detail": "14 EPNdB night margin and 100.5/93 EPNdB caps take effect." },
+            { "date": "Jan. 1, 2031", "title": "Daytime cap tightens to 50%", "detail": "Applies to aircraft below 10 EPNdB cumulative margin." },
+            { "date": "Jan. 1, 2032", "title": "Daytime cap tightens to 25%", "detail": "Final year of transitional daytime operations." },
+            { "date": "Jan. 1, 2033", "title": "Complete prohibition", "detail": "Zero scheduled movements permitted for non-compliant jets." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ACNUSA: Projet d'arrete de restriction d'exploitation de l'aerodrome Paris-Charles de Gaulle (Dec. 16, 2026)",
+        "url": "https://www.acnusa.fr/projet-darrete-de-restriction-dexploitation-de-laerodrome-paris-charles-de-gaulle-1184"
+      },
+      {
+        "label": "Simple Flying: Goodbye Boeing 747 & 767: Paris Charles de Gaulle To Ban Its Noisiest Jets Completely In 6 Years (Dec. 26, 2026)",
+        "url": "https://simpleflying.com/paris-charles-de-gaulle-ban-noisiest-jets-completely-6-years/"
+      },
+      {
+        "label": "FL360aero: Aviation's Noise Revolution: Paris Charles de Gaulle Moves to Phase Out the Noisiest Aircraft by 2033 (Dec. 24, 2026)",
+        "url": "https://fl360aero.com/detail/aviation-s-noise-revolution-paris-charles-de-gaulle-moves-to-phase-out-the-noisiest-aircraft-by-2033/2640"
+      }
+    ],
+    "imageCredit": {
+      "author": "ERIC SALARD",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_B747-400M_(F-GEXB)_taking_off_from_Paris-Charles_de_Gaulle_Airport.jpg"
+    }
+  },
+  {
+    "slug": "air-new-zealand-cuts-auckland-houston-capacity-36-with-787-9-switch",
+    "title": "Air New Zealand Cuts Auckland-Houston Capacity 36% With 787-9 Switch",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-26T23:32:54Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/air-new-zealand-cuts-auckland-houston-capacity-36-with-787-9-switch.jpg",
+    "imageAlt": "Air New Zealand Boeing 787-9 Dreamliner in black and white livery",
+    "excerpt": "Starting Sept. 6, 2027, Air New Zealand will replace its 342-seat Boeing 777-300ER on five-weekly Auckland-Houston flights with a 219-seat Boeing 787-9, cutting 123 seats per departure while lifting business-class share from 13% to 19%.",
+    "keyTakeaways": [
+      "Air New Zealand will swap the 342-seat Boeing 777-300ER for a 219-seat Boeing 787-9 on Auckland-Houston (AKL-IAH) starting Sept. 6, 2027.",
+      "The switch removes 123 seats per flight, a 36% reduction in capacity across the five-times-weekly service, trimming one-way weekly seats from 1,710 to 1,095 by FlightQuant's calculation.",
+      "Business-class share rises from 13% on the 777-300ER (which carries 44 Business Premier, 54 Premium Economy, and 244 Economy seats) to 19% on the 219-seat Dreamliner.",
+      "US DOT data cited in schedule reporting showed Auckland-Houston averaged a 76.6% load factor over the 12 months to September, Air New Zealand's second-lowest US figure after roughly 65% on Auckland-JFK."
+    ],
+    "body": [
+      "Air New Zealand plans to downsize its nonstop Auckland-Houston (AKL-IAH) service by 36% from Sept. 6, 2027, replacing the Boeing 777-300ER with a lower-capacity Boeing 787-9 Dreamliner on the five-times-weekly route, Aviation A2Z reported on Dec. 27, 2026. The equipment change swaps a 342-seat widebody for a 219-seat configuration, eliminating 123 seats on every departure.",
+      "Across five weekly round-trips, the move lowers one-way weekly capacity from 1,710 seats to 1,095 seats, a drop of 615 seats per week in each direction by FlightQuant's calculation. According to Air New Zealand's published Boeing 777-300ER seat map, the 342-seat cabin holds 44 lie-flat Business Premier seats (12.9% of total seats, or roughly 13%), 54 Premium Economy seats, and 244 Economy seats. Moving to the 219-seat 787-9 increases the business-class share to 19%, shifting the route's mix toward higher-yielding front-cabin demand while sharply reducing economy volume.",
+      "Air New Zealand launched Auckland-Houston in December 2015 as a link into Star Alliance partner United Airlines' Houston hub and suspended the route between March 2020 and July 2022 before restoring it. The carrier previously operated Boeing 787-9s on the corridor during shorter periods in 2017-2018, 2022-2023, and parts of 2026.",
+      "US Department of Transportation data cited by Aviation A2Z showed Auckland-Houston posted a 76.6% average load factor over the 12 months through September, trailing an 80% benchmark and ranking as Air New Zealand's second-lowest US route behind its ultra-long-haul Auckland-New York JFK service at roughly 65%. Although the DOT load-factor figures do not prove the reason for the swap, the smaller Dreamliner aligns total seats more closely with recent demand while protecting premium capacity."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Auckland-Houston (AKL-IAH) capacity transition from Sept. 6, 2027. Sources: Aviation A2Z (Dec. 27, 2026), Air New Zealand 777-300ER seat map, FlightQuant weekly math.",
+          "headers": ["Metric", "Boeing 777-300ER", "Boeing 787-9 (from Sept. 2027)"],
+          "rows": [
+            ["Total seats per flight", "342", "219 (-123 / -36%)"],
+            ["Weekly one-way seats (5x)", "1,710", "1,095 (-615 / week)"],
+            ["Business-class share", "13% (44 seats)", "19%"],
+            ["777-300ER Prem. Econ / Econ", "54 / 244 seats", "Not broken out in report"],
+            ["Recent 12-mo load factor", "76.6% (AKL-IAH)", "n/a"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Air New Zealand AKL-IAH Weekly One-Way Seats (5x Weekly)",
+          "categories": ["Boeing 777-300ER (Current)", "Boeing 787-9 (From Sept. 6, 2027)"],
+          "series": [
+            {
+              "name": "One-Way Weekly Seats",
+              "data": [1710, 1095]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: FlightQuant calculation (5 weekly flights x 342 vs. 219 seats) from Aviation A2Z (Dec. 27, 2026) and Air New Zealand seat map."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Air New Zealand Boeing 787-9 Dreamliner ZK-NZE",
+          "caption": "Air New Zealand Boeing 787-9 Dreamliner ZK-NZE departing Auckland. A 219-seat 787-9 replaces the 342-seat Boeing 777-300ER on Auckland-Houston flights from Sept. 6, 2027.",
+          "source": "XPinger (Chris Sutton) from Rotorua, New Zealand / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Boeing_787-9_Dreamliner_ZK-NZE_NZ175_AKL-PER_dep_AKL_(15636276221).jpg",
+          "src": "/images/news/fig/air-new-zealand-cuts-auckland-houston-capacity-36-with-787-9-switch-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviation A2Z: Air New Zealand Slashes Auckland-Houston Capacity by 36%, Replaces Boeing 777 With 787 (Dec. 27, 2026)",
+        "url": "https://aviationa2z.com/index.php/2026/12/27/air-new-zealand-slashes-auckland-houston-capacity/"
+      },
+      { "label": "Air New Zealand: Boeing 777-300ER Seat Map (44 Business Premier, 54 Premium Economy, 244 Economy)", "url": "https://www.airnewzealand.co.nz/seat-map-boeing-777-300" }
+    ],
+    "imageCredit": {
+      "author": "Cammynz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Boeing_787-9.jpg"
+    }
+  },
+  {
+    "slug": "federal-regulators-order-wing-skin-crack-checks-on-40-boeing-757-200-jets",
+    "title": "Federal Regulators Order Wing-Skin Crack Checks on 40 Boeing 757-200 Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-26T23:32:54Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/federal-regulators-order-wing-skin-crack-checks-on-40-boeing-757-200-jets.jpg",
+    "imageAlt": "United Airlines Boeing 757-200 N17139 on final approach at Washington Dulles International Airport",
+    "excerpt": "The FAA issued Airworthiness Directive 2026-26-02 effective Jan. 12, 2027 after 13 crack findings since September 2026 at fastener holes on Boeing 757-200 jets modified with scimitar blended winglets.",
+    "keyTakeaways": [
+      "FAA AD 2026-26-02, published in the Federal Register for Dec. 28, 2026 and effective Jan. 12, 2027, applies to 40 US-registered Boeing 757-200 airplanes modified under Aviation Partners Boeing STC ST01518SE.",
+      "The directive follows 13 crack findings reported since September 2026 at fastener holes in the outboard lower wing skin around wing access panels 543BB and 643BB.",
+      "Operators must run a maintenance records check and flat-bottom hole high-frequency eddy current (HFEC) inspections on both wings, with FAA-estimated compliance costs of 22 work-hours ($1,870) per airplane, or $74,800 across the US fleet.",
+      "The FAA bypassed prior notice and comment for safety urgency, warning that undetected cracks could reduce structural integrity or cause partial wing loss; public comments are open until Feb. 11, 2027."
+    ],
+    "body": [
+      "The Federal Aviation Administration has ordered immediate-effect inspections on 40 US-registered Boeing 757-200 aircraft provisioned for scimitar blended winglets after 13 new wing-skin crack findings were reported since September 2026. Published in the Federal Register (91 FR 86014, Document 2026-26287) with an effective date of Jan. 12, 2027, Airworthiness Directive 2026-26-02 targets airplanes modified under Supplemental Type Certificate ST01518SE, whether or not the winglets are currently installed.",
+      "The new directive builds on an earlier order, AD 2026-04-06 issued in February 2026, which required external detailed and eddy-current inspections on 757-200 and 757-300 wing lower skin panels. While performing voluntary open-hole high-frequency eddy current (HFEC) checks prompted by those earlier findings, operators discovered cracks inside fastener holes around wing access panels 543BB and 643BB on Aviation Partners Boeing machined lower wing skin panels, the FAA wrote.",
+      "Under AD 2026-26-02, airlines must follow Aviation Partners Boeing Alert Service Letter APBSL757-0041 Rev A, dated Dec. 3, 2026, checking records for prior repairs and running flat-bottom hole HFEC inspections on both left and right wings. Where existing repairs or cracks are found, operators must obtain FAA-approved alternative inspections or repair instructions, and special flight permits are barred without approval. The FAA estimated each aircraft requires 22 work-hours at $85 per hour ($1,870), putting baseline US operator costs at $74,800 excluding any follow-on repairs.",
+      "Because no existing mandatory check detects cracks inside those fastener holes, the agency warned that an undetected failure could degrade structural integrity or cause partial wing loss leading to loss of control. The FAA waived prior notice and comment under the Administrative Procedure Act to put the rule into force on Jan. 12, 2027, designated the order an interim action, and opened a post-publication comment window through Feb. 11, 2027 under Docket No. FAA-2026-15320."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "FAA Airworthiness Directive 2026-26-02 scope and baseline cost estimates. Source: Federal Register Doc. 2026-26287 (91 FR 86014).",
+          "headers": ["Parameter", "FAA Specification"],
+          "rows": [
+            ["Affected US fleet", "40 Boeing 757-200 airplanes (STC ST01518SE)"],
+            ["Reported crack findings", "13 findings since September 2026"],
+            ["Inspection location", "Fastener holes at lower wing panels 543BB & 643BB"],
+            ["Required method", "Records check + flat-bottom hole HFEC (left & right)"],
+            ["Estimated labor & cost", "22 work-hours ($1,870 / jet; $74,800 US fleet)"],
+            ["Effective / comment dates", "Effective Jan. 12, 2027; comments due Feb. 11, 2027"]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Federal Register page 2 of FAA AD 2026-26-02",
+          "caption": "Federal Register background for FAA AD 2026-26-02 detailing 13 wing-skin crack findings reported since September 2026 around access panels 543BB and 643BB.",
+          "source": "FAA / Federal Register Doc. 2026-26287 (p. 2)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+          "src": "/images/news/fig/federal-regulators-order-wing-skin-crack-checks-on-40-boeing-757-200-jets-2.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Scimitar blended winglet on a Boeing 757-200 compared with a Boeing 737-900ER winglet",
+          "caption": "Scimitar blended winglet on a Boeing 757-200 (left) compared with a split scimitar winglet on a Boeing 737-900ER (right). AD 2026-26-02 covers 40 US-registered 757-200s modified under STC ST01518SE.",
+          "source": "4300streetcar / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737_and_757_scimitar_winglets_comparison.jpg",
+          "src": "/images/news/fig/federal-regulators-order-wing-skin-crack-checks-on-40-boeing-757-200-jets-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register / FAA: Airworthiness Directives; The Boeing Company Airplanes (AD 2026-26-02, Doc. 2026-26287)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes"
+      },
+      { "label": "GovInfo / Federal Register PDF: AD 2026-26-02 (91 FR 86014-86018)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26287.pdf" }
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Boeing_757-200_N17139_IAD_VA1.jpg"
+    }
   }
 ]
