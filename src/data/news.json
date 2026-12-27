@@ -21712,7 +21712,13 @@
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_A320-232,_N552JB,_named_Blue_Jay.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-27",
+        "text": "At 12:01 a.m. EST on Dec. 27, the National Weather Service Boston/Norton office upgraded Boston Logan (BOS) and eastern Massachusetts from a High Wind Watch to a High Wind Warning effective 10 a.m. to 10 p.m. EST Monday, Dec. 28, forecasting east winds of 25 to 35 mph with gusts up to 65 mph (up from 55 mph in the earlier watch), alongside Coastal Flood and Flood Watches."
+      }
+    ]
   },
   {
     "slug": "beirut-airport-halts-all-flights-for-6-hours-as-road-blockades-spread",
@@ -21972,6 +21978,293 @@
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:USDOT_headquarters_-_Navy_Yard.jpg"
+    }
+  },
+  {
+    "slug": "uk-airlines-log-2355-gps-spoofing-incidents-over-12-months",
+    "title": "UK Airlines Log 2,355 GPS Spoofing Incidents Over 12 Months",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T08:33:41Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/uk-airlines-log-2355-gps-spoofing-incidents-over-12-months.jpg",
+    "imageAlt": "British Airways Airbus A321 (G-EUXF) pushing back at London Heathrow Airport",
+    "excerpt": "Six major British carriers recorded 2,355 GPS spoofing events in a year, with roughly 1,500 concentrated near the Russian border and pilots warning of eroded safety margins.",
+    "keyTakeaways": [
+      "British Airways, easyJet, Jet2, Virgin Atlantic, Wizz Air, and Ryanair UK logged 2,355 GPS spoofing incidents over 12 months, according to SkAI Data Services figures reported by The Telegraph.",
+      "About 1,500 of the incidents occurred in Eastern Europe near the Russian border, with additional cases logged over the Middle East and Southeast Asia.",
+      "Documented navigation errors showed a British Airways jet 500 miles (805 km) off position and a Virgin Atlantic flight over Bulgaria plotted over Crimea.",
+      "UK pilot union BALPA warned that workarounds can force crews to temporarily disable electronic safety nets such as terrain-proximity alerts."
+    ],
+    "body": [
+      "Six of Britain's largest airlines recorded 2,355 GPS spoofing incidents across commercial flights over a 12-month period, according to aviation intelligence firm SkAI Data Services figures reported by The Telegraph and cited by Times Now and Gulf News. The tally covers British Airways, easyJet, Jet2, Virgin Atlantic, Wizz Air, and Ryanair UK.",
+      "Around 1,500 of those 2,355 cases occurred in Eastern Europe near the Russian border, while other spoofing events were logged across the Middle East and Southeast Asia. Unlike GPS jamming, which blocks satellite signals altogether, spoofing transmits counterfeit signals that deceive an aircraft's receiver into calculating a false position or altitude.",
+      "In one documented case cited from The Telegraph's report, a British Airways flight appeared roughly 500 miles (805 km) away from its actual position. In another, a Virgin Atlantic flight crossing Bulgarian airspace had its navigation position plotted over the Crimean Peninsula.",
+      "Aviation experts cited in the reports said passenger safety had not been compromised because flight crews cross-check satellite readings against independent inertial and radio navigation backups. Even so, the British Airline Pilots' Association (BALPA), which represents 85% of UK commercial pilots, warned that repeated exposure forces crews into workarounds that can temporarily turn off electronic safety nets such as terrain-warning systems.",
+      "SkAI Data Services co-founder Benoit Figuet said GPS interference has risen significantly since 2023, with spoofing increasingly replacing jamming. Analysts believe commercial airliners are often caught in the spillover of Russian electronic warfare aimed at deflecting drones around military sites, though security officials are weighing whether passenger aircraft could also be targeted directly.",
+      "Royal United Services Institute electronic warfare expert Thomas Withington warned that satellite-navigation disruption could extend beyond aviation to railways, financial systems, and power grids. To build resilience, the UK government last year approved 155 million pounds in funding for protective measures including an enhanced radio-navigation network called eLoran, expected to become fully operational by 2030."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "Some of the procedures used to deal with the effects of spoofing can require electronic safety nets to be temporarily disabled and, while pilots manage this safely today, operating regularly without those layers of protection risks making it routine.",
+          "attribution": "Joji Waites",
+          "role": "Director of Flight Safety, British Airline Pilots' Association (BALPA)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Summary of UK airline GPS spoofing findings reported from SkAI Data Services data. Source: The Telegraph via Times Now and Gulf News.",
+          "headers": ["Metric or case", "Reported figure or detail", "Region or scope"],
+          "rows": [
+            ["Total logged incidents (12 months)", "2,355 incidents", "6 largest UK carriers"],
+            ["Eastern Europe cluster", "Around 1,500 incidents", "Near Russian border"],
+            ["Other affected corridors", "Remaining cases", "Middle East, Southeast Asia"],
+            ["British Airways position error", "About 500 miles (805 km) off", "False GPS position"],
+            ["Virgin Atlantic position error", "Plotted over Crimea", "Flying over Bulgaria"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "agenda": {
+          "title": "UK GPS spoofing escalation and resilience timeline",
+          "items": [
+            { "date": "Since 2023", "title": "Interference surge begins", "detail": "SkAI Data Services records rising interference, with spoofing overtaking jamming." },
+            { "date": "2025", "title": "UK approves GBP 155m backup funding", "detail": "Funding includes the ground-based eLoran radio navigation network." },
+            { "date": "By 2030", "title": "eLoran full operational target", "detail": "Expected timeline for nationwide UK critical-service timing and navigation backup." }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Times Now: Major UK airlines recorded 2,355 GPS spoofing incidents (Dec. 27, 2026)",
+        "url": "https://www.timesnownews.com/world/europe/russia-gps-spoofing-thousands-of-flights-affected-putin-ukraine-war-british-airways-easyjet-jet2-virgin-atlantic-wizz-air-ryanair-uk-article-156728662"
+      },
+      {
+        "label": "Gulf News: British airlines log 2,355 GPS spoofing incidents as Russia suspicions grow (Dec. 27, 2026)",
+        "url": "https://gulfnews.com/business/aviation/british-airlines-log-2355-gps-spoofing-incidents-as-russia-suspicions-grow-1.500797214"
+      }
+    ],
+    "imageCredit": {
+      "author": "Sidowpknbkhihj",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Airbus_A321_(G-EUXF)_pushback_at_London_Heathrow_Airport.jpg"
+    }
+  },
+  {
+    "slug": "air-france-777-loses-miami-takeoff-clearance-after-10-missed-calls",
+    "title": "Air France 777 Loses Miami Takeoff Clearance After 10 Missed Calls",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T08:33:41Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/air-france-777-loses-miami-takeoff-clearance-after-10-missed-calls.jpg",
+    "imageAlt": "Air France Boeing 777-300ER registration F-GZND",
+    "excerpt": "Miami Tower canceled Air France Flight 91's Runway 8R takeoff clearance on Christmas Eve after the Boeing 777 crew went silent on Ground frequency, sending the jet to the back of the queue.",
+    "keyTakeaways": [
+      "Air France Flight AF91, a Boeing 777-300ER (F-GZND) bound for Paris CDG, lined up on Runway 8R at Miami on Dec. 24 after pushing back from Gate J17 at 7:57 p.m. EST.",
+      "The crew missed roughly 9 to 10 consecutive tower calls on 118.3 MHz after switching to Ground control by mistake, prompting Miami Tower to cancel takeoff clearance.",
+      "After re-establishing contact, the controller ordered the crew to stay on his frequency and sent the jet to the back of the line, saying, \"You're last.\"",
+      "AF91 departed Miami at 8:33 p.m. EST, taking 35 minutes from pushback versus Miami's 21-minute average, and still landed in Paris 12 minutes early at 10:43 a.m. CET."
+    ],
+    "body": [
+      "An Air France Boeing 777-300ER lost its takeoff clearance at Miami International Airport on Christmas Eve after its flight crew failed to answer roughly 10 air traffic control calls, sending the Paris-bound widebody to the back of the departure queue, according to AirLive and Simple Flying.",
+      "Air France Flight AF91, operated by 17-year-old Boeing 777-300ER registration F-GZND using the callsign \"Air France 91 Foxtrot Heavy,\" pushed back from Miami Gate J17 on schedule at 7:57 p.m. EST on Dec. 24 for a 4,680-mile crossing to Paris Charles de Gaulle. After lining up on Runway 8R, the Miami Tower controller cleared the aircraft for takeoff on the JAMBA RNAV departure.",
+      "In tower audio captured from LiveATC and shared by aviation creator Aaron Rheins, the controller repeatedly calls the jet without a reply. Simple Flying reported that the controller canceled the takeoff clearance on the fourth call and ordered the aircraft to hold position after saying, \"Hey man, I need you to listen up, Air France 91 Foxtrot Heavy, Miami Tower.\"",
+      "Following several more unanswered calls, the pilots surfaced on Miami Ground control instead of the 118.3 MHz tower frequency and were instructed to switch back. When the crew returned to tower frequency, the controller ordered them to remain on his channel and delivered a blunt resequencing penalty: \"You're last.\"",
+      "Why the crew left the tower frequency has not been explained, and Air France had not publicly commented on the recording. Standard procedure requires canceling a takeoff clearance whenever a crew becomes unresponsive on an active runway.",
+      "The mix-up cost the flight only a modest ground delay. Flight AF91 departed Miami at 8:33 p.m. EST, according to AirLive (8:32 p.m. in Simple Flying's flight tracker data), making its pushback-to-takeoff time 35 minutes compared with Miami's 21-minute average in US Department of Transportation data. Aided by tailwinds at FL330 over an 8-hour, 10-minute crossing, the aircraft landed in Paris at 10:43 a.m. CET on Christmas morning, 12 minutes ahead of its 10:55 a.m. scheduled arrival."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "quote": { "text": "Okay, yeah, I don't know why you left in the first place. Remain my frequency.", "attribution": "Miami Tower Controller", "role": "Recorded on LiveATC (118.3 MHz), Dec. 24, 2026" }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Air France Flight AF91 (F-GZND) Christmas Eve departure and arrival timeline. Sources: AirLive and Simple Flying.",
+          "headers": ["Milestone", "Time", "Detail"],
+          "rows": [
+            ["Gate J17 pushback (MIA)", "7:57 p.m. EST (Dec. 24)", "On schedule ahead of 8:00 p.m. slot"],
+            ["Runway 8R clearance canceled", "After ~4-10 calls", "Crew found on Ground frequency"],
+            ["Takeoff from MIA", "8:33 p.m. EST (Dec. 24)", "35 min taxi-out vs. 21 min MIA avg"],
+            ["Arrival at Paris CDG", "10:43 a.m. CET (Dec. 25)", "12 min early after 8h 10m flight"]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Air France Boeing 777-300ER registration F-GZND, the 777th Boeing 777 built, which lost its Runway 8R takeoff clearance at Miami on Dec. 24.",
+          "caption": "Air France Boeing 777-300ER registration F-GZND, the 777th Boeing 777 built, which lost its Runway 8R takeoff clearance at Miami on Dec. 24.",
+          "source": "Anna Zvereva from Tallinn, Estonia / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France,_F-GZND,_Boeing_777-328_ER_(35594924352).jpg",
+          "src": "/images/news/fig/air-france-777-loses-miami-takeoff-clearance-after-10-missed-calls-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AirLive: Miami tower canceled Air France Boeing 777's takeoff clearance after crew missed ten calls (Dec. 26, 2026)",
+        "url": "https://airlive.net/news/2026/12/26/miami-tower-canceled-air-france-boeing-777s-takeoff-clearance-after-crew-missed-ten-calls/"
+      },
+      {
+        "label": "Simple Flying: Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami (Dec. 26, 2026)",
+        "url": "https://simpleflying.com/air-france-boeing-777-loses-takeoff-clearance-miami-missed-atc-calls/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_B777-328(ER),_F-GZND,_MSN_777_(04_2009)_(8930748808).jpg"
+    }
+  },
+  {
+    "slug": "faa-orders-hands-on-rule-for-17-us-airbus-h160-b-helicopters",
+    "title": "FAA Orders Hands-On Rule for 17 US Airbus H160-B Helicopters",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-27T08:33:41Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/faa-orders-hands-on-rule-for-17-us-airbus-h160-b-helicopters.jpg",
+    "imageAlt": "Airbus Helicopters H160 landing at Westchester County Airport in New York",
+    "excerpt": "An immediately adopted FAA airworthiness directive requires manual flight-control limits on 17 US-registered Airbus H160-B helicopters after flight tests showed unintended altitude loss during assisted one-engine takeoffs.",
+    "keyTakeaways": [
+      "FAA Airworthiness Directive 2026-26-01 takes effect Jan. 12, 2027, covering 17 US-registered Airbus Helicopters Model H160-B rotorcraft across specified serial numbers from 1002 through 1112.",
+      "The rule follows EASA AD 2026-0184 and flight tests where an engineering HELIONIX avionics build deviated from flight path and lost height during simulated one-engine-inoperative assisted takeoff.",
+      "Operators have 30 days from Jan. 12 (until Feb. 11, 2027) to insert a manual hands-on flying limitation into the rotorcraft flight manual, estimated at $85 per helicopter or $1,445 fleetwide.",
+      "Installing Airbus Helicopters HELIONIX V11.0.2 software under Alert Service Bulletin ASB H160-46-20-0003 is an optional terminating action costing $170 in labor per helicopter."
+    ],
+    "body": [
+      "The Federal Aviation Administration has issued Airworthiness Directive 2026-26-01 requiring operators of 17 U.S.-registered Airbus Helicopters Model H160-B rotorcraft to add a manual-flying operating limitation to their rotorcraft flight manuals after flight testing revealed an unintended loss of altitude during assisted takeoffs.",
+      "Scheduled for Federal Register publication on Dec. 28, 2026 and effective Jan. 12, 2027, the rule responds to European Union Aviation Safety Agency AD 2026-0184, issued Sept. 22, 2026. According to the FAA notice, development flight tests using an engineering version of the helicopter's HELIONIX avionics software showed a flight-path deviation and unintended drop in height after a simulated engine failure in assisted takeoff mode.",
+      "That behavior did not match the earlier certified HELIONIX V9.1 software, prompting regulators to require immediate hands-on pilot intervention after the takeoff decision point during one-engine-inoperative conditions. The FAA warned that failing to take manual control could lead to excessive height loss and loss of control of the helicopter.",
+      "Operators must revise the limitations section of the existing rotorcraft flight manual within 30 days of the Jan. 12 effective date, or by Feb. 11, 2027, which is also the public comment deadline. Under an exception to standard maintenance rules, a pilot holding at least a private pilot certificate may insert the limitation and log compliance in maintenance records at an estimated labor cost of 1 work-hour, or $85 per helicopter ($1,445 across the U.S. fleet).",
+      "While EASA's directive mandated installing updated HELIONIX V11.0.2 software under Airbus Helicopters Alert Service Bulletin ASB H160-46-20-0003, the FAA made the software upgrade an optional terminating action rather than mandatory right away because its longer compliance window allows time for future public comment. Installing HELIONIX V11.0.2 takes an estimated 2 work-hours ($170 per helicopter with $0 parts cost) and allows operators to remove the manual-flying limitation afterward."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "FAA AD 2026-26-01 compliance paths and estimated U.S. operator costs for 17 H160-B helicopters. Source: Federal Register (91 FR 86011).",
+          "headers": ["Action", "Requirement status", "Labor estimate", "Cost per aircraft"],
+          "rows": [
+            ["Revise flight manual (RFM)", "Mandatory within 30 days", "1 work-hour at $85/hr", "$85 ($1,445 US fleet)"],
+            ["Install HELIONIX V11.0.2", "Optional terminating action", "2 work-hours at $85/hr", "$170 ($0 parts)"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "FAA AD 2026-26-01 regulatory timeline",
+          "items": [
+            { "date": "Sept. 21, 2026", "title": "Airbus ASB H160-46-20-0003 issued", "detail": "Service bulletin details HELIONIX V11.0.2 software installation." },
+            { "date": "Sept. 22, 2026", "title": "EASA AD 2026-0184 issued", "detail": "European directive supersedes June 8, 2026 EASA AD 2026-0104; effective Oct. 6." },
+            { "date": "Jan. 12, 2027", "title": "FAA AD 2026-26-01 takes effect", "detail": "Adopted without prior notice due to immediate safety risk." },
+            { "date": "Feb. 11, 2027", "title": "RFM deadline and comments close", "detail": "30-day compliance window ends and public comment period closes." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "FAA Airworthiness Directive 2026-26-01 Figure 1 manual flying limitation and optional HELIONIX V11.0.2 software cost table in the Federal Register.",
+          "caption": "FAA Airworthiness Directive 2026-26-01 Figure 1 manual flying limitation and optional HELIONIX V11.0.2 software cost table in the Federal Register.",
+          "source": "FAA AD 2026-26-01 (91 FR 86013)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters",
+          "src": "/images/news/fig/faa-orders-hands-on-rule-for-17-us-airbus-h160-b-helicopters-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: Airworthiness Directives; Airbus Helicopters (AD 2026-26-01, Dec. 28, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26198/airworthiness-directives-airbus-helicopters"
+      },
+      { "label": "GovInfo PDF: 91 FR 86011-86014, FAA AD 2026-26-01", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26198.pdf" },
+      { "label": "EASA Safety Publications: AD 2026-0184, Airbus Helicopters H160-B (Sept. 22, 2026)", "url": "https://ad.easa.europa.eu/ad/2026-0184" }
+    ],
+    "imageCredit": {
+      "author": "Coldstreamer20",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-WHFF_-_KHPN_-_15-9-23_(1).jpg"
+    }
+  },
+  {
+    "slug": "easyjet-suffers-cabin-intercom-failures-on-2-christmas-eve-jets",
+    "title": "EasyJet Suffers Cabin Intercom Failures on 2 Christmas Eve Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-27T08:33:41Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/easyjet-suffers-cabin-intercom-failures-on-2-christmas-eve-jets.jpg",
+    "imageAlt": "EasyJet Airbus A320neo G-UZHG, sister aircraft of G-UZHH",
+    "excerpt": "Two easyJet Airbus A320-family aircraft lost cabin public-address systems and seatbelt signs in flight on Dec. 24, with one crew joking its only backup was shouting down the cabin before the fault recurred Dec. 26.",
+    "keyTakeaways": [
+      "EasyJet Flight U22729, an Airbus A320neo (G-UZHH) from Bristol to Gibraltar on Dec. 24, lost its Cabin Intercommunication Data System (CIDS) and suffered a lavatory smoke-detector fault on climb-out.",
+      "After resetting the system, the G-UZHH crew messaged maintenance that the jet had experienced several recent issues and warned its only backup was \"shouting down the cabin.\"",
+      "The same A320neo (G-UZHH) logged another CIDS 1+2 reset two days later on Dec. 26 on a return sector to Bristol.",
+      "A second Christmas Eve flight, easyJet A320 (G-EZTH) operating U238 from Stansted to Belfast, lost CIDS twice in flight after a quick-reference-handbook reset."
+    ],
+    "body": [
+      "Two easyJet Airbus A320-family jets suffered in-flight failures of the cabin system that operates passenger announcements and seatbelt signs on Christmas Eve, with one aircraft logging a repeat fault two days later on Dec. 26, according to ACARS crew messages and flight tracking data reported by AirLive.",
+      "The first disruption hit easyJet Flight U22729, an Airbus A320neo registered G-UZHH flying from Bristol Airport to Gibraltar on Dec. 24. After pushing back at 6:55 a.m. GMT and departing Runway 27 at 7:06 a.m. GMT, the jet developed a lavatory smoke-detector fault during climb-out alongside a failure of Airbus's Cabin Intercommunication Data System (CIDS), knocking out the public-address system, crew interphone, and seatbelt signs.",
+      "The pilots reset the system to restore cabin communications and notified easyJet maintenance control that the aircraft \"has had several of these issues recently.\" When engineers asked at 7:34 a.m. GMT how the crew would communicate if the system dropped out again, the pilots replied that they had no backup beyond another reset or \"simply shouting down the cabin.\"",
+      "Flight U22729 climbed to 39,000 feet and landed safely on Runway 09 at Gibraltar at 10:14 a.m. CET after 2 hours and 8 minutes in the air, 27 minutes ahead of schedule. However, AirLive reported that G-UZHH recorded another CIDS 1+2 reset on Saturday, Dec. 26 while operating a flight to Bristol.",
+      "A second easyJet aircraft experienced a similar failure the same Christmas Eve morning. Airbus A320 registration G-EZTH, operating Flight U238 from London Stansted to Belfast International after a 7:59 a.m. GMT pushback and 8:17 a.m. GMT departure, lost its CIDS completely in flight. Crew messages at 8:51 a.m. GMT reported a successful reset under the quick reference handbook, followed minutes later by a second failure and a request for maintenance to meet the aircraft in Belfast, where a lavatory smoke-detector fault was also recorded. U238 landed safely at 9:17 a.m. GMT, 8 minutes early, with neither flight diverting and no injuries reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "quote": {
+          "text": "UNFORTUNATELY NOT WITHOUT ANY PA FUNCTION OR SEATBELT SIGN INOP. APART FROM A RESET OR SIMPLY SHOUTING DOWN THE CABIN. WILL PUT A FOR INFO IN TECH LOG.",
+          "attribution": "Flight U22729 Flight Crew",
+          "role": "easyJet Airbus A320neo (G-UZHH), Dec. 24, 2026 ACARS message"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Christmas Eve easyJet Cabin Intercommunication Data System (CIDS) faults. Source: AirLive.",
+          "headers": ["Flight & date", "Aircraft", "Route", "Fault summary"],
+          "rows": [
+            ["U22729 (Dec. 24)", "A320neo (G-UZHH)", "Bristol - Gibraltar", "CIDS + lavatory smoke fault; reset worked"],
+            ["Bristol sector (Dec. 26)", "A320neo (G-UZHH)", "To Bristol", "Repeat CIDS 1+2 reset logged"],
+            ["U238 (Dec. 24)", "A320 (G-EZTH)", "Stansted - Belfast", "Complete CIDS fail; failed again post-reset"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "An easyJet Airbus A320-family jet; both A320neo G-UZHH and A320 G-EZTH suffered Cabin Intercommunication Data System (CIDS) faults on Dec. 24.",
+          "caption": "An easyJet Airbus A320-family jet; both A320neo G-UZHH and A320 G-EZTH suffered Cabin Intercommunication Data System (CIDS) faults on Dec. 24.",
+          "source": "Two Penny Theatre / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:195._Easy_Jet_Airbus_320.jpg",
+          "src": "/images/news/fig/easyjet-suffers-cabin-intercom-failures-on-2-christmas-eve-jets-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AirLive: Two easyJet jets lose intercom and seatbelt signs on Christmas Eve (Dec. 27, 2026)",
+        "url": "https://airlive.net/stories/2026/12/27/reset-or-shouting-down-the-cabin-two-easyjet-jets-lose-intercom-and-seatbelt-signs-on-christmas-eve/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Riik@mctr",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:EasyJet_A320neo_(G-UZHG)_@_MAN,_Aug_2018.jpg"
     }
   }
 ]

@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-27T05:23:52Z",
-  "faaUpdateTime": "Sun Dec 27 05:23:13 2026 GMT",
-  "observedAt": "2026-12-27T05:23:13Z",
+  "fetchedAt": "2026-12-27T08:24:01Z",
+  "faaUpdateTime": "Sun Dec 27 08:23:56 2026 GMT",
+  "observedAt": "2026-12-27T08:23:56Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,20 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 1,
+  "activeCount": 5,
+  "delayProgramCount": 0,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "LAS",
-      "type": "Ground Stop",
-      "reason": "STAFFING",
-      "minDelay": "Ground Stop",
-      "maxDelay": "10:15 pm PST",
-      "trend": "Listed",
-      "kind": "delay"
-    },
     {
       "airport": "LAX",
       "type": "Airport Closure",
