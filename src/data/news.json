@@ -22266,5 +22266,373 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:EasyJet_A320neo_(G-UZHG)_@_MAN,_Aug_2018.jpg"
     }
+  },
+  {
+    "slug": "tsa-screens-2-73-million-on-dec-26-as-post-christmas-return-rush-begins",
+    "title": "TSA Screens 2.73 Million on Dec. 26 as Post-Christmas Return Rush Begins",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-27T16:42:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-2-73-million-on-dec-26-as-post-christmas-return-rush-begins.jpg",
+    "imageAlt": "Travelers in winter coats queue at an airport security checkpoint",
+    "imagePrompt": "Wide news photo inside a busy U.S. airport terminal on a winter morning: a long queue of travelers with rolling suitcases and winter coats waiting at a security checkpoint, uniformed officers at the far end beside X-ray conveyor belts, natural daylight from tall windows, no readable signs, no logos, faces not identifiable, natural colour, 16:9",
+    "excerpt": "TSA screened 2,732,629 people on Saturday, Dec. 26, up 38% from Christmas Day as the post-holiday return began, but 2.57% below the comparable Saturday in 2025.",
+    "keyTakeaways": [
+      "TSA screened 2,732,629 people on Saturday, Dec. 26, 2026, against 2,804,814 on the comparable Saturday a year earlier (Dec. 27, 2025), a 2.57% drop.",
+      "Saturday's count was 753,998 higher than Christmas Day's 1,978,631, a 38.1% day-over-day jump, FlightQuant calculated.",
+      "The 7-day average for Dec. 20 to 26 was 2,529,913 a day, 2.75% below the 2,601,484 average for the same weekdays in 2025.",
+      "TSA told ABC News it expects 43.5 million screenings from Dec. 18 through Jan. 3, with Sunday, Dec. 27 and Monday, Dec. 28 among the busiest days. The first 9 days totaled 23,138,996."
+    ],
+    "body": [
+      "The post-Christmas return started on Saturday. The Transportation Security Administration screened 2,732,629 people at U.S. airport checkpoints on Dec. 26, 2026, according to TSA's daily throughput figures. That was the fourth-busiest day of December so far, behind Dec. 23 (2,855,105), Dec. 18 (2,772,677) and Dec. 22 (2,767,735).",
+      "The jump from Christmas Day was steep. Saturday's total was 753,998 above the 1,978,631 screened on Friday, Dec. 25, a 38.1% day-over-day increase, by FlightQuant's calculation. Against the comparable day a year earlier, Saturday, Dec. 27, 2025, when TSA screened 2,804,814, volume was down 2.57%, or 72,185 people.",
+      "That gap fits the pattern of the past two weeks. On TSA's same-weekday basis, 2026 has trailed 2025 on 12 of the last 14 days. The two exceptions were Dec. 23 and Dec. 24, which this year fell on a Wednesday and Thursday and lined up against Christmas Eve and Christmas Day 2025. The 7-day average for Dec. 20 through 26 was 2,529,913 a day, 2.75% below the 2,601,484 average for the matching 2025 days.",
+      "TSA's own forecast pointed to a busier season. The agency expects to screen 43.5 million passengers from Dec. 18 through Jan. 3, ABC News reported on Dec. 23, and said volumes would be higher than in 2025 and 2024. The pre-Christmas surge did beat TSA's projection: the agency forecast 7.35 million screenings from Dec. 22 through Christmas Eve, and checkpoints handled 7,732,965 over those three days, 5.2% more than forecast.",
+      "Across the whole holiday window, the count is running behind last year. The first nine days, Dec. 18 through 26, totaled 23,138,996 screenings, 2.71% below the 23,784,022 screened on the same weekdays in 2025, FlightQuant calculated. Reaching TSA's 43.5 million forecast would take 20,361,004 more screenings over the final eight days, an average of about 2.55 million a day.",
+      "The return wave is still building. TSA told ABC News that Sunday, Dec. 27 and Monday, Dec. 28 would be among the busiest days of the period, along with Jan. 3, and it expects 7.72 million passengers from Dec. 29 through New Year's Eve. On the comparable Sunday last year, Dec. 28, 2025, TSA screened 2,924,593 people."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "line",
+          "title": "TSA checkpoint screenings, Dec. 13-26, 2026 vs. same weekday 2025 (millions)",
+          "categories": [
+            "Dec. 13 (Sun)",
+            "Dec. 14 (Mon)",
+            "Dec. 15 (Tue)",
+            "Dec. 16 (Wed)",
+            "Dec. 17 (Thu)",
+            "Dec. 18 (Fri)",
+            "Dec. 19 (Sat)",
+            "Dec. 20 (Sun)",
+            "Dec. 21 (Mon)",
+            "Dec. 22 (Tue)",
+            "Dec. 23 (Wed)",
+            "Dec. 24 (Thu)",
+            "Dec. 25 (Fri)",
+            "Dec. 26 (Sat)"
+          ],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.258, 2.281, 2.02, 2.201, 2.581, 2.773, 2.657, 2.63, 2.636, 2.768, 2.855, 2.11, 1.979, 2.733]
+            },
+            {
+              "name": "2025 (same weekday, 364 days earlier)",
+              "data": [2.586, 2.504, 2.048, 2.272, 2.637, 2.825, 2.749, 2.769, 2.795, 2.823, 2.236, 2.066, 2.716, 2.805]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Daily passengers screened at TSA checkpoints. 2025 values are the same weekday 364 days earlier, so Dec. 23-25, 2026 sit against Christmas Eve, Christmas Day and Dec. 26, 2025. Source: TSA checkpoint travel numbers (tsa.gov)."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "TSA holiday screenings vs. 2025 and TSA's forecast. Source: TSA checkpoint travel numbers (tsa.gov); forecast as reported by ABC News, Dec. 23, 2026. Changes are FlightQuant calculations.",
+          "headers": ["Measure", "2026", "Comparison", "Change"],
+          "rows": [
+            ["Sat. Dec. 26 vs. Sat. Dec. 27, 2025", "2,732,629", "2,804,814", "-2.57%"],
+            ["Sat. Dec. 26 vs. Fri. Dec. 25, 2026", "2,732,629", "1,978,631", "+38.1%"],
+            ["7-day average, Dec. 20-26", "2,529,913", "2,601,484", "-2.75%"],
+            ["Dec. 18-26 total vs. same weekdays 2025", "23,138,996", "23,784,022", "-2.71%"],
+            ["Dec. 22-24 total vs. TSA forecast", "7,732,965", "7,350,000", "+5.2%"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "TSA: Checkpoint travel numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "ABC News: TSA expects to screen 43.5 million passengers over the holidays", "url": "https://abcnews.com/US/tsa-expects-screen-435-million-passengers-holidays/story?id=139135409" }
+    ],
+    "imageCredit": { "author": "AI-generated illustration (Google Gemini) for FlightQuant", "license": "Illustration", "sourceUrl": "https://flightquant.com/about/", "ai": true }
+  },
+  {
+    "slug": "russia-sends-us-a-plan-to-lift-flight-bans-in-place-since-march-2022",
+    "title": "Russia Sends US a Plan to Lift Flight Bans in Place Since March 2022",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T16:42:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/russia-sends-us-a-plan-to-lift-flight-bans-in-place-since-march-2022.jpg",
+    "imageAlt": "Aeroflot Boeing 777-300ER VP-BGF at New York JFK in April 2017, before the 2022 flight bans",
+    "excerpt": "Russia's deputy foreign minister Sergei Ryabkov told Interfax that Moscow has sent U.S. aviation authorities documents setting out a step-by-step way to lift flight restrictions on both sides. Direct flights have been suspended since March 2022, Neither Fontanka nor Aviacionline reported a U.S. response.",
+    "keyTakeaways": [
+      "Deputy Foreign Minister Sergei Ryabkov said in a year-end interview with Interfax, reported on Dec. 26, that Russia has sent U.S. aviation authorities documents with an \"algorithm\" for lifting flight restrictions on a reciprocal basis.",
+      "Ryabkov gave no dates, airlines or routes. He said the next round of Russia-U.S. talks on bilateral \"irritants\" will not happen before the end of 2026.",
+      "Direct Russia-U.S. passenger and cargo flights have been suspended since March 2022, when the U.S. closed its airspace to Russian aircraft. Russia restricted its airspace to airlines from 36 countries in response.",
+      "Moscow first raised restoring flights at talks in Istanbul on Feb. 27, 2025. In December 2025, Ryabkov said Washington wanted a deal on Ukraine first."
+    ],
+    "body": [
+      "Russia says it has handed Washington a plan for restoring direct flights. Deputy Foreign Minister Sergei Ryabkov told the Interfax news agency in a year-end interview that Moscow has sent U.S. aviation authorities documents that set out \"an algorithm for lifting this air blockade, if it can be called that, on a reciprocal basis,\" according to the St. Petersburg outlet Fontanka, which reported the interview on Dec. 26 (FlightQuant translation from Russian).",
+      "Ryabkov said restoring direct flights would be a very serious step forward and a sign of growing trust between the two countries, and that businesses and ordinary citizens would welcome it, Fontanka reported. He did not say when the documents were sent, and gave no dates, airlines or routes for a restart, Aviacionline reported.",
+      "No date has been set for the next talks. Ryabkov said Moscow is preparing another round of consultations on removing \"irritants\" in bilateral relations but prefers not to announce meeting dates in advance, and that no round can take place before the end of 2026, according to Fontanka. Neither outlet reported any U.S. response to the proposal.",
+      "Direct air service between the two countries has been suspended since March 2022, when the United States closed its airspace to Russian aircraft after Russia's invasion of Ukraine, Fontanka and Aviacionline reported. The ban covered both passenger and cargo flights. Russia responded by restricting its own airspace to airlines from 36 countries, Aviacionline said.",
+      "Moscow has pushed the issue before. Russia first raised the return of flights at consultations with U.S. officials in Istanbul on Feb. 27, 2025, Aviacionline reported, citing The Moscow Times. In August 2025, Russia's ambassador in Washington, Alexander Darchiev, said Russia had documents ready to resume flights, and in December 2025 Ryabkov said Washington wanted a deal on Ukraine first before returning to the flights question, according to Aviacionline.",
+      "For U.S. airlines, the stakes run both ways. Before the bans, Aeroflot was the only airline flying nonstop between the two countries, and U.S. carriers used Russian airspace on routes to India and North Asia, One Mile at a Time noted. Any reopening would also need Russia to lift its ban on U.S. airlines, since the restrictions apply on both sides."
+    ],
+    "visuals": [
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Russia-U.S. flight ban timeline",
+          "items": [
+            { "date": "March 2022", "title": "U.S. closes its airspace to Russian aircraft", "detail": "Passenger and cargo flights; Russia restricts airlines from 36 countries in response" },
+            { "date": "Feb. 27, 2025", "title": "Russia raises flights at Istanbul talks", "detail": "Part of consultations on bilateral irritants" },
+            { "date": "Aug. 2025", "title": "Ambassador Darchiev says documents are ready", "detail": "As reported by Izvestia, per Aviacionline" },
+            { "date": "Dec. 2025", "title": "Ryabkov says U.S. wants a Ukraine deal first" },
+            { "date": "Dec. 26, 2026", "title": "Ryabkov says reciprocal plan sent to U.S. aviation authorities", "detail": "Interfax interview, reported by Fontanka" }
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "Fontanka: Russia sends US documents on lifting the air blockade (Ryabkov, Interfax interview)", "url": "https://www.fontanka.ru/2026/12/26/76860703/" },
+      {
+        "label": "Aviacionline: Russia hands United States a proposal to lift flight restrictions on a reciprocal basis",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/europe/russia/russia-hands-united-states-a-proposal-to-lift-flight-restrictions-on-a-reciprocal-basis_a6b2ff9c35854ea63b1dafdc8"
+      },
+      { "label": "One Mile at a Time: Russia asks President Trump to reopen US airspace, restore flights", "url": "https://onemileatatime.com/news/russia-trump-reopen-us-airspace-restore-flights/" }
+    ],
+    "imageCredit": {
+      "author": "Evanthemolecule",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroflot_Boeing_777-300ER_D._Davydov.jpg"
+    }
+  },
+  {
+    "slug": "british-airways-pushes-riyadh-return-to-october-2027-leaving-no-saudi-flights",
+    "title": "British Airways Pushes Riyadh Return to October 2027, Leaving No Saudi Flights",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T16:42:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/british-airways-pushes-riyadh-return-to-october-2027-leaving-no-saudi-flights.jpg",
+    "imageAlt": "British Airways Boeing 787-10 Dreamliner G-ZBLC at London Heathrow Airport",
+    "excerpt": "British Airways has moved the planned restart of its daily Heathrow-Riyadh flights from March 28 to the end of October 2027, according to Cirium schedule data reported by Simple Flying. It is the airline's only Saudi Arabia route.",
+    "keyTakeaways": [
+      "British Airways has pushed the planned return of London Heathrow-Riyadh from March 28, 2027 to the start of its winter 2027/28 schedule at the end of October, Simple Flying reported on Dec. 27, citing Cirium data.",
+      "The route is BA's only link to Saudi Arabia: it dropped Heathrow-Jeddah in April 2026, citing lower yields, so BA will have no Saudi flights in summer 2027.",
+      "The restart had already slipped twice: BA planned to resume on Nov. 3, 2026, then said Jan. 11, 2027, after Houthi attacks on Saudi Arabia, according to The National.",
+      "When it returns, the daily flight is scheduled on a 256-seat Boeing 787-10. Saudia (twice daily) and Riyadh Air (daily) keep flying Heathrow-Riyadh."
+    ],
+    "body": [
+      "British Airways has delayed the return of its daily London Heathrow to Riyadh flights again, this time to the end of October 2027. The airline had planned to restart the route on March 28, 2027, the first day of the summer 2027 schedule, but its latest schedule update moves the restart to the start of winter 2027/28, Simple Flying reported on Dec. 27, citing Cirium schedule data. The winter 2027/28 season starts on Sunday, Oct. 31, 2027, although Simple Flying's timetable table lists Oct. 30 for the first flight, and the outlet noted the airline could change its plans again.",
+      "The move leaves British Airways without a single route to Saudi Arabia for the whole summer 2027 season. BA ended Heathrow-Jeddah in April 2026, citing lower yields, Simple Flying reported, which made Riyadh its only remaining Saudi destination. Simple Flying's list of summer 2027 UK-Saudi routes shows no other British Airways service.",
+      "The Riyadh restart has now slipped several times. British Airways had planned to restart Heathrow-Riyadh with one flight a day on Nov. 3, 2026, The National reported on Nov. 23, before saying it would not restart until Jan. 11, 2027. The National tied the region's flight cancellations to continuing attacks on Saudi Arabia by Yemen's Houthi rebels, and AirHelp said the disruption followed a Houthi missile strike on Riyadh on Nov. 19 that damaged a skyscraper in the city's financial district.",
+      "Neither Simple Flying nor the schedule data gives a reason for the latest delay, and the outlet's report included no statement from British Airways. Simple Flying linked the airline's wider Middle East cuts to ongoing regional instability and geopolitical tensions.",
+      "When the route returns, BA plans to fly it as BA263, leaving Heathrow at 1:25 p.m. and landing in Riyadh at 10:50 p.m. local time, and BA256, leaving Riyadh at 1:00 a.m. and arriving at Heathrow at 5:10 a.m., according to Simple Flying. The flight is scheduled on a Boeing 787-10 with 256 seats: 8 in first, 48 in business, 35 in premium economy and 165 in economy.",
+      "Travelers between London and Riyadh still have nonstop options. Saudia is scheduled to fly Heathrow-Riyadh twice a day in summer 2027 and Riyadh Air once a day, Simple Flying reported, and Riyadh Air also flies Manchester-Riyadh three times a week."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "agenda": {
+          "title": "British Airways Heathrow-Riyadh restart dates",
+          "items": [
+            { "date": "Nov. 3, 2026", "title": "First planned restart", "detail": "One daily flight (The National)" },
+            { "date": "Jan. 11, 2027", "title": "Restart pushed back", "detail": "After Houthi attacks on Saudi Arabia (The National, Nov. 23)" },
+            { "date": "Mar. 28, 2027", "title": "Planned summer 2027 restart", "detail": "Start of summer schedule (Simple Flying)" },
+            { "date": "End of Oct. 2027", "title": "Latest planned restart", "detail": "Start of winter 2027/28, per Cirium data (Simple Flying, Dec. 27)" }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "Heathrow-Riyadh nonstop service, summer 2027. Source: Simple Flying, citing Cirium schedule data, Dec. 27, 2026.",
+          "headers": ["Airline", "Route", "Frequency"],
+          "rows": [
+            ["Saudia", "Heathrow-Riyadh", "2 daily"],
+            ["Riyadh Air", "Heathrow-Riyadh", "Daily"],
+            ["Riyadh Air", "Manchester-Riyadh", "3 weekly"],
+            ["British Airways", "Heathrow-Riyadh", "Suspended until end of Oct."]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "A British Airways Boeing 787-10, the type BA flew on its Heathrow–Riyadh route",
+          "caption": "A British Airways Boeing 787-10, the type BA flew on its Heathrow–Riyadh route",
+          "source": "kitmasterbloke / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:G-ZBLH_Boeing_787-10_Dreamliner_-_British_Airways_LHR_310326.jpg",
+          "src": "/images/news/fig/british-airways-pushes-riyadh-return-to-october-2027-leaving-no-saudi-flights-3.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "Simple Flying: British Airways halts 7-hour Heathrow route, severing its only link to this country",
+        "url": "https://simpleflying.com/british-airways-halts-7-hour-heathrow-route-severing-only-link-to-this-country/"
+      },
+      {
+        "label": "The National: Saudi Arabia flight cancellations, which airlines have resumed services",
+        "url": "https://www.thenationalnews.com/travel/2026/11/23/saudi-arabia-flight-cancellations-which-airlines-have-resumed-services/"
+      },
+      { "label": "AirHelp: British Airways Riyadh flight suspensions", "url": "https://www.airhelp.com/en/flight-disruptions/british-airways-riyadh-saudi-flight-suspensions-20112026/" }
+    ],
+    "imageCredit": {
+      "author": "Mitchul Hope",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_G-ZBLC_Boeing_787-10_Dreamliner_London_Heathrow_Airport_(LHR_EGLL)_(52677384896).jpg"
+    }
+  },
+  {
+    "slug": "delta-chicago-seattle-flight-leaves-nearly-15-hours-late-after-slide-inflates",
+    "title": "Delta Chicago-Seattle Flight Leaves Nearly 15 Hours Late After Slide Inflates",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T16:44:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-chicago-seattle-flight-leaves-nearly-15-hours-late-after-slide-inflates.jpg",
+    "imageAlt": "Delta Air Lines Airbus A220-300 N304DU, the aircraft on Flight 2041, at New York LaGuardia Airport in 2021",
+    "excerpt": "Delta Flight 2041 from Chicago O'Hare to Seattle-Tacoma, scheduled to leave at 6:00 a.m. on Christmas Day, did not depart until 8:54 p.m. after an emergency slide reportedly inflated into the jet bridge while a maintenance worker handled a door latch. Delta has not commented publicly.",
+    "keyTakeaways": [
+      "Delta Flight 2041, an Airbus A220-300 registered N304DU, was due to leave Chicago O'Hare for Seattle-Tacoma at 6:00 a.m. on Dec. 25, 2026, according to Simple Flying and Bolt Flight.",
+      "A passenger's Reddit account, cited by both outlets, says the slide inflated into the jet bridge while a maintenance worker handled the latch of a door the lead flight attendant could not secure.",
+      "Tracking data cited by both outlets show the flight left at 8:54 p.m., 14 hours and 54 minutes behind schedule (FlightQuant's calculation).",
+      "Airbus says 344 inadvertent slide deployments were reported to it from 2021 to 2025, 189 of them during maintenance."
+    ],
+    "body": [
+      "Delta Air Lines Flight 2041 from Chicago O'Hare International Airport to Seattle-Tacoma International Airport left nearly 15 hours late on Christmas Day after an emergency evacuation slide inflated at the gate, according to Simple Flying and Bolt Flight. The flight, operated by Airbus A220-300 registration N304DU, was scheduled to depart at 6:00 a.m. on Dec. 25, 2026.",
+      "The account of what happened comes from a passenger who posted on Reddit's r/delta forum, as cited by both outlets. According to that post, the lead flight attendant had trouble latching a door while the jet was still at the gate and called for maintenance. A maintenance worker came aboard through the catering door and began working on the latch, and the emergency slide then deployed into the jet bridge. Passengers were told to get off the plane. Neither outlet independently confirmed the passenger's account, and Delta has not made a public statement on the incident.",
+      "Some passengers rebooked onto other flights later in the day, while others waited at O'Hare, Simple Flying reported. Passengers were given an estimated departure time of 8:30 p.m., and tracking data cited by both outlets show the A220 finally left at 8:54 p.m. That is 14 hours and 54 minutes after the scheduled departure, by FlightQuant's calculation. Neither outlet reported how many passengers were booked on the flight or when it reached Seattle.",
+      "An inflated slide cannot simply be folded away. Before the aircraft can fly again it has to be inspected and the slide repacked or replaced, Bolt Flight noted, which is why a gate deployment can take an aircraft out of service for hours.",
+      "Airbus data show such deployments happen regularly. In a September 2026 safety article, the manufacturer said that between 2021 and 2025, 155 inadvertent slide deployments during normal operations and 189 during maintenance were reported to it. That is 344 in total, with maintenance accounting for about 55%, by FlightQuant's calculation.",
+      "It is not the first gate slide deployment at Delta. Simple Flying pointed to an A220 slide deployment at Pittsburgh in October 2025, and to a January 2025 case in which a Boeing 767 slide deployed at a Seattle gate and Delta canceled the Honolulu flight it was meant to operate."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Delta Flight 2041 on Dec. 25, 2026, as reported. Source: Simple Flying and Bolt Flight (Dec. 27, 2026), citing a passenger's Reddit post and flight-tracking data. Delay is FlightQuant's calculation.",
+          "headers": ["Time", "Event"],
+          "rows": [
+            [
+              "6:00 a.m.",
+              "Scheduled departure, Chicago O'Hare to Seattle-Tacoma (A220-300 N304DU)"
+            ],
+            [
+              "At the gate",
+              "Lead flight attendant cannot latch a door; maintenance called"
+            ],
+            [
+              "At the gate",
+              "Slide inflates into the jet bridge as worker handles the latch (passenger account)"
+            ],
+            ["After deployment", "Passengers deplane; some rebook, others wait at O'Hare"],
+            ["8:30 p.m.", "Estimated departure given to passengers"],
+            ["8:54 p.m.", "Actual departure, 14 hours 54 minutes late"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "Inadvertent slide deployments reported to Airbus, 2021-2025",
+          "categories": ["During maintenance", "During normal operations"],
+          "series": [
+            {
+              "name": "Reported deployments",
+              "data": [189, 155]
+            }
+          ],
+          "footnote": "Source: Airbus Safety First, Preventing Inadvertent Slide Deployments (September 2026). Counts are reports to Airbus across its fleets, 2021 to 2025."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Delta Passengers Delayed 14 Hours On Christmas Day After Door Repair Sets Off Emergency Slide (Dec. 27, 2026)",
+        "url": "https://simpleflying.com/delta-passengers-delayed-14-hours-christmas-day-emergency-slide/"
+      },
+      {
+        "label": "Bolt Flight: Delta Flight DL2041 Delayed Nearly 15 Hours on Christmas Day After Door Repair Triggers Emergency Slide (Dec. 27, 2026)",
+        "url": "https://boltflight.com/delta-flight-dl2041-delayed-nearly-15-hours-on-christmas-day-after-door-repair-triggers-emergency-slide-at-chicago-ohare/"
+      },
+      { "label": "Airbus Safety First: Preventing Inadvertent Slide Deployments (September 2026)", "url": "https://safetyfirst.airbus.com/preventing-inadvertent-slide-deployments/" }
+    ],
+    "imageCredit": {
+      "author": "Charles from Port Chester, New York",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_A220-371,_N304DU,_MSN_55080_(09_2020),_as_DL_2095_Minneapolis_(MSP)_-_New_York_(LGA),_Flight_time_2_12_(51286474425).jpg"
+    }
+  },
+  {
+    "slug": "eva-air-has-police-remove-flight-118-flyer-accused-of-filming-crew-in-sendai",
+    "title": "EVA Air Has Police Remove Flight 118 Flyer Accused of Filming Crew in Sendai",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T16:44:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/eva-air-has-police-remove-flight-118-flyer-accused-of-filming-crew-in-sendai.jpg",
+    "imageAlt": "EVA Air Airbus A321-200 B-16203 at Sendai Airport in 2015; the aircraft that operated BR118 on Dec. 26, 2026 was not reported",
+    "excerpt": "EVA Air says a passenger on Flight BR118 from Taoyuan to Sendai on Dec. 26 ignored repeated crew warnings and was taken off by airport police after landing. Fellow passengers said online that he had been filming female flight attendants, a claim EVA has not addressed.",
+    "keyTakeaways": [
+      "EVA Air confirmed that a passenger on BR118 from Taiwan Taoyuan to Sendai on Dec. 26, 2026 behaved disruptively, ignored repeated warnings, and was removed by airport police after landing.",
+      "A passenger's Threads post, reported by Taiwan's Central News Agency, CTWANT and China Times, said the man filmed flight attendants from behind with his phone while they served meals. EVA's statement does not mention filming.",
+      "China Times reported the man also tried to enter business class and pushed flight attendants, and said removing him took about 50 minutes; CTWANT cited the poster as saying passengers waited over an hour.",
+      "Reports differ on the man's nationality, and no statement from Japanese police had been reported."
+    ],
+    "body": [
+      "EVA Air says Japanese airport police removed a disruptive passenger from Flight BR118 after it landed in Sendai on Dec. 26, 2026, following a flight from Taiwan Taoyuan International Airport on which fellow passengers say he repeatedly filmed female flight attendants.",
+      "In a statement reported by Taiwan's Central News Agency, carried by United Daily News, EVA said a passenger behaved disruptively on board and kept ignoring warnings, so after the aircraft arrived the crew immediately notified airport police under standard procedure and helped have him taken off. The airline said it will not tolerate any behavior that affects or endangers the safety of passengers and crew, and urged travelers to follow onboard rules.",
+      "The filming allegation comes from a passenger who posted about the flight on Threads, as reported by the Central News Agency, CTWANT and China Times. According to that account, the man used his phone to film flight attendants from behind while they were busy serving meals, and kept going after the crew and other passengers asked him to stop. China Times reported that crew asked him to delete the footage and that he ignored a warning announcement from the captain. EVA's statement describes the behavior only as disruptive and does not mention filming.",
+      "China Times and CTS News reported that the man tried to get into the business class cabin, and China Times said he pushed several flight attendants who blocked him. Both outlets said other passengers helped restrain him. CTS said Japanese police boarded the aircraft after landing. China Times said he resisted and that removing him took about 50 minutes before he was put in a police car. CTWANT cited the original poster as saying passengers stayed on the plane for over an hour before they could get off.",
+      "Some details are not settled. China Times described the man as a Japanese national, while the Central News Agency report called him a Taiwanese passenger. No statement from Japanese police on whether he was arrested or charged had been reported by Dec. 27, and EVA did not say which aircraft operated the flight.",
+      "It is not the first such case involving a Taiwanese airline. China Times noted an earlier case in which a man photographed a STARLUX flight attendant and posted the pictures online; Taiwan's Taoyuan District Court, on appeal, ordered him to pay NT$50,000 in damages for violating her portrait rights."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What EVA Air has confirmed about BR118 on Dec. 26, 2026, and what rests on passenger accounts. Sources: Central News Agency via United Daily News, China Times, CTS News, CTWANT (Dec. 26-27, 2026).",
+          "headers": ["Detail", "Status", "Reported by"],
+          "rows": [
+            ["Flight BR118, Taoyuan to Sendai, Dec. 26", "Confirmed by EVA", "CNA, China Times"],
+            ["Passenger disruptive, ignored repeated warnings", "Confirmed by EVA", "CNA, China Times"],
+            ["Crew called airport police; passenger removed after landing", "Confirmed by EVA", "CNA, China Times"],
+            ["Filmed flight attendants with his phone", "Passenger account", "CNA, CTWANT, China Times"],
+            ["Tried to enter business class, pushed crew", "Passenger account", "China Times, CTS"],
+            [
+              "Removal took about 50 minutes / passengers waited over an hour",
+              "Reports differ",
+              "China Times / CTWANT"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "United Daily News (Central News Agency): Taiwanese passenger on EVA flight to Sendai suspected of filming flight attendant, removed by airport police (Dec. 26, 2026)",
+        "url": "https://udn.com/news/story/7266/9963779"
+      },
+      { "label": "China Times: Man repeatedly filmed flight attendants on EVA Air flight, taken away (Dec. 26, 2026)", "url": "https://www.chinatimes.com/realtimenews/20261226002838-260402" },
+      {
+        "label": "CTS News: Man filming on flight ignored warnings, taken away by Japanese police after landing; EVA says it will not tolerate it (Dec. 27, 2026)",
+        "url": "https://news.cts.com.tw/cts/society/202612/202612273116341.html"
+      },
+      {
+        "label": "CTWANT: Male passenger on EVA Air flight to Sendai accused of filming flight attendants, removed by Japanese police (Dec. 26, 2026)",
+        "url": "https://www.ctwant.com/article/513135/"
+      }
+    ],
+    "imageCredit": {
+      "author": "小野 優太",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eva_Air_Airbus_A321-211;B-16203@Sendai_Airport.JPG"
+    }
   }
 ]
