@@ -305,14 +305,29 @@
     "sources": [
       { "label": "Delta Air Lines: Nor'easter Storm Travel Waiver", "url": "https://www.delta.com/us/en/advisories/weather-alerts/nor-easter-storm" },
       { "label": "JetBlue: Travel Alerts", "url": "https://www.jetblue.com/travel-alerts" },
-      { "label": "U.S. DOT: Automatic Refund Final Rule (14 CFR Part 260)", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+      { "label": "U.S. DOT: Automatic Refund Final Rule (14 CFR Part 260)", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" },
+      { "label": "Southwest Airlines: Travel Advisories (Nor'easter, Dec. 28)", "url": "https://www.southwest.com/html/advisories/" },
+      {
+        "label": "The Contrail: Major New York Storm Threatens Holiday Flights With 60 MPH Gusts (updated Dec. 27, 2:20 p.m. ET)",
+        "url": "https://www.thecontrail.org/new-york-monday-storm-return-flights-waivers-dec-2026/"
+      },
+      {
+        "label": "Delta News Hub: Delta extends flexible options for customers due to impactful nor'easter (Dec. 27, 2026)",
+        "url": "https://news.delta.com/delta-extends-flexible-options-customers-due-impactful-noreaster"
+      }
     ],
     "imageCredit": {
       "author": "Adam Moreira (AEMoreira042281)",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_737-932(ER)_N927DZ_taxiing_at_JFK_Airport.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-27",
+        "text": "Other airlines have since posted waivers for the storm. Southwest's travel advisory page lists Monday, Dec. 28 at 13 airports: Albany, Baltimore/Washington, Boston, Hartford, Long Island/Islip, Manchester, New York LaGuardia, Norfolk, Philadelphia, Portland (Maine), Providence, Richmond and Washington Reagan National. Customers with reservations to, from or through those cities that day may rebook or fly standby within 14 days of their original travel date, between the same cities, without paying a fare difference. United's waiver (code 7JCHP) covers original travel on Dec. 28 only at 9 airports (Newark, JFK, LaGuardia, Boston, Hartford, Providence, Manchester, Portland and Bangor) for tickets bought on or before Dec. 26, with change fees and fare differences waived for rebooked travel Dec. 25 to 30 in the same cabin and between the same cities, according to The Contrail. American's waiver covers Dec. 28 at 10 airports (JFK, LaGuardia, Newark, Baltimore/Washington, Boston, Philadelphia, Dulles, Reagan National, Manchester and White Plains) for tickets bought by Dec. 26, with changes waived for travel Dec. 27 to 31 in the same cabin and between the same cities, including Basic Economy, The Contrail reported. Delta also said in a Dec. 27 newsroom post that it expects the greatest impact on Monday at its Boston and New York City hubs and DC-area airports."
+      }
+    ]
   },
   {
     "slug": "republic-airways-books-e175-gear-overhauls-through-2032-before-26-new-jets",
@@ -22948,6 +22963,71 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eva_Air_Airbus_A321-211;B-16203@Sendai_Airport.JPG"
+    }
+  },
+  {
+    "slug": "delta-flight-768-returns-to-lax-48-minutes-after-takeoff-over-smoky-odor",
+    "title": "Delta Flight 768 Returns to LAX 48 Minutes After Takeoff Over Smoky Odor",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T20:52:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-flight-768-returns-to-lax-48-minutes-after-takeoff-over-smoky-odor.jpg",
+    "imageAlt": "Delta Air Lines Boeing 737-900ER N836DN at Los Angeles International Airport in 2015, a sister aircraft of the jet that flew Flight 768",
+    "excerpt": "A Delta Air Lines Boeing 737-900ER bound for Nashville turned back to Los Angeles on Sunday morning, Dec. 27, after the crew reported smoke in the cockpit. Delta said the crew declared an emergency as a precaution and the jet landed safely 48 minutes after takeoff with 153 people aboard.",
+    "keyTakeaways": [
+      "Delta Flight 768, a Boeing 737-900ER from Los Angeles (LAX) to Nashville (BNA), returned to LAX on Dec. 27, 2026 after a smoky odor was detected on board.",
+      "The jet took off at about 6:47 a.m. PT, seven minutes late, and landed back at LAX at about 7:35 a.m. PT, 48 minutes later, according to The Contrail and Simple Flying.",
+      "153 people were aboard: 147 passengers, 2 pilots and 4 flight attendants, according to Delta via Simple Flying.",
+      "Delta told Simple Flying the crew declared an emergency out of an abundance of caution and that it was arranging a replacement aircraft to Nashville."
+    ],
+    "body": [
+      "A Delta Air Lines Boeing 737-900ER flying from Los Angeles International Airport (LAX) to Nashville International Airport (BNA) turned back to Los Angeles on Sunday morning, Dec. 27, 2026, after the crew reported smoke in the cockpit. Delta Flight 768 landed safely at LAX about 48 minutes after it took off, according to flight reports from The Contrail and Simple Flying.",
+      "Flight 768 was scheduled to leave at 6:40 a.m. Pacific time and took off at about 6:47 a.m., seven minutes behind schedule, The Contrail reported. The jet climbed east toward Nashville and leveled off near 29,500 feet. About 20 minutes after takeoff it began turning near Palm Springs and headed west, back toward Los Angeles.",
+      "At about 7:12 a.m. PT the crew told Delta's dispatchers in a datalink (ACARS) message that there was smoke in the cockpit and that it was decreasing, according to both outlets. Simple Flying reported that dispatch identified Palm Springs International Airport (PSP) and Ontario International Airport (ONT) as alternates if the jet needed to land sooner, but the crew chose to return to LAX, where it landed at about 7:35 a.m. PT.",
+      "Delta told Simple Flying that 153 people were on board: 147 passengers, 2 pilots and 4 flight attendants. The airline said the crew declared an emergency before returning, out of an abundance of caution. The Contrail, which published before Delta commented, noted it had not seen an emergency transponder code during the return.",
+      "In a statement to Simple Flying, Delta described the problem as a smoky odor rather than visible smoke and said the crew followed established procedures. Delta said its teams were working to put customers on a replacement aircraft to continue to Nashville. Delta has not said what caused the odor, and The Contrail reported that the FAA had not commented.",
+      "Simple Flying noted that smoke and odor reports are treated as serious because they can point to electrical, engine or ventilation problems, and that a crew cannot assume the problem is resolved just because the smoke fades. Returning to an airport lets the aircraft be inspected on the ground. Delta's next step is finding the source of the odor before the jet goes back into service, the outlet reported."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "table": {
+          "caption": "Delta Flight 768 timeline, Dec. 27, 2026 (Pacific time, approximate). Sources: The Contrail and Simple Flying flight reports.",
+          "headers": ["Time (PT)", "Event"],
+          "rows": [
+            ["6:40 a.m.", "Scheduled departure from LAX to Nashville"],
+            ["6:47 a.m.", "Takeoff, 7 minutes late"],
+            ["About 7:07 a.m.", "Turning back near Palm Springs"],
+            ["7:12 a.m.", "Crew reports cockpit smoke, decreasing"],
+            ["7:35 a.m.", "Lands at LAX, 48 minutes after takeoff"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "After a smoky odor was detected onboard Delta flight 768, the crew followed established procedures and returned to Los Angeles where the flight landed safely. The safety of our customers and crew always comes first and we thank our customers for their patience and understanding.",
+          "attribution": "Delta Air Lines spokesperson",
+          "role": "Statement to Simple Flying, Dec. 27, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Delta Air Lines Boeing 737-900ER Forced To Return To Los Angeles After Smoke Fills Cockpit (Dec. 27, 2026)",
+        "url": "https://simpleflying.com/delta-air-lines-boeing-737-900er-forced-return-los-angeles-smoke-fills-cockpit/"
+      },
+      {
+        "label": "The Contrail: Delta Flight 768 Turns Back to Los Angeles Over Reported Cockpit Smoke (Dec. 27, 2026)",
+        "url": "https://www.thecontrail.org/delta-flight-768-los-angeles-nashville-cockpit-smoke-turnback-dec-2026/"
+      }
+    ],
+    "imageCredit": {
+      "author": "ERIC SALARD from PARIS, FRANCE",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N836DN_LAX_(24025255052).jpg"
     }
   }
 ]
