@@ -21313,5 +21313,349 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Boeing_757-200_N17139_IAD_VA1.jpg"
     }
+  },
+  {
+    "slug": "jetblue-waives-change-fees-at-11-northeast-airports-ahead-of-storm",
+    "title": "JetBlue Waives Change Fees at 11 Northeast Airports Ahead of Storm",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T02:33:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/jetblue-waives-change-fees-at-11-northeast-airports-ahead-of-storm.jpg",
+    "imageAlt": "JetBlue Airways Airbus A320-232 N552JB operating from New York JFK",
+    "excerpt": "JetBlue issued a Northeast coastal storm fee waiver covering 11 airports from Albany to Philadelphia for travel on Dec. 28 and Dec. 29 as National Weather Service offices forecast wind gusts up to 60 mph.",
+    "keyTakeaways": [
+      "JetBlue waives change fees, cancellation fees, and fare differences for flights on Monday, Dec. 28 and Tuesday, Dec. 29, 2026 across 11 Northeast airports.",
+      "Eligible itineraries must have been booked before Saturday, Dec. 26, with free rebooking available through Thursday, Dec. 31, 2026.",
+      "National Weather Service offices in New York, Mount Holly, and Boston posted High Wind Watches calling for gusts up to 55 to 60 mph on Dec. 28 alongside Coastal Flood Watches.",
+      "Live NOAA METARs compiled by FlightQuant showed all 15 major U.S. hubs operating in Visual Flight Rules early Dec. 27 ahead of the storm."
+    ],
+    "body": [
+      "JetBlue has posted a Northeast coastal storm travel waiver covering 11 airports for Monday, Dec. 28 and Tuesday, Dec. 29, 2026, allowing travelers to adjust holiday return trips without change fees, cancellation fees, or fare differences. In a notice updated at 1:00 p.m. ET on Dec. 26, the carrier said the waiver applies to JetBlue-operated flights booked before Dec. 26 to or from Albany, Boston, Hartford, Islip, New York JFK, New York LaGuardia, Newark, Philadelphia, Providence, Westchester County, and Worcester.",
+      "Customers covered by the JetBlue waiver can rebook online through Thursday, Dec. 31, 2026 before their scheduled departure, while travelers whose flights are canceled may request a full refund to their original form of payment. Group bookings of 10 or more passengers must contact JetBlue by phone to modify reservations.",
+      "The waiver follows a sweep of National Weather Service watches across the Interstate 95 corridor ahead of a deepening coastal system. The NWS office for New York issued a High Wind Watch from 4:00 a.m. to 7:00 p.m. EST on Dec. 28 warning of northeast winds of 20 to 35 mph and gusts up to 60 mph across New York City, Long Island, northeast New Jersey, and southern Connecticut, alongside Coastal Flood Watches for 1.5 to 3 feet of tidal inundation and a Flood Watch running through 7:00 a.m. EST on Dec. 29.",
+      "Farther south and north, NWS Mount Holly issued a High Wind Watch for Philadelphia and surrounding New Jersey, Delaware, and eastern Pennsylvania areas from Monday morning through Monday evening with gusts up to 60 mph possible. NWS Boston placed eastern Massachusetts, Boston, and coastal Rhode Island under a High Wind Watch until 10:00 p.m. EST on Dec. 28 for east winds of 25 to 35 mph and gusts up to 55 mph, and posted a separate watch for Hartford and interior southern New England with gusts up to 50 mph.",
+      "As of early Dec. 27, JetBlue was the first major U.S. airline to publish a fee waiver specifically targeting the Dec. 28 to Dec. 29 Northeast storm, according to aviation outlet The Contrail and a review of carrier advisories. Delta's most recent weather flexibility notice, dated Dec. 24, covered the earlier Christmas storm system.",
+      "Current airfield conditions remain clear ahead of the system's arrival. Live NOAA Aviation Weather Center METAR observations compiled by FlightQuant at 02:23 UTC on Dec. 27 showed all 15 tracked U.S. hubs in Visual Flight Rules, with Boston Logan recording southwest winds at 15 knots gusting to 22 knots and JFK, LaGuardia, and Newark reporting winds of 5 to 8 knots."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "JetBlue Dec. 28-29 Northeast storm waiver airports and National Weather Service watch terms. Sources: JetBlue Travel Alerts, NWS (Dec. 26, 2026).",
+          "headers": ["Region / Airports", "NWS Office", "Active Watches", "Forecast Peak Gusts"],
+          "rows": [
+            ["JFK, LGA, EWR, ISP, HPN", "NWS New York (Upton)", "High Wind, Coastal Flood, Flood", "Up to 60 mph"],
+            ["PHL", "NWS Philadelphia (Mount Holly)", "High Wind, Flood", "Up to 60 mph"],
+            ["BOS, PVD, ORH", "NWS Boston/Norton", "High Wind, Coastal Flood, Flood", "Up to 55 mph"],
+            ["BDL", "NWS Boston/Norton", "High Wind, Flood", "Up to 50 mph"],
+            ["ALB", "NWS Albany", "Winter Storm, Flood", "30 to 40 mph (nearby valleys)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Northeast Coastal Storm Watch and Waiver Window",
+          "items": [
+            { "date": "Before Dec. 26", "title": "Ticket purchase cutoff", "detail": "Original JetBlue flights must have been booked prior to Saturday, Dec. 26, 2026 to qualify for the fee waiver." },
+            {
+              "date": "Dec. 28, 4 a.m. ET",
+              "title": "New York High Wind Watch begins",
+              "detail": "NWS High Wind Watch starts across JFK, LGA, EWR, ISP, and HPN, running until 7:00 p.m. ET; Boston watch runs until 10:00 p.m. ET."
+            },
+            { "date": "Dec. 28 - Dec. 29", "title": "JetBlue fee-waiver travel dates", "detail": "Change fees, cancellation fees, and fare differences waived across 11 covered Northeast airports." },
+            {
+              "date": "Through Dec. 31",
+              "title": "Rebooking travel deadline",
+              "detail": "Affected passengers may rebook online prior to original departure for travel through Thursday, Dec. 31, 2026."
+            }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "JetBlue Airways hangar at John F. Kennedy International Airport in New York",
+          "caption": "JetBlue maintenance hangar and apron operations at John F. Kennedy International Airport, one of 11 Northeast hubs covered by the carrier's Dec. 28-29 coastal storm waiver.",
+          "source": "Bjoertvedt / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_terminal_JetBlue_IMG_2001.JPG",
+          "src": "/images/news/fig/jetblue-waives-change-fees-at-11-northeast-airports-ahead-of-storm-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "JetBlue: Travel Alerts - Northeast Coastal Storm Fee Waiver (Dec. 26, 2026)", "url": "https://www.jetblue.com/travel-alerts" },
+      { "label": "National Weather Service New York (OKX): High Wind and Coastal Flood Watches", "url": "https://www.weather.gov/okx/" },
+      { "label": "National Weather Service Boston/Norton (BOX): High Wind and Flood Watches", "url": "https://www.weather.gov/box/" },
+      { "label": "National Weather Service Philadelphia/Mount Holly (PHI): High Wind and Flood Watches", "url": "https://www.weather.gov/phi/" },
+      { "label": "The Contrail: Northeast High Wind Watch Puts Monday Return Flights on Alert", "url": "https://www.thecontrail.org/northeast-high-wind-watch-monday-return-flights-dec-2026/" }
+    ],
+    "imageCredit": {
+      "author": "Charles",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_A320-232,_N552JB,_named_Blue_Jay.jpg"
+    }
+  },
+  {
+    "slug": "beirut-airport-halts-all-flights-for-6-hours-as-road-blockades-spread",
+    "title": "Beirut Airport Halts All Flights for 6 Hours as Road Blockades Spread",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T02:33:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/beirut-airport-halts-all-flights-for-6-hours-as-road-blockades-spread.jpg",
+    "imageAlt": "Three Middle East Airlines Airbus A321 aircraft parked at Beirut-Rafic Hariri International Airport",
+    "excerpt": "Lebanese aviation authorities suspended all flights at Beirut-Rafic Hariri International Airport from 6:00 a.m. to noon on Sunday, Dec. 27 after road blockades prevented crews and workers from reaching the airport, prompting Middle East Airlines to cancel 36 flights.",
+    "keyTakeaways": [
+      "Beirut-Rafic Hariri International Airport suspended all arrivals and departures from 6:00 a.m. to 12:00 p.m. local time on Sunday, Dec. 27, 2026.",
+      "National carrier Middle East Airlines cancelled 36 incoming and outgoing Sunday flights and urged affected travelers to stay away from the terminal.",
+      "Lufthansa, Swiss International Air Lines, and Qatar Airways had already cancelled Beirut flights on Saturday, Dec. 26 after road blockades began around 12:30 p.m. local time.",
+      "Airport authorities said flight crews, airline staff, and airport employees could not reach work because demonstrators blocked access roads with rubble, dirt, and burning tires."
+    ],
+    "body": [
+      "Lebanese aviation authorities suspended all flights to and from Beirut-Rafic Hariri International Airport for six hours on Sunday morning, Dec. 27, 2026, after protesters blockaded access roads leading to the country's main commercial gateway. In a joint statement late Saturday, Lebanon's General Directorate of Civil Aviation and airport officials said operations would halt from 6:00 a.m. until noon local time.",
+      "National carrier Middle East Airlines (MEA) separately cancelled 36 incoming and outgoing flights scheduled for Sunday and told affected travelers not to go to the airport, according to Al Jazeera and The Straits Times. Several departures listed ahead of the formal 6:00 a.m. cutoff were also marked cancelled, while Lufthansa, Swiss International Air Lines, and Qatar Airways had already cancelled flights to Beirut on Saturday.",
+      "The shutdown followed a sustained sit-in that began around 12:30 p.m. local time on Dec. 26 after a two-day Christmas pause, according to Reuters and AFP reporting carried by Al Jazeera and The Straits Times. Demonstrators supporting Hezbollah dumped mounds of dirt and rubble and burned tires near the airport entrance, forcing arriving and departing holiday travelers to walk the final stretch and climb over barriers with their luggage while Lebanese army soldiers strung barbed wire along the road.",
+      "The blockades mark an escalation of three weeks of protests triggered by a Dec. 1 government decision to refer the seizure of 500 kilograms of Hezbollah explosives to a national security court amid broader tensions over disarmament, according to AFP and the BBC. Hezbollah lawmaker Ali Ammar warned authorities to release detainees tied to the case or face escalating protests."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "The decision comes because flight crews, airline staff and airport workers are unable to reach their workplaces due to protesters blocking the roads leading to the airport.",
+          "attribution": "Lebanon General Directorate of Civil Aviation and Beirut Airport Authorities",
+          "role": "Joint operational statement (Dec. 26, 2026)"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Beirut-Rafic Hariri International Airport closure and carrier cancellations, Dec. 26-27, 2026. Sources: Al Jazeera, The Straits Times, BBC News.",
+          "headers": ["Time / Entity", "Action", "Operational Detail"],
+          "rows": [
+            [
+              "Dec. 26, ~12:30 p.m.",
+              "Airport road blockades begin",
+              "Dirt, rubble, and burning tires block access; flyers walk with bags"
+            ],
+            ["Dec. 26 (Saturday)", "Lufthansa, Swiss, Qatar Airways", "Cancelled Beirut flights amid ongoing road disruption"],
+            [
+              "Dec. 27, 6:00 a.m. - 12:00 p.m.",
+              "Lebanon DGCA & Airport",
+              "All incoming and outgoing Beirut flights suspended for 6 hours"
+            ],
+            [
+              "Dec. 27 (Sunday)",
+              "Middle East Airlines (MEA)",
+              "36 incoming and outgoing flights cancelled; flyers urged to stay away"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Middle East Airlines Airbus A321-200 F-ORMF on approach",
+          "caption": "Middle East Airlines Airbus A321-200 (F-ORMF). Lebanon's national carrier cancelled 36 incoming and outgoing Sunday flights during Beirut airport's six-hour suspension.",
+          "source": "Adrian Pingstone / Wikimedia Commons, Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Middle_East_Airlines_A321-200_(F-ORMF)_landing_at_London_Heathrow_Airport.jpg",
+          "src": "/images/news/fig/beirut-airport-halts-all-flights-for-6-hours-as-road-blockades-spread-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Al Jazeera: Beirut airport to suspend flights as Hezbollah stages longest sit-in yet (Dec. 27, 2026)",
+        "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet"
+      },
+      {
+        "label": "The Straits Times: Beirut airport suspends flights as Hezbollah supporters blockade roads (Dec. 27, 2026)",
+        "url": "https://www.straitstimes.com/world/middle-east/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-roads"
+      },
+      { "label": "BBC News: Beirut suspends all flights as protests block roads again after Christmas pause (Dec. 27, 2026)", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo" }
+    ],
+    "imageCredit": { "author": "MEA707 at English Wikipedia", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Middle_East_Airlines_Airbus_A321.jpg" }
+  },
+  {
+    "slug": "heavy-snow-cancels-over-200-jal-and-ana-flights-across-japan",
+    "title": "Heavy Snow Cancels Over 200 JAL and ANA Flights Across Japan",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T02:33:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/heavy-snow-cancels-over-200-jal-and-ana-flights-across-japan.jpg",
+    "imageAlt": "New Chitose Airport terminal exterior and bus pickup lanes in Hokkaido, Japan",
+    "excerpt": "Heavy snowfall across northern and western Japan forced Japan Airlines and All Nippon Airways to cancel more than 200 domestic flights on Dec. 26 and prompted New Chitose Airport to suspend arrivals until 8:00 p.m. local time.",
+    "keyTakeaways": [
+      "Japan Airlines cancelled more than 109 flights and All Nippon Airways cancelled around 95 flights on Saturday, Dec. 26, 2026.",
+      "Hokkaido's New Chitose Airport halted incoming arrivals until 8:00 p.m. local time to prevent passengers from being stranded after train links to Sapporo stopped.",
+      "Snowfall in the 24 hours to 8:00 p.m. Dec. 26 reached 77 cm in Daisen, Tottori, 56 cm in Takano, Hiroshima, and 52 cm in Taiki, Hokkaido.",
+      "Japan's weather agency forecast up to 60 cm of additional snow in Hokuriku and Tokai and 30 cm in Kinki through 6:00 a.m. on Dec. 28."
+    ],
+    "body": [
+      "Severe winter snowstorms across northern and western Japan forced Japan Airlines (JAL) and All Nippon Airways (ANA) to cancel more than 200 flights on Saturday, Dec. 26, 2026, disrupting year-end holiday travel. According to AFP reporting in The Straits Times, JAL cancelled more than 109 flights serving Hokkaido and Tottori prefecture in western Japan, while ANA cancelled around 95 flights.",
+      "In Hokkaido, New Chitose Airport temporarily suspended incoming flights until 8:00 p.m. local time on Dec. 26 after snow forced the cancellation of rail services linking the airport to Sapporo. Airport officials said the arrival halt was intended to keep arriving travelers from being stranded inside the crowded terminal.",
+      "Meteorological stations recorded the heaviest 24-hour accumulations up to 8:00 p.m. Dec. 26 in western and northern prefectures. Daisen in Tottori prefecture logged 77 cm of snow, including 40 cm over six hours, while Takano in Hiroshima prefecture recorded 56 cm and Taiki in Hokkaido recorded 52 cm, according to AFP and The Straits Times.",
+      "Disruptions continued into Sunday, Dec. 27 as the Japan Meteorological Agency warned that the season's coldest air mass so far, with temperatures at or below minus 39 degrees Celsius at 5,500 meters altitude over eastern Japan and minus 33 degrees Celsius over western Japan, would drive further snowfall along the Sea of Japan coast.",
+      "Through 6:00 a.m. on Dec. 28, forecasters projected up to 60 cm of snow in parts of the central Hokuriku and Tokai regions and up to 30 cm in the Kinki region covering Osaka and Kyoto, according to Kyodo News reporting in The Straits Times. While the winter pressure pattern was expected to ease on Dec. 28, officials warned cold air could continue adding snow across northern and eastern coastal corridors."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Observed 24-Hour Snowfall (Dec. 26) and Forecast Peak (Through Dec. 28)",
+          "categories": [
+            "Daisen, Tottori (Observed)",
+            "Hokuriku / Tokai (Forecast max)",
+            "Takano, Hiroshima (Observed)",
+            "Taiki, Hokkaido (Observed)",
+            "Kinki / Osaka-Kyoto (Forecast max)"
+          ],
+          "series": [
+            {
+              "name": "Snowfall (cm)",
+              "data": [77, 60, 56, 52, 30]
+            }
+          ],
+          "y_axis_format": "cm",
+          "footnote": "Source: Japan Meteorological Agency via AFP and Kyodo News in The Straits Times (Dec. 26-27, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Japan snowstorm airline cancellations and airport restrictions, Dec. 26-27, 2026. Sources: AFP / The Straits Times, Malay Mail, Kyodo News.",
+          "headers": ["Carrier / Airport", "Disruption Scope", "Affected Regions / Detail"],
+          "rows": [
+            [
+              "Japan Airlines (JAL)",
+              "109+ flights cancelled (Dec. 26)",
+              "Routes serving Hokkaido and Tottori prefecture (up from 80+ earlier)"
+            ],
+            ["All Nippon Airways (ANA)", "~95 flights cancelled (Dec. 26)", "Domestic network during year-end rush (up from ~30 earlier)"],
+            [
+              "New Chitose Airport (CTS)",
+              "Arrivals halted until 8:00 p.m.",
+              "Sapporo rail links suspended; preventive halt to avoid stranding"
+            ],
+            ["Central / Western Japan", "Warnings through Dec. 28", "Up to 60 cm forecast in Hokuriku/Tokai; 30 cm in Kinki"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Japan Airlines Airbus A350-941 JA13XJ taxiing",
+          "caption": "Japan Airlines Airbus A350-900 (JA13XJ). JAL cancelled more than 109 flights on Hokkaido and Tottori routes on Dec. 26 as heavy snow disrupted holiday travel.",
+          "source": "Toshi Aoki - JP Spotters / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_Airbus_A350-941_JA13XJ_(SN_538)_JAL517_Tokyo_Int%27l_-_Haneda_(RJTT_HND)_17.Dec.2023.jpg",
+          "src": "/images/news/fig/heavy-snow-cancels-over-200-jal-and-ana-flights-across-japan-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Straits Times (AFP): Heavy snow grounds more than 200 flights in Japan; Hokkaido hub suspends arrivals (Dec. 26, 2026)",
+        "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-grounds-more-than-100-flights-in-japan"
+      },
+      {
+        "label": "The Straits Times (Kyodo): Heavy snow may cause traffic disruption along Sea of Japan coast on Dec 27 (Dec. 27, 2026)",
+        "url": "https://www.straitstimes.com/asia/east-asia/heavy-snow-may-cause-traffic-disruption-along-sea-of-japan-coast-on-dec-27"
+      },
+      {
+        "label": "Malay Mail (AFP): Over 100 flights cancelled as Japan braces for more snow, severe blizzards (Dec. 26, 2026)",
+        "url": "https://www.malaymail.com/news/world/2026/12/26/over-100-flights-cancelled-as-japan-braces-for-more-snow-severe-blizzards/248562"
+      }
+    ],
+    "imageCredit": {
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hokkaido_New_Chitose_Airport13n4272.jpg"
+    }
+  },
+  {
+    "slug": "dot-aligns-air-cargo-battery-rules-with-2025-2026-icao-standards",
+    "title": "DOT Aligns Air Cargo Battery Rules With 2025-2026 ICAO Standards",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-27T02:33:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/dot-aligns-air-cargo-battery-rules-with-2025-2026-icao-standards.jpg",
+    "imageAlt": "U.S. Department of Transportation headquarters in Washington, D.C.",
+    "excerpt": "DOT's Pipeline and Hazardous Materials Safety Administration issued a 56-page final rule effective Jan. 27, 2027 aligning U.S. lithium-ion, sodium-ion, and battery-powered vehicle air cargo rules with 2025-2026 ICAO Technical Instructions.",
+    "keyTakeaways": [
+      "PHMSA Final Rule 2026-26340 (HM-215R) takes effect Jan. 27, 2027 and incorporates the 2025-2026 ICAO Technical Instructions for air cargo under 49 CFR Part 175.",
+      "Special Provision A100 extends air state-of-charge rules to UN3551 sodium-ion batteries and UN3556, UN3557, and UN3558 battery-powered vehicles.",
+      "PHMSA maintains the non-mandatory 30% state-of-charge or 25% indicated capacity recommendation for UN3481 lithium-ion batteries contained in equipment, while dropping proposed mandatory limits for UN3552 sodium-ion equipment entries.",
+      "The agency estimates $0.28 million in annual cost savings at a 7% discount rate and sets a delayed compliance date of Dec. 28, 2027."
+    ],
+    "body": [
+      "The U.S. Department of Transportation's Pipeline and Hazardous Materials Safety Administration (PHMSA) has finalized an international standards harmonization rule updating how lithium-ion batteries, sodium-ion batteries, and battery-powered vehicles are classified, packaged, and carried by aircraft. Published in the Federal Register as Document 2026-26340 (Docket PHMSA-2023-0111, HM-215R), the 56-page final rule takes effect on Jan. 27, 2027, with voluntary compliance retroactive to Jan. 1, 2025 and a delayed compliance period running through Dec. 28, 2027.",
+      "For air carriers and shippers, the rule incorporates the 2025-2026 edition of the International Civil Aviation Organization (ICAO) Technical Instructions (Doc 9284) into 49 CFR Parts 171 through 180, including Part 175 governing carriage by aircraft, replacing the 2023-2024 edition. PHMSA is also withdrawing its related Notice of Enforcement Policy Regarding International Standards once the rule takes effect.",
+      "A central aviation section revises Special Provision A100 governing battery state of charge (SOC) in air transport. PHMSA assigns A100 to UN3551 sodium-ion batteries with organic electrolyte and to UN3556, UN3557, and UN3558 lithium-ion, lithium-metal, and sodium-ion battery-powered vehicles, rejecting comments from China and an anonymous filer arguing sodium-ion cells should face looser limits. Vehicles with batteries of 100 watt-hours or less are recommended, rather than required, to fly at 30% SOC or less.",
+      "At the same time, PHMSA narrowed two proposals after industry feedback from PRBA. The agency removed proposed mandatory 30% SOC paragraphs for low-production, prototype, and heavy batteries over 35 kg because those shipments already undergo cargo-aircraft approval review, and it declined to assign Special Provision A100 to UN3552 sodium-ion batteries packed with or contained in equipment. For UN3481 lithium-ion batteries contained in equipment, PHMSA kept Special Provision A100's recommendatory threshold of 30% SOC or 25% indicated battery capacity to mirror ICAO Packing Instruction 967.",
+      "The final rule also adds two Hazardous Materials Table entries for fire suppressant dispersing devices (UN0514 in Division 1.4S and UN3559 in Class 9, capped at 25 kg on passenger aircraft and 100 kg on cargo aircraft under UN3559) and requires shipping papers for air packages bearing Radioactive Yellow-II or Yellow-III labels to list package dimensions. PHMSA estimates the rule generates $0.28 million in annual cost savings at a 7% discount rate in 2024 dollars by removing dual domestic and international compliance rules."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Key battery entries and Special Provision A100 air-transport rules in PHMSA Final Rule 2026-26340 (49 CFR 172.101 / 172.102).",
+          "headers": ["UN Entry", "Description", "Special Provision A100 / Air SOC Rule"],
+          "rows": [
+            [
+              "UN3481",
+              "Lithium-ion batteries packed with/in equipment",
+              "A100 assigned; 30% SOC / 25% capacity recommended for in-equipment"
+            ],
+            ["UN3551", "Sodium-ion batteries with organic electrolyte", "A100 assigned; aligns SOC limits with lithium-ion air rules"],
+            [
+              "UN3552",
+              "Sodium-ion batteries packed with/in equipment",
+              "A100 not adopted in final rule after removing >35 kg/prototype paragraphs"
+            ],
+            ["UN3556-3558", "Lithium/sodium battery-powered vehicles", "A100 assigned; <=100 Wh vehicles recommended <=30% SOC"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "PHMSA HM-215R Compliance Schedule",
+          "items": [
+            { "date": "Jan. 1, 2025", "title": "Voluntary compliance date", "detail": "Shippers and air carriers could voluntarily follow aligned international provisions ahead of finalization." },
+            { "date": "Jan. 27, 2027", "title": "Final rule effective date", "detail": "2025-2026 ICAO Technical Instructions incorporated into 49 CFR Parts 171-180, including Part 175." },
+            { "date": "Dec. 28, 2027", "title": "Delayed compliance deadline", "detail": "One-year transition window ends for updated hazmat descriptions and packaging requirements." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Federal Register page 86751 of PHMSA Final Rule 2026-26340 discussing Special Provision A100 battery state-of-charge limits",
+          "caption": "Federal Register page 86751 of PHMSA Final Rule 2026-26340 detailing Special Provision A100 air-cargo state-of-charge requirements for lithium-ion and sodium-ion batteries.",
+          "source": "DOT/PHMSA Final Rule 2026-26340 (FR p. 86751)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+          "src": "/images/news/fig/dot-aligns-air-cargo-battery-rules-with-2025-2026-icao-standards-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register (DOT/PHMSA): Hazardous Materials: Harmonization With International Standards, Final Rule 2026-26340 (Dec. 28, 2026)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards"
+      },
+      { "label": "U.S. GovInfo: Federal Register Vol. 91 PDF of Final Rule 2026-26340 (56 pages)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26340.pdf" }
+    ],
+    "imageCredit": {
+      "author": "AgnosticPreachersKid",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:USDOT_headquarters_-_Navy_Yard.jpg"
+    }
   }
 ]

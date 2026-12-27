@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-26T23:24:02Z",
-  "faaUpdateTime": "Sat Dec 26 23:23:25 2026 GMT",
-  "observedAt": "2026-12-26T23:23:25Z",
+  "fetchedAt": "2026-12-27T02:23:57Z",
+  "faaUpdateTime": "Sun Dec 27 02:23:47 2026 GMT",
+  "observedAt": "2026-12-27T02:23:47Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,62 +21,35 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 13,
-  "delayProgramCount": 8,
+  "activeCount": 10,
+  "delayProgramCount": 5,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "SUA",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 2 hours and 25 minutes",
-      "maxDelay": "Max 5 hours and 1 minute",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "APF",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 3 hours and 5 minutes",
-      "maxDelay": "Max 4 hours and 35 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
       "airport": "SFO",
       "type": "Ground Delay",
-      "reason": "other",
-      "minDelay": "Avg 1 hour and 29 minutes",
-      "maxDelay": "Max 6 hours and 56 minutes",
+      "reason": "low ceilings",
+      "minDelay": "Avg 1 hour and 39 minutes",
+      "maxDelay": "Max 9 hours and 10 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
     {
-      "airport": "EGE",
-      "type": "Arrival Delay",
-      "reason": "ZDV / VOL:Compacted Demand",
+      "airport": "FLL",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "MIA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
       "minDelay": "16 minutes",
       "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "FMY",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "1 hour and 31 minutes",
-      "maxDelay": "1 hour and 45 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "HPN",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MINIT:VOL",
-      "minDelay": "2 hours and 46 minutes",
-      "maxDelay": "3 hours",
       "trend": "Increasing",
       "kind": "delay"
     },
@@ -84,18 +57,18 @@
       "airport": "RSW",
       "type": "Departure Delay",
       "reason": "VOL:Compacted Demand",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
+      "minDelay": "30 minutes",
+      "maxDelay": "44 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
       "airport": "TPA",
       "type": "Departure Delay",
       "reason": "VOL:Volume",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
