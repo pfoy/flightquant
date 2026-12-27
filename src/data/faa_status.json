@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-27T02:23:57Z",
-  "faaUpdateTime": "Sun Dec 27 02:23:47 2026 GMT",
-  "observedAt": "2026-12-27T02:23:47Z",
+  "fetchedAt": "2026-12-27T05:23:52Z",
+  "faaUpdateTime": "Sun Dec 27 05:23:13 2026 GMT",
+  "observedAt": "2026-12-27T05:23:13Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,54 +21,18 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 10,
-  "delayProgramCount": 5,
+  "activeCount": 6,
+  "delayProgramCount": 1,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "SFO",
-      "type": "Ground Delay",
-      "reason": "low ceilings",
-      "minDelay": "Avg 1 hour and 39 minutes",
-      "maxDelay": "Max 9 hours and 10 minutes",
+      "airport": "LAS",
+      "type": "Ground Stop",
+      "reason": "STAFFING",
+      "minDelay": "Ground Stop",
+      "maxDelay": "10:15 pm PST",
       "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "FLL",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "15 minutes",
-      "maxDelay": "29 minutes",
-      "trend": "Decreasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "MIA",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "RSW",
-      "type": "Departure Delay",
-      "reason": "VOL:Compacted Demand",
-      "minDelay": "30 minutes",
-      "maxDelay": "44 minutes",
-      "trend": "Decreasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "TPA",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "15 minutes",
-      "maxDelay": "29 minutes",
-      "trend": "Decreasing",
       "kind": "delay"
     },
     {

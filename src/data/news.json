@@ -1,5 +1,321 @@
 [
   {
+    "slug": "republic-airways-books-e175-gear-overhauls-through-2032-before-26-new-jets",
+    "title": "Republic Airways Books E175 Gear Overhauls Through 2032 Before 26 New Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-27T05:31:08Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/republic-airways-books-e175-gear-overhauls-through-2032-before-26-new-jets.jpg",
+    "imageAlt": "Republic Airways Embraer 175 N403YX departing Boston Logan Airport",
+    "excerpt": "Republic Airways locked in GA Telesis landing gear overhauls through Dec. 31, 2032 for its existing E175 fleet, while 26 new jets arriving in 2028-2030 will not hit their first 12-year restoration until 2040-2042.",
+    "keyTakeaways": [
+      "GA Telesis announced a seven-year agreement on Dec. 8, 2026 to overhaul Republic Airways' E175 landing gear at its 175,000-square-foot Medley, Florida facility through Dec. 31, 2032.",
+      "Embraer and gear-maker Liebherr mandate full landing-gear restoration every 12 calendar years or 30,000 flight cycles, placing Republic's 26 E175 deliveries (early 2028 to mid-2030) outside the contract window until about 2040-2042.",
+      "Republic flew 114,876 third-quarter flights across 275 operating jets (~1,670 cycles per jet annually), meaning the 12-year calendar cap arrives around 20,000 cycles before the 30,000-cycle limit.",
+      "Following its Nov. 25, 2025 Mesa Airlines merger, Republic ended Q3 2026 with 314 aircraft total, operating 126 for United, 92 for American, and 57 for Delta."
+    ],
+    "body": [
+      "Republic Airways signed a landing gear overhaul contract with GA Telesis running through Dec. 31, 2032 to secure shop capacity for its aging Embraer E175 fleet, even as 26 newly ordered E175s scheduled to arrive between early 2028 and mid-2030 fall years outside the agreement's maintenance window, according to GA Telesis's release and fleet analysis by Simple Flying.",
+      "Announced on Dec. 8, 2026, the agreement assigns Republic's E175 gear overhauls to GA Telesis's Landing Gear Services division at its 175,000-square-foot facility in Medley, Florida. Neither company disclosed the contract's dollar value, aircraft count, or first induction schedule, and AirPro News noted the release left unclear how former Mesa Airlines jets fit into the scope.",
+      "Embraer and landing-gear manufacturer Liebherr require a complete E175 landing-gear restoration every 12 calendar years or 30,000 flight cycles, whichever limit arrives first. Based on Republic's third-quarter 2026 operating results cited by Simple Flying, 114,876 flights across 275 operating aircraft equate to roughly 420 flights per quarter, or 1,670 cycles per jet per year, meaning a typical jet hits its 12-year calendar mark at around 20,000 cycles rather than waiting 18 years for the cycle ceiling.",
+      "Because any E175 delivered through 2020 reaches its 12-year mark before Dec. 31, 2032, the GA Telesis deal covers the current wave of older regional jets. By contrast, Republic's 26 remaining Embraer delivery positions (from 29 prior firm orders minus three E175s delivered in Q1 2026) arrive between early 2028 and mid-2030 and will not reach their 12-year gear restoration until roughly 2040 to 2042.",
+      "Republic closed its merger with Mesa Airlines on Nov. 25, 2025 and ended Q3 2026 with 314 total aircraft: 275 operating (251 E175s and 24 E170s), 31 leased to American Airlines, and eight unallocated spares. Across those 275 operating regional jets, Republic flies 126 for United Express (including 60 United-owned E175s formerly operated by Mesa), 92 for American Eagle, and 57 for Delta Connection.",
+      "Quarterly revenue climbed 34.3% year over year to $553.5 million on added block hours, while pass-through maintenance revenue rose $49.1 million largely from shop work harmonizing the Mesa fleet. Republic also reduced net leverage to 2.2 times in Q3 from 2.8 times a year earlier ahead of its 2028-2030 fleet deliveries."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Republic Airways operates one of the most significant E175 fleets in North America, and we are proud they have entrusted GA Telesis with this critical aspect of their maintenance program.",
+          "attribution": "Pastor Lopez",
+          "role": "President, MRO Services Group, GA Telesis"
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Republic Airways Operating Regional Fleet by Partner (Q3 2026)",
+          "categories": ["United Express", "American Eagle", "Delta Connection"],
+          "series": [
+            {
+              "name": "Operating jets",
+              "data": [126, 92, 57]
+            }
+          ],
+          "footnote": "Source: Republic Airways Q3 2026 results via Simple Flying; excludes 31 aircraft leased to American and 8 unallocated spares (314 total)."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "title": "Republic Airways Fleet and Gear-Overhaul Window",
+          "headers": ["Fleet Segment", "Count", "Delivery / Status", "First 12-Year Gear Overhaul"],
+          "rows": [
+            ["Operating E175s", "251", "Active (incl. 60 United-owned ex-Mesa)", "Through 2032 for pre-2021 jets"],
+            ["Operating E170s", "24", "Active across partner networks", "Outside E175 scope"],
+            ["Leased / Spares", "39", "31 leased to AA + 8 spares", "Undisclosed"],
+            ["New E175 Orders", "26", "Early 2028 to mid-2030 delivery", "Approx. 2040-2042"]
+          ],
+          "footnote": "Sources: GA Telesis Dec. 8, 2026 release, Republic Airways Q3 2026 figures, and Simple Flying."
+        }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "Republic Airways Embraer E175LR N788YX in United Express livery",
+          "caption": "Republic Airways Embraer E175LR (N788YX) operating as United Express, which accounts for 126 of the regional carrier's 275 operating aircraft.",
+          "source": "AVA Navigate / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Express%E2%80%99_opby_Republic_Airways_Embraer_E175LR_%E2%80%98N788YX%E2%80%99_@IND.jpg",
+          "src": "/images/news/fig/republic-airways-books-e175-gear-overhauls-through-2032-before-26-new-jets-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "GA Telesis: Secures Major Long-Term Landing Gear Agreement with Republic Airways Through 2032", "url": "https://www.gatelesis.com/republic-airways-e175-landing-gear-overhaul/" },
+      {
+        "label": "Simple Flying: Republic Airways Has 26 Embraer E175s Arriving By 2030, But Gear Contract Runs Until 2032",
+        "url": "https://simpleflying.com/republic-airways-26-embraer-e175s-arriving-2030-landing-gear-overhaul-contract-runs-2032/"
+      },
+      {
+        "label": "AirPro News: GA Telesis Wins Republic Airways E175 Landing Gear Deal Through 2032",
+        "url": "https://airpronews.com/2026/12/09/ga-telesis-wins-republic-airways-e175-landing-gear-deal-through-2032/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Republic_Airways_Embraer_175_N403YX_departing_Boston_June_2025_1.jpg"
+    }
+  },
+  {
+    "slug": "delta-flight-923-delayed-159-minutes-in-boston-after-wrong-cockpit-entry",
+    "title": "Delta Delays Boston-Atlanta Flight 159 Minutes After Pilot Wrong-Jet Entry",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T05:31:08Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-flight-923-delayed-159-minutes-in-boston-after-wrong-cockpit-entry.jpg",
+    "imageAlt": "Delta Air Lines Airbus A321neo N531DA parked at Boston Logan International Airport",
+    "excerpt": "Delta Flight 923 sat at Boston Gate A17 for 2 hours and 39 minutes on Christmas morning while state police and airline agents swept the cabin after a pilot boarded the wrong A321neo.",
+    "keyTakeaways": [
+      "Delta Flight 923 (BOS-ATL), operated by Airbus A321neo N527DE at Gate A17, pushed back at 10:29 a.m. ET on Dec. 25 instead of 7:50 a.m. ET, a 159-minute departure delay.",
+      "The pilot who stepped onto the flight deck was assigned to Delta Flight 977 to San Francisco, an identical A321neo (N611DT) departing five minutes later from adjacent Gate A16.",
+      "Because the pilot was not logged in the gate boarding system before leaving the aircraft, Massachusetts State Police boarded and Delta agents completed a full cabin sweep.",
+      "At 2 hours and 39 minutes, the pushback delay fell 21 minutes short of Delta's three-hour meal-voucher threshold for controllable delays."
+    ],
+    "body": [
+      "Delta Air Lines Flight 923 from Boston Logan International Airport to Atlanta was held at Gate A17 for 2 hours and 39 minutes (159 minutes) on Christmas morning, Dec. 25, 2026, after an off-flight-deck Delta pilot accidentally boarded the wrong aircraft and triggered a police security sweep, according to AirLive and The Contrail.",
+      "FlightAware records cited by both outlets show the Atlanta flight, operated by Airbus A321neo registration N527DE, was scheduled to push back at 7:50 a.m. ET. Right next door at Gate A16, Delta Flight 977 to San Francisco was scheduled to depart five minutes later at 7:55 a.m. ET using an identical Delta Airbus A321neo, registration N611DT.",
+      "According to passenger accounts reported by AirLive and The Contrail, the pilot assigned to Flight 977 flashed his pilot badge at Gate A17 and at the aircraft door without being logged through the gate boarding system, stepped onto Flight 923's flight deck, asked the pilots where the jet was headed, and walked straight back off upon realizing the mistake. Passengers were initially told someone had entered the plane and could not be located.",
+      "Once an unlogged person enters an aircraft cabin and flight deck and departs without gate-agent verification, security protocols treat the airplane as unverified. Massachusetts State Police officers boarded the A321neo while Delta ground agents swept the cabin and overhead bins to verify no unauthorized person or item remained aboard.",
+      "Flight 977 pushed back nearly on schedule at 7:57 a.m. ET, while Flight 923 did not leave Gate A17 until 10:29 a.m. ET, lifting off Runway 27 at 10:48 a.m. ET and reaching Atlanta Gate D1 at 1:27 p.m. ET, 2 hours and 31 minutes behind schedule. Neither AirLive nor The Contrail reported a public comment from Delta at the time of their Dec. 26 reports.",
+      "Unlike weather or air traffic control holds, an internal boarding-verification lapse is treated as a controllable airline delay. Under Delta's U.S. Department of Transportation customer service plan cited by The Contrail, controllable delays of three hours or more qualify for meal vouchers, putting Flight 923 just 21 minutes under that mark, though travelers who missed Atlanta connections are entitled to free rebooking or a full cash refund if they decline to travel."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "FlightAware Comparison: DL923 vs. Adjacent DL977 on Dec. 25",
+          "headers": ["Flight & Route", "Boston Gate", "Aircraft & Tail", "Scheduled Pushback", "Actual Pushback"],
+          "rows": [
+            ["DL923 (BOS-ATL)", "Gate A17", "Airbus A321neo (N527DE)", "7:50 a.m. ET", "10:29 a.m. ET (+2h 39m)"],
+            ["DL977 (BOS-SFO)", "Gate A16", "Airbus A321neo (N611DT)", "7:55 a.m. ET", "7:57 a.m. ET (+2m)"]
+          ],
+          "footnote": "Source: FlightAware gate and tail records reported by AirLive and The Contrail (Dec. 26, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Boston Logan Airport Terminal A",
+          "caption": "Boston Logan International Airport's Terminal A, where Delta Flights 923 and 977 were parked at adjacent Gates A17 and A16 on Dec. 25.",
+          "source": "Alan Myles NYC / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Logan_Airport_Terminal_A_at_night,_11.29.2008.jpg",
+          "src": "/images/news/fig/delta-flight-923-delayed-159-minutes-in-boston-after-wrong-cockpit-entry-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AirLive: Delta pilot walks into the wrong cockpit at Boston",
+        "url": "https://airlive.net/news/2026/12/26/delta-pilot-walks-into-the-wrong-cockpit-at-boston-causing-a-near-three-hour-delay-on-christmas/"
+      },
+      {
+        "label": "The Contrail: Delta Boston 'Stowaway' Delay Was a Pilot in the Wrong Cockpit",
+        "url": "https://www.thecontrail.org/delta-boston-atlanta-flight-923-pilot-wrong-cockpit-stowaway-delay-dec-2026/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A321neo_N531DA_parked_at_Boston_May_2026.jpg"
+    }
+  },
+  {
+    "slug": "american-schedules-155-seat-a321xlr-on-new-york-paris-and-copenhagen",
+    "title": "American Schedules 155-Seat A321XLR on New York-Paris and Copenhagen",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T05:31:08Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-schedules-155-seat-a321xlr-on-new-york-paris-and-copenhagen.jpg",
+    "imageAlt": "American Airlines Airbus A321neo N407AN departing Boston Logan Airport",
+    "excerpt": "Schedule filings for 2027 put American's 155-seat Airbus A321XLR on New York-Paris for 30 days and shift Philadelphia-Copenhagen from a 787-8, while Phoenix-London upgrades to a 777-300ER.",
+    "keyTakeaways": [
+      "American Flight 42/43 between New York JFK and Paris Charles de Gaulle drops from a 273-seat Boeing 777-200ER to a 155-seat A321XLR from Aug. 9 through Sept. 7, 2027, a 43.2% capacity reduction per FlightQuant's calculation.",
+      "Philadelphia to Copenhagen (Flights 744/745) transitions from summer 2026's 234-seat Boeing 787-8 to the A321XLR beginning May 27, 2027.",
+      "Phoenix to London Heathrow (Flight 194) upgrades from a Boeing 777-200ER to a 304- or 330-seat Boeing 777-300ER from March 28 through Oct. 30, 2027.",
+      "A reported daily Phoenix-Vancouver launch for May 27, 2027 did not yet appear in Google Flights bookable inventory on Dec. 26."
+    ],
+    "body": [
+      "American Airlines has loaded four summer 2027 international aircraft and route changes into schedule data, placing its 155-seat Airbus A321XLR onto New York-Paris for a 30-day late-summer window and onto Philadelphia-Copenhagen for the season, according to schedule tracker Ishrion Aviation on X and bookable listings verified by The Contrail.",
+      "On New York JFK to Paris Charles de Gaulle (Flights 42 and 43), Google Flights lists a Boeing 777 on Aug. 8, 2027 before switching on Aug. 9 to a single-aisle jet displayed as an A321neo and returning to the Boeing 777 on Sept. 8, The Contrail reported. Ishrion Aviation identified the aircraft as the long-range A321XLR and noted an outgoing 787-8, though bookable schedules around the window show a 273-seat 777-200ER. Because American operates one daily nonstop on the route in those listings, the swap trims total seat capacity by 43.2% for those 30 days, by FlightQuant's calculation.",
+      "Philadelphia to Copenhagen (Flights 744 and 745) makes a full seasonal transition to the narrowbody starting May 27, 2027, departing Philadelphia at 9:50 p.m., after flying on a 234-seat Boeing 787-8 during summer 2026. That shift cuts total seats per departure by 33.8%, by FlightQuant's calculation, while preserving 20 lie-flat Flagship Suite seats with privacy doors at the front of the cabin.",
+      "For economy and premium-economy travelers, the A321XLR concentrates the reduction behind the curtain. Compared with a 234-seat 787-8, Premium Economy falls from 28 seats to 12 in a 2-2 layout and Main Cabin drops from 186 seats to 123 in a 3-3 configuration sharing a single aisle. Compared with a 273-seat 777-200ER, business class drops from 37 seats to 20 and Premium Economy drops from 24 to 12.",
+      "Moving in the opposite direction, American's Phoenix to London Heathrow Flight 194 upgrades from a Boeing 777-200ER to a larger Boeing 777-300ER from March 28 through Oct. 30, 2027, matching seasonal schedule dates confirmed in Google Flights. American operates 20 Boeing 777-300ERs across two configurations: an older 304-seat four-cabin layout and a 330-seat retrofitted layout introduced Sept. 2, 2026 with 70 Flagship Suites, 44 Premium Economy seats, and 216 Main Cabin seats.",
+      "A fourth item flagged by Ishrion Aviation, daily Phoenix to Vancouver service beginning May 27, 2027, had not yet opened for sale on Google Flights across May through October dates checked by The Contrail. Carriers routinely file new routes in schedule distributions before loading fares, and summer 2027 equipment assignments remain subject to revision."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "embed": { "type": "x", "url": "https://x.com/IshrionA/status/2137021016786477328", "caption": "Schedule changes flagged by Ishrion Aviation on X for American Airlines' 2027 international network." }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "American Airlines 2027 Transatlantic Seat Configurations",
+          "headers": ["Aircraft Type", "Total Seats", "Business / Flagship", "Premium Economy", "Main Cabin"],
+          "rows": [
+            ["Airbus A321XLR", "155", "20 Suites", "12 (2-2)", "123 (3-3)"],
+            ["Boeing 787-8", "234", "20 Business", "28", "186 (3-3-3)"],
+            ["Boeing 777-200ER", "273", "37 Business", "24", "212"],
+            ["Boeing 777-300ER (Retrofit)", "330", "70 Suites", "44", "216"]
+          ],
+          "footnote": "Source: American Airlines seat maps and schedule analysis reported by The Contrail (Dec. 26, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "Key 2027 American Transatlantic Switch Dates",
+          "items": [
+            { "date": "2027-03-28", "title": "Phoenix-London Heathrow (AA194) seasonal 777-300ER upgrade begins" },
+            { "date": "2027-05-27", "title": "Philadelphia-Copenhagen (AA744) opens on 155-seat A321XLR" },
+            { "date": "2027-08-09", "title": "New York JFK-Paris (AA42) switches from 777 to A321XLR for 30 days" },
+            { "date": "2027-09-08", "title": "New York JFK-Paris returns to widebody Boeing 777 service" },
+            { "date": "2027-10-30", "title": "Phoenix-London Heathrow summer 777-300ER window ends" }
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "figure": {
+          "alt": "American Airlines Boeing 777-300ER N719AN landing",
+          "caption": "An American Airlines Boeing 777-300ER (N719AN), the larger widebody scheduled to replace the 777-200ER on Phoenix-London Heathrow from March 28 to Oct. 30, 2027.",
+          "source": "James Rowson / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_777-300ER_(N719AN)_landing_at_Los_Angeles_International_Airport.jpg",
+          "src": "/images/news/fig/american-schedules-155-seat-a321xlr-on-new-york-paris-and-copenhagen-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Contrail: American Airlines Puts a Single-Aisle Jet on New York to Paris Flights",
+        "url": "https://www.thecontrail.org/american-airlines-2027-schedule-a321xlr-new-york-paris-phoenix-london-dec-2026/"
+      },
+      { "label": "Ishrion Aviation on X: American Airlines 2027 international changes", "url": "https://x.com/IshrionA/status/2137021016786477328" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_Airbus_A321neo_N407AN_departing_Boston_July_2026.jpg"
+    }
+  },
+  {
+    "slug": "norcal-tracon-staffing-and-storm-push-sfo-delays-past-9-hours",
+    "title": "NorCal Staffing Shortage and Storm Push SFO Delays Past 9 Hours",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T05:31:08Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/norcal-tracon-staffing-and-storm-push-sfo-delays-past-9-hours.jpg",
+    "imageAlt": "San Francisco International Airport air traffic control tower viewed from the Bay Trail",
+    "excerpt": "An air traffic control staffing cut at NorCal TRACON, 49 mph wind gusts, and low clouds drove San Francisco Ground Delay Program waits to 9 hours and 10 minutes on Dec. 26.",
+    "keyTakeaways": [
+      "FAA Advisory 094 cut San Francisco International Airport arrivals to 22 per hour until 2:59 p.m. ET due to NorCal TRACON Area B staffing, roughly half its clear-weather capacity of 45 to 48.",
+      "Peak winds hit 43 knots (about 49 mph) in heavy rain at 2:58 p.m. ET per airport observations cited by The Contrail, while Simple Flying reported gusts up to 48 knots (55 mph).",
+      "American Airlines Flight 2407 from Philadelphia aborted its SFO approach near 1,000 feet and diverted to Fresno before reaching San Francisco about two hours late.",
+      "Low ceilings stretched maximum FAA Ground Delay Program waits to 9 hours and 10 minutes (1h39m average) at 10:00 p.m. ET before the program cleared by 11:50 p.m. ET."
+    ],
+    "body": [
+      "San Francisco International Airport (SFO) suffered rolling arrival holds that reached 9 hours and 10 minutes on Saturday, Dec. 26, 2026, after a NorCal TRACON staffing shortage compounded winter storm gusts and low clouds across the Bay Area, according to FAA advisories reported by The Contrail and Simple Flying.",
+      "The Federal Aviation Administration Air Traffic Control System Command Center first issued Advisory 081 at 8:39 a.m. ET (5:39 a.m. PT) for wind, restricting SFO to 28 arrivals per hour on Runways 19L and 19R with an average delay of 62 minutes and a 2-hour, 45-minute maximum. Less than two hours later, at 10:21 a.m. ET, Advisory 094 lowered the cap to 22 arrivals an hour through 2:59 p.m. ET (11:59 a.m. PT), explicitly citing 'AAR REDUCED DUE TO NCT AREA B STAFFING,' which drove average delays to 107 minutes and the maximum to 5 hours and 46 minutes.",
+      "By 10:37 a.m. ET, FlightAware logged 106 delays and four cancellations at San Francisco alongside 2,234 delays and 223 cancellations nationwide, according to The Contrail. Because the FAA program held flights on the ground across all 20 contiguous U.S. air route traffic control centers plus Vancouver, Calgary, and Edmonton, travelers felt the disruption at departure gates before planes ever took off for Northern California.",
+      "Storm winds worsened in the afternoon, triggering diversions. Airport weather observations cited by The Contrail recorded a 43-knot (about 49 mph) gust in heavy rain and two miles of visibility at 2:58 p.m. ET, while Simple Flying reported gusts reaching 48 knots (55 mph). American Airlines Flight 2407 from Philadelphia, an Airbus A321neo, held northwest of SFO at 14,900 feet, aborted its final approach near 1,000 feet at 2:52 p.m. ET, and diverted to Fresno Yosemite International Airport (FAT) at 3:32 p.m. ET after an ACARS crew message cited windshear. The jet departed Fresno at 4:29 p.m. ET and landed on SFO Runway 28L at 5:04 p.m. ET, roughly two hours after its scheduled 2:59 p.m. ET gate arrival.",
+      "Although the staffing cap ended at noon Pacific time and wind-based arrival rates stepped up toward 28, 36, and eventually 48 flights per hour, lingering low ceilings prevented side-by-side visual approaches to SFO's parallel Runways 28L and 28R, which sit about 750 feet apart. At 10:00 p.m. ET, FAA National Airspace System status updated the Ground Delay Program for low ceilings with an average delay of 1 hour and 39 minutes and a maximum of 9 hours and 10 minutes before lifting the program by 11:50 p.m. ET.",
+      "Live FAA National Airspace System status observed by FlightQuant at 05:23 UTC on Dec. 27 showed San Francisco free of active delay programs, while Las Vegas (LAS) carried a staffing Ground Stop through 10:15 p.m. PST. Under U.S. Department of Transportation rules, weather and air traffic control staffing sit outside airline control and do not mandate meal or hotel vouchers, though passengers on canceled flights or domestic delays of at least three hours (six hours internationally) who choose not to travel are owed cash refunds within seven business days for card purchases or 20 calendar days for other payment methods."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "bar",
+          "title": "SFO Planned Arrival Caps Under Dec. 26 FAA Advisory 094",
+          "categories": ["08:00-12:00 PT (Staffing)", "12:00-13:00 PT (Wind)", "13:00-19:00 PT (Recovery)", "21:00+ PT (Normal)"],
+          "series": [
+            {
+              "name": "Arrival rate (flights/hr)",
+              "data": [22, 28, 36, 48]
+            }
+          ],
+          "footnote": "Source: FAA ATCSCC Advisory 094 and Simple Flying / The Contrail reporting on Dec. 26, 2026 SFO Ground Delay Program."
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "title": "Dec. 26 SFO Ground Delay Program and AA2407 Timeline",
+          "headers": ["Time (ET)", "Event / FAA Condition", "Avg Delay", "Max Delay"],
+          "rows": [
+            ["08:39 a.m.", "Advisory 081 (Wind, 28/hr)", "62 min", "2h 45m"],
+            ["10:21 a.m.", "Advisory 094 (NorCal Staffing, 22/hr)", "1h 47m", "5h 46m"],
+            ["02:52-03:32 p.m.", "AA2407 windshear go-around & FAT diversion", "1h 29m (evening)", "6h 56m (evening)"],
+            ["10:00 p.m.", "FAA GDP updated for low ceilings", "1h 39m", "9h 10m"],
+            ["11:50 p.m.", "SFO Ground Delay Program lifted", "Cleared", "Cleared"]
+          ],
+          "footnote": "Sources: FAA NAS Status, ATCSCC Advisories 081/094, FlightAware, and ACARS data via The Contrail."
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "San Francisco International Airport International Terminal",
+          "caption": "San Francisco International Airport's International Terminal, where close parallel Runways 28L and 28R force reduced arrival rates during low ceilings.",
+          "source": "Craig Howell from San Carlos, CA, USA / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SFO_International_Terminal_(3192187902).jpg",
+          "src": "/images/news/fig/norcal-tracon-staffing-and-storm-push-sfo-delays-past-9-hours-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Simple Flying: San Francisco Flights Delayed Up To 9 Hours", "url": "https://simpleflying.com/san-francisco-flights-delayed-9-hours-atc-shortage-storm/" },
+      { "label": "The Contrail: San Francisco Flight Delays Hit 9 Hours as Low Clouds Set In", "url": "https://www.thecontrail.org/san-francisco-airport-atc-staffing-ground-delay-program-dec-2026/" },
+      { "label": "The Contrail: American Airlines Flight 2407 Diverts to Fresno in Gusts", "url": "https://www.thecontrail.org/american-airlines-flight-2407-san-francisco-fresno-diversion-dec-2026/" },
+      { "label": "FAA National Airspace System Status (live snapshot)", "url": "https://nasstatus.faa.gov/" }
+    ],
+    "imageCredit": {
+      "author": "BrokenSphere",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SFO_control_tower_from_Bay_Trail.JPG"
+    }
+  },
+  {
     "slug": "faa-issues-12-holiday-delay-programs-across-sfo-colorado-and-florida",
     "title": "FAA Issues 12 Holiday Delay Programs Across SFO, Colorado, and Florida",
     "excerpt": "Live FAA NAS status on Dec. 26 logged seven Ground Delay Programs led by Aspen at 3h25m average and SFO at 1h47m, plus five increasing departure delays.",
