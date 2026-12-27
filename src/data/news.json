@@ -1,5 +1,320 @@
 [
   {
+    "slug": "gatwick-fuel-leak-forces-urgent-evacuation-of-tenerife-bound-a321",
+    "title": "Gatwick Fuel Leak Forces Urgent Evacuation of Tenerife-Bound A321",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T18:15:12Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/gatwick-fuel-leak-forces-urgent-evacuation-of-tenerife-bound-a321.jpg",
+    "imageAlt": "British Airways Airbus A321-231 registration G-EUXI",
+    "excerpt": "Passengers aboard British Airways Flight BA2702 from London Gatwick to Tenerife were ordered to leave all bags behind and evacuate at Gate 28 after a fuel leak before the same A321 was cleared to depart two hours late.",
+    "keyTakeaways": [
+      "British Airways Flight BA2702 from London Gatwick (LGW) to Tenerife South (TFS) was evacuated at South Terminal Gate 28 at 12:35 GMT on Sunday, Dec. 27.",
+      "Crew instructed passengers to leave all personal belongings on board immediately; no injuries were reported.",
+      "AIRLIVE reported in a 17:45 UTC update that the ground evacuation was triggered by a fuel leak.",
+      "After inspection, the same 21-year-old BA Euroflyer Airbus A321-231 (G-EUXI, 218 seats) was cleared, pushing back at 14:11 GMT and taking off at 14:28 GMT."
+    ],
+    "body": [
+      "British Airways Flight BA2702 from London Gatwick Airport (LGW) to Tenerife South Airport (TFS) was abruptly evacuated at Gate 28 of Gatwick's South Terminal on Sunday, Dec. 27, 2026, after a fuel leak on the ground. According to AIRLIVE, cabin crew issued an urgent evacuation announcement at 12:35 GMT ordering everyone off the Airbus A321 immediately without taking any carry-on bags or personal items.",
+      "The flight had already been running behind its 12:10 GMT scheduled departure, with British Airways having emailed passengers a revised 12:35 GMT departure time that coincided with the evacuation order. No injuries were reported during the deplaning, though passengers said they were not immediately told the reason for the alert after exiting into the terminal.",
+      "In an update at 17:45 UTC, AIRLIVE reported that the incident at Gatwick was a fuel leak. Directing passengers to abandon luggage is standard emergency procedure whenever a potential fire, fuel, smoke, or security hazard exists, because retrieving overhead bags sharply slows cabin egress.",
+      "Rather than canceling the Canary Islands service, maintenance personnel inspected the aircraft and cleared it to fly. BA2702 pushed back from Gate 28 at 14:11 GMT and took off at 14:28 GMT, roughly two hours and 18 minutes behind its original scheduled departure, cruising at 33,000 feet toward Tenerife South.",
+      "The aircraft involved, registration G-EUXI (manufacturer serial number 2536), is a 21-year-old Airbus A321-231 configured with 218 seats. It first flew on July 26, 2005, was delivered new to British Airways on Aug. 5, 2005, and transferred to British Airways' Gatwick-based subsidiary BA Euroflyer in 2024."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "Can you please evacuate the plane? You're not allowed to bring any of your belongings with you, and you must all evacuate the plane ASAP.",
+          "attribution": "BA2702 cabin announcement",
+          "role": "Relayed by a passenger's husband to AIRLIVE (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "British Airways Flight BA2702 evacuation timeline and aircraft profile on Dec. 27, 2026. Source: AIRLIVE.",
+          "headers": ["Detail / Time", "Value"],
+          "rows": [
+            [
+              "Aircraft",
+              "Airbus A321-231, reg. G-EUXI (MSN 2536, 218 seats, BA Euroflyer)"
+            ],
+            [
+              "12:10 GMT",
+              "Original scheduled departure from London Gatwick (LGW) to Tenerife (TFS)"
+            ],
+            [
+              "12:35 GMT",
+              "Urgent evacuation ordered at South Terminal Gate 28 due to fuel leak"
+            ],
+            [
+              "14:11 / 14:28 GMT",
+              "Same aircraft cleared; pushback at 14:11 GMT, takeoff at 14:28 GMT"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "British Airways Airbus A321-231 registration G-EUXI (MSN 2536), the 21-year-old jet evacuated at London Gatwick Gate 28 before departing for Tenerife.",
+          "caption": "British Airways Airbus A321-231 registration G-EUXI (MSN 2536), the 21-year-old jet evacuated at London Gatwick Gate 28 before departing for Tenerife.",
+          "source": "Mike Burdett from CROMER, UK / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:G-EUXI_(34314212462).jpg",
+          "src": "/images/news/fig/gatwick-fuel-leak-forces-urgent-evacuation-of-tenerife-bound-a321-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIRLIVE: British Airways Flight BA2702 Gatwick Evacuation Report",
+        "url": "https://airlive.net/emergency/2026/12/27/british-airways-a321-to-tenerife-evacuated-at-gatwick-as-passengers-ordered-to-leave-everything-behind/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Mike Burdett from CROMER, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G-EUXI_(42970837531).jpg"
+    }
+  },
+  {
+    "slug": "prototype-boeing-767-400er-declares-paris-emergency-after-flap-fault",
+    "title": "Prototype Boeing 767-400ER Declares Paris Emergency After Flap Fault",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-27T18:15:12Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/prototype-boeing-767-400er-declares-paris-emergency-after-flap-fault.jpg",
+    "imageAlt": "Delta Air Lines Boeing 767-432ER N835MH, sister ship of prototype N827MH",
+    "excerpt": "Delta Air Lines Flight DL84, operated by 27-year-old prototype Boeing 767-400ER N827MH, declared a Code Yellow emergency on approach to Paris CDG after a trailing-edge flap shutdown before returning to service hours later.",
+    "keyTakeaways": [
+      "Delta Flight DL84 from Atlanta (ATL) to Paris Charles de Gaulle (CDG) declared a Code Yellow emergency at 13:10 CET on Dec. 27 after a trailing-edge flap shutdown.",
+      "The jet, N827MH (MSN 29705), is the first Boeing 767-400ER ever built, first flying Dec. 30, 1999 as Boeing testbed N76400 before delivery to Delta in February 2001.",
+      "N827MH landed safely at CDG at 13:18 CET without diverting after a 7-hour, 32-minute transatlantic crossing.",
+      "Delta maintenance cleared the 27-year-old widebody to operate return flight DL85 to Atlanta, pushing back at 15:55 CET just 15 minutes behind schedule."
+    ],
+    "body": [
+      "The first Boeing 767-400ER ever built declared a Code Yellow emergency on approach to Paris Charles de Gaulle Airport (CDG) on Sunday, Dec. 27, 2026, after its crew reported a trailing-edge flap shutdown. According to AIRLIVE, Delta Air Lines Flight DL84 from Atlanta Hartsfield-Jackson International Airport (ATL) transmitted the alert at 13:10 CET and touched down safely on its planned runway eight minutes later at 13:18 CET before taxiing to its stand at 13:25 CET.",
+      "A trailing-edge flap shutdown requires pilots to land with reduced or zero flaps, increasing approach speed and lengthening the required landing distance. That configuration change routinely prompts a precautionary emergency declaration so airport fire and rescue crews are on standby, even when the crew completes the approach without diverting.",
+      "The aircraft involved, registration N827MH (manufacturer serial number 29705), is a rare piece of commercial aviation history still flying scheduled transatlantic service at 27 years old. Built as Boeing's flight-test and certification prototype for the stretched 767-400ER variant, it first flew on Dec. 30, 1999, under Boeing house registration N76400 before entering service with Delta on Feb. 24, 2001. Only 38 passenger 767-400ERs were ever produced, and Delta operates 21 of them as the type's largest carrier.",
+      "Flight DL84 had already departed Atlanta behind schedule on Saturday night, Dec. 26, pushing back at 23:34 EST and lifting off at 23:45 EST against a 21:50 EST scheduled departure, 1 hour and 44 minutes late. The aircraft cruised across the Atlantic at 33,000 feet before climbing to 35,000 feet for the second half of the 7-hour, 32-minute crossing, with the flap fault appearing only during the final approach into Paris.",
+      "Despite the emergency landing, maintenance teams at Charles de Gaulle inspected and returned N827MH to service the same afternoon. According to an AIRLIVE update at 15:12 UTC, the jet pushed back from Gate M50 at 15:55 CET as return flight DL85 to Atlanta, just 15 minutes behind schedule, and departed at 16:07 CET."
+    ],
+    "visuals": [
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Boeing 767-400ER production split: Delta vs. all other aircraft built (38 total)",
+          "categories": ["Delta Air Lines fleet", "All other 767-400ER airframes built"],
+          "series": [
+            {
+              "name": "Aircraft",
+              "data": [21, 17]
+            }
+          ],
+          "footnote": "Source: AIRLIVE (Dec. 27, 2026). Remaining 17 airframes calculated by FlightQuant from 38 total built minus Delta's 21."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Delta Flight DL84 and return Flight DL85 operational timeline on Dec. 26-27, 2026 (aircraft N827MH, MSN 29705). Source: AIRLIVE.",
+          "headers": ["Timestamp", "Event"],
+          "rows": [
+            [
+              "23:45 EST (Dec. 26)",
+              "DL84 departs Atlanta (ATL), 1h 44m behind 21:50 EST schedule"
+            ],
+            [
+              "13:10 CET (Dec. 27)",
+              "Crew reports trailing-edge flap shutdown and Code Yellow on CDG approach"
+            ],
+            [
+              "13:18 CET (Dec. 27)",
+              "N827MH lands safely at Paris CDG after 7h 32m crossing; at stand 13:25 CET"
+            ],
+            [
+              "15:55 CET (Dec. 27)",
+              "Cleared by maintenance; pushes back from Gate M50 as DL85 (takeoff 16:07 CET)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Delta Air Lines Boeing 767-432ER N828MH, a sister ship to prototype N827MH (MSN 29705) among the 21 767-400ERs operated by Delta.",
+          "caption": "Delta Air Lines Boeing 767-432ER N828MH, a sister ship to prototype N827MH (MSN 29705) among the 21 767-400ERs operated by Delta.",
+          "source": "Tony Hisgett from Birmingham, UK / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Boeing_767-432(ER)_N828MH_(6212159896).jpg",
+          "src": "/images/news/fig/prototype-boeing-767-400er-declares-paris-emergency-after-flap-fault-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AIRLIVE: Delta Flight DL84 Boeing 767-400ER Paris Emergency Report",
+        "url": "https://airlive.net/emergency/2026/12/27/first-boeing-767-400er-ever-built-declares-emergency-on-approach-to-paris-after-flap-shutdown/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Anna Zvereva",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines,_N835MH,_Boeing_767-432_ER.jpg"
+    }
+  },
+  {
+    "slug": "vancouver-oxygen-shortage-forces-british-airways-to-bump-50-flyers",
+    "title": "Vancouver Oxygen Shortage Forces British Airways to Bump 50 Flyers",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-27T18:15:12Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/vancouver-oxygen-shortage-forces-british-airways-to-bump-50-flyers.jpg",
+    "imageAlt": "British Airways Airbus A350-1000 widebody aircraft",
+    "excerpt": "British Airways denied boarding to 50 passengers on Flight BA84 from Vancouver to London Heathrow after an inbound medical diversion to Edmonton depleted portable oxygen bottles below Minimum Equipment List limits.",
+    "keyTakeaways": [
+      "British Airways Flight BA84 from Vancouver (YVR) to London Heathrow (LHR) bumped 50 passengers on Dec. 26 after portable medical oxygen bottles ran short.",
+      "The shortage followed an inbound medical emergency on the Airbus A350-1000 from London, which diverted to Edmonton before continuing to Vancouver.",
+      "BA84 eventually landed at Heathrow at 4:49 p.m. on Dec. 27, roughly two and a half hours behind schedule.",
+      "Bumped passengers on the long-haul route may test GBP 520 UK261 denied-boarding and delay claims, hinging on whether the post-diversion MEL shortage counts as an extraordinary circumstance."
+    ],
+    "body": [
+      "British Airways denied boarding to 50 passengers at Vancouver International Airport (YVR) on Saturday night, Dec. 26, after an earlier medical emergency depleted the aircraft's portable oxygen supply below regulatory minimums for a full cabin. According to Paddle Your Own Kanoo, Flight BA84 to London Heathrow (LHR) departed roughly two and a half hours late and landed at Heathrow at 4:49 p.m. local time on Sunday, Dec. 27.",
+      "The shortfall began on the inbound Airbus A350-1000 service from London, which declared a medical emergency and diverted to Edmonton so an ill traveler could be taken to a hospital. During that emergency, cabin crew used several of the aircraft's portable medical oxygen bottles, which are separate from the overhead drop-down masks designed for cabin depressurization.",
+      "After continuing from Edmonton to Vancouver, British Airways could not replenish the depleted cylinders at the Canadian outstation before the overnight return leg. Under the aircraft's Minimum Equipment List (MEL), a specific number of full portable oxygen bottles is mandatory per passenger load; without replacements on hand, the airline had to reduce the passenger count by 50 at the gate to stay compliant with safety rules.",
+      "British Airways confirmed the disruption in a statement to Paddle Your Own Kanoo, apologizing to affected travelers and saying teams were working to rebook their journeys. Because the 50 offloaded flyers were left in Vancouver during peak post-Christmas return demand, many faced substantial arrival delays into London compared with the passengers who remained on BA84.",
+      "For the 50 bumped travelers, the incident raises a textbook UK261 compensation question. Under the UK Civil Aviation Authority's retained Regulation (EC) No 261/2004, passengers involuntarily denied boarding or arriving four or more hours late on a flight over 3,500 kilometers operated by a UK carrier are generally entitled to GBP 520 per person (reduced by 50 percent to GBP 260 for delays between three and four hours), unless the carrier proves extraordinary circumstances. While an in-flight medical emergency is typically treated as extraordinary, consumer advocates note that failing to replenish mandatory safety equipment before a subsequent departure is often contested as an operational responsibility within the airline's control."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "quote": {
+          "text": "We're sorry that some of our customers were unable to travel as planned and our teams have been in touch to make things right and rebook their journey.",
+          "attribution": "British Airways spokesperson",
+          "role": "Statement to Paddle Your Own Kanoo (Dec. 27, 2026)"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "UK261 statutory compensation tiers applicable to UK carriers such as British Airways. Source: UK Civil Aviation Authority (retained Regulation EC 261/2004).",
+          "headers": ["Distance Band", "Full Compensation", "Reduced (50%)", "Trigger Threshold"],
+          "rows": [
+            ["Short-haul (<= 1,500 km)", "GBP 220", "N/A", "3+ hours arrival delay"],
+            ["Medium-haul (1,500-3,500 km)", "GBP 350", "N/A", "3+ hours arrival delay"],
+            ["Long-haul (> 3,500 km, e.g. YVR-LHR)", "GBP 520", "GBP 260", "4+ hours (3-4h for 50%)"]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "A British Airways Airbus A350-1000 widebody (G-XWBH, sister ship of the A350-1000 operating Vancouver-Heathrow service BA84).",
+          "caption": "A British Airways Airbus A350-1000 widebody (G-XWBH, sister ship of the A350-1000 operating Vancouver-Heathrow service BA84).",
+          "source": "AVA Navigate / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_A350-1000_G-XWBH_@YYZ.jpg",
+          "src": "/images/news/fig/vancouver-oxygen-shortage-forces-british-airways-to-bump-50-flyers-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Paddle Your Own Kanoo: BA84 Vancouver Denied Boarding Report",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/27/50-passengers-booted-off-british-airways-flight-from-vancouver-because-there-wasnt-enough-oxygen-on-board/"
+      },
+      {
+        "label": "UK Civil Aviation Authority: UK261 Delays and Cancellations Guidance",
+        "url": "https://www.caa.co.uk/passengers-and-public/resolving-travel-problems/delays-and-cancellations/delays/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:British_Airways_Airbus_A350-1000_G-XWBP_MD1.jpg"
+    }
+  },
+  {
+    "slug": "northeast-noreaster-triggers-21-airport-delta-waiver-through-dec-31",
+    "title": "Northeast Nor'easter Triggers 21-Airport Delta Waiver Through Dec. 31",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T18:15:12Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/northeast-noreaster-triggers-21-airport-delta-waiver-through-dec-31.jpg",
+    "imageAlt": "Delta Air Lines Boeing 737-900ER taxiing at New York JFK Airport",
+    "excerpt": "Delta Air Lines has activated a nor'easter travel waiver covering 21 Northeast, Mid-Atlantic, and Canadian airports for Dec. 28-29 trips, joining JetBlue ahead of Monday's coastal storm.",
+    "keyTakeaways": [
+      "Delta's waiver covers 21 airports from Norfolk and Richmond to Boston, Bangor, and Montreal for travel on Dec. 28 and Dec. 29, 2026.",
+      "Tickets issued on or before Dec. 27 qualify for waived change fees and fare differences if rebooked in the same cabin for departure on or before Dec. 31.",
+      "JetBlue has posted a parallel 11-airport Northeast coastal storm waiver for the same Dec. 28-29 travel window.",
+      "Under U.S. DOT 14 CFR Part 260, travelers whose flights are canceled or delayed 3+ hours domestically are entitled to cash refunds within 7 business days for credit cards."
+    ],
+    "body": [
+      "Delta Air Lines has issued a severe-weather travel waiver covering 21 airports across the Northeast, Mid-Atlantic, and Montreal ahead of a nor'easter forecast to disrupt post-Christmas return traffic on Monday, Dec. 28, and Tuesday, Dec. 29, 2026. The advisory, posted on Delta's travel-alerts portal on Dec. 27, allows affected passengers to adjust itineraries without paying change fees or fare differences if they rebook within the holiday window.",
+      "The 21 covered stations span Delta's primary New York and Boston hubs alongside regional spokes stretching from Virginia to Maine and Quebec. Covered airports are Allentown (ABE), Baltimore (BWI), Bangor (BGR), Boston (BOS), Burlington (BTV), Harrisburg (MDT), Hartford (BDL), Montreal (YUL), New York JFK, New York LaGuardia (LGA), Newark (EWR), Norfolk (ORF), Philadelphia (PHL), Portland (PWM), Providence (PVD), Richmond (RIC), Rochester (ROC), Syracuse (SYR), Washington Dulles (IAD), Washington Reagan National (DCA), and White Plains (HPN).",
+      "To avoid paying a fare difference, travelers holding tickets issued on or before Dec. 27 must rebook and depart on or before Dec. 31, 2026, in the same cabin of service between the same origin and destination. Passengers who shift travel past Dec. 31 or change cities remain responsible for any fare difference, while those who choose to cancel voluntarily receive an eCredit valid for one year from the original ticket issue date.",
+      "Delta's expansion follows JetBlue's 11-airport Northeast coastal storm waiver covering the same Dec. 28-29 window as high winds and heavy rain approach the Interstate 95 corridor. Because the waiver arrives immediately after Delta's separate Dec. 23-25 Northeast and Mid-Atlantic weather advisory, some holiday travelers with round-trip itineraries have faced back-to-back storm alerts in a single week.",
+      "Travelers weighing whether to cancel preemptively should note the distinction between voluntary waiver credits and federal cash-refund rights. Under the U.S. Department of Transportation's automatic refund rule (14 CFR Part 260), if an airline cancels a flight or delays a domestic departure or arrival by at least 3 hours (6 hours for international trips) and the passenger declines rebooking, the carrier must refund the ticket to the original form of payment within 7 business days for credit card purchases or 20 calendar days for other payment methods."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Delta Dec. 28-29 nor'easter travel waiver key dates",
+          "items": [
+            { "date": "Dec. 27, 2026", "title": "Ticket issue cutoff", "detail": "Applies only to Delta tickets issued on or before Dec. 27, 2026" },
+            { "date": "Dec. 28-29, 2026", "title": "Impacted travel window", "detail": "Flights to, from, or through 21 Northeast, Mid-Atlantic, and Montreal airports" },
+            { "date": "Dec. 31, 2026", "title": "Rebook and departure deadline", "detail": "Fare difference waived only for same-cabin travel departing on or before Dec. 31" }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "Delta's 21-airport nor'easter waiver compared with JetBlue's parallel Dec. 28-29 coastal storm advisory. Sources: Delta Air Lines and JetBlue travel alert portals (Dec. 27, 2026).",
+          "headers": ["Carrier", "Airports Covered", "Impacted Dates", "Rebook Deadline"],
+          "rows": [
+            [
+              "Delta Air Lines",
+              "21 (JFK, LGA, EWR, BOS, DCA, IAD, PHL, BWI, YUL + 12 regional)",
+              "Dec. 28-29, 2026",
+              "Dec. 31, 2026"
+            ],
+            ["JetBlue", "11 Northeast corridor and regional airports", "Dec. 28-29, 2026", "Dec. 31, 2026"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Delta Air Lines Airbus A220-100 (N102DU) arriving at Boston Logan International Airport (BOS), one of 21 airports covered by Delta's Dec. 28-29 nor'easter travel waiver.",
+          "caption": "Delta Air Lines Airbus A220-100 (N102DU) arriving at Boston Logan International Airport (BOS), one of 21 airports covered by Delta's Dec. 28-29 nor'easter travel waiver.",
+          "source": "Tim / Wikimedia Commons, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_A220-100_(N102DU)_arriving_at_BOS.jpg",
+          "src": "/images/news/fig/northeast-noreaster-triggers-21-airport-delta-waiver-through-dec-31-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Delta Air Lines: Nor'easter Storm Travel Waiver", "url": "https://www.delta.com/us/en/advisories/weather-alerts/nor-easter-storm" },
+      { "label": "JetBlue: Travel Alerts", "url": "https://www.jetblue.com/travel-alerts" },
+      { "label": "U.S. DOT: Automatic Refund Final Rule (14 CFR Part 260)", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+    ],
+    "imageCredit": {
+      "author": "Adam Moreira (AEMoreira042281)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Boeing_737-932(ER)_N927DZ_taxiing_at_JFK_Airport.jpg"
+    }
+  },
+  {
     "slug": "republic-airways-books-e175-gear-overhauls-through-2032-before-26-new-jets",
     "title": "Republic Airways Books E175 Gear Overhauls Through 2032 Before 26 New Jets",
     "category": "Fleet & Orders",
