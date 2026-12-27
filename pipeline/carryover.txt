@@ -33,4 +33,3 @@
 2026-12-25 | watch: Air Canada YVR-SIN last flight Jan 24 2027 (cut announced Sep 22, OMAAT/Daily Hive) | short last-flight note around Jan 24 if new detail
 2026-12-26 | watch: DL923 BOS-ATL Dec 25 "stowaway" was reportedly a Delta pilot at wrong gate (Simple Flying citing r/delta only) | publish if Delta/MSP/state police/local TV confirm
 2026-12-26 | watch: Dec 28-29 nor'easter NYC/BOS (NWS high wind + flood watches) | publish waivers story if airlines issue waivers
-2026-12-27 | watch: DL2970 A220 near midair over Kansas (Dec 27, MSP-DFW, N124DU; only theaviationhub.co.uk via X ACARS) | publish if FAA or major outlet confirms

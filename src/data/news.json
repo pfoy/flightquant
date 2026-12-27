@@ -21938,6 +21938,14 @@
       {
         "label": "AIRLIVE: Security incident halts Auckland Airport arrivals for two hours as flights divert to Wellington and Ohakea (Dec. 26, 2026)",
         "url": "https://airlive.net/incident/2026/12/26/security-incident-halts-auckland-airport-arrivals-for-two-hours-as-flights-divert-to-wellington-and-ohakea/"
+      },
+      {
+        "label": "1News: Man arrested after incident on plane at Auckland Airport (Dec. 27, 2026)",
+        "url": "https://www.1news.co.nz/2026/12/27/man-arrested-after-incident-on-plane-at-auckland-airport/"
+      },
+      {
+        "label": "RNZ: Man charged after Sunday flight disruption at Auckland Airport (Dec. 28, 2026)",
+        "url": "https://www.rnz.co.nz/news/regions/3376777/man-charged-after-sunday-flight-disruption-at-auckland-airport"
       }
     ],
     "imageCredit": {
@@ -21945,7 +21953,13 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_New_Zealand_Airbus_A321-271NX_-_ZK-OYE_(54129209828).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-28",
+        "text": "Police said a 49-year-old man was taken into custody after the NZ519 incident and faces civil aviation charges, 1News reported. Inspector Kerry Watson said the pilot alerted police around 7 a.m. after a passenger \"stood up and made concerning comments,\" that it soon \"became obvious it was more of a mental health issue,\" and that \"No items of concern were located and the aircraft was returned to the airline around 11.15am.\" Watson said several flights were cancelled, diverted or postponed, affecting hundreds of travellers. On Dec. 28, RNZ reported the man was charged with communicating false information affecting safety and was due to appear in the Manukau District Court."
+      }
+    ]
   },
   {
     "slug": "france-orders-paris-cdg-to-cut-noisiest-jets-75-in-2030-before-2033-ban",
@@ -23256,5 +23270,86 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:N836DN_LAX_(24025255052).jpg"
     }
+  },
+  {
+    "slug": "delta-a220-climbs-over-kansas-after-citation-jet-comes-within-700-feet",
+    "title": "Delta A220 Climbs Over Kansas After Citation Jet Comes Within 700 Feet",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T23:40:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-a220-climbs-over-kansas-after-citation-jet-comes-within-700-feet.jpg",
+    "imageAlt": "Delta Air Lines Airbus A220-100 N124DU, the jet that flew Flight 2970, photographed at Salt Lake City in July 2026",
+    "imageCredit": {
+      "author": "DUNCAN KIRK",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N124DU_A220-100,_Delta,_Salt_Lake_City._07-23-26_(55473334733).jpg"
+    },
+    "excerpt": "Delta Flight 2970, an Airbus A220 flying from Minneapolis to Dallas Fort Worth, climbed on a collision-avoidance alert over Kansas on Dec. 27 after a Cessna Citation CJ3 descended toward its altitude. Tracking data put the two jets 700 feet apart vertically and about 1.45 nautical miles apart at the closest point.",
+    "keyTakeaways": [
+      "Delta Flight 2970, an A220-100 (N124DU) with 112 people aboard, was cruising at 38,000 feet northwest of Wichita when its TCAS issued a climb resolution advisory at about 12:22 p.m. Central on Dec. 27.",
+      "At about 12:22:24 p.m. the A220 was at 38,950 feet and a 2008 Cessna Citation CJ3 (N839DM) at 38,250 feet: 700 feet vertically and about 1.45 nautical miles horizontally, according to tracking data cited by View from the Wing.",
+      "The Citation pilot told Kansas City Center he \"thought you told me to go down to three eight zero,\" Delta's cruise altitude, on the ATC recording View from the Wing published.",
+      "Delta said the crew \"followed the resolution advisory as directed.\" The jet landed at DFW at 1:23 p.m. The FAA has not commented publicly."
+    ],
+    "body": [
+      "A Delta Air Lines Airbus A220 climbed to avoid a private jet at cruise altitude over Kansas on Sunday, Dec. 27, 2026, after the two aircraft lost required separation northwest of Wichita. Delta Flight 2970 was flying from Minneapolis-Saint Paul to Dallas Fort Worth at 38,000 feet when a Cessna Citation CJ3 above it descended toward its altitude, according to View from the Wing and Simple Flying, which both based their accounts on public ADS-B tracking data, air traffic control audio and the crew's ACARS messages. \"We were within 700 feet. We're gonna check, but it was pretty close,\" a Delta pilot told the controller, according to the Kansas City Center recording View from the Wing published.",
+      "The Delta jet was an Airbus A220-100, registration N124DU. A weight and balance message sent before departure showed 112 people aboard including crew, View from the Wing reported. The other aircraft was N839DM, a 2008 Cessna Citation CJ3 flying from Strathmore, Alberta, to Tulsa, Oklahoma. Both aircraft were working Kansas City Center on 124.975 MHz. On the recording, Delta checks in at 38,000 feet and the Citation at 39,000 feet.",
+      "The Citation pilot can then be heard telling the controller he \"thought you told me to go down to three eight zero,\" and the jet's tracking data showed 38,000 feet selected in the cockpit as it started down, according to View from the Wing. Less than a minute later a transmission with no call sign says \"Three niner zero, sorry,\" and the Citation's selected altitude goes back to 39,000 feet. View from the Wing said it could not tell whether the controller cleared the Citation to 38,000 feet or whether the instruction and readback were misunderstood. The FAA has not said publicly what happened.",
+      "At about 12:22 p.m. Central both aircraft broadcast collision-avoidance messages that identified each other. The A220's Traffic Collision Avoidance System (TCAS) gave the crew a crossing climb resolution advisory, an instruction to climb through the descending jet's altitude while the two were still miles apart, and the Citation was meant to keep descending, View from the Wing reported from the recorded advisory data. At 12:22:01 p.m. the two jets were at the same altitude about 3.2 nautical miles apart. At about 12:22:24 p.m. Delta was at 38,950 feet and the Citation at 38,250 feet: 700 feet vertically and about 1.45 nautical miles horizontally. By 12:22:41 p.m. they were level again but about 2.6 nautical miles apart and diverging, with Delta descending back toward 38,000 feet and the Citation climbing back toward 39,000 feet.",
+      "That last detail is what both outlets flagged. The Citation appears to have climbed back toward 39,000 feet after the resolution advisory while the Delta jet was also climbing to get out of its way, View from the Wing wrote. Simple Flying likewise reported that tracking data showed the Citation climbing while Delta was still maneuvering. Normal separation at that altitude is 5 nautical miles laterally or 1,000 feet vertically, and the two jets had lost both before Delta started its climb, View from the Wing noted.",
+      "The Delta crew told the controller, \"We're deviating, traffic in sight,\" and then reported clear of conflict. At 12:32 p.m. Central they sent their airline an ACARS message, published by the FlightDeck account on X and quoted by View from the Wing: \"FYI-JUST HAD A NEAR MID AIR IN KC AIRSPACE. ATC IS INITIATING REPORT.\" They said they would file an Aviation Safety Report on arrival in Dallas. About three minutes later they added, \"ATC DID JUST TELL US IT WAS VERIFIED NEAR MISS.\" At 12:43 p.m. a Delta dispatcher asked whether they had to take evasive action, and the crew confirmed they had.",
+      "In a statement to Simple Flying, a Delta spokesperson said: \"As nothing is more important than safety, Delta flight crews extensively train to handle uncommon scenarios such as this and followed the resolution advisory as directed.\" Simple Flying reported that Delta said it would fully cooperate with authorities on any review. The A220 landed at Dallas Fort Worth at 1:23 p.m., with all customers deplaning normally, according to Simple Flying.",
+      "The FAA defines a near midair collision as an incident with less than 500 feet of separation or one in which a pilot or crew reports a collision hazard, Simple Flying noted, so a 700-foot vertical gap does not by itself rule the event out. View from the Wing also said a widely shared headline naming Allegiant Air pointed to the wrong aircraft: Allegiant Flight 571 passed the Delta jet around 12:16 p.m. at 37,000 feet, six minutes before the encounter with the Citation. The FAA had not issued a public statement on the event as of Sunday evening U.S. time."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Delta 2970 and Citation N839DM, Dec. 27, 2026 (times Central). Source: View from the Wing, from ADS-B Exchange/adsb.lol tracking and ACAS data; Simple Flying.",
+          "headers": ["Time", "Delta A220 (N124DU)", "Citation CJ3 (N839DM)", "Horizontal gap"],
+          "rows": [
+            ["12:22:01", "Same altitude as Citation", "Same altitude as Delta", "About 3.2 nm"],
+            ["12:22:24", "38,950 ft (climbing on RA)", "38,250 ft", "About 1.45 nm"],
+            ["12:22:41", "Returning to 38,000 ft", "Climbing to 39,000 ft", "About 2.6 nm, diverging"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "What is known and not known about the Delta 2970 encounter. Sources: View from the Wing, Simple Flying, Delta statement to Simple Flying.",
+          "headers": ["Question", "Status"],
+          "rows": [
+            ["Closest vertical gap", "700 ft (tracking data)"],
+            ["Closest horizontal gap", "About 1.45 nautical miles"],
+            ["Delta TCAS advisory", "Crossing climb, followed by crew"],
+            ["Why the Citation descended", "Unclear: clearance vs. readback"],
+            ["Why the Citation climbed after its RA", "Not explained"],
+            ["FAA or NTSB statement", "None published yet"],
+            ["Injuries", "None reported; normal deplaning at DFW"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "quote": {
+          "text": "As nothing is more important than safety, Delta flight crews extensively train to handle uncommon scenarios such as this and followed the resolution advisory as directed.",
+          "attribution": "Delta spokesperson",
+          "role": "Statement to Simple Flying, Delta Air Lines"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: Delta pilots report near mid-air collision (Dec. 27, 2026)",
+        "url": "https://viewfromthewing.com/delta-pilots-report-near-mid-air-collision-they-climb-to-avoid-a-private-jet-then-it-starts-climbing-too/"
+      },
+      {
+        "label": "Simple Flying: Delta Air Lines Airbus A220 nearly collides with Citation jet at cruising altitude (Dec. 27, 2026)",
+        "url": "https://simpleflying.com/delta-air-lines-airbus-a220-nearly-collides-citation-jet-cruising-altitude/"
+      }
+    ]
   }
 ]
