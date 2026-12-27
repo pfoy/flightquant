@@ -1,5 +1,232 @@
 [
   {
+    "slug": "faa-logs-18-return-rush-delay-programs-as-aspen-max-hits-9-5-hours",
+    "title": "FAA Logs 18 Return-Rush Delay Programs as Aspen Max Hits 9.5 Hours",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-27T21:14:32Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-logs-18-return-rush-delay-programs-as-aspen-max-hits-9-5-hours.jpg",
+    "imageAlt": "Aircraft parked on the apron at Aspen-Pitkin County Airport (ASE) in Colorado",
+    "excerpt": "Live FAA NAS data at 21:10 UTC on Sunday, Dec. 27 shows 18 active delay programs across 16 US airports during the post-Christmas return surge, led by a 9-hour-30-minute maximum ground delay at Aspen and 6-hour-10-minute holds at Naples.",
+    "keyTakeaways": [
+      "The FAA National Airspace System Status feed recorded 18 active delay programs (11 Ground Delay Programs and 7 Departure Delays, zero unscheduled closures) across 16 US airports at 21:10 UTC on Dec. 27, up from 12 delay programs logged on Dec. 26.",
+      "Colorado ski and Florida resort airports saw the steepest arrival holds, led by Aspen (ASE) at a 9-hour-30-minute maximum (2h32m average) and Naples (APF) at a 6-hour-10-minute maximum (3h26m average).",
+      "San Francisco (SFO) carried the largest major-hub arrival program with a 54-minute average and 3-hour-27-minute maximum ground delay due to low ceilings, while Fort Myers (RSW), Fort Lauderdale (FLL), and Teterboro (TEB) logged increasing departure delays.",
+      "Live NOAA METARs showed 13 of 15 major US hubs in VFR conditions (only Atlanta and Charlotte reported IFR), pointing to peak holiday traffic volume following TSA's 2.73 million screening day on Dec. 26."
+    ],
+    "body": [
+      "Holiday return traffic pushed the Federal Aviation Administration to run 18 active delay programs across 16 US airports on Sunday afternoon, Dec. 27, 2026, up from 12 programs logged a day earlier. According to the live FAA National Airspace System Status feed observed at 21:10 UTC (4:10 PM ET), controllers were managing 11 Ground Delay Programs and seven Departure Delays with zero unscheduled airport closures, as Aspen (ASE) and Naples (APF) each carried both arrival and departure restrictions.",
+      "Ski-country and South Florida leisure airports absorbed the longest arrival holds. Aspen topped the national board with an airspace-volume Ground Delay Program averaging 2 hours and 32 minutes and peaking at 9 hours and 30 minutes, alongside increasing departure delays of 31 to 45 minutes. Naples recorded an average ground delay of 3 hours and 26 minutes with a 6-hour-10-minute maximum, while Stuart (SUA) reached a 5-hour-18-minute max, Hayden (HDN) hit 4 hours and 50 minutes, and Telluride (TEX) peaked at 4 hours and 43 minutes. Additional Colorado volume programs were active at Gunnison (GUC, max 2h36m), Montrose (MTJ, max 2h15m), Eagle (EGE, max 2h05m), and Rifle (RIL, max 1h29m).",
+      "Among major commercial hubs, San Francisco International (SFO) faced a Ground Delay Program for low ceilings averaging 54 minutes and peaking at 3 hours and 27 minutes, while San Diego (SAN) logged an airport-volume program averaging 24 minutes and maxing out at 1 hour and 4 minutes. On the departure side, six of the seven active programs were trending upward at 21:10 UTC: Teterboro (TEB) and Naples at 2 hours and 1 minute to 2 hours and 15 minutes, Fort Myers (RSW) at 1 hour and 31 minutes to 1 hour and 45 minutes, White Plains (HPN) at 1 hour and 16 minutes to 1 hour and 30 minutes, and Fort Lauderdale (FLL) and Aspen at 31 to 45 minutes. Only Houston Intercontinental (IAH), facing wind-related departure delays of 15 to 29 minutes, showed a decreasing trend.",
+      "Live NOAA Aviation Weather Center METARs fetched at 21:10 UTC confirmed that traffic volume, rather than nationwide hub weather, drove most of Sunday's bottlenecks. Thirteen of the 15 major US airline hubs tracked by FlightQuant reported Visual Flight Rules (VFR) conditions, with Denver recording the strongest hub winds at 23 knots gusting to 31 knots under clear 10-mile visibility. Only Atlanta (KATL, 2-mile visibility in mist and a 500-foot overcast ceiling) and Charlotte (KCLT, 1.5-mile visibility in heavy rain with a 1,600-foot ceiling) were operating in Instrument Flight Rules (IFR). The congestion follows a 2,732,629-passenger TSA screening day on Saturday, Dec. 26, which sat 2.57% below the comparable Saturday a year earlier and lifted the 7-day rolling average to 2,529,913 travelers."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Peak FAA maximum ground delays on Dec. 27 at 21:10 UTC (hours)",
+          "categories": ["Aspen (ASE)", "Naples (APF)", "Stuart (SUA)", "Hayden (HDN)", "Telluride (TEX)", "San Francisco (SFO)", "Gunnison (GUC)", "Montrose (MTJ)"],
+          "series": [
+            {
+              "name": "Max ground delay (hrs)",
+              "data": [9.5, 6.17, 5.3, 4.83, 4.72, 3.45, 2.6, 2.25]
+            }
+          ],
+          "footnote": "Source: FAA National Airspace System Status feed (21:10 UTC, Dec. 27, 2026). Minutes converted to decimal hours by FlightQuant."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Selected active FAA delay programs on Sunday, Dec. 27, 2026 at 21:10 UTC. Source: FAA NAS Status.",
+          "headers": ["Airport", "Program", "Cause", "Avg / Min", "Max Delay"],
+          "rows": [
+            ["ASE (Aspen)", "Ground Delay", "Airspace volume", "2h 32m", "9h 30m"],
+            ["APF (Naples)", "Ground Delay", "Airport volume", "3h 26m", "6h 10m"],
+            ["SUA (Stuart)", "Ground Delay", "Airport volume", "3h 05m", "5h 18m"],
+            ["HDN (Hayden)", "Ground Delay", "Airport volume", "2h 09m", "4h 50m"],
+            ["TEX (Telluride)", "Ground Delay", "Airport volume", "1h 51m", "4h 43m"],
+            ["SFO (San Francisco)", "Ground Delay", "Low ceilings", "54m", "3h 27m"],
+            ["TEB (Teterboro)", "Departure Delay", "Volume (Increasing)", "2h 01m", "2h 15m"],
+            ["RSW (Fort Myers)", "Departure Delay", "Volume (Increasing)", "1h 31m", "1h 45m"],
+            ["FLL (Fort Lauderdale)", "Departure Delay", "Volume (Increasing)", "31m", "45m"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Runway 33 approach at Aspen-Pitkin County Airport (ASE), where FAA airspace-volume ground delays peaked at 9 hours and 30 minutes on Dec. 27.",
+          "caption": "Runway 33 approach at Aspen-Pitkin County Airport (ASE), where FAA airspace-volume ground delays peaked at 9 hours and 30 minutes on Dec. 27.",
+          "source": "Avitya / Wikimedia Commons, Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:KASE_RWY33.jpg",
+          "src": "/images/news/fig/faa-logs-18-return-rush-delay-programs-as-aspen-max-hits-9-5-hours-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA: National Airspace System Status (live feed, 21:10 UTC Dec. 27, 2026)", "url": "https://nasstatus.faa.gov/" },
+      { "label": "NOAA Aviation Weather Center: 15-Hub Live METAR Observations", "url": "https://aviationweather.gov/data/metar/" },
+      { "label": "TSA: Checkpoint Travel Numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ],
+    "imageCredit": {
+      "author": "Jeffrey Beall",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Planes_on_the_apron_at_Aspen_Airport_in_October_2025.JPG"
+    }
+  },
+  {
+    "slug": "air-india-drives-84-percent-of-full-service-q4-seat-cuts-as-losses-mount",
+    "title": "Air India Drives 84% of Full-Service Q4 Seat Cuts as Losses Mount",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-27T21:14:32Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/air-india-drives-84-percent-of-full-service-q4-seat-cuts-as-losses-mount.jpg",
+    "imageAlt": "Air India Airbus A350-900 widebody registration VT-JRH",
+    "excerpt": "OAG schedule data shows Air India cut nearly 1.47 million seats in October-December 2026, accounting for about 84% of India's full-service capacity contraction while low-cost carriers expanded to 55.4 million seats.",
+    "keyTakeaways": [
+      "Air India accounted for roughly 84% of the 1.75 million net scheduled seat reduction among full-service carriers in India during October-December 2026, according to OAG data reported by The Financial Express.",
+      "The carrier cut nearly 1.47 million seats year over year, reducing quarterly capacity nearly 13% from about 11.42 million to 9.96 million seats as monthly declines widened from 12.6% in October to 13.1% in December.",
+      "Full-service carriers' share of India's scheduled capacity fell to 28% in December from 31% in June, while low-cost carriers grew 0.9% year over year to 55.4 million seats, led by Akasa Air's 33.4% jump.",
+      "The pullback comes after Air India posted FY26 losses above Rs 22,000 crore, with H1 FY27 losses estimated near Rs 10,500 crore and a Rs 6,000 crore savings target set for March 2027."
+    ],
+    "body": [
+      "Air India accounted for roughly 84% of the 1.75 million net scheduled seat reduction among full-service airlines operating in India during the October-December 2026 quarter, according to aviation analytics firm OAG data reported by The Financial Express on Dec. 27. The Tata Group-owned carrier trimmed nearly 1.47 million seats compared with the same quarter a year earlier, cutting its scheduled capacity nearly 13% to 9.96 million seats from about 11.42 million.",
+      "The contraction deepened in each month of the quarter, with year-over-year seat reductions of 12.6% in October, 12.8% in November, and 13.1% in December. Across all full-service carriers serving India, including foreign airlines such as Emirates, Qatar Airways, and Singapore Airlines alongside Air India, combined scheduled capacity dropped about 7.3% year over year to 22.2 million seats. As a result, full-service airlines' share of India's total scheduled capacity slipped to 28% in December from 31% in June.",
+      "Low-cost carriers moved in the opposite direction during the same three-month period, lifting combined scheduled capacity 0.9% year over year to 55.4 million seats from 54.9 million. Akasa Air posted the sharpest expansion at 33.4% to 3.46 million seats, while market leader IndiGo edged up to 39.54 million seats from 39.45 million. Air India's budget subsidiary, Air India Express, remained broadly flat at 8.15 million seats.",
+      "The network pullback reflects mounting financial and operational pressure at Air India. The carrier reported FY26 losses exceeding Rs 22,000 crore and is targeting Rs 6,000 crore in cost savings by March 2027, according to The Financial Express. First-half FY27 losses are estimated at about Rs 10,500 crore based on the reported loss share of 25.1% owner Singapore Airlines, which noted its figure was affected by reversals of prior-year provisions. The closure of Pakistani airspace has also lengthened flight times and raised operating costs on international routes, even as Air India inducted 13 widebody aircraft in 2026, expects 12 more in 2027, and outlined plans on Dec. 24 to expand international flying from Mumbai alongside Delhi."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "India Q4 2026 scheduled seat capacity by carrier (millions of seats)",
+          "categories": ["IndiGo", "Air India", "Air India Express", "Akasa Air"],
+          "series": [
+            {
+              "name": "Q4 2026 seats (M)",
+              "data": [39.54, 9.96, 8.15, 3.46]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: OAG scheduled capacity data for October-December 2026 via The Financial Express (Dec. 27, 2026)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "India Q4 2026 scheduled seat capacity shifts by segment and carrier. Source: OAG via The Financial Express.",
+          "headers": ["Segment / Carrier", "Q4 2026 Seats", "Prior Year", "YoY Change"],
+          "rows": [
+            ["All low-cost carriers", "55.40M", "54.90M", "+0.9%"],
+            ["All full-service carriers", "22.20M", "23.95M (est.)", "-7.3%"],
+            ["IndiGo (LCC)", "39.54M", "39.45M", "+0.2%"],
+            ["Air India (FSC)", "9.96M", "11.42M", "-12.8% (avg)"],
+            ["Air India Express (LCC)", "8.15M", "Broadly flat", "Flat"],
+            ["Akasa Air (LCC)", "3.46M", "2.59M (calc.)", "+33.4%"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Air India Airbus A350-900 (VT-JRE) at London Heathrow; Air India inducted 13 widebodies in 2026 even as Q4 scheduled capacity fell nearly 13%.",
+          "caption": "Air India Airbus A350-900 (VT-JRE) at London Heathrow; Air India inducted 13 widebodies in 2026 even as Q4 scheduled capacity fell nearly 13%.",
+          "source": "simon butler / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VT-JRE_@_LHR,_2024-10-27.jpg",
+          "src": "/images/news/fig/air-india-drives-84-percent-of-full-service-q4-seat-cuts-as-losses-mount-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Financial Express: Air India makes up around 84% of full-service capacity cut (citing OAG)",
+        "url": "https://www.financialexpress.com/business/airlines-aviation/air-india-makes-up-around-84-of-full-service-capacity-cut/4090335/"
+      }
+    ],
+    "imageCredit": {
+      "author": "simon butler from halesowen, uk",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AIR_INDIA_AIRBUS_A350-900_VT-JRH_(54121981004).jpg"
+    }
+  },
+  {
+    "slug": "american-upgrades-phoenix-london-to-304-seat-777-300er-for-summer-2027",
+    "title": "American Upgrades Phoenix-London to 304-Seat 777-300ER for Summer 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-27T21:14:32Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-upgrades-phoenix-london-to-304-seat-777-300er-for-summer-2027.jpg",
+    "imageAlt": "American Airlines Boeing 777-300ER at London Heathrow Airport (LHR)",
+    "excerpt": "American Airlines will deploy its 304-seat Boeing 777-300ER on daily Phoenix-London Heathrow flights from March 28 through October 30, 2027, adding more than 1,800 monthly seats, while resuming daily Phoenix-Vancouver A320 service on May 27.",
+    "keyTakeaways": [
+      "American Airlines will upgrade daily Phoenix (PHX) to London Heathrow (LHR) flights AA194 and AA195 from the 273-seat 777-200ER to the 304-seat 777-300ER from March 28 to October 30, 2027, according to Cirium schedule data reported by Simple Flying.",
+      "The 31-seat per-flight upgauge adds 62 daily two-way seats, or 1,860 seats in a 30-day month (FlightQuant calculation), marking American's first regularly scheduled 777-300ER operation from Phoenix.",
+      "Schedule filings show the 304-seat legacy four-cabin layout rather than the 330-seat retrofitted 777-300ER with 70 Flagship Suites, even though American ended Flagship First sales in November 2026.",
+      "Separately, American will resume daily Airbus A320 flights between Phoenix and Vancouver (YVR) on May 27, 2027, restoring a route last operated in March 2023."
+    ],
+    "body": [
+      "American Airlines is scheduling its largest aircraft on its sole transatlantic route from Phoenix Sky Harbor International Airport (PHX), replacing the 273-seat Boeing 777-200ER with the 304-seat Boeing 777-300ER on daily London Heathrow (LHR) flights from March 28 through October 30, 2027. The schedule update, loaded this week in Cirium data and first flagged by Ishrion Aviation on Dec. 26 before being detailed by Simple Flying on Dec. 27, marks the first time American will operate regularly scheduled 777-300ER service from its Desert Southwest hub.",
+      "Under the 2027 summer timetable, eastbound Flight AA194 is scheduled to depart Phoenix just before 6:00 PM and arrive in London around noon the next day, while westbound Flight AA195 departs Heathrow at 12:30 PM and lands in Phoenix at 3:30 PM. Moving from 273 seats to 304 seats adds 31 seats per direction, or 1,860 two-way seats across a 30-day month and 1,922 seats in a 31-day month by FlightQuant's calculation. American has flown only the 777-200ER on PHX-LHR since launching the route in spring 2019 alongside oneworld partner British Airways, shifting the service to a March-through-October seasonal pattern in October 2024.",
+      "The 304-seat capacity filed in Cirium points to American's unretrofitted 777-300ER layout, which still carries Flagship First and Flagship Business cabins. American debuted its first retrofitted 777-300ER in September 2026 with a 330-seat interior built around 70 Flagship Suites and suspended Flagship First sales in November 2026 as the cabin conversion program rolls across its 20-aircraft 777-300ER fleet. According to ch-aviation figures cited by Simple Flying, American's 20 Boeing 777-300ERs average 12.9 years old, compared with 26.1 years across its 47 Boeing 777-200ERs.",
+      "Alongside the London upgauge, American is expanding short-haul international flying from Phoenix by resuming daily nonstop service to Vancouver International Airport (YVR) on May 27, 2027. Cirium data shows American will fly the route with an Airbus A320 operating as a daily turn, restoring a link it last served in March 2023. The additions follow recently announced Phoenix international routes from Japan Airlines to Tokyo and Copa Airlines to Panama City, as American renovates its three Terminal 4 Admirals Club lounges and Sky Harbor builds a Terminal 3 north concourse and a 2,000-foot west-end crossfield taxiway."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "American Airlines 2027 Phoenix international schedule milestones",
+          "items": [
+            { "date": "March 28, 2027", "title": "PHX-LHR upgauges to Boeing 777-300ER", "detail": "Daily flights AA194 and AA195 switch from 273-seat 777-200ER to 304-seat 777-300ER" },
+            { "date": "May 27, 2027", "title": "Phoenix-Vancouver daily service resumes", "detail": "Daily Airbus A320 nonstop returns after a four-year hiatus since March 2023" },
+            { "date": "October 30, 2027", "title": "PHX-LHR seasonal window concludes", "detail": "Scheduled end of 2027 summer 777-300ER deployment on the London route" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "American Airlines Boeing 777 fleet and Phoenix-London capacity comparison. Sources: Cirium and ch-aviation via Simple Flying (Dec. 27, 2026).",
+          "headers": ["Aircraft Configuration", "Seats", "AA Fleet", "Avg. Age", "PHX-LHR Role"],
+          "rows": [
+            ["Boeing 777-200ER", "273", "47", "26.1 yrs", "2019-2026 operator"],
+            ["Boeing 777-300ER (current)", "304", "20 (combined)", "12.9 yrs", "Scheduled Mar-Oct 2027"],
+            ["Boeing 777-300ER (retrofitted)", "330", "In rollout", "12.9 yrs", "70 Flagship Suites interior"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "American Airlines aircraft at Phoenix Sky Harbor International Airport (PHX), where daily 777-300ER London flights start March 28, 2027.",
+          "caption": "American Airlines aircraft at Phoenix Sky Harbor International Airport (PHX), where daily 777-300ER London flights start March 28, 2027.",
+          "source": "BeeboMan / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AmericanAirlinesAircraft_SkyHarbor21July2025.jpg",
+          "src": "/images/news/fig/american-upgrades-phoenix-london-to-304-seat-777-300er-for-summer-2027-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: American Airlines Schedules Daily Boeing 777-300ER Flights From Phoenix, Resumes Vancouver (citing Cirium & ch-aviation)",
+        "url": "https://simpleflying.com/american-airlines-daily-boeing-777-300er-flights-phoenix-vancouver/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Simon Boddy from Maidenhead, Uk",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_777-300_at_Heathrow_(9192860565).jpg"
+    }
+  },
+  {
     "slug": "gatwick-fuel-leak-forces-urgent-evacuation-of-tenerife-bound-a321",
     "title": "Gatwick Fuel Leak Forces Urgent Evacuation of Tenerife-Bound A321",
     "category": "Airports & Operations",
