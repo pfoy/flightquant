@@ -26482,5 +26482,95 @@
       { "label": "NOAA Aviation Weather Center: METAR data for KBOS and KDTW", "url": "https://aviationweather.gov/data/metar/?ids=KBOS,KDTW&hours=12" }
     ],
     "imageCredit": { "author": "lkarasawa", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N816NW.jpg" }
+  },
+  {
+    "slug": "faa-halts-miami-bound-flights-for-73-minutes-as-deputies-sweep-air-france-jet",
+    "title": "FAA Halts Miami-Bound Flights for 73 Minutes as Deputies Sweep Air France Jet",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T23:41:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-halts-miami-bound-flights-for-73-minutes-as-deputies-sweep-air-france-jet.jpg",
+    "imageAlt": "An Air France Airbus A380, registration F-HPJB, approaching Miami International Airport in March 2016. File photo, not the aircraft involved in the Dec. 28 investigation.",
+    "imageCredit": {
+      "author": "Venkat Mangudi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_A380-861_(F-HPJB)_approaching_Miami_International_Airport.jpg"
+    },
+    "excerpt": "The FAA stopped flights headed to Miami International Airport from 4:45 p.m. to 5:58 p.m. on Monday, Dec. 28, after a security event took Runway 27 out of use. Miami-Dade deputies held Air France Flight 90 from Paris for a security sweep over what officials called a potential threat, and closed two taxiways.",
+    "keyTakeaways": [
+      "The FAA Command Center put Miami under a ground stop from 2145Z to a planned 2300Z (4:45 p.m. to 6 p.m. Eastern), citing the \"loss of Rwy 27 due to security event,\" and cancelled it at 2258Z (5:58 p.m.), 73 minutes after it began.",
+      "The stop held Miami-bound departures from 12 FAA en route centers. The FAA's advisory projected 528 minutes of total delay, with a maximum of 62 minutes and an average of 41.",
+      "Miami International Airport said two taxiways were closed for a Miami-Dade Sheriff's Office investigation involving Air France Flight 90, which it said arrived from Paris at 5:20 p.m. The sheriff's office said the jet was grounded for a security sweep \"out of an abundance of caution.\"",
+      "Officials have not said what the potential threat was, whether passengers were taken off and screened, or when the sweep ended. No injuries were reported, and Air France had not commented in the reports reviewed."
+    ],
+    "body": [
+      "The Federal Aviation Administration stopped flights bound for Miami International Airport (MIA) for 73 minutes on the evening of Monday, Dec. 28, after a security event took one of the airport's runways out of service. At the same time, the Miami-Dade Sheriff's Office was investigating what officials described as a \"potential threat\" involving Air France Flight 90 from Paris, which deputies held on the ground for a security sweep, according to NBC 6 South Florida and WSVN 7News.",
+      "The FAA's Air Traffic Control System Command Center issued the ground stop in Advisory 113. It ran from 2145Z, or 4:45 p.m. Eastern, to a planned 2300Z, or 6 p.m., with a medium probability of extension. The advisory listed the impacting condition as \"Other / Security\" and the cause as \"loss of Rwy 27 due to security event.\" It also blamed additional surface congestion on a frequency outage for southeast departures and a lack of routes through the Houston en route center. The stop covered flights to Miami departing from 12 FAA centers: Atlanta, Washington, Houston, Jacksonville, Fort Worth, Miami, Memphis, Albuquerque, Indianapolis, Cleveland, New York and Boston.",
+      "The advisory projected 528 minutes of total delay for the held flights, with a maximum of 62 minutes and an average of 41. Patch, citing the FAA, reported delays averaging about 40 minutes at around 5:30 p.m. The FAA cancelled the ground stop at 2258Z, or 5:58 p.m., two minutes before its planned end, in Advisory 123. FlightQuant's calculation of the time from start to cancellation is 73 minutes.",
+      "The airport tied the closures to the Air France flight. In a travel advisory on X, MIA said two taxiways were temporarily closed \"due to an ongoing\" sheriff's office investigation involving Air France Flight 90, \"which arrived from Paris at 5:20 p.m.,\" and that all runways remained operational, with flights continuing to take off and land. The FAA's advisory did not name a flight, and the airport's 5:20 p.m. arrival time is later than the 4:45 p.m. start of the FAA's security-related ground stop. Officials have not explained the gap.",
+      "The sheriff's office said the aircraft was grounded while a security sweep was conducted \"out of an abundance of caution,\" according to NBC 6. \"There is no impact to overall airport operations, and flights arriving at and departing from MIA continue as scheduled,\" the sheriff's office said, NBC 6 reported. NBC 6's helicopter footage appeared to show authorities near an Air France plane at the airport. WSVN reported that no injuries had been reported and that Miami-Dade Fire Rescue described the situation as \"hazardous.\"",
+      "Officials have not said what the potential threat was, whether the passengers and crew were taken off the aircraft and screened, or when the sweep ended, and no all-clear had been announced in the reports reviewed by FlightQuant. Air France had not commented in those reports.",
+      "By 6:36 p.m., the FAA's National Airspace System Status page no longer listed a ground stop at Miami. It showed departure delays of 15 to 29 minutes, trending down, which the FAA attributed to traffic management initiatives (miles-in-trail spacing) for volume. Fort Lauderdale showed departure delays of 31 to 45 minutes for the same reason. South Florida traffic was already constrained on Monday by the FAA's ban on U.S. airlines entering Cuban airspace, which it has extended to 9 a.m. Tuesday.",
+      "Monday's investigation is separate from an earlier Air France event at the airport. On Christmas Eve, Miami Tower canceled the takeoff clearance of Air France Flight 91, a Boeing 777, after its crew went silent on the ground frequency, as FlightQuant reported on Dec. 27."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/iflymia/status/2137687272174551154",
+          "caption": "Miami International Airport's Dec. 28 travel advisory on the taxiway closures and the sheriff's office investigation involving Air France Flight 90."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Miami ground stop and Air France Flight 90 investigation, Monday, Dec. 28, 2026, all times Eastern. Sources: FAA ATCSCC Advisories 113 and 123, FAA NAS Status, Miami International Airport on X, Patch.",
+          "headers": ["Time (ET)", "Event", "Source"],
+          "rows": [
+            [
+              "4:45 p.m.",
+              "Ground stop for Miami-bound flights begins, Runway 27 lost to security event",
+              "FAA Advisory 113"
+            ],
+            [
+              "5:04 p.m.",
+              "Advisory data time; 528 min total delay, 62 max, 41 average projected",
+              "FAA Advisory 113"
+            ],
+            ["5:20 p.m.", "Air France Flight 90 arrives from Paris", "MIA on X"],
+            ["about 5:30 p.m.", "Delays average about 40 minutes", "Patch, citing FAA"],
+            ["5:58 p.m.", "Ground stop cancelled", "FAA Advisory 123"],
+            ["6:00 p.m.", "Planned end of ground stop", "FAA Advisory 113"],
+            ["6:36 p.m.", "No ground stop; departure delays 15 to 29 min, decreasing", "FAA NAS Status"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "There is no impact to overall airport operations, and flights arriving at and departing from MIA continue as scheduled.",
+          "attribution": "Miami-Dade Sheriff's Office",
+          "role": "Statement, as reported by NBC 6 South Florida"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA ATCSCC: Advisory 113, MIA ground stop (Dec. 28, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12282026&advn=113" },
+      { "label": "FAA ATCSCC: Advisory 123, MIA ground stop cancellation (Dec. 28, 2026)", "url": "https://www.fly.faa.gov/adv/adv_otherdis?adv_date=12282026&advn=123" },
+      { "label": "FAA: National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      { "label": "Miami International Airport on X: Travel advisory on Air France Flight 90 investigation (Dec. 28, 2026)", "url": "https://x.com/iflymia/status/2137687272174551154" },
+      {
+        "label": "NBC 6 South Florida: 'Potential threat' involving aircraft investigated at Miami International Airport",
+        "url": "https://www.nbcmiami.com/news/local/potential-threat-involving-aircraft-investigated-at-miami-international-airport/3905000/"
+      },
+      {
+        "label": "WSVN 7News: 2 taxiways closed as MDSO investigates Air France flight at MIA, airport officials say",
+        "url": "https://wsvn.com/news/local/miami-dade/2-taxiways-closed-as-mdso-investigates-air-france-flight-at-mia-airport-officials-say/"
+      },
+      { "label": "Patch: Security Event At Miami Airport Causes Ground Stop: FAA", "url": "https://patch.com/florida/miami/security-event-miami-airport-causes-ground-stop-faa" }
+    ]
   }
 ]

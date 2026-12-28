@@ -35,3 +35,4 @@
 2026-12-26 | watch: Dec 28-29 nor'easter NYC/BOS (NWS high wind + flood watches) | publish waivers story if airlines issue waivers
 2026-12-28 | watch: Frontier groping case (NBC exclusive Dec 28, paywalled; Andre Person, 56) | write when USAO release/complaint or 2nd outlet gives flight, route, charges
 2026-12-29 | watch: DL155 recovery flight DTW-BOS actual arrival + any Delta statement | update delta-flight-155… story
+2026-12-29 | watch: MIA AF90 threat — nature of threat, all-clear, Air France statement | update faa-halts-miami-bound… story
