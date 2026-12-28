@@ -25950,5 +25950,98 @@
       { "label": "Contrail: Gear Trouble Sends American Flight 1700 Back to Dallas", "url": "https://www.thecontrail.org/american-airlines-flight-1700-dallas-newark-landing-gear-return-dec-2026/" },
       { "label": "U.S. DOT: Automatic refund rule, 14 CFR Part 260", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
     ]
+  },
+  {
+    "slug": "united-flight-1029-returns-to-denver-after-controller-flags-fighter-standby",
+    "title": "United Flight 1029 Returns to Denver After Controller Flags Fighter Standby",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T20:10:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/united-flight-1029-returns-to-denver-after-controller-flags-fighter-standby.jpg",
+    "imageAlt": "United Airlines Boeing 737-800 N78509, the aircraft that operated Flight 1029, landing at Baltimore-Washington International Airport",
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Boeing_737-800_N78509_BWI_MD1.jpg"
+    },
+    "excerpt": "A United Airlines Boeing 737-800 bound for Edmonton turned back to Denver on Sunday, Dec. 27, over an unruly passenger. Air traffic control audio, as reported by aviation outlets, has a controller telling the crew that fighter jets were on standby to intercept if the incident stayed a Level 3 threat, and the pilots replying that it was Level 2.",
+    "keyTakeaways": [
+      "United Flight 1029, a Boeing 737-800 registered N78509, took off from Denver for Edmonton at 1:49 p.m. Mountain time on Dec. 27 and landed back in Denver at 2:43 p.m., 54 minutes later, according to FlightAware data cited by The Contrail.",
+      "The crew first graded the incident as a Level 3 threat. A controller said fighters were on standby and would intercept at Level 3, and the pilot replied that it was a Level 2, according to ATC audio quoted by The Contrail and AeroCorner. No interception was reported.",
+      "United said law enforcement met the flight and removed the passenger. It did not say whether the passenger was arrested or charged.",
+      "The flight left Denver again at 5:33 p.m. and reached the Edmonton gate at 8:17 p.m. Mountain time, about 6 hours late against its 2:15 p.m. schedule."
+    ],
+    "body": [
+      "A United Airlines flight from Denver to Edmonton, Alberta turned back to Denver International Airport on the afternoon of Sunday, Dec. 27, after a passenger became disruptive in the cabin. United Flight 1029 was met by law enforcement and the passenger was removed, United said in a statement reported by the aviation news sites The Contrail and AeroCorner.",
+      "What made the turnback unusual was the radio traffic. According to air traffic control audio quoted by The Contrail and AeroCorner, the pilots told a controller that an intoxicated passenger, whom the crew believed was having a manic episode, had made \"physical contact\" with other passengers, and the crew initially graded the incident as a Level 3 threat. The controller replied: \"The reason I'm asking is, like I said, they have fighters on standby... if it's a [Level] 3, they'll be intercepting.\" The pilot answered: \"Thanks for checking; it is a threat Level 2.\" The controller did not say which unit held the fighters, AeroCorner noted, and no interception was reported.",
+      "The account of the exchange was first reported by another aviation blog and was also posted by the air traffic control audio account AviationMp4, The Contrail said. As of Monday, The Contrail found no public statement from the Denver Police Department, the FBI's Denver office, the FAA or NORAD about an arrest, charges or a fighter response. FlightQuant has not independently confirmed that military aircraft were placed on alert.",
+      "The aircraft was N78509, a Boeing 737-800 that the FAA registry lists as a 737-824 built in 2008, according to AeroCorner. Flight 1029 was scheduled to leave Denver at 11:17 a.m. Mountain time but did not take off until 1:49 p.m., according to FlightAware data cited by The Contrail. About 2:08 p.m., roughly 150 miles north of Denver, the jet began turning west and then south over Albany County, Wyoming. It landed back in Denver at 2:43 p.m. and reached the gate at 2:55 p.m.",
+      "According to AviationMp4's account, as summarized by The Contrail, the pilots flew straight back to Denver, landed overweight instead of burning off fuel, and asked for police to meet the flight at the gate.",
+      "The threat levels come from a four-tier scale for unruly passengers used by the International Civil Aviation Organization, The Contrail explained. Level 1 covers verbal aggression, intoxication or refusing crew instructions. Level 2 covers physical assault on crew or passengers, or damage to the aircraft. Level 3 covers displaying or threatening to use a weapon, credible threats of serious injury or death, or acts that directly endanger lives on board. Level 4 is an attempted or actual breach of the cockpit.",
+      "The flight left Denver again at 5:33 p.m. and landed in Edmonton at 8:09 p.m. Mountain time, reaching the gate at 8:17 p.m., against a scheduled 2:15 p.m. arrival, according to The Contrail. That is about 6 hours late by FlightQuant's calculation. United's statement said the flight \"has since arrived in Edmonton\" but did not name the passenger or say whether charges would follow."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "United flight 1029 returned to Denver to address an unruly passenger. The flight was met by law enforcement, and the passenger was removed. The flight has since arrived in Edmonton.",
+          "attribution": "United Airlines",
+          "role": "Statement, as reported by The Contrail and AeroCorner"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "United Flight 1029 on Sunday, Dec. 27, 2026, all times Mountain. Elapsed times are FlightQuant's calculation. Source: FlightAware data as cited by The Contrail.",
+          "headers": ["Event", "Time", "Note"],
+          "rows": [
+            ["Scheduled departure, Denver", "11:17 a.m.", ""],
+            ["Takeoff, Denver", "1:49 p.m.", "2 h 32 min late"],
+            ["Turn back over Albany County, Wyo.", "about 2:08 p.m.", "about 19 min after takeoff"],
+            ["Landing, Denver", "2:43 p.m.", "54 min after takeoff"],
+            ["At gate, Denver", "2:55 p.m.", "passenger removed"],
+            ["Second takeoff, Denver", "5:33 p.m.", ""],
+            ["Scheduled arrival, Edmonton", "2:15 p.m.", ""],
+            ["At gate, Edmonton", "8:17 p.m.", "about 6 h late"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "ICAO unruly passenger threat levels, as summarized by The Contrail.",
+          "headers": ["Level", "Covers"],
+          "rows": [
+            [
+              "1",
+              "Verbal aggression, suspicious behavior, intoxication, refusing crew instructions"
+            ],
+            [
+              "2",
+              "Physical assault on crew or passengers, or damage to the aircraft"
+            ],
+            [
+              "3",
+              "Weapon shown or threatened, credible threats of serious injury or death, acts endangering lives"
+            ],
+            ["4", "Attempted or actual cockpit breach"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "The Contrail: Fighter Jets Put on Standby to Intercept a Denver Flight (Dec. 28, 2026)",
+        "url": "https://www.thecontrail.org/pilots-downgrade-threat-fighter-jets-standby-denver-edmonton-dec-2026/"
+      },
+      {
+        "label": "AeroCorner: United Flight UA1029 to Edmonton Returns to Denver Over an Unruly Passenger (Dec. 28, 2026)",
+        "url": "https://aerocorner.com/news/united-ua1029-n78509-denver-edmonton-unruly-passenger-return/"
+      },
+      { "label": "FAA: Unruly passengers", "url": "https://www.faa.gov/unruly" }
+    ]
   }
 ]
