@@ -23488,9 +23488,31 @@
         "label": "The Straits Times: Beirut airport suspends flights as Hezbollah supporters blockade roads (Dec. 27, 2026)",
         "url": "https://www.straitstimes.com/world/middle-east/beirut-airport-suspends-flights-as-hezbollah-supporters-blockade-roads"
       },
-      { "label": "BBC News: Beirut suspends all flights as protests block roads again after Christmas pause (Dec. 27, 2026)", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo" }
+      { "label": "BBC News: Beirut suspends all flights as protests block roads again after Christmas pause (Dec. 27, 2026)", "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo" },
+      {
+        "label": "Khaleej Times: Emirates cancels some flights to Beirut amid blockade, suspension of operations (Dec. 27, 2026)",
+        "url": "https://www.khaleejtimes.com/business/aviation/emirates-flights-beirut-suspended-blockade-december-27-28"
+      },
+      {
+        "label": "Gulf News: Beirut airport reopens after Hezbollah blockade; Emirates cancels flights, flydubai reports delays (Dec. 27, 2026)",
+        "url": "https://gulfnews.com/world/mena/beirut-airport-reopens-after-hezbollah-blockade-emirates-cancels-flights-flydubai-reports-delays-1.500797035"
+      },
+      {
+        "label": "Gulf News: flydubai cancels evening flights to and from Beirut (Dec. 27, 2026)",
+        "url": "https://gulfnews.com/business/aviation/flydubai-cancels-evening-flights-to-and-from-beirut-amid-regional-tensions-1.500797333"
+      },
+      {
+        "label": "Arab News (AFP): Hezbollah supporters to suspend Beirut airport road blockade (Dec. 27, 2026)",
+        "url": "https://www.arabnews.com/middle-east/hezbollah-supporters-to-suspend-beirut-airport-road-blockade-3017878"
+      }
     ],
-    "imageCredit": { "author": "MEA707 at English Wikipedia", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Middle_East_Airlines_Airbus_A321.jpg" }
+    "imageCredit": { "author": "MEA707 at English Wikipedia", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Three_Middle_East_Airlines_Airbus_A321.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-28",
+        "text": "Gulf carriers also cut Beirut service. Emirates cancelled its two Dubai-Beirut round trips (EK957/958 and EK953/954) on both Dec. 27 and Dec. 28 and said customers on the cancelled flights would be offered alternatives and notified by email, according to Khaleej Times and Gulf News. flydubai cancelled its 10 p.m. Dubai-Beirut flight FZ8239 and the return FZ8240 on Dec. 27, pushed the morning FZ157 back to about 3 p.m. and kept FZ159 on schedule, Gulf News reported. Etihad cancelled its Dec. 27 Abu Dhabi-Beirut services and Air Arabia's Sharjah-Beirut flights were delayed. Gulf News put the total at at least 53 cancelled flights, 36 of them by Middle East Airlines. Lebanon's civil aviation authority and the Beirut airport administration announced the resumption of air traffic later on Dec. 27, after protesters ended an 18-hour blockade of the airport roads, according to Gulf News. The protest committee said it was suspending the sit-in so supporters could attend the funeral of senior Hezbollah commander Mohammad Ali Sharaf, who was killed in an Israeli strike near Beirut, AFP reported via Arab News."
+      }
+    ]
   },
   {
     "slug": "heavy-snow-cancels-over-200-jal-and-ana-flights-across-japan",
@@ -24482,5 +24504,117 @@
         "text": "The FAA confirmed it is investigating the incident, stating that around 12:20 p.m. local time Sunday the Cessna Citation CJ3 descended without air traffic control authorization into the flight path of Delta Flight 2970, triggering an onboard collision avoidance alert. Delta said in a statement that its flight crews train extensively for such scenarios and followed the TCAS resolution advisory as directed."
       }
     ]
+  },
+  {
+    "slug": "faa-plans-probable-ground-stops-at-6-northeast-airports-as-noreaster-hits",
+    "title": "FAA Plans Probable Ground Stops at 6 Northeast Airports as Nor'easter Hits",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T11:49:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-plans-probable-ground-stops-at-6-northeast-airports-as-noreaster-hits.jpg",
+    "imageAlt": "An American Eagle Embraer 170 pushes back from gate B19 on a snow-covered apron at Boston Logan International Airport in January 2026",
+    "excerpt": "The FAA's Command Center expects ground stops or delay programs to be probable at JFK, LaGuardia, Newark, Boston, Philadelphia and Reagan National on Monday, Dec. 28, as a nor'easter brings gusts of up to 60 to 65 mph to the I-95 corridor. New York's airports are first in line, from 8 a.m. ET.",
+    "keyTakeaways": [
+      "The FAA's Monday operations plan (ATCSCC advisory 039) lists a ground stop or delay program as probable after 8 a.m. ET at JFK, LaGuardia and Newark, after 9 a.m. at Boston and Philadelphia, and after 10 a.m. at Reagan National.",
+      "A Dulles ground stop is listed as possible after 10 a.m. and again after 3 p.m. ET; the FAA calls the day 'eventful' for the Northeast because of gusts, low ceilings and low visibility.",
+      "The National Weather Service has High Wind Warnings for New York City and northeast New Jersey (gusts up to 60 mph, until 7 p.m.) and for Boston (gusts up to 65 mph, 10 a.m. to 10 p.m.).",
+      "At about 6 a.m. ET, JFK reported northeast winds of 25 knots gusting to 38 knots and LaGuardia 26 knots gusting to 37 knots, both under instrument flight rules, while no FAA ground stops or delay programs were yet in effect."
+    ],
+    "body": [
+      "The Federal Aviation Administration expects to slow or halt traffic into the busiest airports on the East Coast on Monday, Dec. 28, as a nor'easter pushes heavy rain and strong winds up the Interstate 95 corridor on a day the Port Authority of New York and New Jersey had projected to be among the busiest of the year-end holiday period, according to NBC News. The FAA Air Traffic Control System Command Center's operations plan for Monday (advisory 039) says it expects an eventful day in the Northeast, with gusts, low ceilings and low visibility constraining operations in the Boston, New York (N90), Philadelphia and Washington (PCT) terminal areas, and with initiatives planned.",
+      "The plan lists a ground stop or delay program as probable at JFK and LaGuardia after 13:00 UTC (8 a.m. ET) and at Newark from the same time; at Boston Logan and Philadelphia after 9 a.m. ET; and at Reagan National after 10 a.m. ET. A ground stop at Washington Dulles is listed as possible after 10 a.m. and again after 3 p.m. ET. The FAA also expects to cap or tunnel en route traffic and may use coded departure routes and swaps around the Boston, New York and Philadelphia areas. A separate FAA advisory, citing volume, reroutes Monday departures from Nashville and the Fort Worth, Houston and Memphis en route centers bound for 14 Northeast airports, including Boston, the three New York airports, Philadelphia, Reagan National and Dulles.",
+      "At 11:39 UTC (6:39 a.m. ET), the FAA's national airspace status page showed no ground stops, ground delay programs or arrival and departure delays at any airport, so the plan's programs had not yet started. Conditions were already deteriorating. In the 5:51 a.m. ET observations compiled by FlightQuant from the NOAA Aviation Weather Center, JFK reported northeast winds of 25 knots gusting to 38 knots (about 44 mph) with light rain and a 900-foot cloud layer, and LaGuardia reported 26 knots gusting to 37 knots with clouds at 700 feet; both were under instrument flight rules. Newark reported 18 knots gusting to 27 knots with 4 miles of visibility in rain and mist at 6:03 a.m. Boston had 13-knot winds, light rain and marginal conditions.",
+      "The National Weather Service office in Upton, N.Y., has a High Wind Warning until 7 p.m. EST for southeast New York, northeast New Jersey and southern Connecticut, forecasting northeast winds of 25 to 35 mph with gusts up to 60 mph and widespread power outages. NWS Boston/Norton's High Wind Warning for Suffolk County and the eastern Massachusetts coast runs from 10 a.m. to 10 p.m., with east winds of 25 to 35 mph and gusts up to 65 mph, plus a Coastal Flood Warning from noon to 6 p.m. Philadelphia is under a Wind Advisory until 7 p.m. for gusts up to 55 mph, and the Washington-Baltimore region has a Wind Advisory from 6 a.m. to 6 p.m. for gusts of 40 to 55 mph, with isolated gusts near 60 mph possible. Flood Watches cover all of those metro areas.",
+      "Local forecasters expect the worst at different hours along the corridor. NBC New York said rain would turn heavy during the Monday morning commute and stay heavy through midday, with the greatest impact around the morning commute and possibly into the evening. In Boston, the Boston Globe put the heaviest rain at roughly 1 p.m. to 7 to 9 p.m., and NBC10 Boston said gusts of 40 to 55-plus mph would peak by mid-afternoon before wind and rain drop off after 7 or 8 p.m.",
+      "Airlines began trimming schedules on Sunday. More than 7,000 flights within, into or out of the U.S. were delayed and 361 were canceled as of 7:45 p.m. ET Sunday, NBC News reported, citing FlightAware. Delta said in a Dec. 27 newsroom post that it expects the greatest impact on Monday at its Boston and New York City hubs and the D.C.-area airports, that it plans to run as much of its schedule as possible and that cancellations are a last resort.",
+      "Most large carriers have posted fee waivers for the storm. FlightQuant has covered Delta's 21-airport waiver, which also lists the Southwest, United and American policies, and JetBlue's 11-airport waiver for Monday and Tuesday. Travelers whose flight is canceled, or whose domestic flight is delayed by 3 hours or more, are entitled to a refund under DOT rules if they choose not to travel: within 7 business days for card purchases and 20 calendar days for other payment methods."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "FAA plan and weather at major Northeast airports, Monday, Dec. 28 (times ET). Sources: FAA ATCSCC advisory 039 (issued 3:55 a.m. ET); NWS alerts as of early Monday; NOAA Aviation Weather Center METARs at 5:51 to 6:03 a.m. ET (PHL and DCA not tracked by FlightQuant).",
+          "headers": ["Airport", "FAA plan", "NWS alert", "Forecast gusts", "Observed around 6 a.m."],
+          "rows": [
+            ["New York JFK", "GS/delay program probable after 8 a.m.", "High Wind Warning to 7 p.m.", "Up to 60 mph", "25 kt gusting 38 kt, IFR"],
+            ["New York LaGuardia", "GS/delay program probable after 8 a.m.", "High Wind Warning to 7 p.m.", "Up to 60 mph", "26 kt gusting 37 kt, IFR"],
+            ["Newark", "GS/delay program probable after 8 a.m.", "High Wind Warning to 7 p.m.", "Up to 60 mph", "18 kt gusting 27 kt, IFR"],
+            ["Boston Logan", "GS/delay program probable after 9 a.m.", "High Wind Warning 10 a.m. to 10 p.m.", "Up to 65 mph", "13 kt, light rain, MVFR"],
+            ["Philadelphia", "GS/delay program probable after 9 a.m.", "Wind Advisory to 7 p.m.", "Up to 55 mph", "n/a"],
+            ["Reagan National", "GS/delay program probable after 10 a.m.", "Wind Advisory 6 a.m. to 6 p.m.", "40 to 55 mph", "n/a"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Monday storm timeline, ET. Sources: FAA ATCSCC advisory 039; National Weather Service offices in Upton, Boston/Norton, Mount Holly and Sterling; Boston Globe; NBC10 Boston.",
+          "headers": ["Time", "What happens"],
+          "rows": [
+            ["4 a.m.", "NYC and northeast New Jersey High Wind Warning begins"],
+            ["6 a.m.", "Washington-Baltimore Wind Advisory begins"],
+            ["8 a.m.", "FAA: JFK, LaGuardia and Newark programs probable"],
+            ["9 a.m.", "FAA: Boston and Philadelphia programs probable"],
+            [
+              "10 a.m.",
+              "Boston High Wind Warning begins; FAA: DCA program probable, IAD ground stop possible"
+            ],
+            ["Noon to 6 p.m.", "Boston-area Coastal Flood Warning"],
+            ["1 p.m. to 7-9 p.m.", "Heaviest rain in Boston area (Boston Globe)"],
+            ["3 p.m.", "FAA: second possible IAD ground stop"],
+            [
+              "6 to 7 p.m.",
+              "D.C. advisory ends at 6; NYC warning and Philadelphia advisory end at 7"
+            ],
+            ["10 p.m.", "Boston High Wind Warning ends"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAA ATCSCC: Advisory 039, Operations Plan, Dec. 28, 2026",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=39&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20039%20DCC%2012/28/2026%20OPERATIONS%20PLAN&titleDate=12/28/2026"
+      },
+      {
+        "label": "FAA ATCSCC: Advisory 042, TX_AND_ZME_TO_NORTHEAST reroute, Dec. 28, 2026",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=42&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20042&titleDate=12/28/2026"
+      },
+      { "label": "FAA: National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      { "label": "NOAA Aviation Weather Center: METAR data", "url": "https://aviationweather.gov/data/metar/?ids=KJFK,KLGA,KEWR,KBOS" },
+      { "label": "National Weather Service New York/Upton: High Wind Warning", "url": "https://www.weather.gov/okx/" },
+      { "label": "National Weather Service Boston/Norton: High Wind and Coastal Flood Warnings", "url": "https://www.weather.gov/box/" },
+      { "label": "National Weather Service Mount Holly: Wind Advisory", "url": "https://www.weather.gov/phi/" },
+      { "label": "National Weather Service Baltimore/Washington: Wind Advisory", "url": "https://www.weather.gov/lwx/" },
+      {
+        "label": "NBC News: Powerful nor'easter threatens millions with flooding, heavy snow and damaging winds Monday (Dec. 27, 2026)",
+        "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595"
+      },
+      {
+        "label": "Delta News Hub: Delta extends flexible options for customers due to impactful nor'easter (Dec. 27, 2026)",
+        "url": "https://news.delta.com/delta-extends-flexible-options-customers-due-impactful-noreaster"
+      },
+      { "label": "NBC New York: Overnight nor'easter to make mess of Monday commutes", "url": "https://www.nbcnewyork.com/news/local/nyc-sunday-noreaster-flood-watch-wind-gusts/6588891/" },
+      { "label": "Boston Globe: New England braces for nor'easter (Dec. 27, 2026)", "url": "https://www.bostonglobe.com/2026/12/27/metro/noreaster-new-england/" },
+      {
+        "label": "NBC10 Boston: Nor'easter brings flood risk to already soaked ground",
+        "url": "https://www.nbcboston.com/news/local/noreaster-weather-forecast-flood-threat-rain-saturated-ground/4068952/"
+      },
+      {
+        "label": "FlightQuant: Northeast nor'easter triggers 21-airport Delta waiver through Dec. 31",
+        "url": "https://flightquant.com/news/northeast-noreaster-triggers-21-airport-delta-waiver-through-dec-31/"
+      },
+      {
+        "label": "FlightQuant: JetBlue waives change fees at 11 Northeast airports ahead of storm",
+        "url": "https://flightquant.com/news/jetblue-waives-change-fees-at-11-northeast-airports-ahead-of-storm/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Eagle_Embraer_170_N855RW_pushback_at_Boston_January_2026.jpg"
+    }
   }
 ]
