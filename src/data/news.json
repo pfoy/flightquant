@@ -25416,5 +25416,203 @@
         "url": "https://flightquant.com/news/faa-plans-probable-ground-stops-at-6-northeast-airports-as-noreaster-hits/"
       }
     ]
+  },
+  {
+    "slug": "srilankan-airlines-denies-union-claim-that-nearly-15-flights-were-cancelled",
+    "title": "SriLankan Airlines Denies Union Claim That Nearly 15 Flights Were Cancelled",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T16:15:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/srilankan-airlines-denies-union-claim-that-nearly-15-flights-were-cancelled.jpg",
+    "imageAlt": "A SriLankan Airlines Airbus A330-300 parked at a gate at Bandaranaike International Airport in Colombo, with ground equipment around it.",
+    "excerpt": "SriLankan Airlines' Flight Attendants' Union said on Dec. 28 that nearly 15 flights from Colombo, including services to Melbourne, Sydney, Singapore and Delhi, were cancelled until noon on Dec. 29 as it stepped up its industrial action. The airline said within the hour that no flights had been cancelled and all were operating as scheduled.",
+    "keyTakeaways": [
+      "The Flight Attendants' Union (FAU) said nearly 15 flights from Bandaranaike International Airport were cancelled with immediate effect until 12 noon on Tuesday, Dec. 29, according to Ada Derana and the Daily Mirror.",
+      "SriLankan Airlines said in a statement that there had been no cancellation of any flights and that all flights were operating as scheduled.",
+      "The union began strict trade union action on Dec. 22 on behalf of more than 1,000 cabin crew, after more than 18 months of talks. Its demands include restoring pay cuts made in 2020, reinstating layover facilities and changing 7-day duty rosters.",
+      "Deputy Minister of Ports and Civil Aviation Janitha Ruwan Kodithuwakku said the government had agreed to some demands but could not meet others because the airline is operating at a loss."
+    ],
+    "body": [
+      "SriLankan Airlines and its cabin crew union gave conflicting accounts of the airline's operations on Monday, Dec. 28. The Flight Attendants' Union (FAU) said nearly 15 flights departing Colombo's Bandaranaike International Airport had been cancelled with immediate effect until 12 noon on Tuesday, Dec. 29, according to reports by Ada Derana and the Daily Mirror. The union named services to Melbourne, Sydney, Male, Singapore, Delhi, Chennai and Guangzhou.",
+      "The national carrier denied the claim. In a statement reported by Ada Derana, SriLankan said there had been no cancellation of any flights and that all of its flights were operating as scheduled. An airline spokesperson told Newswire that no flights had been cancelled. The union did not publish a list of flight numbers, and FlightQuant could not independently confirm whether any departure was cancelled.",
+      "According to Ada Derana, the union said it decided to step up its action after failing to get a favourable response to its demands from management, and that it would continue with further trade union action. It had begun what it called strict trade union action on Tuesday, Dec. 22. The union's Dec. 22 statement, reported by Newswire, said the action covered grievances affecting more than 1,000 cabin crew members and followed more than 18 months of negotiations. That statement did not spell out the form of the action or its expected effect on scheduled flights.",
+      "The union lists four issues. Pay cuts imposed in 2020 during the COVID-19 pandemic have not been restored for cabin crew, though other employee groups have had full restoration, it says. It also wants destination layover facilities reinstated, an end to 7-day duty rosters when other operational staff get 28-day rosters, and action on harassment allegations against a senior cabin crew management instructor, raised in a petition signed by more than 900 employees. The union says it is not asking for a pay rise.",
+      "The FAU has also accused management of failing to honour an assurance from the Aviation Minister that the outstanding issues would be resolved by Dec. 14, 2026.",
+      "The government has said there is a limit to what it can offer. Deputy Minister of Ports and Civil Aviation Janitha Ruwan Kodithuwakku told The Morning on Dec. 24 that talks with cabin crew representatives were continuing and that the government had agreed to some demands but not others. At a media briefing on Dec. 28, he said SriLankan was operating normally and that arrangements had been made to keep flights running, according to Ada Derana. He also said the government could not agree to certain employee demands and stressed the need to protect the economy, particularly tourism.",
+      "For travelers holding SriLankan tickets out of Colombo on Dec. 28 and 29, the airline's position is that the schedule is unchanged. Passengers on the routes the union named may want to check their flight status directly with the airline before going to the airport."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What each side said on Dec. 28, 2026. Sources: Ada Derana, Daily Mirror, Newswire.",
+          "headers": ["Party", "Claim"],
+          "rows": [
+            [
+              "Flight Attendants' Union",
+              "Nearly 15 Colombo departures cancelled until 12 noon Dec. 29"
+            ],
+            [
+              "Routes named by union",
+              "Melbourne, Sydney, Male, Singapore, Delhi, Chennai, Guangzhou"
+            ],
+            ["SriLankan Airlines", "No flights cancelled; all operating as scheduled"],
+            [
+              "Deputy Minister Kodithuwakku",
+              "Airline operating normally; arrangements made to keep flights running"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "The cabin crew union's four main issues, per its Dec. 22 statement as reported by Newswire.",
+          "headers": ["Issue", "Union's complaint"],
+          "rows": [
+            ["COVID-19 pay cuts", "2020 cuts not restored for cabin crew"],
+            ["Layover facilities", "Destination layovers removed or reduced"],
+            ["Duty rostering", "7-day rosters vs 28-day for other operational staff"],
+            [
+              "Workplace harassment",
+              "Allegations against a senior instructor; 900+ signed petition"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "As an institution operating at a loss, there’s a limit to what can be done within the Airlines. We’re doing what we can within those limits",
+          "attribution": "Janitha Ruwan Kodithuwakku",
+          "role": "Deputy Minister of Ports and Civil Aviation, Sri Lanka (to The Morning, Dec. 24)"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Ada Derana: Nearly 15 flights cancelled amid SriLankan Airlines cabin crew strike: Flight Attendants' Union (Dec. 28, 2026)", "url": "https://adaderana.lk/news/254032" },
+      { "label": "Ada Derana: SriLankan Airlines denies flight cancellations amid cabin crew union action (Dec. 28, 2026)", "url": "https://adaderana.lk/news/254033" },
+      {
+        "label": "Daily Mirror (Sri Lanka): Nearly 15 international flights cancelled as cabin crew launch strike (Dec. 28, 2026)",
+        "url": "https://www.dailymirror.lk/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167"
+      },
+      {
+        "label": "Daily Mirror (Sri Lanka): No flight cancellations, SriLankan Airlines hits back at FAU (Dec. 28, 2026)",
+        "url": "https://www.dailymirror.lk/breaking-news/No-flight-cancellations--SriLankan-Airlines-hits-back-at-FAU/108-358168"
+      },
+      {
+        "label": "Newswire: Cabin crew industrial action: SriLankan Airlines issues clarification (Dec. 28, 2026)",
+        "url": "https://www.newswire.lk/2026/12/28/cabin-crew-industrial-action-srilankan-airlines-issues-clarification/"
+      },
+      {
+        "label": "Newswire: SriLankan Airlines cabin crew launch TU action over 4 issues, warn of possible disruptions (Dec. 23, 2026)",
+        "url": "https://www.newswire.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-tu-action-over-4-issues-warn-of-possible-disruptions/"
+      },
+      { "label": "The Morning: Flight Attendants TU action: Govt says hands tied due to losses (Dec. 25, 2026)", "url": "https://www.themorning.lk/articles/6SZe3O4Zio9Ywot3VD90" }
+    ],
+    "imageCredit": {
+      "author": "Zarniwoop und Zarquon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SriLankan_airlines_A330-300.jpg"
+    }
+  },
+  {
+    "slug": "india-says-191-udan-routes-ended-after-subsidy-and-18-airports-have-no-flights",
+    "title": "India Says 191 UDAN Routes Ended After Subsidy and 18 Airports Have No Flights",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T16:15:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/india-says-191-udan-routes-ended-after-subsidy-and-18-airports-have-no-flights.jpg",
+    "imageAlt": "Pakyong Airport in Sikkim, India, seen from a forested hillside, with its empty runway running along a ridge and the terminal in the distance.",
+    "excerpt": "India's civil aviation ministry told Parliament on Dec. 28 that 18 airports developed under its UDAN regional connectivity scheme have no scheduled flights, and that 191 subsidized routes were discontinued after their three-year viability gap funding ended. Of 693 routes started under the scheme, 322 are flying.",
+    "keyTakeaways": [
+      "Minister of State for Civil Aviation Murlidhar Mohol told the Rajya Sabha in a written reply on Dec. 28 that 18 UDAN airports in 10 states had no scheduled flights as of Dec. 15.",
+      "The government has spent ₹707.91 crore on 16 of the 18 airports, led by Pakyong in Sikkim at ₹178.75 crore. No figure was given for Jamshedpur or Shivamogga.",
+      "191 regional connectivity scheme (RCS) routes were discontinued after the three-year viability gap funding (VGF) period. Of 693 routes operationalised, 322 are currently operating.",
+      "The next phase of UDAN, approved with a ₹28,840 crore outlay, offers tapered VGF for up to five years. The 18 airports can be bid on in the ongoing UDAN 6.0 round."
+    ],
+    "body": [
+      "Eighteen airports that India built or revived under its UDAN regional air connectivity scheme now have no scheduled flights, the civil aviation ministry told Parliament on Monday, Dec. 28. In a written reply to the Rajya Sabha, Minister of State for Civil Aviation Murlidhar Mohol also said 191 regional connectivity scheme (RCS) routes had been discontinued after their three-year viability gap funding (VGF) period ended, according to reports by Upstox News and The Daily Guardian.",
+      "VGF is the subsidy India pays airlines to fly thin regional routes that would not pay on their own. Under the scheme, a route's VGF support runs for three years. Of the 693 routes operationalised under UDAN, 322 are currently operating, The Daily Guardian reported from the reply. By FlightQuant's calculation, that leaves 371 routes, or about 54%, no longer flying, of which the 191 discontinued after VGF ended are a part.",
+      "The ministry gave several reasons for the discontinued routes: aircraft grounded by supply-chain disruptions, the closure of airline operations, higher aviation turbine fuel (ATF) prices amid the geopolitical situation, and low passenger demand on certain routes. For the 18 airports, Mohol said airlines had temporarily suspended operations for operational or commercial reasons of their own.",
+      "The 18 airports, listed as of Dec. 15, are spread across 10 states. Uttar Pradesh has the most, with six: Kushinagar, Aligarh, Azamgarh, Chitrakoot, Shravasti and Moradabad. The rest are Pakyong in Sikkim, Tezpur and Rupsi in Assam, Pathankot and Bathinda in Punjab, Datia in Madhya Pradesh, Gondia in Maharashtra, Kandla in Gujarat, Jamshedpur in Jharkhand, Bidar and Shivamogga in Karnataka, and Cooch Behar in West Bengal.",
+      "The government has spent ₹707.91 crore under UDAN on 16 of the 18 airports, according to the reply; it gave no figure for Jamshedpur or Shivamogga. Pakyong in Sikkim accounts for the most at ₹178.75 crore, followed by Kushinagar at ₹108.22 crore and Rupsi at ₹88.79 crore. The six Uttar Pradesh airports together account for ₹265.77 crore, or about 38% of the total (FlightQuant's calculation from the per-airport figures, which add up to the reported ₹707.91 crore). Tezpur, the lowest, cost ₹0.19 crore.",
+      "Mohol said the 18 airports qualify as unserved or underserved and can be considered in the ongoing UDAN 6.0 bidding round. \"Bidding rounds are conducted time to time to cover new routes and destinations,\" he said, according to Upstox News.",
+      "The figures come nine months after the Union Cabinet approved the next phase of the scheme, Modified UDAN, in March with an outlay of ₹28,840 crore from FY 2026-27 to FY 2035-36. It aims to connect 120 new destinations and carry about 4 crore (40 million) passengers over 10 years. According to Upstox News, it provides VGF support for up to five years, along with concessions on landing, parking and navigation charges.",
+      "UDAN, short for Ude Desh ka Aam Nagrik, was launched in 2016 to make flying affordable and connect smaller towns. According to the ministry, 97 aerodromes have been operationalised and 174 lakh (17.4 million) passengers have flown on 3.74 lakh (374,000) scheme flights."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "UDAN by the numbers, from the Civil Aviation Ministry's Rajya Sabha reply of Dec. 28, 2026, as reported by Upstox News and The Daily Guardian. Not-flying count is FlightQuant's calculation.",
+          "headers": ["Measure", "Figure"],
+          "rows": [
+            ["Routes operationalised under UDAN", "693"],
+            ["Routes currently operating", "322"],
+            ["Routes not flying (693 minus 322)", "371"],
+            ["RCS routes discontinued after 3-year VGF ended", "191"],
+            ["UDAN airports with no scheduled flights (as of Dec. 15)", "18 in 10 states"],
+            ["Spending on 16 of those airports", "₹707.91 crore"],
+            ["Modified UDAN outlay, FY2026-27 to FY2035-36", "₹28,840 crore"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "UDAN spending on airports that now have no scheduled flights (₹ crore)",
+          "categories": [
+            "Pakyong",
+            "Kushinagar",
+            "Rupsi",
+            "Datia",
+            "Gondia",
+            "Shravasti",
+            "Chitrakoot",
+            "Aligarh",
+            "Moradabad",
+            "Azamgarh",
+            "Kandla",
+            "Bidar",
+            "Cooch Behar",
+            "Pathankot",
+            "Bathinda",
+            "Tezpur"
+          ],
+          "series": [
+            {
+              "name": "Expenditure under UDAN (₹ crore)",
+              "data": [178.75, 108.22, 88.79, 67.57, 47.21, 32.84, 32.79, 31.94, 30.41, 29.57, 28.12, 12.29, 11.0, 5.18, 3.04, 0.19]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Ministry of Civil Aviation written reply to the Rajya Sabha, Dec. 28, 2026, as reported by Upstox News. 16 of 18 airports; no figure given for Jamshedpur or Shivamogga. Total ₹707.91 crore."
+        }
+      },
+      {
+        "after": 5,
+        "quote": {
+          "text": "To improve reliability and ensure sustained connectivity, the next phase of UDAN Scheme provides for incentives and financial support, including tapered Viability Gap Funding (VGF) for a period of up to five years and concessions on landing, parking and navigation charges at participating airports",
+          "attribution": "Murlidhar Mohol",
+          "role": "Minister of State for Civil Aviation, India (written reply to the Rajya Sabha, as reported by Upstox News)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Upstox News: 18 UDAN airports have no scheduled flights; 191 routes discontinued after subsidy ends (Dec. 28, 2026)",
+        "url": "https://upstox.com/news/business-news/latest-updates/18-udan-airports-have-no-scheduled-flights-191-routes-discontinued-after-subsidy-ends/article-205708/"
+      },
+      {
+        "label": "The Daily Guardian: 18 UDAN Airports Lie Without Flights; 191 Routes Discontinued (Dec. 28, 2026)",
+        "url": "https://thedailyguardian.com/news/18-udan-airports-lie-without-flights-191-routes-discontinued-786021/"
+      }
+    ],
+    "imageCredit": { "author": "sarvajanik", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakyong_Airport.jpg" }
   }
 ]
