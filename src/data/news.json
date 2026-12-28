@@ -26392,5 +26392,95 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-FITL_(26264445761).jpg"
     }
+  },
+  {
+    "slug": "delta-flight-155-from-dublin-diverts-to-detroit-after-2-missed-boston-approaches",
+    "title": "Delta Flight 155 From Dublin Diverts to Detroit After 2 Missed Boston Approaches",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T22:47:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/delta-flight-155-from-dublin-diverts-to-detroit-after-2-missed-boston-approaches.jpg",
+    "imageAlt": "Delta Air Lines Airbus A330-300 N816NW, the aircraft that flew DL155, taking off from a wet runway at Tokyo Narita in 2013",
+    "excerpt": "Delta flight DL155 from Dublin broke off two approaches to Boston Logan during Monday's nor'easter, and its crew reported a faulty radar altimeter before diverting west to Detroit. The Airbus A330-300 landed at Detroit Metro at 3:58 p.m. ET, almost two hours after it was due in Boston.",
+    "keyTakeaways": [
+      "Delta DL155, an Airbus A330-300 that The Aviation Hub, AirLive and AeroCorner identify as N816NW, broke off approaches to Boston at about 2:06 p.m. and 2:20 p.m. ET on Dec. 28, at roughly 2,600 and 2,800 feet, according to The Contrail.",
+      "About four minutes after the second go-around, the crew messaged that it was due to \"issues with the radar altimeter,\" according to AeroCorner, which says a later message reported the instrument reading 0 feet above ground \"multiple times.\"",
+      "The jet landed in Detroit at 3:58 p.m. ET, per The Contrail; the flight was due at Boston at 2:05 p.m. A recovery flight, also DL155, was estimated to leave Detroit at 6:14 p.m. and land in Boston at 8:05 p.m., about six hours late.",
+      "Logan was reporting northeast winds of 28 knots gusting to 46, 1.5 miles visibility in heavy rain and an 800-foot overcast at 1:54 p.m., with a 55-knot peak gust at 2:16 p.m., between the two approaches, NOAA data show."
+    ],
+    "body": [
+      "A Delta Air Lines flight from Dublin to Boston gave up on two approaches to Logan International Airport on Monday, Dec. 28, as a nor'easter lashed the city, then flew west and landed in Detroit after the crew reported a problem with the aircraft's radar altimeter. Delta flight DL155, an Airbus A330-300, took off from Dublin at 12:05 p.m. local time, or 7:05 a.m. ET, according to The Contrail, citing FlightAware track data. It was due at Boston at 2:05 p.m. ET.",
+      "The jet descended to about 2,600 feet on its first approach before climbing away at 2:06 p.m. ET, The Contrail reported. It tried again and reached about 2,800 feet at 2:20 p.m. before breaking off a second time. AeroCorner, which reviewed the flight's ACARS datalink messages on Airframes.io, put the two low points at about 2,575 and 2,700 feet, each about 8 miles from the airport, and said Boston's runway 4R was the planned landing runway. AeroCorner also reported that an automatic maintenance message reading \"NAV RA DEGRADED\" came through less than a minute before the first go-around.",
+      "At 2:24 p.m. the crew sent a message saying the \"2nd missed app\" was \"due to issues with the radar altimeter\" and asked whether Pittsburgh, the flight plan alternate, was still the best place to divert, according to AeroCorner. The Contrail, which first reported the crew's radar altimeter message, said the first go-around was not explained. In a later message at 3:08 p.m., AeroCorner reported, the crew said the radar altimeter \"gave false indications during 2 approaches\" as the jet descended through 2,500 feet above the ground and \"went to 0 AGL and below multiple times.\" A radar altimeter measures the aircraft's height above the ground and feeds systems used in the last stage of an approach and landing. It is not yet clear what caused the fault.",
+      "The crew chose Detroit instead. At 2:39 p.m. the pilots said Detroit was good and asked for a fuel check, and at about 2:52 p.m. they asked about gate availability there, The Contrail reported. The A330 climbed back above 35,000 feet heading west and landed at Detroit Metropolitan Wayne County Airport at 3:58 p.m. ET, according to The Contrail. AeroCorner put the landing at about 3:59 p.m. and the total trip from Dublin at 8 hours 54 minutes. AeroCorner said the transponder showed an assigned code throughout and no emergency code was set. The Aviation Hub said there was no indication anyone on board was hurt.",
+      "Delta had not explained why it picked Detroit, one of its hubs, over Pittsburgh, and had not commented as of about 4 p.m. ET Monday, according to AeroCorner. No passenger count has been reported.",
+      "Delta scheduled a recovery flight, also numbered DL155, from Detroit to Boston. It was due to leave at 4:44 p.m. ET, but FlightAware estimated a 6:14 p.m. departure, an 8:05 p.m. landing in Boston and an 8:15 p.m. gate arrival, according to The Contrail. AirLive and AeroCorner reported that the onward leg was assigned to a different A330-300, N815NW. If those estimates hold, passengers would reach the gate about six hours after the original 2:05 p.m. arrival time, FlightQuant's calculation.",
+      "The weather at Logan was rough but not closed. The 1:54 p.m. ET observation, 12 minutes before the first go-around, reported northeast winds of 28 knots gusting to 46, visibility of 1.5 miles in heavy rain and an overcast ceiling at 800 feet, according to NOAA Aviation Weather Center data. The same data record a peak gust of 55 knots at 2:16 p.m., between the two approaches, and 61 knots at 2:55 p.m. Detroit at 3:53 p.m. reported a north wind of 11 knots and 10 miles visibility. The FAA's Command Center plan for the day listed a possible ground stop or ground delay program at Boston, but none was in effect for Logan, according to The Contrail and AeroCorner.",
+      "The aircraft is 19 years old. It first flew on March 14, 2007, joined Northwest Airlines the next month and moved to Delta on Oct. 29, 2008, according to The Aviation Hub, which said it has seated 282 since September 2022: 34 in Delta One, 21 in Premium Select and 227 in Main Cabin. It is powered by two Pratt & Whitney PW4168A engines."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Delta DL155, Dublin to Boston, diverted to Detroit, Dec. 28, 2026 (all times ET). Sources: The Contrail (FlightAware, ACARS via Airframes.io), AeroCorner (ACARS), NOAA Aviation Weather Center METARs for KBOS.",
+          "headers": ["Time (ET)", "Event", "Source"],
+          "rows": [
+            ["7:05 a.m.", "Takes off from Dublin (12:05 p.m. local)", "The Contrail"],
+            [
+              "1:54 p.m.",
+              "Logan: NE wind 28 kt gusting 46, 1.5 mi in heavy rain, 800 ft overcast",
+              "NOAA METAR"
+            ],
+            ["2:05 p.m.", "Scheduled Boston arrival", "AeroCorner"],
+            ["2:06 p.m.", "First approach broken off at about 2,600 ft", "The Contrail"],
+            ["2:16 p.m.", "Logan peak gust 55 kt", "NOAA METAR"],
+            ["2:20 p.m.", "Second approach broken off at about 2,800 ft", "The Contrail"],
+            ["2:24 p.m.", "Crew cites radar altimeter, asks about Pittsburgh", "AeroCorner"],
+            ["2:39 p.m.", "Crew says Detroit is good, asks for fuel check", "The Contrail"],
+            ["3:58 p.m.", "Lands at Detroit Metro", "The Contrail"],
+            [
+              "6:14 p.m.",
+              "Estimated departure of recovery DL155 to Boston (scheduled 4:44 p.m.)",
+              "The Contrail"
+            ],
+            ["8:05 p.m.", "Estimated Boston landing", "The Contrail"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Weather at Boston Logan and Detroit Metro around the diversion, Dec. 28, 2026. Source: NOAA Aviation Weather Center METARs for KBOS and KDTW (times converted to ET).",
+          "headers": ["Airport, time (ET)", "Wind", "Visibility", "Sky"],
+          "rows": [
+            ["Boston, 1:54 p.m.", "040 at 28 kt, gusts 46", "1.5 mi, heavy rain", "Overcast 800 ft"],
+            ["Boston, 2:54 p.m.", "040 at 39 kt, gusts 53", "3 mi, light rain", "Overcast 700 ft"],
+            ["Boston, 3:54 p.m.", "040 at 41 kt, gusts 61", "1.5 mi, heavy rain", "Broken 900 ft, overcast 1,800 ft"],
+            ["Detroit, 3:53 p.m.", "010 at 11 kt", "10 mi", "Few clouds 25,000 ft"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Contrail: Delta Flight 155 Misses Boston Twice and Diverts to Detroit (Dec. 28, 2026)",
+        "url": "https://www.thecontrail.org/delta-flight-155-dublin-boston-two-go-arounds-detroit-diversion-dec-2026/"
+      },
+      {
+        "label": "AeroCorner: Delta DL155 From Dublin Breaks Off Two Boston Approaches, Reports a Radar Altimeter Fault and Diverts to Detroit (Dec. 28, 2026)",
+        "url": "https://aerocorner.com/news/delta-dl155-n816nw-a330-dublin-boston-go-arounds-detroit-diversion/"
+      },
+      {
+        "label": "The Aviation Hub: Delta A330 From Dublin Diverts to Detroit After Two Aborted Boston Approaches (Dec. 28, 2026)",
+        "url": "https://theaviationhub.co.uk/delta-a330-from-dublin-diverts-to-detroit-after-two-aborted-boston-approaches/"
+      },
+      {
+        "label": "AirLive: Delta A330 from Dublin abandons two Boston approaches after instrument fault and diverts to Detroit (Dec. 28, 2026)",
+        "url": "https://airlive.net/tracking/2026/12/28/delta-a330-from-dublin-abandons-two-boston-approaches-after-instrument-fault-and-diverts-to-detroit/"
+      },
+      { "label": "NOAA Aviation Weather Center: METAR data for KBOS and KDTW", "url": "https://aviationweather.gov/data/metar/?ids=KBOS,KDTW&hours=12" }
+    ],
+    "imageCredit": { "author": "lkarasawa", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N816NW.jpg" }
   }
 ]
