@@ -1,5 +1,324 @@
 [
   {
+    "slug": "philippines-cuts-airline-fuel-surcharge-to-level-10-for-early-january",
+    "title": "Philippines Cuts Airline Fuel Surcharge to Level 10 for Early January",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-28T15:15:32Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/philippines-cuts-airline-fuel-surcharge-to-level-10-for-early-january.jpg",
+    "imageAlt": "Cebu Pacific Air Airbus A320 backtracking on the runway at Caticlan Boracay Airport in the Philippines",
+    "excerpt": "The Philippines Civil Aeronautics Board lowered its optional airline passenger fuel surcharge from Level 11 to Level 10 for Jan. 1 to 15, 2027, cutting maximum domestic and international one-way caps by 9.6% under its interim 15-day adjustment cycle.",
+    "keyTakeaways": [
+      "In a Dec. 28, 2026 advisory, the Civil Aeronautics Board (CAB) set the fuel surcharge at Level 10 for Jan. 1 to 15, 2027, one notch below the Level 11 ceiling in effect for the second half of December 2026, GMA News Online and PortCalls reported.",
+      "Under Level 10, airlines may collect PHP 321 to PHP 938 on one-way domestic flights (down from PHP 355 to PHP 1,038) and PHP 1,059.73 to PHP 7,879.56 on international departures from the Philippines (down from PHP 1,172.07 to PHP 8,714.84).",
+      "FlightQuant's calculation shows the one-level drop trims both domestic and international passenger surcharge ceilings by 9.6%, with the top international cap falling to about $122.87 at CAB's $1 to PHP 64.13 conversion rate.",
+      "CAB switched from a 30-day to a 15-day fuel-surcharge cycle starting in April 2026 as an interim measure to track volatile jet fuel costs more quickly."
+    ],
+    "body": [
+      "Airlines operating in the Philippines face lower maximum fuel surcharges in the first half of January 2027 after the Civil Aeronautics Board (CAB) downgraded its fuel surcharge matrix one notch from Level 11 to Level 10 for tickets issued from Jan. 1 through Jan. 15, 2027, GMA News Online and PortCalls reported on Dec. 28.",
+      "Under the Level 10 cap, carriers may collect PHP 321 to PHP 938 per passenger on domestic routes depending on distance, compared with PHP 355 to PHP 1,038 under Level 11. On international flights departing the Philippines, allowable surcharges drop to PHP 1,059.73 to PHP 7,879.56, down from PHP 1,172.07 to PHP 8,714.84. By FlightQuant's calculation, the adjustment reduces the maximum domestic and international passenger surcharge caps by 9.6%.",
+      "For surcharges collected in foreign currencies, CAB set the applicable exchange rate at $1 to PHP 64.13 for the Jan. 1 to 15 window, putting the highest international passenger surcharge cap at roughly $122.87 versus $135.89 under Level 11 at that rate (FlightQuant calculation). Fuel surcharges remain optional add-ons separate from base fares, and carriers must file applications with CAB on or before the effective period to collect them.",
+      "The adjustment reflects CAB's interim 15-day monitoring and implementation cycle, introduced in April 2026 to replace the previous 30-day schedule under Resolution No. 25 (2022), which spans Levels 0 through 20. CAB has stated that the shorter cycle allows airline fuel charges to respond faster to jet fuel price swings."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Philippines CAB Max One-Way Passenger Fuel Surcharge (PHP)",
+          "categories": ["Intl Max (Level 11)", "Intl Max (Level 10)", "Domestic Max (Level 11)", "Domestic Max (Level 10)"],
+          "series": [
+            {
+              "name": "Max Surcharge (PHP)",
+              "data": [8714.84, 7879.56, 1038, 938]
+            }
+          ],
+          "footnote": "Source: Philippines Civil Aeronautics Board Dec. 28, 2026 advisory via GMA News Online and PortCalls. FX rate: $1 = PHP 64.13."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Philippines CAB passenger fuel surcharge ceilings: Level 11 vs. Level 10",
+          "headers": ["Market (One-Way)", "Level 11 (Late Dec 2026)", "Level 10 (Jan 1-15, 2027)", "Max Cap Change"],
+          "rows": [
+            ["Domestic Flights", "PHP 355 - 1,038", "PHP 321 - 938", "-9.6%"],
+            ["International Flights", "PHP 1,172.07 - 8,714.84", "PHP 1,059.73 - 7,879.56", "-9.6%"],
+            ["FX Conversion Rate", "N/A", "$1 = PHP 64.13", "CAB advisory"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "The shorter cycle of 15-days during this extraordinary period of high volatility in fuel prices shall allow faster response to market changes reducing the lag between actual fuel costs and applicable fuel surcharge.",
+          "attribution": "Civil Aeronautics Board",
+          "role": "Philippines Aviation Regulator (via PortCalls)"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "GMA News Online: Airline fuel surcharge down in January 2027", "url": "https://www.gmanetwork.com/news/money/economy/1013935/airline-fuel-surcharge-down-in-january-2027/story/" },
+      { "label": "PortCalls: Air passenger, cargo fuel surcharge one level down for Jan 1-15", "url": "https://portcalls.com/air-passenger-cargo-fuel-surcharge-one-level-down-for-jan-1-15/" }
+    ],
+    "imageCredit": {
+      "author": "JerickVillaruel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cebu_Pacific_Air_Airbus_A320-214(WL)_Backtrack_at_Caticlan%27s_Godofredo_P._Ramos_Airport_(Boracay_Airport).jpg"
+    }
+  },
+  {
+    "slug": "austrian-airlines-delays-28-seat-787-premium-economy-over-certification",
+    "title": "Austrian Airlines Delays 28-Seat 787 Premium Economy Over Certification",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-28T15:15:32Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/austrian-airlines-delays-28-seat-787-premium-economy-over-certification.jpg",
+    "imageAlt": "Austrian Airlines Boeing 787-9 Dreamliner (OE-LPL) in flight",
+    "excerpt": "Austrian Airlines CEO Annette Mann confirmed that refitting the carrier's Boeing 787-9 Dreamliners with 28-seat ZIM ZP610 Premium Economy cabins is delayed past this winter after in-flight entertainment recertification and EASA shoulder-strap test setbacks.",
+    "keyTakeaways": [
+      "Austrian Airlines originally planned to put its first retrofitted Boeing 787-9 into service in Q1 2027 and finish the fleet during 2027, expanding Premium Economy from 21 seats to 28 seats by adding a fourth row, aeroTELEGRAPH reported.",
+      "CEO Annette Mann told aeroTELEGRAPH the retrofit will no longer happen this winter and that the airline now hopes to carry out the upgrade next winter.",
+      "Even though Austrian chose the same ZIM Aircraft Seating ZP610 fixed-shell seat flying on SWISS and Lufthansa, Austrian's different in-flight entertainment system and seatback screens require full recertification.",
+      "EASA also tightened certification rules to require a shoulder strap on the Premium Economy seat, and Mann said test results on Austrian's version have not been as successful as hoped."
+    ],
+    "body": [
+      "Austrian Airlines has delayed the rollout of its expanded 28-seat Premium Economy cabin on its Boeing 787-9 Dreamliners because of seat recertification and regulatory testing hurdles, CEO Annette Mann confirmed to aeroTELEGRAPH.",
+      "The retrofit project adds a fourth row to Austrian's 787 Premium Economy section, lifting capacity from 21 seats to 28 seats using the ZIM Aircraft Seating ZP610 fixed-shell design already installed on sister Lufthansa Group carriers SWISS and Lufthansa. Under the original schedule, the first converted Dreamliner was due to enter service by the first quarter of 2027, with the rest of the fleet following across 2027.",
+      "Mann explained to aeroTELEGRAPH that two separate certification issues compounded the delay. Because Austrian's Dreamliners use a different in-flight entertainment system and seatback screens than Lufthansa and SWISS, regulators require the combined seat-and-screen hardware to be certified from scratch.",
+      "In addition, the European Union Aviation Safety Agency (EASA) tightened rules to require a shoulder strap on the Premium Economy seat. Paddle Your Own Kanoo reported that while Lufthansa and SWISS have fitted shoulder straps on their ZP610 seats, testing on Austrian's configuration has fallen short of targets, pushing the retrofit program from this winter toward next winter."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Austrian Airlines Boeing 787-9 Premium Economy retrofit status",
+          "headers": ["Item", "Details"],
+          "rows": [
+            ["Current Cabin Size", "21 seats (3 rows)"],
+            ["Planned Cabin Size", "28 seats (4 rows, +33% capacity)"],
+            ["Seat Model", "ZIM Aircraft Seating ZP610 (fixed shell)"],
+            ["Original Target", "First 787 in Q1 2027; full fleet in 2027"],
+            ["Revised Target", "Next winter (2027/2028)"],
+            ["Certification Blockers", "Different IFE/screens; EASA shoulder-strap tests"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "That is because our entertainment system is different from the other group airlines. As a result, we have to have the seat recertified because this combination does not currently fly anywhere.",
+          "attribution": "Annette Mann",
+          "role": "CEO, Austrian Airlines (translated from aeroTELEGRAPH)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Austrian 787-9 Premium Economy Retrofit Timeline",
+          "items": [
+            { "date": "Q1 2027 (Original)", "title": "First retrofitted 787-9 planned to enter service", "detail": "28-seat ZP610 cabin expansion originally scheduled to debut." },
+            { "date": "Dec. 28, 2026", "title": "CEO confirms winter retrofit postponed", "detail": "IFE recertification and EASA shoulder-strap testing stall schedule." },
+            { "date": "Winter 2027/2028", "title": "New target window for fleet retrofit", "detail": "Austrian aims to resume 787-9 cabin conversions next winter." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Austrian Airlines Boeing 787-9 (OE-LPK) arriving at Washington Dulles; the carrier's 787 fleet is slated to expand from 21 to 28 Premium Economy seats.",
+          "caption": "Austrian Airlines Boeing 787-9 (OE-LPK) arriving at Washington Dulles; the carrier's 787 fleet is slated to expand from 21 to 28 Premium Economy seats.",
+          "source": "Acroterion / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Austrian-Lufthansa_Boeing_787-9_OE-LPK_IAD_VA1.jpg",
+          "src": "/images/news/fig/austrian-airlines-delays-28-seat-787-premium-economy-over-certification-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "aeroTELEGRAPH: Austrian Airlines delays new Premium Economy over certification issues",
+        "url": "https://www.aerotelegraph.com/flugerlebnis/austrian-airlines-verschiebt-neue-premium-economy-wegen-zertifizierungsproblemen/sqn1k3f"
+      },
+      {
+        "label": "Paddle Your Own Kanoo: Austrian Airlines delays new Premium Economy seat",
+        "url": "https://www.paddleyourownkanoo.com/2026/12/28/austrian-airlines-delays-new-premium-economy-seat-because-of-certification-woes/"
+      }
+    ],
+    "imageCredit": {
+      "author": "André Gerwing",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_(cn_62735,_OE-LPL)_2024-06-03_Andre_Gerwing_Collection_ID_019721.jpg"
+    }
+  },
+  {
+    "slug": "bilt-ends-rent-day-double-points-after-4-years-with-jan-1-finale",
+    "title": "Bilt Ends Rent Day Double Points After 4 Years With Jan. 1 Finale",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-28T15:15:32Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/bilt-ends-rent-day-double-points-after-4-years-with-jan-1-finale.jpg",
+    "imageAlt": "Departure concourse at John F. Kennedy International Airport Terminal 4 in New York",
+    "excerpt": "Bilt Rewards confirmed in its January 2027 Rent Day terms that its four-year monthly double-points promotion on non-housing card spend ends after Thursday, Jan. 1, 2027, with a final 1,000-bonus-point cap per account.",
+    "keyTakeaways": [
+      "Bilt's official January 2027 Rent Day terms set the Double Points Offer period as March 1, 2026 through Jan. 1, 2027, and View from the Wing confirmed the January promotion notice bills Jan. 1 as the last chance to earn double points.",
+      "The final earning window runs for 27 hours from 12:00 a.m. ET through 11:59 p.m. PT on Jan. 1, 2027, capped at 1,000 bonus points per Bilt Rewards account across Bilt Blue, Bilt Obsidian, and Bilt Palladium cards issued by Column N.A.",
+      "Bilt Obsidian cardholders earn up to 6X on their chosen dining or grocery category and 4X on travel on Jan. 1, while Bilt Palladium earns 4X and Bilt Blue earns 2X on eligible non-housing net purchases.",
+      "Unlike prior months that featured airline transfer bonuses or December's JetBlue status offer, January's Rent Day includes no airline or hotel transfer bonus, according to View from the Wing and The Points Guy."
+    ],
+    "body": [
+      "Bilt Rewards is bringing its monthly Rent Day Double Points promotion to a close after four years, making Thursday, Jan. 1, 2027 the final day cardholders can earn double points on everyday non-housing purchases, according to Bilt's January 2027 Rent Day terms and reporting by View from the Wing.",
+      "Under the official terms for Bilt Blue, Bilt Obsidian, and Bilt Palladium cards issued by Column N.A., the Double Points Offer runs through Jan. 1, 2027 from 12:00 a.m. ET to 11:59 p.m. PT, giving cardholders a 27-hour window based on when the merchant submits the charge. Bonus earnings are capped at 1,000 bonus points per Bilt Rewards account and post within seven days.",
+      "The promotion had already been scaled back in October 2024, when Bilt cut the monthly bonus cap from 10,000 points to 1,000 points. Housing payments, tax payments, and purchases processed through certain third-party payment accounts or digital wallets remain excluded under Bilt's terms, and View from the Wing noted that double points do not stack with a Bilt points accelerator.",
+      "For travelers who rely on Bilt points for airline and hotel transfers, January's Rent Day lineup also omits an airline or hotel transfer bonus or elite status fast-track. Instead, Bilt's January slate centers on its Rent Free app game running Dec. 28 through Jan. 1 at 3:00 p.m. ET and Rent Day fitness classes whose bookings open Dec. 29 at 11:50 a.m. ET for Platinum and Gold members and noon ET for other members, according to The Points Guy."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Final Bilt Rent Day double-points earn rates on Jan. 1, 2027 (capped at 1,000 bonus points/account)",
+          "headers": ["Bilt Card", "Category", "Jan. 1 Rate", "Spend to Hit Cap"],
+          "rows": [
+            ["Bilt Blue", "Non-housing net spend", "2X (1 base + 1 bonus)", "$1,000"],
+            ["Bilt Obsidian", "Selected 3X dining or grocery", "6X (3 base + 3 bonus)", "$334"],
+            ["Bilt Obsidian", "Net travel purchases", "4X (2 base + 2 bonus)", "$500"],
+            ["Bilt Palladium", "Non-housing net spend", "4X (2 base + 2 bonus)", "$500"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Final Bilt Rent Day Schedule (ET/PT)",
+          "items": [
+            { "date": "Dec. 28, 12:00 p.m. ET", "title": "Rent Free game opens in Bilt app", "detail": "Runs through Jan. 1 at 3:00 p.m. ET; top 10 win up to $2,500 toward rent." },
+            { "date": "Dec. 29, 11:50 a.m. ET", "title": "Fitness bookings open for Platinum and Gold", "detail": "Opens at 12:00 p.m. ET for other members; closes Dec. 31 at 7:00 p.m. ET." },
+            { "date": "Jan. 1, 12:00 a.m. ET", "title": "Final Double Points window begins", "detail": "Applies to eligible non-housing net purchases on Bilt Blue, Obsidian, and Palladium." },
+            { "date": "Jan. 1, 11:59 p.m. PT", "title": "Double Points promotion ends", "detail": "27-hour final earning window closes; bonus points post within 7 days." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Page 1 of Bilt Rewards' January 2027 Rent Day Terms setting the Double Points Offer period through Jan. 1, 2027 and detailing earn rates for Bilt Blue, Obsidian, and Palladium cards.",
+          "caption": "Page 1 of Bilt Rewards' January 2027 Rent Day Terms setting the Double Points Offer period through Jan. 1, 2027 and detailing earn rates for Bilt Blue, Obsidian, and Palladium cards.",
+          "source": "Bilt Rewards January 2027 Rent Day Terms",
+          "sourceUrl": "https://www.bilt.com/terms/rent-day-jan27",
+          "src": "/images/news/fig/bilt-ends-rent-day-double-points-after-4-years-with-jan-1-finale-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Bilt Rewards: January 2027 Rent Day Terms (PDF)", "url": "https://www.bilt.com/terms/rent-day-jan27" },
+      {
+        "label": "View from the Wing: Bilt ending Rent Day double points after 4 years",
+        "url": "https://viewfromthewing.com/bilt-is-ending-rent-day-double-points-after-4-years-january-1-is-your-last-chance/"
+      },
+      { "label": "The Points Guy: January 2027 Bilt Rent Day offers", "url": "https://thepointsguy.com/news/bilt-rent-day-promo/" }
+    ],
+    "imageCredit": {
+      "author": "Mybirthday647",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JFK_Terminal_4_June_2019_departures.jpg"
+    }
+  },
+  {
+    "slug": "lufthansa-cabin-crew-reject-labor-deal-covering-20000-staff-by-66-percent",
+    "title": "Lufthansa Cabin Crew Reject Labor Deal Covering 20,000 Staff by 66%",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T15:15:32Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/lufthansa-cabin-crew-reject-labor-deal-covering-20000-staff-by-66-percent.jpg",
+    "imageAlt": "Lufthansa Boeing 747-8 (D-ABYA) at Frankfurt Airport",
+    "excerpt": "Lufthansa Classic flight attendants voted 66.22% against a tentative collective bargaining agreement negotiated by the UFO union covering about 20,000 cabin crew, reopening pay talks after members balked at a 2027 wage freeze.",
+    "keyTakeaways": [
+      "Only 33.78% of voting Lufthansa Classic cabin crew backed the tentative agreement negotiated with the Independent Flight Attendants' Organization (UFO), while 66.22% voted against it, One Mile at a Time reported on Dec. 28.",
+      "The rejected package covered roughly 20,000 mainline cabin crew and combined a 2027 pay freeze with a 2.5% wage increase in 2028, temporary layoff protection, and a commitment to add at least 1,000 cabin staff by 2031.",
+      "The deal also included employment offers at Lufthansa Classic for about 700 cabin crew from Lufthansa CityLine ahead of CityLine's permanent withdrawal from flight operations, according to Lufthansa Group.",
+      "Before the vote result was announced, a Lufthansa spokesperson warned that a rejection would carry immediate negative consequences and push planned long-haul growth to other Lufthansa Group subsidiaries."
+    ],
+    "body": [
+      "Lufthansa Classic flight attendants have rejected a tentative labor agreement covering roughly 20,000 mainline cabin crew, with 66.22% voting against the deal and 33.78% voting in favor, according to results reported by One Mile at a Time on Dec. 28, 2026.",
+      "The package had been negotiated earlier in December between Lufthansa management and the Independent Flight Attendants' Organization (UFO) in an effort to secure multi-year labor peace after repeated strikes during 2026. According to Lufthansa Group's announcement of the tentative accord, the deal paired a new working-conditions contract (MTV) with a remuneration agreement (VTV) that would have excluded industrial action for the duration of the agreements.",
+      "While the proposal offered temporary protection against compulsory layoffs, a commitment to expand mainline cabin staffing by at least 1,000 positions by 2031, and Lufthansa Classic job offers for roughly 700 cabin crew affected by the permanent shutdown of Lufthansa CityLine, it imposed a wage freeze in 2027 followed by a 2.5% raise in 2028. Union negotiators acknowledged that the 2027 pay freeze drove the membership backlash.",
+      "Lufthansa management had warned ahead of the vote count that rejecting the agreement would redirect future aircraft and route growth away from the flagship carrier. A Lufthansa spokesperson said that if the membership vote failed, planned growth would not take place within Lufthansa Classic and would instead be absorbed by other Lufthansa Group companies.",
+      "The rejection leaves Lufthansa without a ratified contract for either its mainline flight attendants or its pilots heading into 2027, raising fresh uncertainty for travelers connecting through Frankfurt and Munich as the carrier continues shifting short-haul flying toward subsidiaries."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Lufthansa Classic Cabin Crew Ballot Result (%)",
+          "categories": ["Voted Against Deal", "Voted In Favor"],
+          "series": [
+            {
+              "name": "Share of Votes",
+              "data": [66.22, 33.78]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Source: UFO ballot results reported by One Mile at a Time, Dec. 28, 2026."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key provisions of the rejected Lufthansa-UFO agreement",
+          "headers": ["Provision", "Rejected Deal Terms"],
+          "rows": [
+            ["Workforce Covered", "~20,000 Lufthansa Classic cabin crew"],
+            ["2027 Pay Adjustment", "0% (pay freeze)"],
+            ["2028 Pay Adjustment", "+2.5% wage increase"],
+            ["Staffing Commitment", "+1,000 net cabin crew by 2031"],
+            ["CityLine Transfers", "~700 cabin crew offered mainline roles"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "We regret the outcome. We have apparently failed to strike the right balance between personal costs and a sustainable future perspective. From the feedback we received, we know how little understanding there was for a pay freeze in 2027.",
+          "attribution": "Harry Jaeger",
+          "role": "Head of Collective Bargaining, UFO"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Lufthansa Boeing 747-8 (D-ABYN) at Frankfurt Airport, the carrier's primary long-haul hub affected by ongoing mainline labor talks.",
+          "caption": "Lufthansa Boeing 747-8 (D-ABYN) at Frankfurt Airport, the carrier's primary long-haul hub affected by ongoing mainline labor talks.",
+          "source": "tjdarmstadt / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_747-8_(D-ABYN)_at_Frankfurt_Airport.jpg",
+          "src": "/images/news/fig/lufthansa-cabin-crew-reject-labor-deal-covering-20000-staff-by-66-percent-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lufthansa Group Newsroom: Lufthansa and UFO reach long-term collective bargaining agreement",
+        "url": "https://newsroom.lufthansagroup.com/en/lufthansa-and-ufo-reach-long-term-collective-bargaining-agreement/"
+      },
+      {
+        "label": "One Mile at a Time: Lufthansa flight attendants reject new contract",
+        "url": "https://onemileatatime.com/news/lufthansa-flight-attendants-reject-contract-company-threatens-payback/"
+      }
+    ],
+    "imageCredit": {
+      "author": "tjdarmstadt",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_747-8_(D-ABYA)_at_Frankfurt_Airport.jpg"
+    }
+  },
+  {
     "slug": "emirates-swaps-298-seat-a350-900-onto-dubai-brisbane-route-feb-1",
     "title": "Emirates Swaps 298-Seat A350-900 Onto Dubai-Brisbane Route Feb. 1",
     "category": "Airlines & Routes",

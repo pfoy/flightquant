@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-28T12:10:46Z",
-  "faaUpdateTime": "Mon Dec 28 12:10:13 2026 GMT",
-  "observedAt": "2026-12-28T12:10:13Z",
+  "fetchedAt": "2026-12-28T15:10:17Z",
+  "faaUpdateTime": "Mon Dec 28 15:10:11 2026 GMT",
+  "observedAt": "2026-12-28T15:10:11Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,11 +21,20 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 2,
+  "activeCount": 9,
+  "delayProgramCount": 4,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
+    {
+      "airport": "SFO",
+      "type": "Ground Delay",
+      "reason": "wind",
+      "minDelay": "Avg 1 hour and 30 minutes",
+      "maxDelay": "Max 3 hours and 18 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
     {
       "airport": "ASE",
       "type": "Ground Delay",
@@ -41,6 +50,15 @@
       "reason": "airport volume",
       "minDelay": "Avg 40 minutes",
       "maxDelay": "Max 1 hour and 33 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "EGE",
+      "type": "Ground Delay",
+      "reason": "airspace volume",
+      "minDelay": "Avg 16 minutes",
+      "maxDelay": "Max 1 hour and 45 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
