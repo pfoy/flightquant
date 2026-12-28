@@ -1,5 +1,208 @@
 [
   {
+    "slug": "breeze-airways-launches-7-a220-300-routes-to-florida-mexico-and-punta-cana",
+    "title": "Breeze Launches 7 A220-300 Routes to Florida, Mexico and Punta Cana Jan. 5",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T21:16:52Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/breeze-airways-launches-7-a220-300-routes-to-florida-mexico-and-punta-cana.jpg",
+    "imageAlt": "Breeze Airways Airbus A220-300 N2511BZ at Baltimore/Washington International Airport",
+    "excerpt": "Breeze Airways will start seven nonstop Airbus A220-300 routes between Jan. 5 and Jan. 8, adding three domestic Florida links and four international flights to Cancun and Punta Cana.",
+    "keyTakeaways": [
+      "All seven routes launch between Jan. 5 and Jan. 8, 2027, using 137-seat Airbus A220-300 aircraft for a combined 21 weekly round trips (FlightQuant calculation).",
+      "Domestic additions link Tampa with Las Vegas (daily from Jan. 5) and Islip (twice weekly from Jan. 6), plus Trenton Mercer to Fort Myers (twice weekly from Jan. 8).",
+      "International expansion adds Pittsburgh to Punta Cana and Cancun (each three times weekly from Jan. 7), Columbus to Punta Cana (twice weekly from Jan. 8), and Richmond to Cancun (twice weekly from Jan. 8).",
+      "Breeze will be the sole nonstop carrier on Richmond-Cancun and expands its Cancun network to six U.S. origin cities."
+    ],
+    "body": [
+      "Breeze Airways is set to launch seven new nonstop routes over four days starting Jan. 5, 2027, expanding its winter leisure flying to Florida, Mexico and the Dominican Republic, according to schedule details reported by Simple Flying. All seven routes will be flown with the Utah-based carrier's 137-seat Airbus A220-300 aircraft, adding 21 weekly round-trip departures across the batch by FlightQuant's calculation.",
+      "Three of the additions are domestic flights into Florida. Daily service between Tampa and Las Vegas begins Jan. 5, reinforcing Tampa as Breeze's largest station by scheduled departures ahead of Raleigh-Durham and Orlando. Twice-weekly flights from Long Island's Islip to Tampa start Jan. 6, where Breeze will compete with Southwest's year-round service and JetBlue's seasonal flying. On Jan. 8, Breeze opens twice-weekly flights from Trenton Mercer in New Jersey to Fort Myers, marking its third route from Trenton after Vero Beach and Charleston.",
+      "Four international leisure routes follow on Jan. 7 and Jan. 8. From Pittsburgh, Breeze will start three-times-weekly flights to both Punta Cana and Cancun on Jan. 7. On Punta Cana, Breeze joins seasonal operator American Airlines ahead of Southwest's planned June 5 entry on the same city pair.",
+      "Two additional international routes debut Jan. 8. Breeze begins twice-weekly Monday and Friday flights from Columbus, Ohio, to Punta Cana, bringing its Punta Cana map to four U.S. gateways alongside year-round flights from Raleigh-Durham and Tampa. The same day, Breeze opens twice-weekly service between Richmond, Virginia, and Cancun, where it will be the only carrier offering nonstop flights.",
+      "With Pittsburgh and Richmond added, Breeze's Cancun network reaches six U.S. cities, joining year-round Tampa service that began in December and seasonal routes from Charleston, New Orleans and Norfolk. The concentrated Jan. 5 to Jan. 8 rollout follows Breeze's core strategy of pairing underserved secondary U.S. airports with high-demand winter sun destinations on right-sized narrowbodies."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Breeze Airways January 2027 route launch timeline",
+          "items": [
+            { "date": "Jan. 5, 2027", "title": "Tampa to Las Vegas starts daily", "detail": "First of seven routes; 137-seat A220-300 daily rotation." },
+            { "date": "Jan. 6, 2027", "title": "Islip to Tampa launches", "detail": "Twice-weekly domestic Florida link from Long Island." },
+            { "date": "Jan. 7, 2027", "title": "Pittsburgh international double debut", "detail": "Punta Cana and Cancun both start three times weekly." },
+            { "date": "Jan. 8, 2027", "title": "Three final routes open", "detail": "Trenton-Fort Myers, Columbus-Punta Cana and Richmond-Cancun start twice weekly." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Breeze Airways seven new Airbus A220-300 routes launching Jan. 5-8, 2027",
+          "headers": ["Route", "Market Type", "Start Date", "Weekly Frequency", "Aircraft"],
+          "rows": [
+            ["Tampa (TPA) - Las Vegas (LAS)", "Domestic", "Jan. 5, 2027", "7x weekly (daily)", "A220-300 (137 seats)"],
+            ["Islip (ISP) - Tampa (TPA)", "Domestic", "Jan. 6, 2027", "2x weekly", "A220-300 (137 seats)"],
+            ["Pittsburgh (PIT) - Punta Cana (PUJ)", "International", "Jan. 7, 2027", "3x weekly", "A220-300 (137 seats)"],
+            ["Pittsburgh (PIT) - Cancun (CUN)", "International", "Jan. 7, 2027", "3x weekly", "A220-300 (137 seats)"],
+            ["Trenton (TTN) - Fort Myers (RSW)", "Domestic", "Jan. 8, 2027", "2x weekly", "A220-300 (137 seats)"],
+            ["Columbus (CMH) - Punta Cana (PUJ)", "International", "Jan. 8, 2027", "2x weekly", "A220-300 (137 seats)"],
+            ["Richmond (RIC) - Cancun (CUN)", "International", "Jan. 8, 2027", "2x weekly", "A220-300 (137 seats)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Scheduled Weekly Round Trips Across Breeze's 7 New January Routes",
+          "categories": [
+            "Tampa - Las Vegas",
+            "Pittsburgh - Punta Cana",
+            "Pittsburgh - Cancun",
+            "Islip - Tampa",
+            "Trenton - Fort Myers",
+            "Columbus - Punta Cana",
+            "Richmond - Cancun"
+          ],
+          "series": [
+            {
+              "name": "Weekly Round Trips",
+              "data": [7, 3, 3, 2, 2, 2, 2]
+            }
+          ],
+          "footnote": "Source: Breeze Airways January 2027 schedule reported by Simple Flying. All routes operated with 137-seat Airbus A220-300 aircraft."
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Simple Flying: Breeze Airways launches 7 nonstop routes in 2 weeks", "url": "https://simpleflying.com/breeze-airways-launches-7-new-nonstop-routes-in-2-weeks-sun-getaways/" }
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Breeze_Airbus_A220-300_N2511BZ_BWI_MD1.jpg"
+    }
+  },
+  {
+    "slug": "taiwan-taoyuan-airport-starts-32-day-priority-security-trial-for-premium-flyers",
+    "title": "Taiwan Taoyuan Airport Starts 32-Day Priority Security Trial on Dec. 31",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T21:16:52Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/taiwan-taoyuan-airport-starts-32-day-priority-security-trial-for-premium-flyers.jpg",
+    "imageAlt": "Taiwan Taoyuan International Airport Terminal 1 and air traffic control tower",
+    "excerpt": "Taiwan Taoyuan International Airport will run a priority departure security trial for First and Business Class travelers from Dec. 31 through Jan. 31, 2027, targeting about 600 extra passengers per morning.",
+    "keyTakeaways": [
+      "The 32-day trial runs from Dec. 31, 2026 through Jan. 31, 2027, initially restricted to selected departures between 06:00 and 10:00 local time.",
+      "Taoyuan Airport is adding one dedicated entrance beside existing priority security lanes in both Terminal 1 and Terminal 2.",
+      "Airport officials expect roughly 600 additional passengers per day to use the lanes, verified automatically by scanning boarding passes with no advance registration or voucher.",
+      "Existing priority access for travelers with mobility needs, families with young children, unaccompanied minors and APEC Business Travel Card holders remains unchanged."
+    ],
+    "body": [
+      "Taiwan Taoyuan International Airport (TPE) will launch a 32-day trial of priority departure security screening for First Class and Business Class travelers on Dec. 31, running through Jan. 31, 2027, according to the airport's announcement reported by Airways Magazine. The pilot will operate during the 06:00 to 10:00 local morning departure bank and apply only to selected flights rather than every premium-cabin departure.",
+      "To accommodate the added volume without disrupting existing assistance lanes, the airport is opening one additional entrance beside the current priority lanes in both Terminal 1 and Terminal 2. Officials estimate the trial will process about 600 additional passengers per day across the two terminals.",
+      "Eligibility will be verified automatically when passengers scan their boarding passes at the priority entrance, eliminating the need for advance applications, paper fast-track vouchers or separate QR codes. Terminal signage will indicate which departures participate in the pilot, meaning a First or Business Class ticket alone does not guarantee access on non-participating flights.",
+      "Airline-designated VIP passengers are also included in the broader plan, though their access will not begin until the required system integration is activated. Taoyuan Airport did not publish a target date for turning on that feature.",
+      "Existing priority lane privileges will remain intact throughout the test, covering travelers using wheelchairs or mobility aids, pregnant passengers, travelers with strollers, children aged two or younger, unaccompanied minors and APEC Business Travel Card holders. The airport said it will monitor both priority throughput and standard security queues during January before deciding whether to adjust hours, expand flight eligibility or make the arrangement permanent after Jan. 31."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Taiwan Taoyuan Airport priority security trial schedule",
+          "items": [
+            { "date": "Dec. 31, 2026", "title": "Trial begins in Terminals 1 and 2", "detail": "One new entrance opens beside existing priority lanes in each terminal." },
+            { "date": "06:00 - 10:00 Daily", "title": "Active operating window", "detail": "Applies to selected morning flights; boarding pass scan verifies eligibility." },
+            { "date": "Jan. 31, 2027", "title": "Scheduled trial conclusion", "detail": "Airport reviews queue impact, hours and layout before any permanent rollout." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Taiwan Taoyuan International Airport priority security trial overview",
+          "headers": ["Parameter", "Trial Specification"],
+          "rows": [
+            ["Trial period", "Dec. 31, 2026 - Jan. 31, 2027 (32 days)"],
+            ["Operating hours", "06:00 - 10:00 local time (selected flights)"],
+            ["Locations", "1 new entrance each in Terminal 1 and Terminal 2"],
+            ["Expected added volume", "About 600 passengers per day"],
+            ["Verification method", "Automated boarding pass scan (no vouchers or QR codes)"],
+            [
+              "Unchanged priority groups",
+              "Mobility-aid users, pregnant flyers, strollers, children <=2, unaccompanied minors, APEC cardholders"
+            ]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Airways Magazine: Taiwan Taoyuan Airport premium priority security trial", "url": "https://www.airwaysmag.com/new-post/taoyuan-airport-premium-priority-security-trial" },
+      { "label": "Taiwan Taoyuan International Airport: Official news portal", "url": "https://www.taoyuan-airport.com/news?lang=en" }
+    ]
+  },
+  {
+    "slug": "lao-airlines-reaffirms-comac-c909-leasing-pact-while-49-percent-stake-stalls",
+    "title": "Lao Airlines Reaffirms COMAC C909 Pact as 49% Equity Deal Stays Open",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-28T21:16:52Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/lao-airlines-reaffirms-comac-c909-leasing-pact-while-49-percent-stake-stalls.jpg",
+    "imageAlt": "Lao Airlines aircraft parked on the ramp at Luang Prabang Airport in Laos",
+    "excerpt": "Lao Airlines renewed its aircraft leasing and support partnership with COMAC on Dec. 28 as it prepares to return a second 90-seat C909 to service in January, though a proposed 49% equity sale remains unconfirmed.",
+    "keyTakeaways": [
+      "Lao Airlines reaffirmed cooperation with COMAC covering aircraft supply, leasing, operational efficiency and staff training on Dec. 28, according to the Vientiane Times and Airways Magazine.",
+      "The airline gave no confirmation of a completed share transaction under a November 2025 proposal that envisioned 51% Lao government ownership and a 49% COMAC stake.",
+      "COMAC delivered Lao Airlines' first leased 90-seat C909 (RDPL-34229) on March 30, 2025, twelve days after Laos issued its Aircraft Type Acceptance Certificate.",
+      "The carrier targets January 2027 to return its second C909 to service, with C909 operations linking Vientiane to Pakse, Bangkok and Xamneua."
+    ],
+    "body": [
+      "Lao Airlines has reaffirmed its operational and fleet partnership with Chinese airframer COMAC while the state-owned carrier pursues restructuring, according to a Dec. 28 report in the Vientiane Times cited by Airways Magazine. The renewed commitment covers aircraft supply and leasing, operational efficiency and staff development, keeping COMAC embedded in the airline's regional jet fleet.",
+      "The statement stopped short of confirming completion of a proposed equity investment. Citing Lao National Radio, the Vientiane Times reported that Lao Airlines provided no update on a share transaction that under a November 2025 proposal would leave the Lao government with a 51% stake and COMAC with 49%. Laos's draft 2026 to 2030 state-enterprise reform plan calls for accelerating negotiations toward a share purchase agreement, keeping the ownership talks separate from active aircraft leases.",
+      "COMAC delivered Lao Airlines' first C909, registered RDPL-34229 and configured with 90 economy seats, on March 30, 2025 under a lease arrangement. That handover followed Laos's issuance of an Aircraft Type Acceptance Certificate on March 18, 2025. Alongside the airframe, COMAC committed operational manuals, personnel training, spare materials, maintenance capability support and embedded specialists across flight operations, cabin crew and operational control.",
+      "On the fleet side, the Vientiane Times reported that Lao Airlines is preparing to return its second C909 to commercial service in January 2027. The report listed C909 deployments from the capital Vientiane to Pakse, Bangkok and Xamneua, though it did not specify an exact return-to-service date for the second jet.",
+      "For COMAC, keeping C909 aircraft active in Laos remains a closely watched test of export support outside China. The split between ongoing lease cooperation and an unfinished 49% equity purchase shows that operational backing is moving ahead even as sovereign restructuring terms remain under negotiation."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Lao Airlines and COMAC C909 partnership milestones",
+          "items": [
+            { "date": "March 18, 2025", "title": "Laos certifies C909 type acceptance", "detail": "Laos issues Aircraft Type Acceptance Certificate for the COMAC C909." },
+            { "date": "March 30, 2025", "title": "First leased C909 delivered", "detail": "90-seat economy jet RDPL-34229 handed over with training and maintenance support." },
+            { "date": "November 2025", "title": "51% / 49% equity structure proposed", "detail": "Proposed restructuring would leave Lao government at 51% and COMAC at 49%." },
+            { "date": "Dec. 28, 2026", "title": "Leasing and support pact reaffirmed", "detail": "Carrier renews COMAC cooperation without confirming an equity closing." },
+            { "date": "January 2027 (target)", "title": "Second C909 return to service", "detail": "Planned return to join Vientiane routes to Pakse, Bangkok and Xamneua." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Lao Airlines COMAC C909 fleet and restructuring status",
+          "headers": ["Item", "Verified Detail"],
+          "rows": [
+            ["First C909 aircraft", "RDPL-34229 (90 economy seats, leased)"],
+            ["Delivery / certification", "Delivered March 30, 2025; certified March 18, 2025"],
+            ["Second C909 status", "Targeted to return to service in January 2027"],
+            ["Identified C909 routes", "Vientiane to Pakse, Bangkok and Xamneua"],
+            ["Proposed equity split", "51% Lao government / 49% COMAC (unconfirmed)"],
+            ["Reform window", "Draft state-enterprise reform plan covers 2026-2030"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Airways Magazine: Lao Airlines reaffirms COMAC partnership amid restructuring", "url": "https://www.airwaysmag.com/new-post/lao-airlines-comac-partnership-restructuring" },
+      { "label": "Vientiane Times: News portal", "url": "https://www.vientianetimes.org.la/" }
+    ]
+  },
+  {
     "slug": "jin-air-launches-daily-seoul-ho-chi-minh-flights-lifting-hanjin-to-51-percent",
     "title": "Jin Air Launches Daily Seoul-Ho Chi Minh Flights, Lifting Hanjin to 51.2%",
     "category": "Airlines & Routes",
@@ -245,6 +448,10 @@
       {
         "label": "Times Now: FIA flags SpiceJet's financial survival, seeks urgent structural reforms",
         "url": "https://www.timesnownews.com/business-economy/industry/fia-flags-spicejets-financial-survival-seeks-urgent-structural-reforms-in-aviation-sector-article-156734541"
+      },
+      {
+        "label": "Free Press Journal: SpiceJet refund crisis, over 3,800 passengers await refunds worth Rs 9 crore",
+        "url": "https://www.freepressjournal.in/mumbai/spicejet-refund-crisis-over-3800-passengers-await-refunds-worth-9-crore-as-flight-cancellations-leave-fliers-stranded"
       }
     ],
     "imageCredit": {
@@ -252,7 +459,13 @@
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:VT-xxx_Boeing_737-8xx_(unidentified)_SpiceJet._(14170923885).jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-28",
+        "text": "Passengers are still waiting for money back on cancelled SpiceJet tickets, the Free Press Journal reported on Dec. 28. About 3,821 passengers have registered on spicejetrefund.in, a passenger-run campaign site, with pending claims above Rs 9 crore. The campaign says it has verified Rs 2.82 crore of that against booking references (PNRs) and the airline's cancellation messages. The figures come from the campaign, not from SpiceJet or the DGCA, and SpiceJet did not respond to the paper's request for a refund timeline. Several passengers told the paper they had filed complaints on the government's AirSewa grievance portal, and some said technical problems on the portal had stopped them."
+      }
+    ]
   },
   {
     "slug": "philippines-cuts-airline-fuel-surcharge-to-level-10-for-early-january",
@@ -1095,7 +1308,12 @@
       {
         "label": "CBS News: American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes",
         "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
-      }
+      },
+      {
+        "label": "Simple Flying: American Airlines diverts 3 jets to Cancun and cancels 24 Cuba flights",
+        "url": "https://simpleflying.com/american-airlines-diverts-cancun-cancels-cuba-flights-airspace-ban/"
+      },
+      { "label": "AirlineGeeks: Strike on Cuba disrupts travel across the Caribbean", "url": "https://airlinegeeks.com/2026/12/28/strike-on-cuba-disrupts-travel-across-the-caribbean/" }
     ],
     "imageCredit": {
       "author": "Tacorontey",
@@ -1115,6 +1333,10 @@
       {
         "date": "2026-12-28",
         "text": "The FAA extended its ban on U.S. flights in Cuban airspace past the original 2 p.m. ET end. NBC News reported shortly after 11:30 a.m. ET that the agency said the restriction now runs until 9 a.m. Tuesday, Dec. 29. Delta canceled Monday's round trip between Miami and Havana, the only daily flight it operates to Cuba, and said its other flights \"are being routed around the closed airspace, which may result in longer flight times and some delays in the Caribbean,\" according to CBS News; citing FlightAware, CBS said about 188 Miami flights had been canceled and 200 delayed as of 11:40 a.m. ET, and that 14 flights bound for Havana's José Martí airport, nearly 80%, had been canceled."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "American Airlines confirmed to ABC News that three overnight South America-to-Miami flights diverted to Cancun International Airport (CUN) for refueling after the Havana FIR ban took effect at 2:00 a.m. ET: flights AA918 and AA988 (Airbus A321neos from Lima) and AA1078 (Boeing 737 MAX 8 from Quito), which spent 47 to 67 minutes on the ground before continuing to Miami, according to flight-tracking data reported by Simple Flying. Cirium schedule data cited by Simple Flying showed American accounts for roughly one-third of all December flights serving Cuba, and Monday's 24 cancellations removed nearly 3,900 seats. Around 3:00 p.m. ET, AirlineGeeks reported FlightAware's live map showed no commercial aircraft over Cuba as north-south flights routed west over the Gulf of Mexico or east over Haiti, Turks and Caicos and the Bahamas."
       }
     ]
   },
@@ -25489,7 +25711,8 @@
       {
         "label": "CBS Philadelphia: Nor'easter storm leads to flight cancellations, flood alerts, power outages in Philadelphia area (Dec. 28, 2026)",
         "url": "https://www.cbsnews.com/philadelphia/news/noreaster-philly-flight-cancellations-flood-warning-weather/"
-      }
+      },
+      { "label": "Simple Flying: JetBlue cancels 1 in 10 flights and delays over 200 in nor'easter", "url": "https://simpleflying.com/jetblue-cancels-1-in-10-flights-noreaster-northeast-hubs/" }
     ],
     "imageCredit": {
       "author": "4300streetcar",
@@ -25505,6 +25728,10 @@
       {
         "date": "2026-12-28",
         "text": "By midday the FAA was still holding off on Northeast programs. Its 11:37 a.m. ET operations plan (Advisory 090) said \"the Northeast continues to be in a good posture with the weather constraints,\" removed Reagan National's terminal initiatives from the plan and pushed the remaining possible ground stops or delay programs later: Boston after 1 p.m., Newark after 2 p.m., a Dulles ground stop after 3 p.m., JFK and LaGuardia after 4 p.m. and Philadelphia after 5 p.m. ET. At 12:43 p.m. ET the FAA's national airspace status feed still listed no ground stop or ground delay program at any Northeast airport. Cancellations kept climbing anyway: as of 11:59 a.m. ET, The Weather Channel reported more than 930 U.S. flights canceled and 2,600 delayed for the day, with more than 180 cancellations at LaGuardia, citing FlightAware, plus nearly as many at Boston Logan, more than 120 at JFK and more than 65 each at Reagan National and Baltimore/Washington. In Philadelphia, CBS Philadelphia reported 78 cancellations and 106 delays at PHL in an update posted at 11:56 a.m., citing FlightAware."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "FAA wind delays reached Newark by late afternoon. At 4:09 p.m. ET (21:09 UTC), the FAA's live National Airspace System status feed listed an active Ground Delay Program for wind at Newark Liberty International Airport (EWR) averaging 1 hour 54 minutes with maximum delays of 3 hours 15 minutes, alongside increasing wind departure delays of 16 to 30 minutes (San Francisco also remained under a wind GDP averaging 1 hour 30 minutes, max 3 hours 18 minutes). Earlier, FlightAware figures at 12:32 p.m. ET cited by Simple Flying showed JetBlue had canceled 10% of its schedule and delayed more than 200 flights, including 47 cancellations at Boston Logan (18%), 33 at JFK (10%) and 14 at LaGuardia (50%), as nationwide U.S. cancellations reached 945 and delays topped 3,000."
       }
     ]
   },
@@ -26043,5 +26270,85 @@
       },
       { "label": "FAA: Unruly passengers", "url": "https://www.faa.gov/unruly" }
     ]
+  },
+  {
+    "slug": "air-canada-flight-857-flyers-get-no-payout-for-2-hour-36-minute-diversion-delay",
+    "title": "Air Canada Flight 857 Flyers Get No Payout for 2-Hour 36-Minute Diversion Delay",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-28T21:15:00Z",
+    "readTime": "5 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/air-canada-flight-857-flyers-get-no-payout-for-2-hour-36-minute-diversion-delay.jpg",
+    "imageAlt": "Air Canada Boeing 777-300ER C-FITL, the aircraft that operated AC857, on approach to London Heathrow in 2016 in Air Canada's earlier livery",
+    "excerpt": "Air Canada flight AC857 from London Heathrow diverted to St. John's on Dec. 27 for a medical emergency and reached Toronto 2 hours and 36 minutes late. Canada's passenger rules treat a medical emergency as outside the airline's control, and both Canada's and the UK's compensation rules start at a 3-hour arrival delay, so a payout is very unlikely.",
+    "keyTakeaways": [
+      "Air Canada AC857, a Boeing 777-300ER (C-FITL), diverted to St. John's on Dec. 27, 2026 after a medical emergency, landing at 16:36 NST after jettisoning fuel, AirLive and Aero-News Journal reported.",
+      "The flight left St. John's at 18:44 NST and reached its Toronto gate at 20:36 EST, 2 hours and 36 minutes after its scheduled 18:00 arrival, according to AirLive.",
+      "Canada's Air Passenger Protection Regulations list \"a medical emergency\" as a situation outside the carrier's control: no compensation and no food or hotel duty, only information and rebooking once a delay hits 3 hours.",
+      "UK261 also covers the flight because it left Heathrow, but its GBP 520 long-haul payout requires a delay of 3 hours or more at the final destination, 24 minutes more than AC857's delay (FlightQuant's calculation)."
+    ],
+    "body": [
+      "Air Canada flight AC857 from London Heathrow to Toronto Pearson diverted to St. John's, Newfoundland, on Sunday, Dec. 27, 2026, after a medical emergency on board, according to AirLive and Aero-News Journal. The Boeing 777-300ER, registration C-FITL, landed at St. John's International Airport at 16:36 Newfoundland time, took off again at 18:44 and reached gate E74 at Toronto at 20:36 Eastern time, AirLive reported. That was 2 hours and 36 minutes after the flight's scheduled 18:00 arrival.",
+      "The flight had pushed back from gate B43 at Heathrow's Terminal 2 at 14:56 GMT, four minutes early, and took off at 15:10, according to AirLive. About 3 hours and 45 minutes into the flight, the crew decided to divert. Both outlets said the aircraft, which had climbed to 34,000 feet, jettisoned fuel to get below its maximum landing weight, and landed after 4 hours and 56 minutes in the air. Neither outlet said what the medical emergency was or whether a passenger or a crew member was affected, and AirLive said Air Canada had not commented publicly. AirLive reported that support was arranged for those on board in St. John's and in Toronto. C-FITL was delivered to Air Canada on March 30, 2007 as its first 777-300ER, Aero-News Journal said.",
+      "For compensation, the cause matters most under Canada's Air Passenger Protection Regulations (APPR), which apply to flights to, from and within Canada. Section 10(1) of the regulations, as published in the Canada Gazette, lists situations outside the carrier's control, \"including but not limited to\" weather, air traffic control instructions and security threats, and item (h) is \"a medical emergency.\" For those situations, the airline must give passengers information about the disruption and, for a delay of 3 hours or more, alternate travel arrangements. The Canadian Transportation Agency's guide to the rules says that in these cases the airline \"does not have to compensate affected passengers, and the requirement to provide minimum assistance (food, drink, access to communications, and overnight accommodations) does not apply.\"",
+      "The delay was also too short. APPR compensation under section 19 applies only to disruptions within the airline's control, and starts when arrival at the destination on the original ticket is delayed by 3 hours or more. A large carrier such as Air Canada owes $400 for an arrival delay of 3 to under 6 hours, $700 for 6 to under 9 hours and $1,000 for 9 hours or more. AC857's reported delay of 2 hours and 36 minutes was 24 minutes short of the first tier, by FlightQuant's calculation.",
+      "One APPR duty does not depend on the cause. Section 8 says that if a flight is delayed on the tarmac \"after the flight has landed,\" the carrier must provide working lavatories, proper ventilation and heating or cooling, a way to communicate with people outside the aircraft if feasible, and food and drink in reasonable quantities. It must also facilitate access to urgent medical assistance. Under section 9, passengers at a Canadian airport must be offered the chance to get off after 3 hours on the tarmac. Based on the reported times, AC857 was on the ground at St. John's for 2 hours and 8 minutes (FlightQuant's calculation). The reports do not say whether passengers stayed on board.",
+      "Because the flight left Heathrow, the UK's version of the EU rule, UK261, also applies. Article 3(1)(a) covers passengers \"departing from an airport located in the United Kingdom\" on any airline. Article 6(3), added in December 2023, gives passengers \"a delay of three hours or more in reaching the final destination\" the right to compensation under Article 7, which sets GBP 520 for flights over 3,500 kilometres. Heathrow to Toronto is about 5,700 kilometres on a great circle (FlightQuant's calculation). Article 6(4) lets the airline avoid paying if it proves the delay was caused by extraordinary circumstances that could not have been avoided even with all reasonable measures. With a 2 hour 36 minute delay, that question does not arise for passengers whose trip ended in Toronto.",
+      "UK261's meals, calls and hotel duties under Article 6(1) also turn on departure delays: for flights over 3,500 kilometres, they start when the airline expects the flight to leave 4 hours or more after its scheduled departure time. AC857 pushed back early, so the diversion did not trigger them.",
+      "Passengers who were connecting beyond Toronto on the same booking are in a different position under UK261. Article 3(1A) treats a multi-leg trip booked as a single unit as one journey departing from the first airport, and Article 7 measures the delay at the last destination. A connecting passenger who missed an onward flight and reached the final destination 3 hours or more late could have a UK261 claim, subject to Air Canada's extraordinary-circumstances defence, which the regulation leaves to the airline to prove. Under APPR, the same passenger would be owed rebooking on the next available flight, which for large carriers must depart within 48 hours, but no compensation.",
+      "Passengers with out-of-pocket costs have one more route. The agency's guide notes that a passenger delayed on an international trip \"may also be entitled to make a claim under the Montreal or Warsaw Convention\" for damages such as expenses caused by the delay, and recommends making the claim to the airline in writing first. There is a 2-year limit for court action."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "What AC857 passengers are owed under each rule. Sources: Air Passenger Protection Regulations (SOR/2019-150), ss. 8-10, 14, 19, Canada Gazette; CTA, Flight Delays and Cancellations: A Guide; UK Regulation (EC) No 261/2004, Arts. 3, 6, 7, legislation.gov.uk; flight times as reported by AirLive.",
+          "headers": ["Entitlement", "APPR (Canada)", "UK261", "AC857"],
+          "rows": [
+            ["Compensation trigger", "3h+ arrival delay, within airline control", "3h+ delay at final destination", "2h 36m arrival delay"],
+            ["Amount at 3 hours", "$400 (large carrier)", "GBP 520 (over 3,500 km)", "None owed"],
+            ["Medical emergency", "Listed as outside carrier control", "Not listed in the articles", "Cause of diversion"],
+            ["Meals and calls", "None if outside control", "From 4h expected departure delay", "Not triggered"],
+            ["Tarmac care after landing", "Food, drink, lavatories, air, any cause", "Not covered", "Applies if held on board"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "If an airline delays or cancels a flight for reasons outside its control, it does not have to compensate affected passengers, and the requirement to provide minimum assistance (food, drink, access to communications, and overnight accommodations) does not apply.",
+          "attribution": "Canadian Transportation Agency",
+          "role": "Flight Delays and Cancellations: A Guide"
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "The Canadian Transportation Agency's guide sets out what airlines owe when a delay is outside their control.",
+          "caption": "The Canadian Transportation Agency's guide sets out what airlines owe when a delay is outside their control.",
+          "source": "Canadian Transportation Agency",
+          "sourceUrl": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide",
+          "src": "/images/news/fig/air-canada-flight-857-flyers-get-no-payout-for-2-hour-36-minute-diversion-delay-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "AirLive: Air Canada 777 dumped fuel and diverted to St. John's after serious medical emergency over the Atlantic (Dec. 27, 2026)",
+        "url": "https://airlive.net/emergency/2026/12/27/air-canada-777-dumped-fuel-and-diverted-to-st-johns-after-serious-medical-emergency-over-the-atlantic/"
+      },
+      { "label": "Aero-News Journal: Air Canada Flight Diverts Due to Medical Emergency (Dec. 28, 2026)", "url": "https://aeronewsjournal.com/aircanada-flight-diverts-due-medical-emergency/" },
+      { "label": "Canada Gazette Part II: Air Passenger Protection Regulations, SOR/2019-150", "url": "https://gazette.gc.ca/rp-pr/p2/2019/2019-05-29/html/sor-dors150-eng.html" },
+      { "label": "Canadian Transportation Agency: Flight Delays and Cancellations: A Guide", "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide" },
+      { "label": "legislation.gov.uk: Regulation (EC) No 261/2004, Article 3 (Scope)", "url": "https://www.legislation.gov.uk/eur/2004/261/article/3" },
+      { "label": "legislation.gov.uk: Regulation (EC) No 261/2004, Article 6 (Delay)", "url": "https://www.legislation.gov.uk/eur/2004/261/article/6" },
+      { "label": "legislation.gov.uk: Regulation (EC) No 261/2004, Article 7 (Right to compensation)", "url": "https://www.legislation.gov.uk/eur/2004/261/article/7" }
+    ],
+    "imageCredit": {
+      "author": "Alec Wilson from Khon Kaen, Thailand",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:C-FITL_(26264445761).jpg"
+    }
   }
 ]
