@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-28T06:10:46Z",
+  "fetchedAt": "2026-12-28T09:10:45Z",
   "parseOk": true,
   "hubCount": 15,
   "source": "NOAA Aviation Weather Center METAR API (aviationweather.gov)",
   "nonVfrCount": 6,
   "windiestHub": {
     "observedAt": "2026-12-28T05:52:00Z",
-    "fetchedAt": "2026-12-28T06:10:46Z",
+    "fetchedAt": "2026-12-28T09:10:45Z",
     "icao": "KATL",
     "iata": "ATL",
     "name": "Atlanta Hartsfield-Jackson",
@@ -25,7 +25,7 @@
   "hubs": [
     {
       "observedAt": "2026-12-28T05:52:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KATL",
       "iata": "ATL",
       "name": "Atlanta Hartsfield-Jackson",
@@ -43,7 +43,7 @@
     },
     {
       "observedAt": "2026-12-28T05:53:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KDFW",
       "iata": "DFW",
       "name": "Dallas/Fort Worth",
@@ -61,7 +61,7 @@
     },
     {
       "observedAt": "2026-12-28T05:53:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KDEN",
       "iata": "DEN",
       "name": "Denver International",
@@ -79,7 +79,7 @@
     },
     {
       "observedAt": "2026-12-28T05:51:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KORD",
       "iata": "ORD",
       "name": "Chicago O'Hare",
@@ -97,7 +97,7 @@
     },
     {
       "observedAt": "2026-12-28T05:53:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KLAX",
       "iata": "LAX",
       "name": "Los Angeles International",
@@ -115,7 +115,7 @@
     },
     {
       "observedAt": "2026-12-28T05:51:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KJFK",
       "iata": "JFK",
       "name": "New York JFK",
@@ -133,7 +133,7 @@
     },
     {
       "observedAt": "2026-12-28T05:51:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KLGA",
       "iata": "LGA",
       "name": "New York LaGuardia",
@@ -151,7 +151,7 @@
     },
     {
       "observedAt": "2026-12-28T05:51:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KEWR",
       "iata": "EWR",
       "name": "Newark Liberty",
@@ -169,7 +169,7 @@
     },
     {
       "observedAt": "2026-12-28T05:56:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KLAS",
       "iata": "LAS",
       "name": "Las Vegas Harry Reid",
@@ -187,7 +187,7 @@
     },
     {
       "observedAt": "2026-12-28T05:53:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KMCO",
       "iata": "MCO",
       "name": "Orlando International",
@@ -205,7 +205,7 @@
     },
     {
       "observedAt": "2026-12-28T05:53:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KMIA",
       "iata": "MIA",
       "name": "Miami International",
@@ -223,7 +223,7 @@
     },
     {
       "observedAt": "2026-12-28T05:52:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KCLT",
       "iata": "CLT",
       "name": "Charlotte Douglas",
@@ -241,7 +241,7 @@
     },
     {
       "observedAt": "2026-12-28T05:53:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KSEA",
       "iata": "SEA",
       "name": "Seattle-Tacoma",
@@ -259,7 +259,7 @@
     },
     {
       "observedAt": "2026-12-28T05:56:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KSFO",
       "iata": "SFO",
       "name": "San Francisco International",
@@ -277,7 +277,7 @@
     },
     {
       "observedAt": "2026-12-28T05:54:00Z",
-      "fetchedAt": "2026-12-28T06:10:46Z",
+      "fetchedAt": "2026-12-28T09:10:45Z",
       "icao": "KBOS",
       "iata": "BOS",
       "name": "Boston Logan",
