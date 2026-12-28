@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-27T21:10:39Z",
-  "faaUpdateTime": "Sun Dec 27 21:10:26 2026 GMT",
-  "observedAt": "2026-12-27T21:10:26Z",
+  "fetchedAt": "2026-12-28T00:10:45Z",
+  "faaUpdateTime": "Mon Dec 28 00:10:14 2026 GMT",
+  "observedAt": "2026-12-28T00:10:14Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,107 +21,26 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 23,
-  "delayProgramCount": 18,
+  "activeCount": 14,
+  "delayProgramCount": 9,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
     {
-      "airport": "EGE",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 40 minutes",
-      "maxDelay": "Max 2 hours and 5 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "GUC",
-      "type": "Ground Delay",
-      "reason": "airspace volume",
-      "minDelay": "Avg 1 hour and 41 minutes",
-      "maxDelay": "Max 2 hours and 36 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "MTJ",
-      "type": "Ground Delay",
-      "reason": "airspace volume",
-      "minDelay": "Avg 1 hour and 46 minutes",
-      "maxDelay": "Max 2 hours and 15 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
       "airport": "SAN",
       "type": "Ground Delay",
       "reason": "airport volume",
-      "minDelay": "Avg 24 minutes",
-      "maxDelay": "Max 1 hour and 4 minutes",
+      "minDelay": "Avg 40 minutes",
+      "maxDelay": "Max 1 hour and 41 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
     {
       "airport": "SFO",
       "type": "Ground Delay",
-      "reason": "low ceilings",
-      "minDelay": "Avg 54 minutes",
-      "maxDelay": "Max 3 hours and 27 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "HDN",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 2 hours and 9 minutes",
-      "maxDelay": "Max 4 hours and 50 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "TEX",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 1 hour and 51 minutes",
-      "maxDelay": "Max 4 hours and 43 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "APF",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 3 hours and 26 minutes",
-      "maxDelay": "Max 6 hours and 10 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "RIL",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 33 minutes",
-      "maxDelay": "Max 1 hour and 29 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "SUA",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 3 hours and 5 minutes",
-      "maxDelay": "Max 5 hours and 18 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "ASE",
-      "type": "Ground Delay",
-      "reason": "airspace volume",
-      "minDelay": "Avg 2 hours and 32 minutes",
-      "maxDelay": "Max 9 hours and 30 minutes",
+      "reason": "other",
+      "minDelay": "Avg 2 hours and 27 minutes",
+      "maxDelay": "Max 5 hours and 7 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
@@ -129,17 +48,17 @@
       "airport": "APF",
       "type": "Departure Delay",
       "reason": "VOL:Volume",
-      "minDelay": "2 hours and 1 minute",
-      "maxDelay": "2 hours and 15 minutes",
-      "trend": "Increasing",
+      "minDelay": "1 hour",
+      "maxDelay": "1 hour and 14 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
-      "airport": "ASE",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
+      "airport": "EGE",
+      "type": "Arrival Delay",
+      "reason": "ZDV / VOL:Compacted Demand",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
@@ -147,26 +66,35 @@
       "airport": "FLL",
       "type": "Departure Delay",
       "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "46 minutes",
+      "maxDelay": "1 hour",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "FMY",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "2 hours and 1 minute",
+      "maxDelay": "2 hours and 15 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "MCO",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
       "minDelay": "31 minutes",
       "maxDelay": "45 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
     {
-      "airport": "HPN",
+      "airport": "MIA",
       "type": "Departure Delay",
-      "reason": "TM Initiatives:MINIT:VOL",
-      "minDelay": "1 hour and 16 minutes",
-      "maxDelay": "1 hour and 30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "IAH",
-      "type": "Departure Delay",
-      "reason": "WX:Wind",
-      "minDelay": "15 minutes",
-      "maxDelay": "29 minutes",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "30 minutes",
+      "maxDelay": "44 minutes",
       "trend": "Decreasing",
       "kind": "delay"
     },
@@ -174,18 +102,9 @@
       "airport": "RSW",
       "type": "Departure Delay",
       "reason": "VOL:Volume",
-      "minDelay": "1 hour and 31 minutes",
-      "maxDelay": "1 hour and 45 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "TEB",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "2 hours and 1 minute",
-      "maxDelay": "2 hours and 15 minutes",
-      "trend": "Increasing",
+      "minDelay": "1 hour",
+      "maxDelay": "1 hour and 14 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {

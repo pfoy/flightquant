@@ -1,5 +1,263 @@
 [
   {
+    "slug": "virgin-atlantic-faces-class-action-over-586-award-tax-labels",
+    "title": "Virgin Atlantic Faces Class Action Over $586 Award Tax Labels",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-28T00:15:42Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/virgin-atlantic-faces-class-action-over-586-award-tax-labels.jpg",
+    "imageAlt": "Virgin Atlantic Airbus aircraft at London Heathrow Airport",
+    "excerpt": "Two Flying Club members filed a proposed federal class action in Atlanta alleging Virgin Atlantic labeled its own carrier-imposed award surcharges as government taxes, eight years after a $30,000 DOT consent order over the same practice.",
+    "keyTakeaways": [
+      "Two passengers filed Lorina-Mills v. Virgin Atlantic Airways Limited in Atlanta federal court on Dec. 22, 2026, targeting how virginatlantic.com displayed cash charges on points bookings.",
+      "A June 2025 Boston-London Heathrow business-class award screenshot cited in reporting showed 29,000 points plus $586 labeled as 'tax,' compared with $111 in economy on the same flight, a $475 gap despite no U.K. Air Passenger Duty on U.S. departures.",
+      "The U.S. Department of Transportation fined Virgin Atlantic $30,000 in 2017 ($15,000 paid immediately) for labeling surcharges as 'Taxes' and 'Taxes and fees,' without ordering passenger refunds.",
+      "Virgin Atlantic removed the 'tax' label from individual award prices by April 2026 and added 'carrier charges' in fine print while lifting the cash cost on that 29,000-point business award by $115 to $701."
+    ],
+    "body": [
+      "Two Virgin Atlantic Flying Club members have filed a proposed federal class action in Atlanta alleging the airline again labeled its own cash surcharges as government taxes on award tickets, eight years after the U.S. Department of Transportation fined the carrier for the same display practice. The suit, Lorina-Mills v. Virgin Atlantic Airways Limited, was filed Dec. 22, 2026, according to View from the Wing.",
+      "The complaint focuses on how virginatlantic.com presented the cash co-pay on reward flights booked with Virgin Points. According to an investigation page published by plaintiffs' firm Emery Reddy, U.S. members who booked reward flights from mid-2025 through Feb. 4, 2026 saw the cash total displayed as 'tax' before purchase and did not see how much was actually a 'Carrier Imposed Surcharge (YQ)' kept by the airline until receiving a post-purchase confirmation email.",
+      "A screenshot published by One Mile at a Time on June 26, 2025 and cited by View from the Wing showed Virgin Atlantic Flight 12 from Boston to London Heathrow priced at 29,000 points plus $586 labeled as 'tax' in business class, versus $111 in 'tax' in economy on the same flight. That $475 spread appeared on an eastbound flight leaving the United States, where U.K. Air Passenger Duty does not apply because the tax is levied only on departures from the United Kingdom. Earlier screenshots from Oct. 30, 2024, when Virgin Atlantic rolled out dynamic award pricing, similarly listed $481 in 'tax' alongside 350,000 points for a one-way San Francisco-London business-class redemption.",
+      "The dispute echoes a 2017 DOT enforcement order stemming from a 2014 complaint by Harvard Business School researcher Ben Edelman. After Virgin Atlantic first listed surcharges under 'Taxes' and later switched the heading to 'Taxes and fees,' DOT ruled both labels violated its full-fare advertising rule and assessed a $30,000 penalty, requiring $15,000 up front and suspending the other $15,000 unless the carrier violated the order within a year. DOT did not require Virgin Atlantic to refund affected customers.",
+      "According to Emery Reddy's account cited by View from the Wing, Virgin Atlantic updated its website in February 2026 following a consumer complaint. By April 2026, the carrier had stripped the word 'tax' from individual award prices and added 'carrier charges' in fine print, while raising the cash charge on the 29,000-point business-class award by $115 to $701.",
+      "Plaintiffs still face a narrow legal path under federal aviation law. Because the Airline Deregulation Act broadly preempts state consumer-protection claims over airline pricing, the suit leans on breach-of-contract principles under the Supreme Court's American Airlines v. Wolens ruling, pointing to Section 5.3(a) of Virgin Atlantic's Conditions of Carriage, which requires the airline to state the amounts of each ticket price component when a customer buys a ticket."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Virgin Atlantic award cash charges cited in reporting. Sources: View from the Wing (Dec. 27, 2026), One Mile at a Time, and Emery Reddy.",
+          "headers": ["Route & Cabin", "Observed", "Points", "Cash Charge", "Displayed Label"],
+          "rows": [
+            ["SFO-LHR Business (1-way)", "Oct. 30, 2024", "350,000", "$481", "Tax"],
+            ["BOS-LHR Economy (VS12)", "June 26, 2025", "Award fare", "$111", "Tax"],
+            ["BOS-LHR Business (VS12)", "June 26, 2025", "29,000", "$586", "Tax"],
+            ["BOS-LHR Business (1-way)", "April 2026", "29,000", "$701", "Carrier charges (fine print)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Virgin Atlantic award surcharge labeling timeline",
+          "items": [
+            { "date": "2014", "title": "Formal DOT complaint filed", "detail": "Ben Edelman challenges Virgin Atlantic listing award surcharges under 'Taxes' and 'Taxes and fees'" },
+            { "date": "2017", "title": "DOT issues $30,000 consent order", "detail": "Virgin Atlantic pays $15,000 immediately with $15,000 suspended; no customer refunds ordered" },
+            { "date": "Oct. 30, 2024", "title": "Dynamic award pricing launches", "detail": "Screenshots show Virgin Atlantic again labeling award cash co-pays as 'tax'" },
+            {
+              "date": "Feb.-Apr. 2026",
+              "title": "Website wording revised",
+              "detail": "Following a consumer complaint, Virgin removes 'tax' from award prices and adds 'carrier charges' in fine print"
+            },
+            { "date": "Dec. 22, 2026", "title": "Atlanta class action filed", "detail": "Two Flying Club members file Lorina-Mills v. Virgin Atlantic Airways Limited seeking refunds" }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "It establishes a strong deterrent to future similar unlawful practices by Virgin Atlantic and other carriers.",
+          "attribution": "U.S. Department of Transportation",
+          "role": "2017 consent order, quoted by View from the Wing"
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Virgin Atlantic aircraft at London Heathrow, the U.K. destination on the Boston-London award flights cited in the Atlanta lawsuit.",
+          "caption": "Virgin Atlantic aircraft at London Heathrow, the U.K. destination on the Boston-London award flights cited in the Atlanta lawsuit.",
+          "source": "Mike Pennington / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Virgin_Atlantic_plane_at_Heathrow_-_geograph.org.uk_-_4589697.jpg",
+          "src": "/images/news/fig/virgin-atlantic-faces-class-action-over-586-award-tax-labels-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: Virgin Atlantic sued over award surcharge tax labels (Dec. 27, 2026)",
+        "url": "https://viewfromthewing.com/virgin-atlantic-was-fined-for-pocketing-money-it-called-taxes-it-did-it-again-and-passengers-are-suing-for-refunds/"
+      },
+      { "label": "Emery Reddy: Virgin Atlantic reward flight surcharge investigation", "url": "https://www.emeryreddy.com/blog/consumer-claims/virgin-atlantic-reward-flight-surcharge-investigation" }
+    ],
+    "imageCredit": {
+      "author": "Brian Robert Marshall",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Virgin_atlantic_Airbus,_Heathrow_Airport_-_geograph.org.uk_-_6272209.jpg"
+    }
+  },
+  {
+    "slug": "cathay-pacific-a350-1000-diverts-to-chengdu-after-six-holding-loops",
+    "title": "Cathay Pacific A350-1000 Diverts to Chengdu After Six Holding Loops",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T00:15:42Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/cathay-pacific-a350-1000-diverts-to-chengdu-after-six-holding-loops.jpg",
+    "imageAlt": "Cathay Pacific Airbus A350-1000 B-LXB, the aircraft that operated Flight CX257 on Dec. 27, 2026",
+    "excerpt": "Cathay Pacific Flight CX257 from Hong Kong to London Heathrow turned back near Lanzhou and circled Chengdu six times before landing safely at Shuangliu International Airport over a technical issue on Dec. 27.",
+    "keyTakeaways": [
+      "Cathay Pacific Flight CX257, an Airbus A350-1000 (registration B-LXB), departed Hong Kong at 8:34 a.m. local time on Dec. 27 for a scheduled 14-hour-20-minute flight to London Heathrow.",
+      "Flightradar24 data cited by AeroCorner showed the jet reversed course near Lanzhou in Gansu province around 11:20 a.m., roughly 370 miles north of Chengdu.",
+      "The aircraft flew holding loops west of Chengdu at about 21,700 feet for roughly 30 minutes, with Chinese media counting six circles and online footage appearing to show fuel jettisoning.",
+      "All passengers and crew landed safely at Chengdu Shuangliu around 1:02 p.m. local time, and Cathay Pacific arranged a replacement aircraft to return travelers to Hong Kong."
+    ],
+    "body": [
+      "Cathay Pacific Flight CX257, an Airbus A350-1000 bound from Hong Kong to London Heathrow, diverted to Chengdu Shuangliu International Airport on Sunday, Dec. 27, 2026 after the airline identified a technical issue. Cathay Pacific confirmed the precautionary landing and said all passengers and crew were safe, The Standard reported.",
+      "Flightradar24 tracking data reviewed by AeroCorner identified the aircraft as A350-1000 registration B-LXB. The jet departed Hong Kong International Airport at 8:34 a.m. local time for a scheduled 14-hour-20-minute trip due at London Heathrow at 3:00 p.m. London time. Roughly 40 minutes after passing over the Chengdu area at 34,000 feet, the crew turned back near Lanzhou in Gansu province at about 11:20 a.m., roughly 370 miles north of Chengdu.",
+      "Approaching Chengdu, the widebody entered a series of holding loops at about 21,700 feet west of the city for roughly 30 minutes starting around 12:14 p.m. Chinese media outlets counted six circles before the jet spiraled down to land, and videos circulating online appeared to show fuel being released during the hold, according to The Standard. Cathay Pacific has not stated whether the crew jettisoned fuel or disclosed the specific technical fault.",
+      "An early diversion on a 14-hour long-haul flight leaves a widebody well above its structural landing limit. Airbus lists the A350-1000's maximum takeoff weight at about 714,000 pounds (324 tonnes) and its maximum landing weight at about 520,000 pounds (236 tonnes), a 194,000-pound (88-tonne) gap that crews reduce by burning fuel in a hold or dumping fuel when equipped with a jettison system.",
+      "Flightradar24 recorded touchdown at Chengdu Shuangliu at about 1:02 p.m. local time, while Hong Kong media gave landing times between 1:01 p.m. and 1:14 p.m. According to on.cc via AeroCorner, airport fire engines stood by as the aircraft stopped, passengers disembarked into the terminal, and ground personnel inspected the area beneath one engine around 3:30 p.m. before emergency vehicles departed about 15 minutes later.",
+      "Cathay Pacific said the diversion followed standard procedures and that its engineering team was inspecting B-LXB in Chengdu. The airline apologized for the disruption and said it was arranging a replacement aircraft to fly passengers back to Hong Kong so they could continue their journeys."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Cathay Pacific Flight CX257 (B-LXB) diversion timeline on Dec. 27, 2026 (local HKG/CTU time). Sources: The Standard (Hong Kong) and AeroCorner from Flightradar24 and on.cc.",
+          "headers": ["Time (Local)", "Location / Altitude", "Event"],
+          "rows": [
+            ["08:34", "Hong Kong (HKG)", "Departs for London Heathrow (14h 20m scheduled)"],
+            ["~11:20", "Near Lanzhou, Gansu", "Turns back ~370 miles north of Chengdu"],
+            ["~12:14", "West of Chengdu (~21,700 ft)", "Begins ~30 min hold; 6 circles reported"],
+            ["~13:02", "Chengdu Shuangliu (CTU)", "Lands safely; fire engines stand by"],
+            ["~15:30", "Chengdu ramp", "Workers inspect area beneath one engine"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": { "text": "The safety of our customers and crew guides every decision we make.", "attribution": "Cathay Pacific", "role": "Statement to Hong Kong media, reported by AeroCorner" }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Chengdu Shuangliu International Airport Terminal 2, where Cathay Pacific Flight CX257 landed safely on Dec. 27 after circling six times.",
+          "caption": "Chengdu Shuangliu International Airport Terminal 2, where Cathay Pacific Flight CX257 landed safely on Dec. 27 after circling six times.",
+          "source": "Airportsimages / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chengdu_Shuangliu_Intl_Airport_Terminal_2_Exterior.jpg",
+          "src": "/images/news/fig/cathay-pacific-a350-1000-diverts-to-chengdu-after-six-holding-loops-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Standard (Hong Kong): Cathay flight from HK to London diverts to Chengdu over technical issue",
+        "url": "https://www.thestandard.com.hk/news/article/352413/Cathay-flight-from-HK-to-London-diverts-to-Chengdu-over-technical-issue"
+      },
+      { "label": "AeroCorner: CX257 Hong Kong-London diverts to Chengdu (Dec. 27, 2026)", "url": "https://aerocorner.com/news/cathay-pacific-cx257-hong-kong-london-chengdu-diversion/" }
+    ],
+    "imageCredit": {
+      "author": "Melv_L - MACASR",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cathay_Pacific_Airbus_A350-1000_B-LXB.jpg"
+    }
+  },
+  {
+    "slug": "chicago-closes-loop-real-id-supercenter-after-180000-applications",
+    "title": "Chicago Closes Loop REAL ID Supercenter After 180,000 Applications",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-28T00:15:42Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/chicago-closes-loop-real-id-supercenter-after-180000-applications.jpg",
+    "imageAlt": "Chicago O'Hare International Airport, where TSA enforces REAL ID checkpoint screening for Illinois flyers",
+    "excerpt": "Illinois permanently closes its downtown Chicago REAL ID Supercenter at 5 p.m. on Dec. 28 after processing more than 180,000 applications since March 2025, shifting walk-in flyers back to standard DMV offices.",
+    "keyTakeaways": [
+      "The Illinois Secretary of State's temporary REAL ID Supercenter at 191 N. Clark St. in downtown Chicago closes permanently at 5:00 p.m. CST on Monday, Dec. 28, 2026.",
+      "Opened in March 2025 two months before the May 7, 2025 federal TSA REAL ID deadline, the Loop facility processed more than 180,000 REAL IDs, up from more than 175,000 when closure plans were announced in late October.",
+      "Staff from 191 N. Clark St. are being reassigned to other Illinois DMV facilities, where residents can still apply in person with four required document categories.",
+      "The shutdown lands during heavy post-Christmas airport traffic, with TSA screening 2,732,629 passengers nationwide on Dec. 26 and charging a $45 identity-confirmation fee since Feb. 1, 2026 for flyers lacking a REAL ID or passport."
+    ],
+    "body": [
+      "Illinois is permanently closing its downtown Chicago REAL ID Supercenter at 5:00 p.m. CST on Monday, Dec. 28, 2026, ending a nearly 22-month emergency walk-in operation that processed more than 180,000 federally compliant IDs for travelers. The Illinois Secretary of State's office said application volumes have settled back to manageable levels, CBS News Chicago reported.",
+      "The state opened the dedicated center at 191 N. Clark St. in the Loop in March 2025, two months ahead of the May 7, 2025 federal enforcement date for the REAL ID Act. When Secretary of State Alexi Giannoulias first announced the year-end shutdown on Oct. 28, 2026, the center had already cleared more than 175,000 applications, meaning roughly 5,000 more residents used the downtown site in its final two months.",
+      "After 5:00 p.m. Monday, employees assigned to the Loop supercenter will be redistributed to standard Illinois Secretary of State DMV locations statewide. Illinois residents who still need a REAL ID must apply in person at a regular DMV office and bring documentation covering identity and legal status, a full Social Security number, two proofs of Illinois residency, and a signature.",
+      "For Chicago-area flyers passing through O'Hare and Midway, the compliance stakes have climbed in 2026. Since Feb. 1, 2026, domestic travelers who arrive at TSA airport security checkpoints without a REAL ID or another accepted credential such as a U.S. passport have had to pay a $45 fee to confirm their identity, according to CBS News Chicago.",
+      "The supercenter closes right in the middle of the year-end airport surge. Official TSA checkpoint data tracked by FlightQuant show 2,732,629 passengers screened nationwide on Saturday, Dec. 26, 2026 (-2.57% versus 2,804,814 on the comparable Saturday a year earlier), with daily screenings averaging 2,529,913 across the seven days from Dec. 20 through Dec. 26."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Chicago REAL ID Supercenter and federal enforcement milestones",
+          "items": [
+            { "date": "March 2025", "title": "Loop supercenter opens", "detail": "Illinois opens walk-in facility at 191 N. Clark St. ahead of federal enforcement" },
+            { "date": "May 7, 2025", "title": "TSA REAL ID enforcement begins", "detail": "REAL ID or passport required at U.S. airport security checkpoints" },
+            { "date": "Feb. 1, 2026", "title": "$45 TSA identity-confirmation fee starts", "detail": "Flyers without a REAL ID or passport face a $45 checkpoint verification fee" },
+            { "date": "Oct. 28, 2026", "title": "Year-end closure announced", "detail": "Office passes 175,000 REAL IDs processed as demand stabilizes" },
+            { "date": "Dec. 28, 2026 (5 p.m.)", "title": "191 N. Clark St. closes permanently", "detail": "More than 180,000 REAL IDs issued; staff shift to standard Illinois DMV offices" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Documents required in person for an Illinois REAL ID after the Loop supercenter closes. Source: Illinois Secretary of State via CBS News Chicago (Dec. 27, 2026).",
+          "headers": ["Requirement", "Accepted Examples"],
+          "rows": [
+            [
+              "Identity / legal status",
+              "U.S. birth certificate, U.S. passport, naturalization certificate, or approved I-94/green card"
+            ],
+            ["Full Social Security number", "Social Security card, W-2, or pay stub showing full SSN"],
+            [
+              "Two residency proofs",
+              "Utility bill, lease, deed/title, or bank statement with full name"
+            ],
+            [
+              "Signature proof",
+              "Signed credit/debit card, canceled check, or current state license/ID"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The REAL ID Supercenter is an example of what government can accomplish when we recognize a challenge and act decisively to put people first.",
+          "attribution": "Alexi Giannoulias",
+          "role": "Illinois Secretary of State"
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "U.S. TSA daily checkpoint screenings, Dec. 20-26, 2026 (millions)",
+          "categories": ["Dec. 20", "Dec. 21", "Dec. 22", "Dec. 23", "Dec. 24", "Dec. 25", "Dec. 26"],
+          "series": [
+            {
+              "name": "2026 daily screenings",
+              "data": [2.63, 2.636, 2.768, 2.855, 2.11, 1.979, 2.733]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: TSA daily checkpoint passenger volumes via FlightQuant (tsa_daily.json). Seven-day average: 2.53M passengers/day."
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBS News Chicago: REAL ID supercenter in downtown Chicago to close Monday (Dec. 27, 2026)",
+        "url": "https://www.cbsnews.com/chicago/news/real-id-supercenter-downtown-chicago-close-monday/"
+      },
+      {
+        "label": "CBS News Chicago: Chicago REAL ID supercenter in the Loop to close at end of December (Oct. 28, 2026)",
+        "url": "https://www.cbsnews.com/chicago/news/chicago-real-id-supercenter-in-the-loop-to-close-at-end-of-december/"
+      },
+      { "label": "Secret Chicago: Chicago REAL ID Supercenter closure details", "url": "https://secretchicago.com/chicago-real-id-supercenter-closure-2026/" }
+    ],
+    "imageCredit": {
+      "author": "Archangel12",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicago_OHare_International_Airport_(10712969245).jpg"
+    }
+  },
+  {
     "slug": "faa-logs-18-return-rush-delay-programs-as-aspen-max-hits-9-5-hours",
     "title": "FAA Logs 18 Return-Rush Delay Programs as Aspen Max Hits 9.5 Hours",
     "category": "Airports & Operations",
