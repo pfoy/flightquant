@@ -737,14 +737,14 @@
   },
   {
     "slug": "faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon",
-    "title": "FAA Bans U.S. Airlines From Cuban Airspace Until Monday Afternoon",
+    "title": "FAA Extends Ban on U.S. Airlines in Cuban Airspace to Tuesday Morning",
     "category": "Airports & Operations",
     "publishedAt": "2026-12-28T09:18:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airports & Operations Desk",
     "image": "/images/news/faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon.jpg",
     "imageAlt": "Terminal 3 at Jose Marti International Airport in Havana, Cuba",
-    "excerpt": "The Federal Aviation Administration prohibited U.S. airlines from entering Cuban airspace until Monday afternoon over risks from ongoing military activity after President Donald Trump announced early-morning strikes on Havana.",
+    "excerpt": "The Federal Aviation Administration prohibited U.S. airlines from entering Cuban airspace initially until Monday afternoon, then extended it to 9 a.m. Tuesday, over risks from ongoing military activity after President Donald Trump announced early-morning strikes on Havana.",
     "keyTakeaways": [
       "The FAA issued an emergency Notice to Airmen (NOTAM) around 2 a.m. ET on Monday, Dec. 28, barring U.S. airlines from Cuban airspace until Monday afternoon due to safety-of-flight risks associated with ongoing military activity.",
       "Flight tracking reported by Paddle Your Own Kanoo showed at least three U.S. commercial flights (United UA1703, United UA278, and JetBlue B6-759) still overflying Cuba after President Donald Trump posted confirmation of the strikes.",
@@ -832,6 +832,14 @@
       {
         "label": "FAA ATCSCC Advisory 062: Operations plan (Dec. 28, 2026)",
         "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=62&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20062&titleDate=12/28/2026"
+      },
+      {
+        "label": "NBC News: Live updates, FAA extends Cuban airspace restrictions to 9 a.m. tomorrow (Dec. 28, 2026)",
+        "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
+      },
+      {
+        "label": "CBS News: American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
       }
     ],
     "imageCredit": {
@@ -848,6 +856,10 @@
       {
         "date": "2026-12-28",
         "text": "American Airlines, the largest U.S. carrier to Cuba, canceled all 24 of its flights between the U.S. and Cuba on Monday, CNBC and CBS Miami reported; American said it is \"closely monitoring the Cuban airspace closure issued by the FAA\" and waived change fees for trips to and from Cuba, Tulum and Ocho Rios, with free rebooking for travel between Dec. 28 and 31, according to CNBC and Aviacionline. Southwest canceled its Tampa-Havana round trip, flights 3952 and 3953, Aviacionline reported. Miami International Airport said flights between MIA and Cuba were canceled Monday morning and that other flights were delayed by the FAA restrictions, which \"have also resulted in baggage delivery delays and longer wait times for passengers rebooking flights\"; the airport opened its North Terminal Auditorium to stranded travelers, CBS Miami reported. The FAA added an airspace flow program, FCA013, for 10 a.m. to 2:59 p.m. ET, metering affected flights at 20 an hour; its 8:33 a.m. ET advisory listed an average delay of 143 minutes and a maximum of 359, and the FAA's 7:38 a.m. plan tied the expected volume to the Havana FIR NOTAM. Lufthansa Group stopped overflying Cuba for at least 24 hours, and an EASA conflict-zone bulletin (CZIB-2026-10) advising against operating in the Havana FIR runs to Jan. 4, Aviacionline reported. As of mid-morning ET, neither airline had said when Cuba service would resume; the FAA NOTAM was set to end at 2 p.m. ET."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "The FAA extended its ban on U.S. flights in Cuban airspace past the original 2 p.m. ET end. NBC News reported shortly after 11:30 a.m. ET that the agency said the restriction now runs until 9 a.m. Tuesday, Dec. 29. Delta canceled Monday's round trip between Miami and Havana, the only daily flight it operates to Cuba, and said its other flights \"are being routed around the closed airspace, which may result in longer flight times and some delays in the Caribbean,\" according to CBS News; citing FlightAware, CBS said about 188 Miami flights had been canceled and 200 delayed as of 11:40 a.m. ET, and that 14 flights bound for Havana's José Martí airport, nearly 80%, had been canceled."
       }
     ]
   },
@@ -25213,6 +25225,15 @@
       {
         "label": "Boston Globe: More than 175 flights canceled at Logan Airport as region braces for nor'easter (Dec. 28, 2026)",
         "url": "https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 090: Operations plan (Dec. 28, 2026, 16:37 UTC)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=90&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20090&titleDate=12/28/2026"
+      },
+      { "label": "The Weather Channel: Nor'easter hammers the East Coast, live updates (Dec. 28, 2026)", "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates" },
+      {
+        "label": "CBS Philadelphia: Nor'easter storm leads to flight cancellations, flood alerts, power outages in Philadelphia area (Dec. 28, 2026)",
+        "url": "https://www.cbsnews.com/philadelphia/news/noreaster-philly-flight-cancellations-flood-warning-weather/"
       }
     ],
     "imageCredit": {
@@ -25225,6 +25246,10 @@
       {
         "date": "2026-12-28",
         "text": "The ground stops had not materialized by mid-morning. At 7:38 a.m. ET the FAA's revised operations plan (Advisory 062) cut the Northeast and Mid-Atlantic programs from probable to possible and pushed back the Boston and Reagan National start times, saying \"arrival demand this morning is lower than expected\"; it now lists a ground stop or delay program as possible at Philadelphia after 9 a.m., Reagan National after noon and Boston after 1 p.m. ET, and at JFK, LaGuardia and Newark until 6 p.m. A separate advisory (059) warned of arrival delays and airborne holding of up to 30 minutes into the D.C., New York and Boston airports through 9 p.m. ET because of low ceilings and wind. At 9:12 a.m. ET the FAA's national airspace status page listed no ground stops or delay programs at any Northeast airport; the only ground delay programs were at San Francisco (wind, averaging 1 hour 30 minutes) and the Colorado ski airports at Aspen and Hayden. Airlines had already trimmed schedules: more than 175 flights at Boston Logan were canceled and almost 50 delayed as of 7:30 a.m., the Boston Globe reported, citing FlightAware. Cape Air said it was canceling all of its Northeast flights, with rebooking through Jan. 5, and American added a waiver for eligible Boston passengers, the Globe reported. Massport told the paper that \"weather is impacting a number of flights here in Boston and across the Northeast\" and urged passengers to check with their airline before heading to the airport."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "By midday the FAA was still holding off on Northeast programs. Its 11:37 a.m. ET operations plan (Advisory 090) said \"the Northeast continues to be in a good posture with the weather constraints,\" removed Reagan National's terminal initiatives from the plan and pushed the remaining possible ground stops or delay programs later: Boston after 1 p.m., Newark after 2 p.m., a Dulles ground stop after 3 p.m., JFK and LaGuardia after 4 p.m. and Philadelphia after 5 p.m. ET. At 12:43 p.m. ET the FAA's national airspace status feed still listed no ground stop or ground delay program at any Northeast airport. Cancellations kept climbing anyway: as of 11:59 a.m. ET, The Weather Channel reported more than 930 U.S. flights canceled and 2,600 delayed for the day, with more than 180 cancellations at LaGuardia, citing FlightAware, plus nearly as many at Boston Logan, more than 120 at JFK and more than 65 each at Reagan National and Baltimore/Washington. In Philadelphia, CBS Philadelphia reported 78 cancellations and 106 delays at PHL in an update posted at 11:56 a.m., citing FlightAware."
       }
     ]
   },
@@ -25614,5 +25639,61 @@
       }
     ],
     "imageCredit": { "author": "sarvajanik", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pakyong_Airport.jpg" }
+  },
+  {
+    "slug": "american-flight-1700-returns-to-dfw-after-737-landing-gear-fails-to-retract",
+    "title": "American Flight 1700 Returns to DFW After 737 Landing Gear Fails to Retract",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T17:46:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/american-flight-1700-returns-to-dfw-after-737-landing-gear-fails-to-retract.jpg",
+    "imageAlt": "American Airlines Boeing 737-800 N962NN departing Dallas/Fort Worth International Airport in October 2019, a sister aircraft of N880NN, the 737-800 that operated Flight 1700",
+    "imageCredit": {
+      "author": "Alan Wilson",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N962NN_@_DFW,_2019-10-23.jpg"
+    },
+    "excerpt": "An American Airlines Boeing 737-800 bound for Newark declared an emergency shortly after leaving Dallas/Fort Worth on the morning of December 28 when its landing gear would not come up. Flight 1700 circled below 3,700 feet and landed back on Runway 17R at 8:16 a.m. Central. No injuries were reported and the Newark flight was cancelled.",
+    "keyTakeaways": [
+      "American Flight 1700, a Boeing 737-800 registered N880NN, took off from DFW for Newark at 7:37 a.m. Central on Monday, December 28, according to AirLive and Contrail.",
+      "About 10 minutes after takeoff the crew declared an emergency, reported that the landing gear would not retract and asked for fire and rescue crews to stand by, AirLive reported.",
+      "The jet stayed below 3,700 feet and landed back on Runway 17R at 8:16 a.m. Central, 38 minutes after takeoff by AirLive's count. No injuries were reported.",
+      "The Newark flight was cancelled. American had not commented publicly or said what caused the gear problem as of Monday, Contrail reported."
+    ],
+    "body": [
+      "An American Airlines Boeing 737-800 declared an emergency and returned to Dallas/Fort Worth International Airport (DFW) on the morning of Monday, December 28, after its landing gear would not retract following takeoff. American Flight 1700 was headed to Newark Liberty International Airport. It landed safely back at DFW, and no injuries were reported, according to the aviation news site AirLive, which first reported the incident.",
+      "The flight pushed back from gate D34 at 7:22 a.m. Central, 15 minutes behind its 7:07 a.m. schedule, and took off from Runway 17R at 7:37 a.m., according to AirLive and to Contrail, a traveler-focused aviation news site that cited FlightAware tracking data. The aircraft was N880NN, a 737-800 that first flew on November 15, 2011, making it about 15 years old, AirLive reported.",
+      "About 10 minutes into the flight, the crew declared an emergency and set the 7700 transponder code, AirLive reported. The pilots said the landing gear would not come up, asked to return to Dallas and requested that airport fire and rescue crews stand by. Contrail, citing ACARS data posted through Airframes, said the crew gave an expected return time of 7:58 a.m. Central.",
+      "With the gear stuck down, the jet did not climb toward cruise altitude. It stayed below 3,700 feet and flew a wide loop east and north of Dallas while the crew worked through the problem, according to both outlets. It then lined up for the airport and landed on Runway 17R at 8:16 a.m. Central with the gear down, 38 minutes after takeoff by AirLive's count.",
+      "The Newark flight did not continue. FlightAware listed it as diverted and cancelled, according to Contrail, and AirLive also reported the cancellation. Flight 1700 had been due into Newark at 11:33 a.m. Eastern. Contrail said tracking data showed no replacement flight shortly after landing, and that American had not confirmed whether Flight 1700 passengers would be moved to its next DFW-Newark departure, Flight 1951, scheduled at 12:02 p.m. Central.",
+      "American had not made a public statement about the incident as of Monday morning, Contrail reported, and neither outlet reported a cause for the gear problem. Under the Department of Transportation's refund rule, passengers on a cancelled flight who turn down the alternatives the airline offers are owed a refund, due within 7 business days for credit card purchases and 20 calendar days for other payment methods."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "Timeline of American Flight 1700, Dallas/Fort Worth to Newark, Dec. 28, 2026 (Central time). Sources: AirLive; Contrail, citing FlightAware and ACARS data via Airframes.",
+          "headers": ["Time (CT)", "Event"],
+          "rows": [
+            ["7:07 a.m.", "Scheduled departure"],
+            ["7:22 a.m.", "Pushback from gate D34"],
+            ["7:37 a.m.", "Takeoff from Runway 17R"],
+            ["About 7:47 a.m.", "Emergency declared; gear will not retract"],
+            ["8:16 a.m.", "Lands on Runway 17R with gear down"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "AirLive: American Airlines Boeing 737 declares emergency and returns to Dallas after its landing gear refuses to retract",
+        "url": "https://airlive.net/emergency/2026/12/28/american-airlines-boeing-737-declares-emergency-and-returns-to-dallas-after-its-landing-gear-refuses-to-retract/"
+      },
+      { "label": "Contrail: Gear Trouble Sends American Flight 1700 Back to Dallas", "url": "https://www.thecontrail.org/american-airlines-flight-1700-dallas-newark-landing-gear-return-dec-2026/" },
+      { "label": "U.S. DOT: Automatic refund rule, 14 CFR Part 260", "url": "https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-260" }
+    ]
   }
 ]
