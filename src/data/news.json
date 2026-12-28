@@ -497,7 +497,23 @@
         "label": "Anadolu Agency: US aviation regulator bans US airlines from Havana flight information region",
         "url": "https://aa.com.tr/en/americas/us-aviation-regulator-bans-us-airlines-from-havana-flight-information-region/4173252"
       },
-      { "label": "UK Foreign, Commonwealth & Development Office: Cuba travel advice", "url": "https://www.gov.uk/foreign-travel-advice/cuba" }
+      { "label": "UK Foreign, Commonwealth & Development Office: Cuba travel advice", "url": "https://www.gov.uk/foreign-travel-advice/cuba" },
+      { "label": "CNBC: Cuba flights halted after U.S. attack (Dec. 28, 2026)", "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html" },
+      { "label": "CBS Miami: Live updates on U.S. military action in Cuba (Dec. 28, 2026)", "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/" },
+      { "label": "WSVN 7News: MIA cancels all flights to and from Cuba following US airstrikes (Dec. 28, 2026)", "url": "https://wsvn.com/news/us-world/mia-cancels-cuba-flights/" },
+      { "label": "NBC6 Miami: Flights between MIA and Cuba cancelled, officials say", "url": "https://www.nbcmiami.com/news/local/flights-between-mia-and-cuba-cancelled-officials-say/3904776/" },
+      {
+        "label": "Aviacionline: Flights to Cuba cancelled and rescheduled after US military operation in Havana (Dec. 28, 2026)",
+        "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/central-america-and-caribbean/caribbean/flights-to-cuba-cancelled-and-rescheduled-after-us-military-operation-in-havana_a6b325d865854ea63b1483a85"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 067: FCA013 airspace flow program (Dec. 28, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=67&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20067&titleDate=12/28/2026"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 062: Operations plan (Dec. 28, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=62&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20062&titleDate=12/28/2026"
+      }
     ],
     "imageCredit": {
       "author": "Tacorontey",
@@ -509,6 +525,10 @@
       {
         "date": "2026-12-28",
         "text": "The FAA emergency NOTAM covers all altitudes in the Havana Flight Information Region from 0700 GMT to 1900 GMT on Monday, Dec. 28, applying to U.S. air carriers, commercial operators, FAA-certificated airmen, and U.S.-registered civil aircraft except those operated by foreign carriers, according to Anadolu Agency. Separately, the UK Foreign, Commonwealth & Development Office updated its official travel advice on Dec. 28 to advise against all but essential travel to Cuba following the U.S. military strikes in Havana."
+      },
+      {
+        "date": "2026-12-28",
+        "text": "American Airlines, the largest U.S. carrier to Cuba, canceled all 24 of its flights between the U.S. and Cuba on Monday, CNBC and CBS Miami reported; American said it is \"closely monitoring the Cuban airspace closure issued by the FAA\" and waived change fees for trips to and from Cuba, Tulum and Ocho Rios, with free rebooking for travel between Dec. 28 and 31, according to CNBC and Aviacionline. Southwest canceled its Tampa-Havana round trip, flights 3952 and 3953, Aviacionline reported. Miami International Airport said flights between MIA and Cuba were canceled Monday morning and that other flights were delayed by the FAA restrictions, which \"have also resulted in baggage delivery delays and longer wait times for passengers rebooking flights\"; the airport opened its North Terminal Auditorium to stranded travelers, CBS Miami reported. The FAA added an airspace flow program, FCA013, for 10 a.m. to 2:59 p.m. ET, metering affected flights at 20 an hour; its 8:33 a.m. ET advisory listed an average delay of 143 minutes and a maximum of 359, and the FAA's 7:38 a.m. plan tied the expected volume to the Havana FIR NOTAM. Lufthansa Group stopped overflying Cuba for at least 24 hours, and an EASA conflict-zone bulletin (CZIB-2026-10) advising against operating in the Havana FIR runs to Jan. 4, Aviacionline reported. As of mid-morning ET, neither airline had said when Cuba service would resume; the FAA NOTAM was set to end at 2 p.m. ET."
       }
     ]
   },
@@ -24862,6 +24882,18 @@
       {
         "label": "FlightQuant: JetBlue waives change fees at 11 Northeast airports ahead of storm",
         "url": "https://flightquant.com/news/jetblue-waives-change-fees-at-11-northeast-airports-ahead-of-storm/"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 062: Operations plan (Dec. 28, 2026, 12:38 UTC)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=62&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20062&titleDate=12/28/2026"
+      },
+      {
+        "label": "FAA ATCSCC Advisory 059: ZDC, ZNY, ZBW airport arrival delays (Dec. 28, 2026)",
+        "url": "https://www.fly.faa.gov/adv/adv_otherdis.jsp?advn=59&adv_date=12282026&facId=ATCSCC&title=ATCSCC%20ADVZY%20059&titleDate=12/28/2026"
+      },
+      {
+        "label": "Boston Globe: More than 175 flights canceled at Logan Airport as region braces for nor'easter (Dec. 28, 2026)",
+        "url": "https://www.bostonglobe.com/2026/12/28/metro/noreaster-boston-logan-flights-noreaster/"
       }
     ],
     "imageCredit": {
@@ -24869,6 +24901,94 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Eagle_Embraer_170_N855RW_pushback_at_Boston_January_2026.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-28",
+        "text": "The ground stops had not materialized by mid-morning. At 7:38 a.m. ET the FAA's revised operations plan (Advisory 062) cut the Northeast and Mid-Atlantic programs from probable to possible and pushed back the Boston and Reagan National start times, saying \"arrival demand this morning is lower than expected\"; it now lists a ground stop or delay program as possible at Philadelphia after 9 a.m., Reagan National after noon and Boston after 1 p.m. ET, and at JFK, LaGuardia and Newark until 6 p.m. A separate advisory (059) warned of arrival delays and airborne holding of up to 30 minutes into the D.C., New York and Boston airports through 9 p.m. ET because of low ceilings and wind. At 9:12 a.m. ET the FAA's national airspace status page listed no ground stops or delay programs at any Northeast airport; the only ground delay programs were at San Francisco (wind, averaging 1 hour 30 minutes) and the Colorado ski airports at Aspen and Hayden. Airlines had already trimmed schedules: more than 175 flights at Boston Logan were canceled and almost 50 delayed as of 7:30 a.m., the Boston Globe reported, citing FlightAware. Cape Air said it was canceling all of its Northeast flights, with rebooking through Jan. 5, and American added a waiver for eligible Boston passengers, the Globe reported. Massport told the paper that \"weather is impacting a number of flights here in Boston and across the Northeast\" and urged passengers to check with their airline before heading to the airport."
+      }
+    ]
+  },
+  {
+    "slug": "indias-aviation-minister-says-talks-continue-on-60-free-airline-seat-rule",
+    "title": "India's Aviation Minister Says Talks Continue on 60% Free Airline Seat Rule",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-28T14:18:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/indias-aviation-minister-says-talks-continue-on-60-free-airline-seat-rule.jpg",
+    "imageAlt": "Rows of blue three-and-three economy seats along the aisle of an IndiGo Airbus A320 cabin, with passengers seated, photographed from the rear of the cabin",
+    "excerpt": "Civil Aviation Minister K. Rammohan Naidu told the Rajya Sabha on Dec. 28 that the ministry is still in discussion with airlines on how to keep 60% of seats free of seat-selection charges, a directive issued in March 2026 and put on hold weeks later after airline objections.",
+    "keyTakeaways": [
+      "Answering Rajya Sabha member Raghav Chadha in the Rajya Sabha on Monday, Dec. 28, Naidu said domestic airlines have been directed to keep 60% of seats free of seat-selection charges, spread across window, aisle and middle seats.",
+      "Naidu said the ministry is still in discussion with airlines and building a mechanism, citing different aircraft types, airline seating policies and a limited fleet; reports of his answer give no timeframe.",
+      "The Civil Aviation Ministry first ordered the 60% rule through the DGCA on March 18, 2026, up from about 20% of seats offered free, according to Skift; it was due to take effect April 20.",
+      "After Air India, IndiGo and SpiceJet objected, the ministry put the rule on hold in early April, Skift reported. Chadha also asked about families on the same booking; Naidu said airlines have internal policies to seat them together."
+    ],
+    "body": [
+      "India's civil aviation minister told Parliament on Monday, Dec. 28, that the government is still working out how airlines will keep 60% of their seats free of seat-selection charges, nine months after the ministry first ordered the change and then set it aside. Minister Kinjarapu Rammohan Naidu was answering Rajya Sabha member Raghav Chadha, according to IANS reporting carried by The Hans India and a report by NationPress.",
+      "Naidu told the upper house that domestic airlines have been directed to keep 60% of seats free of seat-selection charges, spread across window, aisle and middle categories, NationPress reported. He said every ticketed passenger is entitled to a seat and that a charge applies only when a traveler asks for a specific one. But he described the system as unfinished: \"We are still in discussion with the airlines to ensure that a wide variety of seats are kept free,\" he said, adding that the ministry is working to set up a proper mechanism. He cited different aircraft types, each airline's own seating policy and a limited fleet as reasons a uniform system is still in progress, and neither report gives a date for it to take full effect.",
+      "Chadha said India has become the world's third-largest domestic aviation market largely because of affordability, according to NationPress. He said charging for premium seats such as the front row, extra legroom or exit rows is reasonable, but objected to fees for ordinary seats with no added features. He welcomed the 60% directive and asked how it is being enforced, and whether airlines seat families booked on the same PNR together. Naidu replied that \"all airlines have an internal policy\" to seat such families together, The Hans India reported.",
+      "The rule has a short history. On March 18, 2026, the Ministry of Civil Aviation directed airlines to make at least 60% of seats on every flight available free of charge, in an order issued through the Directorate General of Civil Aviation (DGCA), Business Today reported. The same package said passengers on one PNR should be seated together, preferably in adjacent seats, and told airlines to display passenger rights for delays, cancellations and denied boarding, including in regional languages. Naidu summed it up on X as \"60 per cent seats free of charge, assured seating together for families,\" The Pioneer reported.",
+      "Airlines pushed back within days. Air India, IndiGo and SpiceJet objected, and the Federation of Indian Airlines asked the ministry to withdraw the order, Skift reported on March 23, citing PTI. The group said the change would lift free seat selection from about 20% of seats to 60% and warned that \"all passengers, including those who may not wish to preselect seats, will end up paying higher fares.\" In early April the ministry put the rule on hold after the protests, Skift reported on April 6; it had been due to take effect on April 20.",
+      "Reports of Monday's exchange do not say whether that suspension has been lifted or when the 60% requirement will be enforced. For now, travelers on Indian domestic flights should expect seat-selection fees to work as they do today: check which seats are offered free at booking or web check-in, and note that DGCA rules separately require young children to be seated with at least one parent or guardian at no extra charge, a mandate the regulator issued in April 2024, according to The Pioneer."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We are still in discussion with the airlines to ensure that a wide variety of seats are kept free",
+          "attribution": "Kinjarapu Rammohan Naidu",
+          "role": "Minister of Civil Aviation, India, in the Rajya Sabha, Dec. 28, 2026 (as reported by NationPress)"
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "India's 60% free-seat rule: key dates",
+          "items": [
+            { "date": "Mar. 18, 2026", "title": "Ministry orders 60% of seats free", "detail": "Issued through the DGCA, with same-PNR family seating (Business Today)." },
+            { "date": "Mar. 23, 2026", "title": "Airlines object", "detail": "Federation of Indian Airlines asks the ministry to withdraw the order (Skift, citing PTI)." },
+            { "date": "Early Apr. 2026", "title": "Rule put on hold", "detail": "Ministry sets the policy aside after airline protests (Skift, Apr. 6)." },
+            { "date": "Apr. 20, 2026", "title": "Original start date", "detail": "Date the rule was due to take effect (Skift)." },
+            { "date": "Dec. 28, 2026", "title": "Minister: talks continue", "detail": "Naidu tells the Rajya Sabha a mechanism is still being worked out; no timeframe." }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "What the March 18, 2026 directive asked of Indian airlines. Sources: Business Today and The Pioneer (Mar. 18-19, 2026); Skift (Mar. 23 and Apr. 6, 2026); NationPress (Dec. 28, 2026).",
+          "headers": ["Item", "Before", "Directive"],
+          "rows": [
+            ["Seats free of selection fee", "About 20%", "At least 60%"],
+            ["Spread of free seats", "Often middle seats at the back", "Window, aisle and middle"],
+            ["Family on one PNR", "Airline internal policy", "Seated together, preferably adjacent"],
+            ["Status on Dec. 28, 2026", "On hold since April (Skift)", "Minister says talks with airlines continue"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Hans India (IANS): Raghav Chadha raises flight seat-selection charges; Aviation Minister says govt working on 60 pc free-seat rule (Dec. 28, 2026)",
+        "url": "https://www.thehansindia.com/news/national/rs-raghav-chadha-raises-flight-seat-selection-charges-aviation-minister-says-govt-working-on-60-pc-free-seat-rule-1156800"
+      },
+      {
+        "label": "NationPress: Seat-selection fees: Naidu says 60% flight seats to be free (Dec. 28, 2026)",
+        "url": "https://www.nationpress.com/national/60percent-flight-seats-to-be-free-of-selection-fees"
+      },
+      {
+        "label": "Business Today: Govt caps airline seat selection fees, MoCA orders 60% seats to be allocated free of cost (Mar. 18, 2026)",
+        "url": "https://www.businesstoday.in/latest/corporate/story/govt-caps-airline-seat-selection-fees-moca-orders-60-seats-to-be-allocated-free-of-cost-521076-2026-03-18"
+      },
+      { "label": "The Pioneer: Ensure 60% seats free, airlines told (Mar. 19, 2026)", "url": "https://dailypioneer.com/news/ensure-60-seats-free-airlines-told" },
+      { "label": "Skift: Indian airlines object to free seat selection policy (Mar. 23, 2026)", "url": "https://skift.com/2026/03/23/indian-airlines-government-free-seat-selection-policy/" },
+      {
+        "label": "Skift: India puts on hold new policy making flight seat selection free (Apr. 6, 2026)",
+        "url": "https://skift.com/2026/04/06/india-puts-on-hold-new-policy-making-flight-seat-selection-free/"
+      }
+    ],
+    "imageCredit": { "author": "User:Jer.dv", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndiGo_A320_Interior.jpg" }
   }
 ]
