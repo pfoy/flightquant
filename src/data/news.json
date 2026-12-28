@@ -73,6 +73,16 @@
           ],
           "footnote": "Source: Breeze Airways January 2027 schedule reported by Simple Flying. All routes operated with 137-seat Airbus A220-300 aircraft."
         }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Breeze Airways Airbus A220-300 (N204BZ). All seven January 2027 routes will be operated with the carrier's 137-seat A220-300 fleet.",
+          "caption": "Breeze Airways Airbus A220-300 (N204BZ). All seven January 2027 routes will be operated with the carrier's 137-seat A220-300 fleet.",
+          "source": "Charles / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:N204BZ_@_LAX,_2024-12-09.jpg",
+          "src": "/images/news/fig/breeze-airways-launches-7-a220-300-routes-to-florida-mexico-and-punta-cana-4.jpg"
+        }
       }
     ],
     "sources": [
@@ -137,12 +147,28 @@
             ]
           ]
         }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "STARLUX and EVA Air widebodies at Taiwan Taoyuan International Airport Terminal 2, where one of the two new priority security entrances opens Dec. 31.",
+          "caption": "STARLUX and EVA Air widebodies at Taiwan Taoyuan International Airport Terminal 2, where one of the two new priority security entrances opens Dec. 31.",
+          "source": "Junyu-K / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:202609_A_STARLUX_Airbus_airliner_and_an_EVA_Air_Boeing.jpg",
+          "src": "/images/news/fig/taiwan-taoyuan-airport-starts-32-day-priority-security-trial-for-premium-flyers-3.jpg"
+        }
       }
     ],
     "sources": [
       { "label": "Airways Magazine: Taiwan Taoyuan Airport premium priority security trial", "url": "https://www.airwaysmag.com/new-post/taoyuan-airport-premium-priority-security-trial" },
       { "label": "Taiwan Taoyuan International Airport: Official news portal", "url": "https://www.taoyuan-airport.com/news?lang=en" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "Heeheemalu",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Terminal_1_and_Control_Tower,_Taiwan_Taoyuan_International_Airport_20230708.jpg"
+    }
   },
   {
     "slug": "lao-airlines-reaffirms-comac-c909-leasing-pact-while-49-percent-stake-stalls",
@@ -152,7 +178,7 @@
     "readTime": "4 min read",
     "author": "FlightQuant Fleet & Orders Desk",
     "image": "/images/news/lao-airlines-reaffirms-comac-c909-leasing-pact-while-49-percent-stake-stalls.jpg",
-    "imageAlt": "Lao Airlines aircraft parked on the ramp at Luang Prabang Airport in Laos",
+    "imageAlt": "Lao Airlines aircraft on the ramp at Luang Prabang Airport in Laos",
     "excerpt": "Lao Airlines renewed its aircraft leasing and support partnership with COMAC on Dec. 28 as it prepares to return a second 90-seat C909 to service in January, though a proposed 49% equity sale remains unconfirmed.",
     "keyTakeaways": [
       "Lao Airlines reaffirmed cooperation with COMAC covering aircraft supply, leasing, operational efficiency and staff training on Dec. 28, according to the Vientiane Times and Airways Magazine.",
@@ -195,12 +221,28 @@
             ["Reform window", "Draft state-enterprise reform plan covers 2026-2030"]
           ]
         }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "A COMAC ARJ21 regional jet, rebranded as the C909, the 90-seat model leased and operated by Lao Airlines.",
+          "caption": "A COMAC ARJ21 regional jet, rebranded as the C909, the 90-seat model leased and operated by Lao Airlines.",
+          "source": "Kentaro Iemoto from Tokyo, Japan / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:COMAC_ARJ21_(4339941455).jpg",
+          "src": "/images/news/fig/lao-airlines-reaffirms-comac-c909-leasing-pact-while-49-percent-stake-stalls-3.jpg"
+        }
       }
     ],
     "sources": [
       { "label": "Airways Magazine: Lao Airlines reaffirms COMAC partnership amid restructuring", "url": "https://www.airwaysmag.com/new-post/lao-airlines-comac-partnership-restructuring" },
       { "label": "Vientiane Times: News portal", "url": "https://www.vientianetimes.org.la/" }
-    ]
+    ],
+    "imageCredit": {
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Luang-Prabang_Laos_Lao-Airlines-at-Luang-Prabang-Airport-01.jpg"
+    }
   },
   {
     "slug": "jin-air-launches-daily-seoul-ho-chi-minh-flights-lifting-hanjin-to-51-percent",

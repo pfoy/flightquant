@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-28T18:10:12Z",
-  "faaUpdateTime": "Mon Dec 28 18:09:41 2026 GMT",
-  "observedAt": "2026-12-28T18:09:41Z",
+  "fetchedAt": "2026-12-28T21:10:17Z",
+  "faaUpdateTime": "Mon Dec 28 21:09:38 2026 GMT",
+  "observedAt": "2026-12-28T21:09:38Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -45,30 +45,30 @@
       "kind": "delay"
     },
     {
-      "airport": "HDN",
+      "airport": "EWR",
       "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 40 minutes",
-      "maxDelay": "Max 1 hour and 33 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "EGE",
-      "type": "Ground Delay",
-      "reason": "airspace volume",
-      "minDelay": "Avg 16 minutes",
-      "maxDelay": "Max 1 hour and 45 minutes",
+      "reason": "wind",
+      "minDelay": "Avg 1 hour and 54 minutes",
+      "maxDelay": "Max 3 hours and 15 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
     {
       "airport": "APF",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 49 minutes",
-      "maxDelay": "Max 1 hour and 50 minutes",
-      "trend": "Listed",
+      "type": "Departure Delay",
+      "reason": "VOL:Compacted Demand",
+      "minDelay": "1 hour and 31 minutes",
+      "maxDelay": "1 hour and 45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "EWR",
+      "type": "Departure Delay",
+      "reason": "WX:Wind",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
       "kind": "delay"
     },
     {
@@ -84,9 +84,9 @@
       "airport": "MIA",
       "type": "Departure Delay",
       "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
