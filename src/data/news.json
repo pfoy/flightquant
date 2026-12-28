@@ -1,5 +1,248 @@
 [
   {
+    "slug": "emirates-swaps-298-seat-a350-900-onto-dubai-brisbane-route-feb-1",
+    "title": "Emirates Swaps 298-Seat A350-900 Onto Dubai-Brisbane Route Feb. 1",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T12:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/emirates-swaps-298-seat-a350-900-onto-dubai-brisbane-route-feb-1.jpg",
+    "imageAlt": "Emirates Airbus A350-900 aircraft at Bologna Airport",
+    "excerpt": "Emirates will deploy its 298-seat Airbus A350-900 on flights EK430 and EK431 between Dubai and Brisbane from Feb. 1 through March 27, 2027, trimming capacity 9% and removing first class on that daily frequency.",
+    "keyTakeaways": [
+      "Emirates will fly its 298-seat ultra-long-haul Airbus A350-900 on Dubai-Brisbane flights EK430 and EK431 from Feb. 1 through March 27, 2027.",
+      "The temporary swap replaces a 328-seat Boeing 777-300ER, cutting total seats on the frequency by 9% while boosting premium economy seats by 17%.",
+      "First class will not be offered on EK430/EK431 during the A350 window, though Emirates' second daily Brisbane rotation (EK434/EK435) remains an Airbus A380 with first class.",
+      "At up to 14 hours and 20 minutes westbound, Brisbane becomes Emirates' second-longest A350 route behind Dubai-Orlando at 16 hours and 25 minutes."
+    ],
+    "body": [
+      "Emirates will introduce the Airbus A350-900 on its Dubai-Brisbane route on Feb. 1, 2027, temporarily replacing the Boeing 777-300ER on flights EK430 and EK431 through March 27, 2027, according to schedule filings reported by AeroRoutes and Simple Flying.",
+      "The swap puts Emirates' 298-seat ultra-long-haul A350-900 configuration on the Queensland link for the final eight weeks of the northern winter IATA season. That cabin holds 32 business class seats in a 1-2-1 layout, 28 premium economy seats in a 2-3-2 layout with 39-inch pitch, and 238 economy seats in a 3-3-3 layout with 31- to 32-inch pitch.",
+      "Compared with the 328-seat Boeing 777-300ER it replaces, the A350 trims total seat capacity on EK430 and EK431 by 9% during a softer seasonal period. The change removes first class entirely from that frequency and reduces business class seats by 20% and economy seats by 7%, while increasing premium economy inventory by 17%. Overall first and business class seating on the rotation drops by one-third.",
+      "Passengers seeking first class between Dubai and Brisbane still have access on Emirates' other daily service, flights EK434 and EK435, which continue operating with the Airbus A380. During the Feb. 1 to March 27 window, Brisbane will have an all-Airbus Emirates schedule and become the carrier's second Australian A350 destination.",
+      "Schedule timings list EK430 departing Dubai at 2:50 a.m. and arriving in Brisbane at 10:40 p.m. local time (13 hours, 50 minutes), with the return EK431 leaving Brisbane at 1:55 a.m. and landing in Dubai at 10:15 a.m. (14 hours, 20 minutes). That makes Brisbane Emirates' second-longest A350 route in 2027 behind Dubai-Orlando, which launched on Nov. 1, 2026, with block times up to 16 hours and 25 minutes."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Emirates Ultra-Long-Haul A350-900 Cabin Breakdown (298 Seats)",
+          "categories": ["Economy (3-3-3)", "Business (1-2-1)", "Premium Economy (2-3-2)", "First Class"],
+          "series": [
+            {
+              "name": "Seats",
+              "data": [238, 32, 28, 0]
+            }
+          ],
+          "footnote": "Source: Emirates schedule & Simple Flying (Dec. 28, 2026). Deployed on EK430/EK431 Feb. 1 to March 27, 2027."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Emirates Dubai-Brisbane Daily Schedule (Feb. 1 to March 27, 2027)",
+          "headers": ["Flight", "Route", "Aircraft", "Local Times", "Block Time"],
+          "rows": [
+            ["EK430", "DXB to BNE", "A350-900 (298 seats)", "02:50 - 22:40", "13h 50m"],
+            ["EK431", "BNE to DXB", "A350-900 (298 seats)", "01:55 - 10:15", "14h 20m"],
+            ["EK434", "DXB to BNE", "A380", "10:20 - 06:25+1", "14h 05m"],
+            ["EK435", "BNE to DXB", "A380", "20:55 - 05:30+1", "14h 35m"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Emirates Airbus A350-900 A6-EXL landing",
+          "caption": "Emirates Airbus A350-900 A6-EXL; Emirates will operate its 298-seat ultra-long-haul A350-900 layout on Dubai-Brisbane flights EK430 and EK431 from Feb. 1 through March 27, 2027.",
+          "source": "Bruce89 / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A6-EXL_landing_at_Glasgow.jpg",
+          "src": "/images/news/fig/emirates-swaps-298-seat-a350-900-onto-dubai-brisbane-route-feb-1-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: Emirates A350 Debuts On 14-Hour Nonstop Route From Dubai In 5 Weeks",
+        "url": "https://simpleflying.com/emirates-a350-debuts-on-14-hour-nonstop-route-from-dubai-in-5-weeks/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Andrea Tavoni",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emirates_A350-900_Bologna_Airport_-_2025.jpg"
+    }
+  },
+  {
+    "slug": "air-astana-first-boeing-787-9-delivery-slips-to-late-march-2027",
+    "title": "Air Astana's First Boeing 787-9 Delivery Slips to Late March 2027",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-28T12:18:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/air-astana-first-boeing-787-9-delivery-slips-to-late-march-2027.jpg",
+    "imageAlt": "Air Astana Boeing 767-300ER P4-KCB, the widebody type incoming Boeing 787-9 Dreamliners will gradually replace",
+    "excerpt": "Boeing production and supply chain delays have pushed Air Astana's first Boeing 787-9 Dreamliner delivery from December 2026 to late March 2027, though Kazakhstan still targets nonstop Almaty-New York flights in the second half of 2027.",
+    "keyTakeaways": [
+      "Kazakhstan's Vice-Minister of Transport Talgat Lastayev said on Dec. 22 that Boeing production and supply chain issues delayed Air Astana's first Boeing 787-9 (EI-KZA) from December 2026 to late March 2027.",
+      "Air Astana is leasing three 787-9s from Air Lease Corporation to replace its Boeing 767-300ERs, and shareholders approved orders for five more plus 10 options and purchase rights for 2032 to 2035.",
+      "The airline has already secured slots at New York JFK for twice-weekly nonstop service, but Kazakhstan still needs a Category 1 FAA safety rating, with final audit results expected in early February 2027.",
+      "Avoiding Russian airspace adds roughly two hours to the Almaty-New York flight, pushing block time to 12.5 hours and restricting commercial payload."
+    ],
+    "body": [
+      "Air Astana's first Boeing 787-9 Dreamliner delivery has slipped again, moving from December 2026 to late March 2027 because of Boeing production and supply chain delays, according to a Dec. 22 government briefing reported by The Times of Central Asia and International Business Times.",
+      "Kazakhstan's Vice-Minister of Transport Talgat Lastayev confirmed the latest delay for the widebody jet, registered EI-KZA, which was previously scheduled for September 2026 before slipping to December. The aircraft completed its first test flight on Oct. 1, 2026, at Boeing's Charleston, South Carolina plant.",
+      "The 787-9 is the centerpiece of Air Astana's long-haul fleet renewal and its planned debut in the U.S. market. The carrier signed a 2022 long-term lease with Air Lease Corporation for three 787-9s to gradually replace its Boeing 767-300ER fleet. In January 2026, Air Astana shareholders also approved purchasing five additional 787-9s for delivery between 2032 and 2035, along with five options and five purchase rights.",
+      "Despite the three-month delivery slip, Kazakh officials and the airline still target launching nonstop service between Almaty and New York's John F. Kennedy International Airport in the second half of 2027. Once the first Dreamliners arrive, Air Astana plans to fly them on shorter regional routes for nearly two months while crews complete training and certification. Lastayev confirmed the airline has already secured JFK slots for an initial schedule of two flights per week.",
+      "Regulatory clearance remains the other major hurdle. Before any Kazakh carrier can launch U.S. flights, Kazakhstan must obtain a Category 1 safety rating from the Federal Aviation Administration confirming its oversight meets International Civil Aviation Organization standards. The FAA conducted its audit from Sept. 21 to 25, 2026, and while the Aviation Administration of Kazakhstan reported positive preliminary findings in November, final results are not expected until early February 2027.",
+      "Route economics are also constrained by airspace closures. Air Astana stopped overflying Russia in 2022, which chief executive Ibrahim Canliel said adds about two hours to the New York flight, bringing nonstop block time from Almaty to 12.5 hours and limiting commercial payload. Canliel previously said the airline requested government subsidies to offset an estimated annual shortfall of $15 million for Almaty flights or $24 million for Astana departures."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Air Astana 787-9 & New York JFK Milestones",
+          "items": [
+            { "date": "Sept. 21-25, 2026", "title": "FAA aviation safety audit in Kazakhstan", "detail": "Preliminary findings reported positive in November 2026." },
+            { "date": "Oct. 1, 2026", "title": "First 787-9 (EI-KZA) test flight", "detail": "Completed inaugural flight at Boeing's Charleston, South Carolina plant." },
+            { "date": "Early Feb. 2027", "title": "Expected FAA Category 1 decision", "detail": "Required regulatory clearance before launching U.S. nonstop flights." },
+            { "date": "Late March 2027", "title": "Revised first 787-9 handover", "detail": "Delayed from September and December 2026 targets." },
+            { "date": "H2 2027", "title": "Target Almaty-New York JFK launch", "detail": "Follows roughly two months of short-haul crew training; 2x weekly planned." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Air Astana 787-9 Fleet & U.S. Launch Numbers (Sources: Times of Central Asia, IBTimes)",
+          "headers": ["Item", "Figure / Detail"],
+          "rows": [
+            ["Initial leased 787-9s", "3 (Air Lease Corporation)"],
+            ["Additional 787-9 agreement (2032-2035)", "5 firm, 5 options, 5 purchase rights"],
+            ["Aircraft being replaced", "Boeing 767-300ER fleet"],
+            ["Planned JFK frequency", "2 nonstop flights per week"],
+            ["Almaty-JFK block time (detouring Russia)", "12.5 hours (+~2 hours)"],
+            ["Estimated annual subsidy shortfall", "$15M (Almaty) / $24M (Astana)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Air Astana Boeing 767-300ER P4-KCA",
+          "caption": "Air Astana Boeing 767-300ER P4-KCA; the carrier is leasing three Boeing 787-9 Dreamliners from Air Lease Corporation to gradually replace its 767 fleet and launch Almaty-New York service.",
+          "source": "Aeroprints.com / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:P4-KCA_Boeing_767_Air_Astana_(7421702692).jpg",
+          "src": "/images/news/fig/air-astana-first-boeing-787-9-delivery-slips-to-late-march-2027-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Times of Central Asia: Nonstop Flights from Kazakhstan to New York Still Planned for 2027 Despite Boeing Delay",
+        "url": "https://timesca.com/air-astana-new-york-flights-delayed/"
+      },
+      {
+        "label": "International Business Times: Air Astana's First Dreamliner Delivery Delayed, but New York Flights Still Planned for 2027",
+        "url": "https://mx.ibtimes.com/air-astana-almaty-new-york-flights-9275"
+      }
+    ],
+    "imageCredit": {
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:P4-KCB_Boeing_767_Air_Astana_(7836846036).jpg"
+    }
+  },
+  {
+    "slug": "ryanair-cuts-all-oslo-gardermoen-flights-removing-365000-annual-seats",
+    "title": "Ryanair Cuts All Oslo Gardermoen Flights, Removing 365,000 Seats",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T12:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/ryanair-cuts-all-oslo-gardermoen-flights-removing-365000-annual-seats.jpg",
+    "imageAlt": "Ryanair Boeing 737-8200 MAX aircraft EI-HEY",
+    "excerpt": "Ryanair will cancel all flights at Oslo Gardermoen Airport from the end of March 2027, cutting 365,000 annual seats and three routes after Norwegian operator Avinor scheduled an 11% charge increase for 2027.",
+    "keyTakeaways": [
+      "Ryanair will end all service at Oslo Gardermoen Airport (OSL) from the end of March 2027, removing 365,000 annual seats.",
+      "The exit cancels three routes connecting Oslo Gardermoen to London Stansted, Katowice, and Vilnius.",
+      "Ryanair cited state-owned airport operator Avinor's planned 11% charge hike for 2027, bringing total increases since 2022 to NOK 107 per departing passenger (+75%).",
+      "The carrier plans to reallocate capacity to lower-cost European airports including Bratislava, Dublin, and Tirana."
+    ],
+    "body": [
+      "Ryanair announced on Dec. 23, 2026, that it will cancel all flights to and from Oslo Gardermoen Airport starting at the end of March 2027, removing 365,000 annual seats from Norway's main gateway in response to rising airport fees.",
+      "The withdrawal ends three routes out of Oslo Gardermoen: London Stansted, Katowice, and Vilnius. Ryanair said the move follows state-owned airport operator Avinor's plan to raise airport charges by another 11% in 2027, according to the airline's corporate announcement and reporting by The Independent.",
+      "With the 2027 increase, Ryanair said airport charges at Oslo Gardermoen will have risen by NOK 107 per departing passenger, or 75%, since 2022. The airline also argued that Oslo Gardermoen remains one of the few European capital airports yet to recover its pre-pandemic traffic and accused Avinor of failing to pass through the Norwegian government's 28% aviation tax reduction to passengers.",
+      "Ryanair said it will shift the displaced capacity to lower-cost European airports that are cutting access fees to attract new routes, naming Bratislava, Dublin, and Tirana as examples. The airline has repeatedly used route pullbacks in high-fee European markets to pressure state airport operators and governments over passenger taxes and landing charges.",
+      "For travelers flying between Oslo and the United Kingdom, Poland, or Lithuania after March 2027, the pullout removes a direct ultra-low-cost option at Gardermoen and narrows point-to-point competition heading into the summer 2027 schedule."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Oslo Gardermoen Exit Timeline",
+          "items": [
+            { "date": "2022 to 2027", "title": "Cumulative Avinor fee increase", "detail": "Oslo Gardermoen charges rise NOK 107 per departing passenger (+75%), per Ryanair." },
+            { "date": "Dec. 23, 2026", "title": "Ryanair announces full OSL withdrawal", "detail": "Airline confirms cancellation of all Oslo Gardermoen flights." },
+            { "date": "End of March 2027", "title": "Final Oslo Gardermoen flights", "detail": "365,000 annual seats and routes to London Stansted, Katowice, and Vilnius end." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Ryanair Oslo Gardermoen (OSL) Withdrawal Summary (Source: Ryanair)",
+          "headers": ["Metric", "Figure / Detail"],
+          "rows": [
+            ["Annual seats cut", "365,000"],
+            ["Routes cancelled", "3 (London Stansted, Katowice, Vilnius)"],
+            ["Planned 2027 Avinor fee hike", "+11%"],
+            ["Cumulative hike since 2022", "+NOK 107 / departing passenger (+75%)"],
+            ["Norway aviation tax cut cited", "28% (not passed on, per Ryanair)"],
+            ["Reallocation airports named", "Bratislava, Dublin, Tirana"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Ryanair regrets to announce the cancellation of all its flights at Oslo Gardermoen from the end of March 2027, but we have been left with no alternative following airport operator Avinor’s daft decision to once again hike their already excessive charges next year.",
+          "attribution": "Jason McGuinness",
+          "role": "Chief Commercial Officer, Ryanair"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Ryanair Boeing 737-8200 MAX EI-HGW",
+          "caption": "A Ryanair Boeing 737-8200 MAX (EI-HGW); the airline plans to shift Oslo Gardermoen capacity to lower-fee European hubs including Bratislava, Dublin, and Tirana after March 2027.",
+          "source": "Anna Zvereva / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryanair,_EI-HGW,_Boeing_737-8200_MAX_(52600467500).jpg",
+          "src": "/images/news/fig/ryanair-cuts-all-oslo-gardermoen-flights-removing-365000-annual-seats-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ryanair: Cuts All Oslo Gardermoen Flights From March 2027 Due to Surging Airport Charges",
+        "url": "https://corporate.ryanair.com/news/ryanair-cuts-all-oslo-gardermoen-flights-from-march-2027-due-to-surging-airport-charges/"
+      },
+      {
+        "label": "The Independent: Ryanair cancels all flights to and from Oslo airport from the end of March",
+        "url": "https://www.independent.co.uk/bulletin/lifestyle/ryanair-oslo-gardermoen-flight-cuts-b3108200.html"
+      }
+    ],
+    "imageCredit": {
+      "author": "MarcelX42",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hamburg_Airport_Ryanair_Boeing_737-8200_MAX_EI-HEY_(DSC09083).jpg"
+    }
+  },
+  {
     "slug": "jeju-air-2216-families-boycott-dec-29-state-memorial-over-stalled-report",
     "title": "Jeju Air 2216 Families Boycott Dec. 29 State Memorial Over Stalled Report",
     "category": "Airports & Operations",
@@ -249,14 +492,25 @@
         "label": "Paddle Your Own Kanoo: U.S. airlines overflying Cuba and 2 a.m. ET FAA NOTAM",
         "url": "https://www.paddleyourownkanoo.com/2026/12/28/u-s-airlines-still-overflying-cuba-after-president-trump-orders-precision-strike-on-island/"
       },
-      { "label": "FAA: U.S. Airspace Restrictions and International Security NOTAMs (KICZ)", "url": "https://www.faa.gov/air_traffic/publications/us_restrictions" }
+      { "label": "FAA: U.S. Airspace Restrictions and International Security NOTAMs (KICZ)", "url": "https://www.faa.gov/air_traffic/publications/us_restrictions" },
+      {
+        "label": "Anadolu Agency: US aviation regulator bans US airlines from Havana flight information region",
+        "url": "https://aa.com.tr/en/americas/us-aviation-regulator-bans-us-airlines-from-havana-flight-information-region/4173252"
+      },
+      { "label": "UK Foreign, Commonwealth & Development Office: Cuba travel advice", "url": "https://www.gov.uk/foreign-travel-advice/cuba" }
     ],
     "imageCredit": {
       "author": "Tacorontey",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Havana_Jose_Marti_Airport_Terminal_3.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-28",
+        "text": "The FAA emergency NOTAM covers all altitudes in the Havana Flight Information Region from 0700 GMT to 1900 GMT on Monday, Dec. 28, applying to U.S. air carriers, commercial operators, FAA-certificated airmen, and U.S.-registered civil aircraft except those operated by foreign carriers, according to Anadolu Agency. Separately, the UK Foreign, Commonwealth & Development Office updated its official travel advice on Dec. 28 to advise against all but essential travel to Cuba following the U.S. military strikes in Havana."
+      }
+    ]
   },
   {
     "slug": "airbus-buys-back-3-01-million-shares-for-600-million-euros-in-first-tranche",
