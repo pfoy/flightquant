@@ -1,5 +1,359 @@
 [
   {
+    "slug": "airbus-buys-back-3-01-million-shares-for-600-million-euros-in-first-tranche",
+    "title": "Airbus Buys Back 3.01 Million Shares for €600 Million in First Tranche",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-28T06:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/airbus-buys-back-3-01-million-shares-for-600-million-euros-in-first-tranche.jpg",
+    "imageAlt": "Airbus A321neo aircraft (D-AVXA) in Airbus factory house livery",
+    "excerpt": "Airbus SE disclosed it repurchased 3,008,454 shares for €599.999 million through December 18, reaching 75% of its €800 million first tranche under a multi-year €5 billion buyback programme.",
+    "keyTakeaways": [
+      "Airbus SE repurchased 3,008,454 shares for €599,999,881 between Nov. 9 and Dec. 18, 2026, an implied average price of €199.44 per share (FlightQuant calculation).",
+      "That cumulative spend equals 75.0% of the €800 million maximum ceiling set for the first tranche, which ran through Dec. 23, 2026.",
+      "During the final reported week starting Dec. 14, Airbus bought 150,341 shares across XETR and XPAR at a daily weighted average price of €200.9379.",
+      "All repurchased shares are intended for cancellation under a multi-year buyback programme of up to €5 billion running through July 31, 2029."
+    ],
+    "body": [
+      "Airbus SE (stock symbol: AIR) has repurchased 3,008,454 of its own shares for a total of €599,999,881 during the opening phase of its multi-year capital-return programme, according to an EU Market Abuse Regulation disclosure dated Dec. 21, 2026. The cumulative figure covers purchases from the launch of the first tranche on Nov. 9, 2026 through Dec. 18, 2026, working out to a weighted average purchase price of €199.44 per share (FlightQuant calculation).",
+      "In the final weekly reporting window starting Dec. 14, 2026, Airbus acquired 150,341 shares at a combined weighted average price of €200.9379 across Frankfurt (XETR) and Paris (XPAR). On Dec. 14, the manufacturer bought 18,238 shares on XETR at €201.7865 and 85,110 shares on XPAR at €201.7171, followed on Dec. 15 by 46,993 shares on XPAR at €199.1975.",
+      "The €600 million tally represents 75.0% of the €800 million ceiling set for the first tranche, which was scheduled to run through Dec. 23, 2026 subject to market conditions (FlightQuant calculation). Airbus stated in the filing that it intends to cancel all shares acquired through the programme, reducing its share count rather than holding them for employee equity plans.",
+      "The first tranche is part of a broader multi-year buyback authorization of up to €5 billion (or the equivalent in shares) running no later than July 31, 2029. Execution relies on shareholder authority granted at the Airbus Annual General Meeting on April 14, 2026, permitting the board to repurchase up to 10% of issued share capital, subject to continued shareholder approval."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Airbus SE Share Buyback Transactions (Week of Dec. 14, 2026 & Tranche 1 Total)",
+          "headers": ["Date / Period", "Venue (MIC)", "Shares Bought", "Weighted Avg Price (EUR)"],
+          "rows": [
+            ["Dec. 14, 2026", "XETR", "18,238", "€201.7865"],
+            ["Dec. 14, 2026", "XPAR", "85,110", "€201.7171"],
+            ["Dec. 15, 2026", "XPAR", "46,993", "€199.1975"],
+            ["Week total (Dec. 14-15)", "XETR / XPAR", "150,341", "€200.9379"],
+            ["Tranche 1 (Nov. 9-Dec. 18)", "All venues", "3,008,454", "€199.44 (FlightQuant calc.)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Airbus SE €5 Billion Share Buyback Timeline",
+          "items": [
+            { "date": "April 14, 2026", "title": "Shareholder AGM authorization", "detail": "Board authorized to repurchase up to 10% of issued share capital." },
+            { "date": "Nov. 9, 2026", "title": "First tranche launches", "detail": "Multi-year €5B buyback opens with up to €800M first tranche." },
+            { "date": "Dec. 18, 2026", "title": "€600M milestone reached", "detail": "3,008,454 shares bought for €599,999,881 (75.0% of tranche cap)." },
+            { "date": "Dec. 23, 2026", "title": "First tranche window closes", "detail": "Scheduled end date of initial buyback tranche." },
+            { "date": "July 31, 2029", "title": "Programme completion deadline", "detail": "Final deadline for up to €5 billion in total repurchases for cancellation." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Airbus SE EU Market Abuse Regulation disclosure (Dec. 21, 2026) detailing 150,341 shares bought Dec. 14-15 and 3,008,454 cumulative first-tranche shares for €599,999,881.",
+          "caption": "Airbus SE EU Market Abuse Regulation disclosure (Dec. 21, 2026) detailing 150,341 shares bought Dec. 14-15 and 3,008,454 cumulative first-tranche shares for €599,999,881.",
+          "source": "Airbus SE EU MAR Share Buyback Release (Dec. 21, 2026)",
+          "sourceUrl": "https://www.airbus.com/en/investors/share-price-and-information",
+          "src": "/images/news/fig/airbus-buys-back-3-01-million-shares-for-600-million-euros-in-first-tranche-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Airbus SE: Share Buyback Report for Week Starting 14 December 2026 (EU MAR Release, Dec. 21, 2026)",
+        "url": "https://mediaassets.airbus.com/pm_38_949_949449-m93kvyna96.pdf?fileName=en-airbus-press-release-sharebuybackreport-21dec2026.pdf"
+      },
+      { "label": "Airbus SE Investor Relations: Share Price and Buyback Information", "url": "https://www.airbus.com/en/investors/share-price-and-information" }
+    ],
+    "imageCredit": {
+      "author": "BriYYZ from Toronto, Canada",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_Industrie_A321neo_D-AVXA_(29428329122).jpg"
+    }
+  },
+  {
+    "slug": "indonesian-police-flag-5-of-153-airline-crew-in-jakarta-airport-drug-sweep",
+    "title": "Indonesian Police Flag 5 of 153 Airline Crew in Jakarta Airport Drug Sweep",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T06:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/indonesian-police-flag-5-of-153-airline-crew-in-jakarta-airport-drug-sweep.jpg",
+    "imageAlt": "Aircraft parked at the Terminal 3 apron of Soekarno-Hatta International Airport (CGK) in Tangerang, near Jakarta",
+    "excerpt": "A surprise holiday anti-narcotics sweep of 153 pilots and cabin crew at Jakarta's Soekarno-Hatta International Airport produced five preliminary positive urine tests, prompting further lab checks and airline coordination.",
+    "keyTakeaways": [
+      "Indonesian authorities urine-tested 153 pilots and cabin crew at Soekarno-Hatta International Airport (CGK) on Dec. 26, 2026; 148 tested negative and 5 returned preliminary positive screens (3.3%, FlightQuant calculation).",
+      "Police have not named the airlines or identified whether the five are pilots or flight attendants, stressing that the rapid screening results require confirmation.",
+      "Two screens indicated etomidate, two indicated morphine, and one indicated a tricyclic antidepressant, according to Indonesian police disclosures reported by AeroCorner.",
+      "The joint holiday sweep deployed 148 personnel across seven police, narcotics, airport, and aviation-safety agencies, while a parallel Dec. 26 check of 37 crew at Kualanamu Airport returned zero positives."
+    ],
+    "body": [
+      "Five airline crew members returned preliminary positive urine drug screens out of 153 pilots and flight attendants tested during a surprise holiday sweep at Jakarta's Soekarno-Hatta International Airport (CGK) on Saturday, Dec. 26, 2026, Indonesian state news agency ANTARA reported. The remaining 148 crew members tested negative, giving the operation a 3.3% preliminary positive rate (FlightQuant calculation).",
+      "Soekarno-Hatta Airport Police Chief Senior Commissioner Handrio Wicaksono said officers searched the five individuals, initiated secondary examinations, requested formal assessments from the National Narcotics Agency (BNN), and began coordinating with their airlines on potential sanctions while tracing the source of the substances. Authorities have not disclosed the carriers involved or specified how many of the five were cockpit crew versus cabin crew, noting that rapid urine screens are preliminary indications rather than final lab verdicts.",
+      "According to AeroCorner citing Indonesian outlet Beritasatu and Senior Commissioner Kelana Jaya of the National Police drug crimes directorate, two of the five rapid 12-substance screens indicated etomidate, two indicated morphine, and one indicated a tricyclic antidepressant. Indonesia placed etomidate into Group II of its narcotics schedule under Health Ministry Regulation 15 of 2025, effective Nov. 28, 2025, while morphine and tricyclic antidepressants are also prescription medications; police did not say whether any crew member held a valid prescription.",
+      "The sweep formed part of Operasi Sarang Narkoba for Christmas and New Year travel and was led by Police Brig. Gen. Sunario of the National Police Criminal Investigation Department's drug crimes directorate. ANTARA's agency breakdown totaled 148 personnel (FlightQuant sum): 62 Metro Jaya Police narcotics officers, 31 airport police officers, 13 officials from the Directorate of Airworthiness and Aircraft Operations (DKPPU), 12 airport security officers, 12 airport authority staff, 10 Tangerang City BNN personnel, and 8 Metro Jaya Police medical officers. A parallel Dec. 26 check of 37 pilots, cabin crew, and ground staff at Kualanamu Airport near Medan returned zero positives, as did two earlier 2026 Soekarno-Hatta sweeps covering 180 crew in March and 134 crew on Aug. 1."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "2026 Indonesian Airport Crew Drug Screenings Compared",
+          "headers": ["Date", "Airport", "Crew Tested", "Preliminary Positives"],
+          "rows": [
+            ["March 2026", "Soekarno-Hatta (CGK)", "180", "0"],
+            ["Aug. 1, 2026", "Soekarno-Hatta (CGK)", "134", "0"],
+            ["Dec. 26, 2026", "Kualanamu (KNO)", "37", "0"],
+            ["Dec. 26, 2026", "Soekarno-Hatta (CGK)", "153", "5 (pending confirmation)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Agencies Deployed in Dec. 26 Soekarno-Hatta Crew Screening (148 Personnel)",
+          "categories": ["Metro Jaya Narcotics", "Airport Police", "Aviation Auth. (DKPPU)", "Airport Security", "Airport Authority", "Tangerang BNN", "Police Medical Unit"],
+          "series": [
+            {
+              "name": "Personnel",
+              "data": [62, 31, 13, 12, 12, 10, 8]
+            }
+          ],
+          "footnote": "Source: ANTARA News (Dec. 27, 2026). Total of 148 is FlightQuant's sum of ANTARA's itemized agency counts."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The operation aims to ensure crew members are free of drugs so passengers can travel safely and comfortably.",
+          "attribution": "Senior Commissioner Handrio Wicaksono",
+          "role": "Police Chief, Soekarno-Hatta International Airport (via ANTARA News)"
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "Aerial view of Soekarno-Hatta International Airport (CGK), where Indonesian police and aviation officials urine-tested 153 airline crew members on Dec. 26, 2026.",
+          "caption": "Aerial view of Soekarno-Hatta International Airport (CGK), where Indonesian police and aviation officials urine-tested 153 airline crew members on Dec. 26, 2026.",
+          "source": "Gunawan Kartapranata / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soekarno-Hatta_Airport_aerial_view.jpg",
+          "src": "/images/news/fig/indonesian-police-flag-5-of-153-airline-crew-in-jakarta-airport-drug-sweep-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "ANTARA News: Five airline crew screen positive for drugs at Soekarno-Hatta (Dec. 27, 2026)",
+        "url": "https://en.antaranews.com/amp/news/451598/five-airline-crew-screen-positive-for-drugs-at-soekarno-hatta"
+      },
+      {
+        "label": "The Star (Bernama-Antara): Five members of the airline crew test positive for drugs at Soekarno-Hatta Airport (Dec. 27, 2026)",
+        "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/27/five-members-of-the-airline-crew-test-positive-for-drugs-at-soekarno-hatta-airport"
+      },
+      {
+        "label": "AeroCorner: Five Airline Crew Test Positive in a Police Drug Screening at Jakarta's Soekarno-Hatta Airport (Dec. 28, 2026)",
+        "url": "https://aerocorner.com/news/soekarno-hatta-crew-drug-screening-five-positive/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Gunawan Kartapranata",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Soekarno-Hatta_International_Airport_Terminal_3_apron.jpg"
+    }
+  },
+  {
+    "slug": "virginia-senators-push-30-slot-reagan-national-cut-as-critics-flag-dulles",
+    "title": "Virginia Senators Push 30-Slot Reagan National Cut as Critics Flag Dulles",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T06:18:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/virginia-senators-push-30-slot-reagan-national-cut-as-critics-flag-dulles.jpg",
+    "imageAlt": "Ronald Reagan Washington National Airport (DCA) terminal and aircraft ramp",
+    "excerpt": "Virginia Senators Tim Kaine and Mark Warner are pressing to eliminate 30 daily slot exemptions at Reagan National by 2032, targeting beyond-perimeter flights in a move critics say protects United at Dulles.",
+    "keyTakeaways": [
+      "Virginia Sens. Tim Kaine and Mark Warner want to cut 30 daily takeoff and landing exemptions at Washington Reagan National (DCA) between 2028 and 2032, eliminating 15 daily roundtrips.",
+      "At least 26 of the 30 cuts would come from DCA's 50 beyond-perimeter slots (5.6% of 892 summer 2025 slots absorbing at least 87% of the cuts), disproportionately hitting long-distance routes.",
+      "The newly passed ROTOR Act already orders the FAA to begin a DCA congestion review within 30 days of enactment and curb schedule bunching into 30-minute intervals without mandating slot cuts.",
+      "Critics note United Airlines carries over 68% of passengers at Washington Dulles (IAD) versus just 7.6% at DCA, where American Airlines holds a 53.3% share."
+    ],
+    "body": [
+      "Virginia's two U.S. senators are pushing to slash 30 daily takeoff and landing exemptions at Ronald Reagan Washington National Airport (DCA) even after Congress passed the ROTOR Act on Dec. 16 by a 413-to-9 House vote. Sens. Tim Kaine and Mark Warner praised the aviation safety package on Dec. 17 following the fatal January 2025 midair collision over the Potomac River, but argued that Congress still needs to cut overall slot volume at the congested single-main-runway airport.",
+      "Their separate legislation, introduced in September, would eliminate six daily exemptions per year from 2028 through 2032, removing 15 daily roundtrip flights. At least 26 of the 30 eliminated exemptions would have to come from DCA's 50 beyond-perimeter slots that allow nonstop flights past the airport's 1,250-mile limit. Based on FAA summer 2025 slot totals cited by View from the Wing, those 50 exemptions represent 5.6% of DCA's 892 total slots yet would absorb at least 87% of the reductions. The bill would also impose a hard cap of 28 arrivals per consecutive 60-minute window with binding 30-minute limits, bar judicial review of cuts or delays, and require all 30 cuts by Dec. 31, 2032.",
+      "Industry analysts and travel outlets including View from the Wing and Simple Flying have questioned why the bill concentrates cuts on longer-haul routes rather than total operations. Bureau of Transportation Statistics figures cited by Simple Flying show American Airlines leads DCA with 53.3% of passengers (12,704,108), followed by Southwest at 14.1% (3,362,960), Delta at 13.8% (3,293,541), United at 7.6% (1,807,935), and JetBlue at 6.2% (1,447,883). At Washington Dulles International Airport (IAD), by contrast, United carries more than 68% of all passengers, meaning fewer cross-country nonstops at DCA would push long-distance demand toward United's Dulles hub.",
+      "Proponents of the slot-cut bill contend that reducing flight volume and capping arrival rates are necessary to relieve runway and airspace strain in the crowded Potomac corridor. Critics point out that Section 127 of the ROTOR Act already tackles DCA's schedule-bunching problem directly without stripping routes: the FAA has 30 days from enactment to launch an arrival-rate review, 180 days to report to Congress, and 30 days after that to push airlines to spread schedules across 30-minute intervals, with airlines given 180 days to submit scheduling data. Section 130 separately gives the FAA 180 days to deploy arrival-spacing technology with priority for DCA, Dulles, and Potomac approach control."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Top 5 Airlines by Passenger Share at Reagan National (DCA)",
+          "categories": ["American Airlines", "Southwest Airlines", "Delta Air Lines", "United Airlines", "JetBlue"],
+          "series": [
+            {
+              "name": "DCA Passenger Share (%)",
+              "data": [53.3, 14.1, 13.8, 7.6, 6.2]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Source: Bureau of Transportation Statistics data cited by Simple Flying (Dec. 28, 2026). United carries over 68% of passengers at Washington Dulles (IAD)."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "ROTOR Act Section 127 vs. Kaine-Warner DCA Slot-Cut Proposal",
+          "headers": ["Provision", "ROTOR Act (Passed Congress)", "Kaine-Warner Proposal"],
+          "rows": [
+            ["Slot reductions", "None mandated", "30 daily exemptions cut (15 roundtrips)"],
+            ["Beyond-perimeter target", "No specific mandate", "At least 26 of 30 cuts (from 50 slots)"],
+            ["Hourly arrival cap", "FAA review within 180 days", "Hard cap of 28 per 60-min window"],
+            ["Schedule bunching", "Spread across 30-min intervals", "Binding 30-minute arrival caps"],
+            ["Judicial review", "Standard administrative law", "Barred for cuts and delays"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "There is more work to be done, including addressing the number of takeoff and landing slots at an already congested DCA.",
+          "attribution": "Sens. Tim Kaine and Mark Warner",
+          "role": "U.S. Senators from Virginia (Dec. 17, 2026 statement, via View from the Wing)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "DCA Congestion Review and Proposed Slot-Cut Milestones",
+          "items": [
+            { "date": "Dec. 16, 2026", "title": "House passes ROTOR Act 413-9", "detail": "Sends aviation safety and DCA schedule-bunching review bill to the President." },
+            { "date": "Enactment + 30 days", "title": "FAA begins DCA capacity review", "detail": "Section 127 requires FAA to evaluate DCA airspace, airfield limits, and traffic volume." },
+            { "date": "Enactment + 180 days", "title": "FAA arrival-spacing tech deadline", "detail": "Section 130 prioritizes DCA, Dulles, and Potomac approach control." },
+            { "date": "2028 to 2032", "title": "Proposed 30-slot phase-out", "detail": "Kaine-Warner bill would remove 6 daily exemptions per year, finishing Dec. 31, 2032." }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "An American Airlines Airbus A319 (N749US) at Reagan National Airport (DCA), where American carries 53.3% of all passengers compared with United's 7.6% share.",
+          "caption": "An American Airlines Airbus A319 (N749US) at Reagan National Airport (DCA), where American carries 53.3% of all passengers compared with United's 7.6% share.",
+          "source": "Acroterion / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airbus_319_N749US_DCA_VA1.jpg",
+          "src": "/images/news/fig/virginia-senators-push-30-slot-reagan-national-cut-as-critics-flag-dulles-5.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: DCA Slot-Cut Bill Would Shield United Airlines' Dulles Hub From Competition, Critics Say (Dec. 28, 2026)",
+        "url": "https://simpleflying.com/dca-slot-cut-bill-shield-united-airlines-dulles-hub-competition-critics/"
+      },
+      {
+        "label": "View from the Wing: Virginia Senators Want To Cut Flights At DC's National Airport (Dec. 25, 2026)",
+        "url": "https://viewfromthewing.com/virginia-senators-want-to-cut-flights-at-dcs-national-airport-to-protect-united-airlines-from-competition/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Fletcher",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reagan_National_Airport_from_Taxiway.jpg"
+    }
+  },
+  {
+    "slug": "singapore-airlines-and-scoot-ban-power-banks-over-100wh-starting-jan-1",
+    "title": "Singapore Airlines and Scoot Ban Power Banks Over 100Wh Starting Jan. 1",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-28T06:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/singapore-airlines-and-scoot-ban-power-banks-over-100wh-starting-jan-1.jpg",
+    "imageAlt": "Singapore Airlines Airbus A350-900 (9V-SMK) at Singapore Changi Airport",
+    "excerpt": "Singapore Airlines and low-cost unit Scoot are eliminating the 100Wh-to-160Wh airline-approval exception for power banks from January 1, 2027, aligning with updated IATA dangerous goods rules.",
+    "keyTakeaways": [
+      "Starting Jan. 1, 2027, power banks above 100 watt-hours (Wh) are banned outright on Singapore Airlines and Scoot flights.",
+      "The change adopts the 68th edition of IATA Dangerous Goods Regulations, removing the prior exception that allowed 100Wh-to-160Wh power banks with airline approval.",
+      "Each passenger remains limited to two power banks of up to 100Wh in carry-on baggage only, kept in a seat-back pocket or under the seat rather than overhead bins.",
+      "Using power banks to charge devices or recharging them from in-seat USB or power outlets remains prohibited throughout the flight."
+    ],
+    "body": [
+      "Singapore Airlines (SIA) and its low-cost subsidiary Scoot will ban all power banks rated above 100 watt-hours (Wh) from Jan. 1, 2027, closing the previous loophole that let travelers bring higher-capacity battery packs between 100Wh and 160Wh with advance airline approval. SIA posted the advisory on Dec. 28, 2026, and updated its official baggage restrictions page to reflect the 68th edition of the International Air Transport Association (IATA) dangerous goods guidelines.",
+      "Under the updated policy, passengers may still carry up to two power banks rated at 100Wh or less without prior approval, alongside up to 18 other spare batteries under SIA's 20-piece spare-battery framework. Any extra power banks beyond the two-unit cap must be stored or disposed of before boarding. Power banks remain strictly prohibited in checked baggage.",
+      "Cabin storage and in-flight usage rules remain tightly enforced. Both carriers require passengers to keep permitted power banks in easily accessible locations such as the seat-back pocket or under the seat in front of them, and bar storing them in overhead compartments where a thermal runaway event would be harder for crew to spot and contain.",
+      "The Jan. 1 threshold marks the third tightening of Singapore's lithium-battery cabin rules in less than two years. SIA and Scoot first banned in-flight use and recharging of power banks on April 1, 2025, following cabin battery fires. On April 15, 2026, the Civil Aviation Authority of Singapore (CAAS) enforced an International Civil Aviation Organization (ICAO) two-device cap on all flights departing Singapore, replacing earlier limits that allowed up to 20 sub-100Wh units."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Singapore Airlines and Scoot Power Bank Rules: Before vs. Jan. 1, 2027",
+          "headers": ["Rule", "Previous Policy", "Effective Jan. 1, 2027"],
+          "rows": [
+            ["Above 100Wh to 160Wh", "Allowed with prior approval", "Banned"],
+            ["Up to 100Wh", "Allowed without approval", "Allowed without approval"],
+            ["Maximum power banks", "2 per passenger", "2 per passenger"],
+            ["Checked baggage", "Prohibited", "Prohibited"],
+            ["Overhead bins", "Prohibited", "Prohibited (seat pocket / under seat)"],
+            ["In-flight use or charging", "Prohibited", "Prohibited"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "For safety reasons, power banks must not be charged using the in-seat power outlets or USB ports, or used to charge personal devices, during the flight.",
+          "attribution": "Singapore Airlines",
+          "role": "Passenger Safety Advisory (Dec. 28, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Singapore Power Bank Rule Timeline",
+          "items": [
+            { "date": "April 1, 2025", "title": "In-flight use ban begins", "detail": "SIA and Scoot prohibit charging devices from power banks or recharging power banks in-flight." },
+            { "date": "April 15, 2026", "title": "Two-device cap enforced", "detail": "CAAS implements ICAO two-power-bank limit for passengers departing Singapore." },
+            { "date": "Dec. 28, 2026", "title": "SIA posts 100Wh cap advisory", "detail": "Carrier aligns baggage rules with 68th edition IATA Dangerous Goods Regulations." },
+            { "date": "Jan. 1, 2027", "title": "Over-100Wh ban takes effect", "detail": "100Wh-to-160Wh approval exception ends across all SIA and Scoot flights." }
+          ]
+        }
+      },
+      {
+        "after": 0,
+        "figure": {
+          "alt": "A Scoot Boeing 787-8 (9V-OFI). Both Singapore Airlines and Scoot will ban power banks over 100Wh starting Jan. 1, 2027.",
+          "caption": "A Scoot Boeing 787-8 (9V-OFI). Both Singapore Airlines and Scoot will ban power banks over 100Wh starting Jan. 1, 2027.",
+          "source": "Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scoot_Boeing_787_9V-OFI_Perth_2026_(01).jpg",
+          "src": "/images/news/fig/singapore-airlines-and-scoot-ban-power-banks-over-100wh-starting-jan-1-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Singapore Airlines: Baggage Restrictions and Lithium Battery Rules", "url": "https://www.singaporeair.com/en_UK/sg/travel-info/baggage/baggage-restrictions/" },
+      {
+        "label": "The Straits Times: Power banks above 100Wh not allowed on SIA and Scoot flights from Jan 1 (Dec. 28, 2026)",
+        "url": "https://www.straitstimes.com/singapore/power-banks-above-100wh-not-allowed-on-sia-and-scoot-flights-from-jan-1"
+      },
+      {
+        "label": "Mothership: Power banks above 100Wh banned on SIA & Scoot flights from Jan. 1, 2027 (Dec. 28, 2026)",
+        "url": "https://mothership.sg/2026/12/power-banks-above-100wh-banned-sia-scoot-flights-2027/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Bahnfrend",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Airbus_A350_9V-SMK_Singapore_2025_(01).jpg"
+    }
+  },
+  {
     "slug": "breeze-airways-starts-137-seat-a220-nonstops-from-tampa-to-montego-bay",
     "title": "Breeze Airways Starts 137-Seat A220 Nonstops From Tampa to Montego Bay",
     "category": "Airlines & Routes",

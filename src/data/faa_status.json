@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-28T03:10:45Z",
-  "faaUpdateTime": "Mon Dec 28 03:10:40 2026 GMT",
-  "observedAt": "2026-12-28T03:10:40Z",
+  "fetchedAt": "2026-12-28T06:10:35Z",
+  "faaUpdateTime": "Mon Dec 28 06:10:26 2026 GMT",
+  "observedAt": "2026-12-28T06:10:26Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,20 +21,11 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 1,
+  "activeCount": 5,
+  "delayProgramCount": 0,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
-    {
-      "airport": "SAN",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 40 minutes",
-      "maxDelay": "Max 1 hour and 41 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
     {
       "airport": "LAX",
       "type": "Airport Closure",
