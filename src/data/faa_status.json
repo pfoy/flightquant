@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-28T15:10:17Z",
-  "faaUpdateTime": "Mon Dec 28 15:10:11 2026 GMT",
-  "observedAt": "2026-12-28T15:10:11Z",
+  "fetchedAt": "2026-12-28T18:10:12Z",
+  "faaUpdateTime": "Mon Dec 28 18:09:41 2026 GMT",
+  "observedAt": "2026-12-28T18:09:41Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 9,
-  "delayProgramCount": 4,
+  "activeCount": 13,
+  "delayProgramCount": 8,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -60,6 +60,42 @@
       "minDelay": "Avg 16 minutes",
       "maxDelay": "Max 1 hour and 45 minutes",
       "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "APF",
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 49 minutes",
+      "maxDelay": "Max 1 hour and 50 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "FLL",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "MIA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "RSW",
+      "type": "Departure Delay",
+      "reason": "VOL:Volume",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
       "kind": "delay"
     },
     {

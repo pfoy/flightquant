@@ -1,5 +1,260 @@
 [
   {
+    "slug": "jin-air-launches-daily-seoul-ho-chi-minh-flights-lifting-hanjin-to-51-percent",
+    "title": "Jin Air Launches Daily Seoul-Ho Chi Minh Flights, Lifting Hanjin to 51.2%",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-28T18:16:22Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/jin-air-launches-daily-seoul-ho-chi-minh-flights-lifting-hanjin-to-51-percent.jpg",
+    "imageAlt": "Jin Air Boeing 737-800 (HL8013) departing Taoyuan International Airport",
+    "excerpt": "Jin Air began daily overnight Boeing 737-800 flights between Seoul Incheon and Ho Chi Minh City on Dec. 24, pushing parent Hanjin Group's share of scheduled frequencies on the six-carrier route to 51.2%.",
+    "keyTakeaways": [
+      "Jin Air started daily Seoul Incheon (ICN) to Ho Chi Minh City (SGN) flights on Dec. 24 using 189-seat Boeing 737-800 aircraft.",
+      "Adding Jin Air's seven weekly flights to Korean Air's 35 weekly departures raises Hanjin Group's share of scheduled frequencies on the corridor from roughly 47% to 51.2%.",
+      "Flights LJ131 and LJ132 run overnight in both directions, departing Incheon at 9:30 p.m. and Ho Chi Minh City at 2:15 a.m., with 15 kg of free checked baggage.",
+      "Ho Chi Minh City is Jin Air's fourth destination in Vietnam alongside Da Nang, Nha Trang, and Phu Quoc, joining five competing carriers on the ICN-SGN route."
+    ],
+    "body": [
+      "South Korean low-cost carrier Jin Air has launched daily nonstop service between Seoul Incheon International Airport (ICN) and Ho Chi Minh City (SGN), pushing parent Hanjin Group past half of all scheduled flights on one of Northeast Asia's busiest winter leisure and business corridors. The inaugural flight departed Dec. 24, 2026, one week after parent Korean Air completed its single-AOC integration with Asiana Airlines, according to The Korea Times and Aviation A2Z.",
+      "Korean Air already operates 35 weekly flights between Incheon and Ho Chi Minh City. Layering Jin Air's seven weekly round trips on top gives Hanjin Group 42 weekly departures and a 51.2% share of scheduled frequencies on the route, up from roughly 47% previously, based on published schedule data cited by Asia Times and Aviation A2Z. That calculation reflects scheduled flights rather than seat capacity, and four other carriers remain active on the corridor: Air Premia, Vietnam Airlines, VietJet Air, and Sun PhuQuoc Airways. Air Premia itself re-entered the market on Dec. 3 with five weekly Boeing 787-9 flights after a hiatus of more than three years.",
+      "Jin Air is operating the route with 189-seat Boeing 737-800 aircraft on an overnight schedule aimed at South Korean office workers looking to stretch winter vacation leave. According to schedule filings published by AeroRoutes, flight LJ131 departs Incheon Terminal 2 at 9:30 p.m. and arrives in Ho Chi Minh City at 1:15 a.m. the next morning, while return flight LJ132 leaves Ho Chi Minh City at 2:15 a.m. and lands back in Incheon at 9:15 a.m. Tickets include 15 kilograms of free checked baggage.",
+      "Ho Chi Minh City becomes Jin Air's fourth destination in Vietnam, joining Da Nang, Nha Trang, and Phu Quoc as South Korean travel demand shifts toward warm-weather golf and leisure trips during southern Vietnam's dry season. While Jin Air promoted its free Starlink satellite Wi-Fi rollout alongside the launch, Aviation A2Z noted that the service began Dec. 2 on seven newer Boeing 737-8 aircraft rather than the 737-800s currently assigned to Ho Chi Minh City; The Korea Times reported that Jin Air plans to expand Starlink across its fleet by the end of 2027."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Share of Scheduled Weekly Flights on Seoul Incheon-Ho Chi Minh City (%)",
+          "categories": ["Hanjin Group (Korean Air + Jin Air)", "Other 4 Carriers Combined"],
+          "series": [
+            {
+              "name": "Scheduled Flight Share",
+              "data": [51.2, 48.8]
+            }
+          ],
+          "y_axis_format": "%",
+          "footnote": "Source: Published schedule share reported by Asia Times and Aviation A2Z (Korean Air 35 weekly + Jin Air 7 weekly); FlightQuant calculation for combined competitor share across Air Premia, Vietnam Airlines, VietJet Air, and Sun PhuQuoc Airways."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Jin Air Seoul Incheon (ICN) to Ho Chi Minh City (SGN) daily schedule",
+          "headers": ["Flight", "Route", "Departure / Arrival (Local)", "Aircraft & Seats"],
+          "rows": [
+            ["LJ131", "ICN -> SGN", "21:30 -> 01:15 (+1 day)", "Boeing 737-800 (189 seats)"],
+            ["LJ132", "SGN -> ICN", "02:15 -> 09:15", "Boeing 737-800 (189 seats)"],
+            ["Baggage", "Standard allowance", "15 kg free checked bag", "Daily (7x weekly from Dec. 24)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Jin Air Boeing 737-800 (HL8247), the 189-seat aircraft type deployed on the carrier's new daily overnight Seoul Incheon to Ho Chi Minh City route.",
+          "caption": "Jin Air Boeing 737-800 (HL8247), the 189-seat aircraft type deployed on the carrier's new daily overnight Seoul Incheon to Ho Chi Minh City route.",
+          "source": "Md Shaifuzzaman Ayon / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:HL8247_-_Boeing_737-8SH_-_Jin_Air_-_41300_-_VGHS.jpg",
+          "src": "/images/news/fig/jin-air-launches-daily-seoul-ho-chi-minh-flights-lifting-hanjin-to-51-percent-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Korea Times: Jin Air launches daily flights between Incheon and Ho Chi Minh City",
+        "url": "https://www.koreatimes.co.kr/business/companies/20261228/jin-air-launches-daily-flights-between-incheon-and-ho-chi-minh-city"
+      },
+      {
+        "label": "Aviation A2Z: Jin Air adds overnight Incheon to Ho Chi Minh City flights",
+        "url": "https://aviationa2z.com/index.php/2026/12/28/jin-air-adds-overnight-incheon-to-ho-chi-minh-city-flights/"
+      },
+      { "label": "AeroRoutes: Jin Air Plans Ho Chi Minh City Service in NW26", "url": "https://www.aeroroutes.com/eng/261026-ljnw26sgn" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jin_Air_Boeing_737-800_HL8013_departing_Taoyuan_February_2026.jpg"
+    }
+  },
+  {
+    "slug": "dot-extends-30-percent-air-cargo-charge-limit-to-sodium-ion-batteries",
+    "title": "DOT Extends 30% Air Cargo Charge Limit to Sodium-Ion Batteries From Jan. 27",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-28T18:16:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/dot-extends-30-percent-air-cargo-charge-limit-to-sodium-ion-batteries.jpg",
+    "imageAlt": "FedEx Express Boeing 777F cargo freighter at Narita International Airport",
+    "excerpt": "The Pipeline and Hazardous Materials Safety Administration published a 56-page final rule on Dec. 28 aligning U.S. air cargo rules with the 2025-2026 ICAO Technical Instructions, extending the 30% state-of-charge cap to sodium-ion batteries and battery-powered vehicles.",
+    "keyTakeaways": [
+      "PHMSA published final rule 91 FR 86744 (Docket PHMSA-2023-0111 / HM-215R) on Dec. 28, 2026, taking effect Jan. 27, 2027, with a delayed compliance date of Dec. 28, 2027.",
+      "The rule incorporates the 2025-2026 ICAO Technical Instructions for air transport, replacing the 2023-2024 edition across U.S. Hazardous Materials Regulations.",
+      "Amended Special Provision A100 extends the 30% state-of-charge (SOC) air-transport ceiling to additional lithium-ion entries, sodium-ion batteries (UN3551), and battery-powered vehicles (UN3556, UN3557, UN3558).",
+      "PHMSA estimates $0.32 million in net cost savings at a 7% discount rate and withdraws its prior international-standards enforcement discretion notice."
+    ],
+    "body": [
+      "The U.S. Department of Transportation's Pipeline and Hazardous Materials Safety Administration (PHMSA) published a 56-page final rule in the Federal Register on Monday, Dec. 28, 2026 (91 FR 86744), bringing U.S. air cargo hazardous materials rules in line with the 2025-2026 edition of the International Civil Aviation Organization (ICAO) Technical Instructions. The rule takes effect Jan. 27, 2027, with voluntary compliance backdated to Jan. 1, 2025, and a delayed mandatory compliance date of Dec. 28, 2027.",
+      "A central aviation change is the expansion of Special Provision A100 under 49 CFR 172.102, which caps battery state of charge (SOC) at 30% for air transportation. PHMSA extended the 30% SOC requirement to additional lithium-ion battery entries, newly classified sodium-ion batteries with organic electrolyte (UN3551), and vehicles powered by lithium-ion, lithium-metal, or sodium-ion batteries (assigned new chemistry-specific shipping names UN3556, UN3557, and UN3558). Vehicles carrying batteries rated at 100 watt-hours or less are recommended, rather than required, to be shipped at 30% SOC or below.",
+      "During rulemaking, the government of China and an anonymous commenter argued that sodium-ion batteries offer higher electrothermal stability and that a 30% charge ceiling could degrade battery performance or delay deployment of critical devices. PHMSA rejected those objections, stating that sodium-ion and lithium-ion batteries share similar air-transport safety risks. The agency noted that shippers needing a higher charge state can request approval from the PHMSA Associate Administrator, and retained an exception for lithium-ion and sodium-ion batteries intended for medically necessary devices when individually enclosed in rigid outer packaging with short-circuit protection.",
+      "The final rule also tightens air-transport exceptions for smaller sodium-ion cells and batteries. Following comments from rechargeable battery industry group PRBA, PHMSA revised 49 CFR 173.185 to clarify that standalone smaller sodium-ion cells and batteries (UN3551) are not eligible for small-battery air transport exceptions, matching ICAO Packing Instruction 976, while preserving aligned provisions for sodium-ion batteries packed with or contained in equipment.",
+      "PHMSA estimated that harmonizing the Hazardous Materials Regulations with international air and maritime codes yields net cost savings of $0.32 million at a 7% discount rate by eliminating conflicting shipping standards for airlines, freight forwarders, and shippers. Because the final rule codifies the updated international standards, PHMSA simultaneously withdrew its earlier Notice of Enforcement Policy Regarding International Standards."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "DOT / PHMSA Final Rule 91 FR 86744 compliance schedule",
+          "items": [
+            { "date": "Jan. 1, 2025", "detail": "Shippers and air carriers may voluntarily follow aligned provisions.", "title": "Voluntary compliance date" },
+            { "date": "Dec. 28, 2026", "detail": "56-page rule (Docket PHMSA-2023-0111 / HM-215R) published in 91 FR 86744.", "title": "Final rule published" },
+            { "date": "Jan. 27, 2027", "detail": "2025-2026 ICAO Technical Instructions incorporated by reference; prior enforcement notice withdrawn.", "title": "Effective date" },
+            { "date": "Dec. 28, 2027", "detail": "Full mandatory transition deadline for regulated offerors and carriers.", "title": "Delayed compliance deadline" }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Key air-transport battery changes in PHMSA Final Rule 91 FR 86744",
+          "headers": ["Provision / UN Code", "Scope", "Air Transport Requirement"],
+          "rows": [
+            ["ICAO TI 2025-2026", "49 CFR 171-178 references", "Replaces 2023-2024 edition for air cargo"],
+            ["Special Provision A100", "Lithium-ion, sodium-ion, EVs", "30% max state of charge (SOC) by air"],
+            ["UN3551", "Sodium-ion batteries (standalone)", "No small-battery air exception (matches PI 976)"],
+            [
+              "UN3556 / 3557 / 3558",
+              "Battery-powered vehicles",
+              "New chemistry-specific shipping names; <=100Wh recommended <=30% SOC"
+            ],
+            [
+              "49 CFR 173.185(g)",
+              "Medically necessary batteries",
+              "Exempt from SOC cap if individually packed in rigid outer packaging"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Federal Register 91 FR 86750 (Section H): PHMSA explains why it rejected objections and extended the 30% air-cargo state-of-charge cap under Special Provision A100 to sodium-ion batteries and battery-powered vehicles.",
+          "caption": "Federal Register 91 FR 86750 (Section H): PHMSA explains why it rejected objections and extended the 30% air-cargo state-of-charge cap under Special Provision A100 to sodium-ion batteries and battery-powered vehicles.",
+          "source": "Federal Register 91 FR 86744 (Document 2026-26340)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards",
+          "src": "/images/news/fig/dot-extends-30-percent-air-cargo-charge-limit-to-sodium-ion-batteries-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: PHMSA Final Rule, Hazardous Materials Harmonization With International Standards (91 FR 86744)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26340/hazardous-materials-harmonization-with-international-standards"
+      },
+      { "label": "U.S. Government Publishing Office: Official PDF of 91 FR 86744 (Document 2026-26340)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26340.pdf" }
+    ],
+    "imageCredit": {
+      "author": "小野 優太",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fedex_Boeing_777F_at_Narita.JPG"
+    }
+  },
+  {
+    "slug": "airline-group-seeks-indian-relief-as-spicejet-halts-flights-through-dec-31",
+    "title": "Airline Group Seeks Indian Relief as SpiceJet Halts Flights Through Dec. 31",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-28T18:16:22Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/airline-group-seeks-indian-relief-as-spicejet-halts-flights-through-dec-31.jpg",
+    "imageAlt": "SpiceJet Boeing 737-800 aircraft on the ramp",
+    "excerpt": "The Federation of Indian Airlines asked Civil Aviation Minister K Rammohan Naidu on Dec. 28 for structural cost reforms as SpiceJet's scheduled flight suspension extends through Dec. 31 following a Rs 1,842.77 crore annual loss.",
+    "keyTakeaways": [
+      "Federation of Indian Airlines (FIA) Director Ujjwal Dey wrote to Civil Aviation Minister K Rammohan Naidu on Dec. 28 seeking structural reforms rather than temporary relief.",
+      "SpiceJet has suspended all scheduled flight operations since Dec. 5 and through Dec. 31, 2026, Minister of State for Civil Aviation Murlidhar Mohol told the Rajya Sabha.",
+      "SpiceJet posted a standalone net loss of Rs 1,842.77 crore for FY 2025-26 against a Rs 58.07 crore profit a year earlier, while statutory auditors raised going-concern doubts.",
+      "The BSE suspended trading in SpiceJet shares on Dec. 10 over financial reporting non-compliance, and the Securities Appellate Tribunal dismissed the airline's appeal on Dec. 15."
+    ],
+    "body": [
+      "India's main airline trade group asked the federal government on Monday, Dec. 28, 2026, for urgent structural intervention to stabilize domestic carriers, warning that another airline collapse would hit lenders, aircraft lessors, and aviation workers. In a letter to Union Civil Aviation Minister K Rammohan Naidu, Federation of Indian Airlines (FIA) Director Ujjwal Dey pointed to the deepening crisis at SpiceJet, whose scheduled flight operations have been grounded for more than three weeks, according to ANI reporting published by The Tribune and PTI reporting carried by the Free Press Journal.",
+      "The FIA, which represents IndiGo, Air India, and SpiceJet, cited past failures at Kingfisher Airlines, Jet Airways, and Go First as warnings of the economic cost when a major domestic carrier folds. The group urged the Ministry of Civil Aviation to move beyond stopgap measures and address structural cost pressures, including aviation turbine fuel (ATF) pricing and taxation, airport charges, financing costs, foreign-currency exposure, and aircraft leasing expenses. A weaker Indian rupee directly raises operating bills because aircraft leases and several maintenance contracts are priced in foreign currencies, the federation noted.",
+      "SpiceJet's latest financial disclosures underscore the strain. In a Dec. 6 stock exchange filing cited by The Tribune, the carrier reported a standalone net loss of Rs 1,842.77 crore for fiscal year 2025-26, reversing a Rs 58.07 crore profit in the prior fiscal year. Statutory auditors raised doubts about the airline's ability to continue as a going concern and stated they could not obtain sufficient evidence to express an audit opinion on the results.",
+      "Operational and regulatory pressures have compounded the balance-sheet deficit. Although SpiceJet's board approved a proposal on Nov. 18 to raise up to Rs 5,500 crore through equity and other permitted instruments, the BSE suspended trading in the carrier's shares on Dec. 10 for non-compliance with financial reporting rules, and the Securities Appellate Tribunal dismissed the airline's appeal on Dec. 15. Separately, the Directorate General of Civil Aviation (DGCA) carried out safety and aircraft maintenance audits of SpiceJet between Dec. 7 and Dec. 10.",
+      "To prevent further capacity losses across the sector, the FIA proposed creating a coordinated institutional mechanism linking relevant ministries, aviation regulators, and financial institutions to identify and address financial stress at viable airlines before operations halt, according to Times Now. With SpiceJet's scheduled service paused through year-end, creditors and travelers alike are watching whether fresh capital or policy relief arrives in early January."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "SpiceJet financial and regulatory milestones (Nov.-Dec. 2026)",
+          "headers": ["Date / Period", "Development", "Key Figure / Status"],
+          "rows": [
+            ["FY 2024-25", "Standalone net profit", "Rs 58.07 crore"],
+            ["FY 2025-26", "Standalone net loss (Dec. 6 filing)", "Rs 1,842.77 crore"],
+            ["Nov. 18, 2026", "Board approves fundraising plan", "Up to Rs 5,500 crore"],
+            ["Dec. 5, 2026", "Scheduled flight operations halted", "Suspended through Dec. 31"],
+            ["Dec. 7-10, 2026", "DGCA safety & maintenance audits", "Completed"],
+            ["Dec. 10, 2026", "BSE suspends share trading", "Reporting non-compliance"],
+            ["Dec. 15, 2026", "SAT ruling on suspension appeal", "Appeal dismissed"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Spicejet has suspended all its scheduled flight operations until 31st December, 2026.",
+          "attribution": "Murlidhar Mohol",
+          "role": "Minister of State for Civil Aviation, written reply in the Rajya Sabha (Dec. 21, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Key dates in the SpiceJet grounding and FIA appeal",
+          "items": [
+            { "date": "Dec. 5, 2026", "detail": "SpiceJet halts scheduled flights amid liquidity strain.", "title": "Scheduled operations grounded" },
+            { "date": "Dec. 10, 2026", "detail": "Exchange halts trading over financial reporting non-compliance.", "title": "BSE trading suspension" },
+            { "date": "Dec. 28, 2026", "detail": "Trade group urges ATF, tax, airport-charge, and leasing reforms.", "title": "FIA writes to Civil Aviation Minister" },
+            { "date": "Dec. 31, 2026", "detail": "Date cited in the aviation ministry's Dec. 21 Rajya Sabha reply.", "title": "Current suspension window ends" }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "SpiceJet Boeing 737-800; the Federation of Indian Airlines urged New Delhi on Dec. 28 to enact structural cost reforms as SpiceJet's scheduled flights remain halted through Dec. 31.",
+          "caption": "SpiceJet Boeing 737-800; the Federation of Indian Airlines urged New Delhi on Dec. 28 to enact structural cost reforms as SpiceJet's scheduled flights remain halted through Dec. 31.",
+          "source": "Mike Burdett from CROMER, UK / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VP-CTJ_(52554329317).jpg",
+          "src": "/images/news/fig/airline-group-seeks-indian-relief-as-spicejet-halts-flights-through-dec-31-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Tribune (ANI): Airline body seeks urgent govt intervention amid SpiceJet's financial distress",
+        "url": "https://www.tribuneindia.com/news/business/airline-body-seeks-urgent-govt-intervention-amid-spicejets-financial-distress-warns-of-another-airline-collapse/"
+      },
+      {
+        "label": "Free Press Journal (PTI): SpiceJet crisis, FIA urges govt to take urgent structural measures",
+        "url": "https://www.freepressjournal.in/business/spicejet-crisis-fia-urges-govt-to-take-urgent-structural-measures-to-ensure-financial-sustainability-of-indian-airlines"
+      },
+      {
+        "label": "Times Now: FIA flags SpiceJet's financial survival, seeks urgent structural reforms",
+        "url": "https://www.timesnownews.com/business-economy/industry/fia-flags-spicejets-financial-survival-seeks-urgent-structural-reforms-in-aviation-sector-article-156734541"
+      }
+    ],
+    "imageCredit": {
+      "author": "Andrew Thomas from Shrewsbury, UK",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VT-xxx_Boeing_737-8xx_(unidentified)_SpiceJet._(14170923885).jpg"
+    }
+  },
+  {
     "slug": "philippines-cuts-airline-fuel-surcharge-to-level-10-for-early-january",
     "title": "Philippines Cuts Airline Fuel Surcharge to Level 10 for Early January",
     "category": "Airline Finance",
