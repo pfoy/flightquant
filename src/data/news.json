@@ -24990,5 +24990,112 @@
       }
     ],
     "imageCredit": { "author": "User:Jer.dv", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndiGo_A320_Interior.jpg" }
+  },
+  {
+    "slug": "tsa-screens-2-88-million-on-dec-27-busiest-day-of-the-holiday-rush-so-far",
+    "title": "TSA Screens 2.88 Million on Dec. 27, Busiest Day of the Holiday Rush So Far",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-28T14:53:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-2-88-million-on-dec-27-busiest-day-of-the-holiday-rush-so-far.jpg",
+    "imageAlt": "Travelers line up at the security checkpoint at Seattle-Tacoma International Airport",
+    "imageCredit": {
+      "author": "Minnaert",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SeaTacTerminalSecurity.jpg"
+    },
+    "excerpt": "TSA screened 2,879,446 people on Sunday, Dec. 27, the most of any day since the Sunday after Thanksgiving and the peak of the holiday period so far, though still 1.54% below the comparable Sunday in 2025.",
+    "keyTakeaways": [
+      "TSA screened 2,879,446 people on Sunday, Dec. 27, 2026, topping the Dec. 23 holiday high of 2,855,105. The comparable Sunday a year earlier, Dec. 28, 2025, saw 2,924,593, so Sunday was down 1.54%.",
+      "Sunday was the busiest checkpoint day since the 2026 record of 3,043,874 on Nov. 29, the Sunday after Thanksgiving, and ranked 23rd for the year so far.",
+      "The first 10 days of TSA's Dec. 18 to Jan. 3 holiday window totaled 26,018,442 screenings, 59.8% of the agency's 43.5 million forecast, FlightQuant calculated.",
+      "Hitting 43.5 million needs about 2.50 million screenings a day from Dec. 28 through Jan. 3, 4.3% below the 2.61 million daily average on the same weekdays last year."
+    ],
+    "body": [
+      "Sunday delivered the peak TSA had predicted. Transportation Security Administration officers screened 2,879,446 people at U.S. airport checkpoints on Dec. 27, 2026, according to TSA's daily checkpoint numbers. That is the highest single-day count of the Dec. 18 to Jan. 3 holiday period so far, 24,341 more than the 2,855,105 screened on Wednesday, Dec. 23, the day before Christmas Eve.",
+      "TSA had flagged the day in advance. The agency told ABC News on Dec. 23 that Sunday, Dec. 27, Monday, Dec. 28 and Jan. 3 would be the busiest days at its checkpoints this season. Sunday's count was 146,817 higher than Saturday's, a 5.4% day-over-day rise, by FlightQuant's calculation.",
+      "It was not a record. The 2026 high remains the 3,043,874 people screened on Nov. 29, the Sunday after Thanksgiving, and Sunday fell 164,428 short of it. Twenty-two days in 2026 have topped Sunday's total, 18 of them between mid-May and early August, but none since Thanksgiving weekend.",
+      "Year over year, the gap narrowed. On TSA's same-weekday basis, Sunday compares with Sunday, Dec. 28, 2025, when 2,924,593 people were screened, so this year's count was 45,147, or 1.54%, lower. The 7-day average for Dec. 21 through 27 was 2,565,608 a day, 2.21% below the 2,623,679 average for the matching 2025 days. Both figures are FlightQuant calculations from TSA data.",
+      "Ten days into TSA's 17-day holiday window, checkpoints have screened 26,018,442 people, or 59.8% of the agency's 43.5 million forecast, FlightQuant calculated. That total is 2.58% below the 26,708,615 screened on the same weekdays in 2025. Reaching the forecast now takes 17,481,558 more screenings from Dec. 28 through Jan. 3, an average of about 2.50 million a day.",
+      "That bar sits below last year's pace. The same seven weekdays in 2025 and early 2026, Dec. 29 through Jan. 4, averaged 2,609,374 screenings a day, so TSA can hit 43.5 million even if the final week runs 4.3% behind last year. If the week instead matches 2025's same-weekday totals, the 17-day count would reach about 44.28 million, FlightQuant estimates.",
+      "Monday, TSA's next forecast peak, is running into weather. A nor'easter is bringing wind, rain and low ceilings to the I-95 corridor, and the FAA had planned for possible ground stops or delay programs at JFK, LaGuardia, Newark, Boston, Philadelphia and Reagan National, as FlightQuant reported. As of 9:48 a.m. ET, the FAA's airspace status page showed no ground stops or delay programs at any Northeast airport; the active ground delay programs were at San Francisco for wind and at the Colorado ski airports of Aspen, Hayden and Eagle County for volume. TSA will publish Monday's checkpoint count on Tuesday."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "chart": {
+          "type": "line",
+          "title": "TSA checkpoint screenings, Dec. 13-27, 2026 vs. same weekday 2025 (millions)",
+          "categories": [
+            "Dec. 13 (Sun)",
+            "Dec. 14 (Mon)",
+            "Dec. 15 (Tue)",
+            "Dec. 16 (Wed)",
+            "Dec. 17 (Thu)",
+            "Dec. 18 (Fri)",
+            "Dec. 19 (Sat)",
+            "Dec. 20 (Sun)",
+            "Dec. 21 (Mon)",
+            "Dec. 22 (Tue)",
+            "Dec. 23 (Wed)",
+            "Dec. 24 (Thu)",
+            "Dec. 25 (Fri)",
+            "Dec. 26 (Sat)",
+            "Dec. 27 (Sun)"
+          ],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.258, 2.281, 2.02, 2.201, 2.581, 2.773, 2.657, 2.63, 2.636, 2.768, 2.855, 2.11, 1.979, 2.733, 2.879]
+            },
+            {
+              "name": "2025 (same weekday, 364 days earlier)",
+              "data": [2.586, 2.504, 2.048, 2.272, 2.637, 2.825, 2.749, 2.769, 2.795, 2.823, 2.236, 2.066, 2.716, 2.805, 2.925]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Daily passengers screened at TSA checkpoints. 2025 values are the same weekday 364 days earlier, so Dec. 23-25, 2026 sit against Christmas Eve, Christmas Day and Dec. 26, 2025. Source: TSA checkpoint travel numbers (tsa.gov)."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Sunday's TSA count and the holiday window vs. 2025 and TSA's 43.5 million forecast. Source: TSA checkpoint travel numbers (tsa.gov); forecast as reported by ABC News, Dec. 23, 2026. Changes and pace are FlightQuant calculations.",
+          "headers": ["Measure", "2026", "Comparison", "Change"],
+          "rows": [
+            ["Sun. Dec. 27 vs. Sun. Dec. 28, 2025", "2,879,446", "2,924,593", "-1.54%"],
+            ["Sun. Dec. 27 vs. Dec. 23 holiday high", "2,879,446", "2,855,105", "+0.85%"],
+            ["Sun. Dec. 27 vs. 2026 record (Nov. 29)", "2,879,446", "3,043,874", "-5.40%"],
+            ["7-day average, Dec. 21-27", "2,565,608", "2,623,679", "-2.21%"],
+            ["Dec. 18-27 total vs. same weekdays 2025", "26,018,442", "26,708,615", "-2.58%"]
+          ]
+        }
+      },
+      {
+        "after": 5,
+        "table": {
+          "caption": "What the final week needs to reach TSA's 43.5 million forecast. Source: TSA checkpoint travel numbers (tsa.gov); forecast as reported by ABC News. FlightQuant calculations.",
+          "headers": ["Measure", "Screenings"],
+          "rows": [
+            ["Forecast, Dec. 18-Jan. 3", "43,500,000"],
+            ["Screened Dec. 18-27", "26,018,442"],
+            ["Still needed Dec. 28-Jan. 3", "17,481,558"],
+            ["Needed daily average, 7 days", "2,497,365"],
+            ["Same weekdays 2025 daily average", "2,609,374"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA: Checkpoint travel numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      { "label": "ABC News: TSA expects to screen 43.5 million passengers over the holidays", "url": "https://abcnews.com/US/tsa-expects-screen-435-million-passengers-holidays/story?id=139135409" },
+      { "label": "FAA: National Airspace System Status", "url": "https://nasstatus.faa.gov/" },
+      {
+        "label": "FlightQuant: FAA plans probable ground stops at 6 Northeast airports as nor'easter hits",
+        "url": "https://flightquant.com/news/faa-plans-probable-ground-stops-at-6-northeast-airports-as-noreaster-hits/"
+      }
+    ]
   }
 ]
