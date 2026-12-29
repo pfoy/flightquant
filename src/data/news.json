@@ -28443,5 +28443,96 @@
         "url": "https://flightquant.com/news/faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon/"
       }
     ]
+  },
+  {
+    "slug": "tsa-launches-mytsa-precheck-id-and-drops-opt-in-for-touchless-id-at-65-airports",
+    "title": "TSA Launches MyTSA PreCheck ID and Drops Opt-In for Touchless ID at 65 Airports",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-29T17:50:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-launches-mytsa-precheck-id-and-drops-opt-in-for-touchless-id-at-65-airports.jpg",
+    "imageAlt": "A TSA PreCheck banner at the PreCheck entrance to the security checkpoint at Tulsa International Airport, one of the 65 Touchless ID airports",
+    "excerpt": "TSA on Dec. 29 launched MyTSA PreCheck ID, a free TSA-issued digital ID that PreCheck members 18 and older can keep in an app and show as a QR code at the checkpoint. The agency also said eligible members can now use Touchless ID face-matching lanes at 65 airports with no extra enrollment.",
+    "keyTakeaways": [
+      "MyTSA PreCheck ID is a free app for TSA PreCheck members 18 and older. TSA says it counts as an acceptable ID and as proof of PreCheck status, and can be used in PreCheck lanes at more than 340 domestic airports.",
+      "Touchless ID, which verifies identity by face with no physical ID or boarding pass, now covers 65 airports and 126 checkpoint listings on TSA's airport list. PreCheck members with an enrollment photo no longer need to opt in through an airline.",
+      "Global Entry, NEXUS and SENTRI members, and travelers with work-based PreCheck, must add a valid U.S. passport through the new app, a participating airline or Google Wallet to use Touchless ID.",
+      "TSA still tells every traveler to carry a REAL ID-compliant physical ID. The new ID cannot be stored in Apple, Google or Samsung wallets and works only at TSA checkpoints."
+    ],
+    "body": [
+      "The Transportation Security Administration on Dec. 29, 2026 launched MyTSA PreCheck ID, which it calls a secure TSA-issued digital ID that TSA PreCheck members can create and store on their phones. According to the agency's release, the ID serves as an acceptable form of ID and as proof of PreCheck membership at the airport. It also holds the member's Known Traveler Number (KTN), expiration date and other account details. The app is free on the Apple App Store and Google Play.",
+      "The main fix is for travelers whose boarding pass does not show PreCheck. TSA says the app verifies PreCheck status in real time, so a member whose airline booking is missing the KTN, or has it typed wrong, can still get PreCheck screening. In TSA's words, a member whose MyTSA PreCheck ID shows its QR code is eligible for PreCheck screening once verified at the checkpoint, even if the indicator is not on the boarding pass. TSA still asks members to enter their KTN in every airline reservation.",
+      "The ID is open to people 18 and older with an active KTN. That covers members who enrolled through TSA's PreCheck enrollment providers (CLEAR, IDEMIA or Telos) and have an enrollment photo or a current passport, plus Global Entry, NEXUS and SENTRI members and travelers with work-based PreCheck, such as Homeland Security and Department of War employees and TWIC holders, who have a valid passport. Children cannot get one. TSA says minors 17 and under traveling with a parent or guardian who has an active MyTSA PreCheck ID can use the PreCheck lane without their own KTN.",
+      "Setup takes a name, date of birth, KTN and a selfie, plus a passport number for members without a PreCheck enrollment photo. TSA says the process should take five minutes or less and that the selfie is not kept. Within 24 hours of a flight, the traveler enters the departure airport in the app, which then shows PreCheck status and a QR code. At the checkpoint the phone goes face up under the scanner with Bluetooth on. A screenshot will not work. TSA says the ID works at PreCheck lanes at more than 340 domestic airports, and at PreCheck and standard checkpoints at most U.S. airports.",
+      "The second change is to Touchless ID, the lanes where a camera matches a traveler's face instead of an officer checking a physical ID and boarding pass. TSA said eligible PreCheck members can now use Touchless ID lanes at 65 participating airports with no additional enrollment or activation. That is a change from earlier this year: when the rollout reached more than 60 airports in spring 2026, travelers had to opt in ahead of time through their airline profile, The Points Guy reported in April. TSA's site now says PreCheck members who had their photo taken at enrollment are included automatically, with no separate airline registration.",
+      "Not everyone is switched on automatically. Global Entry, NEXUS and SENTRI members, and travelers who get PreCheck through their job, must add a valid U.S. passport through the MyTSA PreCheck ID app, through a participating airline (American, Alaska, Delta, Hawaiian, Southwest or United) or through Google Wallet. Participation is optional. Travelers who would rather not have their face scanned can tell an officer, who will check ID the usual way. TSA says Touchless ID photos and data are deleted within 24 hours of the scheduled departure.",
+      "Touchless ID is not available at every checkpoint, even at participating airports. FlightQuant counted TSA's airport list on Dec. 29: 65 airports and 126 checkpoint listings, from Albuquerque to Tulsa. Los Angeles has the most, with 6 checkpoints, followed by Phoenix and Chicago O'Hare with 5 each. In Nashville, the list shows Touchless ID at the Central Checkpoint for Delta, United, Alaska, American and Southwest flyers. TSA also said that at seven select airports it is pairing Touchless ID with redesigned PreCheck lanes that add ID gates, newer carry-on screening and walk-through screening. The release does not name those airports.",
+      "MyTSA PreCheck ID is separate from the state mobile driver's licenses and wallet IDs TSA already accepts. Those live in Apple Wallet, Google Wallet, Samsung Wallet or state apps and work at more than 250 TSA checkpoints, according to TSA's digital ID page. TSA calls MyTSA PreCheck ID the first digital ID it has created itself, and says it cannot be added to Apple, Google or Samsung wallets for now. It also cannot be used at U.S. Customs, at foreign airports or anywhere outside a TSA checkpoint. It is a different app from TSA's existing MyTSA app.",
+      "Whichever option a traveler uses, TSA says a physical ID is still needed as backup. Its FAQ says travelers whose identity cannot be verified by the app or the face match must show an acceptable physical ID, and it tells everyone to carry a REAL ID-compliant license or a passport. Two state mobile IDs are also on their way out: TSA's list says it will stop accepting Utah's mDL on Jan. 1, 2027 and West Virginia's on May 4, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "These innovations make it easier for our trusted travelers to access the benefits they value most, including a faster, easier security experience.",
+          "attribution": "David P. Cummins",
+          "role": "Administrator, Transportation Security Administration"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "caption": "How TSA's digital and face-based ID options compare. Source: TSA MyTSA PreCheck ID FAQ, TSA PreCheck Touchless ID page and TSA digital ID participating-states page, Dec. 29, 2026.",
+          "headers": ["Option", "Who can use it", "How it works", "Where"],
+          "rows": [
+            ["MyTSA PreCheck ID", "PreCheck-eligible adults 18+ with active KTN", "QR code in TSA app", "PreCheck lanes at 340+ airports"],
+            [
+              "PreCheck Touchless ID",
+              "PreCheck members; others add a U.S. passport",
+              "Face match, no ID or boarding pass shown",
+              "65 airports, listed checkpoints only"
+            ],
+            ["State mDL or wallet ID", "Holders of an eligible state or passport-based ID", "Tap or scan phone at ID reader", "250+ TSA checkpoints"],
+            ["Physical ID", "All travelers", "Officer or ID scanner check", "Every checkpoint; still required as backup"]
+          ]
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Airports with the most Touchless ID checkpoint listings. FlightQuant count of TSA's PreCheck Touchless ID airport list, Dec. 29, 2026. Source: TSA.",
+          "headers": ["Airport", "Touchless ID checkpoints", "Example checkpoints"],
+          "rows": [
+            ["Los Angeles (LAX)", "6", "Terminals 1, 3, 4, 6, 7"],
+            ["Phoenix (PHX)", "5", "Terminal 3 North; Terminal 4 A to D"],
+            ["Chicago O'Hare (ORD)", "5", "Terminals 1, 2, 3 and 5"],
+            ["Dallas/Fort Worth (DFW)", "4", "Terminals A, C, D, E"],
+            ["Tampa (TPA)", "4", "Airsides A, C, E, F"],
+            ["Nashville (BNA)", "1", "Central Checkpoint"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "TSA: MyTSA PreCheck ID Puts Faster Security in Travelers' Hands (Dec. 29, 2026)",
+        "url": "https://www.tsa.gov/news/press/releases/2026/12/29/mytsa-precheck-id-puts-faster-security-travelers-hands"
+      },
+      { "label": "TSA: MyTSA PreCheck ID app and FAQ", "url": "https://www.tsa.gov/precheck/id" },
+      { "label": "TSA: TSA PreCheck Touchless ID", "url": "https://www.tsa.gov/precheck/touchless-id" },
+      { "label": "TSA: TSA PreCheck Touchless ID airport locations", "url": "https://www.tsa.gov/touchless-id/precheck-touchless-id-airport" },
+      { "label": "TSA: Participating states and eligible digital IDs", "url": "https://www.tsa.gov/digital-id/participating-states" },
+      {
+        "label": "The Points Guy: TSA PreCheck Touchless ID nationwide rollout complete (April 27, 2026)",
+        "url": "https://thepointsguy.com/news/tsa-precheck-touchless-id-nationwide-rollout-complete/"
+      }
+    ],
+    "imageCredit": {
+      "author": "G. Edward Johnson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Precheck_entrance_TUL_Tulsa_Airport_OK_2025-10-28_15-45-17.jpg"
+    }
   }
 ]
