@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T18:10:12Z",
-  "faaUpdateTime": "Tue Dec 29 18:09:37 2026 GMT",
-  "observedAt": "2026-12-29T18:09:37Z",
+  "fetchedAt": "2026-12-29T21:10:17Z",
+  "faaUpdateTime": "Tue Dec 29 21:09:32 2026 GMT",
+  "observedAt": "2026-12-29T21:09:32Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 11,
-  "delayProgramCount": 5,
+  "activeCount": 9,
+  "delayProgramCount": 3,
   "closureCount": 0,
   "restrictionCount": 6,
   "events": [
@@ -36,11 +36,11 @@
       "kind": "delay"
     },
     {
-      "airport": "HDN",
+      "airport": "BOS",
       "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 45 minutes",
-      "maxDelay": "Max 1 hour and 57 minutes",
+      "reason": "other",
+      "minDelay": "Avg 41 minutes",
+      "maxDelay": "Max 1 hour and 37 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
@@ -51,24 +51,6 @@
       "minDelay": "Avg 1 hour and 14 minutes",
       "maxDelay": "Max 3 hours and 40 minutes",
       "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "FLL",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "15 minutes",
-      "maxDelay": "29 minutes",
-      "trend": "Decreasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "LGA",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:SWAP:WX",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
       "kind": "delay"
     },
     {

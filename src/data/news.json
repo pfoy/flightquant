@@ -1,5 +1,255 @@
 [
   {
+    "slug": "united-resumes-daily-houston-caracas-737-max-8-flights-on-jan-12",
+    "title": "United Resumes Daily Houston-Caracas 737 MAX 8 Flights on Jan. 12",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T21:15:18Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/united-resumes-daily-houston-caracas-737-max-8-flights-on-jan-12.jpg",
+    "imageAlt": "United Airlines Boeing 737 MAX 8 N27366 in flight livery",
+    "excerpt": "United Airlines restarts daily year-round nonstop service between Houston Intercontinental and Caracas on Jan. 12, 2027, creating the only U.S.-Venezuela nonstop route outside Miami.",
+    "keyTakeaways": [
+      "United Airlines launches daily year-round Boeing 737 MAX 8 flights between Houston (IAH) and Caracas (CCS) on Tuesday, Jan. 12, 2027, using 166-seat aircraft.",
+      "The 1,964-nautical-mile route will be the sole nonstop link between the United States and Venezuela outside Miami and United's fourth-longest narrowbody route in January.",
+      "Flight UA1046 departs Houston at 11:55 p.m. (4 hours 35 minutes) and return flight UA1045 leaves Caracas at 9:00 a.m. (5 hours 35 minutes), according to schedule data reported by Simple Flying.",
+      "United's first-half 2027 South America schedule reaches a record 3,063 U.S. departures, up 16% year over year, with 11 South America routes operating out of Houston."
+    ],
+    "body": [
+      "United Airlines will resume daily year-round nonstop flights between Houston George Bush Intercontinental Airport (IAH) and Caracas, Venezuela (CCS) on Tuesday, Jan. 12, 2027, according to schedule data reported by Simple Flying. Operated with 166-seat Boeing 737 MAX 8 aircraft, the link will be the only nonstop route between the United States and Venezuela outside Miami.",
+      "Under the published schedule, southbound flight UA1046 departs Houston at 11:55 p.m. and arrives in Caracas at 6:30 a.m. the next morning, blocked at 4 hours and 35 minutes. The northbound return, UA1045, leaves Caracas at 9:00 a.m. and lands in Houston at 12:35 p.m., a 5-hour-35-minute block time. Covering 1,964 nautical miles (3,637 kilometers) each way, Cirium Diio data cited by Simple Flying ranks Houston-Caracas as United's fourth-longest narrowbody route in January, behind Georgetown, Port of Spain, and Quito.",
+      "Nonstop flights between the United States and Venezuela only resumed in late April 2026 after years of restrictions, keeping capacity tight and fares elevated. Simple Flying noted that fewer than 3,000 passengers traveled between Houston and Caracas through October 2026 via connections, a fraction of the market's historical base.",
+      "United previously flew Houston-Caracas between March 2012 and April 2017, often at sub-daily frequency with Boeing 737-700, 737-800, and 737-900 aircraft. U.S. Department of Transportation data for May 2016 through April 2017 recorded 56,834 round-trip passengers on the route at a 68.1% load factor, following annual load factors ranging from 71.1% to 79.5% between 2013 and 2016.",
+      "The Caracas restart anchors a broader South America expansion for United. In the first half of 2027, the carrier plans a record 3,063 departures from the United States to South America, up 16% year over year. Houston will serve 11 South America destinations: Bogota, Buenos Aires, Caracas, Cartagena, Georgetown, Lima, Medellin, Quito, Rio de Janeiro, Santiago de Chile, and Sao Paulo, following the mid-December launch of Cartagena service."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "United Airlines Houston (IAH)-Caracas (CCS) Daily Schedule (Eff. Jan. 12, 2027)",
+          "headers": ["Flight", "Routing", "Local Times", "Block Time", "Aircraft"],
+          "rows": [
+            ["UA1046", "Houston (IAH) to Caracas (CCS)", "11:55 p.m.-6:30 a.m.+1", "4h 35m", "737 MAX 8 (166 seats)"],
+            ["UA1045", "Caracas (CCS) to Houston (IAH)", "9:00 a.m.-12:35 p.m.", "5h 35m", "737 MAX 8 (166 seats)"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Houston-Caracas Route History and 2027 Expansion Timeline",
+          "items": [
+            {
+              "date": "March 2012-April 2017",
+              "title": "Prior United Houston-Caracas service",
+              "detail": "Carried 56,834 round-trip passengers in May 2016-April 2017 at a 68.1% load factor (DOT data)."
+            },
+            { "date": "Late April 2026", "title": "U.S.-Venezuela nonstops resume", "detail": "Tightly restricted restart leaves Miami as the only U.S. gateway prior to United's return." },
+            { "date": "Jan. 12, 2027", "title": "Daily IAH-CCS 737 MAX 8 flights begin", "detail": "1,964-nautical-mile route becomes United's 4th-longest narrowbody flight in January." },
+            { "date": "H1 2027", "title": "Record 3,063 U.S.-South America departures", "detail": "Up 16% year over year, with 11 South America destinations served from Houston." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "George Bush Intercontinental Airport (IAH) in Houston, United's South America hub, which will serve 11 South American destinations in the first half of 2027.",
+          "caption": "George Bush Intercontinental Airport (IAH) in Houston, United's South America hub, which will serve 11 South American destinations in the first half of 2027.",
+          "source": "Missvain / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:George_Bush_Intercontinental_Airport_-_May_2024_-_Sarah_Stierch_01.jpg",
+          "src": "/images/news/fig/united-resumes-daily-houston-caracas-737-max-8-flights-on-jan-12-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: United Airlines' Houston-Caracas 737 MAX 8 nonstop returns Jan. 12",
+        "url": "https://simpleflying.com/united-airlines-unusual-6-hour-nonstop-route-finally-returns-in-2-weeks/"
+      }
+    ],
+    "imageCredit": {
+      "author": "AVA Navigate",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_737_MAX_8_N27366_@IND.jpg"
+    }
+  },
+  {
+    "slug": "delta-holds-skymiles-2027-mqd-thresholds-steady-for-third-straight-year",
+    "title": "Delta Keeps SkyMiles 2027 Status Thresholds Flat for Third Straight Year",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-29T21:15:18Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/delta-holds-skymiles-2027-mqd-thresholds-steady-for-third-straight-year.jpg",
+    "imageAlt": "Delta Air Lines Airbus A350-900 N512DN taxiing on the ramp",
+    "excerpt": "Delta Air Lines is leaving its SkyMiles Medallion Qualification Dollar requirements unchanged for 2027, making it the only one of the four largest U.S. airlines to sit out this year's loyalty overhauls.",
+    "keyTakeaways": [
+      "Delta will hold its SkyMiles Medallion Qualification Dollar (MQD) thresholds flat for a third straight year in 2027: $5,000 Silver, $10,000 Gold, $15,000 Platinum, and $28,000 Diamond.",
+      "Among the four largest U.S. carriers, Delta is the only one leaving elite qualification unchanged for 2027 after United, American, and Southwest all reworked their programs.",
+      "Unlike United, Delta has not required flyers to hold a co-branded credit card to earn full base mileage rates on flights, though eligible Amex cardholders receive an award redemption discount.",
+      "Chief Commercial Officer Joe Esposito told The Points Guy that Delta plans to double its Atlanta lounge square footage over five years and debut the Airbus A350-1000 in 2027."
+    ],
+    "body": [
+      "Delta Air Lines is keeping its SkyMiles Medallion elite status thresholds unchanged for 2027, marking a third consecutive year at the same spending requirements while its three largest U.S. rivals tighten their loyalty rules. In an end-of-year interview with The Points Guy, Delta Chief Commercial Officer Joe Esposito said the airline is comfortable with its current elite tiers and American Express card lineup.",
+      "For 2027 qualification, flyers still need 5,000 Medallion Qualification Dollars (MQDs) for Silver Medallion, 10,000 MQDs for Gold, 15,000 MQDs for Platinum, and 28,000 MQDs for Diamond. Those thresholds have held steady since Delta settled on them after facing customer pushback over its 2023 SkyMiles overhaul.",
+      "Delta's pause stands out against a wave of 2027 loyalty changes across the rest of the U.S. big four, as highlighted by both The Points Guy and Live and Let's Fly. United Airlines is lifting its Premier 1K spending bar to $32,000 and dropping its combined flights-plus-spend qualification path, while also cutting flight mileage earn rates for travelers without a co-branded United credit card. American Airlines raised qualification thresholds across three of its four AAdvantage elite tiers and added a new entry level, and Southwest Airlines overhauled Rapid Rewards for 2027.",
+      "Delta has so far avoided tying base flight mileage earn rates to holding a Delta American Express card, even though eligible cardholders receive an automatic discount on award redemptions. Instead, Esposito pointed to premium cabin and lounge expansion as the centerpiece of Delta's retention strategy heading into 2027, including larger first-class cabins, the 2027 debut of Delta's Airbus A350-1000 flagship with the carrier's highest premium seat count to date, and a five-year plan to double lounge square footage at Hartsfield-Jackson Atlanta International Airport (ATL).",
+      "Esposito also tied the premium investment to long-haul network growth, noting that Delta's upcoming nonstop service from Seattle-Tacoma International Airport (SEA) to Singapore is scheduled to launch in late 2027 as one of the longest routes in the airline's network."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "We feel very comfortable with the [elite] categories we have, and we feel very comfortable with the categories of the Amex card, and how they marry up with the Diamonds, Platinums, Golds, Silvers. We feel very good where the program is.",
+          "attribution": "Joe Esposito",
+          "role": "Chief Commercial Officer, Delta Air Lines (via The Points Guy)"
+        }
+      },
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Delta SkyMiles 2027 Medallion Qualification Dollar (MQD) Thresholds",
+          "categories": ["Silver", "Gold", "Platinum", "Diamond"],
+          "series": [
+            {
+              "name": "MQD ($)",
+              "data": [5000, 10000, 15000, 28000]
+            }
+          ],
+          "footnote": "Source: Live and Let's Fly and The Points Guy, Dec. 2026. Thresholds unchanged for a third straight year."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "How the Big Four U.S. Airlines Approach 2027 Elite Status",
+          "headers": ["Airline", "2027 Thresholds", "Co-Brand Card Flight Earn Penalty"],
+          "rows": [
+            ["Delta Air Lines", "Unchanged ($5k-$28k MQDs)", "None on base flight earn"],
+            ["United Airlines", "Premier 1K raised to $32,000", "Lower flight earn without card"],
+            ["American Airlines", "Raised on 3 of 4 tiers; new entry tier", "Tied to card perks"],
+            ["Southwest Airlines", "Overhauled Rapid Rewards tiers", "Program restructured for 2027"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Delta Air Lines Airbus A350-900 cabin (N512DN); Delta plans to debut the larger Airbus A350-1000 in 2027 with its highest premium seat count to date.",
+          "caption": "Delta Air Lines Airbus A350-900 cabin (N512DN); Delta plans to debut the larger Airbus A350-1000 in 2027 with its highest premium seat count to date.",
+          "source": "4300streetcar / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A350-900_N512DN_interior_May_2026.jpg",
+          "src": "/images/news/fig/delta-holds-skymiles-2027-mqd-thresholds-steady-for-third-straight-year-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "The Points Guy: Delta sits out loyalty shakeups, plans bigger first class", "url": "https://thepointsguy.com/news/delta-sits-out-loyalty-shakeups-plans-bigger-first-class" },
+      { "label": "Live and Let's Fly: Delta Air Lines holds the line on elite status for 2027", "url": "https://liveandletsfly.com/delta-skymiles-elite-status-2027/" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_Air_Lines_Airbus_A350-900_N512DN_at_Taoyuan_May_2026_2.jpg"
+    }
+  },
+  {
+    "slug": "flydubai-reaches-100-boeing-737-fleet-with-11-deliveries-in-2026",
+    "title": "flydubai Reaches 100 Boeing 737 Aircraft After 11 Deliveries in 2026",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-29T21:15:18Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/flydubai-reaches-100-boeing-737-fleet-with-11-deliveries-in-2026.jpg",
+    "imageAlt": "flydubai Boeing 737 aircraft parked at Dubai International Airport",
+    "excerpt": "Dubai-based flydubai closed 2026 with a 100-aircraft Boeing 737 fleet after taking 11 new deliveries during the year, while confirming an order for 150 Airbus A321neo-family jets.",
+    "keyTakeaways": [
+      "flydubai added 11 new aircraft in 2026 to reach a single-type fleet of 100 Boeing 737s: 73 737 MAX 8s, 21 Next-Generation 737-800s, and 6 737 MAX 9s.",
+      "The carrier confirmed an order for 150 Airbus A321neos, including A321LR and A321XLR variants, to follow its upcoming Boeing 787 Dreamliner widebody induction.",
+      "flydubai expanded its network beyond 120 destinations across 57 countries, launching six new routes and resuming seven more while growing its interline network to 46 airlines.",
+      "Workforce headcount rose by 629 employees in 2026 to more than 7,100 staff from 146 nationalities, ahead of a Q1 2027 launch for its new Aircraft Maintenance Centre."
+    ],
+    "body": [
+      "Dubai-based carrier flydubai closed 2026 with a 100-aircraft fleet after taking delivery of 11 new Boeing 737 jets during the year, according to a Dec. 29 year-end operational update from the airline. The milestone brings the airline's active single-type fleet to 73 Boeing 737 MAX 8s, 21 Next-Generation Boeing 737-800s, and 6 Boeing 737 MAX 9s.",
+      "While the current fleet remains all-Boeing, flydubai confirmed its order for 150 Airbus A321neo-family aircraft during 2026, including the long-range A321LR and extra-long-range A321XLR variants. The airline said those narrowbodies will follow the induction of its Boeing 787 Dreamliner widebodies to extend reach from its Dubai hub.",
+      "On the network side, flydubai now serves more than 120 destinations in 57 countries across Africa, Central Asia, the Caucasus, Central and Southeast Europe, the Middle East, South Asia, and Southeast Asia. In 2026, the carrier launched new routes to Atyrau, Aktau, Benghazi, Bangkok, Pokhara, and Tyumen, and resumed flights to Aleppo, Chattogram, Salzburg, Samarkand, Shymkent, Riga, and Vilnius. Frequencies also increased to Addis Ababa, Almaty, Astana, Bangkok, Baghdad, Chisinau, Tirana, and Yerevan.",
+      "Cabin and operational upgrades progressed alongside fleet growth. flydubai began rolling out free Starlink Wi-Fi across its fleet and started a cabin retrofit program adding lie-flat Business Class seats and Boeing Space Bins capable of holding up to six standard-sized bags. The carrier also launched dedicated freighter operations, published its first Sustainability Report, and expanded its interline network to 46 partners with new agreements covering Air India, Cyprus Airways, and Uzbekistan Airways.",
+      "To support the larger operation, flydubai hired 629 employees in 2026, lifting total headcount above 7,100 across 146 nationalities. Senior leadership also inspected the airline's new Aircraft Maintenance Centre ahead of its planned operational launch in the first quarter of 2027. Since starting flights in June 2009, flydubai has carried more than 137 million passengers and opened over 100 routes that previously lacked direct air links to Dubai."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "flydubai 100-Aircraft Boeing 737 Fleet Composition (Dec. 2026)",
+          "categories": ["Boeing 737 MAX 8", "Boeing 737-800", "Boeing 737 MAX 9"],
+          "series": [
+            {
+              "name": "Aircraft",
+              "data": [73, 21, 6]
+            }
+          ],
+          "footnote": "Source: flydubai year-end operational update, Dec. 29, 2026. Total active fleet: 100 aircraft."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "flydubai 2026 Fleet, Network, and Workforce Milestones",
+          "headers": ["Metric", "2026 Figure", "Detail"],
+          "rows": [
+            ["Active fleet", "100 aircraft", "73 MAX 8, 21 737-800, 6 MAX 9"],
+            ["2026 deliveries", "11 aircraft", "New Boeing 737 deliveries"],
+            ["Confirmed narrowbody order", "150 A321neo", "Includes A321LR and A321XLR"],
+            ["Network footprint", "120+ destinations", "57 countries from Dubai"],
+            ["Interline partners", "46 airlines", "Added Air India, Cyprus, Uzbekistan"],
+            ["Workforce", "7,100+ staff", "629 hired in 2026; 146 nationalities"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "agenda": {
+          "title": "flydubai Fleet and Facility Roadmap",
+          "items": [
+            {
+              "date": "2026",
+              "title": "100-aircraft milestone and 150 A321neo order confirmed",
+              "detail": "11 Boeing 737 deliveries completed; Starlink rollout, cabin retrofits, and dedicated freighter ops launched."
+            },
+            { "date": "Q1 2027", "title": "Aircraft Maintenance Centre operational launch", "detail": "Senior leadership completed site inspection ahead of first-quarter opening in Dubai." },
+            { "date": "Upcoming", "title": "Boeing 787 Dreamliner widebody induction", "detail": "First widebody aircraft enter service before A321LR and A321XLR narrowbody expansion." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "A flydubai Next-Generation Boeing 737-800 (A6-FDD) deploying reverse thrust on landing; the carrier's 100-jet fleet now comprises 73 737 MAX 8s, 21 737-800s, and 6 737 MAX 9s.",
+          "caption": "A flydubai Next-Generation Boeing 737-800 (A6-FDD) deploying reverse thrust on landing; the carrier's 100-jet fleet now comprises 73 737 MAX 8s, 21 737-800s, and 6 737 MAX 9s.",
+          "source": "Faisal Akram from Dhaka, Bangladesh / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Flydubai_Boeing_737-800_A6-FDD_With_Reverse_Thrusters_On_After_Landing_(8219308669).jpg",
+          "src": "/images/news/fig/flydubai-reaches-100-boeing-737-fleet-with-11-deliveries-in-2026-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "flydubai Newsroom: flydubai closes 2026 with a 100-aircraft fleet and 629 new colleagues",
+        "url": "https://news.flydubai.com/flydubai-closes-2026-with-a-100-aircraft-fleet-and-629-new-colleagues-as-its-network-expands"
+      }
+    ],
+    "imageCredit": {
+      "author": "CAPTAIN RAJU",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fly_dubai_(Dubai)_in_2023.01.jpg"
+    }
+  },
+  {
     "slug": "newark-charlotte-boeing-737-crew-reports-extreme-chop-at-1-47g",
     "title": "Newark-Charlotte Boeing 737 Crew Reports Extreme Chop at 1.47G",
     "category": "Airports & Operations",
