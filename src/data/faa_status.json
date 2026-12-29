@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T12:10:18Z",
-  "faaUpdateTime": "Tue Dec 29 12:09:35 2026 GMT",
-  "observedAt": "2026-12-29T12:09:35Z",
+  "fetchedAt": "2026-12-29T15:10:17Z",
+  "faaUpdateTime": "Tue Dec 29 15:09:58 2026 GMT",
+  "observedAt": "2026-12-29T15:09:58Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,11 +21,74 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 6,
-  "delayProgramCount": 0,
+  "activeCount": 13,
+  "delayProgramCount": 7,
   "closureCount": 0,
   "restrictionCount": 6,
   "events": [
+    {
+      "airport": "SFO",
+      "type": "Ground Delay",
+      "reason": "wind",
+      "minDelay": "Avg 3 hours and 19 minutes",
+      "maxDelay": "Max 5 hours and 31 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "HDN",
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 45 minutes",
+      "maxDelay": "Max 1 hour and 57 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
+      "airport": "EWR",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MINIT:EQ",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "FLL",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:MIT:VOL",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "JFK",
+      "type": "Departure Delay",
+      "reason": "EQ:FAA",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "LGA",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:SWAP:WX",
+      "minDelay": "16 minutes",
+      "maxDelay": "30 minutes",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
+    {
+      "airport": "TEB",
+      "type": "Departure Delay",
+      "reason": "TM Initiatives:Metering:",
+      "minDelay": "46 minutes",
+      "maxDelay": "1 hour",
+      "trend": "Increasing",
+      "kind": "delay"
+    },
     {
       "airport": "SNA",
       "type": "Airport Closure",
