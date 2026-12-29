@@ -4474,14 +4474,21 @@
       { "label": "Simple Flying: San Francisco Flights Delayed Up To 9 Hours", "url": "https://simpleflying.com/san-francisco-flights-delayed-9-hours-atc-shortage-storm/" },
       { "label": "The Contrail: San Francisco Flight Delays Hit 9 Hours as Low Clouds Set In", "url": "https://www.thecontrail.org/san-francisco-airport-atc-staffing-ground-delay-program-dec-2026/" },
       { "label": "The Contrail: American Airlines Flight 2407 Diverts to Fresno in Gusts", "url": "https://www.thecontrail.org/american-airlines-flight-2407-san-francisco-fresno-diversion-dec-2026/" },
-      { "label": "FAA National Airspace System Status (live snapshot)", "url": "https://nasstatus.faa.gov/" }
+      { "label": "FAA National Airspace System Status (live snapshot)", "url": "https://nasstatus.faa.gov/" },
+      { "label": "FAA ATCSCC advisories, Dec. 29, 2026", "url": "https://www.fly.faa.gov/adv/advADB.jsp" }
     ],
     "imageCredit": {
       "author": "BrokenSphere",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:SFO_control_tower_from_Bay_Trail.JPG"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "text": "Wind brought another ground delay program to San Francisco International on Tuesday, Dec. 29. FAA Command Center Advisory 065, issued at 14:08 UTC (6:08 a.m. PT), set the program from 16:00 UTC (8 a.m. PT) Tuesday to 07:59 UTC Wednesday, citing weather and wind, with arrivals landing on runways 19L and 19R and departures using 10L and 10R. It projected an average delay of 199 minutes (3 hours 19 minutes) and a maximum of 331 minutes, with an arrival rate of 28 an hour. An earlier overnight program averaging 90 minutes was cancelled at 07:10 UTC, according to the FAA's advisories."
+      }
+    ]
   },
   {
     "slug": "faa-issues-12-holiday-delay-programs-across-sfo-colorado-and-florida",
