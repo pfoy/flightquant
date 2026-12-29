@@ -1,5 +1,246 @@
 [
   {
+    "slug": "faa-proposes-65000-fine-against-21-air-over-drug-testing-program",
+    "title": "FAA Proposes $65,000 Fine Against 21 Air Over Drug Testing Program",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T12:16:02Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-proposes-65000-fine-against-21-air-over-drug-testing-program.jpg",
+    "imageAlt": "Amazon Air Boeing 767-300F freighter N1997A operated by 21 Air",
+    "excerpt": "The FAA proposed a $65,000 civil penalty against Miami cargo carrier 21 Air, alleging it left 11 flight crewmembers and instructors out of random drug and alcohol testing in 2024 and 2025.",
+    "keyTakeaways": [
+      "The FAA proposed a $65,000 civil penalty on Dec. 28, 2026 against Miami-based cargo airline 21 Air, LLC.",
+      "Regulators allege 21 Air failed to include 11 employees performing safety-sensitive flight crew or instructor duties in its mandatory random drug and alcohol testing pool during 2024 and 2025.",
+      "21 Air has 30 days from receiving the FAA notice to respond; the agency did not allege on-duty substance use or link the omissions to the Sept. 6 Miami Boeing 767 crash.",
+      "21 Air operated the Amazon Air Boeing 767-300ER freighter (N1997A) that overran runway 30 at Miami International Airport on Sept. 6, killing five people on the ground before Amazon suspended operations with the carrier on Sept. 13."
+    ],
+    "body": [
+      "The Federal Aviation Administration proposed a $65,000 civil penalty on Dec. 28 against 21 Air, LLC, alleging the Miami-based cargo carrier violated federal drug and alcohol testing program rules across two years.",
+      "In its enforcement notice, the FAA alleged that 21 Air failed to add 11 employees who performed safety-sensitive duties as flight crewmembers, flight instructors, or both to its required random drug and alcohol testing pool during the 2024 and 2025 testing periods. Federal aviation regulations require carriers to maintain a complete random pool so every eligible safety-sensitive worker has an equal chance of selection.",
+      "21 Air has 30 days after receiving the FAA notice to respond to the proposed fine. According to Air Data News, the FAA did not name the 11 employees, did not allege that any of them used prohibited substances while on duty, and did not link the administrative testing-pool omissions to the fatal Miami freighter accident earlier this year.",
+      "21 Air drew national scrutiny after a Boeing 767-300ER freighter it operated for Amazon Air, registration N1997A, overran runway 30 at Miami International Airport on Sept. 6, 2026, following a flight from San Juan, Puerto Rico. The aircraft broke through the airport perimeter and struck two vehicles, killing five people on the ground and seriously injuring three others while both pilots suffered minor injuries, Air Data News reported.",
+      "Amazon suspended cargo flights with 21 Air on Sept. 13, one week after the crash. A National Transportation Safety Board preliminary report released on Oct. 1 cited repeated warnings from one pilot about excessive speed during the approach and an attempted go-around after touchdown; the NTSB has not yet issued a probable cause determination."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "FAA proposed civil penalty against 21 Air, LLC",
+          "headers": ["Item", "Detail"],
+          "rows": [
+            ["Carrier", "21 Air, LLC (Miami, Florida)"],
+            ["Proposed Penalty", "$65,000 civil penalty"],
+            [
+              "Alleged Violation",
+              "11 safety-sensitive crew/instructors omitted from random testing"
+            ],
+            ["Testing Periods", "2024 and 2025"],
+            ["Response Window", "30 days from receipt of FAA notice"],
+            ["Accident Link", "None alleged by FAA"]
+          ],
+          "footnote": "Source: FAA enforcement announcement (Dec. 28, 2026) and Air Data News."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "21 Air compliance and Miami freighter timeline",
+          "items": [
+            {
+              "date": "2024-2025",
+              "title": "Alleged testing-pool omissions",
+              "detail": "FAA alleges 21 Air failed to include 11 flight crewmembers and instructors in random drug and alcohol testing."
+            },
+            {
+              "date": "Sept. 6, 2026",
+              "title": "Miami runway 30 overrun",
+              "detail": "21 Air-operated Amazon Air Boeing 767-300ER (N1997A) overruns runway at MIA after arriving from San Juan, killing five on the ground."
+            },
+            { "date": "Sept. 13, 2026", "title": "Amazon suspends 21 Air flights", "detail": "Amazon pauses cargo operations with 21 Air one week after the Miami accident." },
+            { "date": "Oct. 1, 2026", "title": "NTSB preliminary report", "detail": "Preliminary findings note repeated pilot speed warnings on approach and an attempted go-around after touchdown." },
+            { "date": "Dec. 28, 2026", "title": "FAA proposes $65,000 fine", "detail": "Agency gives 21 Air 30 days from notice receipt to respond to the drug and alcohol testing allegations." }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "An Amazon Air Boeing 767-300 freighter (N241AZ), sister type to the 21 Air-operated 767-300ER involved in the September 2026 Miami runway overrun.",
+          "caption": "An Amazon Air Boeing 767-300 freighter (N241AZ), sister type to the 21 Air-operated 767-300ER involved in the September 2026 Miami runway overrun.",
+          "source": "Acroterion / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Air_Boeing_767-300_N241AZ_BK_MD1.jpg",
+          "src": "/images/news/fig/faa-proposes-65000-fine-against-21-air-over-drug-testing-program-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "FAA: FAA Proposes $65,000 Fine Against 21 Air for Alleged Drug and Alcohol Testing Program Violations",
+        "url": "https://www.faa.gov/newsroom/faa-proposes-65000-fine-against-21-air-alleged-drug-and-alcohol-testing-program-violations"
+      },
+      {
+        "label": "Air Data News: FAA seeks $65,000 fine against carrier involved in Amazon 767 crash",
+        "url": "https://www.airdatanews.com/faa-seeks-65-000-fine-against-carrier-involved-in-amazon-767-crash/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Hector Ossa J.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon-Air_Boeing_767-300F_(N1997A).jpg"
+    }
+  },
+  {
+    "slug": "ryanair-carries-214-million-flyers-and-adds-145-routes-in-2026",
+    "title": "Ryanair Carries 214 Million Flyers and Adds 145 Routes in 2026",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T12:16:02Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/ryanair-carries-214-million-flyers-and-adds-145-routes-in-2026.jpg",
+    "imageAlt": "Ryanair Boeing 737 MAX aircraft at Edinburgh Airport",
+    "excerpt": "Ryanair closed 2026 with more than 214 million passengers across 235 airports, 145 new routes, four new bases, and two new maintenance hangars as it lines up over 180 additional routes for 2027.",
+    "keyTakeaways": [
+      "Ryanair said on Dec. 29 it will carry more than 214 million passengers in 2026 across over 235 airports, averaging over 590,000 flyers per day or 24,000 per hour.",
+      "The carrier launched 145 new routes across 18 countries in 2026 and has already announced over 180 new routes for 2027 (a 24.1% increase, FlightQuant calculation).",
+      "Four new bases opened in Rabat, Rimini, Trapani, and Tirana with 10 added aircraft, representing a $1 billion investment across Morocco, Italy, and Albania.",
+      "Two new maintenance hangars in Madrid and Porto added 9 maintenance bays in a EUR 65 million-plus investment supporting Ryanair's fleet of over 650 aircraft."
+    ],
+    "body": [
+      "Ryanair reported on Dec. 29 that it will carry more than 214 million passengers in 2026, setting a new annual traffic high for Europe's largest airline by passenger volume across a network of more than 235 airports.",
+      "In its year-end operational summary, the Dublin-based carrier said its 2026 passenger volume equals more than 590,000 travelers each day, or over 24,000 passengers per hour. Network growth included 145 new routes launched across 18 countries, with the airline citing strong demand on city pairs such as Milan-Tirana and London-Venice.",
+      "Base expansion focused on Mediterranean and North African markets. Ryanair opened four new bases during 2026 in Rabat (Morocco), Rimini and Trapani (Italy), and Tirana (Albania), deploying 10 additional aircraft across those hubs in what the carrier described as a $1 billion investment.",
+      "To support a fleet that now exceeds 650 aircraft, Ryanair also opened two new maintenance hangars in Madrid and Porto during the year. The combined investment of more than EUR 65 million added nine new aircraft maintenance bays.",
+      "For 2027, Ryanair said it has already announced more than 180 new routes, which represents at least a 24.1% step-up over the 145 routes launched in 2026 (FlightQuant calculation). The carrier is marketing the expansion with a Mega 2027 Seat Sale covering over 20 million seats starting at EUR 39.99, available through Monday, Jan. 4, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Ryanair 2026 operational highlights and 2027 pipeline",
+          "headers": ["Metric", "2026 Reported Figure", "Scope / Location"],
+          "rows": [
+            ["Passengers carried", "214 million+", "235+ airports (590,000+/day)"],
+            ["New routes launched", "145", "Across 18 countries"],
+            ["New bases opened", "4 (10 aircraft)", "Rabat, Rimini, Trapani, Tirana ($1B)"],
+            ["New maintenance hangars", "2 (9 bays)", "Madrid and Porto (EUR 65M+)"],
+            ["Operating fleet", "650+ aircraft", "Group-wide network"],
+            ["2027 new routes announced", "180+", "20M+ sale seats from EUR 39.99 through Jan. 4"]
+          ],
+          "footnote": "Source: Ryanair corporate release (Dec. 29, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Ryanair new routes: 2026 launched vs. 2027 announced",
+          "categories": ["2026 launched", "2027 announced (min.)"],
+          "series": [
+            {
+              "name": "New routes",
+              "data": [145, 180]
+            }
+          ],
+          "footnote": "Source: Ryanair corporate release (Dec. 29, 2026). 2027 figure reflects Ryanair's 'over 180' minimum."
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Ryanair Boeing 737 at Porto Airport, one of two airports alongside Madrid where Ryanair opened new maintenance hangars in 2026.",
+          "caption": "Ryanair Boeing 737 at Porto Airport, one of two airports alongside Madrid where Ryanair opened new maintenance hangars in 2026.",
+          "source": "Draceane / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeroporto_do_Porto,_2022_(02).jpg",
+          "src": "/images/news/fig/ryanair-carries-214-million-flyers-and-adds-145-routes-in-2026-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Ryanair: Ryanair Unwraps Its 2026 Highlights", "url": "https://corporate.ryanair.com/news/ryanair-unwraps-its-2026-highlights/" }
+    ],
+    "imageCredit": {
+      "author": "Thomas Nugent",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ryanair_737_Max_at_Edinburgh_-_geograph.org.uk_-_7287856.jpg"
+    }
+  },
+  {
+    "slug": "lebanon-and-syria-set-damascus-backup-after-53-beirut-cancellations",
+    "title": "Lebanon and Syria Set Damascus Backup After 53 Beirut Cancellations",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T12:16:02Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/lebanon-and-syria-set-damascus-backup-after-53-beirut-cancellations.jpg",
+    "imageAlt": "Middle East Airlines Airbus A320-214 (T7-MRB)",
+    "excerpt": "Lebanon and Syria agreed on a precautionary plan to divert Beirut flights to Damascus International Airport if road blockades disrupt operations again, after protests forced at least 53 cancellations.",
+    "keyTakeaways": [
+      "Lebanon and Syria reached a precautionary aviation contingency agreement to use Damascus International Airport if emergencies disrupt Beirut's Rafic Hariri International Airport.",
+      "Protests and road blockades by Hezbollah supporters have forced at least 53 flight cancellations and widespread delays during the Christmas and New Year travel peak, The National reported.",
+      "Syria's civil aviation chief Omar Al-Hosari stressed the pact is a proactive backup rather than an active order to redirect Beirut flights, echoing a similar arrangement used during the 2006 war.",
+      "Lebanon's Transport Minister Fayez Al Rasamny said preparations are also underway to ready Rene Mouawad International Airport in Qlayaat for larger aircraft such as Middle East Airlines Airbus A320s."
+    ],
+    "body": [
+      "Lebanon and Syria have agreed on a contingency plan to divert flights from Beirut's Rafic Hariri International Airport to Damascus International Airport if ongoing protests force another emergency shutdown in the Lebanese capital, officials from both countries said.",
+      "Omar Al-Hosari, president of Syria's General Authority of Civil Aviation and Air Transport, said the bilateral arrangement is designed to preserve regional air connectivity rather than immediately shift traffic away from Beirut, according to statements reported by the Syrian Arab News Agency and cited by Arab News and The National.",
+      "The contingency plan follows severe holiday travel disruption in Beirut, where road blockades by Hezbollah supporters prevented airline crews, airport workers, and travelers from reaching the terminal. The National reported that the demonstrations have forced at least 53 flight cancellations and numerous delays during the Christmas and New Year peak, while Arab News noted that a six-hour flight suspension on Sunday morning, Dec. 27, disrupted more than 30 scheduled services before traffic resumed.",
+      "Damascus International Airport previously served as a backup hub for Lebanon 20 years ago during the 2006 war between Israel and Hezbollah, when national carrier Middle East Airlines and international airlines operated flights out of Syria, both outlets noted.",
+      "Inside Lebanon, Transport Minister Fayez Al Rasamny said authorities are preparing Rene Mouawad International Airport in Qlayaat, in northern Lebanon, to handle larger commercial aircraft including Middle East Airlines' Airbus A320 fleet, The National reported. Lebanon's Economy Minister Amer Bisat warned that street disturbances during the festive season, which normally accounts for 20% to 25% of economic output, could push Lebanon's 2026 economic contraction close to 10%, compared with a prior 7% estimate."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "What has been agreed is a precautionary and proactive measure, not a decision to divert flights from Beirut to Damascus.",
+          "attribution": "Omar Al-Hosari",
+          "role": "President, Syria's General Authority of Civil Aviation and Air Transport"
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "title": "Beirut air-transport contingency facilities",
+          "headers": ["Airport", "Country", "Role in Contingency Plan", "Operational Note"],
+          "rows": [
+            ["Rafic Hariri Intl (BEY)", "Lebanon", "Primary international gateway", "53+ flights cancelled; 6-hour halt Dec. 27"],
+            ["Damascus Intl (DAM)", "Syria", "Precautionary emergency diversion hub", "Previously used by MEA during 2006 war"],
+            ["Rene Mouawad, Qlayaat (KYE)", "Lebanon", "Domestic northern alternative", "Being readied for MEA A320-class jets"]
+          ],
+          "footnote": "Sources: The National and Arab News (Dec. 29, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Damascus International Airport in Syria, designated as a precautionary emergency diversion hub for Beirut flights under the bilateral contingency plan.",
+          "caption": "Damascus International Airport in Syria, designated as a precautionary emergency diversion hub for Beirut flights under the bilateral contingency plan.",
+          "source": "Bangin / Wikimedia Commons, CC BY 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Damascus_International_Airport.jpg",
+          "src": "/images/news/fig/lebanon-and-syria-set-damascus-backup-after-53-beirut-cancellations-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The National: Lebanese flights could be diverted to Damascus airport if needed, officials say",
+        "url": "https://www.thenationalnews.com/news/mena/2026/12/29/damascus-airport-could-be-used-for-mea-flights-if-needed-officials-say/"
+      },
+      {
+        "label": "Arab News: Syria and Lebanon agree plan to use Damascus airport if Beirut flights are disrupted",
+        "url": "https://www.arabnews.com/middle-east/syria-and-lebanon-agree-plan-to-use-damascus-airport-if-beirut-flights-are-disrupted-3018081"
+      }
+    ],
+    "imageCredit": {
+      "author": "Anna Zvereva",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Middle_East_Airlines,_T7-MRB,_Airbus_A320-214_(16268940460).jpg"
+    }
+  },
+  {
     "slug": "easyjet-cancels-175-portugal-flights-ahead-of-5-day-new-year-strike",
     "title": "easyJet Cancels 175 Portugal Flights Ahead of 5-Day New Year Strike",
     "category": "Airlines & Routes",
@@ -27185,14 +27426,24 @@
         "label": "Newswire: SriLankan Airlines cabin crew launch TU action over 4 issues, warn of possible disruptions (Dec. 23, 2026)",
         "url": "https://www.newswire.lk/2026/12/23/srilankan-airlines-cabin-crew-launch-tu-action-over-4-issues-warn-of-possible-disruptions/"
       },
-      { "label": "The Morning: Flight Attendants TU action: Govt says hands tied due to losses (Dec. 25, 2026)", "url": "https://www.themorning.lk/articles/6SZe3O4Zio9Ywot3VD90" }
+      { "label": "The Morning: Flight Attendants TU action: Govt says hands tied due to losses (Dec. 25, 2026)", "url": "https://www.themorning.lk/articles/6SZe3O4Zio9Ywot3VD90" },
+      {
+        "label": "Newsfirst: Flights Attendants' Union ends strike following agreement with management",
+        "url": "https://www.newsfirst.lk/2026/12/29/flights-attendants-union-ends-strike-following-agreement-with-management"
+      }
     ],
     "imageCredit": {
       "author": "Zarniwoop und Zarquon",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:SriLankan_airlines_A330-300.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "text": "SriLankan Airlines' Flight Attendants' Union called off its 8:00 p.m. to 4:00 a.m. token strike on Dec. 29 following an agreement with airline management, Newsfirst reported. Union co-secretary Tharanga Hettiarachchi said the action centered on unpaid salary allowances cut during the COVID-19 pandemic, while SriLankan Airlines maintained that all flights operated as scheduled with zero cancellations."
+      }
+    ]
   },
   {
     "slug": "india-says-191-udan-routes-ended-after-subsidy-and-18-airports-have-no-flights",
