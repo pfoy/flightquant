@@ -82,7 +82,9 @@ const faqSchema = {
   })),
 };
 
-const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
+const sameState = allAirports.filter((a) => a.iata !== airport.iata && a.state === airport.state);
+const topPeers = allAirports.filter((a) => a.iata !== airport.iata && a.state !== airport.state).slice(0, 16);
+const otherAirports = [...sameState, ...topPeers].slice(0, 16);
 ---
 
 <BaseLayout
@@ -284,6 +286,82 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
   </div>
 
   <div class="section-head">
+    <h2>TSA PreCheck, CLEAR &amp; CBP Global Entry at {airport.iata}</h2>
+    <a href="/global-entry-centers/" class="section-link">All U.S. Global Entry Centers &rarr;</a>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    <div class="card">
+      <div class="eyebrow">Security Screening</div>
+      <h3>TSA PreCheck &amp; CLEAR Lanes</h3>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;">
+        <span class="badge badge-green">TSA PreCheck: Active</span>
+        <span class:list={['badge', airport.clearLane ? 'badge-green' : 'badge-navy']}>
+          CLEAR: {airport.clearLane ? 'Available' : 'Not Listed'}
+        </span>
+      </div>
+      <p style="margin:0;font-size:13.5px;color:var(--ink-secondary);">
+        {airport.faaRank ? `FAA Rank #${airport.faaRank} (${airport.hubTier})` : 'Commercial Hub'} serving {airport.city}, {airport.state}. Check <a href="/baggage-fees/">Airline Baggage Fees</a> before heading to security.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">CBP Global Entry Center</div>
+      <h3>{airport.globalEntryCenter ? `On-Airport Center at ${airport.iata}` : 'Nearest Global Entry Option'}</h3>
+      <p style="margin:8px 0 0;font-size:13.5px;color:var(--ink-secondary);line-height:1.55;">
+        {airport.globalEntryCenter
+          ? `${airport.globalEntryAddress || 'Terminal enrollment office'}. Hours: ${airport.globalEntryHours || 'By appointment only'}.`
+          : `No dedicated on-site CBP appointment office listed at ${airport.iata}. Browse nearby offices in ${airport.state} on our Global Entry Enrollment Centers directory.`}
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="eyebrow">International Arrivals</div>
+      <h3>Enrollment on Arrival (EoA)</h3>
+      <div style="margin:8px 0;">
+        <span class:list={['badge', airport.enrollmentOnArrival ? 'badge-green' : 'badge-navy']}>
+          {airport.enrollmentOnArrival ? 'EoA Walk-Up Interviews Available' : 'EoA Not Listed'}
+        </span>
+      </div>
+      <p style="margin:0;font-size:13.5px;color:var(--ink-secondary);line-height:1.55;">
+        {airport.enrollmentOnArrival
+          ? `${airport.eoaLocation || 'Federal Inspection Services area'}. Hours: ${airport.eoaHours || 'During international flight arrivals'}.`
+          : `Conditionally approved travelers arriving internationally can complete walk-up EoA at any of 66 participating CBP gateways.`}
+      </p>
+    </div>
+  </div>
+
+  {airport.btsOnTime && (
+    <>
+      <div class="section-head">
+        <h2>DOT BTS {airport.btsOnTime.monthsCount}-Month On-Time Performance ({airport.iata})</h2>
+        <a href="/on-time/" class="section-link">Full BTS On-Time Board &rarr;</a>
+      </div>
+      <div class="grid-4" style="margin-bottom:28px;">
+        <div class="kpi-card">
+          <div class="kpi-label">Scheduled Flights</div>
+          <div class="kpi-value">{airport.btsOnTime.scheduledFlights.toLocaleString()}</div>
+          <div class="kpi-sub">Rolling {airport.btsOnTime.monthsCount}-month BTS total</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">On-Time Arrival Rate</div>
+          <div class="kpi-value" style="color:var(--green);">{airport.btsOnTime.onTimePct.toFixed(1)}%</div>
+          <div class="kpi-sub">Within 15 min of schedule</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Cancellation Rate</div>
+          <div class="kpi-value" style="color:var(--amber);">{airport.btsOnTime.canceledPct.toFixed(2)}%</div>
+          <div class="kpi-sub">Share of scheduled flights</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">Avg Late-Flight Delay</div>
+          <div class="kpi-value">{airport.btsOnTime.avgDelayMin.toFixed(1)} min</div>
+          <div class="kpi-sub">Mean minutes on delayed arrivals</div>
+        </div>
+      </div>
+    </>
+  )}
+
+  <div class="section-head">
     <h2>Passenger Rights &amp; Flight Planning Tools</h2>
   </div>
   <div class="grid-3" style="margin-bottom:28px;">
@@ -326,7 +404,7 @@ const otherAirports = allAirports.filter((a) => a.iata !== airport.iata);
 
   <div class="section-head">
     <h2>Other Monitored US Hub Airports</h2>
-    <a href="/airports/" class="section-link">15-Hub Board &rarr;</a>
+    <a href="/airports/" class="section-link">Top 100 U.S. Airports Board &rarr;</a>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:10px;">
     {otherAirports.map((a) => (

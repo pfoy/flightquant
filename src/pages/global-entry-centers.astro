@@ -1,0 +1,269 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import geData from '../data/global-entry-centers.json';
+
+const centers = geData.centers;
+const eoaAirports = geData.eoaAirports;
+const states = [...new Map(centers.map((c) => [c.state, c.stateName])).entries()].sort((a, b) =>
+  a[1].localeCompare(b[1])
+);
+
+const canonicalPath = '/global-entry-centers/';
+const pageTitle = `U.S. Global Entry Enrollment Centers & Enrollment on Arrival (${geData.centerCount} Locations)`;
+const pageDesc = `Official U.S. Customs and Border Protection directory of ${geData.centerCount} Global Entry Enrollment Centers across ${geData.stateCount} states and territories plus ${geData.eoaTotalAirportsCount} Enrollment on Arrival (EoA) airports with addresses, hours, and phone numbers.`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: geData.dataset,
+  description: pageDesc,
+  url: `${SITE_URL}${canonicalPath}`,
+  dateModified: geData.syncedAt.slice(0, 10),
+  creator: { '@type': 'Organization', name: 'U.S. Customs and Border Protection (CBP)' },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/global-entry-centers.json`,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Airports', item: `${SITE_URL}/airports/` },
+    { '@type': 'ListItem', position: 3, name: 'Global Entry Centers', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqs = [
+  {
+    question: 'Do you need an appointment for Global Entry Enrollment on Arrival (EoA)?',
+    answer: 'No. Conditionally approved Global Entry applicants arriving at any participating EoA airport from an international flight can complete their CBP interview directly at the Federal Inspection Services (FIS) customs lanes without booking an advance appointment.',
+  },
+  {
+    question: 'What documents are required at a Global Entry Enrollment Center interview?',
+    answer: 'Bring your valid passport (or permanent resident card), a second government-issued ID showing your current residential address (such as a driver license or utility bill), and your conditional approval letter from the DHS Trusted Traveler Programs portal.',
+  },
+  {
+    question: 'Does Global Entry include TSA PreCheck?',
+    answer: 'Yes. Every approved Global Entry membership includes a Known Traveler Number (KTN / PASSID) that provides TSA PreCheck expedited security screening on participating U.S. domestic and international departures for 5 years.',
+  },
+  {
+    question: 'How often does FlightQuant sync Global Entry center addresses and hours?',
+    answer: 'FlightQuant syncs directly from U.S. Customs and Border Protection (cbp.gov) Enrollment Center and Enrollment on Arrival directories via our reproducible pipeline script and publishes the machine-readable feed at /api/v1/global-entry-centers.json.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[datasetSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/airports/">Airports</a> / <span>Global Entry Centers</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">Official U.S. CBP Directory &middot; Synced {geData.syncedAt.slice(0, 10)}</p>
+    <h1>U.S. Global Entry Enrollment Centers &amp; Enrollment on Arrival</h1>
+    <p class="lead">
+      Search all {geData.centerCount} official U.S. Customs and Border Protection Global Entry Enrollment Centers across {geData.stateCount} states and territories, plus {geData.eoaTotalAirportsCount} no-appointment Enrollment on Arrival (EoA) airport gateways.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">U.S. Enrollment Centers</div>
+      <div class="kpi-value">{geData.centerCount}</div>
+      <div class="kpi-sub">Across {geData.stateCount} states &amp; territories</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Airport Centers</div>
+      <div class="kpi-value" style="color:var(--navy);">{geData.airportCenterCount}</div>
+      <div class="kpi-sub">{geData.centerCount - geData.airportCenterCount} city &amp; border offices</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Enrollment on Arrival</div>
+      <div class="kpi-value" style="color:var(--green);">{geData.eoaTotalAirportsCount}</div>
+      <div class="kpi-sub">Walk-up intl arrival interviews</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON API</div>
+      <div class="kpi-value" style="font-size:1.0rem;">
+        <a href="/api/v1/global-entry-centers.json" download>global-entry-centers.json &rarr;</a>
+      </div>
+      <div class="kpi-sub">Direct CBP.gov v1 sync</div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>U.S. Global Entry Enrollment Centers by State ({geData.centerCount})</h2>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="ge-search"
+      type="search"
+      placeholder="Filter by airport code (JFK, LAX, ORD, DFW), city, or address..."
+      aria-label="Filter Global Entry enrollment centers"
+    />
+    <select id="ge-state" aria-label="Filter by state">
+      <option value="">All States &amp; Territories ({geData.stateCount})</option>
+      {states.map(([abbr, name]) => <option value={abbr}>{name} ({abbr})</option>)}
+    </select>
+    <select id="ge-type" aria-label="Filter by center type">
+      <option value="">All Locations</option>
+      <option value="airport">Airport Locations Only</option>
+      <option value="eoa">Has Enrollment on Arrival (EoA)</option>
+      <option value="office">City / Port / Border Offices</option>
+    </select>
+  </div>
+
+  <div style="margin-bottom:10px;font-size:13.5px;">
+    <strong id="ge-count" role="status" class="mono">{geData.centerCount} enrollment centers shown</strong>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="US Global Entry Enrollment Centers" style="margin-bottom:32px;">
+    <table id="ge-table">
+      <thead>
+        <tr>
+          <th>State</th>
+          <th>Enrollment Center</th>
+          <th>Address</th>
+          <th>Hours of Operation</th>
+          <th>EoA / Contact</th>
+        </tr>
+      </thead>
+      <tbody>
+        {centers.map((c) => (
+          <tr
+            data-text={`${c.name} ${c.iata || ''} ${c.state} ${c.stateName} ${c.address} ${c.hours}`.toLowerCase()}
+            data-state={c.state}
+            data-airport={c.isAirport ? '1' : '0'}
+            data-eoa={c.enrollmentOnArrival ? '1' : '0'}
+          >
+            <td>
+              <span class="badge badge-navy">{c.state}</span>
+              {c.iata && (
+                <div style="margin-top:5px;">
+                  <span class="iata-pill">{c.iata}</span>
+                </div>
+              )}
+            </td>
+            <td style="font-weight:700;">
+              <div>{c.name}</div>
+              <div style="margin-top:4px;display:flex;gap:4px;flex-wrap:wrap;">
+                <span class="badge badge-navy">{c.isAirport ? 'Airport' : 'Office / Port'}</span>
+                {c.enrollmentOnArrival && <span class="badge badge-green">EoA Available</span>}
+              </div>
+            </td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{c.address}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{c.hours}</td>
+            <td style="font-size:12.5px;">
+              {c.phone && <div class="mono">{c.phone}</div>}
+              {c.eoaHours && (
+                <div style="color:var(--green);margin-top:3px;">
+                  <strong>EoA:</strong> {c.eoaHours}
+                </div>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Enrollment on Arrival (EoA) Participating Airports ({eoaAirports.length})</h2>
+  </div>
+  <p style="margin:0 0 14px;font-size:14.5px;color:var(--ink-secondary);">
+    Conditionally approved applicants arriving from an international destination can complete their CBP Global Entry interview without an appointment at any of the {eoaAirports.length} U.S. and Preclearance EoA airports below.
+  </p>
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Enrollment on Arrival Airports" style="margin-bottom:30px;">
+    <table>
+      <thead>
+        <tr>
+          <th>IATA</th>
+          <th>Airport</th>
+          <th>CBP EoA Location</th>
+          <th>Operating Hours</th>
+        </tr>
+      </thead>
+      <tbody>
+        {eoaAirports.map((a) => (
+          <tr>
+            <td><span class="iata-pill">{a.iata}</span></td>
+            <td style="font-weight:700;">{a.airportName}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{a.location}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{a.hours}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:26px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Official Primary Source</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Synced directly from <a href={geData.sourceUrl} target="_blank" rel="noopener noreferrer">U.S. Customs and Border Protection Global Entry Enrollment Centers</a> and <a href={geData.eoaSourceUrl} target="_blank" rel="noopener noreferrer">Enrollment on Arrival (EoA)</a> directories on {geData.syncedAt.slice(0, 10)}. Always confirm appointment availability in the DHS Trusted Traveler Programs portal before visiting an enrollment center.
+    </p>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('ge-search');
+    const stEl = document.getElementById('ge-state');
+    const tyEl = document.getElementById('ge-type');
+    const cntEl = document.getElementById('ge-count');
+    const rows = Array.from(document.querySelectorAll('#ge-table tbody tr'));
+
+    function filterGe() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const st = stEl.value;
+      const ty = tyEl.value;
+      let n = 0;
+      for (const r of rows) {
+        const okQ = !q || (r.dataset.text || '').includes(q);
+        const okSt = !st || r.dataset.state === st;
+        const okTy =
+          !ty ||
+          (ty === 'airport' && r.dataset.airport === '1') ||
+          (ty === 'eoa' && r.dataset.eoa === '1') ||
+          (ty === 'office' && r.dataset.airport === '0');
+        const vis = okQ && okSt && okTy;
+        r.style.display = vis ? '' : 'none';
+        if (vis) n++;
+      }
+      cntEl.textContent = n === 1 ? '1 enrollment center shown' : `${n} enrollment centers shown`;
+    }
+
+    [qEl, stEl, tyEl].forEach((el) => el.addEventListener('input', filterGe));
+    filterGe();
+  </script>
+</BaseLayout>

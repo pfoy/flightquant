@@ -9,6 +9,7 @@ export const GET: APIRoute = () => {
   const staticUrls = [
     '/',
     '/airports/',
+    '/global-entry-centers/',
     '/airlines/',
     '/baggage-fees/',
     '/airline-quarters/',

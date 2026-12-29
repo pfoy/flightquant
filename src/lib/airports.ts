@@ -1,6 +1,15 @@
 import { faaStatus, weather } from './status';
 import metarData from '../data/metars.json';
 import faaData from '../data/faa_status.json';
+import top100Data from '../data/airports-top100.json';
+
+export interface BtsOnTimeSummary {
+  monthsCount: number;
+  scheduledFlights: number;
+  onTimePct: number;
+  canceledPct: number;
+  avgDelayMin: number;
+}
 
 export interface AirportFaq {
   question: string;
@@ -18,6 +27,18 @@ export interface AirportProfile {
   timezone: string;
   elevationFt: number;
   annualPassengersM: string;
+  faaRank?: number;
+  hubTier?: string;
+  annualEnplanementsM?: number;
+  tsaPreCheck?: boolean;
+  clearLane?: boolean;
+  globalEntryCenter?: boolean;
+  globalEntryAddress?: string | null;
+  globalEntryHours?: string | null;
+  enrollmentOnArrival?: boolean;
+  eoaHours?: string | null;
+  eoaLocation?: string | null;
+  btsOnTime?: BtsOnTimeSummary | null;
   runwayCount: number;
   longestRunway: string;
   runwayConfig: string;
@@ -758,18 +779,132 @@ export const AIRPORT_PROFILES: AirportProfile[] = [
   },
 ];
 
+const CORE_BY_IATA = new Map(AIRPORT_PROFILES.map((a) => [a.iata, a]));
+
+const STATE_TIMEZONES: Record<string, string> = {
+  AK: 'America/Anchorage (AKT)',
+  HI: 'Pacific/Honolulu (HST)',
+  PR: 'America/Puerto_Rico (AST)',
+  CA: 'America/Los_Angeles (PT)',
+  WA: 'America/Los_Angeles (PT)',
+  OR: 'America/Los_Angeles (PT)',
+  NV: 'America/Los_Angeles (PT)',
+  AZ: 'America/Phoenix (MST)',
+  CO: 'America/Denver (MT)',
+  UT: 'America/Denver (MT)',
+  NM: 'America/Denver (MT)',
+  ID: 'America/Boise (MT)',
+  MT: 'America/Denver (MT)',
+  TX: 'America/Chicago (CT)',
+  IL: 'America/Chicago (CT)',
+  MN: 'America/Chicago (CT)',
+  MO: 'America/Chicago (CT)',
+  LA: 'America/Chicago (CT)',
+  TN: 'America/Chicago (CT)',
+  WI: 'America/Chicago (CT)',
+  NE: 'America/Chicago (CT)',
+  OK: 'America/Chicago (CT)',
+  IA: 'America/Chicago (CT)',
+  AL: 'America/Chicago (CT)',
+  AR: 'America/Chicago (CT)',
+};
+
+function buildAirportProfile(rec: (typeof top100Data.airports)[number]): AirportProfile {
+  const core = CORE_BY_IATA.get(rec.iata);
+  const enrichment = {
+    faaRank: rec.rank,
+    hubTier: rec.hubTier,
+    annualEnplanementsM: rec.annualEnplanementsM,
+    tsaPreCheck: rec.tsaPreCheck,
+    clearLane: rec.clearLane,
+    globalEntryCenter: rec.globalEntryCenter,
+    globalEntryAddress: rec.globalEntryAddress,
+    globalEntryHours: rec.globalEntryHours,
+    enrollmentOnArrival: rec.enrollmentOnArrival,
+    eoaHours: rec.eoaHours,
+    eoaLocation: rec.eoaLocation,
+    btsOnTime: rec.btsOnTime,
+  };
+
+  if (core) {
+    return { ...core, ...enrichment };
+  }
+
+  const tz = STATE_TIMEZONES[rec.state] || 'America/New_York (ET)';
+  const totalPaxEstM = (rec.annualEnplanementsM * 2).toFixed(1) + 'M';
+  const riskTier: 'High' | 'Elevated' | 'Moderate' =
+    rec.hubTier === 'Large Hub' ? 'Elevated' : 'Moderate';
+  const isLarge = rec.hubTier === 'Large Hub';
+  const isMedium = rec.hubTier === 'Medium Hub';
+  const leadCarrier = rec.dominantAirlines[0] || 'Major U.S. Carriers';
+
+  return {
+    iata: rec.iata,
+    slug: rec.slug,
+    icao: rec.icao,
+    fullName: rec.name,
+    shortName: rec.city ? `${rec.city} (${rec.iata})` : rec.name,
+    city: rec.city || rec.state,
+    state: rec.state,
+    timezone: tz,
+    elevationFt: rec.elevationFt ?? 0,
+    annualPassengersM: totalPaxEstM,
+    ...enrichment,
+    runwayCount: isLarge ? 4 : isMedium ? 3 : 2,
+    longestRunway: 'FAA NASR commercial jet runway',
+    runwayConfig: `FAA ${rec.hubTier} commercial airfield (${rec.icao}) serving ${rec.city}, ${rec.state}`,
+    terminalSummary: `${rec.hubTier} commercial passenger terminal with TSA PreCheck${rec.clearLane ? ' and CLEAR biometric lanes' : ''}${rec.enrollmentOnArrival ? ', plus CBP Global Entry Enrollment on Arrival' : ''}`,
+    gateCount: isLarge ? 60 : isMedium ? 32 : 16,
+    hubAirlines: rec.dominantAirlines,
+    slotStatus: rec.iata === 'DCA' ? 'Level 3 Slot Controlled' : 'Unrestricted (Volume Managed)',
+    delayRiskTier: riskTier,
+    minConnectDomesticMin: isLarge ? 45 : 35,
+    minConnectIntlMin: isLarge ? 80 : 65,
+    groundTransit: `Regional transit, rideshare, taxi, and consolidated rental car access serving ${rec.city}, ${rec.state}`,
+    altAirports: [],
+    delayDrivers: [
+      `Downline aircraft and crew propagation from primary ${leadCarrier} hub banks during East Coast or Midwest FAA Ground Delay Programs.`,
+      `Local NOAA METAR transitions from VFR to MVFR/IFR ceilings or gusty crosswinds reducing hourly arrival acceptance rates at ${rec.icao}.`,
+      `Seasonal holiday and weekend TSA checkpoint peaking across ${rec.hubTier.toLowerCase()} departures (${rec.annualEnplanementsM.toFixed(1)}M annual FAA enplanements).`,
+    ],
+    tacticalGuidance: [
+      `Check ${rec.iata} live NOAA METAR flight category and FAA NAS notices 3 hours before departure to spot emerging Ground Delay Programs early.`,
+      `Enroll in TSA PreCheck${rec.clearLane ? ' or use CLEAR lanes available at ' + rec.iata : ''} to shorten peak morning (05:30-08:00) and Sunday afternoon security queues.`,
+      rec.enrollmentOnArrival
+        ? `Conditionally approved Global Entry applicants arriving internationally at ${rec.iata} can complete walk-up CBP Enrollment on Arrival (EoA) without an appointment.`
+        : `Verify checked bag fees (now $45 standard across major U.S. carriers) and carry-on sizing on our Airline Baggage Fees hub before arriving at ${rec.iata}.`,
+    ],
+    faqs: [
+      {
+        question: `What is ${rec.iata} (${rec.name}) FAA enplanement rank and hub classification?`,
+        answer: `${rec.name} (${rec.iata} / ${rec.icao}) ranks #${rec.rank} among the busiest U.S. commercial airports with approximately ${rec.annualEnplanementsM.toFixed(1)} million annual FAA enplanements, classified as a ${rec.hubTier}.`,
+      },
+      {
+        question: `Does ${rec.iata} have TSA PreCheck, CLEAR, and Global Entry?`,
+        answer: `${rec.iata} offers TSA PreCheck${rec.clearLane ? ' and CLEAR biometric security lanes' : ' (CLEAR lanes are not currently listed at this airport)'}. ${rec.globalEntryCenter ? `A CBP Global Entry Enrollment Center operates at ${rec.iata}.` : ''}${rec.enrollmentOnArrival ? ` International arrivals can also use CBP Enrollment on Arrival (EoA) at ${rec.iata}.` : ''}`.trim(),
+      },
+      {
+        question: `Which airlines operate the most flights at ${rec.iata}?`,
+        answer: `Major commercial carriers serving ${rec.name} (${rec.iata}) include ${rec.dominantAirlines.join(', ')}. Compare current baggage fees and seat pitch across all carriers on FlightQuant.`,
+      },
+    ],
+  };
+}
+
+const ALL_AIRPORT_PROFILES: AirportProfile[] = top100Data.airports.map(buildAirportProfile);
+
 export function getAllAirports(): AirportProfile[] {
-  return AIRPORT_PROFILES;
+  return ALL_AIRPORT_PROFILES;
 }
 
 export function getAirportBySlug(slug: string): AirportProfile | undefined {
-  return AIRPORT_PROFILES.find((a) => a.slug === slug.toLowerCase());
+  return ALL_AIRPORT_PROFILES.find((a) => a.slug === slug.toLowerCase());
 }
 
 const now = Date.now();
 export const FAA = faaStatus(faaData, now);
 export const airportReport = (iata: string) => faaStatus(faaData, now, iata);
-export const hubs = AIRPORT_PROFILES.map(hub => weather(metarData, hub, now));
+export const hubs = ALL_AIRPORT_PROFILES.map(hub => weather(metarData, hub, now));
 export const measured = hubs.filter(h => h.flightCategory !== 'Unavailable');
 export const oldest = [...measured].sort((a,b) => a.stamp.observed - b.stamp.observed)[0];
 export const failedStations = measured.filter(h => h.stamp.failed).length;

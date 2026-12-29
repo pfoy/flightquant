@@ -6,7 +6,8 @@ import { getAllCompanyProfiles, getLiveCompanyFinancials } from '../lib/companie
 
 export const GET: APIRoute = () => {
   const items = [
-    { type: 'Tracker', title: 'FAA Airport Delays & 15-Hub METARs', url: '/airports/', excerpt: 'FAA NAS ground stops, delays, and NOAA Aviation Weather Center hub METARs.' },
+    { type: 'Tracker', title: 'FAA Airport Delays & Top 100 U.S. Hub METARs', url: '/airports/', excerpt: 'FAA NAS ground stops, delays, and NOAA Aviation Weather Center METARs across the Top 100 busiest U.S. commercial airports.' },
+    { type: 'Directory', title: 'U.S. Global Entry Enrollment Centers & Enrollment on Arrival (99 Locations)', url: '/global-entry-centers/', excerpt: 'Official U.S. CBP directory of 99 Global Entry Enrollment Centers across 47 states plus 66 walk-up Enrollment on Arrival (EoA) airports.' },
     { type: 'Tracker', title: 'Airlines, Cruises & Travel SEC 10-K Financials', url: '/airlines/', excerpt: 'Audited annual revenue, net income, margins, and operating cash flow across 12 public travel giants.' },
     { type: 'Directory', title: 'Airline Baggage Fees, Carry-On Dimensions & Seat Pitch (62 Airlines)', url: '/baggage-fees/', excerpt: 'Compare checked bag fees, 40 lb vs. 50 lb weight limits, carry-on dimensions (in & cm), economy seat pitch, Wi-Fi pricing, and credit card waivers across 62 airlines.' },
     { type: 'Tracker', title: 'Quarterly airline results and cost per seat mile', url: '/airline-quarters/', excerpt: 'SEC filings, RASM, CASM and operating margin for AAL, DAL, UAL and LUV.' },

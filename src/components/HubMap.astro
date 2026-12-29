@@ -12,7 +12,7 @@ const centers:Record<string,number[]>={
   MCO:[813,408],MIA:[835,479],BOS:[905,112],EWR:[749,133],LGA:[911,182],JFK:[892,250]
 };
 const points:Record<string,number[]>=geometry.points;
-const plotted=stations.map(h=>{
+const plotted=stations.filter(h=>Boolean(points[h.iata] && centers[h.iata])).map(h=>{
   const [x,y]=points[h.iata], [cx,cy]=centers[h.iata];
   const missing=h.bulletins.tags.includes('unavailable');
   const count=h.bulletins.links.length;

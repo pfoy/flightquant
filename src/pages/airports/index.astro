@@ -18,24 +18,23 @@ const fltCatBadge = (cat: string) => {
 const datasetSchema = {
   '@context': 'https://schema.org',
   '@type': 'Dataset',
-  name: 'FAA National Airspace System Status & 15-Hub NOAA Aviation METARs',
-  description: 'Dated US airport ground stops, ground delay programs, arrival/departure delays, and NOAA Aviation Weather Center METAR flight categories.',
+  name: 'FAA National Airspace System Status & Top 100 U.S. Commercial Airport METARs',
+  description: 'Dated US airport ground stops, ground delay programs, arrival/departure delays, and NOAA Aviation Weather Center METAR flight categories across the Top 100 busiest U.S. commercial airports.',
   creator: { '@type': 'Organization', name: 'Federal Aviation Administration & NOAA AWC' },
   dateModified: FAA.available ? new Date(FAA.stamp.observed).toISOString() : undefined,
 };
 ---
 
 <BaseLayout
-  title="FAA Airport Delays & 15-Hub Aviation METARs"
-  description="FAA National Airspace System airport ground delays, closures, and NOAA Aviation Weather Center METAR flight conditions across 15 major US hubs."
+  title="FAA Airport Delays & Top 100 U.S. Airport METARs"
+  description="FAA National Airspace System airport ground delays, closures, and NOAA Aviation Weather Center METAR flight conditions across the Top 100 U.S. commercial airports."
   jsonLd={datasetSchema}
 >
   <div class="page-header">
-    <p class="eyebrow">FAA NAS + NOAA Aviation Weather Center</p>
-    <h1>US Airport Delays &amp; Hub METAR Board</h1>
+    <p class="eyebrow">FAA NAS + NOAA Aviation Weather Center &middot; Top {hubs.length} U.S. Airports</p>
+    <h1>US Airport Delays &amp; Top {hubs.length} Hub METAR Board</h1>
     <p class="lead">
-      Compare FAA airport notices and weather reports from 15 US hubs. <a href="/airport-codes/">Look up US airport codes</a>. Times vary by station.
-      Expired reports describe past conditions. <a href="/methodology/">How we date reports</a>
+      Compare FAA airport notices and NOAA weather reports across the Top {hubs.length} busiest U.S. commercial airports. <a href="/airport-codes/">Look up all 435 US airport codes</a>, browse <a href="/global-entry-centers/">CBP Global Entry Centers</a>, or download <a href="/api/v1/airports-top100.json">airports-top100.json</a>.
     </p>
   </div>
 
