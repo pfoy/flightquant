@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T06:10:18Z",
-  "faaUpdateTime": "Tue Dec 29 06:09:59 2026 GMT",
-  "observedAt": "2026-12-29T06:09:59Z",
+  "fetchedAt": "2026-12-29T09:10:11Z",
+  "faaUpdateTime": "Tue Dec 29 09:09:39 2026 GMT",
+  "observedAt": "2026-12-29T09:09:39Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,28 +21,19 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 7,
-  "delayProgramCount": 2,
+  "activeCount": 6,
+  "delayProgramCount": 0,
   "closureCount": 0,
-  "restrictionCount": 5,
+  "restrictionCount": 6,
   "events": [
     {
-      "airport": "SFO",
-      "type": "Ground Delay",
-      "reason": "wind",
-      "minDelay": "Avg 1 hour and 30 minutes",
-      "maxDelay": "Max 4 hours and 16 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "BOS",
-      "type": "Departure Delay",
-      "reason": "WX:Wind",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
+      "airport": "SNA",
+      "type": "Airport Closure",
+      "reason": "!SNA 12/063 SNA AD AP CLSD DLY 0700-1415 2612290700-2612311415",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Dec 31 at 14:15 UTC.",
+      "trend": "Closed",
+      "kind": "scheduled"
     },
     {
       "airport": "LAX",

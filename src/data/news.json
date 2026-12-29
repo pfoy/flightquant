@@ -1,5 +1,303 @@
 [
   {
+    "slug": "easyjet-cancels-175-portugal-flights-ahead-of-5-day-new-year-strike",
+    "title": "easyJet Cancels 175 Portugal Flights Ahead of 5-Day New Year Strike",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T09:15:19Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/easyjet-cancels-175-portugal-flights-ahead-of-5-day-new-year-strike.jpg",
+    "imageAlt": "easyJet Airbus A319 (G-EZBR) at Porto Airport in Portugal",
+    "excerpt": "easyJet has cancelled 175 of 293 scheduled Portugal flights for the Dec. 30 to Jan. 3 cabin crew strike, leaving only the 118 services required under Portugal's minimum-services order.",
+    "keyTakeaways": [
+      "easyJet removed 175 of 293 scheduled Portugal flights (59.7%, FlightQuant calculation) for the five-day SNPVAC cabin crew strike from Dec. 30, 2026 through Jan. 3, 2027.",
+      "Portugal's joint ministerial order, Despacho No. 81/2026, protects 59 round trips (118 flights) from Porto (66 flights) and Lisbon (52 flights), prioritizing Madeira links.",
+      "No Faro flights and no United Kingdom routes appear on the protected minimum-services list, though flights crewed from non-Portuguese bases operate outside the strike.",
+      "Under EU261, an airline's own staff strike is not an extraordinary circumstance, entitling affected flyers to refunds or rerouting, care, and EUR 250 to EUR 400 in compensation."
+    ],
+    "body": [
+      "easyJet has cancelled 175 of its 293 scheduled Portugal flights covering the five-day cabin crew strike from Dec. 30, 2026 through Jan. 3, 2027, cutting 59.7% of the affected schedule according to FlightQuant's calculation from published schedule counts. The pre-emptive cancellations leave only the 118 flights required to operate under a Portuguese government minimum-services order, according to AirTraveler and AeroCorner.",
+      "The walkout was called by SNPVAC, Portugal's national civil aviation flight personnel union, after union members rejected easyJet's revised company agreement proposal over roster predictability and pay conditions. Because SNPVAC's strike notice did not include a minimum-services proposal and labor-ministry talks ended without an agreement, Portugal's Infrastructure Minister signed Despacho No. 81/2026 on Dec. 18 and the Deputy Secretary of State for Labor co-signed it on Dec. 21 under Portugal's Labor Code.",
+      "Despacho No. 81/2026 mandates 59 protected round trips across the five days: 33 round trips (66 flights) from Porto and 26 round trips (52 flights) from Lisbon. Madeira receives the largest allocation with 22 round trips to Funchal and Porto Santo to preserve island connectivity over the holiday week, followed by 16 round trips to Switzerland (Geneva, Zurich and Basel), 11 to France (Lyon, Nantes and Paris Orly) and 10 to Luxembourg.",
+      "No flights from Faro, easyJet's third Portuguese base, and no routes between Portugal and the United Kingdom are protected under the order. Because the strike applies only to cabin crew based in Portugal, easyJet services operated by crews based in the UK or other European hubs fall outside the walkout, though knock-on delays remain possible across a skeleton schedule.",
+      "By day, the government order requires 12 round trips on Dec. 30, 11 on Dec. 31, 10 on Jan. 1, 11 on Jan. 2 and 15 on Jan. 3. SNPVAC must designate crews for those protected flights at least 24 hours before each strike day, with easyJet authorized to assign crews if the union does not.",
+      "For passengers whose flights were cancelled, European Union Regulation 261/2004 applies in full because courts treat an airline's own staff strike as within the carrier's control rather than an extraordinary circumstance. Affected travelers are entitled to choose between a full refund or rerouting to their final destination, receive meals and hotel accommodation during waits, and claim EUR 250 on routes up to 1,500 kilometers or EUR 400 on longer intra-EU flights."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "easyJet Portugal strike and minimum-services timeline",
+          "items": [
+            {
+              "date": "Dec. 18-21, 2026",
+              "title": "Despacho No. 81/2026 signed",
+              "detail": "Portuguese Infrastructure and Labor officials mandate 59 protected round trips (118 flights) from Porto and Lisbon."
+            },
+            {
+              "date": "Dec. 26-28, 2026",
+              "title": "175 cancellations confirmed",
+              "detail": "easyJet trims 175 of 293 scheduled Portugal flights ahead of the walkout, keeping only the 118 mandated services."
+            },
+            { "date": "Dec. 30, 2026", "title": "5-day SNPVAC strike begins", "detail": "12 protected round trips operate on Day 1; union must name minimum-service crews 24 hours in advance." },
+            { "date": "Jan. 3, 2027", "title": "Final strike day", "detail": "15 protected round trips operate on the peak New Year return day before normal scheduling resumes Jan. 4." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "Protected easyJet minimum-services round trips under Despacho No. 81/2026",
+          "rows": [
+            ["Funchal, Madeira", "9", "11", "20"],
+            ["Luxembourg", "5", "5", "10"],
+            ["Geneva", "7", "2", "9"],
+            ["Zurich", "4", "0", "4"],
+            ["Lyon", "4", "0", "4"],
+            ["Nantes", "1", "3", "4"],
+            ["Basel", "0", "3", "3"],
+            ["Paris Orly", "3", "0", "3"],
+            ["Porto Santo, Madeira", "0", "2", "2"],
+            ["Total (Dec. 30-Jan. 3)", "33", "26", "59 (118 flights)"]
+          ],
+          "footnote": "Source: Despacho No. 81/2026 via AeroCorner and AirTraveler. Zero Faro or UK routes are on the protected list.",
+          "headers": ["Destination", "Porto (OPO)", "Lisbon (LIS)", "Total Round Trips"]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "bar",
+          "title": "Mandated easyJet minimum-service round trips by strike day",
+          "categories": ["Dec. 30", "Dec. 31", "Jan. 1", "Jan. 2", "Jan. 3"],
+          "series": [
+            {
+              "name": "Protected round trips",
+              "data": [12, 11, 10, 11, 15]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Despacho No. 81/2026 via AeroCorner. Each round trip equals two flights (59 round trips = 118 flights)."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "An easyJet Airbus A321neo (G-UZMB) at Faro Airport. Faro, easyJet's third Portuguese base, received zero protected flights under Despacho No. 81/2026.",
+          "caption": "An easyJet Airbus A321neo (G-UZMB) at Faro Airport. Faro, easyJet's third Portuguese base, received zero protected flights under Despacho No. 81/2026.",
+          "source": "Rob Hodgkins / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:G-UZMB_A321_EasyJet_Faro_13-04-2019_(46719127755).jpg",
+          "src": "/images/news/fig/easyjet-cancels-175-portugal-flights-ahead-of-5-day-new-year-strike-4.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "AirTraveler: easyJet cancels 175 Portugal flights, minimum-services order protects only Lisbon and Porto",
+        "url": "https://www.airtraveler.club/news/easyjet-cancels-175-portugal-flights-minimum-services-lisbon-porto/"
+      },
+      { "label": "AeroCorner: easyJet Portugal cabin crew strike and the 118 ordered flights", "url": "https://aerocorner.com/news/easyjet-portugal-cabin-crew-strike-december-30-january-3/" },
+      { "label": "easyJet: Delays and cancellations passenger rights guidance", "url": "https://www.easyjet.com/en/help/boarding-and-flying/delays-and-cancellations" }
+    ],
+    "imageCredit": {
+      "author": "Bene Riobó",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:G-EZBR_Airbus_A319_easyJet_OPO_01.jpg"
+    }
+  },
+  {
+    "slug": "china-southern-shareholders-approve-137-airbus-a320neo-order",
+    "title": "China Southern Shareholders Approve 137 Airbus A320neo Jet Order",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-29T09:15:19Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/china-southern-shareholders-approve-137-airbus-a320neo-order.jpg",
+    "imageAlt": "China Southern Airlines Airbus A320neo (B-301L) taxiing at Zhengzhou Xinzheng International Airport",
+    "excerpt": "China Southern Airlines shareholders voted 99.95% in favor of buying 137 Airbus A320neo family jets worth $21.38 billion at list price, split between mainline and Xiamen Airlines.",
+    "keyTakeaways": [
+      "At a Dec. 28 extraordinary general meeting in Guangzhou, 99.95% of voting shares approved buying 102 Airbus A320neo family jets for China Southern and 35 for subsidiary Xiamen Airlines.",
+      "Airbus S.A.S. catalogue pricing in the company's Hong Kong Stock Exchange circular values the 137 aircraft at approximately $21.38 billion ($133 million to $170 million per jet), before negotiated discounts.",
+      "Mainline deliveries run from 2028 through 2032, while 55%-owned Xiamen Airlines is scheduled to take its 35 narrowbodies from 2029 through 2032.",
+      "Shareholders also approved a separate special resolution with 99.95% support for 55%-owned China Southern Airlines Cargo Co., Ltd. to purchase Boeing aircraft."
+    ],
+    "body": [
+      "Shareholders of China Southern Airlines Company Limited (HKEX: 1055) overwhelmingly approved the carrier's 137-aircraft Airbus A320neo family purchase at an extraordinary general meeting in Guangzhou on Dec. 28, clearing a deal valued at approximately $21.38 billion at catalogue prices, according to Hong Kong Stock Exchange filings.",
+      "Chaired by Board Chairman Ma Xu Lun, the meeting drew 841 shareholders and proxies holding 12,405,398,989 voting shares, representing 68.46% of the airline's 18,121,233,019 total voting shares. All three fleet-acquisition special resolutions easily passed the required two-thirds threshold, with SHINEWING (HK) CPA Limited acting as scrutineer.",
+      "Special Resolution 1, authorizing mainline China Southern to purchase 102 Airbus A320neo family jets for delivery from 2028 through 2032, passed with 99.9534% support (12,399,621,627 shares for, 5,450,362 against and 327,000 abstaining). Special Resolution 2, covering 35 A320neo family aircraft for 55%-owned subsidiary Xiamen Airlines from 2029 through 2032, passed with 99.9532% support (12,399,596,027 for and 5,478,462 against).",
+      "According to the company's Nov. 24 HKEX shareholder circular, Airbus S.A.S. provided catalogue prices ranging from $133 million to $170 million per A320neo family aircraft, bringing the combined 137-jet catalogue price to approximately $21,378 million including airframes and engines. China Southern noted that actual consideration is lower than catalogue pricing due to arm's-length price concessions, with payments made in instalments tied to each aircraft's delivery schedule.",
+      "In a third special resolution at the same meeting, shareholders voted 99.9547% in favor of a separate agreement for 55%-owned subsidiary China Southern Airlines Cargo Co., Ltd. to purchase Boeing aircraft. The twin narrowbody and freighter approvals anchor the group's medium-term fleet renewal and capacity expansion through 2032."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "China Southern Dec. 28 EGM fleet resolution poll results (HKEX: 1055)",
+          "rows": [
+            ["Special Res. 1", "102 Airbus A320neo (China Southern)", "2028-2032", "99.9534%", "5,450,362"],
+            ["Special Res. 2", "35 Airbus A320neo (Xiamen Airlines)", "2029-2032", "99.9532%", "5,478,462"],
+            ["Special Res. 3", "Boeing aircraft (CSA Cargo)", "Per agreement", "99.9547%", "5,244,262"]
+          ],
+          "footnote": "Source: China Southern Airlines HKEX Poll Results of the Second EGM of 2026 (Dec. 28, 2026). Turnout: 12,405,398,989 shares (68.46%).",
+          "headers": ["Resolution", "Aircraft / Scope", "Delivery", "Votes For (%)", "Votes Against"]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Approved 137-jet Airbus A320neo order split by carrier",
+          "categories": ["China Southern Airlines (2028-2032)", "Xiamen Airlines (2029-2032)"],
+          "series": [
+            {
+              "name": "Airbus A320neo family jets",
+              "data": [102, 35]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: China Southern Airlines HKEX EGM Circular (Nov. 24, 2026) and Poll Results (Dec. 28, 2026). Total catalogue value: $21,378 million."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "A Xiamen Airlines Airbus A321neo (B-32F3) at Xiamen Gaoqi Airport. The 55%-owned China Southern subsidiary will receive 35 of the 137 approved A320neo family jets from 2029 to 2032.",
+          "caption": "A Xiamen Airlines Airbus A321neo (B-32F3) at Xiamen Gaoqi Airport. The 55%-owned China Southern subsidiary will receive 35 of the 137 approved A320neo family jets from 2029 to 2032.",
+          "source": "BlueTurtles / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiamen_Air_A321neo_B-32F3_at_Xiamen_Gaoqi_Airport.jpg",
+          "src": "/images/news/fig/china-southern-shareholders-approve-137-airbus-a320neo-order-3.jpg"
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Page 2 of China Southern Airlines' Dec. 28, 2026 HKEX poll results filing showing 99.9534% shareholder approval for the 102 mainline Airbus A320neo family aircraft.",
+          "caption": "Page 2 of China Southern Airlines' Dec. 28, 2026 HKEX poll results filing showing 99.9534% shareholder approval for the 102 mainline Airbus A320neo family aircraft.",
+          "source": "HKEXnews: China Southern Airlines EGM Poll Results (Dec. 28, 2026)",
+          "sourceUrl": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801165.pdf",
+          "src": "/images/news/fig/china-southern-shareholders-approve-137-airbus-a320neo-order-4.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "HKEXnews: China Southern Airlines Poll Results of the Second EGM of 2026 (Dec. 28, 2026)", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1228/2026122801165.pdf" },
+      {
+        "label": "HKEXnews: China Southern Airlines Circular on Major Transaction for 137 Airbus A320neo Aircraft (Nov. 24, 2026)",
+        "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112401221.pdf"
+      },
+      { "label": "HKEXnews: Notice of Second Extraordinary General Meeting of 2026 (Nov. 24, 2026)", "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1124/2026112401237.pdf" }
+    ],
+    "imageCredit": {
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20260328_Airbus_A320-251N_of_China_Southern_Airlines_(B-301L)_taxiing_at_CGO.jpg"
+    }
+  },
+  {
+    "slug": "airbus-completes-600-million-euro-first-tranche-of-share-buyback",
+    "title": "Airbus Completes EUR 600 Million First Tranche of Share Buyback",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-29T09:15:19Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/airbus-completes-600-million-euro-first-tranche-of-share-buyback.jpg",
+    "imageAlt": "Airbus global headquarters campus at Toulouse-Blagnac Airport in France",
+    "excerpt": "Airbus SE repurchased 3,008,454 ordinary shares for EUR 599,999,881 between Nov. 9 and Dec. 23, closing the first tranche of its EUR 5 billion buyback programme.",
+    "keyTakeaways": [
+      "Airbus SE bought back 3,008,454 shares for EUR 599,999,881 between Nov. 9 and Dec. 23, 2026, an implied average price of EUR 199.44 per share (FlightQuant calculation).",
+      "The first tranche used 75.0% of its EUR 800 million ceiling and represents 12.0% of Airbus's multi-year EUR 5 billion buyback authorization (FlightQuant calculation).",
+      "Airbus plans to cancel all shares acquired under the programme, which runs in multiple tranches through July 31, 2029.",
+      "The repurchases operate under board authority granted at the April 14, 2026 Annual General Meeting to buy back up to 10% of issued share capital."
+    ],
+    "body": [
+      "Airbus SE (stock symbol: AIR) has completed the first tranche of its multi-year share buyback programme, repurchasing 3,008,454 ordinary shares for an aggregate EUR 599,999,881 between Nov. 9 and Dec. 23, 2026, the manufacturer disclosed in a Dec. 29 European Market Abuse Regulation filing.",
+      "That spend works out to an implied average repurchase price of EUR 199.44 per share, according to FlightQuant's calculation. Weekly regulatory disclosures filed through EQS News during the period showed daily weighted average purchase prices ranging from the mid-EUR 190s in late November to above EUR 201 in mid-December.",
+      "The first tranche carried a maximum authorized cap of EUR 800 million, meaning Airbus deployed 75.0% of the tranche ceiling before closing execution on Dec. 23, subject to market conditions. Across the broader EUR 5 billion multi-year programme, the completed tranche accounts for 12.0% of the total cap, leaving up to EUR 4.40 billion in remaining repurchase capacity through July 31, 2029 (FlightQuant calculation).",
+      "Airbus reiterated that it intends to cancel all shares acquired through the programme, reducing its share count over time. The buyback operates under authority granted to the Board of Directors by shareholders at the April 14, 2026 Annual General Meeting to repurchase up to 10% of issued share capital, subject to continued shareholder approval."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "title": "Airbus SE share buyback programme summary (Dec. 29, 2026 MAR filing)",
+          "rows": [
+            ["Tranche 1 shares repurchased", "3,008,454", "Ordinary shares (ISIN NL0000235190)"],
+            ["Tranche 1 aggregate spend", "EUR 599,999,881", "Executed Nov. 9 to Dec. 23, 2026"],
+            ["Implied average price", "EUR 199.44", "FlightQuant calculation"],
+            ["Tranche 1 cap utilization", "75.0%", "EUR 600M of EUR 800M ceiling"],
+            ["Full programme ceiling", "EUR 5.00 billion", "12.0% used; runs to July 31, 2029"],
+            ["Share disposition", "Cancellation", "Intended for all acquired shares"]
+          ],
+          "footnote": "Source: Airbus SE Article 17 MAR Ad-Hoc Disclosure via EQS News (Dec. 29, 2026).",
+          "headers": ["Metric", "Figure", "Notes"]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Airbus EUR 5 billion buyback programme utilization (EUR millions)",
+          "categories": ["Tranche 1 completed (Nov-Dec 2026)", "Remaining programme capacity (to Jul 2029)"],
+          "series": [
+            {
+              "name": "EUR millions",
+              "data": [600, 4400]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Airbus SE MAR disclosure (Dec. 29, 2026) and FlightQuant calculation (EUR 599.9999M rounded to EUR 600M)."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Airbus multi-year share buyback milestones",
+          "items": [
+            { "date": "April 14, 2026", "title": "AGM authorization", "detail": "Shareholders authorize the board to repurchase up to 10% of issued share capital." },
+            { "date": "Nov. 9, 2026", "title": "Tranche 1 opens", "detail": "First tranche launches with a maximum ceiling of EUR 800 million." },
+            { "date": "Dec. 23, 2026", "title": "Tranche 1 execution closes", "detail": "3,008,454 shares bought for EUR 599,999,881 (announced Dec. 29)." },
+            { "date": "July 31, 2029", "title": "Programme deadline", "detail": "End date for multi-tranche repurchases totaling up to EUR 5 billion." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Airbus's final assembly facility in Toulouse, France. The manufacturer completed EUR 600 million in share repurchases under the first tranche of its EUR 5 billion buyback programme.",
+          "caption": "Airbus's final assembly facility in Toulouse, France. The manufacturer completed EUR 600 million in share repurchases under the first tranche of its EUR 5 billion buyback programme.",
+          "source": "José Goulão / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Airbus_Factory_Toulouse.jpg",
+          "src": "/images/news/fig/airbus-completes-600-million-euro-first-tranche-of-share-buyback-4.jpg"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "EQS News (Article 17 MAR): Airbus concludes first tranche of multi-year share buyback programme (Dec. 29, 2026)",
+        "url": "https://www.eqs-news.com/news/ad-hoc/airbus-concludes-first-tranche-of-multi-year-share-buyback-programme/6b3623e2-e7dd-43ce-89ca-ca5438fef577_en"
+      },
+      {
+        "label": "EQS News: Airbus share buybacks for week starting Dec. 14, 2026",
+        "url": "https://www.eqs-news.com/news/ad-hoc/airbus-reports-share-buybacks-for-week-starting-14-december-2026/de639573-ecc8-470f-9637-ae889e9203a7_en"
+      },
+      {
+        "label": "EQS News: Airbus share buyback transactions Dec. 7-11, 2026",
+        "url": "https://www.eqs-news.com/news/ad-hoc/airbus-reports-share-buyback-transactions-7-11-december-2026/0dcdd2c4-1061-4b46-b2e1-a64e522e756a_en"
+      }
+    ],
+    "imageCredit": {
+      "author": "Nemausensis Asinus",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toulouse_Si%C3%A8ge_Airbus.jpg"
+    }
+  },
+  {
     "slug": "southwest-and-delta-issue-cuba-airspace-waivers-across-4-airports",
     "title": "Southwest and Delta Issue Cuba Airspace Waivers Across 4 Airports",
     "category": "Passenger Rights & Loyalty",
@@ -189,6 +487,11 @@
       {
         "label": "Leadership: XEJet To Release Identities of Owerri Crash Victims After Contacting Families",
         "url": "https://leadership.ng/xejet-to-release-identities-of-owerri-crash-victims-after-contacting-families/"
+      },
+      { "label": "Leadership: NSIB probes XEJet crash, promises preliminary report in 30 days", "url": "https://leadership.ng/nsib-probes-xejet-crash-promises-preliminary-report-in-30-days/" },
+      {
+        "label": "Premium Times: Owerri plane crash NSIB begins investigation, promises preliminary report within 30 days",
+        "url": "https://www.premiumtimesng.com/business/business-news/935411-owerri-plane-crash-nsib-begins-investigation-promises-preliminary-report-within-30-days.html"
       }
     ],
     "imageCredit": {
@@ -196,7 +499,13 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abuja_airport_expansion.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "text": "The Nigerian Safety Investigation Bureau (NSIB) opened a formal investigation on Tuesday, with Director-General Capt. Alex Badeh Jr. confirming an investigation team was dispatched to Afiogu Village near Sam Mbakwe International Cargo Airport in Owerri and promising a preliminary report within 30 days, Leadership and Premium Times reported. Preliminary Nigerian Airspace Management Agency (NAMA) data cited by Leadership said the XEJet Embraer ERJ-145 (registration 5N-BZN), inbound from Abuja, was transferred from Port Harcourt air traffic control to Owerri Tower at about 10:53 p.m. local time (estimated arrival 11:07 p.m.) and cleared to land roughly four nautical miles out before the tower lost visual contact and radio communication about five minutes later."
+      }
+    ]
   },
   {
     "slug": "american-airlines-737-800-n813nn-stranded-in-cuba-faces-7-day-export-limit",
