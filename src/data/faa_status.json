@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-28T21:10:17Z",
-  "faaUpdateTime": "Mon Dec 28 21:09:38 2026 GMT",
-  "observedAt": "2026-12-28T21:09:38Z",
+  "fetchedAt": "2026-12-29T00:10:19Z",
+  "faaUpdateTime": "Tue Dec 29 00:09:57 2026 GMT",
+  "observedAt": "2026-12-29T00:09:57Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 13,
-  "delayProgramCount": 8,
+  "activeCount": 12,
+  "delayProgramCount": 7,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -36,11 +36,11 @@
       "kind": "delay"
     },
     {
-      "airport": "ASE",
+      "airport": "SAN",
       "type": "Ground Delay",
       "reason": "airport volume",
-      "minDelay": "Avg 48 minutes",
-      "maxDelay": "Max 2 hours and 31 minutes",
+      "minDelay": "Avg 36 minutes",
+      "maxDelay": "Max 1 hour and 17 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
@@ -54,6 +54,15 @@
       "kind": "delay"
     },
     {
+      "airport": "YUL",
+      "type": "Ground Delay",
+      "reason": "snow or ice",
+      "minDelay": "Avg 56 minutes",
+      "maxDelay": "Max 1 hour and 44 minutes",
+      "trend": "Listed",
+      "kind": "delay"
+    },
+    {
       "airport": "APF",
       "type": "Departure Delay",
       "reason": "VOL:Compacted Demand",
@@ -63,20 +72,11 @@
       "kind": "delay"
     },
     {
-      "airport": "EWR",
-      "type": "Departure Delay",
-      "reason": "WX:Wind",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
       "airport": "FLL",
       "type": "Departure Delay",
       "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
+      "minDelay": "31 minutes",
+      "maxDelay": "45 minutes",
       "trend": "Increasing",
       "kind": "delay"
     },
@@ -87,15 +87,6 @@
       "minDelay": "15 minutes",
       "maxDelay": "29 minutes",
       "trend": "Decreasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "RSW",
-      "type": "Departure Delay",
-      "reason": "VOL:Volume",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
       "kind": "delay"
     },
     {

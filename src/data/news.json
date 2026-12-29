@@ -1,5 +1,245 @@
 [
   {
+    "slug": "tampa-airport-closes-4-red-departures-lanes-jan-4-for-baggage-overhaul",
+    "title": "Tampa Airport Closes 4 Red Departures Lanes Jan. 4 for Baggage Overhaul",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T00:14:18Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/tampa-airport-closes-4-red-departures-lanes-jan-4-for-baggage-overhaul.jpg",
+    "imageAlt": "Tampa International Airport terminal and shuttle guideway approaching Airside E",
+    "excerpt": "Tampa International Airport will close all four Red Departures dropoff lanes from January 4 through mid-February 2027 to install overhead checked-baggage equipment, shifting 11 airlines' dropoffs to Red Express Curbsides.",
+    "keyTakeaways": [
+      "All four Red Departures dropoff lanes at Tampa International Airport (TPA) close starting January 4, 2027 and are scheduled to remain shut into mid-February.",
+      "Eleven Red Side carriers are affected, including Southwest Airlines, Frontier, Breeze Airways, Alaska Airlines, Avelo, Sun Country, Air Canada, British Airways, WestJet, Discover, and Edelweiss.",
+      "Southwest Airlines will close its curbside check-in station for the duration of the project, requiring passengers checking bags to use the indoor ticket counter.",
+      "During the final two weeks of work in February, the crosswalk between the Red Express building and the Main Terminal will also close, routing travelers via Level 3 elevators and escalators."
+    ],
+    "body": [
+      "Tampa International Airport announced on December 28, 2026 that it will close all four Red Departures dropoff lanes starting January 4, 2027 through mid-February so crews can install new checked-baggage handling equipment in the ceiling above the roadway. The closure mirrors a post-Thanksgiving construction phase that previously shut down the adjacent Red Express Departures lanes.",
+      "During the multi-week shutdown, drivers dropping off passengers for Red Side airlines will be directed to the Red Express Departures lanes instead. From there, travelers can cross via the Express building crosswalk to reach the Ticketing Level on the second floor of the Main Terminal. Eleven carriers operate from TPA's Red Side: Air Canada, Alaska Airlines, Avelo Airlines, Breeze Airways, British Airways, Discover Airlines, Edelweiss Air, Frontier, Southwest Airlines, Sun Country Airlines, and WestJet.",
+      "Travelers flying Southwest face an additional change: the carrier will close its curbside check-in station throughout the overhead installation, requiring flyers who need to check bags or get agent assistance to head inside to the Southwest ticket counter. Passengers without checked luggage who already hold boarding passes can bypass the Ticketing Level entirely by taking Red Express elevators or escalators directly to Level 3 for the Airside shuttles.",
+      "Pedestrian access will tighten further during the final two weeks of the project in February, when the Express-to-Main Terminal crosswalk closes. During that window, departing passengers will need to go up to the third floor of the Express building, cross into the Main Terminal, and ride elevators or escalators back down to Ticketing on Level 2. TPA said Guest Experience staff will be stationed along the detour routes to assist travelers."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Tampa International Airport (TPA) Red Departures closure schedule",
+          "items": [
+            { "date": "Jan. 4, 2027", "title": "4 Red Departures lanes close", "detail": "Traffic shifts to Red Express Departures; Southwest closes curbside check-in." },
+            { "date": "Early Feb. 2027", "title": "Express crosswalk closes (final 2 weeks)", "detail": "Travelers route via Express Level 3 into Main Terminal, then down to Level 2 Ticketing." },
+            { "date": "Mid-Feb. 2027", "title": "Scheduled reopening", "detail": "Overhead checked-baggage handling installation above Red Departures concludes." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "TPA Red Side passenger detour guide (Jan. 4 to mid-February 2027)",
+          "headers": ["Traveler Situation", "Routing During Closure"],
+          "rows": [
+            ["Red Side dropoffs (11 airlines)", "Use Red Express Departures lanes"],
+            ["Ticketing access (Jan. 4 to early Feb.)", "Use Express building crosswalk to Main Terminal Level 2"],
+            [
+              "Ticketing access (final 2 weeks)",
+              "Go to Express Level 3, cross to Main Terminal, descend to Level 2"
+            ],
+            ["Southwest Airlines checked bags", "Curbside closed; use indoor Southwest ticket counter"],
+            [
+              "Carry-on only with boarding pass",
+              "Take Red Express elevators/escalators straight to Level 3 shuttles"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Red Departures dropoff lanes at Tampa International Airport, as published by TPA.",
+          "caption": "Tampa International Airport's four Red Departures dropoff lanes, which close January 4 through mid-February 2027 for overhead baggage-system work, as published by TPA.",
+          "source": "Tampa International Airport Newsroom",
+          "sourceUrl": "https://news.tampaairport.com/tpas-red-departures-drive-closing-for-baggage-handling-work/",
+          "src": "/images/news/fig/tampa-airport-closes-4-red-departures-lanes-jan-4-for-baggage-overhaul-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tampa International Airport Newsroom: TPA's Red Departures drive closing for baggage handling work (Dec. 28, 2026)",
+        "url": "https://news.tampaairport.com/tpas-red-departures-drive-closing-for-baggage-handling-work/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tampa_International_Airport_view_from_shuttle_approaching_Airside_E.jpg"
+    }
+  },
+  {
+    "slug": "lufthansa-schedules-first-us-airbus-a350-1000-flights-to-newark-in-march",
+    "title": "Lufthansa Schedules First US Airbus A350-1000 Flights to Newark in March",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T00:14:18Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/lufthansa-schedules-first-us-airbus-a350-1000-flights-to-newark-in-march.jpg",
+    "imageAlt": "Lufthansa Airbus A350-900 (D-AIXA), sister type of the Airbus A350-1000, on approach to Washington Dulles",
+    "excerpt": "Lufthansa has scheduled its 300-seat Allegris Airbus A350-1000 for its first US flights between Munich and Newark in March 2027, expanding the flagship jet beyond Tokyo and Singapore.",
+    "keyTakeaways": [
+      "Lufthansa plans to deploy the Airbus A350-1000 on Munich-Newark flights LH412 and LH413 in March 2027, running through March 26-27 before reverting to A350-900s.",
+      "The 73.80-meter jet seats 300 passengers across four Allegris classes: 3 to 4 in First, 49 in Business, 35 in Premium Economy, and 212 in Economy, plus free Starlink Wi-Fi for Miles & More and Travel ID members.",
+      "Four other Munich routes also appear on the March 2027 A350-1000 schedule: Tokyo Haneda, Shanghai Pu Dong, Mumbai, and Sao Paulo Guarulhos.",
+      "Lufthansa Group took delivery of its first A350-1000 (D-AIFA) on November 10, 2026 out of 15 ordered through 2030, with the first 10 based in Munich."
+    ],
+    "body": [
+      "Lufthansa has loaded its flagship Airbus A350-1000 into its March 2027 transatlantic schedule, marking the aircraft's first scheduled United States route between Munich (MUC) and Newark Liberty International Airport (EWR). Schedule filings reported by AeroRoutes on December 27 show Munich-Newark A350-1000 service operating largely daily from March 3 through March 27, 2027, while One Mile at a Time reported on December 28 that Lufthansa's booking tool displays flights LH412 and LH413 starting March 2 before switching to an Allegris-equipped A350-900 on March 27 and a non-Allegris A350-900 on March 28.",
+      "The Newark debut expands A350-1000 flying beyond its initial Asian rotations to Tokyo Haneda and Singapore after Lufthansa took delivery of its first jet, registered D-AIFA and named Deutschland, on November 10, 2026. According to Lufthansa Group's delivery release, the 73.80-meter widebody is seven meters longer than the A350-900 and seats 300 passengers across four Allegris cabins: three to four seats in First Class (two individual suites and one Suite Plus), 49 seats in Business Class including eight suites, 35 in Premium Economy, and 212 in Economy. By FlightQuant's calculation, premium cabins account for 88 of the 300 seats, or 29.3% of capacity when configured with four First Class seats.",
+      "Beyond Newark, AeroRoutes schedule data for March 1 through March 27, 2027 lists four additional Munich routes for the A350-1000: Tokyo Haneda at five weekly flights, Shanghai Pu Dong at four to five weekly flights, Mumbai on March 1 and March 22, and Sao Paulo Guarulhos on March 5 and March 15. One Mile at a Time noted that early one-way cash fares on Lufthansa's booking engine started above $8,000 in Business Class and $1,883 in Economy, while Miles & More business-class awards priced at 80,976 miles plus $1,654 in taxes and fees.",
+      "Lufthansa Group has 15 Airbus A350-1000 aircraft on order for delivery through 2030, with the first 10 assigned to the Lufthansa core brand in Munich. The carrier said the A350-1000 uses up to 30% less fuel per passenger than predecessor widebodies and is the first Lufthansa Group long-haul type fitted with Starlink-powered Wi-Fi, offered free across all cabin classes to Miles & More members and Travel ID users."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Lufthansa Airbus A350-1000 Allegris Cabin Breakdown (300 Seats)",
+          "categories": ["Economy", "Business", "Premium Economy", "First Class (max)"],
+          "series": [
+            {
+              "name": "Seats",
+              "data": [212, 49, 35, 4]
+            }
+          ],
+          "footnote": "Source: Lufthansa Group official A350-1000 delivery release (First Class seats 3 to 4 via two individual suites and one Suite Plus)."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Lufthansa Munich Airbus A350-1000 planned schedule (March 1-27, 2027)",
+          "headers": ["Route (from Munich)", "Planned Frequency / Dates", "Region"],
+          "rows": [
+            ["Newark (EWR)", "Daily (eff. March 2-3, except selected days)", "United States"],
+            ["Tokyo Haneda (HND)", "5x weekly (operational days vary)", "East Asia"],
+            ["Shanghai Pu Dong (PVG)", "4-5x weekly (operational days vary)", "East Asia"],
+            ["Mumbai (BOM)", "March 1 and March 22", "South Asia"],
+            ["Sao Paulo Guarulhos (GRU)", "March 5 and March 15", "South America"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "With our first A350-1000, Lufthansa is taking delivery of the world's most modern long-haul aircraft. Our guests can look forward to the new Allegris premium cabin in all travel classes. The A350-1000 will become our new flagship at our five-star hub in Munich.",
+          "attribution": "Carsten Spohr",
+          "role": "CEO, Lufthansa Group"
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Lufthansa Airbus A350-900 D-AIXB arriving in North America",
+          "caption": "Lufthansa Airbus A350-900 (D-AIXB), sister type to the 7-meter-longer A350-1000 entering Munich-Newark service in March 2027.",
+          "source": "BriYYZ / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_A350-900_D-AIXB.jpg",
+          "src": "/images/news/fig/lufthansa-schedules-first-us-airbus-a350-1000-flights-to-newark-in-march-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lufthansa Group Newsroom: First Airbus A350-1000 and 700th Airbus Delivery",
+        "url": "https://newsroom.lufthansagroup.com/en/lufthansa-group-the-worlds-largest-airbus-customer-receives-its-700th-airbus-aircraft/"
+      },
+      { "label": "AeroRoutes: Lufthansa March 2027 A350-1000 Operations (Dec. 27, 2026)", "url": "https://www.aeroroutes.com/eng/261227-lhmar27351" },
+      { "label": "One Mile at a Time: Lufthansa's Premium-Heavy A350-1000 Heads To The US In March", "url": "https://onemileatatime.com/news/lufthansa-premium-heavy-a350-1000-heads-us/" }
+    ],
+    "imageCredit": {
+      "author": "Acroterion",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lufthansa_Airbus_A350-900_D-AIXA_MD1.jpg"
+    }
+  },
+  {
+    "slug": "us-regulators-order-wing-crack-inspections-on-40-boeing-757-200-jets",
+    "title": "US Regulators Order Wing Crack Inspections on 40 Boeing 757-200 Jets",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-29T00:14:18Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/us-regulators-order-wing-crack-inspections-on-40-boeing-757-200-jets.jpg",
+    "imageAlt": "United Airlines Boeing 757-200 (N564UA) at San Francisco International Airport",
+    "excerpt": "The FAA issued Airworthiness Directive 2026-26-02 requiring fastener-hole eddy current inspections on 40 US-registered Boeing 757-200 jets modified for scimitar blended winglets after 13 crack findings since September 2026.",
+    "keyTakeaways": [
+      "FAA Airworthiness Directive 2026-26-02 takes effect January 12, 2027, covering 40 US-registered Boeing 757-200 aircraft modified under STC ST01518SE for scimitar blended winglets.",
+      "Thirteen crack findings around wing access panels 543BB and 643BB have been reported to the FAA since September 2026 during voluntary open-hole inspections.",
+      "The FAA estimates 22 work-hours per aircraft at $85 per hour, totaling $1,870 per jet and $74,800 across the US fleet before any on-condition repairs.",
+      "Regulators adopted the interim rule without prior public comment because preliminary Boeing and Aviation Partners Boeing analysis found the structure could not sustain limit load if cracks go undetected."
+    ],
+    "body": [
+      "The Federal Aviation Administration published Airworthiness Directive 2026-26-02 in the Federal Register on December 28, 2026, mandating wing skin crack inspections on 40 US-registered Boeing 757-200 aircraft provisioned for Aviation Partners Boeing scimitar blended winglets. The final rule takes effect January 12, 2027, with public comments open through February 11, 2027 under Docket No. FAA-2026-15320.",
+      "Regulators acted after receiving 13 reports of cracks since September 2026 at fastener holes surrounding wing access panels 543BB and 643BB on the outboard lower wing skin. Those cracks surfaced during voluntary open-hole high-frequency eddy current (HFEC) inspections conducted alongside an earlier directive, AD 2026-04-06, issued on February 26, 2026 for both 757-200 and 757-300 models. Unlike the February order, AD 2026-26-02 applies only to 757-200 airplanes modified under Supplemental Type Certificate ST01518SE, whether or not the winglets are currently installed, and targets an Aviation Partners Boeing machined skin panel that previously had no mandatory inspection program.",
+      "Under the directive, operators must complete a maintenance records check or general visual inspection for existing repairs, followed by a flat-bottom hole HFEC inspection of the outboard lower wing skin fastener holes on both left and right wings in accordance with Aviation Partners Boeing Alert Service Letter APBSL757-0041 Rev A, dated December 3, 2026. If cracks or prior repairs are found, airlines must obtain FAA-approved alternative inspections or repair instructions before returning the aircraft to service. Special flight permits are prohibited without explicit FAA approval.",
+      "The FAA bypassed standard notice-and-comment procedures under the Administrative Procedure Act, citing preliminary analysis from Boeing and Aviation Partners Boeing showing that affected wing structure could fail to sustain limit load if cracks go undetected, creating a risk of reduced structural integrity or partial wing loss leading to loss of control. The agency estimates compliance requires 22 work-hours per airplane at $85 per hour, or $1,870 per jet and $74,800 across US operators, excluding any on-condition repair costs. The FAA classified AD 2026-26-02 as an interim action that could be followed by additional rulemaking once a permanent fix is established."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "FAA AD 2026-26-02 (Boeing 757-200) regulatory timeline",
+          "items": [
+            { "date": "Feb. 26, 2026", "title": "Earlier AD 2026-04-06 issued", "detail": "External detailed and HFEC wing lower skin inspections ordered for 757-200 and 757-300 fleets." },
+            { "date": "Dec. 3, 2026", "title": "Alert Service Letter APBSL757-0041 Rev A", "detail": "Aviation Partners Boeing publishes fastener-hole HFEC inspection procedures." },
+            { "date": "Dec. 28, 2026", "title": "Final rule published (91 FR 86014)", "detail": "FAA adopts AD 2026-26-02 without prior notice after 13 crack reports since September 2026." },
+            { "date": "Jan. 12, 2027", "title": "Effective date", "detail": "Mandatory compliance clock starts; special flight permits barred without approval." },
+            { "date": "Feb. 11, 2027", "title": "Public comment deadline", "detail": "Comments due to Docket No. FAA-2026-15320 on regulations.gov." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "FAA Airworthiness Directive 2026-26-02 scope and compliance cost estimate",
+          "headers": ["Parameter", "FAA Requirement / Figure"],
+          "rows": [
+            ["Affected aircraft", "40 US-registered Boeing 757-200 (STC ST01518SE)"],
+            ["Crack findings reported", "13 findings since September 2026"],
+            ["Inspection zone", "Outboard lower wing skin, access panels 543BB & 643BB"],
+            ["Required actions", "Records check + flat-bottom hole HFEC inspection"],
+            ["Estimated labor per jet", "22 work-hours at $85/hour ($1,870)"],
+            ["Total US operator cost", "$74,800 (excludes on-condition repairs)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Federal Register 91 FR 86016: FAA cost estimate (,800 across 40 US-registered Boeing 757-200s) and AD 2026-26-02 unsafe condition and required actions.",
+          "caption": "Federal Register 91 FR 86016: FAA cost estimate (,800 across 40 US-registered Boeing 757-200s) and AD 2026-26-02 unsafe condition and required actions.",
+          "source": "Federal Register (FAA AD 2026-26-02)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes",
+          "src": "/images/news/fig/us-regulators-order-wing-crack-inspections-on-40-boeing-757-200-jets-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register: FAA Airworthiness Directive 2026-26-02 (91 FR 86014)",
+        "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26287/airworthiness-directives-the-boeing-company-airplanes"
+      },
+      { "label": "GovInfo: Official Federal Register PDF (2026-26287)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-28/pdf/2026-26287.pdf" }
+    ],
+    "imageCredit": {
+      "author": "Phillip Capper",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_757-200_N564UA_San_Francisco_International_Airport.jpg"
+    }
+  },
+  {
     "slug": "breeze-airways-launches-7-a220-300-routes-to-florida-mexico-and-punta-cana",
     "title": "Breeze Launches 7 A220-300 Routes to Florida, Mexico and Punta Cana Jan. 5",
     "category": "Airlines & Routes",
