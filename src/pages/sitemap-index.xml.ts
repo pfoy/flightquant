@@ -10,6 +10,7 @@ export const GET: APIRoute = () => {
     '/',
     '/airports/',
     '/airlines/',
+    '/baggage-fees/',
     '/airline-quarters/',
     '/airport-codes/',
     '/weekly/',

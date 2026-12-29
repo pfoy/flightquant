@@ -12,6 +12,7 @@ import {
 } from '../../lib/companies';
 import { getAllAirports } from '../../lib/airports';
 import { getDeep, isNoindex } from '../../lib/deep';
+import baggageData from '../../data/baggage-fees.json';
 
 export function getStaticPaths() {
   return getAllCompanyProfiles().map((profile) => ({
@@ -33,6 +34,7 @@ const allProfiles = getAllCompanyProfiles();
 const updatedAt = getCompaniesUpdatedAt();
 const benchmarks = getSectorBenchmarks();
 const airportMap = new Map(getAllAirports().map((a) => [a.iata, a]));
+const baggageEntries = baggageData.airlines.filter((b) => b.ticker === profile.ticker);
 
 if (!fin) {
   throw new Error(`Missing live financials for ticker ${profile.ticker}`);
@@ -266,6 +268,65 @@ const isAirline = fin.sector.toLowerCase().includes('airline') || fin.sector.toL
       )}
       <h2>Sources</h2>
       <ul>{deep.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>{s.publisher ? `, ${s.publisher}` : ''}</li>)}</ul>
+    </section>
+  )}
+
+  {baggageEntries.length > 0 && (
+    <section style="margin-bottom:28px;">
+      <div class="section-head">
+        <h2>{profile.name} Baggage Fees, Carry-On Dimensions &amp; Cabin Specs</h2>
+        <a href="/baggage-fees/" class="section-link">Compare All {baggageData.count} Airlines &rarr;</a>
+      </div>
+      {baggageEntries.map((bag) => (
+        <div class="table-wrap" role="region" tabindex="0" aria-label={`${bag.name} baggage fees and seat pitch`} style="margin-bottom:16px;">
+          <table>
+            <thead>
+              <tr>
+                <th colspan="2">
+                  <span class="iata-pill" style="margin-right:8px;">{bag.iata}</span>
+                  {bag.name} Published Policy (Verified {baggageData.verifiedAt})
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th style="width:36%;">1st / 2nd Checked Bag (Domestic)</th>
+                <td><strong>1st:</strong> {bag.bag1DomesticLabel} &middot; <strong>2nd:</strong> {bag.bag2DomesticLabel}</td>
+              </tr>
+              <tr>
+                <th>1st / 2nd Checked Bag (International)</th>
+                <td><strong>1st:</strong> {bag.bag1IntlLabel} &middot; <strong>2nd:</strong> {bag.bag2IntlLabel}</td>
+              </tr>
+              <tr>
+                <th>Checked Weight &amp; Overweight Fees</th>
+                <td class="mono">{bag.checkedWeightLimitLb} lb / {bag.checkedWeightLimitKg} kg max &middot; {bag.overweightFeeLabel} &middot; Oversize: {bag.oversizeFeeLabel}</td>
+              </tr>
+              <tr>
+                <th>Carry-On Policy &amp; Dimensions</th>
+                <td>
+                  <strong>{bag.carryOnFeeLabel}</strong> &middot; <span class="mono">{bag.carryOnDimIn} ({bag.carryOnDimCm})</span> &middot; Weight: {bag.carryOnWeightLimit}
+                </td>
+              </tr>
+              <tr>
+                <th>Personal Item Dimensions</th>
+                <td class="mono">{bag.personalItemDimIn} ({bag.personalItemDimCm})</td>
+              </tr>
+              <tr>
+                <th>Standard Economy Seat Pitch &amp; Width</th>
+                <td class="mono">Pitch: {bag.economySeatPitchIn} &middot; Width: {bag.economySeatWidthIn}</td>
+              </tr>
+              <tr>
+                <th>In-Flight Wi-Fi</th>
+                <td>{bag.wifiCostLabel}</td>
+              </tr>
+              <tr>
+                <th>Credit Card Free-Bag Waiver</th>
+                <td>{bag.creditCardWaiver}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      ))}
     </section>
   )}
 

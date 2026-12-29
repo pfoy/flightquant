@@ -1,0 +1,322 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import baggageData from '../data/baggage-fees.json';
+
+const airlines = baggageData.airlines;
+const regions = [...new Set(airlines.map((a) => a.region))];
+const alliances = [...new Set(airlines.map((a) => a.alliance))];
+
+const canonicalPath = '/baggage-fees/';
+const pageTitle = `Airline Baggage Fees, Carry-On Dimensions & Seat Pitch (${baggageData.count} Airlines)`;
+const pageDesc = `Compare checked bag fees, carry-on and personal item dimensions (in & cm), 40 lb vs. 50 lb weight limits, economy seat pitch, Wi-Fi pricing, and credit card fee waivers across ${baggageData.count} major U.S. and global airlines.`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: baggageData.dataset,
+  description: pageDesc,
+  url: `${SITE_URL}${canonicalPath}`,
+  dateModified: baggageData.verifiedAt,
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/baggage-fees.json`,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+    { '@type': 'ListItem', position: 3, name: 'Baggage Fees & Seat Pitch', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqs = [
+  {
+    question: 'What is the standard first checked bag fee on major U.S. airlines in 2026?',
+    answer: 'Delta, American, United, Alaska, and Southwest all charge $45 for a first domestic checked bag (with American and United charging $50 if paid at the airport rather than online in advance). JetBlue charges $50 to $55 online ($60 to $70 at the airport) depending on peak dates.',
+  },
+  {
+    question: 'Does Southwest Airlines still offer two free checked bags?',
+    answer: 'No. Southwest ended its universal Bags Fly Free policy in May 2025 ($35/$45) and raised standard checked bag fees to $45 for the first bag and $55 for the second bag effective April 9, 2026. Choice Extra fares still include two free checked bags, and Rapid Rewards elite members and eligible Chase Southwest cardholders receive free bag waivers.',
+  },
+  {
+    question: 'Which U.S. airlines enforce a 40-pound checked bag weight limit instead of 50 pounds?',
+    answer: 'Frontier Airlines and Allegiant Air enforce a strict 40 lb (18 kg) checked bag limit rather than the 50 lb (23 kg) legacy standard. Checking a 45-pound suitcase on Frontier triggers an automatic $75 overweight fee.',
+  },
+  {
+    question: 'Which international airlines weigh carry-on bags at the gate?',
+    answer: 'European and Asia-Pacific carriers routinely enforce strict cabin weight limits: Lufthansa, SWISS, Austrian, Turkish, SAS, and Finnair enforce 8 kg (17.6 lb), while Emirates, Qatar, Singapore, Cathay Pacific, EVA Air, Qantas, Air New Zealand, and ZIPAIR enforce 7 kg (15.4 lb).',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const carryOnBadge = (val: boolean | string) => {
+  if (val === true) return { cls: 'badge-green', label: 'Included' };
+  if (val === 'Basic Excluded') return { cls: 'badge-amber', label: 'Basic Excl.' };
+  return { cls: 'badge-red', label: 'Paid Extra' };
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[datasetSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/airlines/">Airlines</a> / <span>Baggage Fees &amp; Seat Pitch</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">Aviation Policy Database &middot; Verified {baggageData.verifiedAt} &middot; {baggageData.count} Carriers</p>
+    <h1>Airline Baggage Fees, Carry-On Dimensions &amp; Seat Pitch</h1>
+    <p class="lead">
+      Compare 1st and 2nd checked bag fees, overweight/oversize penalties, exact carry-on and personal item dimensions (inches and centimeters), economy seat pitch, Wi-Fi pricing, and credit card waivers across {baggageData.count} U.S. and global airlines.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Airlines Indexed</div>
+      <div class="kpi-value">{baggageData.count}</div>
+      <div class="kpi-sub">{baggageData.usCarriersCount} U.S. + {baggageData.count - baggageData.usCarriersCount} Global Carriers</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">U.S. Legacy 1st Bag</div>
+      <div class="kpi-value" style="color:var(--amber);">$45</div>
+      <div class="kpi-sub">DL, UA, AA, AS, WN ($50 airport UA/AA)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Free Carry-On Carriers</div>
+      <div class="kpi-value" style="color:var(--green);">{baggageData.freeCarryOnCount} / {baggageData.count}</div>
+      <div class="kpi-sub">Watch 7-8 kg intl weight limits</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON API</div>
+      <div class="kpi-value" style="font-size:1.05rem;">
+        <a href="/api/v1/baggage-fees.json" download>baggage-fees.json &rarr;</a>
+      </div>
+      <div class="kpi-sub">Machine-readable v1 feed</div>
+    </div>
+  </div>
+
+  <div class="filter-bar" id="bag-filters">
+    <input
+      id="bag-search"
+      type="search"
+      placeholder="Search airline (Delta, Southwest, BA, Emirates, ANA) or IATA code (DL, WN, BA)..."
+      aria-label="Filter airlines"
+    />
+    <select id="bag-region" aria-label="Filter by region">
+      <option value="">All Regions ({baggageData.count})</option>
+      {regions.map((r) => <option value={r}>{r}</option>)}
+    </select>
+    <select id="bag-alliance" aria-label="Filter by alliance">
+      <option value="">All Alliances</option>
+      {alliances.map((al) => <option value={al}>{al}</option>)}
+    </select>
+    <select id="bag-carryon" aria-label="Filter by carry-on policy">
+      <option value="">All Carry-On Rules</option>
+      <option value="free">Carry-On Free (All Fares)</option>
+      <option value="restricted">Paid or Basic Excluded</option>
+    </select>
+    <select id="bag-unit" aria-label="Dimension units">
+      <option value="in">Dimensions: Inches (in)</option>
+      <option value="cm">Dimensions: Centimeters (cm)</option>
+    </select>
+  </div>
+
+  <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:10px;font-size:13.5px;">
+    <strong id="bag-count" role="status" class="mono">{baggageData.count} airlines shown</strong>
+    <span style="color:var(--ink-muted);">Click any ticker link to open audited SEC 10-K financials.</span>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Airline baggage fees and seat pitch comparison" style="margin-bottom:30px;">
+    <table id="bag-table">
+      <thead>
+        <tr>
+          <th>Code</th>
+          <th>Airline &amp; Region</th>
+          <th>1st / 2nd Bag (Domestic)</th>
+          <th>1st / 2nd Bag (Intl)</th>
+          <th>Weight &amp; Overweight</th>
+          <th>Carry-On &amp; Personal Item</th>
+          <th>Seat Pitch / Width</th>
+          <th>Wi-Fi &amp; Card Waiver</th>
+        </tr>
+      </thead>
+      <tbody>
+        {airlines.map((a) => {
+          const cb = carryOnBadge(a.carryOnIncluded);
+          const carryKey = a.carryOnIncluded === true ? 'free' : 'restricted';
+          return (
+            <tr
+              data-text={`${a.name} ${a.iata} ${a.icao} ${a.region} ${a.alliance} ${a.creditCardWaiver}`.toLowerCase()}
+              data-region={a.region}
+              data-alliance={a.alliance}
+              data-carryon={carryKey}
+            >
+              <td>
+                <span class="iata-pill">{a.iata}</span>
+                {a.ticker && (
+                  <div style="margin-top:5px;">
+                    <a href={`/airlines/${a.ticker.toLowerCase()}/`} class="mono" style="font-size:11px;font-weight:700;">
+                      {a.ticker} 10-K &rarr;
+                    </a>
+                  </div>
+                )}
+              </td>
+              <td>
+                <div style="font-weight:700;">
+                  <a href={a.policyUrl} target="_blank" rel="noopener noreferrer">{a.name}</a>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:4px;margin-top:4px;">
+                  <span class="badge badge-navy">{a.region}</span>
+                  {a.alliance !== 'Independent' && <span class="badge badge-amber">{a.alliance}</span>}
+                  {a.status !== 'Active' && <span class="badge badge-red">{a.status}</span>}
+                </div>
+              </td>
+              <td style="font-size:13px;">
+                <div><strong>1st:</strong> {a.bag1DomesticLabel}</div>
+                <div style="color:var(--ink-secondary);margin-top:2px;"><strong>2nd:</strong> {a.bag2DomesticLabel}</div>
+              </td>
+              <td style="font-size:13px;">
+                <div><strong>1st:</strong> {a.bag1IntlLabel}</div>
+                <div style="color:var(--ink-secondary);margin-top:2px;"><strong>2nd:</strong> {a.bag2IntlLabel}</div>
+              </td>
+              <td style="font-size:12.5px;">
+                <div class="mono" style="font-weight:700;">
+                  {a.checkedWeightLimitLb} lb / {a.checkedWeightLimitKg} kg
+                </div>
+                <div style="color:var(--ink-secondary);margin-top:2px;">{a.overweightFeeLabel}</div>
+                <div style="color:var(--ink-muted);margin-top:2px;">Oversize: {a.oversizeFeeLabel}</div>
+              </td>
+              <td style="font-size:12.5px;">
+                <span class:list={['badge', cb.cls]}>{cb.label}</span>
+                <div style="margin-top:4px;color:var(--ink-secondary);">{a.carryOnFeeLabel}</div>
+                <div class="mono dim-cell" data-in={a.carryOnDimIn} data-cm={a.carryOnDimCm} style="margin-top:3px;font-weight:600;">
+                  Carry-on: {a.carryOnDimIn}
+                </div>
+                <div class="mono personal-cell" data-in={a.personalItemDimIn} data-cm={a.personalItemDimCm} style="color:var(--ink-muted);">
+                  Personal: {a.personalItemDimIn}
+                </div>
+                <div style="color:var(--ink-muted);margin-top:2px;">Wt: {a.carryOnWeightLimit}</div>
+              </td>
+              <td style="font-size:13px;">
+                <div class="mono" style="font-weight:700;">{a.economySeatPitchIn}</div>
+                <div class="mono" style="color:var(--ink-secondary);margin-top:2px;">W: {a.economySeatWidthIn}</div>
+              </td>
+              <td style="font-size:12.5px;max-width:220px;">
+                <div><strong>Wi-Fi:</strong> {a.wifiCostLabel}</div>
+                <div style="color:var(--ink-secondary);margin-top:3px;"><strong>Waiver:</strong> {a.creditCardWaiver}</div>
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Key Baggage Fee Trends &amp; Hidden Cost Traps (2026)</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    <div class="card">
+      <div class="eyebrow">U.S. Pricing Convergence</div>
+      <h3>The New $45 / $55 U.S. Standard</h3>
+      <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        Following Southwest Airlines' exit from universal free bags in May 2025 and its April 2026 rate hike to $45/$55, every major U.S. full-service carrier (Delta, United, American, Alaska, Southwest) now sits at $45 for a first domestic checked bag online ($50 at the counter for United and American), while JetBlue peaks at $55 online / $70 airport.
+      </p>
+    </div>
+    <div class="card">
+      <div class="eyebrow">Weight Limit Traps</div>
+      <h3>40-lb ULCCs &amp; 7-kg Cabin Scales</h3>
+      <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        Two weight traps trigger surprise airport fees: Frontier and Allegiant cap checked bags at 40 lb (18 kg) instead of 50 lb, charging $50 to $75+ at 41 lb. Internationally, Emirates, Qatar, Singapore, Cathay Pacific, EVA Air, and Qantas enforce 7 kg (15.4 lb) carry-on weight checks at check-in counters.
+      </p>
+    </div>
+    <div class="card">
+      <div class="eyebrow">Co-Brand Economics</div>
+      <h3>Break-Even Math on Airline Credit Cards</h3>
+      <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+        At $45 per direction ($90 round-trip per traveler), a couple checking one bag each on a single round-trip flight pays $180 in baggage fees, exceeding the typical $95 to $150 annual fee of entry-level co-brand cards from Delta, United, American, Alaska, Southwest, and JetBlue.
+      </p>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-2" style="margin-bottom:28px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Data Sources &amp; Open API</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Compiled from published airline baggage tariffs and seat-configuration disclosures (verified {baggageData.verifiedAt}). Fees vary by fare class, elite status, and route; confirm exact charges directly with your operating carrier before departure. Download the full dataset as JSON at <a href="/api/v1/baggage-fees.json">/api/v1/baggage-fees.json</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('bag-search');
+    const regEl = document.getElementById('bag-region');
+    const alEl = document.getElementById('bag-alliance');
+    const coEl = document.getElementById('bag-carryon');
+    const unitEl = document.getElementById('bag-unit');
+    const countEl = document.getElementById('bag-count');
+    const rows = Array.from(document.querySelectorAll('#bag-table tbody tr'));
+
+    function applyFilters() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const reg = regEl.value;
+      const al = alEl.value;
+      const co = coEl.value;
+      let shown = 0;
+
+      for (const r of rows) {
+        const matchQ = !q || (r.dataset.text || '').includes(q);
+        const matchReg = !reg || r.dataset.region === reg;
+        const matchAl = !al || r.dataset.alliance === al;
+        const matchCo = !co || r.dataset.carryon === co;
+        const visible = matchQ && matchReg && matchAl && matchCo;
+        r.style.display = visible ? '' : 'none';
+        if (visible) shown++;
+      }
+      countEl.textContent = shown === 1 ? '1 airline shown' : `${shown} airlines shown`;
+    }
+
+    function applyUnits() {
+      const u = unitEl.value;
+      document.querySelectorAll('.dim-cell').forEach((el) => {
+        el.textContent = 'Carry-on: ' + (u === 'cm' ? el.dataset.cm : el.dataset.in);
+      });
+      document.querySelectorAll('.personal-cell').forEach((el) => {
+        el.textContent = 'Personal: ' + (u === 'cm' ? el.dataset.cm : el.dataset.in);
+      });
+    }
+
+    [qEl, regEl, alEl, coEl].forEach((el) => el.addEventListener('input', applyFilters));
+    unitEl.addEventListener('change', applyUnits);
+    applyFilters();
+  </script>
+</BaseLayout>
