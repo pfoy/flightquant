@@ -29224,5 +29224,178 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Al_B787-9_(4X-EDC)_@_TLV,_Feb_2018.jpg"
     }
+  },
+  {
+    "slug": "frontier-flight-2652-lands-at-laguardia-after-call-claimed-5-or-6-bombs-aboard",
+    "title": "Frontier Flight 2652 Lands at LaGuardia After Call Claimed 5 or 6 Bombs Aboard",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T22:47:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/frontier-flight-2652-lands-at-laguardia-after-call-claimed-5-or-6-bombs-aboard.jpg",
+    "imageAlt": "Frontier Airlines Airbus A320neo N341FR at the gate at Long Island MacArthur Airport in Ronkonkoma, New York, in February 2023 (file photo; not the aircraft involved)",
+    "excerpt": "Frontier Flight 2652 from Detroit landed at LaGuardia on Dec. 29 after air traffic control relayed a call claiming five or six bombs were aboard. Passengers were bused to the terminal from a remote parking spot, and a sweep found nothing, Frontier said.",
+    "keyTakeaways": [
+      "Frontier Flight 2652 from Detroit Metropolitan Wayne County Airport landed at LaGuardia at about 4:05 p.m. ET on Tuesday, Dec. 29, according to NBC New York. WDIV in Detroit put the landing at 4:17 p.m.",
+      "The pilot told controllers that Cleveland Center had received a call from Detroit about the possible presence of \"five or six bombs\" on board, according to air traffic control audio published by NBC New York.",
+      "The jet parked at a remote spot away from the terminal. Passengers were taken to the terminal while police searched the plane, and Frontier said the sweep found \"no findings of concern.\"",
+      "No ground stop or delay program was listed for LaGuardia on the FAA's airport status feed at 4:09 p.m. or 5:42 p.m. ET, in FlightQuant's captures. No arrest has been reported."
+    ],
+    "body": [
+      "A Frontier Airlines flight from Detroit to New York's LaGuardia Airport (LGA) was met by police, firefighters and medical crews on Tuesday, Dec. 29, 2026, after its pilots were told of a bomb threat while the plane was in the air. Frontier said a search of the aircraft found nothing and that the threat had been deemed non-credible.",
+      "The flight was Frontier Flight 2652 from Detroit Metropolitan Wayne County Airport (DTW), according to a Frontier statement published by WDIV ClickOnDetroit. The Port Authority of New York and New Jersey, which runs LaGuardia, said the crew reported a possible bomb on the aircraft at about 4 p.m. ET, according to NBC New York and The Detroit News. The plane was an Airbus A320neo, according to aviation news site Contrail.",
+      "How the threat reached the crew is only partly known. In air traffic control audio published by NBC New York, the pilot said: \"The cockpit is secure. There is no indication of bombs or any other suspicious objects in the rear of the passenger cabin. We have spoken with our company, and they consider the threat not credible.\" The pilot added that someone from air traffic control at the Cleveland Control Center \"received a call from Detroit regarding the possible presence of five or six bombs on board our aircraft.\" Neither Frontier nor the police have said who made the call or how it was placed.",
+      "Contrail, which reviewed the flight's ACARS datalink messages through the tracking site Airframes.io, reported that the crew first messaged Frontier dispatch about the threat at 3:23 p.m. ET. According to Contrail's review, dispatch told the crew to continue to LaGuardia, said at 3:40 p.m. that the airport was aware and the plane would park on a remote pad, and said at 3:46 p.m. that the information it had did not point to a credible threat. The crew replied that it had seen nothing credible in the cabin or cockpit.",
+      "The flight landed at about 4:05 p.m., according to NBC New York, while WDIV reported a landing time of 4:17 p.m. The plane taxied to a remote location away from the terminal. Port Authority officials, emergency medical personnel and the New York City Fire Department searched the aircraft, NBC New York reported, and its Chopper 4 footage showed a large police presence around the jet. Frontier said passengers were deplaned and taken to the terminal while law enforcement swept the aircraft. The airline and outlets have not said how many people were on board.",
+      "New York City Emergency Management's Notify NYC account posted at 4:10 p.m. ET asking people to avoid the area around LaGuardia, warning of \"traffic delays, road closures, mass transit disruptions & emergency personnel\" in Queens. The alert did not name the flight.",
+      "The threat does not appear to have stopped LaGuardia's operations. No outlet reported a ground stop, and the FAA's National Airspace System status feed, as captured by FlightQuant at 4:09 p.m. ET and again at 5:42 p.m. ET, listed no ground stop, ground delay program or delay for LGA. The Port Authority told News 12 Westchester that it believed the threat was not credible, according to The Detroit News.",
+      "No arrest has been reported, and the FBI has not commented publicly. Frontier's statement closed by saying the sweep \"resulted in no findings of concern, and the threat has been deemed non-credible.\""
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "embed": {
+          "type": "x",
+          "url": "https://x.com/NotifyNYC/status/2138019917861363815",
+          "caption": "New York City Emergency Management's Notify NYC alert at 4:10 p.m. ET on Dec. 29, 2026, asking people to avoid the LaGuardia area."
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Frontier Flight 2652 on Dec. 29, 2026, all times Eastern. Sources: Contrail review of ACARS messages via Airframes.io (3:23-3:46 p.m.), Port Authority via NBC New York and The Detroit News, NBC New York, WDIV ClickOnDetroit, Notify NYC on X, FAA NAS status as captured by FlightQuant.",
+          "headers": ["Time (ET)", "Event", "Source"],
+          "rows": [
+            ["3:23 p.m.", "Crew messages Frontier dispatch about the threat", "Contrail (ACARS)"],
+            ["3:40 p.m.", "Dispatch says LGA is aware; plane to park on a remote pad", "Contrail (ACARS)"],
+            [
+              "3:46 p.m.",
+              "Dispatch says its information does not point to a credible threat",
+              "Contrail (ACARS)"
+            ],
+            ["About 4:00 p.m.", "Crew reports a possible bomb on the aircraft", "Port Authority"],
+            ["About 4:05 p.m.", "Flight lands at LaGuardia (WDIV: 4:17 p.m.)", "NBC New York"],
+            ["4:09 p.m.", "No ground stop or delay program listed for LGA", "FAA NAS status"],
+            ["4:10 p.m.", "Notify NYC asks people to avoid the LGA area", "Notify NYC"],
+            ["Later", "Sweep finds nothing; threat deemed non-credible", "Frontier"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Out of an abundance of caution, passengers were deplaned and transported to the terminal while law enforcement conducted a security sweep of the aircraft. The sweep resulted in no findings of concern, and the threat has been deemed non-credible.",
+          "attribution": "Frontier Airlines",
+          "role": "Statement on Flight 2652, Dec. 29, 2026"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NBC New York: Officials investigate possible bomb threat on Frontier Airlines plane at LaGuardia Airport (Dec. 29, 2026)",
+        "url": "https://www.nbcnewyork.com/news/local/officials-investigate-possible-bomb-threat-on-frontier-airlines-plane-at-laguardia-airport/6589621/"
+      },
+      {
+        "label": "WDIV ClickOnDetroit: Bomb threat on Frontier flight from Detroit to New York deemed non-credible, airline says (includes Frontier statement, Dec. 29, 2026)",
+        "url": "https://www.clickondetroit.com/news/local/2026/12/29/live-stream-unconfirmed-threat-on-flight-from-detroit-to-new-york/"
+      },
+      {
+        "label": "The Detroit News via Yahoo News: Bomb threat reported aboard Frontier flight from Detroit to New York (Dec. 29, 2026)",
+        "url": "https://www.yahoo.com/news/us/articles/bomb-threat-reported-aboard-frontier-221901750.html"
+      },
+      {
+        "label": "Contrail: Bomb Threat on LaGuardia Flight Was Non-Credible, Frontier Says (Dec. 29, 2026)",
+        "url": "https://www.thecontrail.org/frontier-2652-detroit-laguardia-reported-bomb-threat-dec-2026/"
+      },
+      { "label": "NYC Emergency Management (Notify NYC) on X: LaGuardia police activity alert (Dec. 29, 2026)", "url": "https://x.com/NotifyNYC/status/2138019917861363815" },
+      { "label": "FAA: National Airspace System Status", "url": "https://nasstatus.faa.gov/" }
+    ],
+    "imageCredit": {
+      "author": "Infrastorian",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_Airlines_A320neo_N341FR_at_Long_Island_MacArthur_Airport,_February_20,_2023.jpg"
+    }
+  },
+  {
+    "slug": "faa-says-controller-stopped-lead-f-16-before-2-guard-jets-collided-at-tucson",
+    "title": "FAA Says Controller Stopped Lead F-16 Before 2 Guard Jets Collided at Tucson",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T22:48:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/faa-says-controller-stopped-lead-f-16-before-2-guard-jets-collided-at-tucson.jpg",
+    "imageAlt": "An Arizona Air National Guard F-16 with the AZ tail code, serial 93-0814, taxis past sunshade hangars at Tucson International Airport in February 2026",
+    "imageCredit": {
+      "author": "DUNCAN KIRK from Coeur d'Alene, United States",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:93-0814_F-16V,_Tucson_02-06-26_(55084269038).jpg"
+    },
+    "excerpt": "Two Arizona Air National Guard F-16s collided while taxiing at Tucson International Airport on Dec. 29 after a controller told the lead jet to stop for another aircraft, the FAA said. The airport stayed open, but airline flights were delayed and part of one taxiway is closed until 4 p.m. Wednesday.",
+    "keyTakeaways": [
+      "Two F-16s from the Arizona Air National Guard's 162nd Wing collided while taxiing at Tucson International Airport at about 12:55 p.m. local time on Dec. 29, according to the FAA.",
+      "The FAA said, based on preliminary information, that a controller told the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail. The FAA is investigating.",
+      "Tucson Airport Authority crews put out a fire. Both pilots got out and were undergoing medical evaluation, the Guard said.",
+      "The airport stayed open, but arrivals and departures were delayed, Southwest warned its Tucson flights may be delayed or canceled through Tuesday, and part of one taxiway is closed until 4 p.m. Wednesday under an FAA notice."
+    ],
+    "body": [
+      "Two Arizona Air National Guard F-16 fighter jets collided on the ground at Tucson International Airport (TUS) on Tuesday, Dec. 29, after an air traffic controller told the lead jet to stop, the Federal Aviation Administration said. Based on preliminary information, the FAA said the jets were taxiing when the controller instructed the lead F-16 to stop for another aircraft, and the trailing F-16 struck its tail. An FAA spokesperson put the time at about 12:55 p.m. local time, according to Fox News. KOLD (13 News) reported the collision at 12:53 p.m.",
+      "Both jets belong to the 162nd Wing, which is based at Morris Air National Guard Base next to the airport and shares the airfield with airline traffic. In a statement quoted by Fox News, the wing said: \"Aircraft assigned to the 162nd Wing were involved in an incident at approximately 1300 on Dec. 29, 2026.\" The unit operates more than 70 F-16s and is one of the military's main training hubs for American and foreign fighter pilots, according to ABC News. Davis-Monthan Air Force Base, which is also in Tucson, told Fox News that no 355th Wing aircraft or airfield operations were involved.",
+      "The jets caught fire after the collision, according to KOLD, KTAR and FOX 10 Phoenix. The Tucson Airport Authority said its emergency personnel extinguished the fire, according to KOLD and FOX 10 Phoenix. A video posted to Facebook by a witness, cited by FOX 10, showed dark smoke near the runway. No injuries to airport staff or the surrounding community were reported, FOX 10 said.",
+      "Accounts of the pilots differ. The Guard said only that \"at this time, the pilots are undergoing medical evaluation,\" according to Fox News and KOLD. KTAR reported that both pilots got out safely, citing the Guard. KOLD's report said both pilots were injured, without giving details. FOX 10 Phoenix quoted military officials as saying both pilots ejected safely, which the Guard's written statement does not mention. Their condition had not been released.",
+      "For airline passengers, the airport stayed open. KOLD reported that arriving and departing flights were delayed, and KTAR said the airport remained open \"with minor interruptions.\" Southwest Airlines told customers that its Tucson flights may be delayed or canceled through Tuesday and urged them to avoid the area, according to KTAR. Part of one taxiway is closed until 4 p.m. Wednesday under an FAA notice, KTAR reported. No full runway closure, cancellation count or diversion had been reported. The airport authority told travelers to check flytucson.com and their airlines for updates.",
+      "Accounts also differ on exactly where the jets were. The FAA described them as taxiing, and ABC News said they collided on the tarmac. KOLD and Fox News headlines placed the collision on the runway.",
+      "The FAA said it will investigate and that its information is preliminary and subject to change. It typically posts a preliminary report online by the next business day, according to Fox News. The Air Force and the Guard had not said whether a military safety investigation board would review the collision, and the cause and the extent of damage to the two jets had not been released. The Guard said it would release more information once it is confirmed."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "quote": {
+          "text": "An air traffic controller instructed the lead F-16 to stop for another aircraft and the trailing F-16 struck its tail.",
+          "attribution": "Federal Aviation Administration",
+          "role": "Preliminary statement, as quoted by ABC News, Dec. 29, 2026"
+        }
+      },
+      {
+        "after": 4,
+        "table": {
+          "caption": "Timeline of the Dec. 29 F-16 ground collision at Tucson International Airport (local time, MST). Sources: FAA and 162nd Wing statements as quoted by Fox News and ABC News; KOLD; KTAR.",
+          "headers": ["Time", "Event", "Source"],
+          "rows": [
+            ["12:53 p.m.", "Collision reported", "KOLD"],
+            ["About 12:55 p.m.", "Trailing F-16 strikes stopped lead jet's tail while taxiing", "FAA via Fox News"],
+            ["About 1:00 p.m.", "162nd Wing puts incident at approximately 1300", "162nd Wing via Fox News"],
+            [
+              "Afternoon",
+              "Airport crews put out fire; airport stays open, flights delayed",
+              "Tucson Airport Authority via KOLD"
+            ],
+            ["Through Tuesday", "Southwest warns Tucson flights may be delayed or canceled", "Southwest via KTAR"],
+            ["Until 4 p.m. Wed., Dec. 30", "Part of one taxiway closed", "FAA notice via KTAR"]
+          ]
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      {
+        "label": "ABC News: 2 F-16 fighter jets assigned to Arizona Air National Guard base collide on tarmac (Dec. 29, 2026)",
+        "url": "https://abcnews.com/US/2-16-fighter-jets-collide-tarmac-arizona-air/story?id=139244460"
+      },
+      {
+        "label": "Fox News: Two F-16 planes collide, catch fire on runway at Tucson airport in Arizona (Dec. 29, 2026)",
+        "url": "https://www.foxnews.com/us/two-f-16s-catch-fire-after-ground-collision-airport-runway-in-arizona"
+      },
+      {
+        "label": "KOLD 13 News: Two F-16 planes collide on runway at Tucson International (Dec. 29, 2026)",
+        "url": "https://www.kold.com/2026/12/29/two-f-16-planes-collide-runway-tucson-international/"
+      },
+      { "label": "KTAR: Tucson F-16 fire disrupts flights at international airport (Dec. 29, 2026)", "url": "https://ktar.com/arizona-news/tucson-f-16-fire-airport" },
+      {
+        "label": "FOX 10 Phoenix: F-16 ground collision at Tucson International Airport (Dec. 29, 2026)",
+        "url": "https://www.fox10phoenix.com/news/watch-fiery-f-16-crash-tucson-runway-forces-both-pilots-eject"
+      }
+    ]
   }
 ]
