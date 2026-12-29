@@ -3200,14 +3200,14 @@
   },
   {
     "slug": "faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon",
-    "title": "FAA Extends Ban on U.S. Airlines in Cuban Airspace to Tuesday Afternoon",
+    "title": "FAA Narrows Cuba Ban for U.S. Airlines to Southeastern Zone Until Wednesday",
     "category": "Airports & Operations",
     "publishedAt": "2026-12-28T09:18:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airports & Operations Desk",
     "image": "/images/news/faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon.jpg",
     "imageAlt": "Terminal 3 at Jose Marti International Airport in Havana, Cuba",
-    "excerpt": "The FAA has extended its ban on U.S. airlines in Cuban airspace a second time after strikes on Havana. A new emergency NOTAM keeps U.S. carriers out of the Havana Flight Information Region until 2 p.m. ET Tuesday, Dec. 29, and American has suspended Cuba flights through Jan. 1.",
+    "excerpt": "The FAA has narrowed its ban on U.S. airlines in Cuban airspace. A new emergency NOTAM, A0062/26, bars U.S. carriers only from an area over southeastern Cuba around Santiago de Cuba and Guantanamo Bay until 2 p.m. ET on Wednesday, Dec. 30, leaving Havana outside the zone. American still has Cuba flights suspended through Jan. 1.",
     "keyTakeaways": [
       "The FAA issued an emergency Notice to Airmen (NOTAM) around 2 a.m. ET on Monday, Dec. 28, barring U.S. airlines from Cuban airspace until Monday afternoon due to safety-of-flight risks associated with ongoing military activity.",
       "Flight tracking reported by Paddle Your Own Kanoo showed at least three U.S. commercial flights (United UA1703, United UA278, and JetBlue B6-759) still overflying Cuba after President Donald Trump posted confirmation of the strikes.",
@@ -3324,6 +3324,14 @@
       {
         "label": "View from the Wing: A United Airlines Flight Was In Cuban Airspace When U.S. Bombs Hit",
         "url": "https://viewfromthewing.com/a-united-airlines-flight-was-in-cuban-airspace-when-u-s-bombs-hit-faa-gave-it-one-minute-to-get-out-it-needed-15/"
+      },
+      {
+        "label": "FAA: KICZ NOTAM A0062/26, Prohibition Against Certain Flights in Portions of the Territory and Airspace of Cuba",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf"
+      },
+      {
+        "label": "CBS News Miami: Flights from MIA to Cuba canceled as FAA extends airspace restrictions (Dec. 29, 2026)",
+        "url": "https://www.cbsnews.com/miami/news/cuba-flights-airspace-restrictions-mia-december-2026/"
       }
     ],
     "imageCredit": {
@@ -3360,6 +3368,10 @@
       {
         "date": "2026-12-29",
         "text": "The FAA did not let the ban lapse at 9 a.m. ET Tuesday: it replaced NOTAM A0060/26 with a new emergency order, KICZ A0061/26, that took effect at 13:22 UTC (8:22 a.m. ET) on Dec. 29 and keeps U.S. airlines, commercial operators and U.S.-registered aircraft out of the Havana Flight Information Region at all altitudes until 19:00 UTC (2 p.m. ET) Tuesday, citing the same \"safety-of-flight risks associated with ongoing military activity.\" A0061/26 is now the only Cuba NOTAM listed on the FAA's U.S. Airspace Restrictions page. As of Tuesday morning, no U.S. carrier had announced a date earlier than American's planned Jan. 2 restart for Cuba service. View from the Wing reported that the original NOTAM was issued at 1:59 a.m. ET Monday and took effect at 2:00 a.m., one minute later, while United flight 1703 from Panama City to Newark was already inside the Havana FIR with about 125 nautical miles, roughly 15 minutes of flying, left before it could exit."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "The FAA narrowed the ban on Tuesday afternoon, replacing A0061/26 just before it expired with a new emergency NOTAM, KICZ A0062/26, which bars U.S. airlines, commercial operators and U.S.-registered aircraft, at all altitudes, only from a four-sided area over southeastern Cuba and nearby waters that takes in Santiago de Cuba and Guantanamo Bay, citing the same \"safety-of-flight risks associated with ongoing military activity.\" It took effect at 18:43 UTC (1:43 p.m. ET) on Dec. 29 and runs until 19:00 UTC (2 p.m. ET) on Wednesday, Dec. 30, according to the NOTAM text on the FAA's U.S. Airspace Restrictions page. Havana, Santa Clara and the rest of the Havana Flight Information Region now fall outside the prohibited zone, but as of Tuesday afternoon no U.S. airline had announced a restart, and American still had Cuba flights suspended through Jan. 1, CBS News Miami reported."
       }
     ]
   },
@@ -28898,6 +28910,69 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Precheck_entrance_TUL_Tulsa_Airport_OK_2025-10-28_15-45-17.jpg"
+    }
+  },
+  {
+    "slug": "el-al-drops-flight-attendant-makeup-rule-but-fights-nis-2500-a-year-cost-claim",
+    "title": "El Al Drops Flight Attendant Makeup Rule but Fights NIS 2,500-a-Year Cost Claim",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T20:11:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/el-al-drops-flight-attendant-makeup-rule-but-fights-nis-2500-a-year-cost-claim.jpg",
+    "imageAlt": "El Al Boeing 787-9 Dreamliner 4X-EDC landing at Ben Gurion Airport, Tel Aviv, in February 2018",
+    "excerpt": "El Al has told the Tel Aviv Regional Labor Court that female flight attendants no longer have to wear makeup, removing a rule challenged in a class action filed in June 2025. The airline still opposes certifying the case and paying for the roughly NIS 2,500 a year the plaintiff says each attendant spent on cosmetics.",
+    "keyTakeaways": [
+      "El Al informed the Tel Aviv Regional Labor Court that it has dropped the makeup requirement from its cabin crew appearance procedure, Ynet, Walla and The Jerusalem Post reported on Dec. 29, 2026.",
+      "The change answers a class action certification request filed in June 2025 by Maayan Eisner, a former El Al flight attendant who worked at the airline for 7 years.",
+      "The filing estimates each female attendant spent about NIS 2,500 a year on makeup at her own expense. El Al opposes certifying the class action and paying any compensation.",
+      "Makeup is now optional. Attendants who wear it must keep it in \"subtle and neutral\" shades, and both men and women must keep a \"polished and professional appearance.\""
+    ],
+    "body": [
+      "El Al Israel Airlines has removed the requirement that its female flight attendants wear makeup on duty, the airline told the Tel Aviv Regional Labor Court, according to reports on Dec. 29, 2026 by Ynet, Walla and The Jerusalem Post. The move comes in a class action certification request filed in June 2025 by Maayan Eisner, a former flight attendant who worked at El Al for seven years, Ynet and Walla reported.",
+      "Under the old procedure, women in the cabin had to wear makeup for their entire time in the job, including blush, lipstick and eye makeup in subtle shades, while male flight attendants had no such rule, according to Walla and Ynet. The lawsuit says makeup training was a mandatory part of the flight attendant course and that trainees' appearance was assessed in weekly feedback. It also says each flight ended with an evaluation that included the attendant's looks, and that those scores fed into promotion. Eisner says she was once told to wear red lipstick to improve her chances of advancing, The Jerusalem Post reported.",
+      "The suit argues the rule was gender discrimination and cost the women money. Eisner estimates that attendants had to buy high-quality, long-lasting makeup for long flights at about NIS 2,500 per attendant per year, and she attached purchase records to the filing, according to Walla. Before the case was filed, the Israel Women's Network asked El Al in May 2025 to drop the requirement; the airline refused and offered a non-binding dialogue without compensation, the Israeli business site Ice reported in June 2025.",
+      "El Al sent flight attendants a notice titled, in translation, \"Updated uniform appearance procedure: makeup,\" Ynet reported. In it the airline said it decided, after discussion and consultation with the workers' committee, not to include a makeup requirement in the uniform appearance procedure. Makeup is now the attendant's choice. Under the revised rules, \"If a female flight attendant chooses to wear makeup, it must be subtle and neutral, in colors suited to her facial features,\" according to The Jerusalem Post, and male and female crew alike must keep a \"polished and professional appearance befitting the level of service required by the company.\" Walla reported that the change also applies to training for new hires. None of the reports gives an exact effective date; El Al says it had not enforced the requirement for many months, according to Ynet.",
+      "The airline is still fighting the case itself. El Al denies discriminating against female attendants and opposes both certification of the class action and any compensation, The Jerusalem Post reported. \"All other claims, in an attempt to obtain financial compensation, are baseless and constitute an attempt to interfere in active and ongoing collective labor relations, which are regulated by collective agreements regularly signed at El Al,\" the airline said, according to the paper.",
+      "The plaintiffs, represented by Gil Ron and Hadas Holzstein-Tamir of Gil Ron, Keinan & Co., Gali Singer of the Israel Women's Network, and Shavit Risin and Dor Eilon of the Equality Advancement Clinic at Bar-Ilan University's law faculty, called the change a \"significant development.\" \"The certification motion has secured the requested remedy for the future. The applicant's demands for compensation for class members for the past must now be examined,\" they said, as quoted by The Jerusalem Post. The question of money for past costs and the alleged discrimination now goes back to the labor court."
+    ],
+    "visuals": [
+      {
+        "after": 3,
+        "table": {
+          "caption": "El Al cabin crew makeup rules before and after the change, as described in the class action and El Al's notice. Sources: Walla, Ynet and The Jerusalem Post, Dec. 29, 2026.",
+          "headers": ["Item", "Old procedure", "Revised procedure"],
+          "rows": [
+            ["Makeup for women", "Required on every flight", "Optional"],
+            ["Required items", "Blush, lipstick, eye makeup", "None"],
+            ["If worn", "Subtle shades", "Subtle, neutral shades suited to features"],
+            ["Men", "No makeup rule", "No makeup rule"],
+            ["New-hire training", "Mandatory makeup workshop", "Makeup no longer required"],
+            ["Cost to attendant", "About NIS 2,500 a year (plaintiff estimate)", "Not addressed"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "quote": {
+          "text": "Several months ago, the company revised its cabin crew appearance guidelines, including those concerning makeup. Unfortunately, the Israel Women's Network prefers to continue unnecessary legal proceedings rather than cooperate in advancing a change that is already being implemented.",
+          "attribution": "El Al Israel Airlines",
+          "role": "Statement, as reported by The Jerusalem Post"
+        }
+      }
+    ],
+    "updates": [],
+    "sources": [
+      { "label": "The Jerusalem Post: El Al abolishes makeup requirement for flight attendants after lawsuit filed (Dec. 29, 2026)", "url": "https://www.jpost.com/israel-news/article-919720" },
+      { "label": "Ynet (Hebrew): El Al cancels makeup requirement for flight attendants (Dec. 29, 2026)", "url": "https://www.ynet.co.il/vacation/flights/article/yokra15004996" },
+      { "label": "Walla (Hebrew): El Al will not require flight attendants to wear makeup (Dec. 29, 2026)", "url": "https://www.walla.co.il/travel/news-travel/383968354" },
+      { "label": "Ice (Hebrew): Former El Al flight attendant files class action over makeup rule (June 12, 2025)", "url": "https://www.ice.co.il/law/news/article/1069161" }
+    ],
+    "imageCredit": {
+      "author": "LLHZ2805",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Al_B787-9_(4X-EDC)_@_TLV,_Feb_2018.jpg"
     }
   }
 ]
