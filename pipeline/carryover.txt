@@ -35,4 +35,4 @@
 2026-12-26 | watch: Dec 28-29 nor'easter NYC/BOS (NWS high wind + flood watches) | publish waivers story if airlines issue waivers
 2026-12-28 | watch: Frontier groping case (NBC exclusive Dec 28, paywalled; Andre Person, 56) | write when USAO release/complaint or 2nd outlet gives flight, route, charges
 2026-12-29 | watch: DL155 recovery flight DTW-BOS actual arrival + any Delta statement | update delta-flight-155… story
-2026-12-29 | watch: FAA Cuba ban after 9am ET Dec 29 (extended or lapsed?) | update faa-bans…cuban-airspace story + retitle
+2026-12-29 | watch: FAA Cuba ban NOTAM A0061/26 ends 2pm ET (19:00Z) Dec 29 — lapsed or 3rd NOTAM? | update faa-bans…cuban-airspace story + retitle

@@ -2585,14 +2585,14 @@
   },
   {
     "slug": "faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon",
-    "title": "FAA Extends Ban on U.S. Airlines in Cuban Airspace to Tuesday Morning",
+    "title": "FAA Extends Ban on U.S. Airlines in Cuban Airspace to Tuesday Afternoon",
     "category": "Airports & Operations",
     "publishedAt": "2026-12-28T09:18:00Z",
     "readTime": "4 min read",
     "author": "FlightQuant Airports & Operations Desk",
     "image": "/images/news/faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon.jpg",
     "imageAlt": "Terminal 3 at Jose Marti International Airport in Havana, Cuba",
-    "excerpt": "The Federal Aviation Administration prohibited U.S. airlines from entering Cuban airspace initially until Monday afternoon, then extended it to 9 a.m. Tuesday, over risks from ongoing military activity after President Donald Trump announced early-morning strikes on Havana.",
+    "excerpt": "The FAA has extended its ban on U.S. airlines in Cuban airspace a second time after strikes on Havana. A new emergency NOTAM keeps U.S. carriers out of the Havana Flight Information Region until 2 p.m. ET Tuesday, Dec. 29, and American has suspended Cuba flights through Jan. 1.",
     "keyTakeaways": [
       "The FAA issued an emergency Notice to Airmen (NOTAM) around 2 a.m. ET on Monday, Dec. 28, barring U.S. airlines from Cuban airspace until Monday afternoon due to safety-of-flight risks associated with ongoing military activity.",
       "Flight tracking reported by Paddle Your Own Kanoo showed at least three U.S. commercial flights (United UA1703, United UA278, and JetBlue B6-759) still overflying Cuba after President Donald Trump posted confirmation of the strikes.",
@@ -2701,6 +2701,14 @@
       {
         "label": "AeroTime: FAA extends Cuba flight ban as Caribbean travel disrupted (Dec. 28, 2026)",
         "url": "https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption"
+      },
+      {
+        "label": "FAA: KICZ NOTAM A0061/26, Prohibition Against Certain Flights in the Havana FIR (MUFH)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0061_26_MUFH.pdf"
+      },
+      {
+        "label": "View from the Wing: A United Airlines Flight Was In Cuban Airspace When U.S. Bombs Hit",
+        "url": "https://viewfromthewing.com/a-united-airlines-flight-was-in-cuban-airspace-when-u-s-bombs-hit-faa-gave-it-one-minute-to-get-out-it-needed-15/"
       }
     ],
     "imageCredit": {
@@ -2733,6 +2741,10 @@
       {
         "date": "2026-12-29",
         "text": "As of 6:30 a.m. ET Tuesday, the FAA had not posted a further extension: the text of the extension NOTAM, KICZ A0060/26, published on the FAA's U.S. Airspace Restrictions page, shows it took effect at 14:35 UTC (9:35 a.m. ET) on Dec. 28 and runs until 14:00 UTC (9 a.m. ET) on Tuesday, Dec. 29. The NOTAM is an emergency order under 49 U.S.C. 40113(a), 44701(a)(5) and 46105(c). It lets covered U.S. operators fly in the Havana FIR only with authorization from another U.S. government agency with FAA approval, or with an FAA deviation, exemption or other authorization, which operators must request by calling the FAA Washington Operations Center. Pilots may deviate from it only as far as an in-flight emergency requires."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "The FAA did not let the ban lapse at 9 a.m. ET Tuesday: it replaced NOTAM A0060/26 with a new emergency order, KICZ A0061/26, that took effect at 13:22 UTC (8:22 a.m. ET) on Dec. 29 and keeps U.S. airlines, commercial operators and U.S.-registered aircraft out of the Havana Flight Information Region at all altitudes until 19:00 UTC (2 p.m. ET) Tuesday, citing the same \"safety-of-flight risks associated with ongoing military activity.\" A0061/26 is now the only Cuba NOTAM listed on the FAA's U.S. Airspace Restrictions page. As of Tuesday morning, no U.S. carrier had announced a date earlier than American's planned Jan. 2 restart for Cuba service. View from the Wing reported that the original NOTAM was issued at 1:59 a.m. ET Monday and took effect at 2:00 a.m., one minute later, while United flight 1703 from Panama City to Newark was already inside the Havana FIR with about 125 nautical miles, roughly 15 minutes of flying, left before it could exit."
       }
     ]
   },
@@ -27970,6 +27982,188 @@
       {
         "date": "2026-12-29",
         "text": "The Miami-Dade Sheriff's Office later said the security sweep of Air France Flight 90 was completed and the all-clear was given, WSVN 7News and CBS Miami reported; officials still have not said what the threat was, and no arrests or injuries were reported. CBS Miami reported that the jet taxied to a remote part of the airfield and that Air France said passengers were screened before being taken by bus to the terminal; the airline said it regrets the inconvenience and that the safety of its passengers and crew is its top priority. One Mile at a Time identified the aircraft as a Boeing 777-300ER, registration F-GSQV, and reported that the return flight to Paris, scheduled for 8 p.m., took off at 12:22 a.m. Reports on social media that U.S. Air Force F-16s escorted the flight in have not been confirmed by officials."
+      }
+    ]
+  },
+  {
+    "slug": "jet-bridge-collapses-onto-jetblue-plane-at-logan-terminal-c-with-crew-aboard",
+    "title": "Jet Bridge Collapses Onto JetBlue Plane at Logan Terminal C With Crew Aboard",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T14:16:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/jet-bridge-collapses-onto-jetblue-plane-at-logan-terminal-c-with-crew-aboard.jpg",
+    "imageAlt": "File photo: JetBlue Airbus A220-300 N3251J parked at jet bridge gate C33 in Terminal C at Boston Logan International Airport, July 2026, not the aircraft involved",
+    "excerpt": "A jet bridge collapsed at Boston Logan International Airport on Monday evening, Dec. 28, damaging a parked JetBlue plane at a Terminal C gate. Massport said the damage was minor, no one was hurt, and the collapse had nothing to do with the nor'easter hitting Boston that night.",
+    "keyTakeaways": [
+      "A jet bridge collapsed at a Boston Logan gate on the evening of Monday, Dec. 28, 2026, damaging a parked JetBlue plane, according to NBC10 Boston. WHDH 7News placed the gate at Terminal C.",
+      "Massport, which runs Logan, said the damage was minor and no one was injured, both outlets reported.",
+      "NBC10 Boston reported that passengers had already left the plane and crew members still aboard were helped off. Massport said the nor'easter played no part.",
+      "Massport and JetBlue have not publicly named the flight, the aircraft type or registration, the gate number or the cause."
+    ],
+    "body": [
+      "A jet bridge collapsed at Boston Logan International Airport on the evening of Monday, Dec. 28, 2026, damaging a JetBlue plane parked at a gate, according to NBC10 Boston. WHDH 7News reported that the plane was at a gate in Terminal C.",
+      "Massport, the state agency that operates Logan, said the damage to the aircraft was minor and that no one was hurt, both stations reported. According to NBC10 Boston, all passengers had already gotten off the plane when the bridge came down, and crew members who were still on board were helped off afterward. WHDH likewise reported that no passengers were aboard at the time.",
+      "The collapse happened while a nor'easter was moving through Boston, but Massport said the storm had nothing to do with it, according to NBC10 Boston. WHDH reported that Massport called the collapse not weather-related. Neither station's report includes a direct quote from Massport or a statement from JetBlue.",
+      "Several details have not been made public in the reports FlightQuant reviewed: the flight number and where the plane had arrived from, the aircraft type and registration, the gate number, how many crew members were aboard, what caused the bridge to fail, and whether the damaged plane or the gate was taken out of service for later flights. JetBlue had not commented publicly as of Tuesday.",
+      "It was not the only storm-night event at the airport. On the same Monday, a large unoccupied houseboat broke loose from Atlantis Marina in Winthrop during the nor'easter and drifted to Logan, NBC10 Boston reported, citing the Winthrop town manager and the deputy harbormaster. Massport told the station that flights were not affected by the boat.",
+      "JetBlue has had ground damage at Logan before. On Feb. 8, 2024, two JetBlue planes collided in the de-icing area, damaging one aircraft's winglet and the other's tail section, according to WHDH. No injuries were reported in that case, and both flights were canceled while the planes went out of service for repairs."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "What is known about the Dec. 28 Logan jet bridge collapse. Sources: NBC10 Boston and WHDH 7News, citing Massport, Dec. 28-29, 2026.",
+          "headers": ["Detail", "Reported"],
+          "rows": [
+            ["When", "Monday evening, Dec. 28, 2026"],
+            ["Where", "Gate at Terminal C, Boston Logan"],
+            ["Aircraft", "JetBlue plane, type not disclosed"],
+            ["Flight number", "Not disclosed"],
+            ["Passengers aboard", "None; already deplaned"],
+            ["Crew", "Still aboard, helped off"],
+            ["Injuries", "None, per Massport"],
+            ["Damage", "Minor, per Massport"],
+            ["Cause", "Not disclosed; not weather-related, per Massport"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "NBC10 Boston: Jet bridge collapses at Boston's Logan airport, damaging plane (Dec. 28, 2026)",
+        "url": "https://www.nbcboston.com/news/local/jet-bridge-collapse-boston-logan-airport/4069453/"
+      },
+      { "label": "WHDH 7News: Jet bridge collapse at Logan damages plane (Dec. 29, 2026)", "url": "https://whdh.com/news/jet-bridge-collapse-at-logan-damages-plane/" },
+      {
+        "label": "NBC10 Boston: Houseboat set loose by nor'easter drifts over to Boston's Logan airport (Dec. 28, 2026)",
+        "url": "https://www.nbcboston.com/news/local/boston-logan-airport-houseboat-storm-picture/4069389/"
+      },
+      { "label": "WHDH 7News: 2 JetBlue planes collide on tarmac at Logan Airport (Feb. 8, 2024)", "url": "https://whdh.com/news/2-jetblue-planes-collide-on-tarmac-at-logan-airport/" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A220-300_N3251J_at_gate_C33_at_Boston_Logan_International_Airport_July_2026.jpg"
+    }
+  },
+  {
+    "slug": "tsa-screens-2-65-million-on-dec-28-as-noreaster-monday-trails-2025-by-5-7",
+    "title": "TSA Screens 2.65 Million on Dec. 28 as Nor'easter Monday Trails 2025 by 5.7%",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-29T14:17:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-2-65-million-on-dec-28-as-noreaster-monday-trails-2025-by-5-7.jpg",
+    "imageAlt": "Travelers queue at United's central TSA security checkpoint in Terminal 7 at Los Angeles International Airport, with a TSA PreCheck sign at left",
+    "imageCredit": {
+      "author": "Edward Russell",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:New_central_security_checkpoint_at_LAX_T7_(35464412576).jpg"
+    },
+    "excerpt": "TSA screened 2,651,487 people on Monday, Dec. 28, one of the days it had expected to be busiest of the holidays, 5.70% fewer than on the comparable Monday in 2025. The day coincided with a nor'easter that canceled more than 1,100 U.S. flights and a ban on U.S. airlines in Cuban airspace.",
+    "keyTakeaways": [
+      "TSA screened 2,651,487 people on Monday, Dec. 28, 2026, down 160,270, or 5.70%, from 2,811,757 on Monday, Dec. 29, 2025, the same weekday a year earlier.",
+      "The day matched a nor'easter that canceled more than 1,100 U.S. flights by 5 p.m. ET, according to The Weather Channel, and an FAA ban on U.S. airlines in Cuban airspace. TSA has not said what drove the drop, and the Monday before Christmas ran 5.71% behind 2025 with no storm.",
+      "The 7-day average for Dec. 22 to 28 was 2,567,880 a day, 2.22% below the same weekdays in 2025, and the Dec. 18 to 28 holiday total of 28,669,929 is 2.88% behind last year, FlightQuant calculated.",
+      "Checkpoints have screened 65.9% of TSA's 43.5 million holiday forecast; reaching it takes about 2.47 million a day from Dec. 29 through Jan. 3, 4.0% below the same weekdays last year."
+    ],
+    "body": [
+      "Monday was supposed to be one of the peaks. Transportation Security Administration officers screened 2,651,487 people at U.S. airport checkpoints on Dec. 28, 2026, according to TSA's daily checkpoint numbers. TSA had told ABC News on Dec. 23 that Sunday, Dec. 27, Monday, Dec. 28 and Jan. 3 would be the busiest days of its Dec. 18 to Jan. 3 holiday period.",
+      "Instead, Monday ran well behind last year. On TSA's same-weekday basis, it compares with Monday, Dec. 29, 2025, when 2,811,757 people were screened, so this year's count was 160,270, or 5.70%, lower. Monday's count was also 227,959, or 7.92%, below Sunday's 2,879,446. A year earlier the same Sunday-to-Monday step was a 3.86% decline, by FlightQuant's calculation.",
+      "The dip came on the day a nor'easter brought wind, rain and low ceilings to the I-95 corridor. More than 1,100 flights into and out of the U.S. were canceled and more than 5,500 delayed as of 5 p.m. ET Monday, The Weather Channel reported, citing FlightAware. Boston Logan had more than 200 cancellations, roughly one in five of its flights, the most affected U.S. airport, Boston.com reported, citing FlightAware. The FAA's Northeast ground delay programs mostly did not materialize until a wind program at Newark in the afternoon, as FlightQuant reported.",
+      "Monday also brought the FAA's emergency ban on U.S. airlines in Cuban airspace. American Airlines said it canceled 24 flights to and from Cuba, and about 189 flights to and from Miami International Airport were canceled and 338 delayed as of 4:15 p.m. ET, CBS News reported, citing FlightAware.",
+      "The data does not show that either event caused the shortfall. TSA's daily figure is a single national count and does not break out airports or reasons, and TSA has not commented on Monday's number. The 2026 holiday period was already running behind 2025 before the storm: the previous Monday, Dec. 21, was 5.71% below its 2025 match, almost exactly Monday's gap, and Sunday, Dec. 20, was 5.04% lower.",
+      "Over a full week the gap is narrower. The 7-day average for Dec. 22 to 28 was 2,567,880 screenings a day, 2.22% below the 2,626,060 average for the matching 2025 days, by FlightQuant's calculation. That window still includes Christmas Eve and Christmas Day in both years, so it evens out the calendar shift that skews single-day comparisons around Dec. 24 and 25.",
+      "Eleven days into the holiday window, checkpoints have screened 28,669,929 people, 850,443, or 2.88%, fewer than on the same weekdays in 2025, FlightQuant calculated. The biggest days so far are Sunday, Dec. 27 at 2,879,446, Wednesday, Dec. 23 at 2,855,105 and Friday, Dec. 18 at 2,772,677. Monday ranks seventh of the 11 days. None has topped the 2026 high of 3,043,874 set on Nov. 29, the Sunday after Thanksgiving.",
+      "TSA can still reach its 43.5 million forecast. The count so far is 65.9% of it, leaving 14,830,071 screenings for the six days from Dec. 29 through Jan. 3, or about 2.47 million a day. The same weekdays a year earlier, Dec. 30, 2025 through Jan. 4, 2026, averaged 2,575,644 a day by FlightQuant's calculation, so the final stretch could run 4.0% behind last year and still get there. If it matches last year's same-weekday totals, the 17-day count would reach about 44.12 million, FlightQuant estimates. TSA will publish Tuesday's count on Wednesday."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "TSA checkpoint screenings, Dec. 18-28, 2026 vs. same weekday 2025 (millions)",
+          "categories": [
+            "Dec. 18 (Fri)",
+            "Dec. 19 (Sat)",
+            "Dec. 20 (Sun)",
+            "Dec. 21 (Mon)",
+            "Dec. 22 (Tue)",
+            "Dec. 23 (Wed)",
+            "Dec. 24 (Thu)",
+            "Dec. 25 (Fri)",
+            "Dec. 26 (Sat)",
+            "Dec. 27 (Sun)",
+            "Dec. 28 (Mon)"
+          ],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.773, 2.657, 2.63, 2.636, 2.768, 2.855, 2.11, 1.979, 2.733, 2.879, 2.651]
+            },
+            {
+              "name": "2025 (same weekday, 364 days earlier)",
+              "data": [2.825, 2.749, 2.769, 2.795, 2.823, 2.236, 2.066, 2.716, 2.805, 2.925, 2.812]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Daily passengers screened at TSA checkpoints. 2025 values are the same weekday 364 days earlier, so Dec. 23-25, 2026 sit against Christmas Eve, Christmas Day and Dec. 26, 2025. Source: TSA checkpoint travel numbers (tsa.gov)."
+        }
+      },
+      {
+        "after": 6,
+        "table": {
+          "caption": "Monday's TSA count and the holiday window vs. 2025. Source: TSA checkpoint travel numbers (tsa.gov); 2025 comparisons are the same weekday 364 days earlier. Changes are FlightQuant calculations.",
+          "headers": ["Measure", "2026", "2025 comparison", "Change"],
+          "rows": [
+            ["Mon. Dec. 28 vs. Mon. Dec. 29, 2025", "2,651,487", "2,811,757", "-5.70%"],
+            ["Mon. Dec. 21 vs. Mon. Dec. 22, 2025", "2,635,582", "2,795,090", "-5.71%"],
+            ["Sunday to Monday change", "-227,959", "-112,836", "-7.92% vs. -3.86%"],
+            ["7-day average, Dec. 22-28", "2,567,880", "2,626,060", "-2.22%"],
+            ["Dec. 18-28 total", "28,669,929", "29,520,372", "-2.88%"]
+          ]
+        }
+      },
+      {
+        "after": 7,
+        "table": {
+          "caption": "What the final six days need to reach TSA's 43.5 million forecast. Source: TSA checkpoint travel numbers (tsa.gov); forecast as reported by ABC News, Dec. 23, 2026. FlightQuant calculations.",
+          "headers": ["Measure", "Screenings"],
+          "rows": [
+            ["Forecast, Dec. 18-Jan. 3", "43,500,000"],
+            ["Screened Dec. 18-28", "28,669,929"],
+            ["Still needed Dec. 29-Jan. 3", "14,830,071"],
+            ["Needed daily average, 6 days", "2,471,679"],
+            ["Same weekdays 2025-26 daily average", "2,575,644"]
+          ]
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA: Checkpoint travel numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" },
+      {
+        "label": "ABC News: TSA expects to screen 43.5 million passengers over the holidays (Dec. 23, 2026)",
+        "url": "https://abcnews.com/US/tsa-expects-screen-435-million-passengers-holidays/story?id=139135409"
+      },
+      { "label": "The Weather Channel: Nor'easter hammers the East Coast, live updates (Dec. 28, 2026)", "url": "https://weather.com/2026/12/28/news/weather/liveblogs/east-coast-noreaster-updates" },
+      {
+        "label": "Boston.com: More than 200 flights canceled out of Logan as nor'easter brings high winds, drenching rains (Dec. 28, 2026)",
+        "url": "https://www.boston.com/news/local-news/2026/12/28/more-than-200-flights-canceled-out-of-logan-as-noreaster-brings-high-winds-drenching-rains/"
+      },
+      {
+        "label": "CBS News: American Airlines, Delta cancel Cuba flights after FAA airspace ban amid U.S. strikes (Dec. 28, 2026)",
+        "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/"
+      },
+      {
+        "label": "FlightQuant: FAA plans probable ground stops at 6 Northeast airports as nor'easter hits",
+        "url": "https://flightquant.com/news/faa-plans-probable-ground-stops-at-6-northeast-airports-as-noreaster-hits/"
+      },
+      {
+        "label": "FlightQuant: FAA extends ban on U.S. airlines in Cuban airspace to Tuesday morning",
+        "url": "https://flightquant.com/news/faa-bans-us-airlines-from-cuban-airspace-until-monday-afternoon/"
       }
     ]
   }
