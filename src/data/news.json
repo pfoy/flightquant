@@ -1,5 +1,248 @@
 [
   {
+    "slug": "tsa-screens-2-88-million-on-dec-27-busiest-day-of-december-2026",
+    "title": "TSA Screens 2.88 Million on Dec. 27, Busiest Day of December 2026",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-29T03:14:26Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-screens-2-88-million-on-dec-27-busiest-day-of-december-2026.jpg",
+    "imageAlt": "Travelers moving through a U.S. Transportation Security Administration airport checkpoint",
+    "excerpt": "TSA checkpoints screened 2,879,446 flyers on Sunday, Dec. 27, the busiest day of December 2026, bringing the nine-day holiday stretch to 23.25 million passengers even as volume trailed 2025 by 1.54%.",
+    "keyTakeaways": [
+      "TSA screened 2,879,446 passengers on Sunday, Dec. 27, 2026, surpassing Dec. 23 (2,855,105) by 24,341 travelers to set the December 2026 daily high.",
+      "On TSA's same-weekday comparison (364 days earlier), Dec. 27 volume ran 1.54% below the 2,924,593 screened on Sunday, Dec. 28, 2025.",
+      "Saturday, Dec. 26 saw 2,732,629 screenings (-2.57% YoY), lifting the seven-day rolling average through Dec. 27 to 2,565,608 passengers per day (-2.21% vs. 2025, FlightQuant calculation).",
+      "Across the nine-day Dec. 19-27 holiday stretch, U.S. checkpoints processed 23,245,765 travelers, down 2.67% (637,945 fewer flyers) from 23,883,710 in the comparable 2025 window."
+    ],
+    "body": [
+      "The Transportation Security Administration screened 2,879,446 passengers at U.S. airport checkpoints on Sunday, Dec. 27, 2026, marking the busiest single travel day of December as post-Christmas return traffic peaked.",
+      "Sunday's total edged past the pre-Christmas peak of 2,855,105 on Wednesday, Dec. 23 by 24,341 passengers, according to official TSA checkpoint figures. Even so, the return rush remained slightly below last year's pace: compared with the equivalent post-Christmas Sunday 364 days earlier (Dec. 28, 2025, when TSA screened 2,924,593 people), Dec. 27 throughput dipped 1.54%, or 45,147 travelers.",
+      "The weekend rebound followed two quiet holiday days on Dec. 24 (2,110,125) and Christmas Day (1,978,631). Saturday, Dec. 26 jumped to 2,732,629 screenings, trailing the comparable Saturday in 2025 (2,804,814) by 2.57%. FlightQuant's calculation from the TSA daily archive puts the seven-day rolling average through Dec. 27 at 2,565,608 passengers per day, down 2.21% from 2,623,679 a year earlier.",
+      "Over the full nine-day Christmas travel window from Dec. 19 through Dec. 27, 2026, TSA screened 23,245,765 travelers nationwide, 2.67% below the 23,883,710 screened across the same weekday span from Dec. 20 through Dec. 28, 2025. While Dec. 27 led December 2026, it remained well short of the year's all-time peak of 3,043,874 recorded on Sunday, Nov. 29 after Thanksgiving."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "line",
+          "title": "TSA Daily Checkpoint Screenings: Dec. 19-27, 2026 vs. Same Weekday 2025 (Millions)",
+          "categories": ["Dec 19 (Sat)", "Dec 20 (Sun)", "Dec 21 (Mon)", "Dec 22 (Tue)", "Dec 23 (Wed)", "Dec 24 (Thu)", "Dec 25 (Fri)", "Dec 26 (Sat)", "Dec 27 (Sun)"],
+          "series": [
+            {
+              "name": "2026",
+              "data": [2.66, 2.63, 2.64, 2.77, 2.86, 2.11, 1.98, 2.73, 2.88]
+            },
+            {
+              "name": "2025 (Same Weekday)",
+              "data": [2.75, 2.77, 2.8, 2.82, 2.24, 2.07, 2.72, 2.8, 2.92]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Aligned by day of week (364 days earlier: Dec. 20-28, 2025). Calendar shift moves Christmas Day from Thu 2025 to Fri 2026. Source: TSA Checkpoint Travel Numbers."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "TSA Checkpoint Volume: Dec. 23-27, 2026 vs. Prior-Year Weekday",
+          "headers": ["2026 Date", "2026 Screened", "2025 Weekday", "2025 Screened", "YoY Change"],
+          "rows": [
+            ["Dec. 23 (Wed)", "2,855,105", "Dec. 24 (Wed)", "2,236,205", "+27.68%"],
+            ["Dec. 24 (Thu)", "2,110,125", "Dec. 25 (Thu)", "2,066,118", "+2.13%"],
+            ["Dec. 25 (Fri)", "1,978,631", "Dec. 26 (Fri)", "2,716,278", "-27.16%"],
+            ["Dec. 26 (Sat)", "2,732,629", "Dec. 27 (Sat)", "2,804,814", "-2.57%"],
+            ["Dec. 27 (Sun)", "2,879,446", "Dec. 28 (Sun)", "2,924,593", "-1.54%"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "TSA security screening lanes at Boston Logan International Airport. Nationwide checkpoints processed 2,879,446 flyers on Sunday, Dec. 27, 2026.",
+          "caption": "TSA security screening lanes at Boston Logan International Airport. Nationwide checkpoints processed 2,879,446 flyers on Sunday, Dec. 27, 2026.",
+          "source": "U.S. Federal Government (Transportation Security Administration) / Wikimedia Commons, Public domain",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Screening_Checkpoint_Boston_Logan.jpg",
+          "src": "/images/news/fig/tsa-screens-2-88-million-on-dec-27-busiest-day-of-december-2026-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Transportation Security Administration: Checkpoint Travel Numbers", "url": "https://www.tsa.gov/travel/passenger-volumes" }
+    ],
+    "imageCredit": { "author": "DHSgov", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250507_TSA_Security_Checkpoint.jpg" }
+  },
+  {
+    "slug": "lot-polish-airlines-retires-final-boeing-737-800-after-7-32m-flyers",
+    "title": "LOT Polish Airlines Retires Final Boeing 737-800 After 7.32M Flyers",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-29T03:14:26Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/lot-polish-airlines-retires-final-boeing-737-800-after-7-32m-flyers.jpg",
+    "imageAlt": "LOT Polish Airlines Boeing 737-800 (SP-LWA), the carrier's first and final 737-800",
+    "excerpt": "LOT Polish Airlines operated its final Boeing 737-800 commercial rotation on Dec. 27 between Warsaw and Copenhagen, closing a nine-year run that carried 7.32 million passengers.",
+    "keyTakeaways": [
+      "LOT Polish Airlines retired its last Boeing 737-800 (SP-LWA) on Dec. 27, 2026, following a final Warsaw-Copenhagen round trip operated as flights LO787 and LO788.",
+      "SP-LWA was also the first 737-800 to join LOT in May 2017, operating its inaugural commercial flight (LO433) from Warsaw to Madrid on May 13, 2017.",
+      "Across seven 186-seat 737-800 aircraft (SP-LWA through SP-LWG), LOT carried 7.32 million passengers on roughly 55,000 flights, logging more than 83 million kilometers and nearly 138,000 flight hours.",
+      "The retirement closes LOT's Boeing 737 Next Generation chapter, leaving the Boeing 737 MAX 8 to carry the carrier's single-aisle Boeing operations."
+    ],
+    "body": [
+      "LOT Polish Airlines retired its Boeing 737-800 Next Generation fleet on Dec. 27, 2026, closing nearly a decade of operations after the aircraft type carried 7.32 million passengers across roughly 55,000 flights.",
+      "The final commercial rotation was flown by registration SP-LWA between Warsaw Chopin Airport and Copenhagen Airport as flights LO787 and LO788, according to LOT figures reported by Aviation24.be. SP-LWA had also been the first 737-800 delivered to the Polish flag carrier in May 2017, launching commercial service on May 13, 2017, as flight LO433 from Warsaw to Madrid.",
+      "Between 2017 and 2026, LOT operated seven Boeing 737-800 jets registered SP-LWA through SP-LWG, each configured for up to 186 passengers. Together, the seven aircraft covered more than 83 million kilometers and accumulated nearly 138,000 flight hours on core European routes including London, Paris, Frankfurt, Brussels, Madrid, and Barcelona, as well as longer medium-haul links to Astana, Yerevan, Tashkent, Almaty, Dubai, and Riyadh.",
+      "LOT has operated Boeing 737 aircraft since 1992, beginning with Classic-series 737-400 and 737-500 jets before introducing the Next Generation 737-800 in 2017. With SP-LWA now withdrawn from commercial schedules, the Boeing 737 MAX 8 carries forward LOT's single-aisle Boeing narrowbody operations."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "LOT Polish Airlines Boeing 737-800 Service Timeline",
+          "items": [
+            { "date": "May 13, 2017", "title": "Inaugural commercial flight (SP-LWA)", "detail": "First 737-800 delivered in May 2017 operates flight LO433 from Warsaw to Madrid." },
+            { "date": "May 29, 2017", "title": "Central Asia expansion begins", "detail": "737-800 inaugurates LOT's direct Warsaw-Astana service, later adding Tashkent, Almaty, Dubai, and Riyadh." },
+            { "date": "Dec. 27, 2026", "title": "Final commercial rotation (LO787/LO788)", "detail": "SP-LWA completes Warsaw-Copenhagen round trip, closing LOT's 737 Next Generation era." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "LOT Polish Airlines Boeing 737-800 Fleet Totals (2017-2026)",
+          "headers": ["Metric", "Total / Detail"],
+          "rows": [
+            ["Aircraft operated", "7 (SP-LWA through SP-LWG)"],
+            ["Cabin capacity", "Up to 186 passengers"],
+            ["Passengers carried", "7.32 million"],
+            ["Flights operated", "Approx. 55,000"],
+            ["Distance flown", "83 million+ kilometers"],
+            ["Flight hours logged", "Nearly 138,000 hours"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "LOT Polish Airlines Boeing 737-800 (SP-LWA), which launched the airline's 737-800 service in May 2017 and flew its final commercial rotation on Dec. 27, 2026.",
+          "caption": "LOT Polish Airlines Boeing 737-800 (SP-LWA), which launched the airline's 737-800 service in May 2017 and flew its final commercial rotation on Dec. 27, 2026.",
+          "source": "Mark Harkin / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:SP-LWA_Boeing_737-800_LOT_(34834813334).jpg",
+          "src": "/images/news/fig/lot-polish-airlines-retires-final-boeing-737-800-after-7-32m-flyers-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aviation24.be (citing LOT Polish Airlines): LOT bids farewell to its Boeing 737-800 fleet",
+        "url": "https://www.aviation24.be/airlines/lot-polish-airlines/lot-polish-airlines-bids-farewell-to-its-boeing-737-800-fleet/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Janusz Jakubowski from Warsaw, Poland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-89P,_SP-LWA,_Polish_Airlines_LOT_(40060802434).jpg"
+    }
+  },
+  {
+    "slug": "jetblue-retires-99-mosaic-card-credit-and-5-other-perks-on-feb-1",
+    "title": "JetBlue Retires $99 Mosaic Card Credit and 5 Other Perks on Feb. 1",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-29T03:14:26Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/jetblue-retires-99-mosaic-card-credit-and-5-other-perks-on-feb-1.jpg",
+    "imageAlt": "JetBlue Airways Airbus A321neo (N2038J) taxiing at John F. Kennedy International Airport",
+    "excerpt": "JetBlue will remove the $99 credit card statement credit and five other Mosaic Perks You Pick options on Feb. 1, 2027, giving members until Jan. 31 to claim 2026-earned selections.",
+    "keyTakeaways": [
+      "JetBlue is retiring six Mosaic Perks You Pick options on Feb. 1, 2027: the $99 card statement credit, Mint Suite Priority, FoundersCard membership, IHG status, the 20-Tile Bonus gift, and the selectable Pet Fee Waiver.",
+      "Members who earned Perks You Pick selections in 2026 must claim them before Feb. 1, 2027, or forfeit them; perks earned in January 2027 can be chosen from the legacy menu through Jan. 31 or held until Feb. 1 for the new menu.",
+      "Starting Feb. 1, JetBlue replaces the shared list with tier-specific menus across Mosaic 1 through Mosaic 4, offering up to 70,000 bonus TrueBlue points if a flyer chooses points at every tier.",
+      "The Pet Fee Waiver shifts to a built-in Mosaic Signature Perk starting at Mosaic 2 (100 tiles), while Premier Cardmembers at Mosaic 3 and 4 gain 5X points at restaurants and grocery stores on up to $50,000 in combined annual spend."
+    ],
+    "body": [
+      "JetBlue Airways is retiring six options from its Mosaic Perks You Pick menu on Feb. 1, 2027, including the $99 statement credit for eligible JetBlue credit cardholders, as the carrier moves to tier-specific elite menus.",
+      "According to JetBlue's 2027 Mosaic update page, the other departing selections are Mint Suite Priority, FoundersCard membership, IHG One Rewards status, the ability to gift a 20-Tile Bonus, and the selectable Pet Fee Waiver. Flyers who earned Perks You Pick selections during 2026 must select them before Feb. 1, 2027, or lose them, while members who unlock a perk in January 2027 may either pick from the current menu through Jan. 31 or wait until Feb. 1 to choose from the new tiered menus.",
+      "Under the new structure, Mosaic 1 (50 tiles) through Mosaic 4 (250 tiles) members each see a level-specific selection list. Bonus point awards scale from 10,000 TrueBlue points at Mosaic 1 and Mosaic 2 to 20,000 points at Mosaic 3 and 30,000 points at Mosaic 4, allowing a member who selects points at all four tiers to collect 70,000 bonus points. Every tier also includes a BlueHouse Pass and a next-year Tile Bonus Headstart ranging from 10 to 30 tiles, while Mosaic 2, 3, and 4 add a Premium Upgrade Certificate.",
+      "Some removed benefits are shifting elsewhere in the program rather than disappearing completely. JetBlue is turning the Pet Fee Waiver into a standard Mosaic Signature Perk starting at Mosaic 2, removing the need to spend a perk selection on pet travel. Meanwhile, JetBlue Premier Cardmembers gain card-exclusive perk choices, including gifting Mosaic 1 or Mosaic 2 status at higher tiers, a Companion Pass statement credit of up to $500 at Mosaic 3 and up to $1,500 at Mosaic 4, and 5X total TrueBlue points per dollar on up to $50,000 in combined annual restaurant and grocery store purchases for Mosaic 3 and 4 members."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "JetBlue Mosaic Perks You Pick Transition Deadlines",
+          "items": [
+            {
+              "date": "Jan. 31, 2027",
+              "title": "Final day for 2026-earned perks and legacy menu",
+              "detail": "Last day to select and use retiring options including the $99 statement credit; unselected 2026 perks expire."
+            },
+            {
+              "date": "Jan. 1-31, 2027",
+              "title": "Choice window for January 2027 qualifiers",
+              "detail": "Perks unlocked in January 2027 can be picked from the outgoing menu through Jan. 31 or held for Feb. 1."
+            },
+            {
+              "date": "Feb. 1, 2027",
+              "title": "Tier-specific Mosaic 1-4 menus take effect",
+              "detail": "New point bonuses (up to 70,000 total), Premium Upgrade Certificates, and Mosaic 2 Signature Pet Fee Waiver launch."
+            }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "JetBlue 2027 Mosaic Perks You Pick Menu by Tier (Effective Feb. 1, 2027)",
+          "headers": ["Perk Option", "Mosaic 1 (50)", "Mosaic 2 (100)", "Mosaic 3 (150)", "Mosaic 4 (250)"],
+          "rows": [
+            ["Point Bonus (TrueBlue)", "10,000", "10,000", "20,000", "30,000"],
+            ["Current-Year Tile Bonus", "10 Tiles", "10 Tiles", "20 Tiles", "Not offered"],
+            ["Next-Year Tile Headstart", "10 Tiles", "10 Tiles", "20 Tiles", "30 Tiles"],
+            ["One BlueHouse Pass", "Included", "Included", "Included", "Included"],
+            ["Premium Upgrade Certificate", "Not offered", "1 Certificate", "1 Certificate", "1 Certificate"],
+            ["Premier Companion Credit", "Not offered", "Not offered", "Up to $500", "Up to $1,500"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "JetBlue 2027 Mosaic Point Bonus Perks by Tier (TrueBlue Points)",
+          "categories": ["Mosaic 4 (250 Tiles)", "Mosaic 3 (150 Tiles)", "Mosaic 2 (100 Tiles)", "Mosaic 1 (50 Tiles)"],
+          "series": [
+            {
+              "name": "Bonus Points",
+              "data": [30000, 20000, 10000, 10000]
+            }
+          ],
+          "footnote": "Cumulative bonus if selected at all four tiers: 70,000 TrueBlue points. Source: JetBlue TrueBlue Mosaic 2027 update."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "JetBlue Airbus A321neo (N2151J) departing Boston Logan International Airport. JetBlue's new tier-specific Mosaic menus launch Feb. 1, 2027.",
+          "caption": "JetBlue Airbus A321neo (N2151J) departing Boston Logan International Airport. JetBlue's new tier-specific Mosaic menus launch Feb. 1, 2027.",
+          "source": "4300streetcar / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airbus_A321neo_N2151J_departing_Boston_February_2025.jpg",
+          "src": "/images/news/fig/jetblue-retires-99-mosaic-card-credit-and-5-other-perks-on-feb-1-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "JetBlue TrueBlue: On the horizon for 2027 Mosaic updates", "url": "https://www.jetblue.com/trueblue/mosaic/on-the-horizon-2027" }
+    ],
+    "imageCredit": {
+      "author": "Adam Moreira (AEMoreira042281)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A321neo_N2038J_taxiing_at_JFK_Airport.jpg"
+    }
+  },
+  {
     "slug": "tampa-airport-closes-4-red-departures-lanes-jan-4-for-baggage-overhaul",
     "title": "Tampa Airport Closes 4 Red Departures Lanes Jan. 4 for Baggage Overhaul",
     "category": "Airports & Operations",
@@ -1619,6 +1862,10 @@
       {
         "date": "2026-12-28",
         "text": "American Airlines confirmed to ABC News that three overnight South America-to-Miami flights diverted to Cancun International Airport (CUN) for refueling after the Havana FIR ban took effect at 2:00 a.m. ET: flights AA918 and AA988 (Airbus A321neos from Lima) and AA1078 (Boeing 737 MAX 8 from Quito), which spent 47 to 67 minutes on the ground before continuing to Miami, according to flight-tracking data reported by Simple Flying. Cirium schedule data cited by Simple Flying showed American accounts for roughly one-third of all December flights serving Cuba, and Monday's 24 cancellations removed nearly 3,900 seats. Around 3:00 p.m. ET, AirlineGeeks reported FlightAware's live map showed no commercial aircraft over Cuba as north-south flights routed west over the Gulf of Mexico or east over Haiti, Turks and Caicos and the Bahamas."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "American Airlines extended its suspension of Cuba flights through Jan. 1, 2027, saying late Monday it expects to resume full operations on Jan. 2 pending the FAA reopening Cuban airspace, CNBC reported. Southwest Airlines also extended the pause on its sole Cuba route between Tampa and Havana into Tuesday, while the FAA advised Canadian carriers to avoid the area. Aviation analytics firm Cirium reported 941 flights were scheduled in and out of Cuba in December, down from 1,688 a year earlier."
       }
     ]
   },
@@ -26014,6 +26261,10 @@
       {
         "date": "2026-12-28",
         "text": "FAA wind delays reached Newark by late afternoon. At 4:09 p.m. ET (21:09 UTC), the FAA's live National Airspace System status feed listed an active Ground Delay Program for wind at Newark Liberty International Airport (EWR) averaging 1 hour 54 minutes with maximum delays of 3 hours 15 minutes, alongside increasing wind departure delays of 16 to 30 minutes (San Francisco also remained under a wind GDP averaging 1 hour 30 minutes, max 3 hours 18 minutes). Earlier, FlightAware figures at 12:32 p.m. ET cited by Simple Flying showed JetBlue had canceled 10% of its schedule and delayed more than 200 flights, including 47 cancellations at Boston Logan (18%), 33 at JFK (10%) and 14 at LaGuardia (50%), as nationwide U.S. cancellations reached 945 and delays topped 3,000."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "Wind delays persisted into late Monday night. At 10:10 p.m. ET (03:10 UTC Dec. 29), the FAA National Airspace System status feed showed Newark Liberty International Airport (EWR) still under a wind Ground Delay Program averaging 1 hour 55 minutes with maximum delays reaching 8 hours 43 minutes, while Boston Logan (BOS) logged increasing wind departure delays of 16 to 30 minutes and San Francisco (SFO) remained under a wind GDP averaging 1 hour 30 minutes (maximum 4 hours 16 minutes)."
       }
     ]
   },
@@ -26810,7 +27061,21 @@
         "label": "WSVN 7News: 2 taxiways closed as MDSO investigates Air France flight at MIA, airport officials say",
         "url": "https://wsvn.com/news/local/miami-dade/2-taxiways-closed-as-mdso-investigates-air-france-flight-at-mia-airport-officials-say/"
       },
-      { "label": "Patch: Security Event At Miami Airport Causes Ground Stop: FAA", "url": "https://patch.com/florida/miami/security-event-miami-airport-causes-ground-stop-faa" }
+      { "label": "Patch: Security Event At Miami Airport Causes Ground Stop: FAA", "url": "https://patch.com/florida/miami/security-event-miami-airport-causes-ground-stop-faa" },
+      {
+        "label": "WSVN 7News: All-clear given at MIA after investigation into Air France flight",
+        "url": "https://wsvn.com/news/local/miami-dade/all-clear-given-at-mia-after-investigation-into-air-france-flight-2-taxiways-temporarily-closed/"
+      },
+      {
+        "label": "CBS Miami: Air France flight taken to remote area at MIA after potential threat",
+        "url": "https://www.cbsnews.com/miami/news/air-france-flight-taken-to-remote-area-at-miami-international-airport-after-potential-threat/"
+      }
+    ],
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "text": "The Miami-Dade Sheriff's Office completed its security sweep of Air France Flight 90 and gave the all-clear late Monday with no injuries or damage reported, WSVN 7News and CBS Miami reported. Two taxiways were temporarily closed during the investigation while passengers were screened and bused to the terminal; Air France said it regretted the inconvenience and \"reiterates that the safety of its passengers and crew is its top priority.\""
+      }
     ]
   }
 ]
