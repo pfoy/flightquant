@@ -1,5 +1,360 @@
 [
   {
+    "slug": "newark-charlotte-boeing-737-crew-reports-extreme-chop-at-1-47g",
+    "title": "Newark-Charlotte Boeing 737 Crew Reports Extreme Chop at 1.47G",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T18:14:51Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/newark-charlotte-boeing-737-crew-reports-extreme-chop-at-1-47g.jpg",
+    "imageAlt": "American Airlines Boeing 737-800 aircraft",
+    "excerpt": "Pilots on American Airlines Flight 3204 from Newark to Charlotte filed a rare 'YES EXTREME CHOP' report at 30,000 feet near Washington Dulles as automated ACARS logs recorded a 1.47G peak.",
+    "keyTakeaways": [
+      "American Airlines Flight 3204, a Boeing 737 from Newark to Charlotte, filed an urgent pilot report of 'YES EXTREME CHOP' at 3:45 p.m. ET on Dec. 28 at 30,000 feet, 19.4 nautical miles east of Washington Dulles.",
+      "Three automated ACARS turbulence reports 30 seconds apart logged vertical load ranges of 0.77-1.34G, 0.86-1.47G, and 0.79-1.19G as the jet flew on the backside of the East Coast storm.",
+      "At 1.47G, a 170-pound passenger briefly felt nearly 250 pounds before the flight crew dialed in a climb to 32,000 feet for smoother air.",
+      "A search of 2026 pilot reports cited by View from the Wing found only six instances of 'EXTRM CHOP' or 'EXTREME CHOP' all year; the aircraft later departed Charlotte gate A11 on Flight 1643 to Charleston."
+    ],
+    "body": [
+      "The flight crew of American Airlines Flight 3204 filed a rare urgent pilot report of \"YES EXTREME CHOP\" at 3:45 p.m. ET on Monday, Dec. 28, 2026, while cruising at 30,000 feet over the Washington, D.C. area, according to ACARS datalink logs and pilot reports reviewed by View from the Wing on Dec. 29. The Boeing 737, flying from Newark Liberty International Airport (EWR) to Charlotte Douglas International Airport (CLT), encountered the rough air 19.4 nautical miles east of Washington Dulles International Airport on the backside of the East Coast storm system.",
+      "Three automated ACARS turbulence messages transmitted 30 seconds apart quantified the vertical loads inside the cabin. Compared with 1.0G in smooth level flight, the jet logged 0.77G to 1.34G at 3:43:17 p.m. ET, peaked at 0.86G to 1.47G at 3:43:47 p.m. ET, and recorded 0.79G to 1.19G at 3:44:17 p.m. ET. At the 1.47G peak, a 170-pound passenger would briefly have felt nearly 250 pounds. By 3:44:56 p.m., while still at 30,000 feet, the pilots had dialed in 32,000 feet to climb into smoother air.",
+      "Other crews traversing the Mid-Atlantic corridor reported rough conditions around the same window. Forty minutes before Flight 3204's report, another Boeing 737-800 logged continuous moderate chop south of Dulles between 32,000 and 33,000 feet. Ten minutes after Flight 3204, the crew of JetBlue Flight 1765 from Boston to Fort Myers messaged that winds exceeded 50 knots and that the aircraft felt like it was in moderate chop.",
+      "The phrasing used by Flight 3204's crew is unusual in FAA aviation weather reporting. The FAA defines light and moderate chop as rhythmic bumpiness without significant altitude or attitude changes, whereas extreme turbulence is defined as the aircraft being \"violently tossed about\" and \"practically impossible to control.\" According to View from the Wing's search of 2026 pilot reports, \"EXTRM CHOP\" or \"EXTREME CHOP\" appeared only six times all year.",
+      "No injuries were reported on Flight 3204. View from the Wing noted that while American's 2020 flight operations manual calls for a maintenance log entry and inspection following severe or extreme turbulence, its dispatch manual states that an automated severe-turbulence message does not automatically trigger a maintenance alert. After pulling into Charlotte gate A11, the same Boeing 737 pushed back an hour later to operate Flight 1643 to Charleston, South Carolina."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "line",
+          "title": "American Airlines Flight 3204 vertical acceleration (G-load) via ACARS",
+          "categories": ["3:43:17 p.m.", "3:43:47 p.m.", "3:44:17 p.m."],
+          "series": [
+            {
+              "name": "Peak positive G",
+              "data": [1.34, 1.47, 1.19]
+            },
+            {
+              "name": "Minimum G",
+              "data": [0.77, 0.86, 0.79]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Automated ACARS turbulence reports via View from the Wing (Dec. 29, 2026). Level flight equals 1.0G."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "American Airlines Flight 3204 turbulence timeline (Dec. 28, 2026)",
+          "headers": ["Time (ET)", "Altitude", "Event / Telemetry"],
+          "rows": [
+            ["3:43:17 p.m.", "30,000 ft", "ACARS report 1: 0.77G to 1.34G"],
+            ["3:43:47 p.m.", "30,000 ft", "ACARS report 2: 0.86G to 1.47G (peak)"],
+            ["3:44:17 p.m.", "30,000 ft", "ACARS report 3: 0.79G to 1.19G (19.4 nm E of IAD)"],
+            ["3:44:56 p.m.", "30,000 ft", "Crew dials in 32,000 ft to climb for smoother air"],
+            ["3:45 p.m.", "30,000 ft", "Urgent PIREP filed: YES EXTREME CHOP"]
+          ],
+          "footnote": "Source: ACARS and pilot report data via View from the Wing (Dec. 29, 2026)."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "An American Airlines Boeing 737-800 flight deck; Flight 3204 pilots filed an urgent 'YES EXTREME CHOP' report at 30,000 feet near Washington Dulles.",
+          "caption": "An American Airlines Boeing 737-800 flight deck; Flight 3204 pilots filed an urgent 'YES EXTREME CHOP' report at 30,000 feet near Washington Dulles.",
+          "source": "Cory W. Watts from Madison, Wisconsin, United States of America / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:AA_737-800_Flight_Deck_(4013528378).jpg",
+          "src": "/images/news/fig/newark-charlotte-boeing-737-crew-reports-extreme-chop-at-1-47g-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "View from the Wing: American Airlines Pilot Reported 'Extreme Chop' At 30,000 Feet (Dec. 29, 2026)",
+        "url": "https://viewfromthewing.com/american-airlines-pilot-reported-extreme-chop-at-30000-feet-turbulence-made-passengers-feel-50-heavier/"
+      }
+    ],
+    "imageCredit": {
+      "author": "ChezSant Uploaded by ChezSant at en.wikipedia",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AALB738STI.JPG"
+    }
+  },
+  {
+    "slug": "qatar-airways-sets-jan-4-debut-for-first-a321lr-across-3-routes",
+    "title": "Qatar Airways Sets Jan. 4 Debut for First A321LR Across 3 Routes",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-29T18:14:51Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/qatar-airways-sets-jan-4-debut-for-first-a321lr-across-3-routes.jpg",
+    "imageAlt": "Qatar Airways Airbus A321 (A7-AIA), sister type of the Airbus A321LR",
+    "excerpt": "Qatar Airways will put its first Airbus A321LR (A7-AJH) into commercial service on Jan. 4 between Doha and Vienna, followed by Abu Dhabi on Jan. 6 and a widebody-replacing Zurich route on Feb. 17.",
+    "keyTakeaways": [
+      "Qatar Airways' first A321LR (A7-AJH), delivered Dec. 16, 2026, debuts Jan. 4, 2027 on Doha-Vienna (QR185), replacing an Airbus A320 alongside a daily Boeing 787-8.",
+      "The aircraft adds Doha-Abu Dhabi (QR1054) on Jan. 6 and Doha-Zurich (QR93) on Feb. 17, where it replaces one of two daily Airbus A350-900 widebody frequencies.",
+      "At 2,796 miles (4,499 km), Doha-Zurich becomes Qatar Airways' longest narrowbody route, ahead of Doha-Vienna at 2,468 miles (3,972 km).",
+      "The 160-seat cabin holds 16 lie-flat business suites with privacy doors (STELIA Aerospace OPERA) and 144 economy seats, with 49 A321neo/A321LR jets remaining on order."
+    ],
+    "body": [
+      "Qatar Airways is set to launch commercial service with its first Airbus A321LR next week, phasing the long-range narrowbody onto three international routes from Doha's Hamad International Airport (DOH), according to Cirium schedule data reported by Simple Flying on Dec. 29, 2026. The aircraft, registered A7-AJH and delivered on Dec. 16, enters service six years after the airline's original 2020 delivery timeline.",
+      "The debut flight operates on Jan. 4, 2027 to Vienna International Airport (VIE) as QR185, departing Doha at 8:15 a.m. and arriving at 12:05 p.m. local time. On Jan. 6, the jet enters service on Doha to Abu Dhabi's Zayed International Airport (AUH) as QR1054 (7:55 p.m. to 10:05 p.m.). A third route, Doha to Zurich Airport (ZRH), begins Feb. 17 as QR93, departing at 2:20 a.m. and arriving at 7:00 a.m. local time.",
+      "On both European routes, the single-aisle jet will fly alongside widebody aircraft, with a notable equipment downgrade on Zurich. Cirium data shows Qatar Airways currently operates up to two daily Doha-Zurich flights using Airbus A350-900s; starting Feb. 17, the A321LR replaces one of those daily widebodies. On Vienna, where Qatar has mixed narrowbodies into its schedule since at least 2005, the A321LR replaces an older Airbus A320 while a Boeing 787-8 continues operating the second daily flight. At 2,796 miles (4,499 km), Doha-Zurich becomes Qatar's longest narrowbody route, followed by Doha-Vienna at roughly 2,468 miles (3,972 km).",
+      "Inside, the A321LR seats 160 passengers across two cabins: 16 fully lie-flat business class suites and 144 economy seats. The business cabin uses STELIA Aerospace's OPERA platform in a reverse-herringbone layout with individual privacy doors, a design closer to the carrier's Boeing 787-9 suites than its widebody Qsuite.",
+      "Qatar Airways originally ordered 50 Airbus A321neo aircraft in 2017 and converted 10 of them to the A321LR variant in 2019, leaving 49 combined A321neo and A321LR jets still on order after A7-AJH's handover. With a range of roughly 4,000 nautical miles (7,408 km), Group CEO Hamad Ali Al-Khater has said the carrier plans to deploy the fleet on flights of up to eight hours across Europe, Africa, and Southeast Asia, matching capacity to demand on existing markets as well as opening thinner routes."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Qatar Airways Airbus A321LR (A7-AJH) rollout schedule",
+          "items": [
+            { "date": "Dec. 16, 2026", "title": "First A321LR delivered", "detail": "Qatar Airways takes delivery of A7-AJH, the first of 50 A321neo-family aircraft ordered in 2017." },
+            { "date": "Jan. 4, 2027", "title": "Commercial debut: Doha-Vienna (QR185)", "detail": "Replaces an Airbus A320 on the 2,468-mile route alongside a daily Boeing 787-8." },
+            { "date": "Jan. 6, 2027", "title": "Regional deployment: Doha-Abu Dhabi (QR1054)", "detail": "Enters short-haul service to Zayed International Airport (AUH)." },
+            { "date": "Feb. 17, 2027", "title": "Longest narrowbody route: Doha-Zurich (QR93)", "detail": "Replaces one of two daily Airbus A350-900 widebody flights on the 2,796-mile route." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "Initial Qatar Airways Airbus A321LR routes from Doha (DOH)",
+          "headers": ["Destination", "Start Date", "Flight", "Local Schedule", "Replaces"],
+          "rows": [
+            ["Vienna (VIE)", "Jan. 4, 2027", "QR185", "8:15 a.m.-12:05 p.m.", "Airbus A320"],
+            ["Abu Dhabi (AUH)", "Jan. 6, 2027", "QR1054", "7:55 p.m.-10:05 p.m.", "Existing narrowbody"],
+            ["Zurich (ZRH)", "Feb. 17, 2027", "QR93", "2:20 a.m.-7:00 a.m.", "Airbus A350-900 (1 of 2 daily)"]
+          ],
+          "footnote": "Source: Cirium schedule data via Simple Flying (Dec. 29, 2026). Cabin: 16 lie-flat business suites, 144 economy seats."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "A Qatar Airways Airbus A321 (A7-AIA), sister type to the carrier's new A321LR (A7-AJH) entering service Jan. 4, 2027.",
+          "caption": "A Qatar Airways Airbus A321 (A7-AIA), sister type to the carrier's new A321LR (A7-AJH) entering service Jan. 4, 2027.",
+          "source": "Aeroprints.com / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:A7-AIA_Airbus_A321_Qatar_Airways_(7628265024).jpg",
+          "src": "/images/news/fig/qatar-airways-sets-jan-4-debut-for-first-a321lr-across-3-routes-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: 1 Week To Qatar Airways A321LR Debut: Doored Suites On 3 Routes (citing Cirium, Dec. 29, 2026)",
+        "url": "https://simpleflying.com/1-week-to-qatar-airways-a321lr-debut-doored-suites-on-3-routes-with-a-catch/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A7-AIA_Airbus_A321_Qatar_Airways_(7628262900).jpg"
+    }
+  },
+  {
+    "slug": "frontier-rolls-out-jan-1-elite-perks-with-75000-point-diamond-tier",
+    "title": "Frontier Rolls Out Jan. 1 Elite Perks With 75,000-Point Diamond Tier",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-29T18:14:51Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/frontier-rolls-out-jan-1-elite-perks-with-75000-point-diamond-tier.jpg",
+    "imageAlt": "Frontier Airlines Airbus A320neo (N352FR)",
+    "excerpt": "Frontier Airlines' updated Frontier Miles elite benefits take effect for bookings made on or after Jan. 1, 2027, pairing a 75,000-point Diamond tier with bundle-linked upgrades to UpFront Plus and First Class.",
+    "keyTakeaways": [
+      "Updated Frontier Miles elite benefits apply to bookings made on or after Jan. 1, 2027, with four tiers set at 15,000 (Silver), 25,000 (Gold), 50,000 (Platinum), and 75,000 (Diamond) Elite Status Points.",
+      "Every elite tier gains complimentary upgrades to UpFront Plus or First Class when booking an Economy or Premium Bundle, opening 4 hours before departure for Silver, 8 hours for Gold, 18 hours for Platinum, and 24 hours for Diamond.",
+      "Compared with Frontier's pre-2027 FAQ rules, Gold's upgrade window doubles from 4 to 8 hours and Platinum's widens from 12 to 18 hours, while seat upgrades now tie to bundled fares.",
+      "Frontier's new First Bundle launches for travel on or after March 5, 2027, including a seat in the first two rows, two 50-pound checked bags, a carry-on, and Board First."
+    ],
+    "body": [
+      "Frontier Airlines is transitioning its Frontier Miles loyalty program to a new set of elite benefits for bookings made on or after Jan. 1, 2027, according to the carrier's published Elite Status Benefits page. Current 2026 travel perks remain in place only for bookings made through Dec. 31, 2026.",
+      "Under the 2027 program structure published by Frontier, the four status tiers are set at 15,000 Elite Status Points for Silver, 25,000 points for Gold, 50,000 points for Platinum, and 75,000 points for top-tier Diamond. In a Nov. 27, 2026 press release, Frontier noted that 10,000 points had been enough to qualify for Elite Silver under its prior threshold.",
+      "The biggest benefit shift centers on complimentary seat upgrades, which Frontier now ties to purchasing an Economy or Premium Bundle. Starting Jan. 1, all four elite tiers qualify for complimentary upgrades to UpFront Plus or First Class on those bundled bookings, with windows opening 4 hours before departure for Silver, 8 hours for Gold, 18 hours for Platinum, and 24 hours for Diamond. Under Frontier's pre-2027 FAQ rules, Silver had no UpFront Plus upgrade access, Gold cleared at 4 hours, Platinum at 12 hours, and Diamond at 24 hours.",
+      "Bag and companion perks continue to scale at the top two tiers. Platinum members receive a free carry-on bag and one checked bag up to 50 pounds for each person on the booking, a waived pet-in-cabin fee, and two companion travel certificates. Diamond members receive two checked bags up to 50 pounds per traveler on the booking, unlimited companion travel subject to terms, and preboarding.",
+      "Frontier's revised earning grid, which took effect for bookings made on or after Sept. 1, 2026, similarly rewards bundled fares and co-branded cardholders. On basic fares, Frontier Miles members earn 1x to 11x points per dollar (4x to 14x for Frontier Airlines World Mastercard holders), while Economy, Premium, Business, and First bundles earn 6x to 16x for members and 12x to 22x for cardmembers. For travel on or after March 5, 2027, Frontier is also introducing its First Bundle, pairing a First Class seat in the first two rows with a carry-on bag, two 50-pound checked bags, Board First priority, a personal item, and no change or cancel fees."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Frontier Miles 2026-2027 rollout timeline",
+          "items": [
+            {
+              "date": "Sept. 1, 2026",
+              "title": "Bundle-focused earn rates take effect",
+              "detail": "Basic fares earn 1x-11x (4x-14x cardmembers); Economy, Premium, Business, and First bundles earn 6x-16x (12x-22x cardmembers)."
+            },
+            { "date": "Dec. 31, 2026", "title": "Final day for legacy 2026 benefits", "detail": "Pre-overhaul elite seating and upgrade terms apply to bookings made through Dec. 31." },
+            {
+              "date": "Jan. 1, 2027",
+              "title": "New 2027 elite perks and upgrade windows launch",
+              "detail": "UpFront Plus and First Class upgrade windows expand to 4h (Silver), 8h (Gold), 18h (Platinum), and 24h (Diamond) on Economy or Premium bundles."
+            },
+            {
+              "date": "March 5, 2027",
+              "title": "First Bundle travel begins",
+              "detail": "New First Bundle includes a seat in the first two rows, two 50-lb checked bags, carry-on, Board First, and no change or cancel fees."
+            }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "Frontier Miles 2027 elite tiers and upgrade windows (eff. Jan. 1, 2027)",
+          "headers": ["Tier", "2027 Points", "Upgrade Window*", "Checked Bags", "Companion Benefit"],
+          "rows": [
+            ["Elite Silver", "15,000", "4 hrs (new)", "None", "Family pooling"],
+            ["Elite Gold", "25,000", "8 hrs (was 4 hrs)", "Carry-on only", "None"],
+            ["Elite Platinum", "50,000", "18 hrs (was 12 hrs)", "1 bag (50 lb, all on booking)", "2 companion certificates"],
+            ["Elite Diamond", "75,000", "24 hrs (same)", "2 bags (50 lb, all on booking)", "Unlimited companion travel"]
+          ],
+          "footnote": "Sources: Frontier Airlines Elite Status Benefits and Elite Benefits FAQ (accessed Dec. 29, 2026). *UpFront Plus or First Class upgrades require an Economy or Premium Bundle."
+        }
+      },
+      {
+        "after": 3,
+        "chart": {
+          "type": "hbar",
+          "title": "Frontier Miles 2027 Elite Status Point thresholds",
+          "categories": ["Elite Diamond", "Elite Platinum", "Elite Gold", "Elite Silver"],
+          "series": [
+            {
+              "name": "Elite Status Points",
+              "data": [75000, 50000, 25000, 15000]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Frontier Airlines Elite Status Benefits page (flyfrontier.com, accessed Dec. 29, 2026)."
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "A Frontier Airlines Airbus A320neo (N329FR) at Indianapolis International Airport; updated Frontier Miles elite benefits take effect for bookings from Jan. 1, 2027.",
+          "caption": "A Frontier Airlines Airbus A320neo (N329FR) at Indianapolis International Airport; updated Frontier Miles elite benefits take effect for bookings from Jan. 1, 2027.",
+          "source": "AVA Navigate / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_A320-251N_N329FR_@IND.jpg",
+          "src": "/images/news/fig/frontier-rolls-out-jan-1-elite-perks-with-75000-point-diamond-tier-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Frontier Airlines: Elite Status Benefits (effective Jan. 1, 2027)", "url": "https://www.flyfrontier.com/frontiermiles/elite-status-benefits/" },
+      {
+        "label": "Frontier Airlines FAQ: What travel benefits are included with Elite Status (pre-2027 baseline)",
+        "url": "https://faq.flyfrontier.com/help/what-travel-benefits-are-included-with-elite-status"
+      },
+      { "label": "Frontier Airlines Newsroom: GoWild Pass & Elite Silver promotion (Nov. 27, 2026)", "url": "https://news.flyfrontier.com/" }
+    ],
+    "imageCredit": { "author": "Joseph Zadeh", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:N352FR.jpg" }
+  },
+  {
+    "slug": "american-airlines-shortens-8-europe-routes-by-up-to-52-days-in-2027",
+    "title": "American Airlines Shortens 8 Europe Routes by Up to 52 Days in 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T18:14:51Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-airlines-shortens-8-europe-routes-by-up-to-52-days-in-2027.jpg",
+    "imageAlt": "American Airlines Boeing 777-200ER (N792AN) at Frankfurt Airport",
+    "excerpt": "American Airlines is ending eight seasonal European routes 20 to 52 days early in 2027, cutting 222 daily round trips and an estimated 111,462 transatlantic seats across five U.S. hubs.",
+    "keyTakeaways": [
+      "Schedule data from Cirium shows American Airlines shortening eight seasonal Europe routes by 20 to 52 days, removing nearly 450 individual flights and an estimated 111,462 seats.",
+      "Chicago O'Hare to Dublin takes the steepest cut at 52 days (ending Sept. 7 instead of Oct. 29), while Dallas/Fort Worth to Athens ends Aug. 8, 29 days early.",
+      "Philadelphia accounts for three of the eight trimmed routes, including Budapest and Prague, where the early October exits end American's only nonstop service to both capitals.",
+      "All eight routes still fly through peak July, when American plans 67 European routes and 79 daily transatlantic departures across 10 U.S. gateways."
+    ],
+    "body": [
+      "American Airlines is cutting short eight seasonal transatlantic routes in summer 2027 across five U.S. hubs and seven European countries, according to Cirium schedule data reported by Simple Flying on Dec. 29, 2026. The schedule trim removes 222 daily round trips, or nearly 450 individual flights, eliminating an estimated 111,462 seats across four routes flown by 273-seat Boeing 777-200ERs and four flown by 234-seat Boeing 787-8 Dreamliners.",
+      "Chicago O'Hare to Dublin takes the deepest reduction, ending Sept. 7 instead of Oct. 29, a 52-day cut. Dallas/Fort Worth to Athens drops 29 days, wrapping up Aug. 8 rather than Sept. 6. Six of the eight routes had been scheduled to run until Oct. 29 before the winter schedule switch; five of them will now end on Oct. 4 or Oct. 5.",
+      "Philadelphia International Airport absorbs three of the eight reductions, affecting flights to Budapest, Nice, and Prague. Because American serves Barcelona, Rome, Athens, Dublin, Venice, and Nice from multiple U.S. hubs in summer, travelers on those six routes retain alternate gateways. Budapest and Prague, however, rely solely on Philadelphia, ending American's nonstop service to both Central European capitals nearly a month earlier than planned. Charlotte to Barcelona is also being trimmed by 20 days to Sept. 15 before its scheduled May 27 resumption.",
+      "The pullback follows softer transatlantic occupancy alongside higher fuel expenses in American's third-quarter 2026 results, as reported by Simple Flying. In the three months ended Sept. 30, 2026, American grew Atlantic available seat miles 1.0% year over year to 15,023 million, while revenue passenger miles fell 1.6% to 12,746 million, lowering transatlantic load factor by 2.2 percentage points from 87.0% to 84.8%. Even with fuller discounts avoided, Atlantic passenger revenue climbed 15.6% to $2.438 billion as passenger yield rose 17.5% to 19.13 cents, though a $1.9 billion year-over-year jump in quarterly fuel costs contributed to a $269 million net loss on $16.3 billion in revenue.",
+      "On American's third-quarter earnings call in October, Chief Commercial Officer Nat Pieper said the carrier had \"prioritized yield over load factor, proactively securing meaningfully higher yields in exchange for slightly lower loads.\" Trimming shoulder-season September and October flying lets the airline protect those fares once peak summer leisure demand fades.",
+      "Despite the earlier autumn exits, all eight affected routes remain on the schedule for peak July 2027. Across its entire European network next July, American still plans 67 routes linking 10 U.S. airports with 23 European cities, totaling 553 weekly departures, or 79 daily flights each way, led by Philadelphia with 21 routes and 22 daily departures. American is also rolling out six new or returning European services in spring 2027, starting March 28 with New York JFK to Amsterdam and Philadelphia to Porto on Airbus A321XLRs, followed by JFK to Nice and Philadelphia to Vienna on May 6, and Charlotte to Barcelona and Philadelphia to Reykjavik on May 27."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "chart": {
+          "type": "hbar",
+          "title": "Days cut from American Airlines seasonal Europe routes in 2027",
+          "categories": [
+            "ORD-Dublin (787-8)",
+            "DFW-Athens (777-200ER)",
+            "PHL-Prague (787-8)",
+            "DFW-Venice (777-200ER)",
+            "MIA-Rome (777-200ER)",
+            "PHL-Budapest (787-8)",
+            "PHL-Nice (787-8)",
+            "CLT-Barcelona (777-200ER)"
+          ],
+          "series": [
+            {
+              "name": "Days cut",
+              "data": [52, 29, 25, 24, 24, 24, 24, 20]
+            }
+          ],
+          "y_axis_format": "",
+          "footnote": "Source: Cirium schedule data via Simple Flying (Dec. 29, 2026). Total: 222 daily round trips cut across 8 routes."
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "title": "American Airlines seasonal Europe routes ending early in 2027",
+          "headers": ["Route", "Aircraft", "Original End", "New End", "Days Cut"],
+          "rows": [
+            ["Chicago (ORD)-Dublin", "787-8", "Oct. 29", "Sept. 7", "52"],
+            ["Dallas (DFW)-Athens", "777-200ER", "Sept. 6", "Aug. 8", "29"],
+            ["Philadelphia (PHL)-Prague", "787-8", "Oct. 29", "Oct. 4", "25"],
+            ["Dallas (DFW)-Venice", "777-200ER", "Oct. 29", "Oct. 5", "24"],
+            ["Miami (MIA)-Rome", "777-200ER", "Oct. 29", "Oct. 5", "24"],
+            ["Philadelphia (PHL)-Budapest", "787-8", "Oct. 29", "Oct. 5", "24"],
+            ["Philadelphia (PHL)-Nice", "787-8", "Oct. 29", "Oct. 5", "24"],
+            ["Charlotte (CLT)-Barcelona", "777-200ER", "Oct. 5", "Sept. 15", "20"]
+          ],
+          "footnote": "Source: Cirium schedule data via Simple Flying (Dec. 29, 2026). Estimated capacity cut: 111,462 seats."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Given today's elevated fuel prices, we now expect our growth rate in 2027 to decelerate considerably.",
+          "attribution": "Robert Isom",
+          "role": "Chief Executive Officer, American Airlines (Q3 2026 earnings call)"
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "An American Airlines Boeing 777-200ER (N756AM); four of the eight shortened 2027 seasonal European routes use 273-seat 777-200ERs.",
+          "caption": "An American Airlines Boeing 777-200ER (N756AM); four of the eight shortened 2027 seasonal European routes use 273-seat 777-200ERs.",
+          "source": "Cory W. Watts from Madison, Wisconsin, United States of America / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_777-200ER_(N756AM)_(6879225009).jpg",
+          "src": "/images/news/fig/american-airlines-shortens-8-europe-routes-by-up-to-52-days-in-2027-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simple Flying: American Airlines Ending 8 Europe Routes Early In 2027 As Demand Cools (citing Cirium, Dec. 29, 2026)",
+        "url": "https://simpleflying.com/american-airlines-ending-8-europe-routes-early-in-2027-see-full-list/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Anna Zvereva from Tallinn, Estonia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_B777-200ER_(N792AN)_@_FRA,_Feb_2017.jpg"
+    }
+  },
+  {
     "slug": "indigo-bluchip-loyalty-program-crosses-20-million-members-after-2-years",
     "title": "IndiGo BluChip Loyalty Program Crosses 20 Million Members After 2 Years",
     "category": "Passenger Rights & Loyalty",
@@ -28316,14 +28671,24 @@
         "label": "NBC10 Boston: Houseboat set loose by nor'easter drifts over to Boston's Logan airport (Dec. 28, 2026)",
         "url": "https://www.nbcboston.com/news/local/boston-logan-airport-houseboat-storm-picture/4069389/"
       },
-      { "label": "WHDH 7News: 2 JetBlue planes collide on tarmac at Logan Airport (Feb. 8, 2024)", "url": "https://whdh.com/news/2-jetblue-planes-collide-on-tarmac-at-logan-airport/" }
+      { "label": "WHDH 7News: 2 JetBlue planes collide on tarmac at Logan Airport (Feb. 8, 2024)", "url": "https://whdh.com/news/2-jetblue-planes-collide-on-tarmac-at-logan-airport/" },
+      {
+        "label": "Aviation A2Z: JetBlue Jet Damaged at Boston as Massport Blames Jet Bridge Auto Leveler (Dec. 29, 2026)",
+        "url": "https://aviationa2z.com/index.php/2026/12/29/jetblue-jet-damaged-as-massport-blames-jet-bridge-auto-leveler/"
+      }
     ],
     "imageCredit": {
       "author": "4300streetcar",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:JetBlue_Airways_Airbus_A220-300_N3251J_at_gate_C33_at_Boston_Logan_International_Airport_July_2026.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "text": "Massport attributed the Terminal C jet bridge collapse to an \"auto leveler issue\" in a statement reported by WCVB and cited by Aviation A2Z on Dec. 29, reiterating that the nor'easter played no role. Aviation A2Z reported the bridge gave way at about 8 p.m. ET Monday shortly after arriving passengers had deplaned, and noted Massport had not yet specified how the leveling mechanism failed."
+      }
+    ]
   },
   {
     "slug": "tsa-screens-2-65-million-on-dec-28-as-noreaster-monday-trails-2025-by-5-7",

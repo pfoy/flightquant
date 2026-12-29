@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T15:10:17Z",
-  "faaUpdateTime": "Tue Dec 29 15:09:58 2026 GMT",
-  "observedAt": "2026-12-29T15:09:58Z",
+  "fetchedAt": "2026-12-29T18:10:12Z",
+  "faaUpdateTime": "Tue Dec 29 18:09:37 2026 GMT",
+  "observedAt": "2026-12-29T18:09:37Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 13,
-  "delayProgramCount": 7,
+  "activeCount": 11,
+  "delayProgramCount": 5,
   "closureCount": 0,
   "restrictionCount": 6,
   "events": [
@@ -45,30 +45,21 @@
       "kind": "delay"
     },
     {
-      "airport": "EWR",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:MINIT:EQ",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
+      "airport": "APF",
+      "type": "Ground Delay",
+      "reason": "airport volume",
+      "minDelay": "Avg 1 hour and 14 minutes",
+      "maxDelay": "Max 3 hours and 40 minutes",
+      "trend": "Listed",
       "kind": "delay"
     },
     {
       "airport": "FLL",
       "type": "Departure Delay",
       "reason": "TM Initiatives:MIT:VOL",
-      "minDelay": "16 minutes",
-      "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "JFK",
-      "type": "Departure Delay",
-      "reason": "EQ:FAA",
-      "minDelay": "31 minutes",
-      "maxDelay": "45 minutes",
-      "trend": "Increasing",
+      "minDelay": "15 minutes",
+      "maxDelay": "29 minutes",
+      "trend": "Decreasing",
       "kind": "delay"
     },
     {
@@ -77,15 +68,6 @@
       "reason": "TM Initiatives:SWAP:WX",
       "minDelay": "16 minutes",
       "maxDelay": "30 minutes",
-      "trend": "Increasing",
-      "kind": "delay"
-    },
-    {
-      "airport": "TEB",
-      "type": "Departure Delay",
-      "reason": "TM Initiatives:Metering:",
-      "minDelay": "46 minutes",
-      "maxDelay": "1 hour",
       "trend": "Increasing",
       "kind": "delay"
     },
