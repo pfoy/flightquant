@@ -2452,7 +2452,15 @@
         "label": "Simple Flying: American Airlines diverts 3 jets to Cancun and cancels 24 Cuba flights",
         "url": "https://simpleflying.com/american-airlines-diverts-cancun-cancels-cuba-flights-airspace-ban/"
       },
-      { "label": "AirlineGeeks: Strike on Cuba disrupts travel across the Caribbean", "url": "https://airlinegeeks.com/2026/12/28/strike-on-cuba-disrupts-travel-across-the-caribbean/" }
+      { "label": "AirlineGeeks: Strike on Cuba disrupts travel across the Caribbean", "url": "https://airlinegeeks.com/2026/12/28/strike-on-cuba-disrupts-travel-across-the-caribbean/" },
+      {
+        "label": "FAA: KICZ NOTAM A0060/26, Prohibition Against Certain Flights in the Habana FIR (MUFH)",
+        "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0060_26_MUFH.pdf"
+      },
+      {
+        "label": "AeroTime: FAA extends Cuba flight ban as Caribbean travel disrupted (Dec. 28, 2026)",
+        "url": "https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption"
+      }
     ],
     "imageCredit": {
       "author": "Tacorontey",
@@ -2480,6 +2488,10 @@
       {
         "date": "2026-12-29",
         "text": "American Airlines extended its suspension of Cuba flights through Jan. 1, 2027, saying late Monday it expects to resume full operations on Jan. 2 pending the FAA reopening Cuban airspace, CNBC reported. Southwest Airlines also extended the pause on its sole Cuba route between Tampa and Havana into Tuesday, while the FAA advised Canadian carriers to avoid the area. Aviation analytics firm Cirium reported 941 flights were scheduled in and out of Cuba in December, down from 1,688 a year earlier."
+      },
+      {
+        "date": "2026-12-29",
+        "text": "As of 6:30 a.m. ET Tuesday, the FAA had not posted a further extension: the text of the extension NOTAM, KICZ A0060/26, published on the FAA's U.S. Airspace Restrictions page, shows it took effect at 14:35 UTC (9:35 a.m. ET) on Dec. 28 and runs until 14:00 UTC (9 a.m. ET) on Tuesday, Dec. 29. The NOTAM is an emergency order under 49 U.S.C. 40113(a), 44701(a)(5) and 46105(c). It lets covered U.S. operators fly in the Havana FIR only with authorization from another U.S. government agency with FAA approval, or with an FAA deviation, exemption or other authorization, which operators must request by calling the FAA Washington Operations Center. Pilots may deviate from it only as far as an in-flight emergency requires."
       }
     ]
   },
@@ -26960,9 +26972,19 @@
       {
         "label": "Skift: India puts on hold new policy making flight seat selection free (Apr. 6, 2026)",
         "url": "https://skift.com/2026/04/06/india-puts-on-hold-new-policy-making-flight-seat-selection-free/"
+      },
+      {
+        "label": "Storyboard18: Raghav Chadha questions IndiGo, Air India, Akasa Air, SpiceJet over seat selection charges; seeks free window and aisle seats (Dec. 29, 2026)",
+        "url": "https://www.storyboard18.com/brand-marketing/india-reviews-airline-seat-selection-charges-after-rajya-sabha-query-ws-l-117705.htm"
       }
     ],
-    "imageCredit": { "author": "User:Jer.dv", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndiGo_A320_Interior.jpg" }
+    "imageCredit": { "author": "User:Jer.dv", "license": "Public domain", "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndiGo_A320_Interior.jpg" },
+    "updates": [
+      {
+        "date": "2026-12-29",
+        "text": "Storyboard18 reported on Dec. 29 that Chadha had also asked whether the free seats are spread evenly across window, aisle and middle seats, or whether passengers who won't pay extra end up with only middle seats. Its report carries no statement from IndiGo, Air India, Akasa Air or SpiceJet on the exchange. Storyboard18 also reported that the 60% free-seat requirement was put on hold on April 2 after the Federation of Indian Airlines and Akasa Air raised concerns about commercial and operational effects, including on fare structures. It said other passenger measures from the March package, including transparency in seat allocation and seating passengers on the same PNR together, \"continued to remain in force.\" Its report does not say the hold has been lifted."
+      }
+    ]
   },
   {
     "slug": "tsa-screens-2-88-million-on-dec-27-busiest-day-of-the-holiday-rush-so-far",
@@ -27683,12 +27705,20 @@
       {
         "label": "CBS Miami: Air France flight taken to remote area at MIA after potential threat",
         "url": "https://www.cbsnews.com/miami/news/air-france-flight-taken-to-remote-area-at-miami-international-airport-after-potential-threat/"
+      },
+      {
+        "label": "One Mile at a Time: Air France flight to Miami escorted by fighter jets over security incident",
+        "url": "https://onemileatatime.com/news/air-france-flight-miami-escorted-fighter-jets-security-incident/"
       }
     ],
     "updates": [
       {
         "date": "2026-12-29",
         "text": "The Miami-Dade Sheriff's Office completed its security sweep of Air France Flight 90 and gave the all-clear late Monday with no injuries or damage reported, WSVN 7News and CBS Miami reported. Two taxiways were temporarily closed during the investigation while passengers were screened and bused to the terminal; Air France said it regretted the inconvenience and \"reiterates that the safety of its passengers and crew is its top priority.\""
+      },
+      {
+        "date": "2026-12-29",
+        "text": "The Miami-Dade Sheriff's Office later said the security sweep of Air France Flight 90 was completed and the all-clear was given, WSVN 7News and CBS Miami reported; officials still have not said what the threat was, and no arrests or injuries were reported. CBS Miami reported that the jet taxied to a remote part of the airfield and that Air France said passengers were screened before being taken by bus to the terminal; the airline said it regrets the inconvenience and that the safety of its passengers and crew is its top priority. One Mile at a Time identified the aircraft as a Boeing 777-300ER, registration F-GSQV, and reported that the return flight to Paris, scheduled for 8 p.m., took off at 12:22 a.m. Reports on social media that U.S. Air Force F-16s escorted the flight in have not been confirmed by officials."
       }
     ]
   }
