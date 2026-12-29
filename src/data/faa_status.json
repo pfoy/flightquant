@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-29T03:10:24Z",
-  "faaUpdateTime": "Tue Dec 29 03:10:01 2026 GMT",
-  "observedAt": "2026-12-29T03:10:01Z",
+  "fetchedAt": "2026-12-29T06:10:18Z",
+  "faaUpdateTime": "Tue Dec 29 06:09:59 2026 GMT",
+  "observedAt": "2026-12-29T06:09:59Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -21,8 +21,8 @@
     "BOS"
   ],
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
-  "activeCount": 9,
-  "delayProgramCount": 4,
+  "activeCount": 7,
+  "delayProgramCount": 2,
   "closureCount": 0,
   "restrictionCount": 5,
   "events": [
@@ -32,24 +32,6 @@
       "reason": "wind",
       "minDelay": "Avg 1 hour and 30 minutes",
       "maxDelay": "Max 4 hours and 16 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "SAN",
-      "type": "Ground Delay",
-      "reason": "airport volume",
-      "minDelay": "Avg 36 minutes",
-      "maxDelay": "Max 1 hour and 17 minutes",
-      "trend": "Listed",
-      "kind": "delay"
-    },
-    {
-      "airport": "EWR",
-      "type": "Ground Delay",
-      "reason": "wind",
-      "minDelay": "Avg 1 hour and 55 minutes",
-      "maxDelay": "Max 8 hours and 43 minutes",
       "trend": "Listed",
       "kind": "delay"
     },

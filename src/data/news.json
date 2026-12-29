@@ -1,5 +1,310 @@
 [
   {
+    "slug": "southwest-and-delta-issue-cuba-airspace-waivers-across-4-airports",
+    "title": "Southwest and Delta Issue Cuba Airspace Waivers Across 4 Airports",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-29T06:14:49Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/southwest-and-delta-issue-cuba-airspace-waivers-across-4-airports.jpg",
+    "imageAlt": "Delta Air Lines Boeing 737-900ER N820DN, one of the U.S. carriers issuing Caribbean travel waivers during the Cuban airspace closure",
+    "excerpt": "Delta and Southwest have published flexible rebooking waivers covering Havana, Grand Cayman, Kingston, and Montego Bay, while federal rules guarantee cash refunds when flights are canceled.",
+    "keyTakeaways": [
+      "Delta's Cuban Airspace Closure waiver covers 4 airports (HAV, GCM, KIN, MBJ) for Dec. 29-30 travel, with fare differences waived if rebooked by Jan. 2, 2027.",
+      "Southwest's advisory covers Havana (HAV) for Dec. 28-29 travel, allowing fee-free rebooking or standby within 14 days of the original travel date.",
+      "Under 14 CFR 260.6, travelers whose U.S.-Cuba or Caribbean flights are canceled or significantly delayed are owed a full cash refund even on nonrefundable tickets if they decline rebooking or credits.",
+      "Flyers booked on flights to Grand Cayman, Kingston, or Montego Bay that still operate via longer bypass routes qualify for voluntary airline waivers, not automatic DOT cash refunds."
+    ],
+    "body": [
+      "Southwest Airlines and Delta Air Lines have issued formal travel waivers covering four Cuba and western Caribbean airports after the Federal Aviation Administration barred U.S. civil aircraft from Cuban airspace, giving holiday travelers fee-free rebooking options alongside federal cash-refund rights for canceled flights.",
+      "Delta Air Lines published its Cuban Airspace Closure advisory on Dec. 28 at 12:59 p.m. Eastern, covering flights to, from, or through Havana (HAV), Grand Cayman (GCM), Kingston (KIN), and Montego Bay (MBJ) for travel on Dec. 29 and Dec. 30, 2026. The waiver applies to tickets issued on or before Dec. 28, 2026. Customers who rebook in the same cabin on or before Jan. 2, 2027, for a new departure on or before Jan. 2, 2027, will have fare differences waived. Travelers who cannot fly within that window may cancel and apply the unused value as an eCredit valid for one year from the original ticket issue date.",
+      "Southwest Airlines posted a separate Cuban Airspace Closure travel advisory covering Havana (HAV) for Monday, Dec. 28, and Tuesday, Dec. 29, 2026. Affected customers may rebook or travel standby within 14 days of their original travel date between the same city pairs without paying a fare difference. Southwest's advisory also notes that if the carrier cancels or significantly delays a flight and the traveler chooses not to fly, the passenger is eligible for a refund of both the unused ticket (including nonrefundable fares) and optional charges such as Extra Legroom seats or Priority Boarding.",
+      "For passengers deciding between a voucher and cash, U.S. Department of Transportation regulation 14 CFR 260.6 draws a clear line. Whenever an airline cancels or significantly delays a scheduled flight to, from, or within the United States, even because of a government airspace closure, the carrier must provide a full, prompt refund of the airfare, taxes, and ancillary fees to the original form of payment if the passenger declines rebooking and declines a travel credit. Under DOT rules, credit card refunds must be issued within 7 business days and other payment refunds within 20 calendar days.",
+      "That distinction matters most for travelers heading to Jamaica or the Cayman Islands rather than Cuba itself. Because flights to Grand Cayman, Kingston, and Montego Bay are largely operating on longer detour routes around Cuban airspace rather than canceling outright, passengers who choose not to travel on an operating flight are generally limited to Delta's fee-free rebooking window or an eCredit unless their specific flight is canceled or significantly delayed."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Cuba airspace closure waivers vs. U.S. DOT cash refund rights",
+          "headers": ["Policy / Carrier", "Covered Airports", "Impacted Dates", "Rebooking / Refund Terms"],
+          "rows": [
+            [
+              "Delta Air Lines",
+              "HAV, GCM, KIN, MBJ",
+              "Dec. 29-30, 2026",
+              "Change & depart by Jan. 2, 2027 (same cabin, no fare diff) or 1-yr eCredit"
+            ],
+            [
+              "Southwest Airlines",
+              "HAV",
+              "Dec. 28-29, 2026",
+              "Rebook or standby within 14 days (same city pair, no fare diff)"
+            ],
+            [
+              "DOT Rule (14 CFR 260.6)",
+              "All U.S. flights",
+              "Any cancellation / major delay",
+              "Full cash refund to original payment (7 business days card / 20 calendar days other)"
+            ]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "A covered carrier that is the merchant of record must provide a full and prompt refund of the airfare, including any taxes and ancillary fees... to a consumer that holds a nonrefundable ticket on a scheduled flight to, from, or within the United States for any cancelled flight or significantly delayed or changed flight.",
+          "attribution": "U.S. Department of Transportation",
+          "role": "14 CFR 260.6(a)(1), Electronic Code of Federal Regulations"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Key Cuba airspace waiver and refund deadlines",
+          "items": [
+            { "date": "Dec. 28, 2026", "title": "Delta ticket-issue cutoff", "detail": "Delta's Cuba/Caribbean waiver applies only to tickets issued on or before Dec. 28." },
+            { "date": "Dec. 28-30, 2026", "title": "Impacted travel window", "detail": "Southwest covers Dec. 28-29 (HAV); Delta covers Dec. 29-30 (HAV, GCM, KIN, MBJ)." },
+            { "date": "Jan. 2, 2027", "title": "Delta rebook and departure deadline", "detail": "New Delta flights must be booked and departed on or before Jan. 2 to waive fare differences." },
+            {
+              "date": "+14 days from original flight",
+              "title": "Southwest rebooking window",
+              "detail": "Southwest Havana passengers may rebook or fly standby within 14 days without fare difference."
+            },
+            {
+              "date": "7 business / 20 calendar days",
+              "title": "DOT statutory refund timeline",
+              "detail": "Prompt cash refund deadline for canceled flights when travelers decline vouchers or rebooking."
+            }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "Jose Marti International Airport (HAV) in Havana, covered by both Delta's and Southwest's Cuban airspace closure travel waivers.",
+          "caption": "Jose Marti International Airport (HAV) in Havana, covered by both Delta's and Southwest's Cuban airspace closure travel waivers.",
+          "source": "Germanramos2 / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aeropuerto_Internacional_Jos%C3%A9_Mart%C3%AD_(La_Havana,_Cuba)_20250828_001.jpg",
+          "src": "/images/news/fig/southwest-and-delta-issue-cuba-airspace-waivers-across-4-airports-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Delta Air Lines: Cuban Airspace Closure Travel Advisory (HAV, GCM, KIN, MBJ)", "url": "https://www.delta.com/us/en/advisories/airports/cuban-airspace-closure" },
+      { "label": "Southwest Airlines: Travel Advisories & Alerts (Cuban Airspace Closure - HAV)", "url": "https://www.southwest.com/travel-advisory/" },
+      { "label": "eCFR (Cornell LII): 14 CFR 260.6 Refunding fare for flights cancelled or significantly delayed", "url": "https://www.law.cornell.edu/cfr/text/14/260.6" }
+    ],
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_N820DN_Boeing_737-900_Atlanta_-_February_2019_(47472902622).jpg"
+    }
+  },
+  {
+    "slug": "xejet-embraer-erj-145-crashes-near-owerri-nigeria-killing-4-crew-members",
+    "title": "XEJet Embraer ERJ-145 Crashes Near Owerri, Nigeria, Killing 4 Crew",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-29T06:14:49Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/xejet-embraer-erj-145-crashes-near-owerri-nigeria-killing-4-crew-members.jpg",
+    "imageAlt": "Nnamdi Azikiwe International Airport in Abuja, Nigeria, where the XEJet Embraer ERJ-145 departed for Owerri",
+    "excerpt": "Four crew members died and the female first officer survived after an XEJet Embraer ERJ-145 positioning from Abuja crashed on approach to Owerri's Sam Mbakwe airport on Dec. 28.",
+    "keyTakeaways": [
+      "An XEJet Limited Embraer ERJ-145 (registration 5N-BZN) operating from Abuja to Owerri crashed outside the airport perimeter on Monday night, Dec. 28, 2026.",
+      "All five people aboard were crew members on a positioning flight to pick up passengers; four died and the female first officer survived.",
+      "Owerri Air Traffic Control cleared the jet to land at about 9:53 p.m. local time before all radio contact ceased near Afiogu Village and the Logara axis.",
+      "Nigeria's Safety Investigation Bureau (NSIB), NCAA, and FAAN have opened a formal investigation while XEJet withholds victim names pending family notification."
+    ],
+    "body": [
+      "Four crew members were killed and one survived after an XEJet Limited Embraer ERJ-145 regional jet crashed on approach to Sam Mbakwe International Cargo Airport in Owerri, Imo State, Nigeria, on Monday night, Dec. 28, 2026, Nigerian aviation authorities confirmed Tuesday.",
+      "The aircraft, registration 5N-BZN, had departed Abuja on a positioning flight to pick up passengers in Owerri and carried five crew members with no passengers aboard, according to statements from the Federal Airports Authority of Nigeria (FAAN) and Minister of Aviation and Aerospace Development Festus Keyamo reported by Punch and Leadership.",
+      "Keyamo said the crew requested and received landing clearance from Owerri Air Traffic Control at about 9:53 p.m. local time, after which all communication with the jet was lost. Search teams later located the wreckage outside the airport perimeter near Afiogu Village along the Logara axis.",
+      "In an update posted on X and reported by Leadership, Keyamo identified the sole survivor as the female first officer, who was evacuated by ambulance for emergency medical care. The four deceased crew members were the Ukrainian captain, two female cabin crew members, and a female flight engineer. FAAN said its Aerodrome Rescue and Fire Fighting Services (ARFFS) and Aviation Security units deployed immediately upon notification, while Keyamo credited the Imo State Government with evacuating the co-pilot to the Federal Medical Centre in Owerri.",
+      "XEJet Limited confirmed it is cooperating with the Federal Ministry of Aviation and Aerospace Development, the Nigerian Safety Investigation Bureau (NSIB), the Nigerian Civil Aviation Authority (NCAA), FAAN, and the Imo State Government to determine what caused the crash. The carrier said it would withhold the identities of the deceased crew until their families have been formally notified, adding in its statement that it is too early to determine the cause and urging the public and media to avoid speculation."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "XEJet Embraer ERJ-145 Owerri crash summary (Dec. 28, 2026)",
+          "headers": ["Item", "Confirmed Detail"],
+          "rows": [
+            ["Operator", "XEJet Limited (Nigeria)"],
+            ["Aircraft / Registration", "Embraer ERJ-145 (5N-BZN)"],
+            ["Route / Mission", "Abuja (ABV) to Owerri (QOW), passenger pickup positioning"],
+            ["Last ATC Contact", "~9:53 p.m. WAT (cleared to land by Owerri ATC)"],
+            ["Crash Site", "Afiogu Village / Logara axis, outside airport perimeter"],
+            ["Occupants", "5 crew (4 killed, 1 survivor: female first officer)"],
+            ["Lead Agencies", "NSIB, NCAA, FAAN, Federal Ministry of Aviation"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Regrettably, preliminary reports indicate that four persons lost their lives, while one survivor is being transferred to the Air Force Hospital by a FAAN ARFFS ambulance for further medical attention.",
+          "attribution": "Federal Airports Authority of Nigeria (FAAN)",
+          "role": "Official statement via X, reported by Punch (Dec. 29, 2026)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Owerri approach timeline and investigation sequence",
+          "items": [
+            { "date": "Dec. 28, ~9:53 p.m. WAT", "title": "Landing clearance and loss of contact", "detail": "5N-BZN receives landing clearance from Owerri ATC; radio contact is lost on approach." },
+            {
+              "date": "Dec. 28 late night",
+              "title": "Emergency response at Afiogu Village",
+              "detail": "FAAN ARFFS, AVSEC, and Imo State ambulance locate wreckage and rescue the female first officer."
+            },
+            {
+              "date": "Dec. 29 morning",
+              "title": "Death toll confirmed at 4; NSIB probe begins",
+              "detail": "FAAN and Minister Festus Keyamo confirm four crew fatalities; XEJet pledges full cooperation with NSIB."
+            }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "A representative Embraer ERJ-145 regional jet (different operator). XEJet's 5N-BZN was an Embraer ERJ-145 operating from Abuja to Owerri.",
+          "caption": "A representative Embraer ERJ-145 regional jet (different operator). XEJet's 5N-BZN was an Embraer ERJ-145 operating from Abuja to Owerri.",
+          "source": "Tomás Del Coro from Las Vegas, Nevada, USA / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Champion_Air_-_Embraer_EMB-145LU_(ERJ-145LU)_N138DE_(cn_145129)_Earnhart_Racing_Team_(5501851842).jpg",
+          "src": "/images/news/fig/xejet-embraer-erj-145-crashes-near-owerri-nigeria-killing-4-crew-members-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Punch: Owerri aircraft crash: Death toll rises to four, one survives (FAAN & Keyamo statements)",
+        "url": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/"
+      },
+      { "label": "Leadership: Keyamo Reveals Nationality, Gender of Crew in Owerri XEJet Crash", "url": "https://leadership.ng/keyamo-reveals-nationality-gender-of-crew-in-owerri-xejet-crash/" },
+      {
+        "label": "Leadership: XEJet To Release Identities of Owerri Crash Victims After Contacting Families",
+        "url": "https://leadership.ng/xejet-to-release-identities-of-owerri-crash-victims-after-contacting-families/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Jamie Tubers",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Abuja_airport_expansion.jpg"
+    }
+  },
+  {
+    "slug": "american-airlines-737-800-n813nn-stranded-in-cuba-faces-7-day-export-limit",
+    "title": "American Airlines 737-800 Stranded in Cuba Faces 7-Day US Export Clock",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-29T06:14:49Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/american-airlines-737-800-n813nn-stranded-in-cuba-faces-7-day-export-limit.jpg",
+    "imageAlt": "American Airlines Boeing 737-800 at Miami International Airport, sister ship of N813NN stranded in Santa Clara, Cuba",
+    "excerpt": "An American Airlines Boeing 737-800 parked in Santa Clara since Christmas Day cannot ferry home under the FAA's Cuba airspace ban, putting the jet on a seven-day U.S. export-control clock that expires Jan. 1.",
+    "keyTakeaways": [
+      "American Airlines Boeing 737-800 N813NN has remained on the ground at Santa Clara (SNU) since arriving from Miami on flight AA1573 on Dec. 25, 2026.",
+      "The jet was scheduled to ferry back to Miami on Monday morning, Dec. 28, as AA9818, hours after U.S. strikes on Havana triggered an FAA ban on U.S. civil aircraft in Cuban airspace.",
+      "Under 15 CFR 740.15 (License Exception AVS), a U.S.-registered commercial aircraft on temporary sojourn in Cuba may not stay longer than seven consecutive days without special federal authorization.",
+      "Detours around Cuban airspace on Dec. 28 stretched Miami-Grand Cayman flight AA956 to 2 hours 14 minutes (vs. 64 minutes Sunday) and Miami-Montego Bay flight AA1277 to 2 hours 15 minutes (vs. 1 hour 18 minutes average)."
+    ],
+    "body": [
+      "An American Airlines Boeing 737-800 has been stranded on the ramp at Abel Santamaria Airport in Santa Clara, Cuba (SNU) since Christmas Day, caught between an emergency Federal Aviation Administration airspace ban and a seven-day U.S. export-control limit that expires on Jan. 1, 2027.",
+      "The 17.2-year-old jet, registered N813NN (MSN 30918, delivered in November 2009), operated flight AA1573 from Miami International Airport (MIA) to Santa Clara on Dec. 25, departing at 1:30 p.m. and touching down at 3:35 p.m., 25 minutes behind schedule, according to Simple Flying and View from the Wing. The aircraft was removed from service in Santa Clara after landing, prompting American to dispatch a second Boeing 737 to carry return passengers and crew back to Miami.",
+      "American scheduled N813NN to return empty to Miami on Monday morning, Dec. 28, as ferry flight AA9818, with View from the Wing citing a 9:20 a.m. Eastern departure and Flightradar24 logs cited by Simple Flying showing a 10:20 a.m. slot. Hours earlier, at 1:57 a.m. Eastern, U.S. military strikes hit targets in Havana, prompting the FAA to prohibit U.S. air carriers, commercial operators, and U.S.-registered civil aircraft from operating at any altitude in the Havana Flight Information Region through at least 9:00 a.m. Eastern Tuesday, Dec. 29.",
+      "Because American, Delta, and Southwest normally turn their Cuba flights back to the United States the same day without overnighting aircraft or crews, N813NN appears to be the only U.S. commercial airliner trapped on the island, View from the Wing reported. Cuba itself did not close its airspace, allowing foreign carriers such as Copa Airlines and Air Century to continue operating.",
+      "If the FAA restriction prevents American from securing a ferry authorization before New Year's Day, the carrier faces a rare federal compliance bind. Under U.S. Export Administration Regulations, flying a U.S.-registered airliner to Cuba relies on License Exception AVS (15 CFR 740.15). The Note to paragraph (a) of that rule states that an aircraft exported on temporary sojourn may not remain in Cuba for more than seven consecutive days before departing for the United States or another license-free destination. With N813NN arriving on Dec. 25, that seven-day window closes on Jan. 1, meaning one federal agency bars the jet from leaving while another restricts it from staying.",
+      "Meanwhile, routing around Cuban airspace added more than an hour to South Florida flights to the western Caribbean on Monday. View from the Wing noted that American flight AA956 from Miami to Grand Cayman flew roughly 350 miles over the Gulf before turning south, taking 2 hours 14 minutes in the air compared with 64 minutes on Sunday. Simple Flying's flight tracker similarly recorded American flight AA1277 from Miami to Montego Bay taking 2 hours 15 minutes on Monday via an eastern detour over Haiti, compared with a historical average of 1 hour 18 minutes."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "N813NN Santa Clara timeline and federal 7-day export clock",
+          "items": [
+            { "date": "Dec. 25, 2026", "title": "AA1573 lands at Santa Clara (SNU)", "detail": "N813NN arrives 3:35 p.m. from MIA, goes out of service; rescue 737 returns passengers and crew." },
+            {
+              "date": "Dec. 28, 1:57 a.m. ET",
+              "title": "Havana strikes trigger FAA airspace ban",
+              "detail": "Emergency NOTAM bars U.S. carriers and U.S.-registered civil aircraft from Cuban airspace."
+            },
+            { "date": "Dec. 28 morning", "title": "Ferry flight AA9818 canceled", "detail": "Planned empty return to Miami is halted; N813NN remains the sole U.S. jet stuck in Cuba." },
+            { "date": "Dec. 29, 9:00 a.m. ET", "title": "Extended FAA ban window", "detail": "Current FAA restriction runs through Tuesday morning unless extended; special waiver needed for ferry." },
+            { "date": "Jan. 1, 2027", "title": "15 CFR 740.15 seven-day limit", "detail": "Temporary sojourn exception for U.S. aircraft in Cuba expires after 7 consecutive days." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Stranded American Airlines Boeing 737-800 (N813NN) aircraft profile",
+          "headers": ["Attribute", "Detail"],
+          "rows": [
+            ["Registration / Hex", "N813NN (AB15BA)"],
+            ["Aircraft Type", "Boeing 737-823 (737-800)"],
+            ["MSN / Line Number", "30918 / LN 3077"],
+            ["Delivered / Age", "Nov. 4, 2009 (17.2 years)"],
+            ["Cabin Layout", "172 seats (16 First, 156 Main Cabin incl. 24 MCE)"],
+            ["Stranded Location", "Abel Santamaria Airport, Santa Clara (SNU)"]
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "chart": {
+          "type": "hbar",
+          "title": "South Florida Caribbean flight times before vs. during Cuba airspace ban (minutes)",
+          "categories": ["AA956 Miami-Grand Cayman", "AA1277 Miami-Montego Bay"],
+          "series": [
+            {
+              "name": "Normal / Dec. 27",
+              "data": [64, 78]
+            },
+            {
+              "name": "Dec. 28 Cuba bypass",
+              "data": [134, 135]
+            }
+          ],
+          "y_axis_format": "min",
+          "footnote": "Source: View from the Wing (AA956 Dec. 27 vs. Dec. 28 airborne time) and Simple Flying Flight Tracker (AA1277 historical avg vs. Dec. 28)."
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "An American Airlines Boeing 737-823 (sister ship N951AA) at Miami International Airport, the hub where stranded 737-800 N813NN departed for Santa Clara on Dec. 25.",
+          "caption": "An American Airlines Boeing 737-823 (sister ship N951AA) at Miami International Airport, the hub where stranded 737-800 N813NN departed for Santa Clara on Dec. 25.",
+          "source": "Venkat Mangudi / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_737-823_(N951AA)_at_Miami_International_Airport.jpg",
+          "src": "/images/news/fig/american-airlines-737-800-n813nn-stranded-in-cuba-faces-7-day-export-limit-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "eCFR (Cornell LII): 15 CFR 740.15 License Exception AVS (7-day aircraft temporary sojourn limit)", "url": "https://www.law.cornell.edu/cfr/text/15/740.15" },
+      {
+        "label": "View from the Wing: American Airlines Jet Trapped in Cuba After U.S. Airstrikes",
+        "url": "https://viewfromthewing.com/american-airlines-jet-trapped-in-cuba-after-u-s-airstrikes-washington-wont-let-it-leave-and-may-not-let-it-stay/"
+      },
+      {
+        "label": "Simple Flying: American Airlines Boeing 737 Stranded in Cuba by FAA Ban Hours Before Its Flight Home",
+        "url": "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/"
+      }
+    ],
+    "imageCredit": {
+      "author": "JTOcchialini",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-800_of_American_Airlines_at_Miami_International_Airport,_2016_(32072989736).jpg"
+    }
+  },
+  {
     "slug": "tsa-screens-2-88-million-on-dec-27-busiest-day-of-december-2026",
     "title": "TSA Screens 2.88 Million on Dec. 27, Busiest Day of December 2026",
     "category": "TSA & Demand",
