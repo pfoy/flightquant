@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T00:10:14Z",
-  "faaUpdateTime": "Wed Dec 30 00:10:00 2026 GMT",
-  "observedAt": "2026-12-30T00:10:00Z",
+  "fetchedAt": "2026-12-30T03:10:22Z",
+  "faaUpdateTime": "Wed Dec 30 03:09:57 2026 GMT",
+  "observedAt": "2026-12-30T03:09:57Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -30,17 +30,17 @@
       "airport": "SFO",
       "type": "Ground Delay",
       "reason": "wind",
-      "minDelay": "Avg 3 hours and 19 minutes",
-      "maxDelay": "Max 5 hours and 31 minutes",
+      "minDelay": "Avg 4 hours and 46 minutes",
+      "maxDelay": "Max 15 hours and 10 minutes",
       "trend": "Listed",
       "kind": "delay"
     },
     {
-      "airport": "BOS",
+      "airport": "LAS",
       "type": "Ground Delay",
       "reason": "other",
-      "minDelay": "Avg 41 minutes",
-      "maxDelay": "Max 1 hour and 37 minutes",
+      "minDelay": "Avg 1 hour and 13 minutes",
+      "maxDelay": "Max 2 hours and 28 minutes",
       "trend": "Listed",
       "kind": "delay"
     },

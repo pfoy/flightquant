@@ -1,5 +1,297 @@
 [
   {
+    "slug": "faa-proposes-expanded-cargo-door-hinge-checks-on-39-us-airbus-a350s",
+    "title": "FAA Proposes Expanded Cargo Door Hinge Checks on 39 U.S. Airbus A350s",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-30T03:19:30Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/faa-proposes-expanded-cargo-door-hinge-checks-on-39-us-airbus-a350s.jpg",
+    "imageAlt": "Delta Air Lines Airbus A350-900 exterior view",
+    "excerpt": "The FAA published a Dec. 29 proposed Airworthiness Directive covering 39 U.S.-registered Airbus A350 jets after reports of sheared fasteners near cargo door piano hinges.",
+    "keyTakeaways": [
+      "The FAA issued a Notice of Proposed Rulemaking on Dec. 29, 2026 (Docket No. FAA-2026-15300) that would supersede AD 2025-07-05 and apply to all Airbus A350-941 and A350-1041 aircraft.",
+      "The proposal affects an estimated 39 U.S.-registered airplanes and adopts EASA AD 2025-0247R1 (dated Dec. 11, 2025) after reports of sheared fasteners on forward and aft cargo door surrounding piano hinges 2 and 3.",
+      "Routine inspections cost an estimated 1 work-hour ($85 per aircraft, or $3,315 fleetwide) for retained checks and $85 per aircraft for newly added checks, while on-condition repairs could require 289 work-hours ($24,565 per plane).",
+      "Public comments on the proposed directive are due to the FAA by Feb. 12, 2027."
+    ],
+    "body": [
+      "The Federal Aviation Administration published a Notice of Proposed Rulemaking on Dec. 29, 2026, that would expand mandatory cargo door hinge inspections to all Airbus A350-941 and A350-1041 aircraft on the U.S. registry, an estimated 39 airplanes. The proposal, filed under Docket No. FAA-2026-15300 (Federal Register document 2026-26394), would supersede Airworthiness Directive 2025-07-05 from April 2025.",
+      "According to the FAA filing, the expanded action follows new field reports of sheared fasteners on both the forward and aft cargo door surrounding structures at the lower flanges of piano hinges 2 and 3. Updated stress analysis showed that opening and closing fatigue cycles on the forward cargo door can trigger cracking and crack propagation, which if left unaddressed could damage surrounding fuselage structure and reduce the structural integrity of the airplane.",
+      "The proposed directive incorporates European Union Aviation Safety Agency (EASA) AD 2025-0247R1, issued Dec. 11, 2025. Operators would be required to conduct repetitive inspections for cracking, dents, discoloration, punctures, nicks, scratches, and sheared fasteners around piano hinges 2 and 3 and the temporary protection system. Where a sheared fastener is found, maintenance teams must run rototest inspections for cracking in the affected fastener hole and the adjacent holes on either side, then contact Airbus for repair or replacement instructions.",
+      "In its cost breakdown, the FAA estimated routine inspection labor at $85 per airplane (1 work-hour at $85/hour), or $3,315 across the 39 U.S.-registered A350s, for retained actions from AD 2025-07-05, plus another $85 per aircraft ($3,315 fleetwide) for the newly proposed checks. Any aircraft requiring on-condition corrective work faces an estimated 289 work-hours ($24,565 per plane) in labor costs alone. Public comments on the proposal close Feb. 12, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "FAA Proposed Airbus A350 Cargo Door AD Key Figures (Source: Federal Register 2026-26394)",
+          "headers": ["Parameter", "FAA Filing Value"],
+          "rows": [
+            ["Docket / FR document", "FAA-2026-15300 / 2026-26394"],
+            ["Affected U.S. fleet", "39 airplanes (all A350-941 and A350-1041)"],
+            ["Superseded directive", "FAA AD 2025-07-05 (Apr. 8, 2025)"],
+            ["Adopted EASA directive", "EASA AD 2025-0247R1 (Dec. 11, 2025)"],
+            ["Routine inspection cost", "$85/plane retained + $85/plane new ($3,315 each fleetwide)"],
+            ["On-condition repair labor", "289 work-hours ($24,565 per aircraft)"],
+            ["Public comment deadline", "Feb. 12, 2027"]
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "agenda": {
+          "title": "Airbus A350 Cargo Door Hinge Directive Timeline",
+          "items": [
+            { "date": "Jul 5, 2024", "title": "Initial EASA directive", "detail": "EASA issues AD 2024-0129 targeting forward cargo door piano hinges 2 and 3." },
+            { "date": "Apr 8, 2025", "title": "FAA AD 2025-07-05 published", "detail": "FAA mandates initial inspections on certain A350-941 and -1041 jets." },
+            { "date": "Dec 11, 2025", "title": "EASA expands scope (AD 2025-0247R1)", "detail": "Sheared fasteners on FWD and AFT hinges prompt repetitive checks for all A350s." },
+            { "date": "Dec 29, 2026", "title": "FAA NPRM published in Federal Register", "detail": "Docket FAA-2026-15300 proposes adopting EASA AD 2025-0247R1 for 39 U.S. jets." },
+            { "date": "Feb 12, 2027", "title": "Public comment deadline", "detail": "Closing date for operator and public comments before final rule." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Page 4 of the Dec. 29, 2026 Federal Register filing (91 FR 86908) detailing Section (e) Unsafe Condition and required EASA AD 2025-0247R1 compliance for Airbus A350-941 and A350-1041 cargo door piano hinges.",
+          "caption": "Page 4 of the Dec. 29, 2026 Federal Register filing (91 FR 86908) detailing Section (e) Unsafe Condition and required EASA AD 2025-0247R1 compliance for Airbus A350-941 and A350-1041 cargo door piano hinges.",
+          "source": "Federal Register (2026-26394)",
+          "sourceUrl": "https://www.federalregister.gov/documents/2026/12/29/2026-26394/airworthiness-directives-airbus-sas-airplanes",
+          "src": "/images/news/fig/faa-proposes-expanded-cargo-door-hinge-checks-on-39-us-airbus-a350s-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Register (2026-26394): FAA Proposed Airworthiness Directive for Airbus A350-941 and A350-1041",
+        "url": "https://www.federalregister.gov/documents/2026/12/29/2026-26394/airworthiness-directives-airbus-sas-airplanes"
+      },
+      { "label": "GovInfo: Official Federal Register PDF (91 FR 86905-86908)", "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-29/pdf/2026-26394.pdf" }
+    ],
+    "imageCredit": {
+      "author": "Delta News Hub",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A350-_Exterior_(37226200831).jpg"
+    }
+  },
+  {
+    "slug": "allegiant-ends-6-year-chicago-midway-run-with-final-2-routes-jan-3",
+    "title": "Allegiant Ends 6-Year Chicago Midway Run With Final 2 Routes Jan. 3",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-30T03:19:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/allegiant-ends-6-year-chicago-midway-run-with-final-2-routes-jan-3.jpg",
+    "imageAlt": "Allegiant Air Airbus A320 (N194NV) taxiing in Las Vegas",
+    "excerpt": "Allegiant Air will fly its last departures from Chicago Midway on Jan. 3, 2027, ending service to Destin-Fort Walton Beach and Punta Gorda after six years at the airport.",
+    "keyTakeaways": [
+      "Allegiant Air operates its final flights from Chicago Midway International Airport (MDW) on Jan. 3, 2027, ending a presence that began in May 2020.",
+      "The last two remaining Midway routes serve Destin-Fort Walton Beach (VPS) and Punta Gorda (PGD) in Florida, leaving Allegiant with no scheduled service at Midway or O'Hare.",
+      "At its Midway peak in June 2025, Allegiant operated 58 flights across six nonstop routes before dropping Knoxville, Provo, Asheville, and Savannah.",
+      "Allegiant continues flying from Chicago Rockford International Airport (RFD), while sister carrier Sun Country Airlines serves Chicago O'Hare (ORD)."
+    ],
+    "body": [
+      "Allegiant Air will discontinue all scheduled operations at Chicago Midway International Airport (MDW) on Jan. 3, 2027, concluding a six-year run that began in May 2020, according to reports from VINnews and Hoodline. The ultra-low-cost carrier's final two routes from Midway, serving Destin-Fort Walton Beach Airport (VPS) and Punta Gorda Airport (PGD) in Florida, will operate their last flights on Sunday, Jan. 3.",
+      "The full exit follows a steady contraction over the past 18 months. According to VINnews, Allegiant peaked at Midway in June 2025 with 58 flights across six nonstop routes before gradually removing Knoxville, Tenn.; Provo, Utah; Asheville, N.C.; and Savannah, Ga. By late 2026, a Simple Flying schedule analysis cited by Hoodline found Allegiant averaged fewer than one flight per day from Midway between Nov. 11 and Dec. 8.",
+      "Allegiant has not published a formal statement explaining the Midway withdrawal, which leaves the Las Vegas-based carrier without scheduled flights at either of Chicago's two primary commercial airports. The pullout comes alongside broader early-2027 network pruning by Allegiant, which has also trimmed 17 routes across its system for the first quarter of 2027 as it shifts aircraft toward higher-yielding leisure markets.",
+      "The airline is not leaving the Chicago region entirely. According to Hoodline and VINnews, Allegiant continues operating at Chicago Rockford International Airport (RFD), while Sun Country Airlines, acquired by Allegiant's parent company in May 2026, maintains scheduled service at Chicago O'Hare International Airport (ORD). Passengers holding tickets on Midway flights through Jan. 3 can travel as booked, while travelers with reservations past that date are advised to contact Allegiant for rebooking or refund options."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Allegiant Air Chicago Midway Timeline",
+          "items": [
+            { "date": "May 2020", "title": "Midway service launches", "detail": "Allegiant enters Chicago Midway International Airport (MDW)." },
+            { "date": "Jun 2025", "title": "Peak Midway schedule", "detail": "Carrier operates 58 flights across six nonstop routes." },
+            { "date": "May 2026", "title": "Sun Country acquisition", "detail": "Allegiant's parent acquires Sun Country, which serves Chicago O'Hare (ORD)." },
+            { "date": "Nov-Dec 2026", "title": "Schedule drops below 1 daily flight", "detail": "Only Punta Gorda (PGD) and Destin-Fort Walton Beach (VPS) remain." },
+            { "date": "Jan 3, 2027", "title": "Final Midway departures", "detail": "Last flights to VPS and PGD end Allegiant's MDW presence." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Allegiant Air Chicago Midway Exit Overview (Sources: VINnews, Hoodline)",
+          "headers": ["Metric", "Detail"],
+          "rows": [
+            ["Midway launch", "May 2020"],
+            ["Peak footprint", "58 flights across 6 routes (June 2025)"],
+            ["Previously cut markets", "Knoxville, Provo, Asheville, Savannah"],
+            ["Final 2 routes (end Jan. 3, 2027)", "Destin-Fort Walton Beach (VPS), Punta Gorda (PGD)"],
+            ["Remaining Chicago-area presence", "Allegiant at Rockford (RFD); Sun Country at O'Hare (ORD)"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Approach to Chicago Midway International Airport (MDW), where Allegiant Air ends all scheduled operations after its final Punta Gorda and Destin-Fort Walton Beach flights on Jan. 3, 2027.",
+          "caption": "Approach to Chicago Midway International Airport (MDW), where Allegiant Air ends all scheduled operations after its final Punta Gorda and Destin-Fort Walton Beach flights on Jan. 3, 2027.",
+          "source": "Ken Lund from Reno, Nevada, USA / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Approaching_Chicago_Midway_International_Airport_Runway_Looking_Towards_Cicero_Avenue,_Chicago,_Illinois_(11004240906).jpg",
+          "src": "/images/news/fig/allegiant-ends-6-year-chicago-midway-run-with-final-2-routes-jan-3-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "VINnews: Allegiant Air to End All Service at Chicago Midway by Jan. 3", "url": "https://vinnews.com/2026/12/26/allegiant-air-to-end-all-service-at-chicago-midway-by-jan-3/" },
+      {
+        "label": "Hoodline: Allegiant Pulls Final Flights from Midway, Ending Six-Year Chicago Run",
+        "url": "https://hoodline.com/2026/12/allegiant-pulls-final-flights-from-midway-ending-six-year-chicago-run/"
+      }
+    ],
+    "imageCredit": {
+      "author": "DUNCAN KIRK",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:N194NV_A320,_Allegiant,_Las_Vegas_07-22-26.jpg"
+    }
+  },
+  {
+    "slug": "san-francisco-wind-gusts-hit-51-knots-as-faa-delays-reach-15-hours",
+    "title": "San Francisco Wind Gusts Hit 51 Knots as FAA Delays Reach 15 Hours",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-30T03:18:30Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/san-francisco-wind-gusts-hit-51-knots-as-faa-delays-reach-15-hours.jpg",
+    "imageAlt": "Commercial aircraft landing on Runway 28R at San Francisco International Airport",
+    "excerpt": "Live FAA traffic data showed wind-driven Ground Delay Program waits at San Francisco International Airport averaging 4 hours and 46 minutes and peaking at 15 hours and 10 minutes as 51-knot gusts battered the airfield.",
+    "keyTakeaways": [
+      "Live FAA National Airspace System data at 03:10 UTC on Dec. 30 (7:10 p.m. PST Dec. 29) listed a wind Ground Delay Program at SFO averaging 4 hours and 46 minutes, with maximum delays of 15 hours and 10 minutes.",
+      "NOAA's 02:56 UTC KSFO METAR recorded sustained winds of 26 knots gusting to 44 knots, a peak wind of 51 knots (about 59 mph) at 02:03 UTC, heavy rain, and 3-mile visibility.",
+      "SFO told CBS San Francisco the FAA program started at 8:00 a.m. PST Tuesday and was scheduled through 11:59 p.m. PST, warning travelers that airlines could cancel inbound flights.",
+      "Las Vegas Harry Reid (LAS) was the only other major U.S. hub under an FAA delay program at 03:10 UTC, averaging 1 hour and 13 minutes with a 2-hour-28-minute maximum."
+    ],
+    "body": [
+      "High winds and heavy rain pushed arrival delays at San Francisco International Airport (SFO) to an average of 4 hours and 46 minutes Tuesday evening, with maximum ground delays stretching to 15 hours and 10 minutes, according to live Federal Aviation Administration National Airspace System status data captured at 03:10 UTC on Dec. 30 (7:10 p.m. PST Dec. 29). The disruption compounded holiday return traffic across Northern California just two days after staffing and storm constraints pushed SFO delays past nine hours.",
+      "Automated NOAA surface weather data from SFO (KSFO) at 02:56 UTC showed Marginal VFR conditions with heavy rain, mist, and 3 statute miles of visibility. Sustained southwest winds blew at 26 knots with gusts to 44 knots, following a peak wind gust of 51 knots (roughly 59 mph, FlightQuant calculation) from 180 degrees recorded at 02:03 UTC.",
+      "According to CBS News Bay Area, airport officials said the FAA Ground Delay Program took effect at 8:00 a.m. PST on Tuesday, Dec. 29, and was initially scheduled to remain in place until 11:59 p.m. PST, though the end time could shift with the storm. SFO warned passengers that airlines might cancel flights outright as inbound holds lengthened, while the National Weather Service forecast sustained Bay Area winds of 30 to 40 mph with higher-elevation gusts reaching 80 to 90 mph.",
+      "SFO's closely spaced parallel runways are especially sensitive to crosswinds and low cloud ceilings, forcing air traffic controllers to cut hourly arrival rates when gusty southerly flows disrupt standard West Plan approaches. Elsewhere in the live FAA NAS feed at 03:10 UTC, Las Vegas Harry Reid International Airport (LAS) was the only other major hub under a Ground Delay Program, with delays averaging 1 hour and 13 minutes (maximum 2 hours and 28 minutes), while Los Angeles (LAX), Seattle (SEA), Boston (BOS), and New York JFK operated in VFR conditions."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "chart": {
+          "type": "hbar",
+          "title": "Active FAA Ground Delay Programs (Minutes, Dec. 30 03:10 UTC)",
+          "categories": ["SFO Maximum Delay", "SFO Average Delay", "LAS Maximum Delay", "LAS Average Delay"],
+          "series": [
+            {
+              "name": "Delay (minutes)",
+              "data": [910, 286, 148, 73]
+            }
+          ],
+          "footnote": "Source: Live FAA National Airspace System Status (nasstatus.faa.gov), captured Dec. 30, 2026 at 03:10 UTC. Converted to minutes by FlightQuant."
+        }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "Live U.S. Hub Weather Snapshot (Source: NOAA Aviation Weather METARs, Dec. 30 ~02:53-02:56 UTC)",
+          "headers": ["Hub", "Category", "Wind / Gusts", "Visibility", "Temp"],
+          "rows": [
+            ["SFO (San Francisco)", "MVFR (+RA)", "26 kt / G44 kt (peak 51 kt)", "3 SM", "57 F"],
+            ["LAX (Los Angeles)", "VFR", "8 kt", "10+ SM", "60 F"],
+            ["SEA (Seattle-Tacoma)", "VFR", "12 kt", "10+ SM", "47 F"],
+            ["LAS (Las Vegas)", "VFR", "5 kt", "10+ SM", "55 F"],
+            ["BOS (Boston Logan)", "VFR", "14 kt", "10+ SM", "37 F"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Delta and United aircraft at San Francisco International Airport, where gusty southerly winds forced FAA Ground Delay Program waits up to 15 hours and 10 minutes on Dec. 29.",
+          "caption": "Delta and United aircraft at San Francisco International Airport, where gusty southerly winds forced FAA Ground Delay Program waits up to 15 hours and 10 minutes on Dec. 29.",
+          "source": "4300streetcar / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_and_United_planes_at_San_Francisco_International_Airport_February_2026.jpg",
+          "src": "/images/news/fig/san-francisco-wind-gusts-hit-51-knots-as-faa-delays-reach-15-hours-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "FAA National Airspace System Status: Live Ground Delay Programs", "url": "https://nasstatus.faa.gov/" },
+      { "label": "NOAA Aviation Weather Center: KSFO METAR Observation", "url": "https://aviationweather.gov/data/metar/?ids=KSFO" },
+      {
+        "label": "CBS News Bay Area: SFO expects hours-long delays and cancellations for inbound flights",
+        "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/"
+      }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runway_28R_landing_at_San_Francisco_January_2026.jpg"
+    }
+  },
+  {
+    "slug": "passenger-burned-in-710-pm-charger-fire-on-united-ohare-flight",
+    "title": "Passenger Burned in 7:10 p.m. Charger Fire on United O'Hare Flight",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-30T03:18:00Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/passenger-burned-in-710-pm-charger-fire-on-united-ohare-flight.jpg",
+    "imageAlt": "United Airlines Boeing 737-900 (N39461) at Chicago O'Hare International Airport",
+    "excerpt": "A passenger suffered burns after an electronic charging device ignited inside the cabin of a Toronto-bound United Airlines flight at Chicago O'Hare on Dec. 29, according to Chicago police.",
+    "keyTakeaways": [
+      "Chicago police said a male passenger suffered burns from an electronic charging device aboard a United Airlines flight at Chicago O'Hare International Airport (ORD) around 7:10 p.m. CST on Dec. 29.",
+      "The aircraft was on the runway preparing to depart for Toronto, Canada, in the 0-100 block of West Terminal when the device ignited inside the cabin.",
+      "The injured traveler, whose age was not released, was transported to Resurrection Hospital in fair condition, and police classified the incident as a non-criminal accidental injury.",
+      "FAA PackSafe regulations require spare lithium-ion batteries and power banks to stay in carry-on baggage inside the cabin rather than checked holds so crews can reach overheating devices quickly."
+    ],
+    "body": [
+      "A male passenger was hospitalized Tuesday night, Dec. 29, 2026, after an electronic charging device caught fire inside the cabin of a United Airlines aircraft at Chicago O'Hare International Airport (ORD), according to Chicago police as reported by CBS News Chicago. The incident happened at approximately 7:10 p.m. CST while the plane was on the runway preparing to depart for Toronto, Canada.",
+      "Chicago police said the passenger, whose age was not released, sustained burns and was transported to Resurrection Hospital in fair condition. Authorities classified the event as a non-criminal accidental injury, and police did not immediately report any other injuries or identify the specific flight number or aircraft type.",
+      "Portable chargers and power banks rely on lithium-ion cells that can enter thermal runaway if damaged, short-circuited, or overheated. Because fires in cargo holds are harder to detect and extinguish than fires in the passenger cabin, Federal Aviation Administration PackSafe rules prohibit spare uninstalled lithium batteries and battery charging cases in checked luggage.",
+      "Under FAA rules, travelers must pack all spare lithium-ion and lithium-metal batteries in carry-on baggage only, protect battery terminals from short circuits, and remove power banks from any rollaboard bag that is gate-checked or checked planeside. Keeping those devices inside the cabin allows flight attendants to use onboard fire containment bags and water extinguishers if a battery overheats during boarding, taxi, or flight."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "Chicago O'Hare Charger Incident and FAA Cabin Battery Rules (Sources: CBS News Chicago, FAA PackSafe)",
+          "headers": ["Detail", "Verified Fact"],
+          "rows": [
+            ["Date and time", "Dec. 29, 2026, ~7:10 p.m. CST"],
+            ["Airport and route", "Chicago O'Hare (ORD) to Toronto"],
+            ["Medical outcome", "1 passenger to Resurrection Hospital (fair condition)"],
+            ["Police classification", "Non-criminal accidental injury"],
+            ["FAA PackSafe rule", "Spare lithium batteries / power banks in carry-on only"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "United Airlines narrowbody cabin interior (illustrative). FAA PackSafe rules require spare lithium-ion batteries and power banks to remain in carry-on baggage inside the cabin.",
+          "caption": "United Airlines narrowbody cabin interior (illustrative). FAA PackSafe rules require spare lithium-ion batteries and power banks to remain in carry-on baggage inside the cabin.",
+          "source": "Missvain / Wikimedia Commons, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_737-800_of_United_Airlines_First_Class_-_June_2025_-_Sarah_Stierch_01.jpg",
+          "src": "/images/news/fig/passenger-burned-in-710-pm-charger-fire-on-united-ohare-flight-2.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "CBS News Chicago: Man suffers burns from charging device aboard United flight at O'Hare Airport",
+        "url": "https://www.cbsnews.com/chicago/news/person-hurt-suffers-burns-electronic-device-united-flight/"
+      },
+      { "label": "FAA PackSafe: Lithium Batteries in Carry-On Baggage", "url": "https://www.faa.gov/hazmat/packsafe/lithium-batteries" }
+    ],
+    "imageCredit": {
+      "author": "G B_NZ",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:United_737-900_N39461_at_ORD_(32882372464).jpg"
+    }
+  },
+  {
     "slug": "orange-county-group-seeks-sign-freeze-in-116000-name-airport-push",
     "title": "Orange County Group Seeks Sign Freeze in 116,000-Name Airport Push",
     "category": "Airports & Operations",
