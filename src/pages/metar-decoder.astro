@@ -1,0 +1,410 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import metarData from '../data/metars.json';
+import tafData from '../data/tafs.json';
+import { FAA_FLIGHT_CATEGORIES, PRIMARY_SOURCES } from '../data/facts';
+
+const stations = metarData.hubs.map((h) => ({
+  icao: h.icao,
+  iata: h.iata,
+  name: h.name,
+  state: h.state,
+  rawMetar: h.rawMetar,
+  rawTaf: (tafData.tafs as Record<string, { rawTaf: string }>)[h.icao]?.rawTaf || '',
+}));
+
+const defaultStation = stations.find((s) => s.icao === 'KJFK') || stations[0];
+const canonicalPath = '/metar-decoder/';
+const pageTitle = 'Live METAR & TAF Decoder (Plain-English Aviation Weather)';
+const pageDesc = `Instant plain-English METAR and TAF aviation weather decoder for ${stations.length} U.S. hub airports and any custom ICAO observation string, using official FAA AIM 7-1-7 flight category rules.`;
+
+const wxCodes = [
+  ['RA / -RA / +RA', 'Rain (Moderate / Light / Heavy)'],
+  ['SN / -SN / +SN', 'Snow (Moderate / Light / Heavy)'],
+  ['TS / TSRA', 'Thunderstorm / Thunderstorm with Rain'],
+  ['FZRA / FZDZ', 'Freezing Rain / Freezing Drizzle (High icing risk)'],
+  ['FG / BR / HZ', 'Fog (< 5/8 SM) / Mist (5/8 to 6 SM) / Haze'],
+  ['SHRA / VCSH', 'Rain Showers / Showers in the Vicinity (5-10 SM)'],
+  ['BLSN / DRSA', 'Blowing Snow / Low Drifting Sand'],
+  ['SQ / FC', 'Squalls / Funnel Cloud or Tornado'],
+];
+
+const faqs = [
+  {
+    question: 'What is the difference between a METAR and a TAF?',
+    answer: 'A METAR (Meteorological Aerodrome Report) reports actual observed surface weather at an airport right now (updated hourly, or immediately via SPECI when conditions change). A TAF (Terminal Aerodrome Forecast) is a 24-to-30-hour forecast of expected wind, visibility, weather, and cloud ceilings within 5 statute miles of the runway.',
+  },
+  {
+    question: 'How does the decoder determine VFR, MVFR, IFR, or LIFR?',
+    answer: 'Following FAA AIM 7-1-7, the decoder checks both horizontal visibility (SM) and the lowest Broken (BKN), Overcast (OVC), or Vertical Visibility (VV) cloud layer. The more restrictive of ceiling or visibility always determines the overall flight category.',
+  },
+  {
+    question: 'What do FM, TEMPO, and BECMG mean inside a TAF forecast?',
+    answer: 'FM (From) marks a rapid, permanent change in weather starting at a specific UTC day and time. TEMPO indicates temporary fluctuations lasting less than 1 hour at a time. BECMG (Becoming) indicates a gradual transition over a 2-to-4-hour window.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Airports', item: `${SITE_URL}/airports/` },
+    { '@type': 'ListItem', position: 3, name: 'METAR & TAF Decoder', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/airports/">Airports</a> / <span>METAR &amp; TAF Decoder</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">NOAA Aviation Weather Center &middot; {stations.length} U.S. Hub Feeds + Custom ICAO Parser</p>
+    <h1>Live METAR &amp; TAF Plain-English Decoder</h1>
+    <p class="lead">
+      Pick any of the Top {stations.length} U.S. commercial airports or paste any raw ICAO METAR/TAF string below to translate wind vectors, visibility, cloud ceilings, dewpoint spread, altimeter pressure, and FAA AIM 7-1-7 flight categories into plain English.
+    </p>
+  </div>
+
+  <div class="calc-grid" style="margin-bottom:28px;">
+    <div class="card">
+      <h3 style="margin-bottom:12px;">Select Airport or Paste Raw METAR / TAF</h3>
+      <div class="field">
+        <label for="station-select">Load Synced U.S. Hub METAR &amp; TAF ({stations.length} stations)</label>
+        <select id="station-select">
+          {stations.map((s) => (
+            <option value={s.icao} selected={s.icao === defaultStation.icao}>
+              {s.icao} ({s.iata}) - {s.name}, {s.state}
+            </option>
+          ))}
+        </select>
+      </div>
+      <div class="field">
+        <label for="raw-metar">Raw METAR String (editable: paste any airport METAR worldwide)</label>
+        <textarea
+          id="raw-metar"
+          rows="3"
+          style="width:100%;padding:10px 12px;border:1px solid var(--border-strong);border-radius:7px;font-family:var(--font-mono);font-size:13px;background:var(--surface);color:var(--ink);"
+        >{defaultStation.rawMetar}</textarea>
+      </div>
+      <div class="field" style="margin-bottom:0;">
+        <label for="raw-taf">Raw TAF Forecast String (24-30h Terminal Forecast)</label>
+        <textarea
+          id="raw-taf"
+          rows="4"
+          style="width:100%;padding:10px 12px;border:1px solid var(--border-strong);border-radius:7px;font-family:var(--font-mono);font-size:12.5px;background:var(--surface);color:var(--ink);"
+        >{defaultStation.rawTaf}</textarea>
+      </div>
+    </div>
+
+    <div class="result-panel">
+      <div class="kpi-label">Decoded METAR Flight Category</div>
+      <div class="result-big" id="dec-cat">VFR</div>
+      <div class="result-row">
+        <span>Station &amp; Observation Time</span>
+        <span id="dec-station">{defaultStation.icao}</span>
+      </div>
+      <div class="result-row">
+        <span>Surface Wind</span>
+        <span id="dec-wind">Decoding...</span>
+      </div>
+      <div class="result-row">
+        <span>Horizontal Visibility</span>
+        <span id="dec-vis">Decoding...</span>
+      </div>
+      <div class="result-row">
+        <span>Weather Phenomena</span>
+        <span id="dec-wx">None reported</span>
+      </div>
+      <div class="result-row">
+        <span>Cloud Layers &amp; Ceiling</span>
+        <span id="dec-clouds">Decoding...</span>
+      </div>
+      <div class="result-row">
+        <span>Temperature / Dewpoint</span>
+        <span id="dec-temp">Decoding...</span>
+      </div>
+      <div class="result-row">
+        <span>Altimeter Pressure</span>
+        <span id="dec-altim">Decoding...</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Decoded TAF Forecast Periods</h2>
+    <a href="/api/v1/tafs.json" class="section-link" download>Download tafs.json &rarr;</a>
+  </div>
+  <div class="card" id="taf-decoded-box" style="margin-bottom:28px;">
+    <p style="margin:0;color:var(--ink-secondary);font-size:14px;">Select an airport or paste a TAF above to see period-by-period forecast changes.</p>
+  </div>
+
+  <div class="section-head">
+    <h2>FAA AIM 7-1-7 Flight Category Thresholds</h2>
+    <a href="/guides/how-to-read-airport-metar-flight-categories-vfr-mvfr-ifr-lifr/" class="section-link">Full METAR Guide &rarr;</a>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>Full Name</th>
+          <th>Ceiling (AGL)</th>
+          <th>Visibility (SM)</th>
+          <th>Operational Hub Impact</th>
+        </tr>
+      </thead>
+      <tbody>
+        {FAA_FLIGHT_CATEGORIES.map((c) => (
+          <tr>
+            <td><span class:list={['badge', c.code === 'VFR' ? 'badge-green' : c.code === 'MVFR' ? 'badge-amber' : 'badge-red']}>{c.code}</span></td>
+            <td style="font-weight:700;">{c.name}</td>
+            <td class="mono">{c.ceiling}</td>
+            <td class="mono">{c.visibility}</td>
+            <td style="color:var(--ink-secondary);">{c.operationalImpact}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Common METAR &amp; TAF Present Weather Abbreviations</h2>
+  </div>
+  <div class="table-wrap" style="margin-bottom:28px;">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:28%;">METAR / TAF Code</th>
+          <th>Plain-English Meaning</th>
+        </tr>
+      </thead>
+      <tbody>
+        {wxCodes.map(([code, meaning]) => (
+          <tr>
+            <td class="mono" style="font-weight:700;">{code}</td>
+            <td>{meaning}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Primary Aviation Weather Sources</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Station METARs and TAFs synced from <a href={PRIMARY_SOURCES.faaMetar.url} target="_blank" rel="noopener noreferrer">NOAA Aviation Weather Center (aviationweather.gov)</a> ({metarData.fetchedAt}). Flight categories follow {PRIMARY_SOURCES.faaMetar.citation}. Informational tool only; pilots must obtain an official preflight weather briefing before flight.
+    </p>
+  </div>
+
+  <script is:inline define:vars={{ stations }}>
+    const stationMap = new Map(stations.map((s) => [s.icao, s]));
+    const selEl = document.getElementById('station-select');
+    const metarEl = document.getElementById('raw-metar');
+    const tafEl = document.getElementById('raw-taf');
+
+    const WX_MAP = {
+      RA: 'Rain', DZ: 'Drizzle', SN: 'Snow', SG: 'Snow Grains', PL: 'Ice Pellets',
+      GR: 'Hail', GS: 'Small Hail', FG: 'Fog', BR: 'Mist', HZ: 'Haze', FU: 'Smoke',
+      DU: 'Dust', SA: 'Sand', SQ: 'Squalls', FC: 'Funnel Cloud', TS: 'Thunderstorm',
+      SH: 'Showers', FZ: 'Freezing', BL: 'Blowing', DR: 'Drifting', MI: 'Shallow',
+      BC: 'Patches', PR: 'Partial', VC: 'In Vicinity',
+    };
+
+    const CLOUD_MAP = {
+      SKC: 'Sky Clear', CLR: 'Clear below 12,000 ft', FEW: 'Few', SCT: 'Scattered',
+      BKN: 'Broken (Ceiling)', OVC: 'Overcast (Ceiling)', VV: 'Vertical Visibility (Obscured)',
+    };
+
+    function parseVis(tokens) {
+      for (let i = 0; i < tokens.length; i++) {
+        const t = tokens[i];
+        if (t === 'P6SM') return { text: 'Greater than 6 SM', num: 10 };
+        if (/^M?\d+(?:\/\d+)?SM$/.test(t)) {
+          let raw = t.replace('SM', '');
+          const less = raw.startsWith('M');
+          if (less) raw = raw.slice(1);
+          let val = 0;
+          if (raw.includes('/')) {
+            const [a, b] = raw.split('/').map(Number);
+            val = a / b;
+          } else {
+            val = parseFloat(raw);
+          }
+          if (i > 0 && /^\d+$/.test(tokens[i - 1])) {
+            val += parseInt(tokens[i - 1], 10);
+          }
+          return { text: `${less ? 'Less than ' : ''}${val.toFixed(val < 3 ? 2 : 0)} SM`, num: val };
+        }
+      }
+      return { text: 'Not reported', num: 10 };
+    }
+
+    function decodeMetar(raw) {
+      const clean = (raw || '').trim().toUpperCase().split(' RMK ')[0];
+      const tokens = clean.split(/\s+/).filter(Boolean);
+      let station = 'Unknown';
+      let obsTime = 'Unknown time';
+      let wind = 'Not reported';
+      let clouds = [];
+      let ceilingFt = null;
+      let wxList = [];
+      let tempStr = 'Not reported';
+      let altimStr = 'Not reported';
+
+      for (const t of tokens) {
+        if (t === 'METAR' || t === 'SPECI' || t === 'AUTO' || t === 'COR') continue;
+        if (station === 'Unknown' && /^[A-Z0-9]{4}$/.test(t)) {
+          station = t;
+          continue;
+        }
+        if (/^\d{6}Z$/.test(t)) {
+          obsTime = `Day ${t.slice(0, 2)} at ${t.slice(2, 4)}:${t.slice(4, 6)} UTC`;
+          continue;
+        }
+        if (/^(?:\d{3}|VRB)\d{2,3}(?:G\d{2,3})?KT$/.test(t)) {
+          if (t === '00000KT') {
+            wind = 'Calm (0 kt)';
+          } else {
+            const dir = t.slice(0, 3);
+            const m = t.match(/^(?:\d{3}|VRB)(\d{2,3})(?:G(\d{2,3}))?KT$/);
+            const spd = parseInt(m[1], 10);
+            const gust = m[2] ? parseInt(m[2], 10) : null;
+            wind = `${dir === 'VRB' ? 'Variable' : dir + '°'} at ${spd} kt (${Math.round(spd * 1.151)} mph)${gust ? `, gusting ${gust} kt` : ''}`;
+          }
+          continue;
+        }
+        if (/^(?:SKC|CLR|CAVOK)$/.test(t)) {
+          clouds.push(CLOUD_MAP[t] || 'Clear');
+          continue;
+        }
+        const cm = t.match(/^(FEW|SCT|BKN|OVC|VV)(\d{3})(CB|TCU)?$/);
+        if (cm) {
+          const ft = parseInt(cm[2], 10) * 100;
+          clouds.push(`${CLOUD_MAP[cm[1]]} at ${ft.toLocaleString()} ft${cm[3] ? ' (' + cm[3] + ')' : ''}`);
+          if ((cm[1] === 'BKN' || cm[1] === 'OVC' || cm[1] === 'VV') && (ceilingFt === null || ft < ceilingFt)) {
+            ceilingFt = ft;
+          }
+          continue;
+        }
+        const tm = t.match(/^(M?\d{2})\/(M?\d{2})$/);
+        if (tm) {
+          const parseC = (v) => (v.startsWith('M') ? -parseInt(v.slice(1), 10) : parseInt(v, 10));
+          const tc = parseC(tm[1]);
+          const dc = parseC(tm[2]);
+          const tf = Math.round((tc * 9) / 5 + 32);
+          const df = Math.round((dc * 9) / 5 + 32);
+          tempStr = `${tc}°C (${tf}°F) / Dewpoint ${dc}°C (${df}°F)`;
+          continue;
+        }
+        if (/^A\d{4}$/.test(t)) {
+          const inHg = (parseInt(t.slice(1), 10) / 100).toFixed(2);
+          const hpa = (parseFloat(inHg) * 33.8639).toFixed(1);
+          altimStr = `${inHg} inHg (${hpa} hPa)`;
+          continue;
+        }
+        if (/^Q\d{4}$/.test(t)) {
+          const hpa = parseInt(t.slice(1), 10);
+          altimStr = `${hpa} hPa (${(hpa / 33.8639).toFixed(2)} inHg)`;
+          continue;
+        }
+        if (/^[-+]?(?:VC)?(?:MI|BC|PR|DR|BL|SH|TS|FZ)?(?:DZ|RA|SN|SG|PL|GR|GS|BR|FG|FU|DU|SA|HZ|SQ|FC)+$/.test(t)) {
+          let label = '';
+          let rest = t;
+          if (rest.startsWith('-')) { label += 'Light '; rest = rest.slice(1); }
+          else if (rest.startsWith('+')) { label += 'Heavy '; rest = rest.slice(1); }
+          const parts = rest.match(/.{1,2}/g) || [];
+          label += parts.map((p) => WX_MAP[p] || p).join(' ');
+          wxList.push(label.trim());
+        }
+      }
+
+      const vis = parseVis(tokens);
+      let cat = 'VFR';
+      if ((ceilingFt !== null && ceilingFt < 500) || vis.num < 1) cat = 'LIFR';
+      else if ((ceilingFt !== null && ceilingFt < 1000) || vis.num < 3) cat = 'IFR';
+      else if ((ceilingFt !== null && ceilingFt <= 3000) || vis.num <= 5) cat = 'MVFR';
+
+      document.getElementById('dec-cat').textContent = cat;
+      document.getElementById('dec-station').textContent = `${station} (${obsTime})`;
+      document.getElementById('dec-wind').textContent = wind;
+      document.getElementById('dec-vis').textContent = vis.text;
+      document.getElementById('dec-wx').textContent = wxList.length ? wxList.join(', ') : 'No significant weather';
+      document.getElementById('dec-clouds').textContent = clouds.length ? clouds.join(' · ') : 'Not reported';
+      document.getElementById('dec-temp').textContent = tempStr;
+      document.getElementById('dec-altim').textContent = altimStr;
+    }
+
+    function decodeTaf(raw) {
+      const box = document.getElementById('taf-decoded-box');
+      const txt = (raw || '').trim();
+      if (!txt) {
+        box.innerHTML = '<p style="margin:0;color:var(--ink-muted);font-size:14px;">No TAF forecast available for this station.</p>';
+        return;
+      }
+      const segments = txt.split(/\s+(?=(?:FM\d{6}|TEMPO|BECMG|PROB\d{2}))/g);
+      const html = segments.map((seg, idx) => {
+        let tag = idx === 0 ? 'Initial Forecast' : 'Change Group';
+        if (seg.startsWith('FM')) {
+          tag = `From Day ${seg.slice(2, 4)} ${seg.slice(4, 6)}:${seg.slice(6, 8)} UTC`;
+        } else if (seg.startsWith('TEMPO')) {
+          tag = 'Temporary Fluctuation (TEMPO)';
+        } else if (seg.startsWith('BECMG')) {
+          tag = 'Gradual Transition (BECMG)';
+        } else if (seg.startsWith('PROB')) {
+          tag = `Probability (${seg.slice(4, 6)}%)`;
+        }
+        return `<div style="padding:10px 0;${idx > 0 ? 'border-top:1px solid var(--border);' : ''}">
+          <div class="eyebrow" style="margin-bottom:4px;">${tag}</div>
+          <div class="mono" style="font-size:13px;color:var(--ink);">${seg}</div>
+        </div>`;
+      }).join('');
+      box.innerHTML = html;
+    }
+
+    selEl.addEventListener('change', () => {
+      const st = stationMap.get(selEl.value);
+      if (st) {
+        metarEl.value = st.rawMetar;
+        tafEl.value = st.rawTaf;
+        decodeMetar(st.rawMetar);
+        decodeTaf(st.rawTaf);
+      }
+    });
+
+    metarEl.addEventListener('input', () => decodeMetar(metarEl.value));
+    tafEl.addEventListener('input', () => decodeTaf(tafEl.value));
+    decodeMetar(metarEl.value);
+    decodeTaf(tafEl.value);
+  </script>
+</BaseLayout>

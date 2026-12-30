@@ -1,0 +1,518 @@
+{
+  "schemaVersion": "1.0",
+  "source": "Federal Aviation Administration Aircraft Registry (registry.faa.gov)",
+  "sourceUrl": "https://registry.faa.gov/database/ReleasableAircraft.zip",
+  "syncedAt": "2026-12-30T14:03:17Z",
+  "totalActiveUsRegistry": 305988,
+  "indexedTurbineCount": 29605,
+  "topManufacturers": [
+    {
+      "name": "BOEING",
+      "count": 4686
+    },
+    {
+      "name": "CESSNA",
+      "count": 4177
+    },
+    {
+      "name": "BOMBARDIER INC",
+      "count": 3012
+    },
+    {
+      "name": "TEXTRON AVIATION INC",
+      "count": 1632
+    },
+    {
+      "name": "AIRBUS",
+      "count": 1474
+    },
+    {
+      "name": "GULFSTREAM AEROSPACE",
+      "count": 1193
+    },
+    {
+      "name": "DASSAULT AVIATION",
+      "count": 894
+    },
+    {
+      "name": "RAYTHEON AIRCRAFT COMPANY",
+      "count": 880
+    },
+    {
+      "name": "EMBRAER S A",
+      "count": 858
+    },
+    {
+      "name": "GULFSTREAM AEROSPACE CORP",
+      "count": 856
+    },
+    {
+      "name": "LEARJET INC",
+      "count": 790
+    },
+    {
+      "name": "CIRRUS DESIGN CORP",
+      "count": 712
+    },
+    {
+      "name": "EMBRAER",
+      "count": 630
+    },
+    {
+      "name": "EMBRAER EXECUTIVE AIRCRAFT INC",
+      "count": 598
+    },
+    {
+      "name": "AIR TRACTOR INC",
+      "count": 541
+    }
+  ],
+  "topRegisteredOwners": [
+    {
+      "name": "BANK OF UTAH TRUSTEE",
+      "count": 1393
+    },
+    {
+      "name": "UNITED AIRLINES INC",
+      "count": 1213
+    },
+    {
+      "name": "DELTA AIR LINES INC",
+      "count": 1118
+    },
+    {
+      "name": "AMERICAN AIRLINES INC",
+      "count": 1006
+    },
+    {
+      "name": "TVPX AIRCRAFT SOLUTIONS INC TRUSTEE",
+      "count": 919
+    },
+    {
+      "name": "SOUTHWEST AIRLINES CO",
+      "count": 742
+    },
+    {
+      "name": "WILMINGTON TRUST CO TRUSTEE",
+      "count": 604
+    },
+    {
+      "name": "UMB BANK NA TRUSTEE",
+      "count": 596
+    },
+    {
+      "name": "SKYWEST AIRLINES INC",
+      "count": 570
+    },
+    {
+      "name": "FEDERAL EXPRESS CORP",
+      "count": 489
+    },
+    {
+      "name": "JETBLUE AIRWAYS CORP",
+      "count": 266
+    },
+    {
+      "name": "FLEXJET LLC",
+      "count": 251
+    },
+    {
+      "name": "ALASKA AIRLINES INC",
+      "count": 236
+    },
+    {
+      "name": "UNITED PARCEL SERVICE CO",
+      "count": 221
+    },
+    {
+      "name": "REPUBLIC AIRWAYS INC",
+      "count": 168
+    },
+    {
+      "name": "TVPX TRUST CO LLC TRUSTEE",
+      "count": 120
+    },
+    {
+      "name": "DODSON INTERNATIONAL PARTS INC",
+      "count": 117
+    },
+    {
+      "name": "CARGO AIRCRAFT MANAGEMENT INC",
+      "count": 96
+    },
+    {
+      "name": "TVPX ARS INC TRUSTEE",
+      "count": 79
+    },
+    {
+      "name": "DELUX PUBLIC CHARTER LLC",
+      "count": 75
+    }
+  ],
+  "featuredAircraft": [
+    {
+      "n": "N101DQ",
+      "m": "AIRBUS",
+      "d": "A321-211",
+      "e": "Turbo-fan",
+      "em": "CFM INTL CFM56-5B3/3",
+      "y": 2020,
+      "s": 199,
+      "o": "DELTA AIR LINES INC",
+      "c": "ATLANTA",
+      "st": "GA",
+      "hex": "A008C5"
+    },
+    {
+      "n": "N102DN",
+      "m": "AIRBUS",
+      "d": "A321-211",
+      "e": "Turbo-fan",
+      "em": "CFM INTL CFM56-5B3/3",
+      "y": 2020,
+      "s": 199,
+      "o": "DELTA AIR LINES INC",
+      "c": "ATLANTA",
+      "st": "GA",
+      "hex": "A00C7A"
+    },
+    {
+      "n": "N108DN",
+      "m": "AIRBUS",
+      "d": "A321-211",
+      "e": "Turbo-fan",
+      "em": "CFM INTL CFM56-5B3/3",
+      "y": 2021,
+      "s": 199,
+      "o": "DELTA AIR LINES INC",
+      "c": "ATLANTA",
+      "st": "GA",
+      "hex": "A022C4"
+    },
+    {
+      "n": "N109DN",
+      "m": "AIRBUS",
+      "d": "A321-211",
+      "e": "Turbo-fan",
+      "em": "CFM INTL CFM56-5B3/3",
+      "y": 2021,
+      "s": 199,
+      "o": "DELTA AIR LINES INC",
+      "c": "ATLANTA",
+      "st": "GA",
+      "hex": "A0267B"
+    },
+    {
+      "n": "N12004",
+      "m": "BOEING",
+      "d": "787-10",
+      "e": "Turbo-fan",
+      "em": "GE GENX-1B76/P2",
+      "y": 2019,
+      "s": 120,
+      "o": "UNITED AIRLINES INC",
+      "c": "CHICAGO",
+      "st": "IL",
+      "hex": "A05627"
+    },
+    {
+      "n": "N12005",
+      "m": "BOEING",
+      "d": "787-10",
+      "e": "Turbo-fan",
+      "em": "GE GENX-1B76/P2",
+      "y": 2019,
+      "s": 120,
+      "o": "UNITED AIRLINES INC",
+      "c": "CHICAGO",
+      "st": "IL",
+      "hex": "A05628"
+    },
+    {
+      "n": "N12006",
+      "m": "BOEING",
+      "d": "787-10",
+      "e": "Turbo-fan",
+      "em": "GE GENX-1B76/P2",
+      "y": 2019,
+      "s": 120,
+      "o": "UNITED AIRLINES INC",
+      "c": "CHICAGO",
+      "st": "IL",
+      "hex": "A05629"
+    },
+    {
+      "n": "N12010",
+      "m": "BOEING",
+      "d": "787-10",
+      "e": "Turbo-fan",
+      "em": "GE GENX-1B76/P2",
+      "y": 2019,
+      "s": 120,
+      "o": "UNITED AIRLINES INC",
+      "c": "CHICAGO",
+      "st": "IL",
+      "hex": "A05646"
+    },
+    {
+      "n": "N12028",
+      "m": "AIRBUS",
+      "d": "A319-115",
+      "e": "Turbo-fan",
+      "em": "CFM INTL CFM56-5B7",
+      "y": 2015,
+      "s": 147,
+      "o": "AMERICAN AIRLINES INC",
+      "c": "FORT WORTH",
+      "st": "TX",
+      "hex": "A05671"
+    },
+    {
+      "n": "N135NN",
+      "m": "AIRBUS",
+      "d": "A321-231",
+      "e": "Turbo-fan",
+      "em": "IAE V2533-A5",
+      "y": 2015,
+      "s": 379,
+      "o": "AMERICAN AIRLINES INC",
+      "c": "FORT WORTH",
+      "st": "TX",
+      "hex": "A08EFD"
+    },
+    {
+      "n": "N136AN",
+      "m": "AIRBUS",
+      "d": "A321-231",
+      "e": "Turbo-fan",
+      "em": "IAE V2533-A5",
+      "y": 2015,
+      "s": 379,
+      "o": "AMERICAN AIRLINES INC",
+      "c": "FORT WORTH",
+      "st": "TX",
+      "hex": "A09188"
+    },
+    {
+      "n": "N137AA",
+      "m": "AIRBUS",
+      "d": "A321-231",
+      "e": "Turbo-fan",
+      "em": "IAE V2533-A5",
+      "y": 2015,
+      "s": 379,
+      "o": "AMERICAN AIRLINES INC",
+      "c": "FORT WORTH",
+      "st": "TX",
+      "hex": "A09533"
+    },
+    {
+      "n": "N1776R",
+      "m": "BOEING",
+      "d": "737-8",
+      "e": "Turbo-fan",
+      "em": "CFM INTL LEAP-1B28 SER",
+      "y": 2026,
+      "s": 175,
+      "o": "SOUTHWEST AIRLINES CO",
+      "c": "DALLAS",
+      "st": "TX",
+      "hex": "A13668"
+    },
+    {
+      "n": "N1801U",
+      "m": "BOEING",
+      "d": "737-8",
+      "e": "Turbo-fan",
+      "em": "CFM INTL LEAP-1B28B",
+      "y": 2022,
+      "s": 175,
+      "o": "SOUTHWEST AIRLINES CO",
+      "c": "DALLAS",
+      "st": "TX",
+      "hex": "A1433A"
+    },
+    {
+      "n": "N1802U",
+      "m": "BOEING",
+      "d": "737-8",
+      "e": "Turbo-fan",
+      "em": "CFM INTL LEAP-1B28 SER",
+      "y": 2022,
+      "s": 175,
+      "o": "SOUTHWEST AIRLINES CO",
+      "c": "DALLAS",
+      "st": "TX",
+      "hex": "A1435D"
+    },
+    {
+      "n": "N1803U",
+      "m": "BOEING",
+      "d": "737-8",
+      "e": "Turbo-fan",
+      "em": "CFM INTL LEAP-1B28 SER",
+      "y": 2022,
+      "s": 175,
+      "o": "SOUTHWEST AIRLINES CO",
+      "c": "DALLAS",
+      "st": "TX",
+      "hex": "A14380"
+    },
+    {
+      "n": "N2002J",
+      "m": "AIRBUS",
+      "d": "A321-271NX",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2019,
+      "s": 246,
+      "o": "JETBLUE AIRWAYS CORP",
+      "c": "LONG ISLAND CITY",
+      "st": "NY",
+      "hex": "A194AA"
+    },
+    {
+      "n": "N2016J",
+      "m": "AIRBUS",
+      "d": "A321-271NX",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2019,
+      "s": 246,
+      "o": "JETBLUE AIRWAYS CORP",
+      "c": "LONG ISLAND CITY",
+      "st": "NY",
+      "hex": "A198ED"
+    },
+    {
+      "n": "N2017J",
+      "m": "AIRBUS",
+      "d": "A321-271NX",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2019,
+      "s": 246,
+      "o": "JETBLUE AIRWAYS CORP",
+      "c": "LONG ISLAND CITY",
+      "st": "NY",
+      "hex": "A19910"
+    },
+    {
+      "n": "N2027J",
+      "m": "AIRBUS",
+      "d": "A321-271NX",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2019,
+      "s": 246,
+      "o": "JETBLUE AIRWAYS CORP",
+      "c": "LONG ISLAND CITY",
+      "st": "NY",
+      "hex": "A19CC7"
+    },
+    {
+      "n": "N205HA",
+      "m": "AIRBUS",
+      "d": "A321-271N",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2018,
+      "s": 222,
+      "o": "ALASKA AIRLINES INC",
+      "c": "SEATAC",
+      "st": "WA",
+      "hex": "A1A546"
+    },
+    {
+      "n": "N208HA",
+      "m": "AIRBUS",
+      "d": "A321-271N",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2018,
+      "s": 222,
+      "o": "ALASKA AIRLINES INC",
+      "c": "SEATTLE",
+      "st": "WA",
+      "hex": "A1B06B"
+    },
+    {
+      "n": "N212HA",
+      "m": "AIRBUS",
+      "d": "A321-271N",
+      "e": "Turbo-fan",
+      "em": "IAE PW1133G-JM",
+      "y": 2018,
+      "s": 222,
+      "o": "ALASKA AIRLINES INC",
+      "c": "SEATAC",
+      "st": "WA",
+      "hex": "A1C1A0"
+    },
+    {
+      "n": "N214AK",
+      "m": "BOEING",
+      "d": "737-900ER",
+      "e": "Turbo-fan",
+      "em": "CFM INTL CFM56-7B27E",
+      "y": 2019,
+      "s": 222,
+      "o": "ALASKA AIRLINES INC",
+      "c": "SEATAC",
+      "st": "WA",
+      "hex": "A1C868"
+    },
+    {
+      "n": "N370UP",
+      "m": "BOEING",
+      "d": "767-300F",
+      "e": "Turbo-fan",
+      "em": "GE CF6-80C2B6F",
+      "y": 2020,
+      "s": 2,
+      "o": "UNITED PARCEL SERVICE CO",
+      "c": "LOUISVILLE",
+      "st": "KY",
+      "hex": "A4359B"
+    },
+    {
+      "n": "N372UP",
+      "m": "BOEING",
+      "d": "767-300F",
+      "e": "Turbo-fan",
+      "em": "GE CF6-80C2B6F",
+      "y": 2020,
+      "s": 2,
+      "o": "UNITED PARCEL SERVICE CO",
+      "c": "LOUISVILLE",
+      "st": "KY",
+      "hex": "A43D09"
+    },
+    {
+      "n": "N373UP",
+      "m": "BOEING",
+      "d": "767-300F",
+      "e": "Turbo-fan",
+      "em": "GE CF6-80C2B6F",
+      "y": 2020,
+      "s": 2,
+      "o": "UNITED PARCEL SERVICE CO",
+      "c": "LOUISVILLE",
+      "st": "KY",
+      "hex": "A440C0"
+    },
+    {
+      "n": "N374UP",
+      "m": "BOEING",
+      "d": "767-300F",
+      "e": "Turbo-fan",
+      "em": "GE CF6-80C2B6F",
+      "y": 2020,
+      "s": 2,
+      "o": "UNITED PARCEL SERVICE CO",
+      "c": "LOUISVILLE",
+      "st": "KY",
+      "hex": "A44477"
+    }
+  ]
+}

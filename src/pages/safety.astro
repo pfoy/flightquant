@@ -1,0 +1,302 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import safetyData from '../data/safety.json';
+
+const ntsbList = safetyData.ntsbInvestigations;
+const adList = safetyData.faaAirworthinessDirectives;
+const ntsbStates = [...new Set(ntsbList.map((n) => n.state).filter(Boolean))].sort();
+
+const canonicalPath = '/safety/';
+const pageTitle = `U.S. Aviation Safety: ${safetyData.ntsbCount} Recent NTSB Investigations & ${safetyData.faaAdCount} FAA Airworthiness Directives`;
+const pageDesc = `Official U.S. aviation safety tracker indexing ${safetyData.ntsbCount} recent NTSB accident and incident investigations (CAROL) and ${safetyData.faaAdCount} FAA Airworthiness Directives (Federal Register).`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: safetyData.dataset,
+  description: pageDesc,
+  url: `${SITE_URL}${canonicalPath}`,
+  dateModified: safetyData.syncedAt.slice(0, 10),
+  creator: { '@type': 'Organization', name: 'NTSB & Federal Aviation Administration' },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/safety.json`,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Aircraft', item: `${SITE_URL}/aircraft/` },
+    { '@type': 'ListItem', position: 3, name: 'Aviation Safety & FAA ADs', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqs = [
+  {
+    question: 'What is the difference between an NTSB Accident and an NTSB Incident?',
+    answer: 'Under 49 CFR Part 830, an aviation Accident involves fatal or serious injury, or substantial damage to the aircraft structure. An Incident is an operational safety occurrence (such as a runway incursion or inflight engine shutdown) that does not meet the injury or substantial-damage threshold.',
+  },
+  {
+    question: 'What is an FAA Airworthiness Directive (AD)?',
+    answer: 'An FAA Airworthiness Directive (14 CFR Part 39) is a legally enforceable federal regulation requiring aircraft owners and airlines to inspect, repair, modify, or replace specific airframe, engine, or avionics components to correct an unsafe condition.',
+  },
+  {
+    question: 'Where do FlightQuant safety records come from?',
+    answer: 'Every investigation record is synced directly from the official NTSB CAROL API (data.ntsb.gov) with direct links to NTSB PDF dockets, and every Airworthiness Directive is synced directly from the official Federal Register API (federalregister.gov).',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const injuryBadge = (lvl: string) => {
+  const u = (lvl || '').toLowerCase();
+  if (u.includes('fatal')) return 'badge-red';
+  if (u.includes('serious') || u.includes('minor')) return 'badge-amber';
+  return 'badge-green';
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[datasetSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/aircraft/">Aircraft</a> / <span>Aviation Safety &amp; FAA ADs</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">NTSB CAROL + Federal Register FAA ADs &middot; Synced {safetyData.syncedAt.slice(0, 10)}</p>
+    <h1>U.S. Aviation Safety: NTSB Investigations &amp; FAA Airworthiness Directives</h1>
+    <p class="lead">
+      Track {safetyData.ntsbCount} recent U.S. National Transportation Safety Board (NTSB) aviation accident and incident investigations alongside {safetyData.faaAdCount} recent legally binding FAA Airworthiness Directives (ADs) from the Federal Register.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">NTSB Investigations</div>
+      <div class="kpi-value">{safetyData.ntsbCount}</div>
+      <div class="kpi-sub">Recent U.S. aviation dockets (CAROL)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Fatal Events Indexed</div>
+      <div class="kpi-value" style="color:var(--red);">{safetyData.ntsbFatalEvents}</div>
+      <div class="kpi-sub">Within recent {safetyData.ntsbCount}-case window</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">FAA Airworthiness Directives</div>
+      <div class="kpi-value" style="color:var(--amber);">{safetyData.faaAdCount}</div>
+      <div class="kpi-sub">Published in Federal Register</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON API</div>
+      <div class="kpi-value" style="font-size:1.0rem;">
+        <a href="/api/v1/safety.json" download>safety.json &rarr;</a>
+      </div>
+      <div class="kpi-sub">Machine-readable v1 feed</div>
+    </div>
+  </div>
+
+  <div class="section-head" id="ntsb">
+    <h2>Recent U.S. NTSB Aviation Investigations ({ntsbList.length})</h2>
+    <a href="#faa-ads" class="section-link">Jump to FAA Airworthiness Directives &darr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="ntsb-q"
+      type="search"
+      placeholder="Filter NTSB cases by N-number, make/model (Boeing, Cessna, Piper, Airbus), city, or NTSB ID..."
+      aria-label="Filter NTSB investigations"
+    />
+    <select id="ntsb-state" aria-label="Filter by state">
+      <option value="">All States</option>
+      {ntsbStates.map((st) => <option value={st}>{st}</option>)}
+    </select>
+    <select id="ntsb-injury" aria-label="Filter by injury severity">
+      <option value="">All Severities</option>
+      <option value="Fatal">Fatal</option>
+      <option value="Serious">Serious</option>
+      <option value="Minor">Minor</option>
+      <option value="None">None</option>
+    </select>
+  </div>
+
+  <div style="margin-bottom:10px;font-size:13.5px;">
+    <strong id="ntsb-count" role="status" class="mono">{ntsbList.length} investigations shown</strong>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Recent US NTSB Aviation Investigations" style="margin-bottom:34px;">
+    <table id="ntsb-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>NTSB No.</th>
+          <th>Location</th>
+          <th>Aircraft &amp; Tail</th>
+          <th>Severity</th>
+          <th>Status / Report</th>
+        </tr>
+      </thead>
+      <tbody>
+        {ntsbList.map((ev) => (
+          <tr
+            data-text={`${ev.ntsbNo} ${ev.eventDate} ${ev.city} ${ev.state} ${ev.make} ${ev.model} ${ev.nNumber} ${ev.eventType}`.toLowerCase()}
+            data-state={ev.state}
+            data-injury={ev.highestInjury}
+          >
+            <td class="mono" style="white-space:nowrap;">{ev.eventDate}</td>
+            <td class="mono" style="font-weight:700;">{ev.ntsbNo}</td>
+            <td style="font-size:13px;">
+              <div>{ev.city}{ev.state ? `, ${ev.state}` : ''}</div>
+              <div style="color:var(--ink-muted);font-size:12px;">{ev.eventType}</div>
+            </td>
+            <td style="font-size:13px;">
+              <div style="font-weight:700;">{ev.make || 'Unknown'} {ev.model}</div>
+              {ev.nNumber && (
+                <div class="mono" style="font-size:12px;color:var(--ink-secondary);">{ev.nNumber}</div>
+              )}
+            </td>
+            <td>
+              <span class:list={['badge', injuryBadge(ev.highestInjury)]}>
+                {ev.highestInjury}{ev.fatalCount > 0 ? ` (${ev.fatalCount})` : ''}
+              </span>
+            </td>
+            <td style="font-size:12.5px;">
+              <div>{ev.status}</div>
+              <a href={ev.reportUrl} target="_blank" rel="noopener noreferrer" class="mono" style="font-size:11.5px;">
+                NTSB Docket PDF &rarr;
+              </a>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head" id="faa-ads">
+    <h2>Recent FAA Airworthiness Directives ({adList.length})</h2>
+    <a href="/tail-lookup/" class="section-link">Search FAA N-Number Registry &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="ad-q"
+      type="search"
+      placeholder="Filter FAA ADs by manufacturer (Boeing, Airbus, Pratt & Whitney, GE, Rolls-Royce, Cessna, Bell)..."
+      aria-label="Filter FAA Airworthiness Directives"
+    />
+  </div>
+
+  <div style="margin-bottom:10px;font-size:13.5px;">
+    <strong id="ad-count" role="status" class="mono">{adList.length} Airworthiness Directives shown</strong>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Recent FAA Airworthiness Directives" style="margin-bottom:30px;">
+    <table id="ad-table">
+      <thead>
+        <tr>
+          <th>Published</th>
+          <th>Doc No. &amp; Type</th>
+          <th>Directive Title &amp; Summary</th>
+          <th>Official Filing</th>
+        </tr>
+      </thead>
+      <tbody>
+        {adList.map((ad) => (
+          <tr data-text={`${ad.documentNumber} ${ad.title} ${ad.abstract} ${ad.type}`.toLowerCase()}>
+            <td class="mono" style="white-space:nowrap;">{ad.publicationDate}</td>
+            <td>
+              <div class="mono" style="font-weight:700;font-size:12.5px;">{ad.documentNumber}</div>
+              <span class="badge badge-navy" style="margin-top:4px;">{ad.type}</span>
+            </td>
+            <td>
+              <div style="font-weight:700;font-size:13.5px;">{ad.title}</div>
+              {ad.abstract && (
+                <div style="font-size:12.5px;color:var(--ink-secondary);margin-top:4px;line-height:1.5;">{ad.abstract}</div>
+              )}
+            </td>
+            <td style="white-space:nowrap;font-size:12.5px;">
+              {ad.htmlUrl && (
+                <div><a href={ad.htmlUrl} target="_blank" rel="noopener noreferrer">Federal Register &rarr;</a></div>
+              )}
+              {ad.pdfUrl && (
+                <div style="margin-top:4px;"><a href={ad.pdfUrl} target="_blank" rel="noopener noreferrer" class="mono">PDF &rarr;</a></div>
+              )}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Primary Federal Safety Sources</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Synced on {safetyData.syncedAt.slice(0, 10)} from the {safetyData.ntsbSource} and {safetyData.faaAdSource}. Download the combined dataset at <a href="/api/v1/safety.json">/api/v1/safety.json</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    const nq = document.getElementById('ntsb-q');
+    const nst = document.getElementById('ntsb-state');
+    const ninj = document.getElementById('ntsb-injury');
+    const ncnt = document.getElementById('ntsb-count');
+    const nrows = Array.from(document.querySelectorAll('#ntsb-table tbody tr'));
+
+    function filterNtsb() {
+      const q = (nq.value || '').trim().toLowerCase();
+      const st = nst.value;
+      const inj = ninj.value;
+      let n = 0;
+      for (const r of nrows) {
+        const ok = (!q || (r.dataset.text || '').includes(q)) && (!st || r.dataset.state === st) && (!inj || r.dataset.injury === inj);
+        r.style.display = ok ? '' : 'none';
+        if (ok) n++;
+      }
+      ncnt.textContent = `${n} investigation${n === 1 ? '' : 's'} shown`;
+    }
+    [nq, nst, ninj].forEach((el) => el.addEventListener('input', filterNtsb));
+
+    const aq = document.getElementById('ad-q');
+    const acnt = document.getElementById('ad-count');
+    const arows = Array.from(document.querySelectorAll('#ad-table tbody tr'));
+    aq.addEventListener('input', () => {
+      const q = (aq.value || '').trim().toLowerCase();
+      let n = 0;
+      for (const r of arows) {
+        const ok = !q || (r.dataset.text || '').includes(q);
+        r.style.display = ok ? '' : 'none';
+        if (ok) n++;
+      }
+      acnt.textContent = `${n} Airworthiness Directive${n === 1 ? '' : 's'} shown`;
+    });
+  </script>
+</BaseLayout>

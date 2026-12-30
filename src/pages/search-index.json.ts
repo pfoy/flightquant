@@ -14,6 +14,9 @@ export const GET: APIRoute = () => {
     { type: 'Directory', title: 'US airport codes by city and state', url: '/airport-codes/', excerpt: 'Search FAA and ICAO identifiers, airport names and cities. Download the airport directory as CSV.' },
     { type: 'Tracker', title: 'TSA screening trends, December 7–13, 2026', url: '/weekly/', excerpt: 'Compare TSA checkpoint counts with prior weeks and matched weekdays.' },
     { type: 'Tracker', title: 'Airbus and Boeing aircraft orders and deliveries', url: '/aircraft/', excerpt: 'Airbus monthly activity and Boeing quarterly net orders, program deliveries and backlog.' },
+    { type: 'Tool', title: 'Live METAR & TAF Plain-English Decoder', url: '/metar-decoder/', excerpt: 'Instant plain-English METAR and TAF aviation weather decoder for 100 U.S. hub airports and any custom ICAO observation string.' },
+    { type: 'Directory', title: 'FAA N-Number Tail Lookup (29,605 Commercial & Turbine Aircraft)', url: '/tail-lookup/', excerpt: 'Search 29,605 active U.S. commercial airliners and heavy turbine aircraft from the official FAA Aircraft Registration Master Database.' },
+    { type: 'Tracker', title: 'U.S. Aviation Safety: NTSB Investigations & FAA Airworthiness Directives', url: '/safety/', excerpt: 'Track 100 recent U.S. NTSB aviation accident and incident investigations (CAROL) and 79 FAA Airworthiness Directives (Federal Register).' },
     { type: 'Tracker', title: 'TSA Daily Checkpoint Passenger Volumes', url: '/tsa/', excerpt: 'Official daily US TSA airport screening counts, 7-day average, and 2026 peak travel days.' },
     { type: 'Tracker', title: 'Airline On-Time Performance Rankings', url: '/on-time/', excerpt: 'Monthly BTS on-time, cancellation and delay-cause rankings for US airlines and the 30 busiest airports.' },
     ...getAllAirports().map((a) => ({

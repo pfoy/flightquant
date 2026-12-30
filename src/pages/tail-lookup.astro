@@ -1,0 +1,310 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import summary from '../data/tail-lookup-summary.json';
+
+const canonicalPath = '/tail-lookup/';
+const pageTitle = `FAA N-Number Tail Lookup (${summary.indexedTurbineCount.toLocaleString()} U.S. Commercial & Turbine Aircraft)`;
+const pageDesc = `Search ${summary.indexedTurbineCount.toLocaleString()} active U.S. commercial airliners and heavy turbine aircraft from the official FAA Aircraft Registration Master Database by N-number, airline owner, aircraft model, or state.`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: 'FAA U.S. Commercial & Heavy Turbine Aircraft Registration Index',
+  description: pageDesc,
+  url: `${SITE_URL}${canonicalPath}`,
+  dateModified: summary.syncedAt.slice(0, 10),
+  creator: { '@type': 'Organization', name: 'Federal Aviation Administration (FAA)' },
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/tail-lookup.json`,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Aircraft', item: `${SITE_URL}/aircraft/` },
+    { '@type': 'ListItem', position: 3, name: 'FAA Tail Lookup', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqs = [
+  {
+    question: 'Which aircraft are included in the FlightQuant FAA N-Number Lookup?',
+    answer: `FlightQuant parses the official FAA Releasable Aircraft Master Database (${summary.totalActiveUsRegistry.toLocaleString()} active U.S. civil registrations) and indexes all ${summary.indexedTurbineCount.toLocaleString()} active commercial airliners, cargo freighters, regional jets, and heavy turbine business jets (Class 3 weight, 19+ seats, or turbo-fan powered).`,
+  },
+  {
+    question: 'Why does a commercial airliner sometimes list a bank or trustee as the registered owner?',
+    answer: 'Many U.S. airlines lease aircraft from global lessors or finance jets through equipment trust certificates (EETCs), so the legal title holder in the FAA Registry appears as Bank of Utah Trustee, UMB Bank, Wilmington Trust, or TVPX Aircraft Solutions rather than the operating carrier.',
+  },
+  {
+    question: 'What is the ICAO Mode-S Hex code shown for each N-number?',
+    answer: 'Every U.S. civil aircraft is assigned a unique 24-bit ICAO transponder address (Mode-S Hex, beginning with A for U.S. registrations) broadcast continuously via ADS-B Out to air traffic control and flight tracking receivers.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[datasetSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/aircraft/">Aircraft</a> / <span>FAA N-Number Tail Lookup</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">Official FAA Aircraft Registry &middot; Synced {summary.syncedAt.slice(0, 10)}</p>
+    <h1>FAA N-Number Tail Lookup (Commercial &amp; Turbine Fleet)</h1>
+    <p class="lead">
+      Instantly search {summary.indexedTurbineCount.toLocaleString()} active U.S. commercial airliners, cargo jets, regional aircraft, and turbine business jets parsed directly from the FAA Aircraft Registration Master file ({summary.totalActiveUsRegistry.toLocaleString()} total active U.S. civil registrations).
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Indexed Turbine Fleet</div>
+      <div class="kpi-value">{summary.indexedTurbineCount.toLocaleString()}</div>
+      <div class="kpi-sub">Active commercial &amp; heavy turbine jets</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Active U.S. Registry</div>
+      <div class="kpi-value" style="color:var(--navy);">{summary.totalActiveUsRegistry.toLocaleString()}</div>
+      <div class="kpi-sub">Valid (Status V) FAA MASTER records</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Manufacturer</div>
+      <div class="kpi-value" style="font-size:1.25rem;">{summary.topManufacturers[0]?.name}</div>
+      <div class="kpi-sub">{summary.topManufacturers[0]?.count.toLocaleString()} registered turbine airframes</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON API</div>
+      <div class="kpi-value" style="font-size:1.0rem;">
+        <a href="/api/v1/tail-lookup.json" download>tail-lookup.json &rarr;</a>
+      </div>
+      <div class="kpi-sub">Full {summary.indexedTurbineCount.toLocaleString()}-aircraft index</div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:26px;background:var(--navy);color:#ffffff;">
+    <h2 style="color:#ffffff;font-size:1.25rem;margin-bottom:10px;">Search {summary.indexedTurbineCount.toLocaleString()} Active U.S. N-Numbers</h2>
+    <div class="filter-bar" style="margin-bottom:8px;">
+      <input
+        id="tail-q"
+        type="search"
+        placeholder="Enter N-Number (e.g. N891DN), Owner (Delta, United, FedEx, NetJets), or Model (737, A321, G650)..."
+        aria-label="Search FAA N-number registry"
+      />
+      <select id="tail-eng" aria-label="Engine type">
+        <option value="">All Turbine Types</option>
+        <option value="Turbo-fan">Turbo-fan</option>
+        <option value="Turbo-jet">Turbo-jet</option>
+        <option value="Turbo-prop">Turbo-prop</option>
+      </select>
+      <button id="tail-btn" type="button" class="btn" style="background:#f59e0b;color:#101724;">Search Registry</button>
+    </div>
+    <div id="tail-status" role="status" class="mono" style="font-size:12.5px;color:#cbd5e1;">
+      Showing 32 featured U.S. commercial airliners below. Type any N-number, owner, or aircraft model to search all {summary.indexedTurbineCount.toLocaleString()} turbine records.
+    </div>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="FAA Aircraft Registry Lookup Results" style="margin-bottom:30px;">
+    <table id="tail-table">
+      <thead>
+        <tr>
+          <th>N-Number</th>
+          <th>Make &amp; Model</th>
+          <th>Engine</th>
+          <th class="num">Year</th>
+          <th class="num">Seats</th>
+          <th>Registered Owner</th>
+          <th>City / State</th>
+          <th>Mode-S Hex</th>
+        </tr>
+      </thead>
+      <tbody id="tail-tbody">
+        {summary.featuredAircraft.map((a) => (
+          <tr>
+            <td><span class="iata-pill">{a.n}</span></td>
+            <td>
+              <div style="font-weight:700;">{a.m}</div>
+              <div class="mono" style="font-size:12px;color:var(--ink-secondary);">{a.d}</div>
+            </td>
+            <td style="font-size:12.5px;">
+              <div>{a.e}</div>
+              <div style="color:var(--ink-muted);">{a.em}</div>
+            </td>
+            <td class="num">{a.y ?? 'N/A'}</td>
+            <td class="num">{a.s ?? 'N/A'}</td>
+            <td style="font-weight:600;font-size:13px;">{a.o}</td>
+            <td style="font-size:13px;">{a.c}{a.st ? `, ${a.st}` : ''}</td>
+            <td class="mono" style="font-size:12px;color:var(--ink-muted);">{a.hex}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="grid-2" style="margin-bottom:30px;">
+    <div>
+      <div class="section-head" style="margin-top:0;">
+        <h2>Top 15 Turbine Manufacturers in U.S. Registry</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Manufacturer</th>
+              <th class="num">Active Turbine Aircraft</th>
+            </tr>
+          </thead>
+          <tbody>
+            {summary.topManufacturers.map((m) => (
+              <tr>
+                <td style="font-weight:700;">{m.name}</td>
+                <td class="num">{m.count.toLocaleString()}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div>
+      <div class="section-head" style="margin-top:0;">
+        <h2>Top 15 Registered Fleet Owners &amp; Trustees</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Registered Owner / Trustee</th>
+              <th class="num">Registered Aircraft</th>
+            </tr>
+          </thead>
+          <tbody>
+            {summary.topRegisteredOwners.slice(0, 15).map((o) => (
+              <tr>
+                <td style="font-weight:600;font-size:13px;">{o.name}</td>
+                <td class="num">{o.count.toLocaleString()}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Primary Federal Source</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Parsed directly from the official <a href={summary.sourceUrl} target="_blank" rel="noopener noreferrer">FAA Releasable Aircraft Registration Master Database</a> (`MASTER.txt`, `ACFTREF.txt`, `ENGINE.txt`) on {summary.syncedAt.slice(0, 10)}. Cross-check fleet safety notices on our <a href="/safety/">NTSB &amp; FAA Airworthiness Directives Tracker</a> or Airbus/Boeing delivery trends on <a href="/aircraft/">Aircraft Orders &amp; Deliveries</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('tail-q');
+    const engEl = document.getElementById('tail-eng');
+    const btnEl = document.getElementById('tail-btn');
+    const statusEl = document.getElementById('tail-status');
+    const tbody = document.getElementById('tail-tbody');
+    let fleetCache = null;
+    let loading = false;
+
+    async function ensureFleet() {
+      if (fleetCache) return fleetCache;
+      if (loading) return null;
+      loading = true;
+      statusEl.textContent = 'Loading full 29,605-aircraft FAA turbine index (/api/v1/tail-lookup.json)...';
+      try {
+        const res = await fetch('/api/v1/tail-lookup.json');
+        const data = await res.json();
+        fleetCache = data.aircraft || [];
+        return fleetCache;
+      } catch (e) {
+        statusEl.textContent = 'Could not load registry JSON. Please retry.';
+        return null;
+      } finally {
+        loading = false;
+      }
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    async function runSearch() {
+      const q = (qEl.value || '').trim().toUpperCase();
+      const eng = engEl.value;
+      if (!q && !eng) return;
+      const list = await ensureFleet();
+      if (!list) return;
+
+      const terms = q.split(/\s+/).filter(Boolean);
+      const matches = [];
+      for (let i = 0; i < list.length; i++) {
+        const a = list[i];
+        if (eng && a.e !== eng) continue;
+        if (terms.length) {
+          const hay = `${a.n} ${a.m} ${a.d} ${a.o} ${a.c} ${a.st} ${a.hex}`.toUpperCase();
+          let ok = true;
+          for (const t of terms) {
+            if (!hay.includes(t)) { ok = false; break; }
+          }
+          if (!ok) continue;
+        }
+        matches.push(a);
+      }
+
+      const shown = matches.slice(0, 100);
+      statusEl.textContent = `Found ${matches.length.toLocaleString()} matching aircraft${matches.length > 100 ? ' (showing first 100)' : ''}.`;
+      if (!shown.length) {
+        tbody.innerHTML = '<tr><td colspan="8" style="text-align:center;color:var(--ink-muted);padding:24px;">No matching active commercial or heavy turbine aircraft found. Try a different N-number (e.g. N891DN) or owner name.</td></tr>';
+        return;
+      }
+      tbody.innerHTML = shown.map((a) => `
+        <tr>
+          <td><span class="iata-pill">${esc(a.n)}</span></td>
+          <td><div style="font-weight:700;">${esc(a.m)}</div><div class="mono" style="font-size:12px;color:var(--ink-secondary);">${esc(a.d)}</div></td>
+          <td style="font-size:12.5px;"><div>${esc(a.e)}</div><div style="color:var(--ink-muted);">${esc(a.em)}</div></td>
+          <td class="num">${a.y ?? 'N/A'}</td>
+          <td class="num">${a.s ?? 'N/A'}</td>
+          <td style="font-weight:600;font-size:13px;">${esc(a.o)}</td>
+          <td style="font-size:13px;">${esc(a.c)}${a.st ? ', ' + esc(a.st) : ''}</td>
+          <td class="mono" style="font-size:12px;color:var(--ink-muted);">${esc(a.hex)}</td>
+        </tr>
+      `).join('');
+    }
+
+    btnEl.addEventListener('click', runSearch);
+    engEl.addEventListener('change', runSearch);
+    qEl.addEventListener('keydown', (e) => { if (e.key === 'Enter') runSearch(); });
+  </script>
+</BaseLayout>
