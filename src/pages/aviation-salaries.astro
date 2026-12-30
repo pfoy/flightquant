@@ -1,0 +1,309 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import salData from '../data/aviation-salaries.json';
+
+const canonicalPath = '/aviation-salaries/';
+const pageTitle = 'U.S. Aviation Salaries: Pilot Pay Scales, FAA ATC Bands & Flight Attendant Pay';
+const pageDesc = `Compare official ${salData.blsRelease} aviation median wages, FAA Air Traffic Controller (ATC) Level 4-12 facility pay bands, and published union pilot and flight attendant hourly scales across ${salData.counts.pilotAirlines} U.S. airlines.`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: salData.dataset,
+  description: pageDesc,
+  url: `${SITE_URL}${canonicalPath}`,
+  dateModified: salData.verifiedAt,
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/aviation-salaries.json`,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Airlines', item: `${SITE_URL}/airlines/` },
+    { '@type': 'ListItem', position: 3, name: 'Aviation Salaries', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqs = [
+  {
+    question: 'How do hourly airline pilot pay scales translate to annual income?',
+    answer: 'Airline pilots are paid by flight credit hour rather than a 2,080-hour office schedule. A standard monthly guarantee is 70 to 75 credit hours (840 to 900 hours/year), though active line holders commonly credit 950 to 1,050 hours/year plus 16% to 18% direct non-elective 401(k) contributions, per diem, and profit sharing.',
+  },
+  {
+    question: 'How does FAA Air Traffic Controller (ATC) facility-level pay work?',
+    answer: 'Under the FAA ATSPP pay plan (NATCA), Certified Professional Controllers (CPCs) are paid by facility traffic complexity from Level 4 ($60,547-$81,736 base) up to Level 12 ($130,212-$175,785 base for major hubs like ATL, ORD, JFK, LAX, and N90), plus 17% to 35% geographic locality pay up to the federal Executive Schedule cap.',
+  },
+  {
+    question: 'Do U.S. flight attendants get paid during passenger boarding?',
+    answer: 'Historically flight attendants were paid only from aircraft door close to door open. Following Delta, American (2024 APFA contract), Alaska (2025), and SkyWest adopting boarding pay (typically 50% of hourly flight pay during boarding), boarding pay is rapidly becoming a U.S. mainline standard.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+
+const fmtUsd = (n: number) => '$' + n.toLocaleString();
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[datasetSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/airlines/">Airlines</a> / <span>Aviation Salaries</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">{salData.blsRelease} + FAA ATSPP + Published Airline Union Contracts</p>
+    <h1>U.S. Aviation Pay Scales: Pilots, FAA ATC &amp; Flight Attendants</h1>
+    <p class="lead">
+      Benchmark official Bureau of Labor Statistics (BLS OEWS) aviation wages, FAA Air Traffic Controller Level 4 to 12 facility pay bands, and published union hourly pay scales across {salData.counts.pilotAirlines} major U.S. passenger, cargo, and regional airlines.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Airline Pilot Median (BLS)</div>
+      <div class="kpi-value" style="color:var(--green);">$232,140</div>
+      <div class="kpi-sub">SOC 53-2011 ({salData.blsRelease})</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">FAA ATC Median (BLS)</div>
+      <div class="kpi-value" style="color:var(--navy);">$148,080</div>
+      <div class="kpi-sub">SOC 53-2021 (Level 12 base $130k-$176k)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Top Widebody Captain Rate</div>
+      <div class="kpi-value" style="color:var(--amber);">$483.74/hr</div>
+      <div class="kpi-sub">Delta Year 12 A350 + 18% direct 401(k)</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON API</div>
+      <div class="kpi-value" style="font-size:1.0rem;">
+        <a href="/api/v1/aviation-salaries.json" download>aviation-salaries.json &rarr;</a>
+      </div>
+      <div class="kpi-sub">Machine-readable v1 feed</div>
+    </div>
+  </div>
+
+  <div class="section-head" id="pilot-scales">
+    <h2>Published U.S. Airline Pilot Union Pay Scales ({salData.counts.pilotAirlines} Carriers)</h2>
+    <a href="#faa-atc" class="section-link">Jump to FAA ATC Bands &darr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="sal-q"
+      type="search"
+      placeholder="Filter airline (Delta, United, American, Southwest, FedEx, UPS, SkyWest) or union (ALPA, APA, SWAPA)..."
+      aria-label="Filter airline pilot pay scales"
+    />
+    <select id="sal-seg" aria-label="Filter by carrier segment">
+      <option value="">All Segments ({salData.counts.pilotAirlines})</option>
+      <option value="US Legacy">US Legacy</option>
+      <option value="US Low-Cost">US Low-Cost</option>
+      <option value="US Network">US Network</option>
+      <option value="Major Cargo">Major Cargo</option>
+      <option value="US Regional">US Regional</option>
+    </select>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="US Airline Pilot Pay Scales" style="margin-bottom:32px;">
+    <table id="pilot-table">
+      <thead>
+        <tr>
+          <th>Airline &amp; Union</th>
+          <th>Segment</th>
+          <th class="num">Yr 1 FO / hr</th>
+          <th class="num">Yr 5 NB FO / hr</th>
+          <th class="num">Yr 12 NB CA / hr</th>
+          <th class="num">Yr 12 WB CA / hr</th>
+          <th class="num">Min Guar. / 401(k)</th>
+          <th class="num">Est. Annual Base (Min Guar.)</th>
+        </tr>
+      </thead>
+      <tbody>
+        {salData.pilotPayScales.map((p) => (
+          <tr
+            data-text={`${p.airline} ${p.union} ${p.segment} ${p.fleetTopTier}`.toLowerCase()}
+            data-seg={p.segment}
+          >
+            <td>
+              <div style="font-weight:700;">
+                {p.ticker ? (
+                  <a href={`/airlines/${p.ticker.toLowerCase()}/`}>{p.airline}</a>
+                ) : (
+                  p.airline
+                )}
+              </div>
+              <div style="font-size:12px;color:var(--ink-muted);">{p.union} &middot; {p.fleetTopTier}</div>
+            </td>
+            <td><span class="badge badge-navy">{p.segment}</span></td>
+            <td class="num" style="font-weight:700;">${p.foYear1Hr.toFixed(2)}</td>
+            <td class="num">${p.foYear5NbHr.toFixed(2)}</td>
+            <td class="num" style="font-weight:700;color:var(--navy);">${p.caYear12NbHr.toFixed(2)}</td>
+            <td class="num" style="font-weight:700;color:var(--green);">
+              {p.caYear12WbHr ? `$${p.caYear12WbHr.toFixed(2)}` : 'Narrowbody'}
+            </td>
+            <td class="num" style="font-size:12.5px;">{p.monthlyGuaranteeHrs} hr/mo &middot; {p.dc401kPct}% DC</td>
+            <td class="num" style="font-size:12.5px;">
+              <div>Yr1: {fmtUsd(p.estFoYear1Annual)}</div>
+              <div style="color:var(--green);font-weight:700;">Sr CA: {fmtUsd(p.estSeniorCaAnnual)}</div>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head" id="faa-atc">
+    <h2>FAA Air Traffic Controller (ATSPP) Facility-Level Pay Bands (Levels 4-12)</h2>
+  </div>
+  <p style="margin:0 0 14px;font-size:14.5px;color:var(--ink-secondary);">
+    Certified Professional Controller (CPC) base pay bands under the FAA Air Traffic Specialized Pay Plan (excluding locality pay, night/Sunday differentials, and overtime). Rest-of-U.S. locality adds ~17.1%, while major metro areas (New York, San Francisco, Los Angeles, Chicago) add ~30% to 35% subject to the federal Executive Schedule Level II cap.
+  </p>
+  <div class="table-wrap" role="region" tabindex="0" aria-label="FAA ATC Facility Pay Bands" style="margin-bottom:32px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Facility Level</th>
+          <th class="num">CPC Base Min</th>
+          <th class="num">CPC Base Max</th>
+          <th class="num">Est. w/ RUS Locality (+17%)</th>
+          <th class="num">Est. High-Cost Metro Max</th>
+          <th>Representative FAA Facilities</th>
+        </tr>
+      </thead>
+      <tbody>
+        {salData.faaAtcBands.map((b) => (
+          <tr>
+            <td><span class="iata-pill">ATC-{b.level}</span></td>
+            <td class="num">{fmtUsd(b.cpcBaseMin)}</td>
+            <td class="num" style="font-weight:700;">{fmtUsd(b.cpcBaseMax)}</td>
+            <td class="num" style="color:var(--navy);">{fmtUsd(b.withRusLocalityMin)}</td>
+            <td class="num" style="color:var(--green);font-weight:700;">{fmtUsd(b.withMetroLocalityMax)}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{b.exampleFacilities}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head" id="flight-attendants">
+    <h2>U.S. Flight Attendant Hourly Pay Scales ({salData.counts.flightAttendantAirlines} Carriers)</h2>
+  </div>
+  <div class="table-wrap" role="region" tabindex="0" aria-label="US Flight Attendant Pay Scales" style="margin-bottom:32px;">
+    <table>
+      <thead>
+        <tr>
+          <th>Airline</th>
+          <th>Union</th>
+          <th class="num">Year 1 / hr</th>
+          <th class="num">Top Scale (Yr 13) / hr</th>
+          <th class="num">Min Guarantee</th>
+          <th>Boarding Pay Policy</th>
+        </tr>
+      </thead>
+      <tbody>
+        {salData.flightAttendantScales.map((fa) => (
+          <tr>
+            <td style="font-weight:700;">
+              {fa.ticker ? (
+                <a href={`/airlines/${fa.ticker.toLowerCase()}/`}>{fa.airline}</a>
+              ) : (
+                fa.airline
+              )}
+            </td>
+            <td><span class="badge badge-navy">{fa.union}</span></td>
+            <td class="num">${fa.year1Hr.toFixed(2)}</td>
+            <td class="num" style="font-weight:700;color:var(--green);">${fa.topScaleHr.toFixed(2)}</td>
+            <td class="num">{fa.monthlyGuaranteeHrs} hr/mo</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{fa.boardingPay}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head" id="bls-oews">
+    <h2>Official BLS OEWS Aviation Occupation Wages ({salData.blsRelease})</h2>
+  </div>
+  <div class="table-wrap" role="region" tabindex="0" aria-label="BLS OEWS Aviation Wages" style="margin-bottom:32px;">
+    <table>
+      <thead>
+        <tr>
+          <th>SOC Code</th>
+          <th>BLS Aviation Occupation</th>
+          <th class="num">May 2025 Median</th>
+          <th class="num">Prior Year Median</th>
+          <th>Typical Entry Credential</th>
+        </tr>
+      </thead>
+      <tbody>
+        {salData.blsOccupations.map((o) => (
+          <tr>
+            <td class="mono">{o.soc}</td>
+            <td style="font-weight:700;">
+              <a href={o.sourceUrl} target="_blank" rel="noopener noreferrer">{o.title}</a>
+            </td>
+            <td class="num" style="font-weight:700;color:var(--green);">{fmtUsd(o.medianAnnualUsd)}</td>
+            <td class="num" style="color:var(--ink-muted);">{fmtUsd(o.priorYearMedianUsd)}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{o.typicalEducation}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Primary Sources &amp; Open API</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      Compiled from U.S. Bureau of Labor Statistics (<a href="https://www.bls.gov/oes/" target="_blank" rel="noopener noreferrer">BLS OEWS</a> May 2025), FAA Air Traffic Specialized Pay Plan (ATSPP / NATCA), and published airline collective bargaining agreements (verified {salData.verifiedAt}). Compare airline labor costs and unit economics on our <a href="/calculators/airline-unit-economics/">RASM / CASM Calculator</a> or download <a href="/api/v1/aviation-salaries.json">/api/v1/aviation-salaries.json</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    const qEl = document.getElementById('sal-q');
+    const segEl = document.getElementById('sal-seg');
+    const rows = Array.from(document.querySelectorAll('#pilot-table tbody tr'));
+
+    function filterSal() {
+      const q = (qEl.value || '').trim().toLowerCase();
+      const seg = segEl.value;
+      for (const r of rows) {
+        const ok = (!q || (r.dataset.text || '').includes(q)) && (!seg || r.dataset.seg === seg);
+        r.style.display = ok ? '' : 'none';
+      }
+    }
+    qEl.addEventListener('input', filterSal);
+    segEl.addEventListener('change', filterSal);
+  </script>
+</BaseLayout>

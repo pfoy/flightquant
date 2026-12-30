@@ -12,6 +12,8 @@ export const GET: APIRoute = () => {
     '/global-entry-centers/',
     '/airlines/',
     '/baggage-fees/',
+    '/aviation-salaries/',
+    '/routes/',
     '/airline-quarters/',
     '/airport-codes/',
     '/weekly/',

@@ -1,0 +1,417 @@
+{
+  "schemaVersion": "1.0",
+  "dataset": "FlightQuant U.S. Aviation Pay Scales (BLS OEWS, FAA ATC Bands & Airline Union Scales)",
+  "verifiedAt": "2026-12-30",
+  "generatedAt": "2026-12-30T14:08:54Z",
+  "blsRelease": "May 2025 BLS OEWS",
+  "counts": {
+    "blsOccupations": 8,
+    "faaAtcLevels": 9,
+    "pilotAirlines": 12,
+    "flightAttendantAirlines": 8
+  },
+  "blsOccupations": [
+    {
+      "soc": "53-2011",
+      "title": "Airline Pilots, Copilots, and Flight Engineers",
+      "medianAnnualUsd": 232140,
+      "priorYearMedianUsd": 226600,
+      "typicalEducation": "Bachelor's degree + FAA ATP Certificate (1,500 hrs)",
+      "sourceUrl": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm"
+    },
+    {
+      "soc": "53-2021",
+      "title": "Air Traffic Controllers (FAA ATC)",
+      "medianAnnualUsd": 148080,
+      "priorYearMedianUsd": 144580,
+      "typicalEducation": "FAA Academy + Facility CPC Certification",
+      "sourceUrl": "https://www.bls.gov/ooh/transportation-and-material-moving/air-traffic-controllers.htm"
+    },
+    {
+      "soc": "17-2011",
+      "title": "Aerospace Engineers",
+      "medianAnnualUsd": 134830,
+      "priorYearMedianUsd": 130720,
+      "typicalEducation": "Bachelor's degree in Aerospace Engineering",
+      "sourceUrl": "https://www.bls.gov/ooh/architecture-and-engineering/aerospace-engineers.htm"
+    },
+    {
+      "soc": "53-2012",
+      "title": "Commercial Pilots (Charter, Cargo, Agricultural)",
+      "medianAnnualUsd": 122670,
+      "priorYearMedianUsd": 113080,
+      "typicalEducation": "FAA Commercial Pilot Certificate",
+      "sourceUrl": "https://www.bls.gov/ooh/transportation-and-material-moving/airline-and-commercial-pilots.htm"
+    },
+    {
+      "soc": "49-3011",
+      "title": "Aircraft Mechanics and Service Technicians (A&P)",
+      "medianAnnualUsd": 79870,
+      "priorYearMedianUsd": 75400,
+      "typicalEducation": "FAA Airframe & Powerplant (A&P) Certificate",
+      "sourceUrl": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm"
+    },
+    {
+      "soc": "49-2091",
+      "title": "Avionics Technicians",
+      "medianAnnualUsd": 78940,
+      "priorYearMedianUsd": 76310,
+      "typicalEducation": "Associate degree / FAA Repairman or A&P",
+      "sourceUrl": "https://www.bls.gov/ooh/installation-maintenance-and-repair/aircraft-and-avionics-equipment-mechanics-and-technicians.htm"
+    },
+    {
+      "soc": "53-2031",
+      "title": "Flight Attendants",
+      "medianAnnualUsd": 63580,
+      "priorYearMedianUsd": 68370,
+      "typicalEducation": "High school diploma + FAA Certificate of Demonstrated Proficiency",
+      "sourceUrl": "https://www.bls.gov/ooh/transportation-and-material-moving/flight-attendants.htm"
+    },
+    {
+      "soc": "53-2022",
+      "title": "Airfield Operations Specialists",
+      "medianAnnualUsd": 62380,
+      "priorYearMedianUsd": 59950,
+      "typicalEducation": "Associate or Bachelor's degree in Aviation Management",
+      "sourceUrl": "https://www.bls.gov/oes/"
+    }
+  ],
+  "faaAtcBands": [
+    {
+      "level": 4,
+      "cpcBaseMin": 60547,
+      "cpcBaseMax": 81736,
+      "exampleFacilities": "Small VFR Class D towers (e.g., BGM, ERI, LWS)",
+      "withRusLocalityMin": 70876,
+      "withMetroLocalityMax": 108709
+    },
+    {
+      "level": 5,
+      "cpcBaseMin": 68721,
+      "cpcBaseMax": 92772,
+      "exampleFacilities": "Regional VFR/up-down towers (e.g., BTV, FSD, MOB)",
+      "withRusLocalityMin": 80445,
+      "withMetroLocalityMax": 123387
+    },
+    {
+      "level": 6,
+      "cpcBaseMin": 75939,
+      "cpcBaseMax": 102516,
+      "exampleFacilities": "Mid-size regional towers & approach (e.g., BOI, COS, TUL)",
+      "withRusLocalityMin": 88894,
+      "withMetroLocalityMax": 136346
+    },
+    {
+      "level": 7,
+      "cpcBaseMin": 83912,
+      "cpcBaseMax": 113280,
+      "exampleFacilities": "Busy regional Class C facilities (e.g., ABQ, BUF, OMA, RNO)",
+      "withRusLocalityMin": 98227,
+      "withMetroLocalityMax": 150662
+    },
+    {
+      "level": 8,
+      "cpcBaseMin": 92723,
+      "cpcBaseMax": 125176,
+      "exampleFacilities": "High-volume Class C & satellite towers (e.g., AUS, BNA, IND, PBI)",
+      "withRusLocalityMin": 108542,
+      "withMetroLocalityMax": 166484
+    },
+    {
+      "level": 9,
+      "cpcBaseMin": 102456,
+      "cpcBaseMax": 138315,
+      "exampleFacilities": "Major medium-hub towers & TRACONs (e.g., BWI, MDW, PDX, SAN, TPA)",
+      "withRusLocalityMin": 119935,
+      "withMetroLocalityMax": 183959
+    },
+    {
+      "level": 10,
+      "cpcBaseMin": 117827,
+      "cpcBaseMax": 159065,
+      "exampleFacilities": "Large hub towers & en-route centers (e.g., BOS, DCA, FLL, IAD, MSP, SLC)",
+      "withRusLocalityMin": 137928,
+      "withMetroLocalityMax": 211556
+    },
+    {
+      "level": 11,
+      "cpcBaseMin": 124007,
+      "cpcBaseMax": 167412,
+      "exampleFacilities": "Top-tier congested hubs & ARTCCs (e.g., CLT, DEN, DTW, EWR, IAH, MIA, PHX, SEA)",
+      "withRusLocalityMin": 145163,
+      "withMetroLocalityMax": 221900
+    },
+    {
+      "level": 12,
+      "cpcBaseMin": 130212,
+      "cpcBaseMax": 175785,
+      "exampleFacilities": "Highest-complexity hubs & TRACONs (ATL, DFW, JFK, LAX, ORD, SFO, N90, SCT, ZNY, ZAU)",
+      "withRusLocalityMin": 152426,
+      "withMetroLocalityMax": 221900
+    }
+  ],
+  "pilotPayScales": [
+    {
+      "airline": "Delta Air Lines",
+      "ticker": "DAL",
+      "segment": "US Legacy",
+      "union": "ALPA",
+      "foYear1Hr": 125.52,
+      "foYear5NbHr": 236.0,
+      "caYear12NbHr": 392.0,
+      "caYear12WbHr": 483.74,
+      "monthlyGuaranteeHrs": 72,
+      "dc401kPct": 18,
+      "fleetTopTier": "Airbus A350-900 / A330-900neo",
+      "estFoYear1Annual": 108449,
+      "estSeniorCaAnnual": 417951
+    },
+    {
+      "airline": "United Airlines",
+      "ticker": "UAL",
+      "segment": "US Legacy",
+      "union": "ALPA",
+      "foYear1Hr": 125.52,
+      "foYear5NbHr": 234.0,
+      "caYear12NbHr": 390.0,
+      "caYear12WbHr": 481.0,
+      "monthlyGuaranteeHrs": 70,
+      "dc401kPct": 18,
+      "fleetTopTier": "Boeing 777-300ER / 787-10",
+      "estFoYear1Annual": 105437,
+      "estSeniorCaAnnual": 404040
+    },
+    {
+      "airline": "American Airlines",
+      "ticker": "AAL",
+      "segment": "US Legacy",
+      "union": "APA",
+      "foYear1Hr": 116.0,
+      "foYear5NbHr": 230.0,
+      "caYear12NbHr": 388.0,
+      "caYear12WbHr": 476.0,
+      "monthlyGuaranteeHrs": 73,
+      "dc401kPct": 18,
+      "fleetTopTier": "Boeing 777-300ER / 787-9",
+      "estFoYear1Annual": 101616,
+      "estSeniorCaAnnual": 416976
+    },
+    {
+      "airline": "Southwest Airlines",
+      "ticker": "LUV",
+      "segment": "US Low-Cost",
+      "union": "SWAPA (TFP equiv.)",
+      "foYear1Hr": 130.0,
+      "foYear5NbHr": 228.0,
+      "caYear12NbHr": 394.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 17,
+      "fleetTopTier": "All-Boeing 737 Fleet (TFP converted to block hr)",
+      "estFoYear1Annual": 117000,
+      "estSeniorCaAnnual": 354600
+    },
+    {
+      "airline": "Alaska Airlines",
+      "ticker": "ALK",
+      "segment": "US Network",
+      "union": "ALPA",
+      "foYear1Hr": 129.71,
+      "foYear5NbHr": 224.0,
+      "caYear12NbHr": 390.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 16,
+      "fleetTopTier": "Boeing 737-900ER / MAX 9 (Hawaiian 787 joint CBA pending)",
+      "estFoYear1Annual": 116739,
+      "estSeniorCaAnnual": 351000
+    },
+    {
+      "airline": "JetBlue Airways",
+      "ticker": "JBLU",
+      "segment": "US Low-Cost",
+      "union": "ALPA",
+      "foYear1Hr": 112.0,
+      "foYear5NbHr": 202.0,
+      "caYear12NbHr": 340.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 70,
+      "dc401kPct": 16,
+      "fleetTopTier": "Airbus A321neo / A321LR Mint",
+      "estFoYear1Annual": 94080,
+      "estSeniorCaAnnual": 285600
+    },
+    {
+      "airline": "FedEx Express",
+      "ticker": null,
+      "segment": "Major Cargo",
+      "union": "ALPA",
+      "foYear1Hr": 110.0,
+      "foYear5NbHr": 225.0,
+      "caYear12NbHr": 345.0,
+      "caYear12WbHr": 398.0,
+      "monthlyGuaranteeHrs": 68,
+      "dc401kPct": 11,
+      "fleetTopTier": "Boeing 777F / MD-11F (plus defined-benefit pension)",
+      "estFoYear1Annual": 89760,
+      "estSeniorCaAnnual": 324768
+    },
+    {
+      "airline": "UPS Airlines",
+      "ticker": null,
+      "segment": "Major Cargo",
+      "union": "IPA",
+      "foYear1Hr": 108.0,
+      "foYear5NbHr": 238.0,
+      "caYear12NbHr": 378.0,
+      "caYear12WbHr": 415.0,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 12,
+      "fleetTopTier": "Boeing 747-8F / 767-300F (plus defined-benefit pension)",
+      "estFoYear1Annual": 97200,
+      "estSeniorCaAnnual": 373500
+    },
+    {
+      "airline": "SkyWest Airlines",
+      "ticker": null,
+      "segment": "US Regional",
+      "union": "SAPA (In-house)",
+      "foYear1Hr": 95.0,
+      "foYear5NbHr": 118.0,
+      "caYear12NbHr": 212.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 8,
+      "fleetTopTier": "Embraer E175 / CRJ-900",
+      "estFoYear1Annual": 85500,
+      "estSeniorCaAnnual": 190800
+    },
+    {
+      "airline": "Republic Airways",
+      "ticker": null,
+      "segment": "US Regional",
+      "union": "IBT Local 357",
+      "foYear1Hr": 93.0,
+      "foYear5NbHr": 114.0,
+      "caYear12NbHr": 208.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 8,
+      "fleetTopTier": "Embraer E170 / E175",
+      "estFoYear1Annual": 83700,
+      "estSeniorCaAnnual": 187200
+    },
+    {
+      "airline": "Envoy Air (AA Wholly Owned)",
+      "ticker": "AAL",
+      "segment": "US Regional",
+      "union": "ALPA",
+      "foYear1Hr": 94.0,
+      "foYear5NbHr": 115.0,
+      "caYear12NbHr": 215.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 9,
+      "fleetTopTier": "Embraer E175 (AA flow-through)",
+      "estFoYear1Annual": 84600,
+      "estSeniorCaAnnual": 193500
+    },
+    {
+      "airline": "Endeavor Air (DL Wholly Owned)",
+      "ticker": "DAL",
+      "segment": "US Regional",
+      "union": "ALPA",
+      "foYear1Hr": 94.0,
+      "foYear5NbHr": 116.0,
+      "caYear12NbHr": 215.0,
+      "caYear12WbHr": null,
+      "monthlyGuaranteeHrs": 75,
+      "dc401kPct": 9,
+      "fleetTopTier": "CRJ-900 (Delta career progression)",
+      "estFoYear1Annual": 84600,
+      "estSeniorCaAnnual": 193500
+    }
+  ],
+  "flightAttendantScales": [
+    {
+      "airline": "Delta Air Lines",
+      "ticker": "DAL",
+      "union": "Non-union",
+      "year1Hr": 36.5,
+      "topScaleHr": 82.0,
+      "topYear": 13,
+      "boardingPay": "Yes (50% hourly rate during boarding)",
+      "monthlyGuaranteeHrs": 75
+    },
+    {
+      "airline": "American Airlines",
+      "ticker": "AAL",
+      "union": "APFA",
+      "year1Hr": 36.81,
+      "topScaleHr": 84.5,
+      "topYear": 13,
+      "boardingPay": "Yes (50% hourly rate, 2024 CBA)",
+      "monthlyGuaranteeHrs": 75
+    },
+    {
+      "airline": "Southwest Airlines",
+      "ticker": "LUV",
+      "union": "TWU 556",
+      "year1Hr": 37.2,
+      "topScaleHr": 86.0,
+      "topYear": 13,
+      "boardingPay": "TFP-based (2024 CBA)",
+      "monthlyGuaranteeHrs": 75
+    },
+    {
+      "airline": "United Airlines",
+      "ticker": "UAL",
+      "union": "AFA-CWA",
+      "year1Hr": 35.5,
+      "topScaleHr": 79.0,
+      "topYear": 13,
+      "boardingPay": "Boarding pay under CBA updates",
+      "monthlyGuaranteeHrs": 71
+    },
+    {
+      "airline": "Alaska Airlines",
+      "ticker": "ALK",
+      "union": "AFA-CWA",
+      "year1Hr": 35.0,
+      "topScaleHr": 78.5,
+      "topYear": 13,
+      "boardingPay": "Yes (boarding pay adopted 2025)",
+      "monthlyGuaranteeHrs": 75
+    },
+    {
+      "airline": "JetBlue Airways",
+      "ticker": "JBLU",
+      "union": "TWU 579",
+      "year1Hr": 31.5,
+      "topScaleHr": 69.5,
+      "topYear": 13,
+      "boardingPay": "Standard block-hour structure",
+      "monthlyGuaranteeHrs": 70
+    },
+    {
+      "airline": "Frontier Airlines",
+      "ticker": null,
+      "union": "AFA-CWA",
+      "year1Hr": 28.0,
+      "topScaleHr": 61.0,
+      "topYear": 13,
+      "boardingPay": "Standard block-hour structure",
+      "monthlyGuaranteeHrs": 75
+    },
+    {
+      "airline": "SkyWest Airlines",
+      "ticker": null,
+      "union": "SIA (In-house)",
+      "year1Hr": 29.5,
+      "topScaleHr": 60.0,
+      "topYear": 13,
+      "boardingPay": "Yes (boarding pay included)",
+      "monthlyGuaranteeHrs": 76
+    }
+  ]
+}

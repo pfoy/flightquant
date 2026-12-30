@@ -1,0 +1,262 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE_URL } from '../config';
+import routesData from '../data/routes.json';
+import { getAllAirports } from '../lib/airports';
+
+const usRoutes = routesData.usRoutes;
+const worldLongest = routesData.worldLongestFlights;
+const hubSet = new Set(getAllAirports().map((a) => a.iata));
+
+const canonicalPath = '/routes/';
+const pageTitle = `Top ${routesData.usRoutesCount} Busiest U.S. Domestic Routes & Top ${routesData.worldLongestCount} Longest Nonstop Flights`;
+const pageDesc = `Explore the Top ${routesData.usRoutesCount} busiest U.S. domestic commercial air routes (DOT BTS T-100 passenger volume, average fare, Great-Circle distance) and the Top ${routesData.worldLongestCount} longest nonstop flights in the world.`;
+
+const datasetSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Dataset',
+  name: routesData.dataset,
+  description: pageDesc,
+  url: `${SITE_URL}${canonicalPath}`,
+  dateModified: routesData.verifiedAt,
+  distribution: {
+    '@type': 'DataDownload',
+    encodingFormat: 'application/json',
+    contentUrl: `${SITE_URL}/api/v1/routes.json`,
+  },
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Airports', item: `${SITE_URL}/airports/` },
+    { '@type': 'ListItem', position: 3, name: 'Busiest & Longest Routes', item: `${SITE_URL}${canonicalPath}` },
+  ],
+};
+
+const faqs = [
+  {
+    question: 'What is the longest nonstop commercial flight in the world?',
+    answer: `Singapore Airlines flights SQ24/SQ23 between Singapore Changi (SIN) and New York JFK lead the world at ${worldLongest[0].distanceSm.toLocaleString()} statute miles (${worldLongest[0].distanceKm.toLocaleString()} km), scheduled around ${worldLongest[0].blockTime} on the Airbus A350-900ULR, followed closely by Singapore to Newark (EWR).`,
+  },
+  {
+    question: 'What are the busiest domestic flight routes in the United States?',
+    answer: 'Short-haul leisure and fortress-hub corridors dominate U.S. passenger volume, led by Las Vegas to Los Angeles (LAS-LAX), Atlanta to Orlando (ATL-MCO), Honolulu to Kahului Maui (HNL-OGG), and New York JFK to Los Angeles (JFK-LAX), each carrying over 3 million annual passengers.',
+  },
+  {
+    question: 'Why do actual ultra-long-haul flight distances exceed Great-Circle miles?',
+    answer: 'Dispatchers optimize oceanic routes using Minimum-Time Tracks (MTT) that bend to ride jet stream tailwinds or avoid headwinds and restricted airspace, commonly adding 3% to 10% over the geometric Haversine Great-Circle arc.',
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({
+    '@type': 'Question',
+    name: f.question,
+    acceptedAnswer: { '@type': 'Answer', text: f.answer },
+  })),
+};
+---
+
+<BaseLayout
+  title={pageTitle}
+  description={pageDesc}
+  canonicalPath={canonicalPath}
+  jsonLd={[datasetSchema, breadcrumbSchema, faqSchema]}
+>
+  <nav aria-label="Breadcrumb" style="font-family:var(--font-mono);font-size:12px;color:var(--ink-muted);margin-bottom:14px;">
+    <a href="/">Home</a> / <a href="/airports/">Airports</a> / <span>Flight Routes</span>
+  </nav>
+
+  <div class="page-header">
+    <p class="eyebrow">DOT BTS T-100 Domestic Traffic + Global Ultra-Long-Haul Index</p>
+    <h1>Top {routesData.usRoutesCount} Busiest U.S. Routes &amp; Top {routesData.worldLongestCount} Longest Nonstop Flights</h1>
+    <p class="lead">
+      Compare annual passenger volume, average one-way fare, exact Haversine Great-Circle mileage, and typical block times across the {routesData.usRoutesCount} busiest U.S. domestic corridors and the {routesData.worldLongestCount} longest commercial nonstop flights on Earth.
+    </p>
+  </div>
+
+  <div class="grid-4" style="margin-bottom:24px;">
+    <div class="kpi-card">
+      <div class="kpi-label">Busiest U.S. Route</div>
+      <div class="kpi-value">{usRoutes[0].pair}</div>
+      <div class="kpi-sub">{usRoutes[0].annualPassengersM.toFixed(2)}M pax/yr &middot; ${usRoutes[0].avgFareUsd} avg fare</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Longest World Nonstop</div>
+      <div class="kpi-value" style="color:var(--navy);">{worldLongest[0].pair}</div>
+      <div class="kpi-sub">{worldLongest[0].distanceSm.toLocaleString()} mi &middot; {worldLongest[0].blockTime}</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Routes Indexed</div>
+      <div class="kpi-value" style="color:var(--green);">{routesData.usRoutesCount + routesData.worldLongestCount}</div>
+      <div class="kpi-sub">100 U.S. Domestic + 50 Ultra-Long-Haul</div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Open JSON API</div>
+      <div class="kpi-value" style="font-size:1.0rem;">
+        <a href="/api/v1/routes.json" download>routes.json &rarr;</a>
+      </div>
+      <div class="kpi-sub">Machine-readable v1 feed</div>
+    </div>
+  </div>
+
+  <div class="section-head" id="us-busiest">
+    <h2>Top {routesData.usRoutesCount} Busiest U.S. Domestic Routes (DOT BTS T-100)</h2>
+    <a href="#world-longest" class="section-link">Jump to Top 50 Longest Flights &darr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="us-q"
+      type="search"
+      placeholder="Filter U.S. routes by airport code (JFK, LAX, ATL, ORD, DEN, LAS, HNL) or airline..."
+      aria-label="Filter busiest US domestic routes"
+    />
+  </div>
+  <div style="margin-bottom:10px;font-size:13.5px;">
+    <strong id="us-count" role="status" class="mono">{usRoutes.length} U.S. routes shown</strong>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Top 100 Busiest US Domestic Routes" style="margin-bottom:34px;">
+    <table id="us-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Route Pair</th>
+          <th class="num">Annual Pax</th>
+          <th class="num">Avg Fare</th>
+          <th class="num">Distance (mi / NM)</th>
+          <th class="num">Est. Block</th>
+          <th>Primary Operating Airlines</th>
+        </tr>
+      </thead>
+      <tbody>
+        {usRoutes.map((r) => (
+          <tr data-text={`${r.pair} ${r.origin} ${r.destination} ${r.carriers}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{r.rank}</td>
+            <td style="white-space:nowrap;">
+              {hubSet.has(r.origin) ? (
+                <a href={`/airports/${r.origin.toLowerCase()}/`} class="iata-pill">{r.origin}</a>
+              ) : (
+                <span class="iata-pill">{r.origin}</span>
+              )}
+              <span style="margin:0 5px;color:var(--ink-muted);">&harr;</span>
+              {hubSet.has(r.destination) ? (
+                <a href={`/airports/${r.destination.toLowerCase()}/`} class="iata-pill">{r.destination}</a>
+              ) : (
+                <span class="iata-pill">{r.destination}</span>
+              )}
+            </td>
+            <td class="num" style="font-weight:700;color:var(--navy);">{r.annualPassengersM.toFixed(2)}M</td>
+            <td class="num" style="font-weight:600;">${r.avgFareUsd}</td>
+            <td class="num">{r.distanceSm.toLocaleString()} mi <span style="color:var(--ink-muted);">({r.distanceNm.toLocaleString()} NM)</span></td>
+            <td class="num">{r.estBlockTime}</td>
+            <td style="font-size:13px;color:var(--ink-secondary);">{r.carriers}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head" id="world-longest">
+    <h2>Top {routesData.worldLongestCount} Longest Nonstop Flights in the World</h2>
+    <a href="/calculators/flight-time-distance/" class="section-link">Custom Flight Time Calculator &rarr;</a>
+  </div>
+
+  <div class="filter-bar">
+    <input
+      id="world-q"
+      type="search"
+      placeholder="Filter ultra-long-haul flights by airport (SIN, JFK, LHR, SYD, DXB), airline (Qantas, Singapore, United), or aircraft (A350, 787)..."
+      aria-label="Filter longest nonstop flights"
+    />
+  </div>
+  <div style="margin-bottom:10px;font-size:13.5px;">
+    <strong id="world-count" role="status" class="mono">{worldLongest.length} ultra-long-haul routes shown</strong>
+  </div>
+
+  <div class="table-wrap" role="region" tabindex="0" aria-label="Top 50 Longest Nonstop Flights in the World" style="margin-bottom:32px;">
+    <table id="world-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Route</th>
+          <th class="num">Statute Miles</th>
+          <th class="num">Kilometers / NM</th>
+          <th class="num">Scheduled Block</th>
+          <th>Operating Airline(s)</th>
+          <th>Aircraft Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        {worldLongest.map((r) => (
+          <tr data-text={`${r.pair} ${r.origin} ${r.destination} ${r.airline} ${r.aircraft}`.toLowerCase()}>
+            <td class="mono" style="color:var(--ink-muted);">{r.rank}</td>
+            <td style="white-space:nowrap;">
+              {hubSet.has(r.origin) ? (
+                <a href={`/airports/${r.origin.toLowerCase()}/`} class="iata-pill">{r.origin}</a>
+              ) : (
+                <span class="iata-pill">{r.origin}</span>
+              )}
+              <span style="margin:0 5px;color:var(--ink-muted);">&harr;</span>
+              {hubSet.has(r.destination) ? (
+                <a href={`/airports/${r.destination.toLowerCase()}/`} class="iata-pill">{r.destination}</a>
+              ) : (
+                <span class="iata-pill">{r.destination}</span>
+              )}
+            </td>
+            <td class="num" style="font-weight:700;color:var(--navy);">{r.distanceSm.toLocaleString()} mi</td>
+            <td class="num">{r.distanceKm.toLocaleString()} km <span style="color:var(--ink-muted);">({r.distanceNm.toLocaleString()} NM)</span></td>
+            <td class="num" style="font-weight:600;color:var(--amber);">{r.blockTime}</td>
+            <td style="font-weight:600;font-size:13px;">{r.airline}</td>
+            <td class="mono" style="font-size:12.5px;color:var(--ink-secondary);">{r.aircraft}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="grid-3" style="margin-bottom:28px;">
+    {faqs.map((f) => (
+      <div class="card">
+        <h3 style="font-size:1rem;">{f.question}</h3>
+        <p style="margin:8px 0 0;font-size:14px;color:var(--ink-secondary);line-height:1.6;">{f.answer}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="takeaway-box">
+    <h3 style="margin-bottom:6px;">Methodology &amp; Open API</h3>
+    <p style="margin:0;font-size:14px;color:var(--ink-secondary);line-height:1.65;">
+      U.S. domestic traffic and average fares benchmarked from {routesData.usSource}. Distances are computed via ICAO Annex 5 Haversine Great-Circle arcs (mean Earth radius 6,371 km; 1 NM = 1,852 m). Download the full dataset at <a href="/api/v1/routes.json">/api/v1/routes.json</a>.
+    </p>
+  </div>
+
+  <script is:inline>
+    function wireFilter(inputId, tableId, countId, unit) {
+      const inp = document.getElementById(inputId);
+      const cnt = document.getElementById(countId);
+      const rows = Array.from(document.querySelectorAll(`#${tableId} tbody tr`));
+      inp.addEventListener('input', () => {
+        const q = (inp.value || '').trim().toLowerCase();
+        let n = 0;
+        for (const r of rows) {
+          const ok = !q || (r.dataset.text || '').includes(q);
+          r.style.display = ok ? '' : 'none';
+          if (ok) n++;
+        }
+        cnt.textContent = `${n} ${unit}${n === 1 ? '' : 's'} shown`;
+      });
+    }
+    wireFilter('us-q', 'us-table', 'us-count', 'U.S. route');
+    wireFilter('world-q', 'world-table', 'world-count', 'ultra-long-haul route');
+  </script>
+</BaseLayout>
