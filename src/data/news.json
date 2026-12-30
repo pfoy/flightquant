@@ -1,5 +1,257 @@
 [
   {
+    "slug": "vietnam-airlines-adds-200-flights-and-4-new-a321-routes-for-tet-2027",
+    "title": "Vietnam Airlines Adds 200 Flights and 4 New A321 Routes for Tet 2027",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-30T06:16:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/vietnam-airlines-adds-200-flights-and-4-new-a321-routes-for-tet-2027.jpg",
+    "imageAlt": "Vietnam Airlines Airbus A321 (VN-A345) narrowbody jet in blue lotus livery",
+    "excerpt": "Vietnam Airlines is launching four point-to-point Airbus A321 routes from January 21 to February 20, 2027, as Vietnam Airlines Group schedules 12,000 domestic flights and over 2.3 million seats for Lunar New Year.",
+    "keyTakeaways": [
+      "Vietnam Airlines will add nearly 200 domestic flights and four Airbus A321 routes linking Vinh and Hai Phong with Buon Ma Thuot, Nha Trang, and Can Tho from Jan. 21 to Feb. 20, 2027.",
+      "Across the Jan. 22 to Feb. 20 peak Tet window, Vietnam Airlines Group (Vietnam Airlines, Pacific Airlines, VASCO) plans about 12,000 domestic flights and more than 2.3 million seats.",
+      "The group arranged two wet-leased aircraft to add nearly 450 flights and 90,000 seats, alongside about 415,000 early-morning and late-evening seats.",
+      "Vietnam Airlines will also operate Ho Chi Minh City-Dien Bien-Hanoi-Ho Chi Minh City flights on Jan. 1 and Jan. 3, 2027, for Dien Bien's Cherry Blossom Festival."
+    ],
+    "body": [
+      "Vietnam Airlines is adding nearly 200 domestic flights and opening four new point-to-point routes for the 2027 Lunar New Year (Tet) rush, VietNamNet Global and Aviation A2Z reported on December 30. All four seasonal routes will operate with Airbus A321 narrowbody aircraft between January 21 and February 20, 2027.",
+      "The new links connect Vinh in north-central Vietnam and Hai Phong in the north directly to regional hubs in the Central Highlands, south-central coast, and Mekong Delta. Vinh to Can Tho and Hai Phong to Can Tho will each run daily (seven round trips per week), Vinh to Buon Ma Thuot will operate four weekly round trips, and Vinh to Nha Trang will run three weekly round trips, totaling 21 weekly round trips across the four routes by FlightQuant's calculation.",
+      "Deputy General Director Nguyen Quang Trung said the airline is expanding beyond its main trunk corridors linking Ho Chi Minh City, Hanoi, and Da Nang to build direct regional links that cut travel times for holiday passengers. Ahead of the main Tet surge, Vietnam Airlines will also resume Dien Bien service on January 1 and January 3, 2027, flying a Ho Chi Minh City-Dien Bien-Hanoi-Ho Chi Minh City routing to serve New Year travel and Dien Bien's Cherry Blossom Festival from January 1 to 4 in Muong Phang commune.",
+      "Across the broader peak Tet schedule from January 22 to February 20, 2027, Vietnam Airlines Group, which combines Vietnam Airlines, Pacific Airlines, and VASCO, plans to operate roughly 12,000 domestic flights offering more than 2.3 million seats. About 415,000 of those seats are scheduled on early-morning and late-evening departures to spread demand outside peak daytime airport slots.",
+      "To handle directional holiday flows, the group has also wet-leased two additional aircraft, generating nearly 450 extra flights and 90,000 seats. Those supplementary flights will concentrate on northbound departures from Ho Chi Minh City to Hanoi and northern and central provinces before Tet, then flip to southbound return traffic after the holiday.",
+      "Vietnam Airlines Group said it is prepared to add further frequencies on high-demand routes pending approval from Vietnamese aviation authorities, and urged travelers to book early through official sales channels to avoid fraudulent ticket websites."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Vietnam Airlines Four New Tet 2027 Domestic Routes (Jan. 21 - Feb. 20, 2027)",
+          "headers": ["Route", "Weekly Round Trips", "Aircraft", "Region Link"],
+          "rows": [
+            ["Vinh - Can Tho", "7 (daily)", "Airbus A321", "North-Central to Mekong Delta"],
+            ["Hai Phong - Can Tho", "7 (daily)", "Airbus A321", "North to Mekong Delta"],
+            ["Vinh - Buon Ma Thuot", "4", "Airbus A321", "North-Central to Central Highlands"],
+            ["Vinh - Nha Trang", "3", "Airbus A321", "North-Central to South-Central Coast"]
+          ],
+          "footnote": "Source: VietNamNet Global (citing VNA) and Aviation A2Z, Dec. 30, 2026."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Weekly Round Trips on Vietnam Airlines' 4 New Tet 2027 A321 Routes",
+          "categories": ["Vinh - Can Tho", "Hai Phong - Can Tho", "Vinh - Buon Ma Thuot", "Vinh - Nha Trang"],
+          "series": [
+            {
+              "name": "Weekly round trips",
+              "data": [7, 7, 4, 3]
+            }
+          ],
+          "footnote": "Source: VietNamNet Global (citing VNA), Dec. 30, 2026. Operating window Jan. 21 - Feb. 20, 2027."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Vietnam Airlines Group 2027 Lunar New Year Schedule",
+          "items": [
+            { "date": "Jan. 1 & 3, 2027", "title": "Ho Chi Minh City-Dien Bien-Hanoi-Ho Chi Minh City flights operate for Cherry Blossom Festival" },
+            { "date": "Jan. 21, 2027", "title": "Four new Airbus A321 domestic routes launch from Vinh and Hai Phong" },
+            { "date": "Jan. 22, 2027", "title": "Peak Tet window begins: 12,000 domestic flights and 2.3M+ seats across the group" },
+            { "date": "Feb. 20, 2027", "title": "Seasonal four-route A321 expansion and peak Tet capacity window conclude" }
+          ]
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "Vietnam Airlines Airbus A321 (VN-A348); the carrier is deploying A321 aircraft across all four new Tet 2027 domestic routes from Vinh and Hai Phong.",
+          "caption": "Vietnam Airlines Airbus A321 (VN-A348); the carrier is deploying A321 aircraft across all four new Tet 2027 domestic routes from Vinh and Hai Phong.",
+          "source": "Aeroprints.com / Wikimedia Commons, CC BY-SA 3.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:VN-A348_Airbus_A321_Vietnam_Airlines_(7878787968).jpg",
+          "src": "/images/news/fig/vietnam-airlines-adds-200-flights-and-4-new-a321-routes-for-tet-2027-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "VietNamNet Global (citing VNA): Vietnam Airlines adds nearly 200 flights for Lunar New Year 2027",
+        "url": "https://vietnamnet.vn/en/vietnam-airlines-adds-nearly-200-flights-for-lunar-new-year-2027-2589871.html"
+      },
+      {
+        "label": "Aviation A2Z: Vietnam Airlines Adds 200 Flights and 4 New Routes Ahead of 2027 Lunar New Year",
+        "url": "https://aviationa2z.com/index.php/2026/12/30/vietnam-airlines-expands-domestic-network-with-four-new-routes/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Aeroprints.com",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VN-A345_Airbus_A321_Vietnam_Airlines_(7878721752).jpg"
+    }
+  },
+  {
+    "slug": "spicejet-extends-flight-halt-to-jan-21-after-dgca-talks-on-funding",
+    "title": "SpiceJet Extends Flight Halt to Jan. 21 After DGCA Talks on Funding",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-30T06:15:30Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/spicejet-extends-flight-halt-to-jan-21-after-dgca-talks-on-funding.jpg",
+    "imageAlt": "SpiceJet Boeing 737 parked on the ramp at Agartala Airport in India",
+    "excerpt": "Indian budget carrier SpiceJet pushed back its scheduled flight restart for a third time to January 21, 2027, following a meeting with DGCA regulators and employee salary protests in Gurugram.",
+    "keyTakeaways": [
+      "SpiceJet extended its scheduled flight suspension through January 21, 2027, its third extension since halting operations on December 5 (a 47-day grounding if it runs the full window, per FlightQuant's calculation).",
+      "Chairman and Managing Director Ajay Singh met senior Directorate General of Civil Aviation (DGCA) officials on Dec. 29 to address restart and financing plans.",
+      "More than 100 employees protested unpaid salaries at SpiceJet's Gurugram headquarters on Dec. 28, the second such demonstration in under a week.",
+      "Upstox reported SpiceJet posted a net loss of Rs 697.65 crore in Q4 ended March 31, 2026, and Rs 1,838.20 crore for FY26 as lessor repossessions cut its fleet to single digits."
+    ],
+    "body": [
+      "SpiceJet has extended the cancellation of its scheduled flight operations through January 21, 2027, pushing its restart back for a third time since the cash-strapped Indian carrier grounded its network on December 5, according to Press Trust of India (PTI) reports carried by Upstox and ABP Live. If the halt runs through January 21, the airline will have gone 47 days without scheduled service, by FlightQuant's calculation.",
+      "The latest extension followed a Tuesday, December 29 meeting between senior SpiceJet executives, including Chairman and Managing Director Ajay Singh, and officials from India's Directorate General of Civil Aviation (DGCA). A source cited by PTI told Upstox that regulators pressed management on how the carrier plans to fund and resume commercial flying.",
+      "SpiceJet originally paused scheduled flights from December 5 to December 10, then pushed the halt to December 17 and later to December 31 before moving the date to January 21. Once among India's top three domestic airlines, SpiceJet has seen its active fleet shrink to single-digit levels after aircraft lessors repossessed jets over unpaid dues. Upstox reported the carrier recorded a net loss of Rs 697.65 crore for the fourth quarter ended March 31, 2026, and a full-year FY26 net loss of Rs 1,838.20 crore.",
+      "At a virtual town hall with staff on Monday, December 28, Singh told employees that management has no plans to file for insolvency before the National Company Law Tribunal (NCLT) or shut down the airline. He said SpiceJet is holding funding talks with prospective investors, including the U.S.-based Cow Group, and is pushing for expedited government approval of credit under India's Emergency Credit Line Guarantee Scheme (ECLGS).",
+      "Singh did not give employees a firm date for restarting flights or clearing salary arrears, and ABP Live reported he told staff he would step down if a leadership change helped secure new investment. On the same day as the town hall, more than 100 SpiceJet employees staged a protest outside the carrier's Gurugram headquarters demanding overdue wages, the second headquarters protest in less than a week.",
+      "The prolonged grounding adds pressure on passengers waiting for ticket refunds and on Indian domestic capacity during peak winter travel. Earlier in the week, the Federation of Indian Airlines urged Civil Aviation Minister K Rammohan Naidu to enact structural cost relief across the sector as SpiceJet's financial strain deepened."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "quote": {
+          "text": "We want to start operations soon. All our rights, all our slots, everything has been preserved by the government.",
+          "attribution": "Ajay Singh",
+          "role": "Chairman and Managing Director, SpiceJet (via Upstox/PTI)"
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "SpiceJet Scheduled Flight Suspension Timeline",
+          "items": [
+            { "date": "Dec. 5, 2026", "title": "Initial suspension of scheduled flights begins (originally set through Dec. 10)" },
+            { "date": "Dec. 10, 2026", "title": "First extension pushes flight halt through Dec. 17" },
+            { "date": "Dec. 17, 2026", "title": "Second extension keeps scheduled flights grounded through Dec. 31" },
+            { "date": "Dec. 28-29, 2026", "title": "100+ staff protest in Gurugram; CMD holds town hall and meets DGCA" },
+            { "date": "Jan. 21, 2027", "title": "Third extension target date (47 days from initial Dec. 5 grounding)" }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "table": {
+          "title": "SpiceJet Crisis Snapshot (Reported Dec. 29-30, 2026)",
+          "headers": ["Metric", "Figure", "Source"],
+          "rows": [
+            ["Scheduled flight halt", "Dec. 5, 2026 - Jan. 21, 2027", "PTI / Upstox"],
+            ["Q4 FY26 net loss (ended Mar. 31, 2026)", "Rs 697.65 crore", "Upstox"],
+            ["Full-year FY26 net loss", "Rs 1,838.20 crore", "Upstox"],
+            ["Active fleet size", "Single-digit levels", "PTI / Upstox"],
+            ["Dec. 28 Gurugram staff protest", "More than 100 employees", "PTI / Upstox"]
+          ],
+          "footnote": "Source: Press Trust of India (PTI) reporting via Upstox and ABP Live, Dec. 29-30, 2026."
+        }
+      },
+      {
+        "after": 4,
+        "figure": {
+          "alt": "A SpiceJet Bombardier Q400 regional turboprop parked on the tarmac at Tuticorin Airport; lessor repossessions have shrunk SpiceJet's active fleet to single-digit levels.",
+          "caption": "A SpiceJet Bombardier Q400 regional turboprop parked on the tarmac at Tuticorin Airport; lessor repossessions have shrunk SpiceJet's active fleet to single-digit levels.",
+          "source": "arunpnair / Wikimedia Commons, CC BY-SA 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:BombardierQ400_TuticorinAirport.jpg",
+          "src": "/images/news/fig/spicejet-extends-flight-halt-to-jan-21-after-dgca-talks-on-funding-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Upstox (citing PTI): SpiceJet extends flight cancellations till January 21 for third time; meets DGCA officials",
+        "url": "https://upstox.com/news/business-news/latest-updates/spice-jet-extends-flight-cancellations-till-january-21-for-third-time-meets-dgca-officials/article-205804/"
+      },
+      {
+        "label": "ABP Live (citing PTI): SpiceJet extends flight suspension till January 21 amid salary protests, financial crisis",
+        "url": "https://news.abplive.com/business/spicejet-extends-flight-suspension-till-january-21-amid-salary-protests-financial-crisis-1882236"
+      }
+    ],
+    "imageCredit": {
+      "author": "Dipalay Dey",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:SpiceJet_at_agartala_airport.jpg"
+    }
+  },
+  {
+    "slug": "iata-caps-flyers-at-2-power-banks-and-bans-units-over-100wh-jan-1",
+    "title": "IATA Caps Flyers at 2 Power Banks and Bans Units Over 100Wh Jan. 1",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-30T06:15:00Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/iata-caps-flyers-at-2-power-banks-and-bans-units-over-100wh-jan-1.jpg",
+    "imageAlt": "Portable lithium-ion power bank and USB charging cable for air travel",
+    "excerpt": "IATA's 68th Edition Dangerous Goods Regulations take effect January 1, 2027, separating power banks from spare batteries with a hard two-unit cap and a complete ban on units above 100Wh.",
+    "keyTakeaways": [
+      "Effective January 1 through December 31, 2027, IATA Table 2.3.B caps passengers and crew at no more than two power banks per person, carry-on only.",
+      "Power banks exceeding 100Wh are moved to Table 2.3.C as forbidden in carry-on baggage, checked baggage, or on a passenger's person, closing the 100Wh-to-160Wh airline-approval path.",
+      "General spare lithium batteries up to 100Wh remain capped at 18 units without operator approval, while portable electronic devices remain capped at 15.",
+      "Smart luggage with non-removable lithium batteries exceeding 2.7Wh (lithium-ion) or 0.3g (lithium metal) also remains forbidden on Table 2.3.C."
+    ],
+    "body": [
+      "Air travelers carrying portable battery packs face tighter global cabin rules starting January 1, 2027, when the International Air Transport Association's 68th Edition Dangerous Goods Regulations take effect. Under updated passenger provisions published by IATA ahead of the new year, power banks are broken out into their own regulatory line item with a strict cap of two units per person.",
+      "Under IATA Table 2.3.B, which lists dangerous goods permitted without airline approval from January 1 through December 31, 2027, each passenger or crew member may carry no more than two power banks with lithium-ion cells not exceeding an aggregate of 100 watt-hours (Wh) or lithium-metal cells not exceeding an aggregate of 2 grams of lithium content. Both units must travel in carry-on baggage and remain strictly prohibited in checked bags.",
+      "The 68th Edition also closes the previous approval loophole for high-capacity portable chargers. IATA Table 2.3.C lists power banks exceeding 100Wh under Reference 2.3.1.4 as forbidden for carriage by passengers or crew in checked baggage, carry-on baggage, or on their person. Standard spare lithium-ion batteries between 100Wh and 160Wh for consumer electronics or portable medical electronic devices still appear on Table 2.3.A as allowed in carry-on baggage with operator approval (up to two spare batteries), creating a sharp legal split between loose device batteries and external power banks.",
+      "By separating power banks from general spare batteries, IATA ends a long-running ambiguity that previously grouped portable chargers alongside loose camera or tool packs. Under Table 2.3.B, passengers can still carry up to 18 spare loose batteries rated at or below 100Wh (or 2g lithium metal) without operator approval, and up to 15 portable electronic devices containing lithium batteries, provided devices in checked bags are completely switched off and protected from accidental activation.",
+      "The rule change lands days after individual carriers, including Singapore Airlines and low-cost unit Scoot, announced they would eliminate the 100Wh-to-160Wh power bank approval exception on January 1. Individual airlines and national aviation regulators can impose stricter operational limits on top of IATA's baseline, including bans on using or recharging power banks during flight or requirements to keep them under the seat rather than in overhead bins.",
+      "Table 2.3.C also reiterates that smart bags with installed, non-removable lithium batteries exceeding 0.3 grams of lithium metal or 2.7Wh for lithium-ion cells are forbidden across all baggage. IATA notes that Table 2.3.C is a transitional reference schedule that will be removed in the 70th Edition of the Dangerous Goods Regulations."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "IATA 68th Edition DGR Lithium Battery Limits (Effective Jan. 1, 2027)",
+          "headers": ["Category", "Capacity Cap", "Limit per Person", "Carry-On", "Checked"],
+          "rows": [
+            ["Power banks (Table 2.3.B)", "Up to 100Wh / 2g", "Max 2", "Yes", "No"],
+            ["Power banks >100Wh (Table 2.3.C)", "Over 100Wh", "Forbidden (0)", "No", "No"],
+            ["Spare loose batteries (Table 2.3.B)", "Up to 100Wh / 2g", "Max 18", "Yes", "No"],
+            ["Spare batteries 100-160Wh (Table 2.3.A)", "100Wh to 160Wh", "Max 2 (with approval)", "Yes", "No"],
+            ["Portable electronic devices (Table 2.3.B)", "Up to 100Wh / 2g", "Max 15", "Yes", "Yes (off)"]
+          ],
+          "footnote": "Source: IATA Dangerous Goods Regulations 68th Edition, Tables 2.3.A, 2.3.B, and 2.3.C (effective Jan. 1-Dec. 31, 2027)."
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "Key Dates for IATA 68th Edition Battery Rules",
+          "items": [
+            { "date": "Dec. 29, 2026", "title": "IATA publishes final 68th Edition Tables 2.3.A, 2.3.B, and 2.3.C passenger PDFs" },
+            { "date": "Jan. 1, 2027", "title": "Two-power-bank cap and total ban on power banks over 100Wh take effect globally" },
+            { "date": "Dec. 31, 2027", "title": "End of 68th Edition DGR validity period before 69th Edition takes over" }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "IATA 68th Edition DGR Table 2.3.B (effective Jan. 1-Dec. 31, 2027), showing the new Power Banks entry capped at two units per person up to 100Wh in carry-on baggage only.",
+          "caption": "IATA 68th Edition DGR Table 2.3.B (effective Jan. 1-Dec. 31, 2027), showing the new Power Banks entry capped at two units per person up to 100Wh in carry-on baggage only.",
+          "source": "IATA DGR 68th Edition Table 2.3.B",
+          "sourceUrl": "https://www.iata.org/en/programs/cargo/dangerous-goods/dgr-guidance-passengers/",
+          "src": "/images/news/fig/iata-caps-flyers-at-2-power-banks-and-bans-units-over-100wh-jan-1-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "IATA: Dangerous Goods Guidance for Passengers (68th Edition)", "url": "https://www.iata.org/en/programs/cargo/dangerous-goods/dgr-guidance-passengers/" },
+      { "label": "IATA: DGR 68th Edition Table 2.3.B (Operator Approval Not Required)", "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.b.pdf" },
+      { "label": "IATA: DGR 68th Edition Table 2.3.C (Forbidden for Passengers and Crew)", "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.c.pdf" }
+    ],
+    "imageCredit": { "author": "Saucy", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0", "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anker_power_bank_and_cable.jpg" }
+  },
+  {
     "slug": "faa-proposes-expanded-cargo-door-hinge-checks-on-39-us-airbus-a350s",
     "title": "FAA Proposes Expanded Cargo Door Hinge Checks on 39 U.S. Airbus A350s",
     "category": "Fleet & Orders",
@@ -227,7 +479,13 @@
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:Runway_28R_landing_at_San_Francisco_January_2026.jpg"
-    }
+    },
+    "updates": [
+      {
+        "date": "2026-12-30",
+        "text": "By 06:10 UTC on Dec. 30, live FAA NAS status showed San Francisco International Airport's wind-driven Ground Delay Program had lengthened to an average delay of 5 hours and 25 minutes and a maximum delay of 16 hours and 21 minutes. Harry Reid International Airport in Las Vegas (LAS) also entered an active Ground Delay Program averaging 1 hour and 13 minutes, with maximum delays reaching 2 hours and 28 minutes."
+      }
+    ]
   },
   {
     "slug": "passenger-burned-in-710-pm-charger-fire-on-united-ohare-flight",
