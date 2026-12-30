@@ -1,5 +1,248 @@
 [
   {
+    "slug": "orange-county-group-seeks-sign-freeze-in-116000-name-airport-push",
+    "title": "Orange County Group Seeks Sign Freeze in 116,000-Name Airport Push",
+    "category": "Airports & Operations",
+    "publishedAt": "2026-12-30T00:15:45Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airports & Operations Desk",
+    "image": "/images/news/orange-county-group-seeks-sign-freeze-in-116000-name-airport-push.jpg",
+    "imageAlt": "Aerial view of John Wayne Airport (SNA) terminal and runways in Orange County, California, in 2026",
+    "excerpt": "The Keep John Wayne Airport Committee sent a Dec. 29 letter asking Orange County Counsel to preserve all removed and existing airport signs while organizers pursue 116,000 signatures for a March 2028 ballot measure.",
+    "keyTakeaways": [
+      "The Keep John Wayne Airport Committee sent a formal letter to Orange County Counsel on Dec. 29 asking the county to inventory and safeguard all John Wayne Airport signage, plaques, and monuments.",
+      "The group filed paperwork last week for the Save John Wayne Airport Act, targeting the March 2028 California primary ballot and needing 116,000 valid signatures within 180 days.",
+      "Orange County supervisors voted 3-2 on Dec. 1 to revert the airport's name to Orange County Airport, a rebranding previously estimated at just under $1 million excluding Caltrans road signs.",
+      "Transportation Secretary Sean Duffy announced Dec. 4 that the FAA will keep the John Wayne Airport name on official aviation maps."
+    ],
+    "body": [
+      "A coalition working to put the name of Orange County's commercial airport before voters formally asked county officials on Dec. 29 to stop discarding or altering signage bearing John Wayne's name while its ballot campaign proceeds, Newsweek reported.",
+      "In a letter to Orange County Counsel, the Keep John Wayne Airport Committee requested that the county inventory, secure, and safeguard all exterior and interior airport signs, directional boards, building markers, monument signs, plaques, and related fixtures. Large signs displaying the John Wayne Airport name have already been removed since the Orange County Board of Supervisors voted 3-2 on Dec. 1 to restore the facility's original Orange County Airport name.",
+      "Organizers argued that storing existing signage would avoid redundant taxpayer spending if voters approve the committee's proposed Save John Wayne Airport Act. County officials previously estimated the airport rebranding would cost just under $1 million, according to KABC-TV reporting cited by Newsweek, a figure that excludes changing Caltrans highway signs or potentially relocating the John Wayne statue at the terminal.",
+      "The committee, led by attorney and former Dana Point City Council member James V. Lacy, filed paperwork last week requesting an official title and summary for a countywide charter amendment. According to the Orange County Registrar of Voters, organizers will have 180 days after receiving the title and summary to collect 116,000 valid signatures to qualify for the March 2028 California primary ballot. The measure would reinstate John Wayne Airport's name and require voter approval for any future name changes.",
+      "The local dispute has already drawn federal aviation intervention. On Dec. 4, Transportation Secretary Sean Duffy announced that the Federal Aviation Administration will retain the John Wayne Airport name on official aviation charts and rename three nearby navigation waypoints, leaving airlines and pilots navigating a split between federal aeronautical charts and the county's local terminal rebranding."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "John Wayne Airport Naming Dispute Timeline",
+          "items": [
+            { "date": "Dec 1, 2026", "title": "Supervisors vote 3-2 to rename SNA", "detail": "Orange County Board of Supervisors votes to restore Orange County Airport name." },
+            { "date": "Dec 4, 2026", "title": "FAA retains name on aviation charts", "detail": "Transportation Secretary Sean Duffy says FAA will keep John Wayne Airport on official maps." },
+            { "date": "Dec 24, 2026", "title": "Ballot initiative paperwork filed", "detail": "Committee requests title and summary for the Save John Wayne Airport Act." },
+            { "date": "Dec 29, 2026", "title": "Signage preservation letter sent", "detail": "Group asks Orange County Counsel to inventory and safeguard all existing signs." },
+            { "date": "Mar 2028", "title": "Target primary ballot date", "detail": "Requires 116,000 valid signatures within 180 days of title and summary." }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "quote": {
+          "text": "With overwhelming support to preserve the John Wayne Airport name, these politicians should slow down their effort to rebrand the airport.",
+          "attribution": "Jim Lacy",
+          "role": "Founder, Keep John Wayne Airport Committee"
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Orange County Airport Renaming & Ballot Figures (Sources: Newsweek, Patch, CBS LA)",
+          "headers": ["Metric", "Figure"],
+          "rows": [
+            ["Board of Supervisors vote (Dec. 1)", "3-2"],
+            ["Estimated airport rebrand cost", "Under $1 million (excl. Caltrans signs)"],
+            ["Valid signatures required", "116,000"],
+            ["Signature collection window", "180 days from title and summary"],
+            ["Target ballot", "March 2028 California primary"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Historic John Wayne Airport signage photographed in 1980, one year after Orange County renamed the former Orange County Airport.",
+          "caption": "Historic John Wayne Airport signage photographed in 1980, one year after Orange County renamed the former Orange County Airport.",
+          "source": "Orange County Archives / Wikimedia Commons, CC BY 2.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Wayne_Airport_sign,_1980.jpg",
+          "src": "/images/news/fig/orange-county-group-seeks-sign-freeze-in-116000-name-airport-push-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Newsweek: Keep John Wayne Airport Committee signage preservation request",
+        "url": "https://www.newsweek.com/john-wayne-airport-supporters-new-request-as-battle-may-head-to-ballot-box-12891950"
+      },
+      { "label": "Patch: Save John Wayne Airport Act ballot filing", "url": "https://patch.com/california/newportbeach/oc-voters-could-get-final-say-john-wayne-airport-name" },
+      { "label": "CBS Los Angeles: Coalition calls on voters to revert airport renaming", "url": "https://www.cbsnews.com/losangeles/news/john-wayne-orange-county-airport-renaming-petition/" }
+    ],
+    "imageCredit": {
+      "author": "Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:John_Wayne_Airport_2026_by_Don_Ramey_Logan.jpg"
+    }
+  },
+  {
+    "slug": "air-france-extends-last-4-airbus-a318-jets-through-august-28-2027",
+    "title": "Air France Extends Last 4 Airbus A318 Jets Through August 28, 2027",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-30T00:15:15Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/air-france-extends-last-4-airbus-a318-jets-through-august-28-2027.jpg",
+    "imageAlt": "Air France Airbus A318-111 registration F-GUGN, one of four remaining A318 aircraft in the airline's fleet",
+    "excerpt": "Air France pushed back the tentative retirement of its last four Airbus A318 aircraft to Aug. 28, 2027 in late-December schedule filings, extending the world's only remaining commercial A318 fleet across 35 Paris routes.",
+    "keyTakeaways": [
+      "Air France is the last commercial airline operating the Airbus A318, with four remaining jets delivered in 2006: F-GUGM, F-GUGN, F-GUGO, and F-GUGP.",
+      "Late-December 2026 schedule filings extend A318 operations tentatively through Aug. 28, 2027, up from earlier March 2027 and November 2026 timelines.",
+      "The aircraft are scheduled on 35 domestic and European routes from Paris Charles de Gaulle (CDG) between March 30 and Aug. 28, 2027, though most flying tapers after June 13.",
+      "Air France completed delivery of all 60 Airbus A220 replacement jets by late November 2026, while its A319 scheduled service remains listed through Jan. 3, 2027."
+    ],
+    "body": [
+      "Air France has extended scheduled operations for its remaining four Airbus A318 narrowbody jets tentatively through Aug. 28, 2027, according to late-December 2026 schedule filings tracked by AeroRoutes and reported by One Mile at a Time. The extension keeps the smallest member of the A320 family flying commercially for several more months after earlier schedules pointed to a March 2027 exit.",
+      "Air France is the last commercial passenger airline still operating the Airbus A318, nicknamed the Baby Bus. The carrier took its first A318 in 2003 and eventually operated 18 of the type, making it the largest A318 operator in aviation history. All four surviving airframes, registered F-GUGM, F-GUGN, F-GUGO, and F-GUGP, were delivered in 2006.",
+      "The carrier originally targeted the end of 2025 to retire the entire A318 subfleet after beginning phased retirements in August 2021 alongside deliveries of 60 Airbus A220-300 aircraft. Although Air France received all 60 A220s by the end of November 2026, according to One Mile at a Time, the four A318s have been repeatedly kept on the schedule, first into November 2026, then March 2027, and now late August 2027.",
+      "Between March 30 and Aug. 28, 2027, Air France's schedule lists the A318 across 35 short-haul routes from Paris Charles de Gaulle (CDG), including Amsterdam, Barcelona, Berlin, Copenhagen, Edinburgh, Geneva, Lisbon, Madrid, Milan Linate and Malpensa, Munich, Nice, Prague, Rome Fiumicino, Stockholm Arlanda, Venice, Vienna, Warsaw, and Zurich, as well as French domestic links such as Bordeaux, Lyon, Marseille, Nantes, and Toulouse.",
+      "AeroRoutes noted that the majority of A318 flying is currently filed through June 13, 2027, with Saturday service between Paris Charles de Gaulle and Figari in Corsica scheduled from July 24 through Aug. 28, 2027. Both AeroRoutes and One Mile at a Time cautioned that the final A318 retirement date remains unconfirmed and subject to further schedule revisions. Separately, Air France's Airbus A319 scheduled service continues to appear in filings through Jan. 3, 2027."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "agenda": {
+          "title": "Air France Airbus A318 Fleet Timeline",
+          "items": [
+            { "date": "2003", "title": "First Air France A318 delivery", "detail": "Carrier builds fleet to 18 jets, the largest A318 fleet in commercial history." },
+            { "date": "Aug 2021", "title": "First A318 retirement begins", "detail": "First of 60 replacement Airbus A220s arrives in October 2021." },
+            { "date": "Nov 2026", "title": "All 60 Airbus A220s delivered", "detail": "Four 2006-built A318s remain active in Paris CDG short-haul flying." },
+            { "date": "Jan 3, 2027", "title": "Air France A319 schedule end", "detail": "Separate A319 scheduled service currently listed through this date." },
+            { "date": "Jun 13, 2027", "title": "Main A318 summer schedule tapers", "detail": "Majority of 35 filed Paris CDG routes run through mid-June." },
+            { "date": "Aug 28, 2027", "title": "Tentative last filed A318 service", "detail": "Saturday Paris CDG-Figari flights filed July 24 through Aug. 28." }
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "table": {
+          "caption": "Remaining Air France Airbus A318 Fleet (Source: One Mile at a Time / AeroRoutes)",
+          "headers": ["Registration", "Aircraft Type", "Delivered", "Primary Hub"],
+          "rows": [
+            ["F-GUGM", "Airbus A318-111", "2006", "Paris CDG"],
+            ["F-GUGN", "Airbus A318-111", "2006", "Paris CDG"],
+            ["F-GUGO", "Airbus A318-111", "2006", "Paris CDG"],
+            ["F-GUGP", "Airbus A318-111", "2006", "Paris CDG"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Air France Airbus A318-111 registration F-GUGO landing at Amsterdam Schiphol, one of 35 Paris CDG routes on the extended 2027 schedule.",
+          "caption": "Air France Airbus A318-111 registration F-GUGO landing at Amsterdam Schiphol, one of 35 Paris CDG routes on the extended 2027 schedule.",
+          "source": "Alf van Beem / Wikimedia Commons, CC0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:F-GUGO_Air_France_Airbus_A318-111,_landing_at_Schiphol_(AMS_-_EHAM),_Netherlands,_pic2.JPG",
+          "src": "/images/news/fig/air-france-extends-last-4-airbus-a318-jets-through-august-28-2027-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AeroRoutes: Air France Extends A318 Schedule to late-August 2027", "url": "https://www.aeroroutes.com/eng/261229-afns27318" },
+      { "label": "One Mile at a Time: Air France Airbus A318s Will Fly Well Into 2027", "url": "https://onemileatatime.com/news/air-france-airbus-a318/" }
+    ],
+    "imageCredit": {
+      "author": "Salkin0122",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Air_France_Airbus_A318-111_F-GUGN.jpg"
+    }
+  },
+  {
+    "slug": "tsa-lists-10-unusual-2026-checkpoint-seizures-led-by-smoke-grenade",
+    "title": "TSA Lists 10 Unusual 2026 Checkpoint Seizures Led by Smoke Grenade",
+    "category": "TSA & Demand",
+    "publishedAt": "2026-12-30T00:14:45Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant TSA & Demand Desk",
+    "image": "/images/news/tsa-lists-10-unusual-2026-checkpoint-seizures-led-by-smoke-grenade.jpg",
+    "imageAlt": "Passengers and TSA security checkpoint lanes inside the main terminal at Denver International Airport",
+    "excerpt": "The Transportation Security Administration published its annual Top 10 Catches list for 2026 on Dec. 28, led by a live smoke grenade hidden inside a jar of peanut butter in a checked bag at Indianapolis International Airport.",
+    "keyTakeaways": [
+      "TSA ranked a live smoke grenade jammed inside a jar of peanut butter at Indianapolis International Airport (IND) as its No. 1 catch of 2026.",
+      "The 10-item countdown spans 10 U.S. airports, including Newark (EWR), Boston Logan (BOS), Seattle-Tacoma (SEA), Las Vegas (LAS), and Portland (PDX).",
+      "Other interceptions included a 14th-century medieval halberd at Newark, a firearm and ammunition inside a hollowed-out power inverter at Boston, and five Civil War cannonballs at Gulf Shores, Alabama.",
+      "TSA screened a seven-day average of 2.57 million travelers through Dec. 28, 2026, reminding flyers that explosives, weapons, and inert replicas remain banned from aircraft."
+    ],
+    "body": [
+      "The Transportation Security Administration released its annual Top 10 Catches video on Dec. 28, highlighting 10 prohibited and unusual items intercepted by screening officers at U.S. airports during 2026. A live smoke grenade stuffed inside a jar of peanut butter in checked luggage at Indianapolis International Airport took the No. 1 spot.",
+      "According to TSA's published countdown, the 10 interceptions ranged from concealed weapons and homemade explosives to live reptiles and historical artillery relics. Officers flagged items in both carry-on and checked baggage across large hubs such as Newark, Boston, Seattle, and Las Vegas as well as smaller regional airports including Omaha and Gulf Shores, Alabama.",
+      "In the No. 1 Indianapolis case, documented in a June 25 TSA employee report, checked-baggage screening equipment alarmed on a traveler's suitcase. A supervisory TSA officer and Michael Dunphy, an 18-year TSA explosives specialist and former U.S. Navy explosive ordnance disposal technician, found two live smoke grenades, one of which had been pressed into a full jar of peanut butter. The traveler told officials a friend had claimed peanut butter would hide the grenades from checked-baggage screening. Indianapolis Airport Authority Police responded and airport operations were not disrupted.",
+      "Several other entries involved deliberate concealment. At Boston Logan International Airport (No. 7), officers detected a firearm and ammunition packed inside a hollowed-out power inverter in a checked bag bound for Istanbul, Turkey. At Tampa International Airport (No. 8), screeners found a knife concealed inside a hollowed-out hardcover book. At Eppley Airfield in Omaha (No. 5), officers intercepted a homemade M-series explosive device that TSA described as potentially deadly to nearby people if detonated.",
+      "Historical and biological finds rounded out the list. At Gulf Shores International Airport in Alabama (No. 9), officers discovered five inert Civil War-era cannonballs stolen from nearby Fort Morgan, prompting a Baldwin County Sheriff's Office bomb squad response. TSA Supervisory Officer Richard Cash noted the incident was only the second explosive call since the Gulf Shores terminal opened in May 2025, adding that even inert artillery munitions are prohibited in carry-on and checked luggage. At Portland International Airport (No. 10), officers turned over 28 pounds of marijuana sealed in a glued-shut bag to law enforcement, while Newark Liberty officers pulled a medieval halberd from a carry-on bag (No. 6).",
+      "The year-end roundup arrives during the peak December holiday travel rush, with FlightQuant's TSA checkpoint tracker showing a seven-day average of 2,567,880 passengers screened daily through Dec. 28. TSA uses the annual countdown to remind travelers to check its What Can I Bring tool before packing and to keep weapons, explosives, and prohibited replicas out of airport checkpoints."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "embed": { "type": "youtube", "url": "https://www.youtube.com/watch?v=GIROwk12HOs", "caption": "TSA's official Top 10 Catches 2026 countdown, published Dec. 28, 2026." }
+      },
+      {
+        "after": 1,
+        "table": {
+          "caption": "TSA Top 10 Security Catches of 2026 (Source: TSA)",
+          "headers": ["Rank", "Airport", "Item Intercepted", "Bag / Detail"],
+          "rows": [
+            ["#1", "Indianapolis (IND)", "Live smoke grenade", "Jammed inside peanut butter jar (checked)"],
+            ["#2", "Las Vegas (LAS)", "Sharp instrument", "Inside guitar case (carry-on)"],
+            ["#3", "Ontario, CA (ONT)", "Live snakes", "Rattlesnake and snakes stopped at checkpoint"],
+            ["#4", "Seattle-Tacoma (SEA)", "Metal mutant blades", "Wolverine-style claws (carry-on)"],
+            ["#5", "Omaha (OMA)", "Homemade explosive", "M-Series explosive device"],
+            ["#6", "Newark (EWR)", "Medieval halberd", "14th-century pole weapon (carry-on)"],
+            ["#7", "Boston Logan (BOS)", "Firearm and ammo", "Hollowed-out power inverter (checked to IST)"],
+            ["#8", "Tampa (TPA)", "Knife", "Concealed inside hollowed-out book"],
+            ["#9", "Gulf Shores (JKA)", "5 Civil War cannonballs", "Inert relics from Ft. Morgan (checked)"],
+            ["#10", "Portland (PDX)", "28 lbs. marijuana", "Bag glued shut; referred to police"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "A live smoke grenade next to a jar of peanut butter discovered in checked baggage at Indianapolis International Airport",
+          "caption": "The live smoke grenade and peanut butter jar discovered in checked baggage at Indianapolis International Airport, as published by TSA.",
+          "source": "Transportation Security Administration",
+          "sourceUrl": "https://www.tsa.gov/about/employee-stories/peanut-butter-surprise-smoke-grenade-jammed-inside-jar-spread-indy-airport",
+          "src": "/images/news/fig/tsa-lists-10-unusual-2026-checkpoint-seizures-led-by-smoke-grenade-3.jpg"
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "The technology in place for checked baggage performed well and gave our officers a chance to review an image that resulted in the need for physical inspection of the targeted area highlighted by the equipment.",
+          "attribution": "Aaron Batt",
+          "role": "Indiana Federal Security Director, TSA"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "TSA: Top 10 Catches 2026 (Official YouTube)", "url": "https://www.youtube.com/watch?v=GIROwk12HOs" },
+      {
+        "label": "TSA: Smoke grenade jammed inside peanut butter jar at IND",
+        "url": "https://www.tsa.gov/about/employee-stories/peanut-butter-surprise-smoke-grenade-jammed-inside-jar-spread-indy-airport"
+      },
+      {
+        "label": "TSA: Five Civil War cannonballs discovered at Gulf Shores (JKA)",
+        "url": "https://www.tsa.gov/about/employee-stories/cannonball-run-indiana-jones-esque-discovery-tsa-alabama-airport"
+      }
+    ],
+    "imageCredit": {
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022-09-11_11_23_09_Security_at_the_main_terminal_of_Denver_International_Airport_in_Denver,_Colorado.jpg"
+    }
+  },
+  {
     "slug": "united-resumes-daily-houston-caracas-737-max-8-flights-on-jan-12",
     "title": "United Resumes Daily Houston-Caracas 737 MAX 8 Flights on Jan. 12",
     "category": "Airlines & Routes",
