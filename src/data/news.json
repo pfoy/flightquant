@@ -1,5 +1,174 @@
 [
   {
+    "slug": "florida-couple-sues-delta-fetcherr-and-sabre-in-6-count-ai-fare-case",
+    "title": "Florida Couple Sues Delta, Fetcherr and Sabre in 6-Count AI Fare Case",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-30T09:19:10Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/florida-couple-sues-delta-fetcherr-and-sabre-in-6-count-ai-fare-case.jpg",
+    "imageAlt": "Delta Air Lines Boeing 737-900ER (registration N900DU)",
+    "excerpt": "Kenneth and Linda Levine filed a 42-page federal class action in Miami on Dec. 22 against Delta Air Lines, Fetcherr, and Sabre, adding a Sherman Act antitrust count and alleging Delta.com transmits flight searches to Meta and ad trackers before purchase.",
+    "keyTakeaways": [
+      "Florida residents Kenneth and Linda Levine filed a 6-count federal class action (No. 1:26-cv-29171-RAR) in the Southern District of Florida on Dec. 22, 2026, naming Delta Air Lines, Fetcherr, and Sabre.",
+      "The suit is the second December 2026 class action over Delta AI pricing, expanding beyond the Dec. 1 Atlanta privacy case (Forman v. Delta) by adding a federal Sherman Act antitrust claim.",
+      "The complaint alleges Delta, American, United, and JetBlue shared nonpublic shopping and fare-offer data through ATPCO and 3Victors since at least Nov. 20, 2024, and alleges a Delta.com test search sent PBI-ATL query data to Meta before any purchase.",
+      "None of the claims have been proven and no class has been certified; Delta has previously denied using personal data to set individualized fares and said it has zero tolerance for discriminatory or predatory pricing."
+    ],
+    "body": [
+      "A Florida couple has filed a second federal class action against Delta Air Lines, artificial-intelligence pricing vendor Fetcherr, and travel technology provider Sabre, adding federal antitrust allegations to ongoing legal challenges over how Delta prices tickets and tracks customer flight searches.",
+      "Kenneth and Linda Levine filed the 42-page complaint (Case No. 1:26-cv-29171-RAR) on Dec. 22, 2026, in the U.S. District Court for the Southern District of Florida in Miami, demanding a jury trial. The filing follows Forman v. Delta Air Lines, filed Dec. 1 in Atlanta by eight customers focused primarily on privacy claims.",
+      "In the Miami complaint, the Levines allege two linked practices: a competitor-data exchange and search surveillance. Beginning no later than Nov. 20, 2024, the suit alleges Delta, American Airlines, United Airlines, and JetBlue contributed nonpublic shopping and fare-offer data to a repository operated by Airline Tariff Publishing Company (ATPCO) and its subsidiary 3Victors, receiving analytics built on rivals' data in return. Delta allegedly fed that information into Fetcherr's AI pricing system, or relied on pooled data and analytics from Sabre. American, United, JetBlue, ATPCO, and 3Victors are described in the filing as nonparty participants and are not named as defendants.",
+      "Separately, the complaint alleges that Delta.com and the Fly Delta app capture travelers' flight searches along with cookie IDs, device IDs, and, for loyalty members, SkyMiles numbers and Medallion status, sending them to Delta's revenue-management systems and outside companies before a ticket is bought. Describing a test search on Delta.com for a West Palm Beach (PBI) to Atlanta (ATL) flight, the complaint alleges Meta's tracking pixel sent \"Search\" and \"ViewContent\" events to www.facebook.com containing the origin, destination, departure date, passenger count, fare type, and browser identifiers, alongside transmissions to Flashtalking, Google, and Adobe.",
+      "The six counts cover Section 1 of the Sherman Act, the federal Wiretap Act, the Florida Security of Communications Act, Florida intrusion upon seclusion, the Florida Deceptive and Unfair Trade Practices Act, and breach of Delta's Contract of Carriage, citing Rule 16(D)'s pledge to offer the lowest applicable published fare on direct channels. The proposed nationwide purchaser class covers domestic direct Delta buyers on competing routes from Nov. 20, 2024 onward, including South Florida flights to New York and Boston, while a proposed app-user class covers four years of searchers. The plaintiffs seek treble antitrust damages, statutory and punitive privacy damages, and court orders deleting the disputed search profiles and AI models.",
+      "No court has ruled on the allegations and no class has been certified in either case. Responding to the earlier Georgia lawsuit, Delta said no fare product it has used, is testing, or plans to use targets customers with individualized prices based on personal data, adding that it has \"zero tolerance for discriminatory or predatory pricing,\" as reported by Attorneys.org. Fetcherr called the Georgia claims false, and Sabre declined to comment on pending litigation. In October 2026, the Federal Trade Commission also ordered Delta and eight other companies, including United and JetBlue, to explain how they use personal data in pricing."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "caption": "Six legal counts in Levine v. Delta Air Lines (S.D. Fla. No. 1:26-cv-29171-RAR)",
+          "headers": ["Count", "Law or Claim", "Proposed Class"],
+          "rows": [
+            ["Count I", "Sherman Act Sec. 1 / Clayton Act", "Nationwide purchasers (from Nov. 20, 2024)"],
+            ["Count II", "Federal Wiretap Act (18 U.S.C. 2511)", "Nationwide and Florida app/web users"],
+            ["Count III", "Florida Security of Communications Act", "Florida app and website users"],
+            ["Count IV", "Intrusion upon seclusion (FL common law)", "Florida app and website users"],
+            ["Count V", "Florida Deceptive and Unfair Trade Practices", "Florida direct ticket purchasers"],
+            ["Count VI", "Breach of Contract of Carriage (Rule 16(D))", "Florida direct ticket purchasers"]
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "Meta's tracking pixel sent \"Search\" and \"ViewContent\" events to Meta's servers at www.facebook.com. Each event contained the origin (\"PBI\"), the destination (\"ATL\"), a departure date, the number of passengers and the fare type, together with a hashed identifier for the visitor and Meta's own browser-cookie identifier.",
+          "attribution": "Levine v. Delta Air Lines, Inc. Class Action Complaint",
+          "role": "U.S. District Court, Southern District of Florida, filed Dec. 22, 2026"
+        }
+      },
+      {
+        "after": 2,
+        "figure": {
+          "alt": "Page 3 of the Levine v. Delta Air Lines federal complaint filed Dec. 22, 2026 in Miami, outlining the alleged competitor-data exchange and flight-search surveillance practices.",
+          "caption": "Page 3 of the Levine v. Delta Air Lines federal complaint filed Dec. 22, 2026 in Miami, outlining the alleged competitor-data exchange and flight-search surveillance practices.",
+          "source": "U.S. District Court, S.D. Fla. (No. 1:26-cv-29171-RAR)",
+          "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/12/levine-v-delta-class-action-usdc-southern-district-florida.pdf",
+          "src": "/images/news/fig/florida-couple-sues-delta-fetcherr-and-sabre-in-6-count-ai-fare-case-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "Courthouse News Service: Levine v. Delta Air Lines Class Action Complaint (S.D. Fla. No. 1:26-cv-29171-RAR, Dec. 22, 2026)",
+        "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/levine-v-delta-class-action-usdc-southern-district-florida.pdf"
+      },
+      {
+        "label": "Attorneys.org: Second Delta AI Fare Lawsuit Adds Antitrust Claims in Florida (Dec. 25, 2026)",
+        "url": "https://www.attorneys.org/blog/second-delta-ai-fare-lawsuit-adds-antitrust-claims-in-florida/"
+      }
+    ],
+    "imageCredit": {
+      "author": "formulanone from Huntsville, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Delta_N900DU_Boeing_737-900_(48715665908).jpg"
+    }
+  },
+  {
+    "slug": "indigo-launches-navi-mumbai-international-flights-feb-15-with-3-routes",
+    "title": "IndiGo Launches Navi Mumbai International Flights Feb. 15 With 3 Routes",
+    "category": "Airlines & Routes",
+    "publishedAt": "2026-12-30T09:19:10Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Airlines & Routes Desk",
+    "image": "/images/news/indigo-launches-navi-mumbai-international-flights-feb-15-with-3-routes.jpg",
+    "imageAlt": "IndiGo Airbus A321neo (registration VT-IBE)",
+    "excerpt": "IndiGo will begin international flights at Navi Mumbai International Airport on Feb. 15, 2027, adding daily Kathmandu service and shifting its daily Fujairah and Ras Al Khaimah UAE routes from Mumbai CSMIA.",
+    "keyTakeaways": [
+      "IndiGo starts international operations at Navi Mumbai International Airport (NMIA) on Feb. 15, 2027, with three daily routes: Kathmandu, Fujairah, and Ras Al Khaimah.",
+      "The carrier is launching a new daily Kathmandu nonstop (6E 1917/1918) while relocating its existing daily UAE flights to Fujairah (6E 1505/1506) and Ras Al Khaimah (6E 1459/1460) from Mumbai CSMIA (BOM).",
+      "IndiGo already links NMIA to 36 domestic destinations with more than 350 weekly departures and targets 12 international destinations from the new airport by July 2027.",
+      "Passengers flying IndiGo between Fujairah or Ras Al Khaimah and Mumbai from mid-February must use NMIA rather than CSMIA and verify airport transfers on separate connecting tickets."
+    ],
+    "body": [
+      "IndiGo will launch its first international flights from Navi Mumbai International Airport (NMIA) on Feb. 15, 2027, opening a new daily route to Kathmandu while shifting two existing daily United Arab Emirates routes out of Mumbai's primary airport.",
+      "Under the schedule announced by India's largest carrier and reported by The New Indian Express and Aviation A2Z, IndiGo will operate daily nonstop service between Navi Mumbai and Kathmandu (flights 6E 1917 and 6E 1918) starting Feb. 15. On the same date, the airline will relocate its daily Fujairah (FJR) service and its outbound Ras Al Khaimah (RKT) departure from Chhatrapati Shivaji Maharaj International Airport (BOM) to NMIA, with the first Ras Al Khaimah to Navi Mumbai arrival (6E 1460) operating on Feb. 16.",
+      "The transition marks the international phase of IndiGo's Navi Mumbai expansion plan first unveiled in October 2026. IndiGo already serves 36 domestic destinations from NMIA with more than 350 weekly departures and plans to build its international footprint at the airport to 12 destinations by July 2027, supporting Mumbai's transition into a dual-airport metropolitan system.",
+      "For travelers flying between Mumbai and either Fujairah or Ras Al Khaimah after Feb. 15, the relocation means checking in and clearing arrivals at NMIA rather than CSMIA. Aviation A2Z noted that passengers holding separate tickets for onward domestic connections should verify which Mumbai airport their connecting flight uses and allow extra transfer time if switching between terminals across the metro area. IndiGo said the revised schedules remain subject to regulatory approvals."
+    ],
+    "visuals": [
+      {
+        "after": 0,
+        "table": {
+          "caption": "IndiGo initial international schedule at Navi Mumbai (NMIA), local times",
+          "headers": ["Route", "Flight", "Departs", "Arrives", "Effective"],
+          "rows": [
+            ["Navi Mumbai - Kathmandu", "6E 1917", "11:20 a.m.", "2:10 p.m.", "Feb. 15, 2027"],
+            ["Kathmandu - Navi Mumbai", "6E 1918", "3:10 p.m.", "6:00 p.m.", "Feb. 15, 2027"],
+            ["Navi Mumbai - Fujairah", "6E 1505", "11:15 p.m.", "1:10 a.m. (+1)", "Feb. 15, 2027"],
+            ["Fujairah - Navi Mumbai", "6E 1506", "11:40 p.m.", "4:00 a.m. (+1)", "Feb. 15, 2027"],
+            ["Navi Mumbai - Ras Al Khaimah", "6E 1459", "9:40 p.m.", "11:40 p.m.", "Feb. 15, 2027"],
+            ["Ras Al Khaimah - Navi Mumbai", "6E 1460", "12:40 a.m.", "5:05 a.m.", "Feb. 16, 2027"]
+          ]
+        }
+      },
+      {
+        "after": 2,
+        "quote": {
+          "text": "Starting international operations from Navi Mumbai is an important step in our plan to build NMIA as a long-term international hub. Having established a strong domestic network, we are now building on this foundation to progressively expand international connectivity beginning with services to Kathmandu, Fujairah and Ras Al Khaimah.",
+          "attribution": "Abhijit Dasgupta",
+          "role": "SVP, Planning and Revenue Management, IndiGo (via The New Indian Express)"
+        }
+      },
+      {
+        "after": 3,
+        "agenda": {
+          "title": "IndiGo Navi Mumbai international rollout timeline",
+          "items": [
+            {
+              "date": "Feb. 15, 2027",
+              "title": "Kathmandu launch and UAE outbound shift",
+              "detail": "Daily 6E 1917/1918 to Kathmandu starts; Fujairah (6E 1505/1506) and outbound Ras Al Khaimah (6E 1459) shift from BOM to NMIA."
+            },
+            { "date": "Feb. 16, 2027", "title": "Ras Al Khaimah inbound shift", "detail": "First daily 6E 1460 from Ras Al Khaimah arrives at Navi Mumbai at 5:05 a.m. local time." },
+            {
+              "date": "July 2027",
+              "title": "12-destination international target",
+              "detail": "IndiGo plans to scale NMIA international service to 12 destinations alongside its 36-city domestic network."
+            }
+          ]
+        }
+      },
+      {
+        "after": 1,
+        "figure": {
+          "alt": "An IndiGo Airbus A321neo (VT-IUD) in the UAE. IndiGo is shifting its daily Fujairah and Ras Al Khaimah flights from Mumbai CSMIA to Navi Mumbai starting Feb. 15, 2027.",
+          "caption": "An IndiGo Airbus A321neo (VT-IUD) in the UAE. IndiGo is shifting its daily Fujairah and Ras Al Khaimah flights from Mumbai CSMIA to Navi Mumbai starting Feb. 15, 2027.",
+          "source": "Bahnfrend / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A321neo_VT-IUD_Abu_Dhabi,_2019_(01).jpg",
+          "src": "/images/news/fig/indigo-launches-navi-mumbai-international-flights-feb-15-with-3-routes-4.jpg"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "The New Indian Express: IndiGo to start international flights from Navi Mumbai on February 15, 2027 (Dec. 29, 2026)",
+        "url": "https://www.newindianexpress.com/india/2026/Dec/29/indigo-to-start-international-flights-from-navi-mumbai-on-february-15-2027"
+      },
+      {
+        "label": "Aviation A2Z: IndiGo Shifts Two UAE Routes as Navi Mumbai Launches International Flights (Dec. 30, 2026)",
+        "url": "https://aviationa2z.com/index.php/2026/12/30/indigo-shifts-two-uae-routes-as-navi-mumbai-launches-international-flights/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Md Shaifuzzaman Ayon",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:VT-IBE_-_IndiGo_-_Airbus_A321-251NX_-_MSN_11010_-_VGHS.jpg"
+    }
+  },
+  {
     "slug": "vietnam-airlines-adds-200-flights-and-4-new-a321-routes-for-tet-2027",
     "title": "Vietnam Airlines Adds 200 Flights and 4 New A321 Routes for Tet 2027",
     "category": "Airlines & Routes",
@@ -2292,7 +2461,7 @@
   },
   {
     "slug": "xejet-embraer-erj-145-crashes-near-owerri-nigeria-killing-4-crew-members",
-    "title": "XEJet Embraer ERJ-145 Crashes Near Owerri, Nigeria, Killing 4 Crew",
+    "title": "XEJet Suspends All Scheduled Flights as Owerri ERJ-145 Crash Toll Reaches 5",
     "category": "Airports & Operations",
     "publishedAt": "2026-12-29T06:14:49Z",
     "readTime": "4 min read",
@@ -2387,7 +2556,12 @@
         "label": "ThisDay: NSIB recovers black box from XEJet plane crash site (Dec. 29, 2026)",
         "url": "https://www.thisdaylive.com/2026/12/29/breaking-nsib-recovers-black-box-from-xejet-plane-crash-site/"
       },
-      { "label": "Punch: Owerri plane crash: NSIB confirms recovery of black box (Dec. 29, 2026)", "url": "https://punchng.com/owerri-plane-crash-nsib-confirms-recovery-of-black-box/" }
+      { "label": "Punch: Owerri plane crash: NSIB confirms recovery of black box (Dec. 29, 2026)", "url": "https://punchng.com/owerri-plane-crash-nsib-confirms-recovery-of-black-box/" },
+      { "label": "Punch: Sole survivor of Owerri plane crash dies, says Keyamo (Dec. 30, 2026)", "url": "https://punchng.com/breaking-sole-survivor-of-owerri-plane-crash-dies-says-keyamo/" },
+      {
+        "label": "The Guardian Nigeria: Crash: XEJet suspends operations, withdraws two aircraft (Dec. 30, 2026)",
+        "url": "https://guardian.ng/news/nigeria/metro/crash-xejet-suspends-operations-withdraws-two-aircraft/"
+      }
     ],
     "imageCredit": {
       "author": "Jamie Tubers",
@@ -2403,6 +2577,10 @@
       {
         "date": "2026-12-29",
         "text": "The Nigerian Safety Investigation Bureau (NSIB) confirmed on Tuesday that its go-team, led by Director-General Capt. Alex Badeh Jr., recovered the black box (flight data recorder and cockpit voice recorder) from the XEJet Embraer ERJ-145 (5N-BZN) crash site at Afiogu Village near Owerri and transported it to the bureau's Abuja laboratory for examination and data retrieval, ThisDay and Punch reported."
+      },
+      {
+        "date": "2026-12-30",
+        "text": "First Officer Benita Ndoms, the initial sole survivor of the Dec. 28 crash of XEJet Embraer ERJ-145 5N-BZN, died around 2:00 a.m. on Wednesday, Dec. 30, bringing the death toll to all five crew members aboard, Minister of Aviation and Aerospace Development Festus Keyamo confirmed on Channels Television's Sunrise Daily, Punch reported. Keyamo said Ndoms had suffered burns across 95% of her outer skin and died before a planned air-ambulance transfer from Federal Medical Centre, Owerri to Abuja. Separately, XEJet Group CEO Emmanuel Iza announced the voluntary, precautionary suspension of all scheduled flights effective Dec. 30, temporarily withdrawing the airline's Embraer ERJ-145 and Bombardier CRJ-200 aircraft from service in consultation with the Nigeria Civil Aviation Authority (NCAA) for an internal review of its systems, processes, and procedures, The Guardian Nigeria reported."
       }
     ]
   },
