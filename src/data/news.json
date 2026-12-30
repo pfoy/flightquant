@@ -1,5 +1,244 @@
 [
   {
+    "slug": "lot-polish-airlines-adds-4-ex-thai-and-ex-virgin-787s-starting-march-1",
+    "title": "LOT Polish Airlines Adds 4 Ex-Thai and Ex-Virgin 787s Starting March 1",
+    "category": "Fleet & Orders",
+    "publishedAt": "2026-12-30T12:14:58Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Fleet & Orders Desk",
+    "image": "/images/news/lot-polish-airlines-adds-4-ex-thai-and-ex-virgin-787s-starting-march-1.jpg",
+    "imageAlt": "LOT Polish Airlines Boeing 787-9 Dreamliner registration SP-LSC",
+    "excerpt": "LOT Polish Airlines will expand its Boeing 787 fleet from 15 to 19 aircraft in 2027 using four leased jets from Thai Airways and Virgin Atlantic, keeping inherited cabins across 10 long-haul routes starting March 1.",
+    "keyTakeaways": [
+      "LOT Polish Airlines is adding four leased Dreamliners in 2027, lifting its all-787 widebody fleet from 15 aircraft (eight 787-8s and seven 787-9s) to 19.",
+      "Two former Thai Airways 787-8s carry 256 seats (22 business and 234 economy) with no premium economy cabin and enter service March 1 on Warsaw to Toronto Pearson.",
+      "Two former Virgin Atlantic 787-9s carry 258 seats (31 business, 35 premium economy, and 192 economy) and begin scheduled flights May 31 on Warsaw to Los Angeles.",
+      "Both subfleets keep their inherited seat layouts with branding updates only while LOT's own 787 cabin retrofit remains delayed past its Q3 2026 target."
+    ],
+    "body": [
+      "LOT Polish Airlines has loaded 2027 schedules for four leased Boeing 787 Dreamliners sourced from Thai Airways and Virgin Atlantic, expanding its long-haul widebody fleet from 15 aircraft to 19 beginning March 1, 2027, according to schedule filings reported by AeroRoutes and cabin details published by One Mile at a Time on December 30.",
+      "LOT currently operates an all-Dreamliner long-haul fleet of eight Boeing 787-8s and seven Boeing 787-9s. Adding four long-term leased aircraft increases widebody count by 26.7 percent (FlightQuant calculation), giving the Warsaw-based Star Alliance carrier extra capacity without waiting for factory deliveries or relying on wet-leased aircraft.",
+      "Passengers booked on the incoming jets will encounter two distinct inherited interiors because LOT is retaining the previous operators' seat layouts with branding and cabin-finish updates rather than full retrofits. The two ex-Thai Airways 787-8s seat 256 passengers in a two-class layout of 22 Collins Aerospace Diamond business-class seats in a 2-2-2 configuration and 234 economy seats, with no premium economy cabin. The two ex-Virgin Atlantic 787-9s seat 258 passengers across three cabins: 31 herringbone business-class seats with direct aisle access, 35 premium economy seats, and 192 economy seats.",
+      "AeroRoutes schedule filings dated December 29 show the 256-seat ex-Thai Airways 787-8s debuting March 1, 2027 on Warsaw to Toronto Pearson and March 27 on Warsaw to Delhi, followed by seasonal deployment on Warsaw to Bangkok Suvarnabhumi from June 10 to September 26 and Warsaw to Chicago O'Hare from September 9 to October 24. The 258-seat ex-Virgin Atlantic 787-9s are scheduled first on Warsaw to Los Angeles on May 31 (and again from August 4), then Warsaw to Chicago O'Hare from June 1, Warsaw to San Francisco from June 2, and Warsaw to Tokyo Narita from June 3, plus October dates on Warsaw to Miami (October 2 to 8) and New York JFK (October 5).",
+      "The interim leases arrive while LOT's own planned Dreamliner cabin refresh has slipped past its original third-quarter 2026 introduction target. For travelers on Warsaw to North America and Asia routes, the split subfleets mean aircraft swaps could change seat types and eliminate premium economy on routes assigned the 256-seat ex-Thai 787-8."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "LOT Polish Airlines Incoming 2027 Leased Boeing 787 Configurations",
+          "headers": ["Former Operator", "Aircraft", "Count", "Cabin Split (J / W / Y)", "Total Seats"],
+          "rows": [
+            ["Thai Airways", "Boeing 787-8", "2", "22 / 0 / 234", "256"],
+            ["Virgin Atlantic", "Boeing 787-9", "2", "31 / 35 / 192", "258"]
+          ],
+          "footnote": "Source: One Mile at a Time and AeroRoutes schedule filings, Dec. 29-30, 2026. J = business, W = premium economy, Y = economy."
+        }
+      },
+      {
+        "after": 2,
+        "agenda": {
+          "title": "Scheduled 2027 Route Rollout for LOT's Leased 787 Subfleets",
+          "items": [
+            { "date": "Mar. 1, 2027", "title": "256-seat ex-Thai 787-8 starts Warsaw - Toronto Pearson" },
+            { "date": "Mar. 27, 2027", "title": "256-seat ex-Thai 787-8 starts Warsaw - Delhi" },
+            { "date": "May 31, 2027", "title": "258-seat ex-Virgin 787-9 operates Warsaw - Los Angeles (regular from Aug. 4)" },
+            { "date": "Jun. 1-3, 2027", "title": "258-seat ex-Virgin 787-9 starts Chicago O'Hare (Jun. 1), San Francisco (Jun. 2), and Tokyo Narita (Jun. 3)" },
+            { "date": "Jun. 10, 2027", "title": "256-seat ex-Thai 787-8 starts Warsaw - Bangkok Suvarnabhumi (through Sep. 26)" },
+            { "date": "Sep. 9, 2027", "title": "256-seat ex-Thai 787-8 starts Warsaw - Chicago O'Hare (through Oct. 24)" }
+          ]
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Virgin Atlantic Boeing 787-9 Dreamliner (G-VWHO), sister aircraft to the two 258-seat 787-9s entering LOT Polish Airlines service in 2027.",
+          "caption": "Virgin Atlantic Boeing 787-9 Dreamliner (G-VWHO), sister aircraft to the two 258-seat 787-9s entering LOT Polish Airlines service in 2027.",
+          "source": "AirplaneNiner / Wikimedia Commons, CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:20241211_-_Boeing_787-9_G-VWHO.jpg",
+          "src": "/images/news/fig/lot-polish-airlines-adds-4-ex-thai-and-ex-virgin-787s-starting-march-1-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "AeroRoutes: LOT NS27 Outlines ex-THAI / Virgin Atlantic Boeing 787 Operations", "url": "https://www.aeroroutes.com/eng/261229-lons27787" },
+      {
+        "label": "One Mile at a Time: LOT Polish Airlines Will Fly Ex-Thai Airways & Virgin Atlantic Boeing 787s",
+        "url": "https://onemileatatime.com/news/lot-polish-airlines-ex-thai-airways-virgin-atlantic-boeing-787/"
+      }
+    ],
+    "imageCredit": {
+      "author": "Janusz Jakubowski from Warsaw, Poland",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Boeing_787-9_Dreamliner,_SP-LSC,_Polish_Airlines_LOT_(43210612834).jpg"
+    }
+  },
+  {
+    "slug": "alaska-atmos-rewards-starts-3-way-point-earning-choice-on-jan-1",
+    "title": "Alaska Atmos Rewards Starts 3-Way Point Earning Choice on Jan. 1",
+    "category": "Passenger Rights & Loyalty",
+    "publishedAt": "2026-12-30T12:14:58Z",
+    "readTime": "4 min read",
+    "author": "FlightQuant Passenger Rights & Loyalty Desk",
+    "image": "/images/news/alaska-atmos-rewards-starts-3-way-point-earning-choice-on-jan-1.jpg",
+    "imageAlt": "Alaska Airlines Boeing 737 MAX 9 registration N928AK departing Boston",
+    "excerpt": "Starting January 1, 2027, Alaska Airlines and Hawaiian Airlines Atmos Rewards members can choose to earn redeemable and status points by distance flown, dollars spent, or 500 points per segment.",
+    "keyTakeaways": [
+      "Atmos Rewards' three-option earning choice takes effect January 1, 2027: 1 point per mile flown, 5 points per eligible dollar spent, or 500 points per flight segment.",
+      "Existing members default to distance-based earning unless they switch, while new members joining on or after January 1, 2027 default to price-based earning; members can change once per calendar year.",
+      "Distance-based earning removes Alaska's traditional 500-mile segment minimum and class-of-service multipliers, though elite bonuses on redeemable points remain.",
+      "The choice also governs status points earned on award redemptions (1 per mile, 1 per 20 points redeemed, or 500 per segment) and applies to eligible partner flights."
+    ],
+    "body": [
+      "Beginning January 1, 2027, members of Atmos Rewards, the combined loyalty program of Alaska Airlines and Hawaiian Airlines, will earn both redeemable points and status points under one of three member-selected formulas: distance flown, ticket price paid, or flight segments completed.",
+      "Under the rules posted on Alaska Airlines' Atmos Rewards selection page and detailed by Live and Let's Fly on December 30, distance-based earners receive 1 point per mile flown, price-based earners receive 5 points per eligible dollar spent excluding taxes and fees, and segment-based earners receive a flat 500 points per flight segment. Existing members stay on distance-based earning by default if they take no action, while members who join on or after January 1, 2027 default to price-based earning. Members may switch their preferred method once per calendar year for future flights.",
+      "The overhaul carries trade-offs for legacy Mileage Plan flyers. Distance-based earning drops the traditional 500-mile minimum per flight and eliminates cabin class-of-service multipliers, though elite status bonuses on redeemable points continue. On a $150, 2,500-mile transcontinental ticket, distance earning yields 2,500 base points versus 750 on price and 500 on segments. On a $600, 1,000-mile domestic first-class ticket, price earning yields 3,000 points versus 1,000 on distance. On a $70, 150-mile interisland Hawaii hop, segment earning pays 500 points versus 350 on price and 150 on distance.",
+      "The selected formula also determines how members accrue status points when redeeming Atmos Rewards points for award flights: 1 status point per mile flown under distance, 1 status point per 20 points redeemed under price, or 500 status points per flight segment under segments. On partner airlines, choosing distance lets eligible discounted economy tickets booked directly with oneworld partners such as American Airlines or British Airways earn 1 redeemable point and 1 status point per mile flown, excluding basic economy fares.",
+      "Members who choose revenue-based earning will earn 5 points per eligible dollar on American Airlines flights, while British Airways tickets booked directly with British Airways continue to accrue by fare class at 25 percent of miles flown for discount economy, 50 percent for regular economy, and 250 percent for long-haul business or first class."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Atmos Rewards 2027 Earning Options Effective Jan. 1, 2027",
+          "headers": ["Earning Method", "Paid Flight Rate", "Award Status Points", "Default Group"],
+          "rows": [
+            ["Distance flown", "1 pt per mile flown", "1 per mile flown", "Existing members"],
+            ["Price paid", "5 pts per eligible $1", "1 per 20 pts redeemed", "New members (Jan. 1+)"],
+            ["Segments flown", "500 pts per segment", "500 per segment", "Opt-in only"]
+          ],
+          "footnote": "Source: Alaska Airlines Atmos Rewards and Live and Let's Fly, Dec. 30, 2026. Switch allowed once per calendar year; excludes basic economy."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Base Points Earned Across 3 Sample Flights Under Atmos Rewards 2027 Rules",
+          "categories": ["$150 / 2,500-mi Transcon", "$600 / 1,000-mi First Class", "$70 / 150-mi Hawaii Hop"],
+          "series": [
+            {
+              "name": "Distance (1 pt/mi)",
+              "data": [2500, 1000, 150]
+            },
+            {
+              "name": "Price (5 pts/$1)",
+              "data": [750, 3000, 350]
+            },
+            {
+              "name": "Segments (500/seg)",
+              "data": [500, 500, 500]
+            }
+          ],
+          "footnote": "Source: Live and Let's Fly examples based on Alaska Atmos Rewards 2027 base rates (excluding taxes, fees, and elite bonuses)."
+        }
+      },
+      {
+        "after": 3,
+        "figure": {
+          "alt": "Hawaiian Airlines Airbus A330-200, part of the combined Alaska and Hawaiian Atmos Rewards network launching three-way earning choice on Jan. 1, 2027.",
+          "caption": "Hawaiian Airlines Airbus A330-200, part of the combined Alaska and Hawaiian Atmos Rewards network launching three-way earning choice on Jan. 1, 2027.",
+          "source": "Bmurphy380 / Wikimedia Commons, CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hawaiian_Airlines_A330-200.jpg",
+          "src": "/images/news/fig/alaska-atmos-rewards-starts-3-way-point-earning-choice-on-jan-1-3.jpg"
+        }
+      }
+    ],
+    "sources": [
+      { "label": "Alaska Airlines: Atmos Rewards Choose How You Earn", "url": "https://www.alaskaair.com/content/earn-points/choose-how-you-earn" },
+      { "label": "Live and Let's Fly: Alaska Airlines Is About To Change How You Earn Miles", "url": "https://liveandletsfly.com/alaska-atmos-rewards-earning-choice-2027/" }
+    ],
+    "imageCredit": {
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alaska_Airlines_Boeing_737-9_MAX_N928AK_departing_Boston_June_2025_1.jpg"
+    }
+  },
+  {
+    "slug": "wildcat-transfers-16-8m-frontier-shares-to-bonderman-estate-cuts-to-4-9",
+    "title": "Wildcat Transfers 16.8M Frontier Shares to Bonderman Estate, Cuts to 4.9%",
+    "category": "Airline Finance",
+    "publishedAt": "2026-12-30T12:14:58Z",
+    "readTime": "3 min read",
+    "author": "FlightQuant Airline Finance Desk",
+    "image": "/images/news/wildcat-transfers-16-8m-frontier-shares-to-bonderman-estate-cuts-to-4-9.jpg",
+    "imageAlt": "Frontier Airlines Airbus A321neo registration N638FR at Denver International Airport",
+    "excerpt": "SEC filings on December 29 show Wildcat Partner Holdings distributed 16,836,811 Frontier Group shares (7.3%) to David Bonderman's estate in a partnership redemption, reducing Wildcat's stake to 4.9%.",
+    "keyTakeaways": [
+      "Wildcat Partner Holdings distributed 16,836,811 Frontier Group Holdings (ULCC) shares to DB Holdings III, LP on December 28, 2026 in a limited-partnership redemption.",
+      "The Estate of David Bonderman (via DB Holdings III, LP, Bondo FTW, Inc., and executor Samantha Holloway) now holds a 7.3% passive stake in Frontier Group.",
+      "Wildcat Capital Management, Wildcat Partner Holdings, and President Leonard A. Potter retained 11,224,540 shares (4.9%), dropping below both the 10% Section 16 insider and 5% Schedule 13G thresholds.",
+      "Together, the two positions equal 28,061,351 shares, or 12.2% of Frontier's 230,417,551 common shares outstanding as of October 23, 2026 (FlightQuant calculation)."
+    ],
+    "body": [
+      "Wildcat Partner Holdings, LP distributed 16,836,811 shares of Frontier Group Holdings, Inc. (NASDAQ: ULCC) to DB Holdings III, LP on December 28, 2026, according to three regulatory filings submitted to the U.S. Securities and Exchange Commission on December 29.",
+      "The distribution transferred a 7.3 percent ownership stake in the Denver-based ultra-low-cost carrier directly to entities controlled by the Estate of David Bonderman, while reducing Wildcat Capital Management's remaining position to 11,224,540 shares, or 4.9 percent. Percentages in all three filings are calculated against Frontier Group's 230,417,551 common shares outstanding as of October 23, 2026, as disclosed in Frontier's third-quarter Form 10-Q filed October 28.",
+      "Prior to the December 28 redemption, the combined block totaled 28,061,351 shares, representing 12.2 percent of Frontier Group's outstanding common stock, with the redemption moving exactly 60.0 percent of that holding out of Wildcat Partner Holdings (FlightQuant calculation). Because Wildcat's direct stake fell to 4.9 percent, Wildcat Capital Management, Wildcat Partner Holdings, and President Leonard A. Potter marked themselves as former 10 percent owners on Form 4 and filed Amendment No. 1 to Schedule 13G reflecting ownership below the 5 percent threshold.",
+      "A companion initial Schedule 13G filed under Rule 13d-1(c) reports shared voting and investment power over the 16,836,811 distributed shares by DB Holdings III, LP, its general partner Bondo FTW, Inc., and Samantha Holloway as executor of the Estate of David Bonderman, all listing a Fort Worth, Texas address. Because the transfer was a non-open-market partnership redemption rather than a cash sale, no share price was reported on the Form 4."
+    ],
+    "visuals": [
+      {
+        "after": 1,
+        "table": {
+          "title": "Frontier Group (ULCC) Share Split After Dec. 28, 2026 Redemption",
+          "headers": ["Reporting Entity", "Shares Held", "% of ULCC", "Share of Prior Block", "SEC Filing"],
+          "rows": [
+            ["DB Holdings III / Bonderman Estate", "16,836,811", "7.3%", "60.0%", "Schedule 13G"],
+            ["Wildcat Partner Holdings / Wildcat", "11,224,540", "4.9%", "40.0%", "Schedule 13G/A"],
+            ["Combined Pre-Redemption Block", "28,061,351", "12.2%", "100.0%", "Form 4 (Dec. 29)"]
+          ],
+          "footnote": "Source: SEC EDGAR Form 4, Schedule 13G, and Schedule 13G/A filed Dec. 29, 2026. Share of prior block and 12.2% combined total are FlightQuant calculations based on 230,417,551 ULCC shares outstanding as of Oct. 23, 2026."
+        }
+      },
+      {
+        "after": 2,
+        "chart": {
+          "type": "hbar",
+          "title": "Frontier Group (ULCC) Post-Redemption Holdings (Millions of Shares)",
+          "categories": ["DB Holdings III / Bonderman Estate", "Wildcat Partner Holdings"],
+          "series": [
+            {
+              "name": "Common Shares (M)",
+              "data": [16.84, 11.22]
+            }
+          ],
+          "y_axis_format": "M",
+          "footnote": "Source: SEC EDGAR Form 4 and Schedule 13G filings dated Dec. 29, 2026."
+        }
+      },
+      {
+        "after": 3,
+        "quote": {
+          "text": "On December 28, 2026, Wildcat Partner Holdings, LP (\"WPH\") distributed 16,836,811 shares of Common Stock to DB Holdings III, LP as a result of DB Holdings III, LP's redemption from WPH.",
+          "attribution": "Leonard A. Potter",
+          "role": "President, Wildcat Capital Management, LLC (SEC Form 4, Dec. 29, 2026)"
+        }
+      }
+    ],
+    "sources": [
+      {
+        "label": "SEC EDGAR: Frontier Group Holdings (ULCC) Form 4 (Wildcat Partner Holdings, Dec. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1670076/000090445426000671/0000904454-26-000671-index.htm"
+      },
+      {
+        "label": "SEC EDGAR: Frontier Group Holdings (ULCC) Schedule 13G (Estate of David Bonderman, Dec. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1670076/000119312526511556/0001193125-26-511556-index.htm"
+      },
+      {
+        "label": "SEC EDGAR: Frontier Group Holdings (ULCC) Schedule 13G/A (Wildcat Capital Management, Dec. 29, 2026)",
+        "url": "https://www.sec.gov/Archives/edgar/data/1670076/000090445426000669/0000904454-26-000669-index.htm"
+      }
+    ],
+    "imageCredit": {
+      "author": "RandomInfinity17",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frontier_Airlines_Airbus_A321neo_N638FR_KDEN_June_27_2025.jpg"
+    }
+  },
+  {
     "slug": "florida-couple-sues-delta-fetcherr-and-sabre-in-6-count-ai-fare-case",
     "title": "Florida Couple Sues Delta, Fetcherr and Sabre in 6-Count AI Fare Case",
     "category": "Passenger Rights & Loyalty",

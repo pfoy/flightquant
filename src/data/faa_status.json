@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-30T09:10:28Z",
-  "faaUpdateTime": "Wed Dec 30 09:10:15 2026 GMT",
-  "observedAt": "2026-12-30T09:10:15Z",
+  "fetchedAt": "2026-12-30T12:10:17Z",
+  "faaUpdateTime": "Wed Dec 30 12:09:57 2026 GMT",
+  "observedAt": "2026-12-30T12:09:57Z",
   "parseOk": true,
   "coverage": [
     "ATL",
@@ -23,8 +23,8 @@
   "source": "FAA National Airspace System Status (nasstatus.faa.gov)",
   "activeCount": 8,
   "delayProgramCount": 0,
-  "closureCount": 3,
-  "restrictionCount": 5,
+  "closureCount": 2,
+  "restrictionCount": 6,
   "events": [
     {
       "airport": "SNA",
@@ -36,15 +36,6 @@
       "kind": "closure"
     },
     {
-      "airport": "LGA",
-      "type": "Airport Closure",
-      "reason": "!LGA 12/393 LGA AD AP CLSD 2612300656-2612301100",
-      "minDelay": "Closed",
-      "maxDelay": "Listed end Dec 30 at 11:00 UTC.",
-      "trend": "Closed",
-      "kind": "closure"
-    },
-    {
       "airport": "SUN",
       "type": "Airport Closure",
       "reason": "!SUN 12/174 SUN AD AP CLSD 2612300737-2612301400",
@@ -52,6 +43,15 @@
       "maxDelay": "Listed end Dec 30 at 14:00 UTC.",
       "trend": "Closed",
       "kind": "closure"
+    },
+    {
+      "airport": "STT",
+      "type": "Airport Closure",
+      "reason": "!TIST 12/021 STT AD AP CLSD TO NON SKED TRANSIENT GA ACFT EXC 24HR PPR 340-201-0098 2612301000-2701112200",
+      "minDelay": "Closed",
+      "maxDelay": "Listed end Jan 11 at 22:00 UTC.",
+      "trend": "Closed",
+      "kind": "restriction"
     },
     {
       "airport": "LAX",
